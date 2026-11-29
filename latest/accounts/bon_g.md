@@ -1,21 +1,31 @@
-# @bon_g — посты за 2026-11-28
+# @bon_g — посты за 2026-11-29
 
-Всего: 2
+Всего: 4
 
-## 2026-11-27 10:58 UTC · пост
+## 2026-11-28 11:14 UTC · пост
 
-Chelsea win away at Nottingham Forest today
+1 coin can change your life https://t.co/eczvTwrHaP
 
-Forest are struggling to score and Chelsea have won their last 3 visits
+❤ 194 · 🔁 19 · 💬 45 · цитат 2 · просмотров 4776  
+https://x.com/bon_g/status/2126635844463108249
 
-2.86 is an absolute gift https://t.co/dAxOaIadb6
+## 2026-11-28 11:16 UTC · ответ
 
-❤ 77 · 🔁 17 · 💬 45 · цитат 0 · просмотров 4083  
-https://x.com/bon_g/status/2126269513180250601
+@Sol_dium hope you didnt lose too much
 
-## 2026-11-27 19:31 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 184  
+https://x.com/bon_g/status/2126636343929311394
 
-@carolcao_ flap x fomo look like lv
+## 2026-11-28 12:11 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 115  
-https://x.com/bon_g/status/2126398437188927527
+@rockifiedspirit https://t.co/UAG0zjDnhH
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
+https://x.com/bon_g/status/2126650148923334992
+
+## 2026-11-28 23:40 UTC · ответ
+
+@BreezyDegens lmao
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
+https://x.com/bon_g/status/2126823490791641102

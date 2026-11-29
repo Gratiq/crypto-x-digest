@@ -1,82 +1,102 @@
 [
  {
-  "id": "2126363870185054374",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "retweet",
-  "created_at": "2026-11-27T17:13:47.000Z",
-  "text": "RT @willdepue: breaking: due to the singularity 80,000 Hours is now rebranding as 5,000 Hours",
-  "url": "https://x.com/tarunchitra/status/2126363870185054374",
-  "likes": 0,
-  "retweets": 26,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 404,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2126361022349070809",
-   "text": "breaking: due to the singularity 80,000 Hours is now rebranding as 5,000 Hours"
-  }
- },
- {
-  "id": "2126496243828285515",
+  "id": "2126723630210146566",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
   "type": "quote",
-  "created_at": "2026-11-28T01:59:47.000Z",
-  "text": "My gut feeling is that all the attempts at this (e.g. Spielman's Smoothed Analysis and @Tim_Roughgarden's work on beyond worst-case) have somehow been \"perturbative\" in that they perturb around worst-case and average\n\nIs there a non-perturbative version?\n\nhttps://t.co/u3mcodOC9m https://t.co/eTbxBntMa5",
-  "url": "https://x.com/tarunchitra/status/2126496243828285515",
-  "likes": 28,
-  "retweets": 1,
+  "created_at": "2026-11-28T17:03:20.000Z",
+  "text": "I’d be personally way more impressed to see a coNP != NP proof than the one people are speculating about, despite that likely meaning factoring falls https://t.co/Q7wDMedz5h",
+  "url": "https://x.com/tarunchitra/status/2126723630210146566",
+  "likes": 17,
+  "retweets": 2,
   "replies": 3,
   "quotes": 0,
-  "impressions": 2959,
-  "bookmarks": 9,
+  "impressions": 3054,
+  "bookmarks": 6,
   "referenced": {
    "type": "quoted",
-   "id": "2126380428298702906",
-   "text": "My gut sense is we probably need to develop a new math around “irreducibly galactic” algorithms that current complexity theory doesn’t capture. \n\nI think we’ve largely ignored galacticity because we haven’t had that many examples. But AIs seem really good at galactic algos."
+   "id": "2126637897327526174",
+   "text": "Didn't see anyone talk about this on my timeline so I thought I would highlight this.\n\nHidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games. Parity games arise naturally in formal verification. In https://t.co/3RRsxEWPsG"
   }
  },
  {
-  "id": "2126571095725928663",
+  "id": "2126728762381455718",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
   "type": "retweet",
-  "created_at": "2026-11-28T06:57:13.000Z",
-  "text": "RT @johnschulman2: @edwinarbus Anthropic didn't share anything about how the research capabilities were limited -- was it \"we trained on le…",
-  "url": "https://x.com/tarunchitra/status/2126571095725928663",
+  "created_at": "2026-11-28T17:23:44.000Z",
+  "text": "RT @VitalikButerin: Contra @slatestarcodex on SURA\n\nhttps://t.co/3XP3NdqtQW\n\nI'm only medium-confident in all of this; I don't trust anyone…",
+  "url": "https://x.com/tarunchitra/status/2126728762381455718",
   "likes": 0,
-  "retweets": 47,
+  "retweets": 133,
   "replies": 0,
   "quotes": 0,
-  "impressions": 217,
+  "impressions": 205,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2126523024795115995",
-   "text": "@edwinarbus Anthropic didn't share anything about how the research capabilities were limited -- was it \"we trained on less of that data\" or \"we did a training step at the end to damage those capabilities\"? If the latter, it's easy to imagine how this would cause sandbagging behavior, even if"
+   "id": "2126600301142765627",
+   "text": "Contra @slatestarcodex on SURA\n\nhttps://t.co/3XP3NdqtQW\n\nI'm only medium-confident in all of this; I don't trust anyone who's confident about what's coming next. But to me, \"Plan C\" goes against the best and brightest of everything that the brilliant Scott Alexander taught me"
   }
  },
  {
-  "id": "2126573206458777950",
+  "id": "2126732660173344951",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
-  "type": "reply",
-  "created_at": "2026-11-28T07:05:36.000Z",
-  "text": "@secparam @recmo Despite all of these fights, it is hard to not to ask, “if P = BQP, what is the ratio of error correcting costs + space to actual unitary operations?”\n\nAnd QKD and most quantum algorithms will never agree on the answer to this (perhaps a mildly good sign if you are scared, haha)",
-  "url": "https://x.com/tarunchitra/status/2126573206458777950",
-  "likes": 0,
+  "type": "quote",
+  "created_at": "2026-11-28T17:39:13.000Z",
+  "text": "Remember all of the 2010s Erik Demaine &amp; Co. papers about how Mario was NP-hard? I’m now excited for the GTA VI is in PSPACE papers https://t.co/axQ3okGnEL",
+  "url": "https://x.com/tarunchitra/status/2126732660173344951",
+  "likes": 34,
   "retweets": 0,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 3333,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126723542612111791",
+   "text": "Big news in Linear Programming: The polynomial Hirsch Conjecture is false; Strongly polynomial algorithm for LP was found; Backgammon is in P.\n\nhttps://t.co/58fSfaxCWR"
+  }
+ },
+ {
+  "id": "2126844490468167844",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-11-29T01:03:36.000Z",
+  "text": "RT @Vinod_MIT: @henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape could…",
+  "url": "https://x.com/tarunchitra/status/2126844490468167844",
+  "likes": 0,
+  "retweets": 12,
   "replies": 0,
   "quotes": 0,
-  "impressions": 24,
+  "impressions": 368,
   "bookmarks": 0,
   "referenced": {
-   "type": "replied_to",
-   "id": "2126561611116618110",
-   "text": "@recmo I'm talking about the tiny minority of quantum computing people one here who keep jumping up to defend quantum computing when you mention P might equal BQP, not QKD.\n\nThat said, current QKD schemes are pretty limited.\nWe have BB84-style schemes that work by sending entangled"
+   "type": "retweeted",
+   "id": "2126766988085395936",
+   "text": "@henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape couldn't be more different. LWE is a problem on completely unstructured lattices, while Ring LWE has a huge amount of mathematical structure, some of which has already been exploited for fast"
+  }
+ },
+ {
+  "id": "2126931071862513853",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-11-29T06:47:38.000Z",
+  "text": "RT @PI010101: From Michel Talagrand’s homepage:\n\n“I no longer offer prizes for solving my problems. In any case A.I. almost solved them all…",
+  "url": "https://x.com/tarunchitra/status/2126931071862513853",
+  "likes": 0,
+  "retweets": 23,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 232,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126881252523557351",
+   "text": "From Michel Talagrand’s homepage:\n\n“I no longer offer prizes for solving my problems. In any case A.I. almost solved them all.” https://t.co/cGc3Kz6gk6"
   }
  }
 ]

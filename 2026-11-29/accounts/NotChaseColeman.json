@@ -1,0 +1,162 @@
+[
+ {
+  "id": "2126693464456749499",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-11-28T15:03:28.000Z",
+  "text": "@DingDong_Jr Its a joke bozo",
+  "url": "https://x.com/NotChaseColeman/status/2126693464456749499",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 67,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126684408971448460",
+   "text": "@NotChaseColeman Unrelated to AI"
+  }
+ },
+ {
+  "id": "2126782033443844314",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-11-28T20:55:25.000Z",
+  "text": "@alexmcgregor @LaunchOnSF Raydium sub account",
+  "url": "https://x.com/NotChaseColeman/status/2126782033443844314",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 610,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126738873686389200",
+   "text": "accounts like @LaunchOnSF can make 40M in revenue and still can’t afford a gold checkmark or do comms beyond replying with emojis https://t.co/IMPBtN2m4i"
+  }
+ },
+ {
+  "id": "2126785269554610539",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-11-28T21:08:16.000Z",
+  "text": "@alexmcgregor @LaunchOnSF Stonkfun is literally just raydium",
+  "url": "https://x.com/NotChaseColeman/status/2126785269554610539",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 165,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126782233222541660",
+   "text": "@NotChaseColeman @LaunchOnSF ?"
+  }
+ },
+ {
+  "id": "2126787704126161161",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-11-28T21:17:57.000Z",
+  "text": "@alexmcgregor @LaunchOnSF Same team lol promise u",
+  "url": "https://x.com/NotChaseColeman/status/2126787704126161161",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 165,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126785745041997981",
+   "text": "@NotChaseColeman @LaunchOnSF incorrect, it’s built on top of raydium but it is not at all the same company. can ask anyone from raydium and they will say the same thing."
+  }
+ },
+ {
+  "id": "2126852437797744857",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-11-29T01:35:10.000Z",
+  "text": "Citadel 2027 profit est: $50B https://t.co/tc6iZY9VQy",
+  "url": "https://x.com/NotChaseColeman/status/2126852437797744857",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1014,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126824681067974948",
+   "text": "BREAKING: US stock markets will move to 23 hour trading, 5 days a week, starting December 6"
+  }
+ },
+ {
+  "id": "2126853437123883035",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-11-29T01:39:09.000Z",
+  "text": "The cryptography cracking fud feels like a payop at this point.\n\nTradfi is $200T. Crypto is $2T. There are bigger fish to fry than gripto. https://t.co/fOox0Q4CTh",
+  "url": "https://x.com/NotChaseColeman/status/2126853437123883035",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 32,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126742041426014693",
+   "text": "BREAKING: Bitcoin projected to plunge below $55,000 by year-end amid growing fears AI labs may have cracked modern cryptography.\n\n57% chance.\nhttps://t.co/Ai1p3OikoI"
+  }
+ },
+ {
+  "id": "2126853495924175181",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-11-29T01:39:23.000Z",
+  "text": "The cryptography cracking fud feels like a psyop at this point.\n\nTradfi is $200T. Crypto is $2T. There are bigger fish to fry than gripto. https://t.co/fOox0Q5aIP",
+  "url": "https://x.com/NotChaseColeman/status/2126853495924175181",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 801,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126742041426014693",
+   "text": "BREAKING: Bitcoin projected to plunge below $55,000 by year-end amid growing fears AI labs may have cracked modern cryptography.\n\n57% chance.\nhttps://t.co/Ai1p3OikoI"
+  }
+ },
+ {
+  "id": "2126902882826154240",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-11-29T04:55:37.000Z",
+  "text": "Neet https://t.co/o6zmJ73X5C",
+  "url": "https://x.com/NotChaseColeman/status/2126902882826154240",
+  "likes": 4,
+  "retweets": 1,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1103,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126789413535408483",
+   "text": "@wholemars Posting on LinkedIn is so cringe"
+  }
+ }
+]

@@ -1,182 +1,602 @@
 [
  {
-  "id": "2126237795106852929",
+  "id": "2126594563976380418",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T08:30:28.000Z",
+  "text": "P = NP https://t.co/M4fy5f5htM",
+  "url": "https://x.com/0xSammy/status/2126594563976380418",
+  "likes": 2891,
+  "retweets": 81,
+  "replies": 38,
+  "quotes": 9,
+  "impressions": 274815,
+  "bookmarks": 222,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126460249557049527",
+   "text": "💤  A dormant address containing 0.05 $BTC (2,992 USD) has just been activated after 16.4 years!\n\nhttps://t.co/ad9QnLjx3x"
+  }
+ },
+ {
+  "id": "2126594665025769604",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-11-27T08:52:48.000Z",
-  "text": "@Leonis237 Time to catch up",
-  "url": "https://x.com/0xSammy/status/2126237795106852929",
+  "created_at": "2026-11-28T08:30:53.000Z",
+  "text": "@WatcherGuru FTX of this cycle? 👀",
+  "url": "https://x.com/0xSammy/status/2126594665025769604",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 754,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126548562288971955",
+   "text": "JUST IN: Trump family's World Liberty Financial $WLFI cryptocurrency crashes over 35% in 15 minutes. https://t.co/QumAhBFlip"
+  }
+ },
+ {
+  "id": "2126594986162753550",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T08:32:09.000Z",
+  "text": "@TraderTurtle69 Pimpin’",
+  "url": "https://x.com/0xSammy/status/2126594986162753550",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 192,
+  "impressions": 6283,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2126141902433165531",
-   "text": "@0xSammy that 'worst it'll ever be' line messed with my head ngl, i already feel behind"
+   "id": "2126594858236408297",
+   "text": "@0xSammy =PIMP"
   }
  },
  {
-  "id": "2126240982954021327",
+  "id": "2126600277726044374",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T08:53:11.000Z",
+  "text": "@Zun2025 solid solution, math checks out",
+  "url": "https://x.com/0xSammy/status/2126600277726044374",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2221,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126596097414185469",
+   "text": "@0xSammy it is already solved :)\n\nhttps://t.co/b64trCO3D6"
+  }
+ },
+ {
+  "id": "2126649389045157997",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T12:08:20.000Z",
+  "text": "@7777chu 😭",
+  "url": "https://x.com/0xSammy/status/2126649389045157997",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3283,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126608797947089351",
+   "text": "@0xSammy 16 years later and P finally = NP 😭"
+  }
+ },
+ {
+  "id": "2126649487276040465",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T12:08:43.000Z",
+  "text": "@NaturalIntelli4 Imagine millions of ancient untouched wallets all emptied to try fly under the radar 👀",
+  "url": "https://x.com/0xSammy/status/2126649487276040465",
+  "likes": 23,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 6272,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126612253491466641",
+   "text": "@0xSammy It wouldn't be 0.05 BTC"
+  }
+ },
+ {
+  "id": "2126649622001275029",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T12:09:15.000Z",
+  "text": "Fair point: https://t.co/sutU6BVhd8",
+  "url": "https://x.com/0xSammy/status/2126649622001275029",
+  "likes": 26,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 14998,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126621394909667476",
+   "text": "@retardreceipts @0xSammy Hundreds to thousands of times. Trackers show over 1,000 early-era (2009-2017) dormant wallets activated in 2025 alone. A 2018 sample of 92k addresses dormant over 6 years saw nearly 10k move by late 2026. 10+ year coins keep waking regularly; 15-16 year ones like this occur"
+  }
+ },
+ {
+  "id": "2126655121669140870",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "retweet",
-  "created_at": "2026-11-27T09:05:28.000Z",
-  "text": "RT @profitbykarim: Let's go 📈📈📈 AI is the worst it'll ever be, love that. Already seeing it in credit scoring and KYC automation, next 12 m…",
-  "url": "https://x.com/0xSammy/status/2126240982954021327",
+  "created_at": "2026-11-28T12:31:07.000Z",
+  "text": "RT @DAHHEADBOY: crypto is so back https://t.co/ULQthHoFl2",
+  "url": "https://x.com/0xSammy/status/2126655121669140870",
   "likes": 0,
   "retweets": 1,
   "replies": 0,
   "quotes": 0,
-  "impressions": 3341,
+  "impressions": 3281,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2126240126477246705",
-   "text": "Let's go 📈📈📈 AI is the worst it'll ever be, love that. Already seeing it in credit scoring and KYC automation, next 12 months will be wild 🙌 https://t.co/aCwNlTOFdz"
+   "id": "2126602161811267723",
+   "text": "crypto is so back https://t.co/ULQthHoFl2 https://t.co/LHGHcO7GtQ"
   }
  },
  {
-  "id": "2126241800197382493",
+  "id": "2126655135119970690",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-11-27T09:08:43.000Z",
-  "text": "@Evan_ss6 😂",
-  "url": "https://x.com/0xSammy/status/2126241800197382493",
+  "created_at": "2026-11-28T12:31:10.000Z",
+  "text": "@DAHHEADBOY 😂",
+  "url": "https://x.com/0xSammy/status/2126655135119970690",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 223,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126602161811267723",
+   "text": "crypto is so back https://t.co/ULQthHoFl2 https://t.co/LHGHcO7GtQ"
+  }
+ },
+ {
+  "id": "2126655278414532990",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T12:31:44.000Z",
+  "text": "Math checks out: https://t.co/s33der5rAz",
+  "url": "https://x.com/0xSammy/status/2126655278414532990",
+  "likes": 49,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 14626,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126379574619680783",
+   "text": "Penis = no pussy\n\nPussy = no penis\n\nP = NP \n\nI just solved it"
+  }
+ },
+ {
+  "id": "2126659929805324680",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-28T12:50:13.000Z",
+  "text": "RT @haitzu: With the current flight to quality across Bittensor, dTAO is clearly rewarding: \n\n- strong leadership\n- profitable product \n- t…",
+  "url": "https://x.com/0xSammy/status/2126659929805324680",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3357,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126279488732610834",
+   "text": "With the current flight to quality across Bittensor, dTAO is clearly rewarding: \n\n- strong leadership\n- profitable product \n- transparent communication\n\nthis choppy market for dTAO has led to a flight to quality\n\nIn Vanta (SN8), we come back to a well known founder in @0xarrash https://t.co/TxZVcggaMS"
+  }
+ },
+ {
+  "id": "2126659996473573662",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T12:50:29.000Z",
+  "text": "@haitzu @0xarrash time to pay attention :)",
+  "url": "https://x.com/0xSammy/status/2126659996473573662",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 310,
+  "impressions": 257,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2125742457501422055",
-   "text": "Sending $10k to your opps to prove they are poor is the S+ tier level of Hating"
+   "id": "2126279488732610834",
+   "text": "With the current flight to quality across Bittensor, dTAO is clearly rewarding: \n\n- strong leadership\n- profitable product \n- transparent communication\n\nthis choppy market for dTAO has led to a flight to quality\n\nIn Vanta (SN8), we come back to a well known founder in @0xarrash https://t.co/TxZVcggaMS"
   }
  },
  {
-  "id": "2126242216251117964",
+  "id": "2126740757453414575",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-11-27T09:10:22.000Z",
-  "text": "@brian_armstrong Banger",
-  "url": "https://x.com/0xSammy/status/2126242216251117964",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 448,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2126096154438054024",
-   "text": "We call it the North Korean captcha. https://t.co/AABPUvcA9a"
-  }
- },
- {
-  "id": "2126304010647052447",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-11-27T13:15:55.000Z",
-  "text": "@CryptoKage 😂",
-  "url": "https://x.com/0xSammy/status/2126304010647052447",
+  "created_at": "2026-11-28T18:11:24.000Z",
+  "text": "@AndrewAsksHow So you’re telling me an infographic compiled by grok bot is encouraging cancellation of your Claude subscription 😅",
+  "url": "https://x.com/0xSammy/status/2126740757453414575",
   "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 146,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2126246703066165610",
-   "text": "@0xSammy IM RUNNING OUT OF BOOKMARKS!!\n\n(thankfully since at bot (grokbot) i can have it summerize my bookmarks)"
-  }
- },
- {
-  "id": "2126304068629082211",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-11-27T13:16:09.000Z",
-  "text": "@DimkatG Could be pretty divisive",
-  "url": "https://x.com/0xSammy/status/2126304068629082211",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 159,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2126239629355733486",
-   "text": "@0xSammy I’m looking forward to this date"
-  }
- },
- {
-  "id": "2126309926452818333",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-11-27T13:39:26.000Z",
-  "text": "@BBCBreaking Did they delete the U.K. pension records? \n\nIt’s not as if people have been paying into this their entire life",
-  "url": "https://x.com/0xSammy/status/2126309926452818333",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 898,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2126238799101374750",
-   "text": "\"Cyber incident\" forces Department for Work and Pensions to take some services offline https://t.co/AQyYSPN4Kq"
-  }
- },
- {
-  "id": "2126310929575166023",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-11-27T13:43:25.000Z",
-  "text": "@onchainmo Ha I did this with Moon Boots\n\nEmptied the stock in Sports Direct for £4.99 each and sold them on eBay for £15 a pop \n\nInformation arbitrage in the early 2000s",
-  "url": "https://x.com/0xSammy/status/2126310929575166023",
-  "likes": 2,
   "retweets": 0,
   "replies": 1,
   "quotes": 0,
-  "impressions": 1545,
+  "impressions": 393,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2126280791256907866",
-   "text": "this used to be my infinite money glitch.\n\n10 years ago, when i was still in school, i bought 50-60 of these amazon alexa boxes every black friday.\n\ni bought them for 20€ and sold them a few weeks later on ebay for 30-35€.\n\nit was basically a guaranteed 1.5x with zero downside https://t.co/tq37G3M5MZ"
+   "id": "2126726756036128917",
+   "text": "For everyone asking why https://t.co/yBgS88ELap https://t.co/YAHgrBLyKX"
   }
  },
  {
-  "id": "2126310987573932328",
+  "id": "2126771440653623615",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T20:13:19.000Z",
+  "text": "@OGDfarmer I’m logging off from this app, not sure what’s going on 😂\n\nSewer people = UFOs? https://t.co/uGPfXDhptk",
+  "url": "https://x.com/0xSammy/status/2126771440653623615",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 581,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126771117851365522",
+   "text": "BREAKING: UFO researcher claims aliens are preparing to colonize Earth"
+  }
+ },
+ {
+  "id": "2126804586581107154",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-11-27T13:43:39.000Z",
-  "text": "@Pentosh1 Gm",
-  "url": "https://x.com/0xSammy/status/2126310987573932328",
+  "created_at": "2026-11-28T22:25:02.000Z",
+  "text": "@skibipilled why hack a large obvious target when you can hack thousands of small balances that fly under the radar or have been forgotten about\n\nthen nuke it and get out before the panic sets in",
+  "url": "https://x.com/0xSammy/status/2126804586581107154",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 608,
+  "impressions": 225,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2126304532749537676",
-   "text": "gm"
+   "id": "2126802733302751468",
+   "text": "Let’s employ a bit of critical thinking here, AI researcher proves P=NP and their first action is to hack a bitcoin wallet worth what they make hourly? https://t.co/7ecGkjHpIf"
+  }
+ },
+ {
+  "id": "2126805544593686706",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T22:28:50.000Z",
+  "text": "Of course hackers target WOW + OSRS simultaneously... \n\nhttps://t.co/fKnslVUAKG https://t.co/OZqHA4RRcV",
+  "url": "https://x.com/0xSammy/status/2126805544593686706",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 8773,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126791622931194194",
+   "text": "[#Warcraft, #WoWForever] We are currently experiencing a DDoS attack, which may result in high latency and disconnections for some players. We are actively working to mitigate this issue."
+  }
+ },
+ {
+  "id": "2126806559468773507",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T22:32:52.000Z",
+  "text": "What is going on?!\n\nFirst encryption concerns &amp; now hackers have targeted both WoW and RuneScape... both games have been taken offline simultaneously\n\nI really hope they don't hack our government records and delete all our tax liabilities &amp; mortgage data...! https://t.co/sJbYFQic5R https://t.co/JhGMVvS219",
+  "url": "https://x.com/0xSammy/status/2126806559468773507",
+  "likes": 19,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 1,
+  "impressions": 6689,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126594563976380418",
+   "text": "P = NP https://t.co/M4fy5f5htM"
+  }
+ },
+ {
+  "id": "2126809395514511872",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T22:44:08.000Z",
+  "text": "@0xShadmehr one can hope",
+  "url": "https://x.com/0xSammy/status/2126809395514511872",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 197,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126808192646570020",
+   "text": "@0xSammy haha we're not that lucky"
+  }
+ },
+ {
+  "id": "2126810214485680319",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-28T22:47:24.000Z",
+  "text": "RT @0xSammy: P = NP",
+  "url": "https://x.com/0xSammy/status/2126810214485680319",
+  "likes": 0,
+  "retweets": 81,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126594563976380418",
+   "text": "P = NP https://t.co/M4fy5f5htM"
+  }
+ },
+ {
+  "id": "2126811716646515019",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T22:53:22.000Z",
+  "text": "@DurantRaym93677 :)",
+  "url": "https://x.com/0xSammy/status/2126811716646515019",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 739,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126811149471752549",
+   "text": "@0xSammy 这都能蹭上p与np问题？？"
+  }
+ },
+ {
+  "id": "2126812108537102473",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T22:54:55.000Z",
+  "text": "good take on the p = np debate for cryptography:\n\nhttps://t.co/0nyTmYAg57",
+  "url": "https://x.com/0xSammy/status/2126812108537102473",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2883,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126458216355881418",
+   "text": "FYI, if OpenAI or Anthropic publish a result in the next few weeks that \"breaks crypto\"... that's the dip to buy.\n\nThe caveat is that if crypto is truly broken - meaning attackers can sweep arbitrary wallets with minimal compute - then obviously DO NOT buy.\n\nBut it's unlikely the https://t.co/UefD5p2mJg"
+  }
+ },
+ {
+  "id": "2126812149272252610",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T22:55:05.000Z",
+  "text": "@tradingtulips :)",
+  "url": "https://x.com/0xSammy/status/2126812149272252610",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1523,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126811780529959266",
+   "text": "@0xSammy lmfao"
+  }
+ },
+ {
+  "id": "2126813235299180569",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-28T22:59:24.000Z",
+  "text": "RT @merv_0x: “Sir a second mmorpg has been hit”",
+  "url": "https://x.com/0xSammy/status/2126813235299180569",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2419,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126812768229822501",
+   "text": "“Sir a second mmorpg has been hit” https://t.co/vJro6k3uYW"
+  }
+ },
+ {
+  "id": "2126815445923860620",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-28T23:08:11.000Z",
+  "text": "RT @DiscGawlfer: The 0.00001% of the population who actually gets this and finds it funny",
+  "url": "https://x.com/0xSammy/status/2126815445923860620",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2541,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126815129253859338",
+   "text": "The 0.00001% of the population who actually gets this and finds it funny https://t.co/kXRC6vye4i"
+  }
+ },
+ {
+  "id": "2126815563926364311",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T23:08:39.000Z",
+  "text": "@DiscGawlfer it's like a bat signal \n\nfinding those like minded terminally online folk https://t.co/uqS7l0cnWz",
+  "url": "https://x.com/0xSammy/status/2126815563926364311",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 216,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126815129253859338",
+   "text": "The 0.00001% of the population who actually gets this and finds it funny https://t.co/kXRC6vye4i"
+  }
+ },
+ {
+  "id": "2126818531551727664",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T23:20:26.000Z",
+  "text": "@DegenerateNews @Jagex WoW also\n\nboth simultaneously... gamer hackers built different https://t.co/PQEsk2OujR",
+  "url": "https://x.com/0xSammy/status/2126818531551727664",
+  "likes": 1,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 906,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126806559468773507",
+   "text": "What is going on?!\n\nFirst encryption concerns &amp; now hackers have targeted both WoW and RuneScape... both games have been taken offline simultaneously\n\nI really hope they don't hack our government records and delete all our tax liabilities &amp; mortgage data...! https://t.co/sJbYFQic5R https://t.co/JhGMVvS219"
+  }
+ },
+ {
+  "id": "2126823080852877723",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T23:38:31.000Z",
+  "text": "@OGDfarmer i heard they're the new EL",
+  "url": "https://x.com/0xSammy/status/2126823080852877723",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 362,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126821546979180579",
+   "text": "Da fuck did I just read ( part 3 ) https://t.co/sy9VmeTorn"
+  }
+ },
+ {
+  "id": "2126823546856808941",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-28T23:40:22.000Z",
+  "text": "Crypto TAM just expanded &amp; the new exit liquidity is finally here https://t.co/3AwMWsqKxk",
+  "url": "https://x.com/0xSammy/status/2126823546856808941",
+  "likes": 27,
+  "retweets": 2,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 2456,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126777023741776041",
+   "text": "BREAKING: Former U.S. weapons contractor Gary Moshier warns aliens are actively preparing to colonize Earth."
+  }
+ },
+ {
+  "id": "2126823943961190855",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T23:41:57.000Z",
+  "text": "@Jampzey you and me both",
+  "url": "https://x.com/0xSammy/status/2126823943961190855",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 187,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126823832828907773",
+   "text": "@0xSammy i need the aliens to buy our bags"
+  }
+ },
+ {
+  "id": "2126824026966241633",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-28T23:42:17.000Z",
+  "text": "@Jampzey how many billies",
+  "url": "https://x.com/0xSammy/status/2126824026966241633",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 242,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126823901661704194",
+   "text": "@0xSammy my rsgp better be safe"
   }
  }
 ]

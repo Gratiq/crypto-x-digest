@@ -1,0 +1,802 @@
+[
+ {
+  "id": "2126679580635447514",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T14:08:18.000Z",
+  "text": "You where never paying for software, you where paying for trust. https://t.co/JWrgctMEbv",
+  "url": "https://x.com/toly/status/2126679580635447514",
+  "likes": 102,
+  "retweets": 4,
+  "replies": 5,
+  "quotes": 12,
+  "impressions": 32021,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2037178524747120709",
+   "text": "Software is about to look a lot like ecommerce.\n\nShitty margins. \nUnlimited competition. \nA hard way to make a living.\n\nWhy? Because over the next few years, Anthropic, Google, and OpenAI are going to drink the software industry's milkshake 🥤\n\nIf you were looking for a hotel in https://t.co/43Vy6SEIs5"
+  }
+ },
+ {
+  "id": "2126681883744624914",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-28T14:17:27.000Z",
+  "text": "@ceterispar1bus https://t.co/WGuckszkcs",
+  "url": "https://x.com/toly/status/2126681883744624914",
+  "likes": 12,
+  "retweets": 0,
+  "replies": 5,
+  "quotes": 1,
+  "impressions": 2764,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126660755172794378",
+   "text": "so all of his great investment decisions came before he started spending $20m annualized on claude? and then as soon as his claude spend went up, returns went down?\n\nit's kind of a perfect negative correlation. https://t.co/znQZVP4qM4"
+  }
+ },
+ {
+  "id": "2126683955198079339",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-28T14:25:41.000Z",
+  "text": "RT @fd_ripatel: Maxing out Solana blocks on 210 validators:\n72.5MB/s raw blocks pushing ~220Gbps Turbine traffic. 💥💥💥 For consensus torture…",
+  "url": "https://x.com/toly/status/2126683955198079339",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13470,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126595943206154698",
+   "text": "Maxing out Solana blocks on 210 validators:\n72.5MB/s raw blocks pushing ~220Gbps Turbine traffic. 💥💥💥 For consensus torture tests with up to 1000 validators &amp; sandbox env for cyber agents. https://t.co/4NSRCaCvd8"
+  }
+ },
+ {
+  "id": "2126684018779586945",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T14:25:56.000Z",
+  "text": "🤯🤯🤯 https://t.co/IZ458mrrYN",
+  "url": "https://x.com/toly/status/2126684018779586945",
+  "likes": 67,
+  "retweets": 5,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 35182,
+  "bookmarks": 7,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126609845323231723",
+   "text": "leansol v0.15.0: our Solana client written in Lean 4 now executes mainnet.\n\nBlock by block from a snapshot, 50,000+ blocks with every bank hash matching the chain, through the turn of epoch 1099 and its rewards to 1.07M stake accounts.\n\nNot voting yet. That's next."
+  }
+ },
+ {
+  "id": "2126685335153426440",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T14:31:10.000Z",
+  "text": "👑👑👑 https://t.co/uEFuEZqQAH",
+  "url": "https://x.com/toly/status/2126685335153426440",
+  "likes": 64,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 21341,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126391288484581515",
+   "text": "xStocks tokenized equity supply has hit an all-time high of over $1.25B. https://t.co/YlTX4Tc1oM"
+  }
+ },
+ {
+  "id": "2126685614645076107",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T14:32:17.000Z",
+  "text": "👑👑👑 https://t.co/HUawu5MdWZ",
+  "url": "https://x.com/toly/status/2126685614645076107",
+  "likes": 69,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 8396,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126617107576316080",
+   "text": "Tokenized US Treasuries grew 3.5x on Solana in a year, with $1.88B now onchain https://t.co/lQ6VjqxUwU"
+  }
+ },
+ {
+  "id": "2126685817213161493",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-28T14:33:05.000Z",
+  "text": "RT @lonelysloth_sec: Old man yells at open source software.\n\nFor 30 years.",
+  "url": "https://x.com/toly/status/2126685817213161493",
+  "likes": 0,
+  "retweets": 470,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 14254,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126524959090704622",
+   "text": "Old man yells at open source software.\n\nFor 30 years. https://t.co/Yk8OmcjgUN"
+  }
+ },
+ {
+  "id": "2126701143183216905",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-11-28T15:33:59.000Z",
+  "text": "Situational Awareness but also aware of the Kelley bet situation https://t.co/1WHSQMW0us",
+  "url": "https://x.com/toly/status/2126701143183216905",
+  "likes": 92,
+  "retweets": 3,
+  "replies": 3,
+  "quotes": 4,
+  "impressions": 30204,
+  "bookmarks": 2
+ },
+ {
+  "id": "2126705709081620715",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-28T15:52:07.000Z",
+  "text": "RT @avrldotdev: BREAKING: Openai has solved the Traveling Salesman Problem in polynomial time; comes with a lean proof.\n\nThe proof involved…",
+  "url": "https://x.com/toly/status/2126705709081620715",
+  "likes": 0,
+  "retweets": 44,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 14241,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126619754844897497",
+   "text": "BREAKING: Openai has solved the Traveling Salesman Problem in polynomial time; comes with a lean proof.\n\nThe proof involved knowing the optimal route."
+  }
+ },
+ {
+  "id": "2126728039765856403",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-28T17:20:52.000Z",
+  "text": "@BoredElonMusk Ahahahaha",
+  "url": "https://x.com/toly/status/2126728039765856403",
+  "likes": 23,
+  "retweets": 2,
+  "replies": 10,
+  "quotes": 1,
+  "impressions": 3297,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126699164436471967",
+   "text": "I’m a bit concerned with how many toys my 4-year-old has. They are so cheap and available these days. It kinda just accumulates.\n\nHave any parents tried downsizing and experienced good results without a major meltdown?"
+  }
+ },
+ {
+  "id": "2126740199912914972",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T18:09:11.000Z",
+  "text": "💁‍♂️🦋 https://t.co/RF0OKNxFWd",
+  "url": "https://x.com/toly/status/2126740199912914972",
+  "likes": 35,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 30674,
+  "bookmarks": 9,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126726163905081514",
+   "text": "This is… very wrong.\n\nLeopold says real estate values are going to collapse because \"the majority of real estate value today reflects the value of their physical structures\", which will soon be built by robots.\n\nReal estate value, especially at the higher end, is almost entirely https://t.co/ja47KlzREv"
+  }
+ },
+ {
+  "id": "2126743527925440673",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T18:22:24.000Z",
+  "text": "👑👑👑 https://t.co/6trOfS727r",
+  "url": "https://x.com/toly/status/2126743527925440673",
+  "likes": 37,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 25041,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126731837896524120",
+   "text": "Three releases in a day for the Solana client written in Lean. It now checks finality itself: BLS12-381 from scratch, and a block is executed only after a certificate signed by enough stake is verified. 599 real mainnet certificates hold.\n\nConfidential transfers: the ZK ElGamal"
+  }
+ },
+ {
+  "id": "2126747376102859008",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-11-28T18:37:42.000Z",
+  "text": "Bug Bounty, round 4!\n\nThere is a ton more surface area to hack, even an always on amm to drain.  You eat what you kill 🥩🥩🥩\n\nhttps://t.co/dQa9JbDUUM",
+  "url": "https://x.com/toly/status/2126747376102859008",
+  "likes": 225,
+  "retweets": 11,
+  "replies": 7,
+  "quotes": 9,
+  "impressions": 57653,
+  "bookmarks": 93
+ },
+ {
+  "id": "2126752814621933698",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T18:59:18.000Z",
+  "text": "⏰⏰⏰ https://t.co/Jleeqonv13",
+  "url": "https://x.com/toly/status/2126752814621933698",
+  "likes": 94,
+  "retweets": 21,
+  "replies": 1,
+  "quotes": 13,
+  "impressions": 25691,
+  "bookmarks": 13,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126748623925026912",
+   "text": "@toly While you’re busy hunting down your bounty, I put together a little song to pay tribute to everything you’ve accomplished over the past few years.\n\nHope you enjoy it. 🖤🐑\n\nTHE CLOCKMAKER \n\nBaaah. https://t.co/lApKn38h0X"
+  }
+ },
+ {
+  "id": "2126758272741028181",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T19:21:00.000Z",
+  "text": "Anthropic will invent a pill that makes you feel like you live in a California coastal home that’s fully paid off with property taxes priced 30 years ago. https://t.co/AQleKAplPS",
+  "url": "https://x.com/toly/status/2126758272741028181",
+  "likes": 115,
+  "retweets": 6,
+  "replies": 5,
+  "quotes": 1,
+  "impressions": 28486,
+  "bookmarks": 6,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126729594216820982",
+   "text": "as a long time Leo stan I can't do it anymore https://t.co/x19EZF0IFL https://t.co/KkgSWPCei4"
+  }
+ },
+ {
+  "id": "2126784075163967704",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-11-28T21:03:31.000Z",
+  "text": "We should be in the golden age of defi.  I can build the most complex defi products in lean and have it prove that my bug bounty is impossible to claim.  🤯🤯🤯",
+  "url": "https://x.com/toly/status/2126784075163967704",
+  "likes": 385,
+  "retweets": 20,
+  "replies": 7,
+  "quotes": 7,
+  "impressions": 52065,
+  "bookmarks": 37
+ },
+ {
+  "id": "2126794257143042086",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-28T21:43:59.000Z",
+  "text": "@MidTermDev Make sure the lean machine compiler can prove the code won’t cause an exception or undefined behavior without slow runtime checks",
+  "url": "https://x.com/toly/status/2126794257143042086",
+  "likes": 13,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 3,
+  "impressions": 5076,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126782755891773675",
+   "text": "RuneScape is down. What will I do with my life while my agents make Lean Solana Client absolutely giga cracked 😢 https://t.co/aKOImNiMnt"
+  }
+ },
+ {
+  "id": "2126794783339458773",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-28T21:46:04.000Z",
+  "text": "❌nbbo \n✅solana https://t.co/87ADBEynfk",
+  "url": "https://x.com/toly/status/2126794783339458773",
+  "likes": 61,
+  "retweets": 5,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 20304,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126770508842533367",
+   "text": "@Backpack x @sunrise tokenized solana:ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe on @solana had lower median execution costs than both U.S. exchange trades and likely U.S. retail trades during Anthropic’s IPO week.\n\nThat held across all four trade sizes from $1k to $20k, https://t.co/XQg4GdXPxm"
+  }
+ },
+ {
+  "id": "2126808354765045945",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-28T22:40:00.000Z",
+  "text": "RT @cavemanloverboy: lmfao",
+  "url": "https://x.com/toly/status/2126808354765045945",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11770,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126794150645313555",
+   "text": "lmfao https://t.co/sFh3Qomtqh"
+  }
+ },
+ {
+  "id": "2126838750500335916",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T00:40:47.000Z",
+  "text": "Literally cannot be hacked.  $420.69 on the line https://t.co/CWwDGmbBIy https://t.co/86AfY270N6",
+  "url": "https://x.com/toly/status/2126838750500335916",
+  "likes": 154,
+  "retweets": 4,
+  "replies": 2,
+  "quotes": 9,
+  "impressions": 32966,
+  "bookmarks": 32,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126747376102859008",
+   "text": "Bug Bounty, round 4!\n\nThere is a ton more surface area to hack, even an always on amm to drain.  You eat what you kill 🥩🥩🥩\n\nhttps://t.co/dQa9JbDUUM"
+  }
+ },
+ {
+  "id": "2126839484075712983",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T00:43:42.000Z",
+  "text": "Next situational awareness https://t.co/mYnqG5V0cH",
+  "url": "https://x.com/toly/status/2126839484075712983",
+  "likes": 43,
+  "retweets": 3,
+  "replies": 3,
+  "quotes": 1,
+  "impressions": 22893,
+  "bookmarks": 7,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126839292521488564",
+   "text": "@toly dont mind me $2k deep in api usage credits trying to get a $400 bounty."
+  }
+ },
+ {
+  "id": "2126840278439088297",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T00:46:51.000Z",
+  "text": "🧠🧠🧠 https://t.co/dgj9Qf4b2R",
+  "url": "https://x.com/toly/status/2126840278439088297",
+  "likes": 60,
+  "retweets": 4,
+  "replies": 1,
+  "quotes": 5,
+  "impressions": 25173,
+  "bookmarks": 8,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126800663187190267",
+   "text": "Up until a few days ago, I had no idea what the fuck Lean even was.\n\nGenuinely had never heard of it. After spending a few days working with it (more so my agents than myself), it’s becoming increasingly clear how important it could be.\n\nBeyond the conversation around rewriting"
+  }
+ },
+ {
+  "id": "2126840796167213161",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-29T00:48:55.000Z",
+  "text": "RT @goodalexander: every convo about AI driven investing\n\"my investing process is 5x more efficient than it has ever been. huge unlock movi…",
+  "url": "https://x.com/toly/status/2126840796167213161",
+  "likes": 0,
+  "retweets": 18,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10212,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126828738629554257",
+   "text": "every convo about AI driven investing\n\"my investing process is 5x more efficient than it has ever been. huge unlock moving analysts out of rote tasks and into understanding complex ideas\"\n\"how are your returns?\"\n\"worse than they've ever been but opportunity set is unbelievable\""
+  }
+ },
+ {
+  "id": "2126840876827886015",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T00:49:14.000Z",
+  "text": "@goodalexander @sacha Fed rate adjusted best reruns ever",
+  "url": "https://x.com/toly/status/2126840876827886015",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2272,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126828738629554257",
+   "text": "every convo about AI driven investing\n\"my investing process is 5x more efficient than it has ever been. huge unlock moving analysts out of rote tasks and into understanding complex ideas\"\n\"how are your returns?\"\n\"worse than they've ever been but opportunity set is unbelievable\""
+  }
+ },
+ {
+  "id": "2126843442441625719",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T00:59:26.000Z",
+  "text": "🥧🥧🥧 https://t.co/46VTdUWh19",
+  "url": "https://x.com/toly/status/2126843442441625719",
+  "likes": 14,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17804,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126794468330189173",
+   "text": "never forget\n\nthis pie is 1000x larger\n\none might say it's sup— https://t.co/9ktCNWLVmI"
+  }
+ },
+ {
+  "id": "2126844417827029332",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T01:03:18.000Z",
+  "text": "@ercwl @mert Yes. Because cracking discrete log would mean absurd results for the universe.  The simulation is stupid in some way.",
+  "url": "https://x.com/toly/status/2126844417827029332",
+  "likes": 10,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1946,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126821182397665365",
+   "text": "@mert You will be right, but the question will be the following. A company stock can rally 100% on a strong quarterly financial result. People price in the growth trajectory. Is it correct to do that for stocks, but incorrect to do that for AI cryptographic break trajectories?"
+  }
+ },
+ {
+  "id": "2126845877553860930",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T01:09:06.000Z",
+  "text": "🥹🥹🥹\n\nWhole program optimized, zero dependencies, no tool chain, no libc, as Moore intended https://t.co/sK1yO6dpbu",
+  "url": "https://x.com/toly/status/2126845877553860930",
+  "likes": 61,
+  "retweets": 8,
+  "replies": 1,
+  "quotes": 9,
+  "impressions": 22353,
+  "bookmarks": 8,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126843289659662516",
+   "text": "took your advice on this one, it's in the latest push.\n\nleanc (our own lean to x86 compiler) has a prover pass now. anywhere the compiled code would need a runtime guard (array index, a Nat overflowing 64 bits, a match falling through) it tries to prove the guard can never fire, https://t.co/wBepRUsxpv"
+  }
+ },
+ {
+  "id": "2126853301409128701",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T01:38:36.000Z",
+  "text": "@ercwl @mert Their panic is bag aligned",
+  "url": "https://x.com/toly/status/2126853301409128701",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1469,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126853010261520563",
+   "text": "@toly @mert You think the average market participant will share your PoV when even folks like Justin Drake and Eli Ben-Sasson don’t?"
+  }
+ },
+ {
+  "id": "2126854071621677195",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T01:41:40.000Z",
+  "text": "@MidTermDev Don’t merge external prs.  I tell the clanker to treat all subs as dprk and do a clean room re-implementation only if the issue makes sense.",
+  "url": "https://x.com/toly/status/2126854071621677195",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 2366,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126843289659662516",
+   "text": "took your advice on this one, it's in the latest push.\n\nleanc (our own lean to x86 compiler) has a prover pass now. anywhere the compiled code would need a runtime guard (array index, a Nat overflowing 64 bits, a match falling through) it tries to prove the guard can never fire, https://t.co/wBepRUsxpv"
+  }
+ },
+ {
+  "id": "2126854965050458154",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T01:45:13.000Z",
+  "text": "@MidTermDev Add it to your skills",
+  "url": "https://x.com/toly/status/2126854965050458154",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1439,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126854731851243929",
+   "text": "@toly ye i do same. never merge just let it fix the problem itself.\n\nshould put it in the readme: ALL PULL REQUESTS WILL BE TREATED AS DPRK SUPPLY CHAIN ATTACKS 😭"
+  }
+ },
+ {
+  "id": "2126855305028116574",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T01:46:34.000Z",
+  "text": "@ercwl @mert Pairings might need much bigger sigs. 🤷‍♂️",
+  "url": "https://x.com/toly/status/2126855305028116574",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1533,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126854668844224942",
+   "text": "@toly @mert Old KZG-Drake? I remember when he was getting accused of the opposite bias 😁"
+  }
+ },
+ {
+  "id": "2126856545791246445",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T01:51:30.000Z",
+  "text": "👑👑👑 https://t.co/T1wxgJzMLb",
+  "url": "https://x.com/toly/status/2126856545791246445",
+  "likes": 46,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16842,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126367756815667706",
+   "text": "Jito Labs CEO says the team's main focus has always been users and apps.\n\nWhether it's building the best blocks for users and apps or creating the best app experience with JTX, everything comes down to delivering the best possible experience. https://t.co/BjoJlCL3x8"
+  }
+ },
+ {
+  "id": "2126860280483524779",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T02:06:20.000Z",
+  "text": "👑👑👑 https://t.co/QWZa9nabPb",
+  "url": "https://x.com/toly/status/2126860280483524779",
+  "likes": 27,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 7978,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126811824096149904",
+   "text": "One piece clocked 1.5 million views on sakura https://t.co/a0nThvHO4F"
+  }
+ },
+ {
+  "id": "2126861215205069174",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T02:10:03.000Z",
+  "text": "@ercwl @mert &gt; Unless the gambit is to migrate ETH before BTC \n\nHe wouldn’t be in his place if he didn’t genuinely believe it.  No conspiracy needed.  It’s still bag aligned.",
+  "url": "https://x.com/toly/status/2126861215205069174",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1571,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126858047716798489",
+   "text": "@toly @mert I just want to understand how Justin who was getting shit for *not* bending the knee to STARK/FRI during the KZG days is now bag-aligned to ECC classically breaking even before his suggested migration has taken place 🤷 ”relevance”-aligned I’ll buy \n\nUnless the gambit is to"
+  }
+ },
+ {
+  "id": "2126863496411521243",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T02:19:07.000Z",
+  "text": "@dcc_crypto Tell the Chinese models to hack it",
+  "url": "https://x.com/toly/status/2126863496411521243",
+  "likes": 18,
+  "retweets": 4,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 2054,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126863254614163641",
+   "text": "@toly we need to up the reward the api credits are not cheap"
+  }
+ },
+ {
+  "id": "2126877276264681551",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-29T03:13:52.000Z",
+  "text": "RT @sutekh69: Too early? https://t.co/yYB6qaGncz",
+  "url": "https://x.com/toly/status/2126877276264681551",
+  "likes": 0,
+  "retweets": 171,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9403,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126327223602774105",
+   "text": "Too early? https://t.co/yYB6qaGncz"
+  }
+ },
+ {
+  "id": "2126883875003810193",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T03:40:06.000Z",
+  "text": "🧠🧠🧠 https://t.co/gKdZRIKHkt",
+  "url": "https://x.com/toly/status/2126883875003810193",
+  "likes": 35,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 3,
+  "impressions": 16146,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126881365152976911",
+   "text": "okiee guys.. update time!\n\nwe moved it into lean's kernel. every one of the client's 1,921 array accesses now carries a proof that the official lean toolchain checks with its kernel (CI runs it on every commit), and our compiler emits no check for any of them. the build refuses https://t.co/OFETLt6ZIE"
+  }
+ },
+ {
+  "id": "2126890448711270590",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T04:06:13.000Z",
+  "text": "@malekanoms Financial system works on fraud detection already, not encryption.  So that’s not true at all. It just also very unlikely that there is a practical solution to discrete log or np",
+  "url": "https://x.com/toly/status/2126890448711270590",
+  "likes": 11,
+  "retweets": 1,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2185,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126889921830940825",
+   "text": "The more you think about the whole “sell crypto because AI might break cryptography” narrative the less sense it makes as an actual trading strategy.\n\nFirst, if cryptography breaks, you want to short the entire stock market, because then literally everything in the economy"
+  }
+ },
+ {
+  "id": "2126904371141325112",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-11-29T05:01:32.000Z",
+  "text": "Lean has been a bigger unlock than a full year of model improvements",
+  "url": "https://x.com/toly/status/2126904371141325112",
+  "likes": 95,
+  "retweets": 7,
+  "replies": 1,
+  "quotes": 6,
+  "impressions": 16669,
+  "bookmarks": 7
+ },
+ {
+  "id": "2126912657076920547",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-29T05:34:28.000Z",
+  "text": "@edgarpavlovsky We build the datacenters in Malaysia",
+  "url": "https://x.com/toly/status/2126912657076920547",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 1652,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126840788294209942",
+   "text": "i expect my entire timeline to be pro-BAAJA\n\nwhat are your best arguments against BAAJA?\n\nwhat are the alternatives? https://t.co/5ma3UQ5U9Q"
+  }
+ },
+ {
+  "id": "2126914715016478725",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-29T05:42:38.000Z",
+  "text": "👑👑👑 https://t.co/9nQLXmI6sw",
+  "url": "https://x.com/toly/status/2126914715016478725",
+  "likes": 20,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 12963,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126487971318595935",
+   "text": "Google models are nice because you don't have to deal with the typical AI lab nonsense\n\nWhen they release a new model, you don't have to worry that they'll make it dumber in 2 weeks to save cost without telling anyone. They just leave it like it was launched\n\nDuring peak hours,"
+  }
+ }
+]

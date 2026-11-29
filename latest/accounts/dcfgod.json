@@ -1,62 +1,97 @@
 [
  {
-  "id": "2126397141447069780",
-  "username": "dcfgod",
-  "username_canon": "dcfgod",
-  "type": "quote",
-  "created_at": "2026-11-27T19:25:59.000Z",
-  "text": "Derive and dream consistently #1 and #2 \n\nThat’s why we got both \n\nOptions cycle going strong, doesn’t matter if prices are up or down \n\nAs long as the markets are volatile we expect these projects to crush https://t.co/x8QIk4O9dX",
-  "url": "https://x.com/dcfgod/status/2126397141447069780",
-  "likes": 88,
-  "retweets": 3,
-  "replies": 13,
-  "quotes": 0,
-  "impressions": 7092,
-  "bookmarks": 25,
-  "referenced": {
-   "type": "quoted",
-   "id": "2126395818185773089",
-   "text": "We’re just getting started @dreaming https://t.co/6Xh3Rmor5P"
-  }
- },
- {
-  "id": "2126399341468516446",
-  "username": "dcfgod",
-  "username_canon": "dcfgod",
-  "type": "retweet",
-  "created_at": "2026-11-27T19:34:44.000Z",
-  "text": "RT @OAK_Res: Is @derivexyz about to have its HIP-3 moment? At least, that's what we think.\n\nLast week, the largest onchain options venue la…",
-  "url": "https://x.com/dcfgod/status/2126399341468516446",
-  "likes": 0,
-  "retweets": 4,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1350,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2126356021366976812",
-   "text": "Is @derivexyz about to have its HIP-3 moment? At least, that's what we think.\n\nLast week, the largest onchain options venue launched options and perps on real-world assets: Nvidia, Anthropic, the S&amp;P 500, the Nasdaq-100, and WTI crude.\n\nThis completely changes Derive's https://t.co/9AXSkbaG9Y"
-  }
- },
- {
-  "id": "2126488854039572932",
+  "id": "2126691743177560543",
   "username": "dcfgod",
   "username_canon": "dcfgod",
   "type": "reply",
-  "created_at": "2026-11-28T01:30:25.000Z",
-  "text": "@koeppelmann @CoWSwap Great idea",
-  "url": "https://x.com/dcfgod/status/2126488854039572932",
-  "likes": 1,
+  "created_at": "2026-11-28T14:56:38.000Z",
+  "text": "@MikeSilagadze @hfktrenches Happy to escrow",
+  "url": "https://x.com/dcfgod/status/2126691743177560543",
+  "likes": 18,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 306,
+  "impressions": 1439,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2126299989794242916",
-   "text": ".@CoWSwap has a public order book, and sometimes it’s quite useful to know where open limit orders sit. Who would be interested in a “CoWSwap Pro” interface? https://t.co/lWACeemSWu"
+   "id": "2126645370013053000",
+   "text": "@hfktrenches $100k bet or no?\n\nCoward."
   }
+ },
+ {
+  "id": "2126747342594609353",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "quote",
+  "created_at": "2026-11-28T18:37:34.000Z",
+  "text": "All in a bear market https://t.co/F3AT2wi0Vm",
+  "url": "https://x.com/dcfgod/status/2126747342594609353",
+  "likes": 87,
+  "retweets": 1,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 5566,
+  "bookmarks": 9,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126592205884416161",
+   "text": "$4.67B traded on Derive in November. And the month isn't over.\n\n- Three straight weeks above $1B\n- 8.8x the volume of November last year\n- $736k in fees, our highest month since TGE\n\nOn track for our biggest month ever. https://t.co/3h2mwgebjU"
+  }
+ },
+ {
+  "id": "2126833039926087894",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "reply",
+  "created_at": "2026-11-29T00:18:06.000Z",
+  "text": "@hfktrenches @MikeSilagadze Funny ask but given governance it’s not possible \n\nPutting money up and on your terms is pretty good from a founder \n\nShould I make a wallet for escrow? Or not happening?",
+  "url": "https://x.com/dcfgod/status/2126833039926087894",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 228,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126738188454473789",
+   "text": "@MikeSilagadze @dcfgod update: $ethfi holders asked to include a buy and burn commitment using a % of revenue if i win. mike said fuck no and backed out \n\nmike hates his token &amp; holders. gm"
+  }
+ },
+ {
+  "id": "2126894364236603514",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "retweet",
+  "created_at": "2026-11-29T04:21:46.000Z",
+  "text": "RT @kassandraETH: imagine for a second if @drakefjustin hadn’t created the “Beam Chain” (now known as “Lean Ethereum”) plan in 2024. He was…",
+  "url": "https://x.com/dcfgod/status/2126894364236603514",
+  "likes": 0,
+  "retweets": 15,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 972,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126777688530579481",
+   "text": "imagine for a second if @drakefjustin hadn’t created the “Beam Chain” (now known as “Lean Ethereum”) plan in 2024. He was heavily criticized for that talk!!\n\nLUCKILY ethereum has been _actively_ planning the PQ transition since that moment\n\nthe truth is: ethereum is miles ahead https://t.co/OAidCfnrmu"
+  }
+ },
+ {
+  "id": "2126905784277569965",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "original",
+  "created_at": "2026-11-29T05:07:09.000Z",
+  "text": "Still crazy to me that there are only 2048 possible words in a 24 word long crypto recovery phrase\n\nBut it's impractical to run an algorithm that chooses 24 random ones and checks if the wallet has money on it \n\nEven if you could randomly try 1 trillion recovery phrases per second it would take 10,000,000,000,000,000,000 years to go through them all\n\nWe have trillions of dollars in crypto networks and none of the security relies on coming up with a \"strong password\" or 2 factor auth or giving users a max number of login attempts\n\nTry as many times as u want... just choose 24 of 2048 words... maybe you'll get a wallet with billions",
+  "url": "https://x.com/dcfgod/status/2126905784277569965",
+  "likes": 129,
+  "retweets": 2,
+  "replies": 20,
+  "quotes": 1,
+  "impressions": 24381,
+  "bookmarks": 32
  }
 ]

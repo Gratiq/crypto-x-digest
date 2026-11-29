@@ -1,116 +1,80 @@
-# @AshCrypto — посты за 2026-11-28
+# @AshCrypto — посты за 2026-11-29
 
-Всего: 13
+Всего: 8
 
-## 2026-11-27 08:20 UTC · пост
+## 2026-11-28 08:04 UTC · пост
 
-Bitcoin is pumping back up https://t.co/g58Sgin70C
+Age: 30
+Job: Unemployed
+Sleep schedule: None
+Social life: Zero
+Savings: $0
+PS5: nope
+Hair: Gone
+Crypto portfolio: -90%
 
-❤ 1925 · 🔁 194 · 💬 216 · цитат 18 · просмотров 90204  
-https://x.com/AshCrypto/status/2126229691615121735
+❤ 2281 · 🔁 159 · 💬 252 · цитат 34 · просмотров 140327  
+https://x.com/AshCrypto/status/2126588076248219972
 
-## 2026-11-27 09:29 UTC · пост
+## 2026-11-28 10:37 UTC · пост
 
-BREAKING: 🇪🇺 The EU will launch an upgraded crypto registry in mid-2027, making it easier to check which crypto companies are officially approved.
+🇮🇩 Indonesian Rupiah has crashed to new lows
 
-This will help investors avoid fake or unapproved crypto companies and stay safer.
+$55 makes you millionaire in Indonesia. https://t.co/7hBEiuasvg
 
-❤ 580 · 🔁 42 · 💬 73 · цитат 1 · просмотров 70824  
-https://x.com/AshCrypto/status/2126246916472307958
+❤ 5222 · 🔁 697 · 💬 260 · цитат 154 · просмотров 276515  
+https://x.com/AshCrypto/status/2126626554822508734
 
-## 2026-11-27 10:16 UTC · пост
+## 2026-11-28 13:25 UTC · пост
 
-🔥MASSIVE ACCUMULATION:
+We are much closer to the Fed pivot than most people think.
 
-An institution bought $102 Million in BTC today.
+AI stocks are crashing, US banks are collapsing, the credit market is in stress, and the US housing market is in trouble.
 
-Since it dropped to $55K, they have bought $1.29 Billion in Bitcoin. https://t.co/lIeRyjqi7L
+If this situation gets a bit worse, the Fed's focus will shift from controlling inflation to https://t.co/I8OBw7wTG0
 
-❤ 1522 · 🔁 156 · 💬 107 · цитат 11 · просмотров 80021  
-https://x.com/AshCrypto/status/2126258960655429801
+❤ 1904 · 🔁 177 · 💬 223 · цитат 29 · просмотров 130462  
+https://x.com/AshCrypto/status/2126668767262335410
 
-## 2026-11-27 10:59 UTC · пост
+## 2026-11-28 15:56 UTC · пост
 
-$10,000 invested in $ETH this year is now worth $5,800.
+It's been 17 years since Bitcoin started trading.
 
-$10,000 invested in rice this year is now worth $19,700.
+For the first time, daily RSI for BTC has remained in the oversold zone for 16 consecutive days.
 
-Bro, we got outperformed by fucking rice. https://t.co/03yVXpHVkJ
+When I say this bear market has been the most brutal, the data backs it. https://t.co/VKE5iB7om3
 
-❤ 833 · 🔁 67 · 💬 132 · цитат 10 · просмотров 76163  
-https://x.com/AshCrypto/status/2126269796220285240
+❤ 2102 · 🔁 195 · 💬 213 · цитат 18 · просмотров 110705  
+https://x.com/AshCrypto/status/2126706789098103274
 
-## 2026-11-27 12:42 UTC · пост
+## 2026-11-28 17:36 UTC · пост
 
-Bitcoin bear markets have historically lasted around 14 months, and we're now in the 14th month.
+BREAKING: 🇺🇸 The US stock market will now trade 23 hours a day from Dec 6.
 
-Bottom is close and real bull run is loading soon. https://t.co/qnYCKSmrrB
+Things are about to get wild. https://t.co/IetP6AogMT
 
-❤ 1920 · 🔁 252 · 💬 216 · цитат 19 · просмотров 125668  
-https://x.com/AshCrypto/status/2126295561024532727
+❤ 12759 · 🔁 1114 · 💬 531 · цитат 213 · просмотров 957976  
+https://x.com/AshCrypto/status/2126732017912221776
 
-## 2026-11-27 13:55 UTC · пост
+## 2026-11-28 20:31 UTC · пост
 
-A whale with $10 Million in profits has just opened a $150 Million BTC long.
+Crypto was a much better place before the governments got involved.
 
-He definitely knows something. https://t.co/b4pTdyDx6G
+❤ 1777 · 🔁 90 · 💬 205 · цитат 14 · просмотров 81030  
+https://x.com/AshCrypto/status/2126776053909856319
 
-❤ 1179 · 🔁 106 · 💬 198 · цитат 14 · просмотров 93955  
-https://x.com/AshCrypto/status/2126314041828323761
+## 2026-11-29 04:14 UTC · пост
 
-## 2026-11-27 14:31 UTC · пост
+BREAKING: 🇺🇸 BlackRock and other ETFs sold $286.8 million worth of Ethereum this week.
 
-Over $1 Trillion added to the US stock market at open. https://t.co/Lp1fJTubg1
+That's 9 straight weeks of outflows. https://t.co/ER3wJwRDuP
 
-❤ 1460 · 🔁 115 · 💬 108 · цитат 10 · просмотров 76714  
-https://x.com/AshCrypto/status/2126323019564150897
+❤ 462 · 🔁 33 · 💬 89 · цитат 3 · просмотров 43088  
+https://x.com/AshCrypto/status/2126892544286212396
 
-## 2026-11-27 14:45 UTC · пост
+## 2026-11-29 07:23 UTC · пост
 
-US stock market added $1 Trillion at open.
+After getting rekt all year, we deserve a December rally like this. https://t.co/EHBQxbWPFo
 
-And crypto is doing this shit. https://t.co/o8maKxiV6C
-
-❤ 3272 · 🔁 267 · 💬 297 · цитат 21 · просмотров 190790  
-https://x.com/AshCrypto/status/2126326531110887749
-
-## 2026-11-27 17:05 UTC · пост
-
-Never in my life am I calling crypto easy money again.
-
-❤ 2557 · 🔁 165 · 💬 263 · цитат 31 · просмотров 105280  
-https://x.com/AshCrypto/status/2126361707148919199
-
-## 2026-11-27 17:37 UTC · пост
-
-BREAKING: 🇷🇺 VTB, Russia's second-largest bank with over 31 million customers, launches crypto trading.
-
-Crypto adoption in Russia is growing fast. https://t.co/mKQuAvsmxh
-
-❤ 750 · 🔁 88 · 💬 95 · цитат 5 · просмотров 61154  
-https://x.com/AshCrypto/status/2126369887799091389
-
-## 2026-11-27 19:45 UTC · пост
-
-If ETH hits $10K, I'll become a homeowner.
-
-If ETH hits $1K, I'll become a housekeeper.
-
-❤ 1066 · 🔁 59 · 💬 163 · цитат 12 · просмотров 75197  
-https://x.com/AshCrypto/status/2126401925373685989
-
-## 2026-11-28 05:20 UTC · пост
-
-🚨BREAKING: 
-
-🇺🇸 BlackRock and other ETFs sold $1.64 Billion worth of Bitcoin this week https://t.co/7vMApeMSNY
-
-❤ 412 · 🔁 30 · 💬 73 · цитат 6 · просмотров 42198  
-https://x.com/AshCrypto/status/2126546852959093033
-
-## 2026-11-28 05:55 UTC · пост
-
-🚨 World liberty Financial $WLFI just crashed -50% in the last 60 minutes. https://t.co/bgdQrwbtDV
-
-❤ 688 · 🔁 70 · 💬 145 · цитат 15 · просмотров 63057  
-https://x.com/AshCrypto/status/2126555516843544635
+❤ 162 · 🔁 13 · 💬 44 · цитат 1 · просмотров 24279  
+https://x.com/AshCrypto/status/2126940109664874891

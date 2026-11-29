@@ -1,37 +1,44 @@
-# @tarunchitra — посты за 2026-11-28
+# @tarunchitra — посты за 2026-11-29
 
-Всего: 4
+Всего: 5
 
-## 2026-11-27 17:13 UTC · репост
+## 2026-11-28 17:03 UTC · цитата
 
-RT @willdepue: breaking: due to the singularity 80,000 Hours is now rebranding as 5,000 Hours
+I’d be personally way more impressed to see a coNP != NP proof than the one people are speculating about, despite that likely meaning factoring falls https://t.co/Q7wDMedz5h
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 404  
-https://x.com/tarunchitra/status/2126363870185054374
+❤ 17 · 🔁 2 · 💬 3 · цитат 0 · просмотров 3054  
+https://x.com/tarunchitra/status/2126723630210146566
 
-## 2026-11-28 01:59 UTC · цитата
+## 2026-11-28 17:23 UTC · репост
 
-My gut feeling is that all the attempts at this (e.g. Spielman's Smoothed Analysis and @Tim_Roughgarden's work on beyond worst-case) have somehow been "perturbative" in that they perturb around worst-case and average
+RT @VitalikButerin: Contra @slatestarcodex on SURA
 
-Is there a non-perturbative version?
+https://t.co/3XP3NdqtQW
 
-https://t.co/u3mcodOC9m https://t.co/eTbxBntMa5
+I'm only medium-confident in all of this; I don't trust anyone…
 
-❤ 28 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2959  
-https://x.com/tarunchitra/status/2126496243828285515
+❤ 0 · 🔁 133 · 💬 0 · цитат 0 · просмотров 205  
+https://x.com/tarunchitra/status/2126728762381455718
 
-## 2026-11-28 06:57 UTC · репост
+## 2026-11-28 17:39 UTC · цитата
 
-RT @johnschulman2: @edwinarbus Anthropic didn't share anything about how the research capabilities were limited -- was it "we trained on le…
+Remember all of the 2010s Erik Demaine &amp; Co. papers about how Mario was NP-hard? I’m now excited for the GTA VI is in PSPACE papers https://t.co/axQ3okGnEL
 
-❤ 0 · 🔁 47 · 💬 0 · цитат 0 · просмотров 217  
-https://x.com/tarunchitra/status/2126571095725928663
+❤ 34 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3333  
+https://x.com/tarunchitra/status/2126732660173344951
 
-## 2026-11-28 07:05 UTC · ответ
+## 2026-11-29 01:03 UTC · репост
 
-@secparam @recmo Despite all of these fights, it is hard to not to ask, “if P = BQP, what is the ratio of error correcting costs + space to actual unitary operations?”
+RT @Vinod_MIT: @henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape could…
 
-And QKD and most quantum algorithms will never agree on the answer to this (perhaps a mildly good sign if you are scared, haha)
+❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 368  
+https://x.com/tarunchitra/status/2126844490468167844
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 24  
-https://x.com/tarunchitra/status/2126573206458777950
+## 2026-11-29 06:47 UTC · репост
+
+RT @PI010101: From Michel Talagrand’s homepage:
+
+“I no longer offer prizes for solving my problems. In any case A.I. almost solved them all…
+
+❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 232  
+https://x.com/tarunchitra/status/2126931071862513853

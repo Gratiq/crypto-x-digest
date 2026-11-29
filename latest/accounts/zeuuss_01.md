@@ -1,35 +1,29 @@
-# @zeuuss_01 — посты за 2026-11-28
+# @zeuuss_01 — посты за 2026-11-29
 
 Всего: 1
 
-## 2026-11-27 15:24 UTC · цитата
+## 2026-11-29 02:39 UTC · цитата
 
-F*cking crazy… one AI cat video just hit 65.4M views 🤯
+F*cking genius… 3.2M views on a video of 2 stick figures sitting on a couch 🤯
 
-→ 75 posts
-→ 502K followers
-→ a course sold from the link in bio
+One page, nothing but stick figures:
+ → 3.2M views → 2.8M views → 2.1M views → 9M+ across just 9 Reels
 
-There are only two characters: Molly and her cat, Mr. Wobble. 
+No 3D, no fancy animation and no real faces. 
 
-Every video shows the same cat with the same blue bandana in the same cozy apartment.
+Just round heads, a few lines and a joke that lands in the last second.
 
-That's the whole trick. 
+That's the whole formula. 
 
-People recognize Mr. Wobble in the first second, stop scrolling and watch till the end, so the algorithm keeps pushing every new video to more people.
+One simple scene everyone understands (a courtroom, a kitchen, a family on the couch), a setup in the first two seconds, and a punchline that makes you replay it. 
 
-The stories are tiny everyday moments: she's working and he demands attention, she's in the bathroom and he's waiting at the door, she's sleeping and he wakes her up. 
-
-Nothing happens, and that's exactly why it works, because every cat owner has lived it.
+People watch these to the end and send them to friends, and that's exactly what the algorithm pushes.
 
 Here's how to make the same format:
 
-→ Create one character sheet for your owner and your pet, and reuse it in every scene
-→ Let Claude write a 6–8 scene micro story from one everyday moment
-→ Generate the scenes in a 3D animated style with the same characters every time
-→ Animate them in Higgsfield and add one emotional sound at the end
+→ Ask Claude for 10 short everyday situations with an unexpected ending → Keep the same 3-4 characters in every video so people recognize them → Generate the scenes in a flat stickman style and animate them in Higgsfield → One big word on screen per line, and cut right after the punchline
 
-Your audience will come back for the character, not for the topic, and you'll never run out of ideas because every day with a pet is a new episode.
+Making it takes minutes, and since you never run out of everyday situations, you never run out of videos.
 
-❤ 93 · 🔁 11 · 💬 2 · цитат 0 · просмотров 8162  
-https://x.com/zeuuss_01/status/2126336396700819544
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 681  
+https://x.com/zeuuss_01/status/2126868704256208910

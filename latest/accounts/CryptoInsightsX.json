@@ -1,22 +1,57 @@
 [
  {
-  "id": "2126576317151973736",
+  "id": "2126606076703576350",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "retweet",
+  "created_at": "2026-11-28T09:16:13.000Z",
+  "text": "RT @durov: 🚨 iPhone users are being hacked on a massive scale.\n\nIf your iOS is even slightly outdated, all your data is at risk.\n\nJust open…",
+  "url": "https://x.com/CryptoInsightsX/status/2126606076703576350",
+  "likes": 0,
+  "retweets": 1216,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126453172403355908",
+   "text": "🚨 iPhone users are being hacked on a massive scale.\n\nIf your iOS is even slightly outdated, all your data is at risk.\n\nJust opening a website can be enough to get you hacked.\n\nWe're sending this warning to all our users on older iOS versions: https://t.co/k2BKf5N5ua"
+  }
+ },
+ {
+  "id": "2126666980346446070",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "original",
+  "created_at": "2026-11-28T13:18:14.000Z",
+  "text": "500 days left until the next Bitcoin halving! ⏳\n\nAre you bullish ?\n\nbitcoin:native https://t.co/L8MLB5VVK8",
+  "url": "https://x.com/CryptoInsightsX/status/2126666980346446070",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 171,
+  "bookmarks": 0
+ },
+ {
+  "id": "2126908176763322618",
   "username": "CryptoInsightsX",
   "username_canon": "CryptoInsightsX",
   "type": "quote",
-  "created_at": "2026-11-28T07:17:58.000Z",
-  "text": "Daily Market Overview: EXTREME FEAR\nNov 28, 2026\n\n #BTC price trades around $59K \n \nIn the past 24 hours, 100,239 traders(77.3% Long) liquidated. Total liquidations were $433.20M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/uUyqEEKzft https://t.co/fxsTXHSpCQ",
-  "url": "https://x.com/CryptoInsightsX/status/2126576317151973736",
+  "created_at": "2026-11-29T05:16:40.000Z",
+  "text": "Daily Market Overview: EXTREME FEAR\nNov 29, 2026\n\n #BTC price trades around $59K \n \nIn the past 24 hours, 60,855 traders(71.8% Long) liquidated. Total liquidations were $122.19M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/9vSDwRrq1U https://t.co/XGpLbNqEeG",
+  "url": "https://x.com/CryptoInsightsX/status/2126908176763322618",
   "likes": 1,
   "retweets": 0,
-  "replies": 0,
+  "replies": 1,
   "quotes": 0,
-  "impressions": 21,
+  "impressions": 120,
   "bookmarks": 0,
   "referenced": {
    "type": "quoted",
-   "id": "2126199496829010006",
-   "text": "Daily Market Overview: EXTREME FEAR\nNov 27, 2026\n\n #BTC price trades around $61K \n \nIn the past 24 hours, 66,271 traders(70.1% Short) liquidated. Total liquidations were $216.93M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/Sh2Yd8Hapg https://t.co/sdHVY6h7oG"
+   "id": "2126576317151973736",
+   "text": "Daily Market Overview: EXTREME FEAR\nNov 28, 2026\n\n #BTC price trades around $59K \n \nIn the past 24 hours, 100,239 traders(77.3% Long) liquidated. Total liquidations were $433.20M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/uUyqEEKzft https://t.co/fxsTXHSpCQ"
   }
  }
 ]

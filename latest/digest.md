@@ -1,166 +1,146 @@
-**Крипто-X дайджест — 28.11.2026** (окно: 27.11 07:28 – 28.11 07:28 UTC)
-📊 Проанализировано аккаунтов: **44 из 44** · постов: **644** · в среднем **14,6** поста на аккаунт (35 аккаунтов с постами, 18,4 на активный; 91 оригинальный, 83 цитаты, 410 ответов, 60 репостов)
+**Крипто-X дайджест — 29.11.2026** (окно: 28.11 07:35 – 29.11 07:35 UTC)
+📊 Проанализировано аккаунтов: **44 из 44** · постов: **477** · в среднем **10,8** поста на аккаунт (у 30 аккаунтов есть посты, это 15,9 на активный; 71 оригинальный пост, 60 цитат, 288 ответов, 58 репостов)
 
 ## 1. Общие темы дня
-**Рынок: BTC около $59–62K, «экстремальный страх», и спор, близко ли дно**
-- @Route2FI: утром BTC подходил к $62K, но после открытия рынков США снова ушёл ниже $60K. «Тонкая» праздничная сессия [пост](https://x.com/Route2FI/status/2126374807457636841).
-- @AshCrypto в течение дня то бычий, то нет. Медвежьи рынки BTC обычно длились около 14 месяцев, и сейчас как раз 14-й, так что «дно близко» [пост](https://x.com/AshCrypto/status/2126295561024532727) (1920 лайков). Потом он же: «S&P на открытии прибавил $1 трлн, а крипта делает вот это» [пост](https://x.com/AshCrypto/status/2126326531110887749) (3272 лайка, топ дня) и «больше никогда не назову крипту лёгкими деньгами» [пост](https://x.com/AshCrypto/status/2126361707148919199).
-- @CryptoWendyO спокойно смотрит на падение: «$30K за биткоин меня устроит, мы снова в медвежьем рынке» [пост](https://x.com/CryptoWendyO/status/2126435911814795685).
-- @MustStopMurad настроен контрарно и бычье: каждое падение отсеивает неверующих [пост](https://x.com/MustStopMurad/status/2126232590533132359), а «зафиксироваться» нужно именно сейчас, а не на пике [пост](https://x.com/MustStopMurad/status/2126308705243107583).
-- @CryptoKaleo: «Wtf вы творите?» в ответ на $250 млн ликвидированных лонгов за 30 минут. Его совет: меньше плеча [пост](https://x.com/CryptoKaleo/status/2126376879016087590) и [пост](https://x.com/CryptoKaleo/status/2126345552887775362). @Theunipcs: после серии убытков лучшая сделка часто вообще без сделки [пост](https://x.com/Theunipcs/status/2126235357767160131) (1219 лайков).
-- Данные: @CryptoInsightsX пишет о «EXTREME FEAR» и $433 млн ликвидаций за 24 ч [пост](https://x.com/CryptoInsightsX/status/2126576317151973736). @lookonchain: чистый отток из BTC-ETF за 7 дней −31 890 BTC (−$1,96 млрд) [пост](https://x.com/lookonchain/status/2126339781525401836). @AshCrypto: ETF продали BTC на $1,64 млрд за неделю [пост](https://x.com/AshCrypto/status/2126546852959093033). При этом @DegenerateNews со ссылкой на Glassnode пишет о самой плотной зоне спроса с августа в диапазоне $50–58K [пост](https://x.com/DegenerateNews/status/2126311853538045959), а со ссылкой на CryptoQuant о том, что киты в Q4 докупили 121 117 BTC [пост](https://x.com/DegenerateNews/status/2126311294399881246).
+**Рынок: BTC около $59K, «экстремальный страх» и спор о дне**
+- @AshCrypto: впервые за 17 лет дневной RSI BTC держится в зоне перепроданности 16 дней подряд, «самый жестокий медвежий рынок» [пост](https://x.com/AshCrypto/status/2126706789098103274) (2102 лайка). Он же считает, что разворот ФРС ближе, чем думают [пост](https://x.com/AshCrypto/status/2126668767262335410), и ждёт ралли в декабре [пост](https://x.com/AshCrypto/status/2126940109664874891).
+- @CryptoInsightsX: BTC около $59K, за сутки ликвидировано 60 855 трейдеров (71,8% лонги), всего $122,19M [пост](https://x.com/CryptoInsightsX/status/2126908176763322618).
+- @DefiIgnas: «наименее бычий с 2018 года», но «это не вечный медведь» [пост](https://x.com/DefiIgnas/status/2126626187401187363). @tomhschmidt: «ещё пара ликвидаций, а потом только вверх» [пост](https://x.com/tomhschmidt/status/2126762626818486455).
+- Самые бычьи @MustStopMurad («сейчас лучшие входы и DCA» [пост](https://x.com/MustStopMurad/status/2126705954825646299), «покупай и держи» [пост](https://x.com/MustStopMurad/status/2126670256575770990)) и @CryptoKaleo («что если BTC вернётся к ATH к июлю» [пост](https://x.com/CryptoKaleo/status/2126898647484781000)).
 
-**«ИИ ломает криптографию»: третий день обсуждений**
-- @QwQiao разбирает мифы: P скорее всего ≠ NP. Даже если доказать P = NP, доказательство может быть неконструктивным, а алгоритм слишком медленным для практики [пост](https://x.com/QwQiao/status/2126360634656715189) (549 лайков).
-- @DegenerateNews приводит слова Скотта Ааронсона: у него есть «конкретная информация» о скором «крупном прорыве в теоретическом криптоанализе» от ИИ-лабораторий, но «непосредственной угрозы» развёрнутым системам нет [пост](https://x.com/DegenerateNews/status/2126438055125144048). Ещё там: уходящий CTO Ledger о работе с «трещиной в ECC», практический эффект «ровно ноль» [пост](https://x.com/DegenerateNews/status/2126377636624744687), и Чарльз Хоскинсон: «P=NP не найдут» [пост](https://x.com/DegenerateNews/status/2126490092936253792).
-- @tarunchitra ведёт академическую ветку о сложности алгоритмов [пост](https://x.com/tarunchitra/status/2126496243828285515) и о цене квантовой коррекции ошибок [ответ](https://x.com/tarunchitra/status/2126573206458777950).
-- Иронизируют @CryptoKaleo («северокорейские хакеры с квантовым ИИ… IT'S OVER», в ответ на пробуждение кошелька 16-летней давности с 0,05 BTC) [пост](https://x.com/CryptoKaleo/status/2126525809397751966) и @inversebrah [ответ](https://x.com/inversebrah/status/2126436590771949581).
+**Страх, что ИИ взломает криптографию (мем «P = NP»)**
+- @0xSammy пошутил «P = NP» на активацию биткоин-адреса, спавшего 16,4 года [пост](https://x.com/0xSammy/status/2126594563976380418) (2891 лайк). Потом он связал это со взломами WoW и RuneScape [пост](https://x.com/0xSammy/status/2126806559468773507).
+- Скептики: @NotChaseColeman считает эту тревогу психологической операцией: «TradFi — $200T, крипта — $2T, есть рыба покрупнее» [пост](https://x.com/NotChaseColeman/status/2126853495924175181). @toly: финансовая система держится на выявлении мошенничества, а не на шифровании, и практичное решение задачи дискретного логарифма маловероятно [ответ](https://x.com/toly/status/2126890448711270590). @tarunchitra иронизирует, что его больше впечатлило бы доказательство coNP ≠ NP [пост](https://x.com/tarunchitra/status/2126723630210146566).
+- @DegenerateNews процитировал CSO Coinbase: прорыва, который скоро сломает шифрование, «сейчас не ожидается» [пост](https://x.com/DegenerateNews/status/2126737738007490770). @dcfgod рассуждает о том, почему сид-фразу из 24 слов (словарь 2048 слов) нереально перебрать [пост](https://x.com/dcfgod/status/2126905784277569965).
 
-**ИИ и культура вокруг Anthropic/Claude**
-- @tomhschmidt: Claude отказался сделать фейковые чат-логи для костюма, а ChatGPT сделал. «AI safetyism» напоминает ему модерацию соцсетей в середине 2010-х [пост](https://x.com/tomhschmidt/status/2126380174245560343).
-- @toly спорит о «миссионерстве» Anthropic: частная компания вправе иметь любые цели, это влияет лишь на будущие денежные потоки [пост](https://x.com/toly/status/2126347982949974349). Ещё он считает, что в эпоху «равного интеллекта» статус и сетевые эффекты станут дороже [пост](https://x.com/toly/status/2126327743818424449).
-- @MustStopMurad: а что если AGI сделает жизнь +200% лучше для топ-5% и −60% хуже для остальных 95% [пост](https://x.com/MustStopMurad/status/2126358649492910244).
+**Обвал WLFI (World Liberty Financial)**
+- @DegenerateNews: Джастин Сан призвал делистить $WLFI и $USD1 [пост](https://x.com/DegenerateNews/status/2126580969260150982). Binance принудительно закрыл перп-позиции по WLFI, WLFI говорит, что «не причастен» [пост](https://x.com/DegenerateNews/status/2126658256030367895), а Binance «изучает» данные исполнения [пост](https://x.com/DegenerateNews/status/2126687039710269674). WLFI продал часть ETH из казны, чтобы снизить цену своей ликвидации до ~$0,0063 [пост](https://x.com/DegenerateNews/status/2126773494864371886), и называет депег USD1 «временным» [пост](https://x.com/DegenerateNews/status/2126847229746917405).
+- @lookonchain: казначейская компания ALT5 Sigma завела 3,58 млрд WLFI ($60,95M) на BitGo и вывела обратно, её нереализованный убыток около $1,33 млрд (−91%) [пост](https://x.com/lookonchain/status/2126878883962302555).
+- Реакции: @CryptoWendyO: «Трампу не стоило запускать мемкоин и крипто-проект до появления регулирования» [пост](https://x.com/CryptoWendyO/status/2126798290888888513), плюс сарказм «$WLFI — потрясающая технология» [пост](https://x.com/CryptoWendyO/status/2126837001920147864). @andrewtalksdefi: «семья Трампа сливает на нас» [ответ](https://x.com/andrewtalksdefi/status/2126709036469142001).
+
+**Письмо Леопольда Ашенбреннера (Situational Awareness, Q3)**
+- @QwQiao: лонги (лаборатории, вычисления, память, энергетика, робототехника) разумны, а шорты похожи на рейдж-бейт. Похоже, письмо писали для утечки, а не для LP [пост](https://x.com/QwQiao/status/2126643456474833077). Позже он заметил, что Леопольд держит свои лонги, но не шортит свои шорты [ответ](https://x.com/QwQiao/status/2126644984195711051).
+- @Fiskantes: «хороший мемный камбэк», хотя к плечу Леопольда подпускать нельзя [пост](https://x.com/Fiskantes/status/2126727915517739228). @toly иронизирует над прогнозом обвала недвижимости [пост](https://x.com/toly/status/2126758272741028181). @ZeMariaMacedo: «Lisan Al Gaib!» [пост](https://x.com/ZeMariaMacedo/status/2126639060185665983).
 
 ## 2. Горячие темы
-- **Обвал $WLFI (World Liberty Financial).** @DegenerateNews: −40% за 14 минут [пост](https://x.com/DegenerateNews/status/2126544877123182615), затем −48% за 85 минут, с $0,035 до $0,018 [пост](https://x.com/DegenerateNews/status/2126555820427038867). @AshCrypto: −50% за час [пост](https://x.com/AshCrypto/status/2126555516843544635). Перед этим @lookonchain заметил, что кошелёк WLFI продал 10 600 ETH ($17,58 млн) и 1 378 mETH ($2,48 млн) [пост](https://x.com/lookonchain/status/2126493856640413993). Комментарии: @CryptoWendyO [пост](https://x.com/CryptoWendyO/status/2126562920440168579), @inversebrah [пост](https://x.com/inversebrah/status/2126571811311931780).
-- **AguilaTrades: лонг на $123 млн и выход с убытком.** @lookonchain: открыл 40x лонг на 2 000 BTC, ликвидация на $59 101 [пост](https://x.com/lookonchain/status/2126298298546065448). Через несколько часов закрыл все лонги на 2 440 BTC с убытком больше $3,5 млн [пост](https://x.com/lookonchain/status/2126342896865730916). Ещё: кит «0x0488» на Hyperliquid открыл 12x шорт на 1 000 BTC ($59,7 млн) [пост](https://x.com/lookonchain/status/2126571407312306649). @AshCrypto писал о ките с лонгом на $150 млн [пост](https://x.com/AshCrypto/status/2126314041828323761).
-- **Solana: срочное обновление Agave v4.4.2.** @DegenerateNews: Anza просит всех валидаторов mainnet обновиться немедленно [пост](https://x.com/DegenerateNews/status/2126462799622926368). @toly: «Upgrade pls!!!» [пост](https://x.com/toly/status/2126463636046741900).
-- **Безопасность.** @DegenerateNews: Дуров предупреждает о массовом взломе iPhone на старых iOS, «достаточно открыть сайт» [пост](https://x.com/DegenerateNews/status/2126452404237516808).
-- **Макро и банки.** @DegenerateNews: регуляторы закрыли United Fidelity Bank ($5,9 млрд), крупнейшее падение банка в США с апреля 2024 [пост](https://x.com/DegenerateNews/status/2126538559385477584). @AshCrypto: ВТБ запускает крипто-трейдинг [пост](https://x.com/AshCrypto/status/2126369887799091389), EU обновит реестр криптокомпаний в середине 2027 [пост](https://x.com/AshCrypto/status/2126246916472307958). @DegenerateNews: Binance готовит программу токенизированных IPO под лицензией ADGM [пост](https://x.com/DegenerateNews/status/2126308572653035727).
-- **Вирусное:** @toly ответил Чамату: «Куплю весь твой биткоин прямо сейчас за $3» [ответ](https://x.com/toly/status/2126417673416544563) (299 лайков). @AshCrypto: «ETH за год проиграл рису» [пост](https://x.com/AshCrypto/status/2126269796220285240).
+- 🔥 @AshCrypto: американский фондовый рынок с 6 декабря будет торговать 23 часа в сутки [пост](https://x.com/AshCrypto/status/2126732017912221776) (12 759 лайков, топ дня). Ещё у него: рупия рухнула до новых минимумов [пост](https://x.com/AshCrypto/status/2126626554822508734) (5222) и ETF продали ETH на $286,8M, это 9-я неделя оттоков подряд [пост](https://x.com/AshCrypto/status/2126892544286212396).
+- 🚨 Взлом IBS (@pots_money): хакер сминтил 1 млрд токенов и продал их за $5,71M USDT (@lookonchain) [пост](https://x.com/lookonchain/status/2126911541073363403).
+- 🚨 Jagex (RuneScape) сообщил о несанкционированном доступе: могли утечь email, хеши паролей и данные аутентификаторов [пост](https://x.com/DegenerateNews/status/2126818005686292620).
+- Бывший COO FTX: Джастин Сан предлагал FTX $4 млрд ликвидности [пост](https://x.com/DegenerateNews/status/2126662838932639965).
+- @toly запустил 4-й раунд баг-баунти (Solana-клиент на Lean, есть AMM, который можно попробовать опустошить) [пост](https://x.com/toly/status/2126747376102859008): «буквально невозможно взломать, на кону $420,69» [пост](https://x.com/toly/status/2126838750500335916). Сюда же его тезисы о «золотом веке DeFi» на Lean с доказуемыми баг-баунти [пост](https://x.com/toly/status/2126784075163967704) и «Lean дал больше, чем год улучшений моделей» [пост](https://x.com/toly/status/2126904371141325112).
+- @a1lon9: приложение Pumpfun за месяц с небольшим стало самым быстрорастущим интерфейсом для перпов [пост](https://x.com/a1lon9/status/2126684787679096858) (838 лайков). На новость о рекорде $125,5M перп-объёма за сутки он ответил «higher» [ответ](https://x.com/a1lon9/status/2126672017948823879).
 
 ## 3. Интересное
-- **@QwQiao о фондовом рынке:** базовый сценарий на 2–3 хороших месяца, S&P выше 8000, капитуляция медведей, и на этом закончится бычий рынок, начавшийся в 2022-м. Резкий спад (VIX 40) обычно сменяется таким же резким ралли [пост](https://x.com/QwQiao/status/2126304192176242811).
-- **Экосистема Solana по @toly.** Lean-клиент leansol теперь воспроизводит mainnet быстрее, чем тот производит блоки [пост](https://x.com/toly/status/2126335971243532337). Он предлагает пересобрать UX Flash Trade поверх percolator [пост](https://x.com/toly/status/2126420705512444033), отмечает возвращение ордербуков на Solana [пост](https://x.com/toly/status/2126426507686076539) и анонс «supermassive» [пост](https://x.com/toly/status/2126465585957806316).
-- **Фандинг перпов.** @hansolar21 объясняет разницу между funding в перпах и в свопах: у Variational funding ближе к реальной ставке, около 5% годовых, что удешевляет долгие позиции [пост](https://x.com/hansolar21/status/2126255788218106358).
-- **Опционы.** @dcfgod: Derive и dream стабильно №1 и №2, и опционному циклу волатильность важнее направления [пост](https://x.com/dcfgod/status/2126397141447069780).
-- **$HYPE.** @DegenerateNews: у Bitwise больше 6,5 млн HYPE в стейкинге на своих валидаторах [пост](https://x.com/DegenerateNews/status/2126394778606551394).
-- **«Аирдропы акций» как мета.** @Fiskantes считает это очевидным ходом для бигтеха [пост](https://x.com/Fiskantes/status/2126289567435342069) и [пост](https://x.com/Fiskantes/status/2126376430158418302).
-- **Сделки китов.** @lookonchain: кит «0x69b5» заработал $1,25 млн на отскоке ETH ($1 600 → $1 733) [пост](https://x.com/lookonchain/status/2126246597474574692). dogeftw.sol отправил 144 464 SOL на FalconX, похоже на продажу [пост](https://x.com/lookonchain/status/2126496428176666801). Трейдер на Aster сидит в +$4,3 млн по лонгу $BTW [пост](https://x.com/lookonchain/status/2126569097995698349).
-- **Pump.fun.** @a1lon9: «bear market proof» о наградах за коллы [ответ](https://x.com/a1lon9/status/2126426554733654503). @Orangie сделал за один промпт к Claude расширение, которое открывает тикеры прямо в fomo [пост](https://x.com/Orangie/status/2126473811230965813).
-- **Прочее.** @rektdiomedes разбирает макро: QQQ $650 против ATH $762, золото −34,9% от ATH, серебро −64,1% [пост](https://x.com/rektdiomedes/status/2126449792209309843). @DegenerateNews: корреляция BTC с золотом на рекорде 0,56 [пост](https://x.com/DegenerateNews/status/2126305009881031068), XMR ниже $400 впервые за 104 дня [пост](https://x.com/DegenerateNews/status/2126356859535634654). @CryptoWendyO: XRP оказался единственным с притоком в спотовые ETF 25.11 [пост](https://x.com/CryptoWendyO/status/2126300011709522169).
+- **Токенизация на Solana:** токенизированный Anthropic ($ANT) от Backpack на Solana в неделю IPO обошёл биржи США по медианной стоимости исполнения [пост](https://x.com/DegenerateNews/status/2126818957927874937). @toly ответил «❌nbbo ✅solana» [пост](https://x.com/toly/status/2126794783339458773) и отметил ATH xStocks (> $1,25 млрд) [пост](https://x.com/toly/status/2126685335153426440) и рост токенизированных трежерис на Solana в 3,5 раза до $1,88 млрд [пост](https://x.com/toly/status/2126685614645076107).
+- **ETH теряет позиции:** доля Ethereum в предложении стейблкоинов 9 дней подряд ниже 46%, впервые в истории [пост](https://x.com/DegenerateNews/status/2126713424805761370). Вместе с оттоками из ETH-ETF выше картина последовательная.
+- **Derive:** $4,67 млрд объёма за ноябрь, @dcfgod: «и это в медвежьем рынке» [пост](https://x.com/dcfgod/status/2126747342594609353).
+- **Токен vs акция:** @DefiIgnas поддержал тезис, что акция — это владение компанией, а токен — инструмент фандрайзинга, поэтому рост компании не повод покупать токен [пост](https://x.com/DefiIgnas/status/2126910673179353220).
+- **On-chain:** новый кошелёк вывел с Binance 5000 $ZEC ($3,62M) [пост](https://x.com/lookonchain/status/2126880258670698715).
+- **XRP:** до запуска 14-дневного отсчёта активации нативного лендинг-протокола XRPL остался голос одного валидатора (@CryptoWendyO) [пост](https://x.com/CryptoWendyO/status/2126681517363745047).
+- **Мемы и нарративы:** @MustStopMurad: следующий триллионный актив — «токенизированное движение» без технической полезности и выручки [пост](https://x.com/MustStopMurad/status/2126764519024148662), Spaces 29.11 в 19:00 UTC [пост](https://x.com/MustStopMurad/status/2126824413571985785). @CryptoKaleo шиллит $HMM [ответ](https://x.com/CryptoKaleo/status/2126822179723469300). @Fiskantes одним словом: «Hyperliquid» [пост](https://x.com/Fiskantes/status/2126745053666119991).
 
-**Без постов в окне (9):** @lmrankhan, @arthur0x, @rleshner, @LucaNetz, @DefiIgnas, @zachxbt, @blknoiz06, @0xVonGogh, @frankdegods. Постили только короткие ответы или репосты: @hosseeb, @gametheorizing, @EvgenyGaevoy, @santiagoroel, @pythianism.
+**Без постов в окне (14):** @lmrankhan, @pythianism, @santiagoroel, @EvgenyGaevoy, @gametheorizing, @rleshner, @LucaNetz, @hansolar21, @zachxbt, @blknoiz06, @0xVonGogh, @Theunipcs, @JamesWynnReal, @AltcoinPsycho. Все читаются нормально, просто не постили за эти 24 часа.
 
 
 ## По аккаунтам (все посты окна, время UTC)
 
-### @hosseeb — 3
-- 11-27 14:48 UTC · репост · ❤0 — RT @streamETH: "Your agent doesn't need crypto, you do." Haseeb Qureshi used to say AI agents would all pay in crypto. Now he says he was… — https://x.com/hosseeb/status/2126327286710554983
-- 11-27 20:06 UTC · репост · ❤0 — RT @dragonfly: .@hosseeb on why AI and crypto push in opposite directions: "AI is a technology that very likely transfers power from indiv… — https://x.com/hosseeb/status/2126407422243946517
-- 11-27 20:10 UTC · ответ · ❤2 — @paularambles Too soon — https://x.com/hosseeb/status/2126408344751784412
+### @hosseeb — 1
+- 11-28 19:02 UTC · репост · ❤0 — RT @therollupco: Is Bitcoin really the most honest macro asset? Dragonfly's Haseeb says no. Haseeb Qureshi, managing partner at Dragonfly,… — https://x.com/hosseeb/status/2126753527934624066
 
-### @tomhschmidt — 2
-- 11-27 18:18 UTC · цитата · ❤134 — since claude refusals and arbitrary moralizing seems to be the topic de jour, i’ll throw my own out there. claude refused to generate fake chat logs as a prop for this costume, and dug in its heels ev — https://x.com/tomhschmidt/status/2126380174245560343
-- 11-27 18:22 UTC · ответ · ❤1 — @sfspacesquid 2027 is going to be our year, fellow uncs! — https://x.com/tomhschmidt/status/2126381234414920126
+### @tomhschmidt — 1
+- 11-28 19:38 UTC · цитата · ❤46 — couple more liquidations then up only https://t.co/WIAmUaFbA6 https://t.co/bQpWC6zFaW — https://x.com/tomhschmidt/status/2126762626818486455
 
-### @QwQiao — 4
-- 11-27 13:16 UTC · пост · ❤526 — base case for equities: we’ll have at least 2-3 good months. the index will likely make a new high (s&p over 8000). bears capitulate. and that will conclude the bull market that started in 2022. ratio — https://x.com/QwQiao/status/2126304192176242811
-- 11-27 13:29 UTC · ответ · ❤12 — @Pickle_cRypto no i think the cause for the stimulus would be a real bear market or recession and both parties are will support it. — https://x.com/QwQiao/status/2126307361304265043
-- 11-27 17:00 UTC · пост · ❤549 — widespread misconceptions about ai breaking crypto (cryptography): 1. if ai proves n = np, crypto is automatically broken. 2. as ai gets smarter, sooner or later it’ll break all cryptography. the real — https://x.com/QwQiao/status/2126360634656715189
-- 11-27 17:12 UTC · ответ · ❤37 — (im not a cryptographer but do have a math degree from a good school so im capable of arriving at these conclusions with the help of fable/astra) — https://x.com/QwQiao/status/2126363594770018386
+### @QwQiao — 2
+- 11-28 11:44 UTC · пост · ❤237 — leopold’s long picks (labs, compute providers, memory, energy, robotics) all seem pretty reasonable to me but his short picks are full of rage bait like this it makes me think the letter was never wri — https://x.com/QwQiao/status/2126643456474833077
+- 11-28 11:50 UTC · ответ · ❤31 — he did say tho he’s long his long picks but not short his short picks. watch what they do not what they say. — https://x.com/QwQiao/status/2126644984195711051
 
 ### @lmrankhan — 0
 Постов в окне нет.
 
-### @arthur0x — 0
+### @arthur0x — 2
+- 11-28 10:02 UTC · ответ · ❤4 — @hoeflator 100%, 勿忘根。 — https://x.com/arthur0x/status/2126617705549906292
+- 11-29 06:39 UTC · репост · ❤0 — RT @zachware: Leopold is a person who sounds smart. It's not that he isn't smart but on the spectrum of optimizes for smart vs optimizes fo… — https://x.com/arthur0x/status/2126929107812557276
+
+### @pythianism — 0
 Постов в окне нет.
 
-### @pythianism — 1
-- 11-27 21:52 UTC · репост · ❤0 — RT @coolhandluka_: Brady knows what he’s talking about. he threw passes to a bisexual serial killer for three seasons and was prepared to t… — https://x.com/pythianism/status/2126433935903297824
-
-### @ZeMariaMacedo — 2
-- 11-27 20:31 UTC · пост · ❤11 — Thanksgiving isn't really a thing in Europe, but I was watching the @moonshots_pod Thanksgiving special today and loved the 6 gratitude questions @PeterDiamandis wrote for it. Will be giving them a tr — https://x.com/ZeMariaMacedo/status/2126413577166959045
-- 11-27 21:17 UTC · цитата · ❤19 — Pumped for this launch Local AI will seem obvious in hindsight https://t.co/UVmnnV7vxf — https://x.com/ZeMariaMacedo/status/2126425296647704968
+### @ZeMariaMacedo — 1
+- 11-28 11:27 UTC · цитата · ❤7 — Lisan Al Gaib! https://t.co/d8avhEtLvh https://t.co/n5YpFdx1kc — https://x.com/ZeMariaMacedo/status/2126639060185665983
 
 ### @Fiskantes — 7
-- 11-27 12:18 UTC · цитата · ❤57 — I'd actually not be surprised if stock airdrops became a meta https://t.co/90l37dD6my — https://x.com/Fiskantes/status/2126289567435342069
-- 11-27 12:41 UTC · ответ · ❤0 — @CloutedMind unironically only with something like @worldnetwork — https://x.com/Fiskantes/status/2126295302852448346
-- 11-27 14:03 UTC · ответ · ❤3 — After years of money printer experience that you benefitted more than average people, you got to a point where you are now forced to spend trillions on datacentre CAPEX, while firing employees...you s — https://x.com/Fiskantes/status/2126316013058695630
-- 11-27 18:03 UTC · цитата · ❤37 — The more I think about it the more obvious of a move this is for big tech companies https://t.co/vg8pznRlM2 — https://x.com/Fiskantes/status/2126376430158418302
-- 11-27 19:35 UTC · цитата · ❤29 — I thought about this a lot, I think people don't fully appreciate the perverse reality and "game theory" of living under such regime, being brainwashed from young age and under constant threat of you  — https://x.com/Fiskantes/status/2126399647828627895
-- 11-27 19:36 UTC · ответ · ❤3 — imo the only NK agents that won't have problems with this are recruited foreigners working from outside of NK (there are a few) — https://x.com/Fiskantes/status/2126399896349483360
-- 11-27 19:43 UTC · ответ · ❤3 — @m_goes_distance Invested in Science Corp, generational company if I ever saw one — https://x.com/Fiskantes/status/2126401554534240559
+- 11-28 09:06 UTC · ответ · ❤1 — @degenarcher28 Given that their stole 6bn for Binance just recently it seems they have enough workarounds for now — https://x.com/Fiskantes/status/2126603752052596939
+- 11-28 10:30 UTC · ответ · ❤9 — @Evan_ss6 Either post 10y PnL audited by Big 4 or you are a larp — https://x.com/Fiskantes/status/2126624884277318095
+- 11-28 13:52 UTC · ответ · ❤10 — Have the same experience in Brazil Landed in Rio at midnight, taxi to Copacabana, empty road, I'm falling asleep, suddenly red/blue lights, police SUVs blocking the road One huge guy (The Rock is good — https://x.com/Fiskantes/status/2126675656381542568
+- 11-28 13:57 UTC · ответ · ❤1 — I also got my pocket knife confiscated in the train station in Valencia, metal detector flagged and the guard called the cops, despite it being a pretty small harmless laguiole knife Spanish cops arri — https://x.com/Fiskantes/status/2126676911535341946
+- 11-28 17:20 UTC · пост · ❤58 — Good job Leopold, this Q3 letter is a nice memetic comeback, triggered a reaction basically from my entire feed Sure he can't manage risk and shouldn't be let anywhere near leverage but let’s not forg — https://x.com/Fiskantes/status/2126727915517739228
+- 11-28 17:48 UTC · ответ · ❤1 — @LogicalBTC agreed, unironically he would do much better as a VC but that would lead to a much less hilarious lore — https://x.com/Fiskantes/status/2126735033721340322
+- 11-28 18:28 UTC · пост · ❤32 — Hyperliquid — https://x.com/Fiskantes/status/2126745053666119991
 
-### @santiagoroel — 1
-- 11-27 09:46 UTC · репост · ❤0 — RT @michaeljburry: Must read. This is not me. But it must be read. Mark to Swap: How the Market is Mispricing the AI Boom https://t.co/X… — https://x.com/santiagoroel/status/2126251326476517589
+### @santiagoroel — 0
+Постов в окне нет.
 
-### @EvgenyGaevoy — 1
-- 11-27 16:52 UTC · ответ · ❤5 — @BlockBeatsAsia @Auros_global @wintermute_t very detailed article, well done🤗 — https://x.com/EvgenyGaevoy/status/2126358392872550553
+### @EvgenyGaevoy — 0
+Постов в окне нет.
 
-### @gametheorizing — 2
-- 11-27 12:20 UTC · ответ · ❤3 — @jonahsaullow Unstoppable grinding 💪 — https://x.com/gametheorizing/status/2126290012652306446
-- 11-27 16:42 UTC · ответ · ❤7 — @SlyDefi Expecting a liquidity injection by mid next year — https://x.com/gametheorizing/status/2126355924009038176
+### @gametheorizing — 0
+Постов в окне нет.
 
-### @tarunchitra — 4
-- 11-27 17:13 UTC · репост · ❤0 — RT @willdepue: breaking: due to the singularity 80,000 Hours is now rebranding as 5,000 Hours — https://x.com/tarunchitra/status/2126363870185054374
-- 11-28 01:59 UTC · цитата · ❤28 — My gut feeling is that all the attempts at this (e.g. Spielman's Smoothed Analysis and @Tim_Roughgarden's work on beyond worst-case) have somehow been "perturbative" in that they perturb around worst- — https://x.com/tarunchitra/status/2126496243828285515
-- 11-28 06:57 UTC · репост · ❤0 — RT @johnschulman2: @edwinarbus Anthropic didn't share anything about how the research capabilities were limited -- was it "we trained on le… — https://x.com/tarunchitra/status/2126571095725928663
-- 11-28 07:05 UTC · ответ · ❤0 — @secparam @recmo Despite all of these fights, it is hard to not to ask, “if P = BQP, what is the ratio of error correcting costs + space to actual unitary operations?” And QKD and most quantum algorit — https://x.com/tarunchitra/status/2126573206458777950
+### @tarunchitra — 5
+- 11-28 17:03 UTC · цитата · ❤17 — I’d be personally way more impressed to see a coNP != NP proof than the one people are speculating about, despite that likely meaning factoring falls https://t.co/Q7wDMedz5h — https://x.com/tarunchitra/status/2126723630210146566
+- 11-28 17:23 UTC · репост · ❤0 — RT @VitalikButerin: Contra @slatestarcodex on SURA https://t.co/3XP3NdqtQW I'm only medium-confident in all of this; I don't trust anyone… — https://x.com/tarunchitra/status/2126728762381455718
+- 11-28 17:39 UTC · цитата · ❤34 — Remember all of the 2010s Erik Demaine &amp; Co. papers about how Mario was NP-hard? I’m now excited for the GTA VI is in PSPACE papers https://t.co/axQ3okGnEL — https://x.com/tarunchitra/status/2126732660173344951
+- 11-29 01:03 UTC · репост · ❤0 — RT @Vinod_MIT: @henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape could… — https://x.com/tarunchitra/status/2126844490468167844
+- 11-29 06:47 UTC · репост · ❤0 — RT @PI010101: From Michel Talagrand’s homepage: “I no longer offer prizes for solving my problems. In any case A.I. almost solved them all… — https://x.com/tarunchitra/status/2126931071862513853
 
-### @choffstein — 4
-- 11-27 15:54 UTC · цитата · ❤21 — Understanding post-fee (and transaction cost) Sharpe is important. But if you're evaluating historical hedge fund indices, it's important to consider for fees have changed. https://t.co/smN8DjoDfd — https://x.com/choffstein/status/2126343910972703002
-- 11-27 20:20 UTC · пост · ❤21 — when you think about it, it's the "to" in "farm-to-table" that really does all the heavy lifting. — https://x.com/choffstein/status/2126410813598576746
-- 11-27 20:23 UTC · ответ · ❤12 — I mean, just about everything is farm-to-table. It's just a matter of how many tos are in-between. — https://x.com/choffstein/status/2126411490617905491
-- 11-27 20:54 UTC · ответ · ❤7 — @sonusvarghese It's worth noting that credit is basically flat on the year ($LQDH is total return and we need to subtract out $BIL to get the excess return of credit). — https://x.com/choffstein/status/2126419384268980629
+### @choffstein — 1
+- 11-28 13:52 UTC · пост · ❤33 — took some left-over dehydrated sourdough. rehydrated it with eggs, milk, butter, and maple syrup. added some cinnamon, nutmeg, allspice, and salt. baked for 45 minutes. kids took one bite and both sai — https://x.com/choffstein/status/2126675580548530613
 
-### @toly — 52
-- 11-27 14:46 UTC · ответ · ❤10 — @TheWattenhofer To take advantage of intelligence automation one must be using intelligence to begin with. — https://x.com/toly/status/2126326860841988555
-- 11-27 14:48 UTC · цитата · ❤43 — The age of libc is over https://t.co/A3bDbx1C1V https://t.co/BbHxFhr0iJ — https://x.com/toly/status/2126327384962167202
-- 11-27 14:49 UTC · ответ · ❤9 — @MidTermDev which clanker? Anti gravity? — https://x.com/toly/status/2126327471092232564
-- 11-27 14:50 UTC · пост · ❤162 — ironically, credentials and status and network effects will be more valuable in the age of equal intelligence. — https://x.com/toly/status/2126327743818424449
-- 11-27 14:53 UTC · цитата · ❤163 — Quite literally destroying the means of production https://t.co/KZyPbtnz2i — https://x.com/toly/status/2126328581794263510
-- 11-27 15:09 UTC · цитата · ❤39 — 👑👑👑 https://t.co/88YlRIOm8S — https://x.com/toly/status/2126332699476738304
-- 11-27 15:22 UTC · ответ · ❤1 — @MidTermDev Tell it to keep the code succinct. One of the goals is smallest simplest full solana client that is easy to maintain. Anti gravity + lean is really good keeping things simple. — https://x.com/toly/status/2126335788036379117
-- 11-27 15:22 UTC · цитата · ❤45 — 🤯🤯🤯 https://t.co/dFUT1fnxAu — https://x.com/toly/status/2126335971243532337
-- 11-27 15:28 UTC · цитата · ❤62 — My quantum https://t.co/eyRfqYcCcy — https://x.com/toly/status/2126337249726111812
-- 11-27 15:28 UTC · репост · ❤0 — RT @tszzl: sic semper tyrannis — https://x.com/toly/status/2126337374707916914
-- 11-27 16:07 UTC · ответ · ❤15 — @MidTermDev Formally prove the translated sbpf can’t escape the sandbox. Otherwise you have a rce — https://x.com/toly/status/2126347222220702016
-- 11-27 16:10 UTC · цитата · ❤43 — A private company can have arbitrary intent and goals and desires because it’s not the state. It has no monopoly of violence and is constrained by law. It makes no difference to what anthropic says ou — https://x.com/toly/status/2126347982949974349
-- 11-27 16:11 UTC · репост · ❤0 — RT @sphere_homotopy: It's not the result itself that matters, but its implications. Using the Riemann–Alpöge theorem, I was finally able to… — https://x.com/toly/status/2126348158875963828
-- 11-27 16:14 UTC · ответ · ❤24 — @AriDavidPaul Chinese gas engine market will remain bigger than USA entire car market and tanks and apcs will always be gas powered. We are kind of cooked without protectionism if we ever need to repu — https://x.com/toly/status/2126348942145409284
-- 11-27 17:08 UTC · ответ · ❤4 — @millw11488 Gotta build one — https://x.com/toly/status/2126362503009673414
-- 11-27 17:25 UTC · репост · ❤0 — RT @Raydium: Anyone tokenizing rice? — https://x.com/toly/status/2126366831573438838
-- 11-27 17:27 UTC · цитата · ❤59 — 👑👑👑 https://t.co/bZjGMNaryh — https://x.com/toly/status/2126367296507814112
-- 11-27 18:09 UTC · репост · ❤0 — RT @ittaia: Decentralized Thoughts on how to authenticate a message against an adversary with unlimited computational power: Information Ch… — https://x.com/toly/status/2126377924161122367
-- 11-27 20:16 UTC · репост · ❤0 — RT @cavemanloverboy: the cavey cool validator now has a fully custom pager duty type app with a lockscreen widget built especially for ipho… — https://x.com/toly/status/2126409959231635830
-- 11-27 20:18 UTC · цитата · ❤54 — Not bad! https://t.co/oHYSx8c6bv — https://x.com/toly/status/2126410406151565779
-- 11-27 20:20 UTC · цитата · ❤44 — 🤌🤌🤌 https://t.co/ApRoM5L9Dq — https://x.com/toly/status/2126410930515050810
-- 11-27 20:30 UTC · цитата · ❤163 — 🧠🧠🧠 https://t.co/YcICRa1ajR — https://x.com/toly/status/2126413327010234787
-- 11-27 20:41 UTC · цитата · ❤88 — 👑👑👑 https://t.co/8XuveW486C — https://x.com/toly/status/2126416057334419585
-- 11-27 20:47 UTC · ответ · ❤299 — @chamath I’ll buy all the bitcoin you have, right now, for $3. — https://x.com/toly/status/2126417673416544563
-- 11-27 20:48 UTC · цитата · ❤22 — 👑👑👑 https://t.co/fGNA9c5PZE — https://x.com/toly/status/2126417948504142290
-- 11-27 20:59 UTC · цитата · ❤62 — Rebuild flash trade ux on top of percolator; no make mastakes https://t.co/7xmFZjgan9 — https://x.com/toly/status/2126420705512444033
-- 11-27 21:09 UTC · цитата · ❤58 — 🤔🤔🤔 https://t.co/fwhBMpaDbQ — https://x.com/toly/status/2126423220190691622
-- 11-27 21:14 UTC · цитата · ❤127 — 👑👑👑 https://t.co/MADI0pHMi2 — https://x.com/toly/status/2126424355588727209
-- 11-27 21:22 UTC · цитата · ❤32 — 🤯🤯🤯 https://t.co/OiAwiV7BMj — https://x.com/toly/status/2126426507686076539
-- 11-27 21:30 UTC · ответ · ❤63 — @Rothmus 🇦🇱 — https://x.com/toly/status/2126428540988227615
-- 11-27 21:39 UTC · ответ · ❤7 — @MaxResnick Concerning — https://x.com/toly/status/2126430813738909770
-- 11-27 21:54 UTC · репост · ❤0 — RT @block_ach: That's all it takes, can confirm — https://x.com/toly/status/2126434443204452640
-- 11-27 22:43 UTC · цитата · ❤54 — Boil em, mash em https://t.co/AI0k5oUTkB — https://x.com/toly/status/2126446905991561444
-- 11-27 23:17 UTC · репост · ❤0 — RT @ercwl: no matter how bad you think The Altruists is it is way way way worse — https://x.com/toly/status/2126455322487504916
-- 11-27 23:17 UTC · ответ · ❤6 — @ercwl ev+ — https://x.com/toly/status/2126455342402056244
-- 11-27 23:49 UTC · репост · ❤0 — RT @anza_xyz: 🚨 Mainnet validators: URGENT Agave v4.4.2 release is out. Don't wait, upgrade now. Applies to all Agave-based nodes, staked… — https://x.com/toly/status/2126463576189857938
-- 11-27 23:50 UTC · цитата · ❤65 — Upgrade pls!!! https://t.co/QaC2yPf0pQ — https://x.com/toly/status/2126463636046741900
-- 11-27 23:51 UTC · пост · ❤145 — It’s Friday 😭😭😭 — https://x.com/toly/status/2126463962661470442
-- 11-27 23:57 UTC · цитата · ❤35 — 👑👑👑 https://t.co/UstnN7KaGg — https://x.com/toly/status/2126465585957806316
-- 11-28 00:07 UTC · репост · ❤0 — RT @smykjain: This month alone we have spent more than $50k on Mythos 5.2 audits on core protocol codebases. Fluid on EVM, Fluid on Solana… — https://x.com/toly/status/2126467866702791048
-- 11-28 00:10 UTC · репост · ❤0 — RT @bajpaiharsh244: She should also formally verify them in Lean :) — https://x.com/toly/status/2126468810924548340
-- 11-28 00:44 UTC · репост · ❤0 — RT @C_Bendiksen: Shouldn’t finding the proof of P=NP be as easy as checking it? — https://x.com/toly/status/2126477354516250688
-- 11-28 01:18 UTC · цитата · ❤44 — 👑👑👑 https://t.co/9yBBEKIQVz — https://x.com/toly/status/2126485875534225887
-- 11-28 02:46 UTC · цитата · ❤14 — 🧈🧈🧈 https://t.co/HDpZgcucKp — https://x.com/toly/status/2126507914642993597
-- 11-28 02:46 UTC · репост · ❤0 — RT @SimkinStepan: there is no second best https://t.co/BTHEoU5Crg — https://x.com/toly/status/2126507950684749915
-- 11-28 03:45 UTC · цитата · ❤22 — Sigmoid conjecture https://t.co/3zBFr6coDT — https://x.com/toly/status/2126522971116417031
-- 11-28 03:48 UTC · цитата · ❤72 — None of these words are in the bible https://t.co/CaT9CeSFcl — https://x.com/toly/status/2126523689504252082
-- 11-28 04:50 UTC · репост · ❤0 — RT @kaepora: I believe the prospect of AI systems making fundamental breakthroughs in mathematics, including ones that undermine modern cry… — https://x.com/toly/status/2126539082750947514
-- 11-28 04:52 UTC · репост · ❤0 — RT @cavemanloverboy: enough partial results prove P != NP https://t.co/c0hrIjjp20 — https://x.com/toly/status/2126539780565651607
-- 11-28 04:53 UTC · ответ · ❤3 — @cavemanloverboy Can’t even prove sat is super linear — https://x.com/toly/status/2126539926653263874
-- 11-28 04:57 UTC · цитата · ❤22 — 👑👑👑 https://t.co/IDp5dwUg9q — https://x.com/toly/status/2126540960582815802
-- 11-28 05:19 UTC · цитата · ❤7 — 👑👑👑 https://t.co/paR9mzjCAf — https://x.com/toly/status/2126546404680364470
+### @toly — 41
+- 11-28 14:08 UTC · цитата · ❤102 — You where never paying for software, you where paying for trust. https://t.co/JWrgctMEbv — https://x.com/toly/status/2126679580635447514
+- 11-28 14:25 UTC · репост · ❤0 — RT @fd_ripatel: Maxing out Solana blocks on 210 validators: 72.5MB/s raw blocks pushing ~220Gbps Turbine traffic. 💥💥💥 For consensus torture… — https://x.com/toly/status/2126683955198079339
+- 11-28 14:25 UTC · цитата · ❤67 — 🤯🤯🤯 https://t.co/IZ458mrrYN — https://x.com/toly/status/2126684018779586945
+- 11-28 14:31 UTC · цитата · ❤64 — 👑👑👑 https://t.co/uEFuEZqQAH — https://x.com/toly/status/2126685335153426440
+- 11-28 14:32 UTC · цитата · ❤69 — 👑👑👑 https://t.co/HUawu5MdWZ — https://x.com/toly/status/2126685614645076107
+- 11-28 14:33 UTC · репост · ❤0 — RT @lonelysloth_sec: Old man yells at open source software. For 30 years. — https://x.com/toly/status/2126685817213161493
+- 11-28 15:33 UTC · пост · ❤92 — Situational Awareness but also aware of the Kelley bet situation https://t.co/1WHSQMW0us — https://x.com/toly/status/2126701143183216905
+- 11-28 15:52 UTC · репост · ❤0 — RT @avrldotdev: BREAKING: Openai has solved the Traveling Salesman Problem in polynomial time; comes with a lean proof. The proof involved… — https://x.com/toly/status/2126705709081620715
+- 11-28 17:20 UTC · ответ · ❤23 — @BoredElonMusk Ahahahaha — https://x.com/toly/status/2126728039765856403
+- 11-28 18:09 UTC · цитата · ❤35 — 💁‍♂️🦋 https://t.co/RF0OKNxFWd — https://x.com/toly/status/2126740199912914972
+- 11-28 18:22 UTC · цитата · ❤37 — 👑👑👑 https://t.co/6trOfS727r — https://x.com/toly/status/2126743527925440673
+- 11-28 18:37 UTC · пост · ❤225 — Bug Bounty, round 4! There is a ton more surface area to hack, even an always on amm to drain. You eat what you kill 🥩🥩🥩 https://t.co/dQa9JbDUUM — https://x.com/toly/status/2126747376102859008
+- 11-28 18:59 UTC · цитата · ❤94 — ⏰⏰⏰ https://t.co/Jleeqonv13 — https://x.com/toly/status/2126752814621933698
+- 11-28 19:21 UTC · цитата · ❤115 — Anthropic will invent a pill that makes you feel like you live in a California coastal home that’s fully paid off with property taxes priced 30 years ago. https://t.co/AQleKAplPS — https://x.com/toly/status/2126758272741028181
+- 11-28 21:03 UTC · пост · ❤385 — We should be in the golden age of defi. I can build the most complex defi products in lean and have it prove that my bug bounty is impossible to claim. 🤯🤯🤯 — https://x.com/toly/status/2126784075163967704
+- 11-28 21:43 UTC · ответ · ❤13 — @MidTermDev Make sure the lean machine compiler can prove the code won’t cause an exception or undefined behavior without slow runtime checks — https://x.com/toly/status/2126794257143042086
+- 11-28 21:46 UTC · цитата · ❤61 — ❌nbbo ✅solana https://t.co/87ADBEynfk — https://x.com/toly/status/2126794783339458773
+- 11-28 22:40 UTC · репост · ❤0 — RT @cavemanloverboy: lmfao — https://x.com/toly/status/2126808354765045945
+- 11-29 00:40 UTC · цитата · ❤154 — Literally cannot be hacked. $420.69 on the line https://t.co/CWwDGmbBIy https://t.co/86AfY270N6 — https://x.com/toly/status/2126838750500335916
+- 11-29 00:43 UTC · цитата · ❤43 — Next situational awareness https://t.co/mYnqG5V0cH — https://x.com/toly/status/2126839484075712983
+- 11-29 00:46 UTC · цитата · ❤60 — 🧠🧠🧠 https://t.co/dgj9Qf4b2R — https://x.com/toly/status/2126840278439088297
+- 11-29 00:48 UTC · репост · ❤0 — RT @goodalexander: every convo about AI driven investing "my investing process is 5x more efficient than it has ever been. huge unlock movi… — https://x.com/toly/status/2126840796167213161
+- 11-29 00:49 UTC · ответ · ❤7 — @goodalexander @sacha Fed rate adjusted best reruns ever — https://x.com/toly/status/2126840876827886015
+- 11-29 00:59 UTC · цитата · ❤14 — 🥧🥧🥧 https://t.co/46VTdUWh19 — https://x.com/toly/status/2126843442441625719
+- 11-29 01:03 UTC · ответ · ❤10 — @ercwl @mert Yes. Because cracking discrete log would mean absurd results for the universe. The simulation is stupid in some way. — https://x.com/toly/status/2126844417827029332
+- 11-29 01:09 UTC · цитата · ❤61 — 🥹🥹🥹 Whole program optimized, zero dependencies, no tool chain, no libc, as Moore intended https://t.co/sK1yO6dpbu — https://x.com/toly/status/2126845877553860930
+- 11-29 01:38 UTC · ответ · ❤1 — @ercwl @mert Their panic is bag aligned — https://x.com/toly/status/2126853301409128701
+- 11-29 01:41 UTC · ответ · ❤14 — @MidTermDev Don’t merge external prs. I tell the clanker to treat all subs as dprk and do a clean room re-implementation only if the issue makes sense. — https://x.com/toly/status/2126854071621677195
+- 11-29 01:45 UTC · ответ · ❤5 — @MidTermDev Add it to your skills — https://x.com/toly/status/2126854965050458154
+- 11-29 01:46 UTC · ответ · ❤2 — @ercwl @mert Pairings might need much bigger sigs. 🤷‍♂️ — https://x.com/toly/status/2126855305028116574
+- 11-29 01:51 UTC · цитата · ❤46 — 👑👑👑 https://t.co/T1wxgJzMLb — https://x.com/toly/status/2126856545791246445
+- 11-29 02:06 UTC · цитата · ❤27 — 👑👑👑 https://t.co/QWZa9nabPb — https://x.com/toly/status/2126860280483524779
+- 11-29 02:10 UTC · ответ · ❤0 — @ercwl @mert &gt; Unless the gambit is to migrate ETH before BTC He wouldn’t be in his place if he didn’t genuinely believe it. No conspiracy needed. It’s still bag aligned. — https://x.com/toly/status/2126861215205069174
+- 11-29 02:19 UTC · ответ · ❤18 — @dcc_crypto Tell the Chinese models to hack it — https://x.com/toly/status/2126863496411521243
+- 11-29 03:13 UTC · репост · ❤0 — RT @sutekh69: Too early? https://t.co/yYB6qaGncz — https://x.com/toly/status/2126877276264681551
+- 11-29 03:40 UTC · цитата · ❤35 — 🧠🧠🧠 https://t.co/gKdZRIKHkt — https://x.com/toly/status/2126883875003810193
+- 11-29 04:06 UTC · ответ · ❤11 — @malekanoms Financial system works on fraud detection already, not encryption. So that’s not true at all. It just also very unlikely that there is a practical solution to discrete log or np — https://x.com/toly/status/2126890448711270590
+- 11-29 05:01 UTC · пост · ❤95 — Lean has been a bigger unlock than a full year of model improvements — https://x.com/toly/status/2126904371141325112
+- 11-29 05:34 UTC · ответ · ❤8 — @edgarpavlovsky We build the datacenters in Malaysia — https://x.com/toly/status/2126912657076920547
+- 11-29 05:42 UTC · цитата · ❤20 — 👑👑👑 https://t.co/9nQLXmI6sw — https://x.com/toly/status/2126914715016478725
 
-### @a1lon9 — 2
-- 11-27 21:14 UTC · репост · ❤0 — RT @Pumpfun: More than 1 in 3 callers who made $1,000+ this week had under 1k trader followers. No matter the market, who you are or what… — https://x.com/a1lon9/status/2126424415609201033
-- 11-27 21:22 UTC · ответ · ❤172 — @Pumpfun bear market proof — https://x.com/a1lon9/status/2126426554733654503
+### @a1lon9 — 3
+- 11-28 13:37 UTC · репост · ❤0 — RT @lbexplorer: New ATH in perp volume on Pump app with $125.5m traded yesterday A 25x increase in the last 30 days when perp volume was $… — https://x.com/a1lon9/status/2126671948147261909
+- 11-28 13:38 UTC · ответ · ❤115 — @lbexplorer higher. — https://x.com/a1lon9/status/2126672017948823879
+- 11-28 14:28 UTC · пост · ❤838 — In just over a month since launch, the Pumpfun app has become the fastest growing perps trading interface. https://t.co/1M24Y4xWrg — https://x.com/a1lon9/status/2126684787679096858
 
 ### @rleshner — 0
 Постов в окне нет.
@@ -168,620 +148,476 @@
 ### @LucaNetz — 0
 Постов в окне нет.
 
-### @hansolar21 — 4
-- 11-27 07:57 UTC · пост · ❤111 — Think there was a vibe shift just now👀 — https://x.com/hansolar21/status/2126223949831049604
-- 11-27 10:04 UTC · цитата · ❤121 — Perp funding is a mechanism to incentivize price convergence. Swap funding is a direct cost of financing exposure to the underlying. This distinction allows funding to more closely reflect actual inte — https://x.com/hansolar21/status/2126255788218106358
-- 11-27 13:57 UTC · ответ · ❤0 — @0xThoor Appreciate it! — https://x.com/hansolar21/status/2126314475720786255
-- 11-27 23:47 UTC · ответ · ❤0 — @influflender Swaps are not perps, they are different kinds of derivatives — https://x.com/hansolar21/status/2126462901028630736
-
-### @DefiIgnas — 0
+### @hansolar21 — 0
 Постов в окне нет.
 
-### @dcfgod — 3
-- 11-27 19:25 UTC · цитата · ❤88 — Derive and dream consistently #1 and #2 That’s why we got both Options cycle going strong, doesn’t matter if prices are up or down As long as the markets are volatile we expect these projects to crush — https://x.com/dcfgod/status/2126397141447069780
-- 11-27 19:34 UTC · репост · ❤0 — RT @OAK_Res: Is @derivexyz about to have its HIP-3 moment? At least, that's what we think. Last week, the largest onchain options venue la… — https://x.com/dcfgod/status/2126399341468516446
-- 11-28 01:30 UTC · ответ · ❤1 — @koeppelmann @CoWSwap Great idea — https://x.com/dcfgod/status/2126488854039572932
+### @DefiIgnas — 2
+- 11-28 10:36 UTC · пост · ❤189 — All the crypto feed is just FUD - ai hacking crypto - one after another big institution selling - long term holders exiting After years in crypto I can definitely say I’m the least bullish crypto sinc — https://x.com/DefiIgnas/status/2126626187401187363
+- 11-29 05:26 UTC · цитата · ❤45 — ‘Once the business earns, buying the token with real money looks insane to any owner.’ Great take. Equity is owning the company but tokens are fundraising tools. Even with a benevolent owner like Mike — https://x.com/DefiIgnas/status/2126910673179353220
 
-### @rektdiomedes — 69
-- 11-27 19:13 UTC · пост · ❤100 — Don't forget to go for a long walk in nature today anon 🤝 https://t.co/LL6BbPSBRs — https://x.com/rektdiomedes/status/2126394058234884268
-- 11-27 20:33 UTC · ответ · ❤5 — @retardsgonnawin My brother 🤝 https://t.co/2NES4inTlP — https://x.com/rektdiomedes/status/2126414198595051640
-- 11-27 20:34 UTC · ответ · ❤0 — @belizardd SNOW-MAXXING LEZGO 💪❄️ — https://x.com/rektdiomedes/status/2126414403872366811
-- 11-27 20:35 UTC · ответ · ❤0 — @CryptoJonesRC ...said Jones gigacheddly, currently at 31k steps for the day :) — https://x.com/rektdiomedes/status/2126414656822821329
-- 11-27 20:36 UTC · ответ · ❤1 — @Alejandro_FinT Yup Florida is exquisite for outdoor-maxxing but the one thing its missing is hill sprints lol — https://x.com/rektdiomedes/status/2126414813530411144
-- 11-27 21:14 UTC · репост · ❤0 — RT @belizardd: I can't wait for the cold and snowy winter... to hear the snow crunch underfoot, the silence of the forest, and not a single… — https://x.com/rektdiomedes/status/2126424406666727569
-- 11-27 21:15 UTC · ответ · ❤0 — @belizardd Love it man... Brings back memories of my childhood up in the great white north :) — https://x.com/rektdiomedes/status/2126424618445733956
-- 11-27 21:32 UTC · репост · ❤0 — RT @thedailydegenhq: The Daily Degen - Friday, November 27th, 2026 Crises, Sabotage, Airdrops, Alfa, Macro, Videos, + New Projects! + $KMN… — https://x.com/rektdiomedes/status/2126428983155957838
-- 11-27 21:32 UTC · ответ · ❤1 — @thedailydegenhq @Ian_the_Minkey 💪🐸 — https://x.com/rektdiomedes/status/2126429087266902064
-- 11-27 22:55 UTC · пост · ❤39 — Crypto + Macro Stuff I'm Looking At Today ... - Stonks recovering a bit, $QQQ ends week at $650, up from low of $600 or so (ATH is $762 for context) - Precious metals still getting clonked... gold dow — https://x.com/rektdiomedes/status/2126449792209309843
-- 11-27 23:07 UTC · цитата · ❤6 — metricxyz and ForecastFDN both getting lots of positive attention, h/t the legend @CryptoJonesRC: https://t.co/1h2UnxoDUA — https://x.com/rektdiomedes/status/2126452980853387379
-- 11-27 23:09 UTC · цитата · ❤4 — @CryptoJonesRC Tons of alfa from my bro Hixon (who is also- like me- accumulating as much $FXN as humanly possible) :) Check it out below and check out his full newsletter too!: https://t.co/hZ6JeS7su — https://x.com/rektdiomedes/status/2126453303743545751
-- 11-27 23:10 UTC · цитата · ❤4 — @CryptoJonesRC Great breakdown on all the recent Kamino stuff mentioned above... From the wonderful @Eli5defi: https://t.co/RYyrgI8xCf — https://x.com/rektdiomedes/status/2126453556891000899
-- 11-27 23:11 UTC · цитата · ❤6 — @CryptoJonesRC @Eli5defi Is crypto in the midst of its third great existential crisis? Interesting tweet from my man @hansolar21: https://t.co/fdasllBC4m — https://x.com/rektdiomedes/status/2126453804090450176
-- 11-27 23:12 UTC · цитата · ❤3 — @CryptoJonesRC @Eli5defi @hansolar21 Lots of good info on the Sky/Rune/etc situation in this new video from @BitcoinJesusETH and @m0xt_ (very smart dudes - make sure to give them both a follow!) Sky s — https://x.com/rektdiomedes/status/2126454268270194976
-- 11-27 23:14 UTC · цитата · ❤5 — @CryptoJonesRC @Eli5defi @hansolar21 @BitcoinJesusETH @m0xt_ Is Eastern Europe the 'sweet spot' of the modern global economy? Very interesting thoughts from @chiefofautism... (I'm also insanely bullis — https://x.com/rektdiomedes/status/2126454688954405126
-- 11-27 23:15 UTC · цитата · ❤4 — @CryptoJonesRC @Eli5defi @hansolar21 @BitcoinJesusETH @m0xt_ @chiefofautism Linking back to main tweet below... Let me know what important stuff I missed! And please RT if you enjoyed! :) https://t.co — https://x.com/rektdiomedes/status/2126454871520154038
-- 11-28 00:18 UTC · цитата · ❤32 — In addition to utilizing AI video more creatively than any other crypto project these last few months (see their latest humorous short below :) ) - @FX100Perp and sister protocol @protocol_fx are also — https://x.com/rektdiomedes/status/2126470746008347121
-- 11-28 00:19 UTC · цитата · ❤5 — @FX100Perp @protocol_fx The full tweet from Cyrille quoted above: https://t.co/ELjvl4Nij2 — https://x.com/rektdiomedes/status/2126471004700787192
-- 11-28 00:20 UTC · цитата · ❤5 — @FX100Perp @protocol_fx Week 16 testnet report for FX100: https://t.co/Z2lnKbN5uv — https://x.com/rektdiomedes/status/2126471281986171310
-- 11-28 00:22 UTC · цитата · ❤5 — @FX100Perp @protocol_fx Reminder there is nowhere better to go long $ETH or $WBTC with leverage than @protocol_fx :) https://t.co/lf5NEiSLJK — https://x.com/rektdiomedes/status/2126471720190222348
-- 11-28 00:23 UTC · цитата · ❤5 — @FX100Perp @protocol_fx And that @protocol_fx's fxSAVE routinely provides some of the best organic stablecoin yield in all of crypto (sometimes with extra incentives too - see below!): https://t.co/CJ — https://x.com/rektdiomedes/status/2126471997496390019
-- 11-28 00:24 UTC · цитата · ❤5 — @FX100Perp @protocol_fx And finally, an article I wrote recently that explains why I remain insanely bullish on crypto long-term... and why I am aggressively stacking as much $FXN as humanly possible  — https://x.com/rektdiomedes/status/2126472249507303431
-- 11-28 00:34 UTC · ответ · ❤7 — Tagging the best community in all of crypto- aka fellow $FXN believers 💪 @MetaCvx @lampropeltis_ @PhilMrlo @JHAE_22 @GoatXII3 @aladdindao_fans @royal1dd @Nuel_fxt @0xfarmed @CryptoJonesRC @crypto_linn — https://x.com/rektdiomedes/status/2126474676423524697
-- 11-28 00:34 UTC · цитата · ❤6 — @FX100Perp @protocol_fx @MetaCvx @lampropeltis_ @PhilMrlo @JHAE_22 @GoatXII3 @aladdindao_fans @royal1dd @Nuel_fxt @0xfarmed @CryptoJonesRC @crypto_linn @0xDrVV @FxIntern @CryptoISFreedom @defi_orbit @ — https://x.com/rektdiomedes/status/2126474835866038483
-- 11-28 03:17 UTC · репост · ❤0 — RT @figlwit: 🫡 — https://x.com/rektdiomedes/status/2126515804963582240
-- 11-28 03:17 UTC · ответ · ❤0 — @figlwit 🤝 — https://x.com/rektdiomedes/status/2126515857773809981
-- 11-28 03:18 UTC · репост · ❤0 — RT @2crookedpinkies: markets go up, markets go down but @rektdiomedes is always around mucho gratzi for continuing to drop authentic and… — https://x.com/rektdiomedes/status/2126515990347542845
-- 11-28 03:19 UTC · ответ · ❤1 — @2crookedpinkies You are a veritable king among men my dear pinkies 💪⚔️🤝 — https://x.com/rektdiomedes/status/2126516199257174420
-- 11-28 03:19 UTC · ответ · ❤1 — @2crookedpinkies https://t.co/tfXuhSHwcb — https://x.com/rektdiomedes/status/2126516305607987587
-- 11-28 03:23 UTC · ответ · ❤1 — @0xCheeezzyyyy @FX100Perp @protocol_fx Seriously man they are relentless! :) — https://x.com/rektdiomedes/status/2126517377215139840
-- 11-28 03:24 UTC · репост · ❤0 — RT @0xDrVV: You really can’t miss this issue. It’s got it all: - a perpDEX that protects you from liquidations; - an app that will bring tr… — https://x.com/rektdiomedes/status/2126517451449856102
-- 11-28 03:24 UTC · ответ · ❤0 — @0xDrVV Brilliant synopsis my dear Double V 💪🤝 — https://x.com/rektdiomedes/status/2126517560396919185
-- 11-28 03:25 UTC · ответ · ❤1 — @FIREDxyz In my ideal world gold would go UP vs the US dollar but DOWN vs Bitcoin :) — https://x.com/rektdiomedes/status/2126517696368103575
-- 11-28 03:25 UTC · ответ · ❤1 — @FIREDxyz @FX100Perp @protocol_fx 💪 — https://x.com/rektdiomedes/status/2126517811333988602
-- 11-28 03:26 UTC · ответ · ❤1 — @0xCheeezzyyyy Yup I gotta hop on my Sui wallet and unwind some old defi positions man (or at least try to - has been forever!).... But yeah you too my dear Cheezy 💪🤝 — https://x.com/rektdiomedes/status/2126518058306957555
-- 11-28 03:27 UTC · ответ · ❤0 — @sodnjm Gm fellow clover maximalist :) https://t.co/0PEMdgW5rn — https://x.com/rektdiomedes/status/2126518230281843181
-- 11-28 03:28 UTC · ответ · ❤0 — @belizardd Oh man... there is nothing like young love to hit you in the feels man... Better to have loved and lost than never loved at all though right :) — https://x.com/rektdiomedes/status/2126518676438278311
-- 11-28 03:30 UTC · ответ · ❤0 — @Dave0nchain I save them all very carefully and steal them en masse from my buddy @retardsgonnawin :) — https://x.com/rektdiomedes/status/2126519033570935057
-- 11-28 03:35 UTC · ответ · ❤0 — @Usoppu Ahhh interesting so you struggled to get enough on it then? That is interesting yes... I'm starting to feel like that myself, I feel like my appetite within a single sitting is getting smaller — https://x.com/rektdiomedes/status/2126520406375112730
-- 11-28 03:39 UTC · цитата · ❤0 — @pscltllrd Found a tweet I did of my top 10 :) Still this - also I will admit, Alexander and Troy both grow in my estimation as every year goes by... https://t.co/wXCqGMSZFM — https://x.com/rektdiomedes/status/2126521212558029006
-- 11-28 03:42 UTC · ответ · ❤0 — @pscltllrd Oh also The Fountain keeps getting higher and higher in my list every year too... is so good :) — https://x.com/rektdiomedes/status/2126522087107944796
-- 11-28 03:42 UTC · ответ · ❤1 — @AlexBeaumount @Wajahat Lol — https://x.com/rektdiomedes/status/2126522202237604130
-- 11-28 03:47 UTC · ответ · ❤0 — @QuotableCrypto @redphone YES 💪 Love me some redphone man... One of the top 5 most intellectually brilliant thinkers on this entire app... — https://x.com/rektdiomedes/status/2126523262926778710
-- 11-28 03:47 UTC · репост · ❤0 — RT @QuotableCrypto: ☎️ re: Discernment .......... ☎️ @redphone .................................. https://t.co/Hd3cBpQ1k6 — https://x.com/rektdiomedes/status/2126523272057487500
-- 11-28 03:47 UTC · репост · ❤0 — RT @QuotableCrypto: ✅ Bags are down .................................... ✅ Buy the dip .................................... ✅ Believe in so… — https://x.com/rektdiomedes/status/2126523351070097855
-- 11-28 03:47 UTC · ответ · ❤0 — @QuotableCrypto @sodnjm We like the sodnj 💪🍀 — https://x.com/rektdiomedes/status/2126523460704784508
-- 11-28 03:49 UTC · ответ · ❤0 — @dunleavy89 💪 — https://x.com/rektdiomedes/status/2126523922594349431
-- 11-28 03:50 UTC · ответ · ❤0 — @sodnjm One shelf for @sodnjm and one shelf for @inversebrah :) — https://x.com/rektdiomedes/status/2126524113540026656
-- 11-28 03:51 UTC · ответ · ❤2 — @KinorcKinorc Your supraphysiological WIS score eminently radiates off your account my dear Kinorc 🤝 — https://x.com/rektdiomedes/status/2126524373012275392
-- 11-28 03:52 UTC · ответ · ❤0 — @345marcel Yup I have totally gotten addicted to it man... do some type of cardio to point of heavy sweating 7 days a week now... feel so 'off' if I don't do it now too :) — https://x.com/rektdiomedes/status/2126524649819222246
-- 11-28 03:53 UTC · ответ · ❤0 — @knveth Love fishes man... if I had 1000 lives I'd devote at least a couple dozen of them purely to aquarium fish... is legit the most fascinating hobby ever man... — https://x.com/rektdiomedes/status/2126524945119551820
-- 11-28 03:54 UTC · ответ · ❤0 — @samoa_joes Laundry smells 2x as good when someone else does it for you and 10x as good when a pretty little foidette does it for you 🤝 — https://x.com/rektdiomedes/status/2126525191471739113
-- 11-28 03:55 UTC · ответ · ❤2 — @safetyth1rd @pendle_fi Don't know how anyone could not love Pendle man... most wholesome project in crypto... — https://x.com/rektdiomedes/status/2126525309826871531
-- 11-28 03:55 UTC · репост · ❤0 — RT @0xSalazar: Breaking news from yesterday - KuCoin will delist Monero on Nov 30 - Pumpfun will add a BlockO fee on Dec 4 to curb snipi… — https://x.com/rektdiomedes/status/2126525448012333227
-- 11-28 03:56 UTC · ответ · ❤0 — @0xSalazar SLYTHERINS UNITE 💪🐍 — https://x.com/rektdiomedes/status/2126525537069736272
-- 11-28 03:56 UTC · ответ · ❤0 — @itstheghost Always be iterating 💪 — https://x.com/rektdiomedes/status/2126525703273484734
-- 11-28 03:57 UTC · ответ · ❤1 — @5000Fath0msDeep Based 🤝 — https://x.com/rektdiomedes/status/2126525787884896755
-- 11-28 03:57 UTC · репост · ❤0 — RT @5000Fath0msDeep: post storm hike through the dunes https://t.co/3BFjGV7Gn6 — https://x.com/rektdiomedes/status/2126525808978039010
-- 11-28 03:58 UTC · ответ · ❤0 — @bread_ Great answer man 🤝 — https://x.com/rektdiomedes/status/2126526077598097463
-- 11-28 04:02 UTC · ответ · ❤0 — @kashdhanda At the absolute minimum... if you do nothing else... do: -At least one set of pushups or pullups or air squats or lifting before each meal -At least 20 minutes of walking after each meal - — https://x.com/rektdiomedes/status/2126527053373595948
-- 11-28 04:02 UTC · ответ · ❤1 — @0xFloWolf @5000Fath0msDeep Lol was about to comment that too... — https://x.com/rektdiomedes/status/2126527212903866798
-- 11-28 04:04 UTC · ответ · ❤0 — @200milxp Beautiful picture... — https://x.com/rektdiomedes/status/2126527564793667708
-- 11-28 04:05 UTC · ответ · ❤0 — @heyjxck_ That Balaji S quote "The internet increases variance" just gets more and more spot on every year man... — https://x.com/rektdiomedes/status/2126527949121933338
-- 11-28 04:06 UTC · ответ · ❤0 — @anzep13 Imagine not saying gesundheit to strangers... couldn't be me 🤝 — https://x.com/rektdiomedes/status/2126528256031814035
-- 11-28 04:09 UTC · ответ · ❤0 — @b1rdmania Lol can vividly empathize with the little bugger just reading this :) — https://x.com/rektdiomedes/status/2126528799223455883
-- 11-28 04:10 UTC · репост · ❤0 — RT @b1rdmania: so my nephew (5) beat mario odyssey on sat but had a FULL overwhelm freak out on final level like FULL screaming at himself… — https://x.com/rektdiomedes/status/2126529120595005530
-- 11-28 04:14 UTC · ответ · ❤1 — @AzFlin Yeah its a tough question honestly... On the one hand I would feel VASTLY less intimidated starting some new business today vs 5-10 years ago, because AI can walk you through literally every s — https://x.com/rektdiomedes/status/2126530255972085824
-- 11-28 04:15 UTC · репост · ❤0 — RT @AzFlin: did AI make it harder or easier to get rich? sure now anyone can do a lot more things (now any retard can code) but this also… — https://x.com/rektdiomedes/status/2126530297701556640
+### @dcfgod — 5
+- 11-28 14:56 UTC · ответ · ❤18 — @MikeSilagadze @hfktrenches Happy to escrow — https://x.com/dcfgod/status/2126691743177560543
+- 11-28 18:37 UTC · цитата · ❤87 — All in a bear market https://t.co/F3AT2wi0Vm — https://x.com/dcfgod/status/2126747342594609353
+- 11-29 00:18 UTC · ответ · ❤1 — @hfktrenches @MikeSilagadze Funny ask but given governance it’s not possible Putting money up and on your terms is pretty good from a founder Should I make a wallet for escrow? Or not happening? — https://x.com/dcfgod/status/2126833039926087894
+- 11-29 04:21 UTC · репост · ❤0 — RT @kassandraETH: imagine for a second if @drakefjustin hadn’t created the “Beam Chain” (now known as “Lean Ethereum”) plan in 2024. He was… — https://x.com/dcfgod/status/2126894364236603514
+- 11-29 05:07 UTC · пост · ❤129 — Still crazy to me that there are only 2048 possible words in a 24 word long crypto recovery phrase But it's impractical to run an algorithm that chooses 24 random ones and checks if the wallet has mon — https://x.com/dcfgod/status/2126905784277569965
 
-### @Route2FI — 25
-- 11-27 09:07 UTC · ответ · ❤1 — @benjii wdym ser — https://x.com/Route2FI/status/2126241466033045968
-- 11-27 09:11 UTC · ответ · ❤2 — @benjii Yeah, this is what I did! — https://x.com/Route2FI/status/2126242580967117068
-- 11-27 10:22 UTC · ответ · ❤1 — @avgcryptoguy Send addy — https://x.com/Route2FI/status/2126260341697040740
-- 11-27 10:22 UTC · ответ · ❤0 — @pinkpunks_ Huh? — https://x.com/Route2FI/status/2126260490531975264
-- 11-27 10:23 UTC · ответ · ❤1 — @maruushae Yes ser — https://x.com/Route2FI/status/2126260549902278705
-- 11-27 10:29 UTC · ответ · ❤0 — @pinkpunks_ @jonah_yemane all right buddy, send me the source — https://x.com/Route2FI/status/2126262191389085976
-- 11-27 10:29 UTC · ответ · ❤1 — @avgcryptoguy sending now ser — https://x.com/Route2FI/status/2126262231939584269
-- 11-27 10:33 UTC · ответ · ❤1 — @0xNapalm as everyone else I have no idea — https://x.com/Route2FI/status/2126263113809113174
-- 11-27 10:33 UTC · ответ · ❤0 — @TimStone84 yeah RIP thanks — https://x.com/Route2FI/status/2126263160969867278
-- 11-27 10:34 UTC · ответ · ❤0 — @LesGohhh no worries — https://x.com/Route2FI/status/2126263333204705756
-- 11-27 10:34 UTC · ответ · ❤2 — @andyyy what is atta ser — https://x.com/Route2FI/status/2126263419753886157
-- 11-27 10:41 UTC · ответ · ❤1 — @andyyy @grok nice one hah — https://x.com/Route2FI/status/2126265260172800337
-- 11-27 10:42 UTC · ответ · ❤2 — @letjaybuild did you close the bnb trade yet btw? — https://x.com/Route2FI/status/2126265376355078334
-- 11-27 10:51 UTC · ответ · ❤0 — @x509dot it will be a lot unfortunately — https://x.com/Route2FI/status/2126267722379968633
-- 11-27 11:05 UTC · ответ · ❤1 — @tradeguru will do ser — https://x.com/Route2FI/status/2126271132416532975
-- 11-27 11:46 UTC · пост · ❤135 — Decided to delete that withdrawal post. It came off as way too flexy for my liking, and I got some DMs recommending I take it down for privacy reasons (wrench attacks, etc.). — https://x.com/Route2FI/status/2126281441017262264
-- 11-27 11:53 UTC · ответ · ❤2 — @cjhmode yep. pros and cons with everything. — https://x.com/Route2FI/status/2126283384788062423
-- 11-27 11:57 UTC · ответ · ❤0 — @Octop3s thanks boss — https://x.com/Route2FI/status/2126284389944578204
-- 11-27 12:01 UTC · ответ · ❤1 — @insomniac988 thanks for just saying the truth :) — https://x.com/Route2FI/status/2126285258802835794
-- 11-27 12:37 UTC · ответ · ❤3 — @pedma7 thank you. been enjoying your account lately. keep it up! https://t.co/OM5E7ezDWR — https://x.com/Route2FI/status/2126294391325090150
-- 11-27 12:42 UTC · ответ · ❤1 — @pedma7 Appreciate it brother 🤗 — https://x.com/Route2FI/status/2126295579844382820
-- 11-27 14:32 UTC · ответ · ❤1 — @letjaybuild 👏👏 — https://x.com/Route2FI/status/2126323342642729374
-- 11-27 15:29 UTC · цитата · ❤238 — If you're doing any Black Friday shopping over the next 4 days, Plasma One is running an extra 1% cashback on top of your base rate, completely uncapped. For many people that means 5% off on everythin — https://x.com/Route2FI/status/2126337643495489969
-- 11-27 15:33 UTC · ответ · ❤1 — @jords Feel free to share a reading list — https://x.com/Route2FI/status/2126338580670828614
-- 11-27 17:57 UTC · пост · ❤233 — $BTC ran up toward $62k this morning, then faded back under $60k once the US markets opened. Thin holiday session, but still, the fact that we couldn't hold the bounce is a bit annoying. — https://x.com/Route2FI/status/2126374807457636841
+### @rektdiomedes — 68
+- 11-28 17:22 UTC · ответ · ❤1 — @Smolpeach33 🤝 — https://x.com/rektdiomedes/status/2126728542272512085
+- 11-28 17:24 UTC · ответ · ❤0 — @thelearningpill @popdex_ Great work as always Pill! Much appreciate these! — https://x.com/rektdiomedes/status/2126728894485070232
+- 11-28 17:25 UTC · репост · ❤0 — RT @PhilMrlo: The army of $FXN believooootrs The @protocol_fx = Upwards — https://x.com/rektdiomedes/status/2126729104728678630
+- 11-28 17:26 UTC · ответ · ❤0 — @PhilMrlo @protocol_fx 💪💪💪 https://t.co/k5fSCHobvB — https://x.com/rektdiomedes/status/2126729418156466446
+- 11-28 17:28 UTC · ответ · ❤0 — @WovenDissent @kashdhanda Trying brother :) — https://x.com/rektdiomedes/status/2126729869283508429
+- 11-28 17:28 UTC · репост · ❤0 — RT @VladKent2018: Very informative article, bro🤯 — https://x.com/rektdiomedes/status/2126729961109127381
+- 11-28 17:29 UTC · ответ · ❤0 — @VladKent2018 💪🙏 — https://x.com/rektdiomedes/status/2126730161840067053
+- 11-28 17:41 UTC · репост · ❤0 — RT @0xDrVV: fxUSD Observer v3.6 is live. I believe data should not only be available, but also understandable and verifiable. This release… — https://x.com/rektdiomedes/status/2126733111824388290
+- 11-28 17:41 UTC · ответ · ❤0 — @0xDrVV Killing it brother 💪 — https://x.com/rektdiomedes/status/2126733149891969300
+- 11-28 17:41 UTC · ответ · ❤0 — @hooeem "Try to live a life your 8 year old self would be proud of" 🤝 — https://x.com/rektdiomedes/status/2126733313796931788
+- 11-28 17:42 UTC · ответ · ❤3 — @QuotableCrypto @Ceazor7 We like the Ceazor :) — https://x.com/rektdiomedes/status/2126733494919287072
+- 11-28 17:43 UTC · ответ · ❤1 — @joshthedoyen Beautiful picture brother 🤝 — https://x.com/rektdiomedes/status/2126733650846773624
+- 11-28 17:50 UTC · ответ · ❤0 — @Xeer Gotta be protective of your mental bandwith 🤝 — https://x.com/rektdiomedes/status/2126735425129881912
+- 11-28 17:51 UTC · ответ · ❤0 — @roobzey Rest In Peace to the Big Guy 🤝 — https://x.com/rektdiomedes/status/2126735646836375878
+- 11-28 17:51 UTC · ответ · ❤1 — @Eli5defi @verdictexchange @acier @strikelabsapp @obzidian_ai @texelrun @runmothai @purpstrade @usepavilion @epochal Gud stuff Eli 💪 — https://x.com/rektdiomedes/status/2126735732475621436
+- 11-28 17:51 UTC · ответ · ❤1 — @protocol_fx 💪 — https://x.com/rektdiomedes/status/2126735869532831889
+- 11-28 17:52 UTC · ответ · ❤1 — @TJ_Bongiorno Dude its catastrophic man... — https://x.com/rektdiomedes/status/2126736008305869300
+- 11-28 17:53 UTC · ответ · ❤1 — @OldHollowTree 🤝 https://t.co/MlFzkPffqy — https://x.com/rektdiomedes/status/2126736369858887707
+- 11-28 17:54 UTC · ответ · ❤2 — @uttam_singhk https://t.co/yNhb7ceIXY — https://x.com/rektdiomedes/status/2126736501970977266
+- 11-28 17:55 UTC · ответ · ❤16 — @inversebrah https://t.co/x93cg1giL7 — https://x.com/rektdiomedes/status/2126736769068483039
+- 11-28 17:58 UTC · ответ · ❤0 — @thegreatdane269 If someone had the great big Gnomes book as a kid I know we're metaphysical brethren 🤝 (and if they watched David The Gnome as a kid too then we might as well be blood brothers) https — https://x.com/rektdiomedes/status/2126737540942266793
+- 11-28 20:40 UTC · ответ · ❤1 — @jedifractal Lol seriously — https://x.com/rektdiomedes/status/2126778185928806667
+- 11-28 20:41 UTC · ответ · ❤0 — @pierre_crypt0 Wholesome 🤝 — https://x.com/rektdiomedes/status/2126778537663226226
+- 11-28 20:42 UTC · ответ · ❤1 — @retardsgonnawin Gm 🤝 — https://x.com/rektdiomedes/status/2126778782589841465
+- 11-28 20:44 UTC · ответ · ❤1 — @socrypt Based 🤝 — https://x.com/rektdiomedes/status/2126779163562361178
+- 11-28 20:47 UTC · ответ · ❤9 — @wronguser000 I could see it... on the other hand could see the above already being priced in... total crypto market cap is miniscule currently anyway... But yeah I have def widened my frame of potent — https://x.com/rektdiomedes/status/2126780056458625525
+- 11-28 20:47 UTC · ответ · ❤3 — @wronguser000 Either way appreciate you posting this and will be fascinating to watch... — https://x.com/rektdiomedes/status/2126780158816497815
+- 11-28 20:48 UTC · ответ · ❤1 — @itstheghost Banger quote... — https://x.com/rektdiomedes/status/2126780397723730289
+- 11-28 20:50 UTC · ответ · ❤2 — @koreanjewcrypto Have only seen the trailer thus far but looks exquisite :) — https://x.com/rektdiomedes/status/2126780749202194496
+- 11-28 20:51 UTC · ответ · ❤2 — @andyyy 🤝 — https://x.com/rektdiomedes/status/2126781083802849746
+- 11-28 20:53 UTC · цитата · ❤1 — @DreamweaverOnX https://t.co/4YYaiP7WhP — https://x.com/rektdiomedes/status/2126781456911585533
+- 11-28 20:54 UTC · ответ · ❤1 — @binji_x This describes literally every late 20's person I know IRL... — https://x.com/rektdiomedes/status/2126781876065247258
+- 11-28 20:56 UTC · цитата · ❤0 — @binji_x Exactly man... Age 27-30 is where you either become normal and miserable or else embrace full-on schizo mode and find success/happiness: https://t.co/LSjSf5JRdA — https://x.com/rektdiomedes/status/2126782194580652327
+- 11-28 20:58 UTC · ответ · ❤1 — @thelawshorts Beautiful man... reminds me of where I grew up... — https://x.com/rektdiomedes/status/2126782775915110540
+- 11-28 21:00 UTC · ответ · ❤0 — @heyjxck_ Upwork, as boring as it sounds... Or maybe spamming affiliate links in Facebook groups or something :) Tempted to say something with social media but 3 months probably isn't long enough... — https://x.com/rektdiomedes/status/2126783303726539137
+- 11-28 21:03 UTC · ответ · ❤0 — @toplonging LFG man - greatest board game ever invented by a factor of 100x 🤝 — https://x.com/rektdiomedes/status/2126783961456361707
+- 11-28 21:05 UTC · ответ · ❤1 — @123skely I saw this post earlier today on my phone and I stopped scrolling for like 5 minutes and was filled with rage... You've legit radicalized me (against deadbeat uncles I guess)... — https://x.com/rektdiomedes/status/2126784596729806946
+- 11-28 21:06 UTC · ответ · ❤0 — @MetaCvx @aladdindao Nice save there ser 🤝 — https://x.com/rektdiomedes/status/2126784914427383822
+- 11-28 21:09 UTC · ответ · ❤1 — @KinorcKinorc Herald that mf lightning anon 🤝 — https://x.com/rektdiomedes/status/2126785457174573426
+- 11-28 21:10 UTC · ответ · ❤0 — @ben_kaplan23 Very true man... well said 🤝 — https://x.com/rektdiomedes/status/2126785820514255321
+- 11-28 21:10 UTC · репост · ❤0 — RT @ben_kaplan23: Reputation is everything It's a small fucking game we're in 2% of people in the U.S. are business owners 1% of that 2%… — https://x.com/rektdiomedes/status/2126785855893430690
+- 11-28 21:11 UTC · ответ · ❤2 — @dunleavy89 Yup... its very possible that AI indeed advances fast, but we humans still move very slow... Lots of inertia and ossification to overcome... — https://x.com/rektdiomedes/status/2126786190565425274
+- 11-28 21:14 UTC · цитата · ❤2 — @itstheghost https://t.co/UmVLr5Noht — https://x.com/rektdiomedes/status/2126786925805674608
+- 11-28 21:15 UTC · ответ · ❤2 — @richardnhsu We like the $PENDLE 💪 — https://x.com/rektdiomedes/status/2126787082727088572
+- 11-29 04:59 UTC · репост · ❤0 — RT @Stoiiic: the best possible shit you can do right now which will trickle down into every aspect of your life is to get into better shape… — https://x.com/rektdiomedes/status/2126903881825489355
+- 11-29 05:00 UTC · ответ · ❤1 — @Stoiiic 100% man. I started walking for 20 minutes after every meal a few years ago and now the idea of not doing so is just horrifying. No idea how anyone digests food otherwise. — https://x.com/rektdiomedes/status/2126904087799005415
+- 11-29 05:01 UTC · ответ · ❤0 — @marcusmoles Wholesome Molesy :) — https://x.com/rektdiomedes/status/2126904260357157150
+- 11-29 05:01 UTC · ответ · ❤0 — @koreanjewcrypto I've read the book like 10 times... absolutely love it man... — https://x.com/rektdiomedes/status/2126904379957785004
+- 11-29 05:02 UTC · ответ · ❤0 — @bowtiedfarmer Beastly man 💪 — https://x.com/rektdiomedes/status/2126904732245762221
+- 11-29 05:03 UTC · ответ · ❤0 — @Wajahat $DXY up explains a lot man... — https://x.com/rektdiomedes/status/2126904919836049714
+- 11-29 05:06 UTC · ответ · ❤0 — @LouisCooper_ Imagine not following people who comment regularly on your post smh... — https://x.com/rektdiomedes/status/2126905550235640102
+- 11-29 05:09 UTC · ответ · ❤0 — @e_nomics_ Whole thing is collapsing man... everyone who can is just switching to a high deductible catastrophic at this point... Although you're still stuck paying taxes to give free healthcare to th — https://x.com/rektdiomedes/status/2126906339456946243
+- 11-29 05:10 UTC · ответ · ❤0 — @OldHollowTree Thank you for helping the bees make their honey man :) — https://x.com/rektdiomedes/status/2126906708052033889
+- 11-29 05:19 UTC · ответ · ❤1 — @llamaonthebrink Well said... — https://x.com/rektdiomedes/status/2126908789005705443
+- 11-29 05:22 UTC · ответ · ❤1 — @degengambleh Fr :) — https://x.com/rektdiomedes/status/2126909590008656060
+- 11-29 05:24 UTC · ответ · ❤0 — @blendino Well said 🤝 — https://x.com/rektdiomedes/status/2126910065193959454
+- 11-29 05:26 UTC · ответ · ❤0 — @OldHollowTree Give me all of those + the Gnomes book and we're in business 🤝 https://t.co/sGoKouobTg — https://x.com/rektdiomedes/status/2126910645979492686
+- 11-29 05:26 UTC · репост · ❤0 — RT @samuraix: success is a habit — https://x.com/rektdiomedes/status/2126910700140564811
+- 11-29 05:27 UTC · ответ · ❤0 — @TJ_Bongiorno Will probably beat my $ETH bags 🤝 — https://x.com/rektdiomedes/status/2126910837587583332
+- 11-29 05:28 UTC · ответ · ❤1 — @bright_125 Will keep my eyes peeled for you man 🤝 — https://x.com/rektdiomedes/status/2126911249216610360
+- 11-29 05:29 UTC · ответ · ❤1 — @Langerius Well said man 🤝 — https://x.com/rektdiomedes/status/2126911462736089138
+- 11-29 05:31 UTC · ответ · ❤1 — @AzFlin Actually just read it it says "Every American child under 18 with a valid Social Security number already has an account in their name." — https://x.com/rektdiomedes/status/2126912031756280175
+- 11-29 05:33 UTC · ответ · ❤12 — @dcfgod Agreed man... am aware of the math but my mind still struggles to square with the exponential aspect... like I can feel the mental friction in real time lol... — https://x.com/rektdiomedes/status/2126912366000623866
+- 11-29 05:34 UTC · ответ · ❤1 — @sailaunderscore I feel this :) — https://x.com/rektdiomedes/status/2126912625976168747
+- 11-29 05:35 UTC · ответ · ❤1 — @benroy I still read a couple newsletters but my mind just prefers the 'liveness' and 'interactiveness' of social media... Whether or not its a good thing I think its clear at this point that social m — https://x.com/rektdiomedes/status/2126913020102328779
+- 11-29 05:40 UTC · ответ · ❤0 — Agreed man... is a fascinating tangent to the overall phone/social media question... I listen to something about 5-6 hours a day... usually like 1-2 hours of actual focused listening/watching... 2-3 h — https://x.com/rektdiomedes/status/2126914196172349784
+- 11-29 05:40 UTC · репост · ❤0 — RT @Bitcoineo: Trying to go from 12h a day with airpods on to 5. This is hard because they’re my painkillers. They help me get rid of bor… — https://x.com/rektdiomedes/status/2126914226824663040
+- 11-29 05:40 UTC · ответ · ❤0 — @Bitcoineo This - 100% 🤝 — https://x.com/rektdiomedes/status/2126914288673587415
 
-### @0xSammy — 9
-- 11-27 08:52 UTC · ответ · ❤0 — @Leonis237 Time to catch up — https://x.com/0xSammy/status/2126237795106852929
-- 11-27 09:05 UTC · репост · ❤0 — RT @profitbykarim: Let's go 📈📈📈 AI is the worst it'll ever be, love that. Already seeing it in credit scoring and KYC automation, next 12 m… — https://x.com/0xSammy/status/2126240982954021327
-- 11-27 09:08 UTC · ответ · ❤0 — @Evan_ss6 😂 — https://x.com/0xSammy/status/2126241800197382493
-- 11-27 09:10 UTC · ответ · ❤1 — @brian_armstrong Banger — https://x.com/0xSammy/status/2126242216251117964
-- 11-27 13:15 UTC · ответ · ❤0 — @CryptoKage 😂 — https://x.com/0xSammy/status/2126304010647052447
-- 11-27 13:16 UTC · ответ · ❤1 — @DimkatG Could be pretty divisive — https://x.com/0xSammy/status/2126304068629082211
-- 11-27 13:39 UTC · ответ · ❤1 — @BBCBreaking Did they delete the U.K. pension records? It’s not as if people have been paying into this their entire life — https://x.com/0xSammy/status/2126309926452818333
-- 11-27 13:43 UTC · ответ · ❤2 — @onchainmo Ha I did this with Moon Boots Emptied the stock in Sports Direct for £4.99 each and sold them on eBay for £15 a pop Information arbitrage in the early 2000s — https://x.com/0xSammy/status/2126310929575166023
-- 11-27 13:43 UTC · ответ · ❤0 — @Pentosh1 Gm — https://x.com/0xSammy/status/2126310987573932328
+### @Route2FI — 1
+- 11-28 16:07 UTC · пост · ❤414 — Earlier in life, I used to wonder why rich people kept working when they didn’t have to. Now I understand that the people who have the mindset to get wealthy in the first place prevent you from ever s — https://x.com/Route2FI/status/2126709520881557998
+
+### @0xSammy — 30
+- 11-28 08:30 UTC · цитата · ❤2891 — P = NP https://t.co/M4fy5f5htM — https://x.com/0xSammy/status/2126594563976380418
+- 11-28 08:30 UTC · ответ · ❤3 — @WatcherGuru FTX of this cycle? 👀 — https://x.com/0xSammy/status/2126594665025769604
+- 11-28 08:32 UTC · ответ · ❤0 — @TraderTurtle69 Pimpin’ — https://x.com/0xSammy/status/2126594986162753550
+- 11-28 08:53 UTC · ответ · ❤3 — @Zun2025 solid solution, math checks out — https://x.com/0xSammy/status/2126600277726044374
+- 11-28 12:08 UTC · ответ · ❤1 — @7777chu 😭 — https://x.com/0xSammy/status/2126649389045157997
+- 11-28 12:08 UTC · ответ · ❤23 — @NaturalIntelli4 Imagine millions of ancient untouched wallets all emptied to try fly under the radar 👀 — https://x.com/0xSammy/status/2126649487276040465
+- 11-28 12:09 UTC · цитата · ❤26 — Fair point: https://t.co/sutU6BVhd8 — https://x.com/0xSammy/status/2126649622001275029
+- 11-28 12:31 UTC · репост · ❤0 — RT @DAHHEADBOY: crypto is so back https://t.co/ULQthHoFl2 — https://x.com/0xSammy/status/2126655121669140870
+- 11-28 12:31 UTC · ответ · ❤1 — @DAHHEADBOY 😂 — https://x.com/0xSammy/status/2126655135119970690
+- 11-28 12:31 UTC · цитата · ❤49 — Math checks out: https://t.co/s33der5rAz — https://x.com/0xSammy/status/2126655278414532990
+- 11-28 12:50 UTC · репост · ❤0 — RT @haitzu: With the current flight to quality across Bittensor, dTAO is clearly rewarding: - strong leadership - profitable product - t… — https://x.com/0xSammy/status/2126659929805324680
+- 11-28 12:50 UTC · ответ · ❤0 — @haitzu @0xarrash time to pay attention :) — https://x.com/0xSammy/status/2126659996473573662
+- 11-28 18:11 UTC · ответ · ❤0 — @AndrewAsksHow So you’re telling me an infographic compiled by grok bot is encouraging cancellation of your Claude subscription 😅 — https://x.com/0xSammy/status/2126740757453414575
+- 11-28 20:13 UTC · цитата · ❤1 — @OGDfarmer I’m logging off from this app, not sure what’s going on 😂 Sewer people = UFOs? https://t.co/uGPfXDhptk — https://x.com/0xSammy/status/2126771440653623615
+- 11-28 22:25 UTC · ответ · ❤0 — @skibipilled why hack a large obvious target when you can hack thousands of small balances that fly under the radar or have been forgotten about then nuke it and get out before the panic sets in — https://x.com/0xSammy/status/2126804586581107154
+- 11-28 22:28 UTC · цитата · ❤1 — Of course hackers target WOW + OSRS simultaneously... https://t.co/fKnslVUAKG https://t.co/OZqHA4RRcV — https://x.com/0xSammy/status/2126805544593686706
+- 11-28 22:32 UTC · цитата · ❤19 — What is going on?! First encryption concerns &amp; now hackers have targeted both WoW and RuneScape... both games have been taken offline simultaneously I really hope they don't hack our government re — https://x.com/0xSammy/status/2126806559468773507
+- 11-28 22:44 UTC · ответ · ❤1 — @0xShadmehr one can hope — https://x.com/0xSammy/status/2126809395514511872
+- 11-28 22:47 UTC · репост · ❤0 — RT @0xSammy: P = NP — https://x.com/0xSammy/status/2126810214485680319
+- 11-28 22:53 UTC · ответ · ❤1 — @DurantRaym93677 :) — https://x.com/0xSammy/status/2126811716646515019
+- 11-28 22:54 UTC · цитата · ❤3 — good take on the p = np debate for cryptography: https://t.co/0nyTmYAg57 — https://x.com/0xSammy/status/2126812108537102473
+- 11-28 22:55 UTC · ответ · ❤1 — @tradingtulips :) — https://x.com/0xSammy/status/2126812149272252610
+- 11-28 22:59 UTC · репост · ❤0 — RT @merv_0x: “Sir a second mmorpg has been hit” — https://x.com/0xSammy/status/2126813235299180569
+- 11-28 23:08 UTC · репост · ❤0 — RT @DiscGawlfer: The 0.00001% of the population who actually gets this and finds it funny — https://x.com/0xSammy/status/2126815445923860620
+- 11-28 23:08 UTC · ответ · ❤1 — @DiscGawlfer it's like a bat signal finding those like minded terminally online folk https://t.co/uqS7l0cnWz — https://x.com/0xSammy/status/2126815563926364311
+- 11-28 23:20 UTC · цитата · ❤1 — @DegenerateNews @Jagex WoW also both simultaneously... gamer hackers built different https://t.co/PQEsk2OujR — https://x.com/0xSammy/status/2126818531551727664
+- 11-28 23:38 UTC · ответ · ❤0 — @OGDfarmer i heard they're the new EL — https://x.com/0xSammy/status/2126823080852877723
+- 11-28 23:40 UTC · цитата · ❤27 — Crypto TAM just expanded &amp; the new exit liquidity is finally here https://t.co/3AwMWsqKxk — https://x.com/0xSammy/status/2126823546856808941
+- 11-28 23:41 UTC · ответ · ❤1 — @Jampzey you and me both — https://x.com/0xSammy/status/2126823943961190855
+- 11-28 23:42 UTC · ответ · ❤1 — @Jampzey how many billies — https://x.com/0xSammy/status/2126824026966241633
 
 ### @zeuuss_01 — 1
-- 11-27 15:24 UTC · цитата · ❤93 — F*cking crazy… one AI cat video just hit 65.4M views 🤯 → 75 posts → 502K followers → a course sold from the link in bio There are only two characters: Molly and her cat, Mr. Wobble. Every video shows  — https://x.com/zeuuss_01/status/2126336396700819544
+- 11-29 02:39 UTC · цитата · ❤0 — F*cking genius… 3.2M views on a video of 2 stick figures sitting on a couch 🤯 One page, nothing but stick figures: → 3.2M views → 2.8M views → 2.1M views → 9M+ across just 9 Reels No 3D, no fancy anim — https://x.com/zeuuss_01/status/2126868704256208910
 
-### @CryptoInsightsX — 1
-- 11-28 07:17 UTC · цитата · ❤1 — Daily Market Overview: EXTREME FEAR Nov 28, 2026 #BTC price trades around $59K In the past 24 hours, 100,239 traders(77.3% Long) liquidated. Total liquidations were $433.20M. #CryptoNews #Crypto bitco — https://x.com/CryptoInsightsX/status/2126576317151973736
+### @CryptoInsightsX — 3
+- 11-28 09:16 UTC · репост · ❤0 — RT @durov: 🚨 iPhone users are being hacked on a massive scale. If your iOS is even slightly outdated, all your data is at risk. Just open… — https://x.com/CryptoInsightsX/status/2126606076703576350
+- 11-28 13:18 UTC · пост · ❤2 — 500 days left until the next Bitcoin halving! ⏳ Are you bullish ? bitcoin:native https://t.co/L8MLB5VVK8 — https://x.com/CryptoInsightsX/status/2126666980346446070
+- 11-29 05:16 UTC · цитата · ❤1 — Daily Market Overview: EXTREME FEAR Nov 29, 2026 #BTC price trades around $59K In the past 24 hours, 60,855 traders(71.8% Long) liquidated. Total liquidations were $122.19M. #CryptoNews #Crypto bitcoi — https://x.com/CryptoInsightsX/status/2126908176763322618
 
-### @andrewtalksdefi — 130
-- 11-27 07:33 UTC · ответ · ❤0 — @nguyenthambt @zerufinance Love what Zeru is building here — https://x.com/andrewtalksdefi/status/2126217934884262378
-- 11-27 07:34 UTC · ответ · ❤0 — @abdulhakeemson0 Thanks for sharing this — https://x.com/andrewtalksdefi/status/2126218005856010686
-- 11-27 07:34 UTC · ответ · ❤0 — @oleribeonchain @FensoryApp This is how strategy testing should be done. — https://x.com/andrewtalksdefi/status/2126218204947050979
-- 11-27 07:35 UTC · ответ · ❤0 — @0xPeggy_ @zerufinance Zeru is making real impact here — https://x.com/andrewtalksdefi/status/2126218304838603076
-- 11-27 07:35 UTC · ответ · ❤0 — @Real_TShelby @LightchainAI Verifiable AI execution is a big step toward building trust in decentralized AI. — https://x.com/andrewtalksdefi/status/2126218406294585456
-- 11-27 07:36 UTC · ответ · ❤0 — @MrCryptoPandaa Keep pushing champ — https://x.com/andrewtalksdefi/status/2126218558233358787
-- 11-27 07:36 UTC · ответ · ❤0 — @Akanimo_dx @quipnetwork Love how quip keeps improving — https://x.com/andrewtalksdefi/status/2126218663149658341
-- 11-27 07:37 UTC · ответ · ❤0 — @Jvdcol Real estate and DeFi could be a powerful combination when done right. — https://x.com/andrewtalksdefi/status/2126218767449374961
-- 11-27 07:37 UTC · ответ · ❤0 — @Web3stunner_ @termix_ai Nice to see projects like this growing. — https://x.com/andrewtalksdefi/status/2126218865977786515
-- 11-27 07:38 UTC · ответ · ❤0 — @kengdaica @perptools Context and dates matter just as much as the tutorial itself. — https://x.com/andrewtalksdefi/status/2126219005543252393
-- 11-27 07:38 UTC · ответ · ❤0 — @rudolphhh2000 Utility like this drives mass adoption — https://x.com/andrewtalksdefi/status/2126219092763812110
-- 11-27 07:38 UTC · ответ · ❤0 — @oleribeonchain Gm Champ — https://x.com/andrewtalksdefi/status/2126219154575257673
-- 11-27 07:39 UTC · ответ · ❤0 — @mok4vi @MMIX_io This is the kind of RWA adoption worth paying attention to — https://x.com/andrewtalksdefi/status/2126219262603739482
-- 11-27 07:39 UTC · ответ · ❤0 — @0xPeggy_ @Acurast Gmmmm — https://x.com/andrewtalksdefi/status/2126219461166350784
-- 11-27 07:40 UTC · ответ · ❤0 — @SebyCore @rntprotocol Real borrowing demand driving yield is the part that matters here. — https://x.com/andrewtalksdefi/status/2126219572751605844
-- 11-27 07:40 UTC · ответ · ❤0 — @minji_defi @zerufinance Zeru is making real impact here — https://x.com/andrewtalksdefi/status/2126219658462105728
-- 11-27 07:41 UTC · ответ · ❤0 — @Akanimo_dx @primus_labs Primus is built different — https://x.com/andrewtalksdefi/status/2126219734630724093
-- 11-27 07:41 UTC · ответ · ❤1 — @khhoa79 @GeckoTerminal They’re building what the market truly needs — https://x.com/andrewtalksdefi/status/2126219833268183488
-- 11-27 07:42 UTC · ответ · ❤0 — @NKLinhzk @Cere_Bree paperwork always seems to take longer — https://x.com/andrewtalksdefi/status/2126219995763945530
-- 11-27 07:45 UTC · ответ · ❤1 — @SebyCore @rntprotocol USDC 19.78% APY looks juicy — https://x.com/andrewtalksdefi/status/2126220763816460539
-- 11-27 07:46 UTC · ответ · ❤0 — @hanzeey81 @perptools A real product with real impact — https://x.com/andrewtalksdefi/status/2126221038342082738
-- 11-27 07:46 UTC · ответ · ❤0 — @Ethanoshi @FensoryApp This is how you build trust in autonomous trading agents. — https://x.com/andrewtalksdefi/status/2126221199801819356
-- 11-27 07:47 UTC · ответ · ❤1 — @SebyCore Solana keeps pushing the boundaries of what AI agents can do onchain. — https://x.com/andrewtalksdefi/status/2126221408556425266
-- 11-27 08:03 UTC · ответ · ❤1 — @CaoMinhWeb3 @hoojafun Gm Champ — https://x.com/andrewtalksdefi/status/2126225306109534398
-- 11-27 08:05 UTC · пост · ❤87 — AI agents are moving beyond answering questions and executing tasks. They’re starting to create things. @termix_ai’s new Game Creation Agent on https://t.co/kt75V1MEzs is a good example. You simply de — https://x.com/andrewtalksdefi/status/2126225799816597516
-- 11-27 08:05 UTC · ответ · ❤0 — @Web3Niels Good morning Niels — https://x.com/andrewtalksdefi/status/2126225838622265640
-- 11-27 08:05 UTC · ответ · ❤1 — @theee_roman Top of the morning fam — https://x.com/andrewtalksdefi/status/2126225882000089473
-- 11-27 08:06 UTC · ответ · ❤1 — @jokersse3 Good morning Joker — https://x.com/andrewtalksdefi/status/2126226097029149080
-- 11-27 08:06 UTC · ответ · ❤0 — @tgd_duu Gm TGD — https://x.com/andrewtalksdefi/status/2126226138976723164
-- 11-27 08:07 UTC · ответ · ❤1 — @SherhanEth Happy Friday fren — https://x.com/andrewtalksdefi/status/2126226325744582984
-- 11-27 08:07 UTC · ответ · ❤1 — @SebyCore Happy Friday friend — https://x.com/andrewtalksdefi/status/2126226404886864324
-- 11-27 08:08 UTC · ответ · ❤0 — @favykul1 @IThinkItsArt Happy Friday champ — https://x.com/andrewtalksdefi/status/2126226615638344126
-- 11-27 08:08 UTC · ответ · ❤0 — @TedPillows Massive pump today ❤️ — https://x.com/andrewtalksdefi/status/2126226743723757574
-- 11-27 08:09 UTC · ответ · ❤0 — @hollyyy Gm Holly — https://x.com/andrewtalksdefi/status/2126226959390642527
-- 11-27 08:10 UTC · ответ · ❤0 — @Dan_et_ Gm Dan — https://x.com/andrewtalksdefi/status/2126227108435214355
-- 11-27 08:10 UTC · ответ · ❤1 — @axeodust @BoredApeYC @yugalabs Gm Gm — https://x.com/andrewtalksdefi/status/2126227253470363844
-- 11-27 08:16 UTC · ответ · ❤1 — @MrPraetorian @ProprXYZ Black Friday discount is a good opportunity to get started. — https://x.com/andrewtalksdefi/status/2126228653868757154
-- 11-27 08:17 UTC · ответ · ❤0 — @Stan_lee14 Patience is the key — https://x.com/andrewtalksdefi/status/2126228809254830536
-- 11-27 08:17 UTC · ответ · ❤0 — @mtaher_NFT Gm Mtaher — https://x.com/andrewtalksdefi/status/2126228857854316921
-- 11-27 08:17 UTC · ответ · ❤0 — @0xALTF4 Gm Fam — https://x.com/andrewtalksdefi/status/2126229012616024066
-- 11-27 08:18 UTC · ответ · ❤0 — @9FStudioArt Gm Champ — https://x.com/andrewtalksdefi/status/2126229046119825858
-- 11-27 08:18 UTC · ответ · ❤0 — @LucasWeb3_ Happy Friday fren — https://x.com/andrewtalksdefi/status/2126229109391163426
-- 11-27 08:19 UTC · ответ · ❤0 — @0xtega_ @1win Believe and it will happen💯💯 — https://x.com/andrewtalksdefi/status/2126229286927663386
-- 11-27 08:20 UTC · ответ · ❤1 — @SimonDesue Gm Simon — https://x.com/andrewtalksdefi/status/2126229768102412338
-- 11-27 08:21 UTC · ответ · ❤0 — @D_GREAT_EHMY @entropyIO Incentivizing research and education gives the community more reasons to get involved. — https://x.com/andrewtalksdefi/status/2126230000571441498
-- 11-27 08:25 UTC · ответ · ❤1 — @H1TMAN_ Position sizing is what keeps you in the game long enough to win. — https://x.com/andrewtalksdefi/status/2126231014137582069
-- 11-27 08:28 UTC · ответ · ❤1 — @dezydank Top of the morning fam — https://x.com/andrewtalksdefi/status/2126231684228288940
-- 11-27 08:28 UTC · ответ · ❤0 — @NalyMetaX Gm Naly — https://x.com/andrewtalksdefi/status/2126231718822654406
-- 11-27 08:29 UTC · ответ · ❤0 — @H1TMAN_ TGIF, have a great day fren — https://x.com/andrewtalksdefi/status/2126231812863402352
-- 11-27 08:29 UTC · ответ · ❤1 — @aisarcore Gm Aisar — https://x.com/andrewtalksdefi/status/2126231850033004922
-- 11-27 08:29 UTC · ответ · ❤1 — @rar3clover @primus_labs Privacy with verifiable control is exactly what institutional DeFi needs. — https://x.com/andrewtalksdefi/status/2126231986675015925
-- 11-27 08:35 UTC · ответ · ❤0 — @0xdavid55 Gm David — https://x.com/andrewtalksdefi/status/2126233542774636960
-- 11-27 08:37 UTC · ответ · ❤0 — @waleswoosh Gm Wale, happy Friday — https://x.com/andrewtalksdefi/status/2126233935977783460
-- 11-27 08:37 UTC · ответ · ❤1 — @Derick_Connect Happy Friday fren — https://x.com/andrewtalksdefi/status/2126234009084584379
-- 11-27 08:49 UTC · ответ · ❤1 — @mr_ferdiansah Gm Ferdi — https://x.com/andrewtalksdefi/status/2126236948108853711
-- 11-27 08:49 UTC · ответ · ❤0 — @Clintoncc_ Gm, happy Friday — https://x.com/andrewtalksdefi/status/2126237057596985651
-- 11-27 09:07 UTC · ответ · ❤0 — @MorkHood Gm Mork — https://x.com/andrewtalksdefi/status/2126241459091165617
-- 11-27 09:07 UTC · ответ · ❤1 — @GenuineDegen Gm genuine — https://x.com/andrewtalksdefi/status/2126241509770944916
-- 11-27 09:07 UTC · ответ · ❤0 — @0xfrigg Gm Frigg — https://x.com/andrewtalksdefi/status/2126241567417434450
-- 11-27 09:10 UTC · ответ · ❤1 — @CoinMarketCap Gm Gm — https://x.com/andrewtalksdefi/status/2126242260899504485
-- 11-27 09:10 UTC · ответ · ❤1 — @WatcherGuru Send it higher — https://x.com/andrewtalksdefi/status/2126242327408603554
-- 11-27 09:57 UTC · ответ · ❤1 — @kaban4ik61 Gm Arturka — https://x.com/andrewtalksdefi/status/2126254088044098020
-- 11-27 09:57 UTC · ответ · ❤1 — @SatoshiFlipper Gm Satoshi — https://x.com/andrewtalksdefi/status/2126254176359330275
-- 11-27 15:27 UTC · пост · ❤41 — So real https://t.co/tsLM8kzNFk — https://x.com/andrewtalksdefi/status/2126337046562369804
-- 11-27 15:32 UTC · репост · ❤0 — RT @andrewtalksdefi: AI agents are moving beyond answering questions and executing tasks. They’re starting to create things. @termix_ai’… — https://x.com/andrewtalksdefi/status/2126338281474294034
-- 11-27 16:22 UTC · ответ · ❤2 — @WatcherGuru What’s happening now — https://x.com/andrewtalksdefi/status/2126350896594342149
-- 11-27 16:22 UTC · ответ · ❤2 — @WatcherGuru Crazy, another dip again — https://x.com/andrewtalksdefi/status/2126350974562578496
-- 11-28 06:29 UTC · ответ · ❤0 — @rar3clover Morning King — https://x.com/andrewtalksdefi/status/2126564039408996444
-- 11-28 06:29 UTC · ответ · ❤0 — @Realboybr Gm Realboy — https://x.com/andrewtalksdefi/status/2126564226500100184
-- 11-28 06:30 UTC · ответ · ❤0 — @keenn_eth Gm Kenn — https://x.com/andrewtalksdefi/status/2126564261132427620
-- 11-28 06:30 UTC · пост · ❤23 — Gm Famz Happy Weekend 🫶 https://t.co/3xviCKEe7P — https://x.com/andrewtalksdefi/status/2126564446353096827
-- 11-28 06:30 UTC · ответ · ❤1 — @LaCryptoMonkey Good morning Monkey — https://x.com/andrewtalksdefi/status/2126564481186841040
-- 11-28 06:31 UTC · ответ · ❤0 — @selor Gm Selor — https://x.com/andrewtalksdefi/status/2126564726868210002
-- 11-28 06:32 UTC · ответ · ❤1 — @web3_Salem Good morning Salem — https://x.com/andrewtalksdefi/status/2126564808241909955
-- 11-28 06:32 UTC · ответ · ❤0 — @0xaegon_nft Happy weekend fam — https://x.com/andrewtalksdefi/status/2126564844170363170
-- 11-28 06:32 UTC · ответ · ❤0 — @xleeking @magicmarkets Checkin this out now — https://x.com/andrewtalksdefi/status/2126564984914149605
-- 11-28 06:33 UTC · ответ · ❤0 — @Goboovi Gm Gobovi — https://x.com/andrewtalksdefi/status/2126565051494490119
-- 11-28 06:33 UTC · ответ · ❤0 — @JordanOnChain Gm Jordan — https://x.com/andrewtalksdefi/status/2126565093639131562
-- 11-28 06:33 UTC · ответ · ❤0 — @Bdigital17 Gm Fren — https://x.com/andrewtalksdefi/status/2126565153248526344
-- 11-28 06:33 UTC · ответ · ❤0 — @cody_cooked Gm CODY — https://x.com/andrewtalksdefi/status/2126565197233951081
-- 11-28 06:34 UTC · ответ · ❤0 — @mahsa_tin Gm Mahsa — https://x.com/andrewtalksdefi/status/2126565386930004268
-- 11-28 06:35 UTC · ответ · ❤0 — @xleeking Happy weekend fam — https://x.com/andrewtalksdefi/status/2126565515489595748
-- 11-28 06:35 UTC · ответ · ❤0 — @0xtega_ Have a great day brother — https://x.com/andrewtalksdefi/status/2126565568245276765
-- 11-28 06:35 UTC · ответ · ❤0 — @RebirthWeb3 Morning Rebirth — https://x.com/andrewtalksdefi/status/2126565716484825531
-- 11-28 06:35 UTC · ответ · ❤0 — @KongBTC Gm Kong — https://x.com/andrewtalksdefi/status/2126565753339924493
-- 11-28 06:36 UTC · ответ · ❤1 — @SebyCore Gm SebyG — https://x.com/andrewtalksdefi/status/2126565826702499939
-- 11-28 06:38 UTC · ответ · ❤0 — @JoeOnMotion Gm Joe — https://x.com/andrewtalksdefi/status/2126566325770457203
-- 11-28 06:41 UTC · ответ · ❤0 — @EhDhizy Gm Creek — https://x.com/andrewtalksdefi/status/2126567018019082304
-- 11-28 06:41 UTC · ответ · ❤0 — @0xHedCrypto Morning fam — https://x.com/andrewtalksdefi/status/2126567051128926376
-- 11-28 06:41 UTC · ответ · ❤0 — @gfon_wolf @CubistHood Gm, happy weekend — https://x.com/andrewtalksdefi/status/2126567138785657334
-- 11-28 06:41 UTC · ответ · ❤1 — @SimonDesue Gm Simon, have a great day — https://x.com/andrewtalksdefi/status/2126567190732148874
-- 11-28 06:42 UTC · ответ · ❤0 — @only1beniory Gm Johnny — https://x.com/andrewtalksdefi/status/2126567339617292640
-- 11-28 06:42 UTC · ответ · ❤0 — @Jvdcol Happy weekend fren — https://x.com/andrewtalksdefi/status/2126567411532919253
-- 11-28 06:42 UTC · ответ · ❤0 — @Roberth00069 Gm, happy weekend — https://x.com/andrewtalksdefi/status/2126567448702750911
-- 11-28 06:43 UTC · ответ · ❤0 — @DMLDeFi Gm DML — https://x.com/andrewtalksdefi/status/2126567550079148540
-- 11-28 06:44 UTC · ответ · ❤0 — @cryptansha Happy weekend Julia — https://x.com/andrewtalksdefi/status/2126567972877619649
-- 11-28 06:46 UTC · ответ · ❤0 — @mooddyor Gm Champ — https://x.com/andrewtalksdefi/status/2126568380731928667
-- 11-28 06:47 UTC · ответ · ❤1 — @WatcherGuru @OxGambino $WLFI down, Lmaoo — https://x.com/andrewtalksdefi/status/2126568635548495986
-- 11-28 06:47 UTC · ответ · ❤1 — @oleribeonchain Gm Gm — https://x.com/andrewtalksdefi/status/2126568701227114862
-- 11-28 06:47 UTC · ответ · ❤0 — @tgd_duu Morning Fam — https://x.com/andrewtalksdefi/status/2126568748442353871
-- 11-28 06:48 UTC · ответ · ❤1 — @Derick_Connect Gm Derick — https://x.com/andrewtalksdefi/status/2126568810756853778
-- 11-28 06:48 UTC · ответ · ❤0 — @mtaher_NFT Happy weekend Mtaher — https://x.com/andrewtalksdefi/status/2126568866490851564
-- 11-28 06:48 UTC · ответ · ❤0 — @H1TMAN_ Gm Fam, happy weekend — https://x.com/andrewtalksdefi/status/2126568913324646754
-- 11-28 06:48 UTC · ответ · ❤0 — @mok4vi Gm Moka — https://x.com/andrewtalksdefi/status/2126568946966974542
-- 11-28 06:55 UTC · ответ · ❤1 — @Web3Erfann @IThinkItsArt Grand Rising Champ — https://x.com/andrewtalksdefi/status/2126570776279019559
-- 11-28 06:56 UTC · ответ · ❤0 — @GenuineDegen Happy weekend fam — https://x.com/andrewtalksdefi/status/2126570858118328750
-- 11-28 06:57 UTC · ответ · ❤0 — @peach_onchain Gm, happy weekend — https://x.com/andrewtalksdefi/status/2126571115543683186
-- 11-28 07:03 UTC · ответ · ❤1 — @OvoOnoETH @ClayStonKz Good morning Ovoono — https://x.com/andrewtalksdefi/status/2126572786764091526
-- 11-28 07:04 UTC · ответ · ❤0 — @Wealthqueen Gm Queen — https://x.com/andrewtalksdefi/status/2126572852912546085
-- 11-28 07:04 UTC · ответ · ❤0 — @web3_Salem Gm Salem — https://x.com/andrewtalksdefi/status/2126572976686473513
-- 11-28 07:04 UTC · ответ · ❤0 — @rar3clover Happy weekend fam — https://x.com/andrewtalksdefi/status/2126573013164261503
-- 11-28 07:05 UTC · ответ · ❤0 — @jayjaynft4 Gm JayJay — https://x.com/andrewtalksdefi/status/2126573094491844910
-- 11-28 07:05 UTC · ответ · ❤0 — @kore_vs_ Gm gm — https://x.com/andrewtalksdefi/status/2126573234824912897
-- 11-28 07:06 UTC · ответ · ❤0 — @waleed_awc Gm Waleed — https://x.com/andrewtalksdefi/status/2126573396712456496
-- 11-28 07:06 UTC · ответ · ❤1 — @0xdavid55 Gm David — https://x.com/andrewtalksdefi/status/2126573490694242436
-- 11-28 07:07 UTC · ответ · ❤0 — @Aris_K_182 Good morning Arisu — https://x.com/andrewtalksdefi/status/2126573652413968727
-- 11-28 07:07 UTC · ответ · ❤0 — @MetaBaz7 Gm Baz — https://x.com/andrewtalksdefi/status/2126573782429011987
-- 11-28 07:08 UTC · ответ · ❤0 — @Jamo__1 Morning Jamo — https://x.com/andrewtalksdefi/status/2126573864675164443
-- 11-28 07:08 UTC · ответ · ❤0 — @_DI_DAN Gm Dee — https://x.com/andrewtalksdefi/status/2126573891057225833
-- 11-28 07:08 UTC · ответ · ❤0 — @mizan_717 Happy weekend Mizan — https://x.com/andrewtalksdefi/status/2126573954642882846
-- 11-28 07:08 UTC · ответ · ❤0 — @BigBg02 Gm Gm — https://x.com/andrewtalksdefi/status/2126574052240146502
-- 11-28 07:09 UTC · ответ · ❤0 — @450bxi Gm Sarkar. Happy weekend — https://x.com/andrewtalksdefi/status/2126574166606323802
-- 11-28 07:16 UTC · ответ · ❤0 — @doze_web3 Gm, happy weekend — https://x.com/andrewtalksdefi/status/2126575903060713862
-- 11-28 07:16 UTC · ответ · ❤0 — @BeeFarig Morning Farig — https://x.com/andrewtalksdefi/status/2126575956055757217
-- 11-28 07:16 UTC · ответ · ❤0 — @OzzyChina Gm Ozzy — https://x.com/andrewtalksdefi/status/2126575990436421833
-- 11-28 07:16 UTC · ответ · ❤1 — @Lhzzr Happy weekend fam — https://x.com/andrewtalksdefi/status/2126576029284131094
-- 11-28 07:17 UTC · ответ · ❤0 — @RealJackPoor Gm Jack, happy weekend — https://x.com/andrewtalksdefi/status/2126576104240460262
-- 11-28 07:17 UTC · ответ · ❤0 — @Sasuke101v Grand Rising sasuke — https://x.com/andrewtalksdefi/status/2126576240496726382
-- 11-28 07:18 UTC · ответ · ❤0 — @6coo6 @BoredApeYC Gm Gm — https://x.com/andrewtalksdefi/status/2126576396189241569
-- 11-28 07:18 UTC · ответ · ❤0 — @vibesoll Gm Vibes — https://x.com/andrewtalksdefi/status/2126576501675942328
+### @andrewtalksdefi — 6
+- 11-28 08:23 UTC · ответ · ❤0 — @woryinX Gm Woryin — https://x.com/andrewtalksdefi/status/2126592793661362391
+- 11-28 08:23 UTC · ответ · ❤1 — @MrPraetorian @BitunixOfficial Top of the morning fam — https://x.com/andrewtalksdefi/status/2126592873097507152
+- 11-28 08:23 UTC · ответ · ❤0 — @AstaWeb3 Gm Asta — https://x.com/andrewtalksdefi/status/2126592929191915621
+- 11-28 08:24 UTC · ответ · ❤4 — @0xSofiya Good morning Sofiya — https://x.com/andrewtalksdefi/status/2126592984909238273
+- 11-28 08:24 UTC · ответ · ❤0 — @kozei Gm Kozei — https://x.com/andrewtalksdefi/status/2126593012897914951
+- 11-28 16:05 UTC · ответ · ❤7 — @WatcherGuru @TrueGemHunter Trump family dumping on us.. — https://x.com/andrewtalksdefi/status/2126709036469142001
 
-### @lookonchain — 9
-- 11-27 09:27 UTC · пост · ❤339 — Whale "0x69b5" bought the dip 6 days ago, buying 9,425 $ETH ($15.08M) at an average price of $1,600. Over the past hour, he sold it all at $1,733, making $1.25M in profit! https://t.co/QK3wJsEfUu http — https://x.com/lookonchain/status/2126246597474574692
-- 11-27 12:53 UTC · цитата · ❤585 — AguilaTrades(@AguilaTrades) just opened a 40x long on 2,000 $BTC ($122.9M)! Liquidation price: $59,101.24 https://t.co/OjWfBp9LVU https://t.co/gOS9FSgZHe — https://x.com/lookonchain/status/2126298298546065448
-- 11-27 15:38 UTC · пост · ❤120 — Nov 27 Update: #Bitcoin ETFs: 1D NetFlow: -323 $BTC(-$19.81M)🔴 7D NetFlow: -31,890 $BTC(-$1.96B)🔴 #Ethereum ETFs: 1D NetFlow: +23 $ETH(+$39.75K)🟢 7D NetFlow: -171,634 $ETH(-$294.93M)🔴 https://t.co/q14 — https://x.com/lookonchain/status/2126339781525401836
-- 11-27 15:50 UTC · цитата · ❤335 — As the market dropped, Aguila Trades (@AguilaTrades) closed all his longs on 2,440 $BTC ($150M), taking a $3.5M+ loss. https://t.co/jaJBeXPhew https://t.co/PGO1Ws0oEU https://t.co/rgZ5X5Qrv8 — https://x.com/lookonchain/status/2126342896865730916
-- 11-28 01:50 UTC · пост · ❤286 — WLFI(@worldlibertyfi) sold 10,600 $ETH($17.58M) and 1,378 $mETH($2.48M) 4 hours ago. https://t.co/eTLJ42dxV3 https://t.co/lJkayv2AjL — https://x.com/lookonchain/status/2126493856640413993
-- 11-28 02:00 UTC · пост · ❤162 — dogeftw.sol unstaked 527,861 $SOL ($37.21M) 10 hours ago and then deposited 144,464 $SOL ($10.32M) into #FalconX to sell. https://t.co/BSYX2WLG1B https://t.co/bHgY1xxgiy — https://x.com/lookonchain/status/2126496428176666801
-- 11-28 06:49 UTC · пост · ❤50 — Trader 0x70a0 on @Aster_DEX is up $4.3M in just 10 days! He opened a 2x long on 4.41M $BTW ($6.15M) 10 days ago and is now sitting on $4.3M in unrealized profit, with a 139.85% ROI! https://t.co/VT5N9 — https://x.com/lookonchain/status/2126569097995698349
-- 11-28 06:58 UTC · пост · ❤70 — Meet 0x0488, a big gambler on #Hyperliquid! Over the past 16 days, he has made 52 trades on $BTC with a 52% win rate, earning a total profit of $3.4M. He has now opened another 12x short on 1,000 $BTC — https://x.com/lookonchain/status/2126571407312306649
-- 11-28 07:20 UTC · пост · ❤34 — Not every #BitcoinOG is a whale! A wallet just woke up after more than 16 years of inactivity and moved its entire balance — just 0.05 $BTC ($3K)! https://t.co/VIZQTk5Ppv https://t.co/58w7NqXEjb — https://x.com/lookonchain/status/2126576967470436693
+### @lookonchain — 3
+- 11-29 03:20 UTC · пост · ❤203 — WLFI treasury company ALT5 Sigma deposited 3.58B $WLFI ($60.95M) into #BitGo, then withdrew the same amount. ALT5 Sigma acquired 7.28B $WLFI at $0.20 per token and is now sitting on an unrealized loss — https://x.com/lookonchain/status/2126878883962302555
+- 11-29 03:25 UTC · пост · ❤146 — A newly created wallet (t1SPke) withdrew 5,000 $ZEC($3.62M) from #Binance 16 hours ago. https://t.co/BwUCwpl9Qp https://t.co/2mSbVMo3Ul — https://x.com/lookonchain/status/2126880258670698715
+- 11-29 05:30 UTC · пост · ❤209 — IBS (@pots_money) was hacked! 40 minutes ago, the hacker minted 1B ibs-3:native tokens and dumped them all for 5.71M $USDT. https://t.co/w4z0g5wfGX https://t.co/ve5rB4L9id — https://x.com/lookonchain/status/2126911541073363403
 
 ### @zachxbt — 0
 Постов в окне нет.
 
-### @DegenerateNews — 18
-- 11-27 12:06 UTC · пост · ❤108 — 🔥 NEW: @telegram IS TESTING AUTOMATIC $GRAM TO STARS CONVERSION IN ANDROID BETA - ALLOWING USERS TO BUY STARS-LISTED NFT GIFTS DIRECTLY FROM GRAM WALLET STARS ARE TELEGRAM'S IN-APP CURRENCY FOR DIGITA — https://x.com/DegenerateNews/status/2126286469018833246
-- 11-27 13:19 UTC · пост · ❤43 — 🤔 NEW: $BTC'S 90-DAY CORRELATION WITH GOLD HIT AN ALL-TIME HIGH OF 0.56 - PER @galaxyhq’S @intangiblecoins IT HAS HELD NEAR RECORD LEVELS SINCE OCTOBER, SITTING AT 0.54 AS OF NOV 23 - NEARLY 5X ITS 0. — https://x.com/DegenerateNews/status/2126305009881031068
-- 11-27 13:34 UTC · пост · ❤113 — 🔥 NEW: @binance PLANS TO LAUNCH A TOKENIZED IPO PROGRAM AS PART OF ITS RWA PUSH - CO-CEO @heyibinance SAID IN BANGKOK SHE SAID THE TRADFI-STYLE PROCESS WILL OFFICIALLY LAUNCH ONCE REGULATORS APPROVE U — https://x.com/DegenerateNews/status/2126308572653035727
-- 11-27 13:44 UTC · пост · ❤91 — 🤔 NEW: $BTC WHALES HAVE ADDED 121,117 $BTC THIS Q4 INTO A 29.5% PRICE DROP - ACCORDING TO ONCHAIN ANALYTICS FIRM @cryptoquant_com ADDRESSES HOLDING 1K–10K $BTC SOLD IN 7 OF THE LAST 9 Q4S BEFORE THIS  — https://x.com/DegenerateNews/status/2126311294399881246
-- 11-27 13:47 UTC · пост · ❤134 — 🤔 NEW: $BTC BUYERS HAVE BUILT THE STRONGEST BID SUPPORT FLOOR SINCE AUGUST BETWEEN $50K AND $58K - PER @glassnode IT SAID BREAKING THROUGH THE DENSE CLUSTER OF BIDS WOULD REQUIRE AGGRESSIVE SELL PRESS — https://x.com/DegenerateNews/status/2126311853538045959
-- 11-27 16:45 UTC · пост · ❤84 — 📉 BREAKING: $XMR DROPS BELOW $400 FOR THE FIRST TIME IN 104 DAYS - DOWN 10%+ IN 24 HOURS https://t.co/KLMjpq9sp7 — https://x.com/DegenerateNews/status/2126356859535634654
-- 11-27 18:08 UTC · пост · ❤96 — 🤔 NEW: OUTGOING HARDWARE WALLET @Ledger CTO @P3b7_ FLAGS A NEW PAPER SHOWING A CRACK IN ECC - MATH SECURING CRYPTO WALLETS - USING AN AI LAB @OpenAI RESULT UNDER REVIEW HE SAYS REAL-WORLD IMPACT IS "E — https://x.com/DegenerateNews/status/2126377636624744687
-- 11-27 19:02 UTC · пост · ❤64 — 🔥 NEW: FTX FOUNDER @SBF_FTX REACTS "NOT BAD!" TO A FREESBF FACT-CHECK OF @netflix'S FTX SERIES "THE ALTRUISTS" @binance CO-FOUNDER @cz_binance PREVIOUSLY CALLED THE SHOW "INSANE" AND "COMPLETE BS" OVE — https://x.com/DegenerateNews/status/2126391188957860097
-- 11-27 19:16 UTC · пост · ❤230 — NEW: $14B+ CRYPTO ASSET MANAGER @Bitwise NOW HAS OVER 6.5 MILLION $HYPE STAKED TO ITS VALIDATORS AFTER ADDING "A FEW MILLION MORE" THIS WEEK - CEO @HHorsley SAYS https://t.co/O57Td0bz9M — https://x.com/DegenerateNews/status/2126394778606551394
-- 11-27 21:00 UTC · пост · ❤81 — 🔥 NEW: A WALLET LABELED BY ARKHAM AS TRUMP-BACKED DEFI PROJECT @worldlibertyfi SOLD 1,378 $METH FOR 2.49M $USD1 IN 30 MINUTES IN THE SAME WAVE, IT SOLD 10,600 $ETH FOR 17.58M $USDC - EMPTYING THAT WAL — https://x.com/DegenerateNews/status/2126420902263021855
-- 11-27 22:08 UTC · пост · ❤218 — 💥 NEW: QUANTUM PROFESSOR SCOTT AARONSON SAYS HE HAS "SPECIFIC INFORMATION" AI LABS WILL SOON RELEASE A "MAJOR BREAKTHROUGH IN THEORETICAL CRYPTANALYSIS" HE SAYS IT POSES NO "IMMINENT DANGER" TO DEPLOY — https://x.com/DegenerateNews/status/2126438055125144048
-- 11-27 23:05 UTC · пост · ❤208 — 🚨 BREAKING: @telegram CEO @durov WARNS "IPHONE USERS ARE BEING HACKED ON A MASSIVE SCALE" SAYS "JUST OPENING A WEBSITE CAN BE ENOUGH" ON OUTDATED IOS TELEGRAM IS NOW SENDING WARNINGS TO USERS ON OLDER — https://x.com/DegenerateNews/status/2126452404237516808
-- 11-27 23:46 UTC · пост · ❤142 — 🚨 NEW: SOLANA CLIENT DEVELOPER @anza_xyz TELLS ALL MAINNET VALIDATORS TO UPGRADE TO "URGENT" AGAVE V4.4.2 NOW - “DON'T WAIT" https://t.co/5cj7ccY6UD — https://x.com/DegenerateNews/status/2126462799622926368
-- 11-28 01:35 UTC · пост · ❤41 — 🤔 NEW: CARDANO FOUNDER @IOHK_Charles SAYS "WE AREN'T GOING TO FIND P=NP. THE UNIVERSE WOULD FALL APART" IF P=NP WERE PROVEN, A PRIVATE KEY COULD BE WORKED OUT FROM ITS PUBLIC ADDRESS, BREAKING THE SEC — https://x.com/DegenerateNews/status/2126490092936253792
-- 11-28 03:39 UTC · пост · ❤26 — 🚨 NEW: @SafePal SAYS ITS AUGUST BREACH ALSO EXPOSED CUSTOMERS' NAMES, EMAIL ADDRESSES, COUNTRIES, ORDER IDS AND PRODUCTS PURCHASED - WARNS OF PHISHING EMAILS AND LETTERS FAKING FIRMWARE UPDATES https: — https://x.com/DegenerateNews/status/2126521231512088948
-- 11-28 04:47 UTC · пост · ❤223 — 🚨 BREAKING: US REGULATORS SHUT DOWN UNITED FIDELITY BANK - A $5.9 BILLION LENDER WITH 22 BRANCHES - IN THE BIGGEST US BANK FAILURE SINCE REPUBLIC FIRST BANK IN APRIL 2024 FIRST CITIZENS IS TAKING OVER — https://x.com/DegenerateNews/status/2126538559385477584
-- 11-28 05:13 UTC · пост · ❤371 — 📉 BREAKING: TRUMP-BACKED @worldlibertyfi'S $WLFI DUMPS 40% IN 14 MINUTES - CRASHING FROM $0.035 TO $0.021 https://t.co/EeJkPUak9p — https://x.com/DegenerateNews/status/2126544877123182615
-- 11-28 05:56 UTC · пост · ❤170 — 📉 BREAKING: TRUMP-BACKED WORLD LIBERTY FINANCIAL'S $WLFI DUMPS 48% IN 85 MINUTES - CRASHING FROM $0.035 TO $0.018 https://t.co/SPiJwF0dP5 — https://x.com/DegenerateNews/status/2126555820427038867
+### @DegenerateNews — 10
+- 11-28 07:36 UTC · пост · ❤256 — 🔥 NEW: TRON FOUNDER @justinsuntron CALLS ON EXCHANGES AND REGULATORS TO DELIST TRUMP-BACKED DEFI PROJECT @worldlibertyfi'S $WLFI AND $USD1 IMMEDIATELY CLAIMS TEAM MEMBERS HAVE BEGUN "MASS-DELETING SOC — https://x.com/DegenerateNews/status/2126580969260150982
+- 11-28 12:43 UTC · пост · ❤143 — ⚡ NEW: TRUMP-BACKED DEFI PROJECT @worldlibertyfi SAYS IT HAD "NO INVOLVEMENT" AFTER CRYPTO EXCHANGE @binance AUTO-CLOSED $WLFI PERP POSITIONS OVERNIGHT, LONGS AND SHORTS SAYS SOME PROFITABLE POSITIONS — https://x.com/DegenerateNews/status/2126658256030367895
+- 11-28 13:01 UTC · пост · ❤170 — 🔥 NEW: FORMER FTX COO @ConstanceWaing SAYS TRON FOUNDER @justinsuntron OFFERED $4B IN LIQUIDITY BACKED BY FTX'S VENTURE PORTFOLIO SAYS IT CAME 10 MINUTES AFTER SBF NAMED JOHN RAY CEO, AND SBF TRIED TO — https://x.com/DegenerateNews/status/2126662838932639965
+- 11-28 14:37 UTC · пост · ❤108 — ⚡ BREAKING: @binance SAYS IT'S "ACTIVELY REVIEWING" $WLFI PERP MARKET ACTIVITY AND EXECUTION DATA AFTER TRUMP-BACKED @worldlibertyfi FLAGGED AUTO-CLOSED POSITIONS https://t.co/aqujLkTm4w — https://x.com/DegenerateNews/status/2126687039710269674
+- 11-28 16:22 UTC · пост · ❤104 — 📉 NEW: ETHEREUM'S SHARE OF TOTAL STABLECOIN SUPPLY HAS BEEN BELOW 46% FOR 9 STRAIGHT DAYS - THE FIRST TIME IN HISTORY IT'S BEEN UNDER THAT LEVEL https://t.co/48VqxZC7Ek — https://x.com/DegenerateNews/status/2126713424805761370
+- 11-28 17:59 UTC · пост · ❤119 — 🤔 NEW: @coinbase CHIEF SECURITY OFFICER @JLunglhofer SAYS "WE DO NOT CURRENTLY BELIEVE THERE IS A MASSIVE BREAKTHROUGH COMING SOON THAT WILL IMMEDIATELY THREATEN" CURRENT ENCRYPTION https://t.co/tcF2V — https://x.com/DegenerateNews/status/2126737738007490770
+- 11-28 20:21 UTC · пост · ❤115 — ⚡ NEW: TRUMP-LINKED DEFI PROJECT @worldlibertyfi SAYS IT SOLD SOME TREASURY $ETH TO PAY DOWN DEBT - CUTTING ITS $WLFI LIQUIDATION PRICE TO ~$0.0063 FROM ABOVE $0.02 SAYS $USD1 REMAINS "FULLY BACKED 1: — https://x.com/DegenerateNews/status/2126773494864371886
+- 11-28 23:18 UTC · пост · ❤104 — 🚨 NEW: RUNESCAPE DEVELOPER @Jagex DETECTS "UNAUTHORISED ACCESS" TO ITS SYSTEMS - WITH EMAIL ADDRESSES, HASHED PASSWORDS AND AUTHENTICATOR TOKEN INFO POTENTIALLY ACCESSED RESETS ALL AUTHENTICATION TOKE — https://x.com/DegenerateNews/status/2126818005686292620
+- 11-28 23:22 UTC · пост · ❤152 — NEW: @Backpack SECURITIES-ISSUED TOKENIZED ANTHROPIC $ANT ON @solana BEAT U.S. EXCHANGES AND LIKELY U.S. RETAIL ON MEDIAN EXECUTION COSTS IN IPO WEEK - PER EX-CITI @minnus https://t.co/9IsP2lR4wb — https://x.com/DegenerateNews/status/2126818957927874937
+- 11-29 01:14 UTC · пост · ❤47 — ⚡ NEW: TRUMP-LINKED DEFI PROJECT @worldlibertyfi SAYS $USD1 "REMAINS FULLY BACKED 1:1 AND REDEEMABLE FOR ONE US DOLLAR" SAYS DEPEG WAS "A TEMPORARY PRICE DISLOCATION ON A SECONDARY MARKET” POINTS TO K — https://x.com/DegenerateNews/status/2126847229746917405
 
 ### @blknoiz06 — 0
 Постов в окне нет.
 
-### @MustStopMurad — 9
-- 11-27 08:32 UTC · пост · ❤592 — Every time Crypto (and TradFi) prices go down, I get more EXCITED, for the following reasons: (1) We necessarily get rid of the non-believers which, definitionally, make the future Parabola bigger by  — https://x.com/MustStopMurad/status/2126232590533132359
-- 11-27 10:30 UTC · репост · ❤0 — RT @archm1chael: everything that changes the world starts out looking like a toy that only mavens and geeks are willing to play with the… — https://x.com/MustStopMurad/status/2126262368308965612
-- 11-27 11:20 UTC · пост · ❤1341 — Crypto is a blessing for those who think long-term and a curse for those who think short-term — https://x.com/MustStopMurad/status/2126274868220248472
-- 11-27 12:29 UTC · репост · ❤0 — RT @heehah: The way we engage with finance, technology, information, and each other, is quickly becoming one in the same process. SPX6900… — https://x.com/MustStopMurad/status/2126292249164083600
-- 11-27 13:34 UTC · пост · ❤1146 — People think that peak Bull Market is when you have to “lock in” Wrong. It’s right now. — https://x.com/MustStopMurad/status/2126308705243107583
-- 11-27 16:27 UTC · репост · ❤0 — RT @GhostOfTanzCho: “Bitcoin for another generation.” New cultural cohorts begin every 15 to 18 years. Bitcoin was launched in 2009. 14-… — https://x.com/MustStopMurad/status/2126352125819248810
-- 11-27 16:53 UTC · пост · ❤526 — What if AGI comes, but instead of life getting better for everyone, it gets +200% better for the top 5% and -60% worse for the bottom 95%? — https://x.com/MustStopMurad/status/2126358649492910244
-- 11-27 19:26 UTC · репост · ❤0 — RT @FlipStockMarket: The gang is back w/ a pre-Thanksgiving episode. BTC &amp; SPX6900: not the rivals you think. https://t.co/pXZ5xx1PxA — https://x.com/MustStopMurad/status/2126397321072017853
-- 11-27 20:18 UTC · пост · ❤865 — Strongest Memes ever invented: Dollar Bitcoin SPX6900 — https://x.com/MustStopMurad/status/2126410433011868133
+### @MustStopMurad — 11
+- 11-28 08:18 UTC · пост · ❤1273 — Your only competition in Crypto is your own impatience. Master that and you will win beyond your wildest dreams. — https://x.com/MustStopMurad/status/2126591663044956221
+- 11-28 09:58 UTC · репост · ❤0 — RT @Streetartaeon: 🤔💭🧐 https://t.co/Bc0anyOdi7 — https://x.com/MustStopMurad/status/2126616789761016296
+- 11-28 11:24 UTC · пост · ❤505 — As the gap in technical capability between Man and Machine widens, Man will have no choice but to merge with Machine, just to keep up. — https://x.com/MustStopMurad/status/2126638374861541497
+- 11-28 12:42 UTC · репост · ❤0 — RT @Aeon_MM: Going to hit my stack goal tomorrow hand on heart never thought I’d actually get there. SPX6900 is the first thing in my life… — https://x.com/MustStopMurad/status/2126657865347920123
+- 11-28 13:31 UTC · пост · ❤830 — Don't let your nihilism, impatience and short-termism cause you to miss out on the most important financial phenomenon of this century. Buy and Hold. — https://x.com/MustStopMurad/status/2126670256575770990
+- 11-28 14:51 UTC · репост · ❤0 — RT @realcryptocow: Extreme focus. One track mind. All I want to do is flip the stock market. Every other professional pursuit in life pal… — https://x.com/MustStopMurad/status/2126690453194219523
+- 11-28 15:53 UTC · пост · ❤922 — Right now is the most exciting period in crypto. Right now is where the best entries, best DCAs are done. Right now is where the Strongest Communities thrive. Right now is the best opportunity to join — https://x.com/MustStopMurad/status/2126705954825646299
+- 11-28 17:18 UTC · репост · ❤0 — RT @aeon1414: Gmaeons 🪽 My apologies for not being active online over the past few months for personnal reasons. Not everything is sorted… — https://x.com/MustStopMurad/status/2126727547941507539
+- 11-28 19:45 UTC · пост · ❤784 — The next Trillion Dollar asset won't be a new Company. The next Trillion Dollar asset won't be a new Blockchain. The next Trillion Dollar Asset will be a Tokenized Movement, with 0 technical utility a — https://x.com/MustStopMurad/status/2126764519024148662
+- 11-28 23:43 UTC · пост · ❤232 — The Most Unique Financial Movement Join our Spaces Tomorrow Sunday (Nov 29) 2pm EST / 7pm UTC Set your reminder below👇 https://t.co/rHv9rOcuoD — https://x.com/MustStopMurad/status/2126824413571985785
+- 11-29 07:29 UTC · пост · ❤46 — People haven’t yet come to grips with the fact that Human Intelligence doesn’t matter anymore and it’s all about Trust and Vibes now. — https://x.com/MustStopMurad/status/2126941538920096137
 
-### @Orangie — 18
-- 11-27 16:50 UTC · ответ · ❤7 — @usv @fomo @seyong @paulerlanger @zynga @markpinc zynga bros — https://x.com/orangie/status/2126358087858610539
-- 11-27 21:00 UTC · пост · ❤545 — what is the highest roi thing you do every day? am looking to steal some ideas when i am not recording i am brainrotting a bit too much — https://x.com/orangie/status/2126420825037238592
-- 11-27 21:08 UTC · пост · ❤726 — bang. 🍕 https://t.co/JdgcS5JGff — https://x.com/orangie/status/2126422987519733990
-- 11-27 22:17 UTC · ответ · ❤1 — @_TwentyX @gurrbb @osf_rekt if you use grok bot , you need a tesla the workflow there is insane — https://x.com/orangie/status/2126440322712453153
-- 11-27 22:55 UTC · ответ · ❤48 — @ShaneStoffer put me through a gym sesh coach — https://x.com/orangie/status/2126449860920660009
-- 11-27 23:54 UTC · ответ · ❤5 — @minafahmi literally counting down the days until i get mine — https://x.com/orangie/status/2126464825102577823
-- 11-28 00:09 UTC · цитата · ❤80 — if eight sleep founder/team made content I’d be loyal but because there’s no face to put behind it, I’m more than happy to try Orion since @harrygestetner1 is building a brand It’s the same reason I d — https://x.com/orangie/status/2126468427996934423
-- 11-28 00:10 UTC · ответ · ❤10 — @osf_rekt i do this whenever “I drive” my Tesla. u can talk to ur grok bots directly from the car so cool — https://x.com/orangie/status/2126468644909564161
-- 11-28 00:13 UTC · ответ · ❤3 — @_mag3_ @harrygestetner1 I’m currently laying down in the warmest bed ever feeling very cozy — https://x.com/orangie/status/2126469544482886052
-- 11-28 00:13 UTC · ответ · ❤2 — @spyflips @harrygestetner1 I’m getting mine soon too will report — https://x.com/orangie/status/2126469618898534475
-- 11-28 00:14 UTC · ответ · ❤4 — @rasmr_eth @harrygestetner1 who’s ads — https://x.com/orangie/status/2126469635386318882
-- 11-28 00:18 UTC · ответ · ❤10 — @ShaneStoffer I heard you made $40m off it? — https://x.com/orangie/status/2126470634926436553
-- 11-28 00:24 UTC · ответ · ❤1 — @basedsondre @harrygestetner1 yep pretty cool — https://x.com/orangie/status/2126472372244885694
-- 11-28 00:30 UTC · цитата · ❤184 — little silly side project that i gave claude 1 prompt for but now whenever i see a word or a ticker anywhere on any website i can directly open the ca on fomo u can build so many fun things now, imagi — https://x.com/orangie/status/2126473811230965813
-- 11-28 00:51 UTC · ответ · ❤2 — @PolymarketSI man — https://x.com/orangie/status/2126479169601016065
-- 11-28 00:52 UTC · ответ · ❤0 — @basedsondre @grok well this isn't a public chrome extension though? its a personal unpacked extension? unless there's something else u mean — https://x.com/orangie/status/2126479317303792033
-- 11-28 01:07 UTC · репост · ❤0 — RT @orangie: what is the highest roi thing you do every day? am looking to steal some ideas when i am not recording i am brainrotting a… — https://x.com/orangie/status/2126483100549165503
-- 11-28 01:07 UTC · ответ · ❤0 — @SplattCoin 1 page a day? — https://x.com/orangie/status/2126483168521802065
+### @Orangie — 13
+- 11-28 16:47 UTC · ответ · ❤4 — @mauritsneo sextuple or nothing. — https://x.com/orangie/status/2126719590634058051
+- 11-28 16:58 UTC · ответ · ❤1 — @mauritsneo warming up. — https://x.com/orangie/status/2126722453774745964
+- 11-28 16:59 UTC · цитата · ❤115 — yo could a new genre of video games could be a combo of IRL movements + kbm / controller? https://t.co/QyM0cJn8KO — https://x.com/orangie/status/2126722762266038605
+- 11-28 17:05 UTC · ответ · ❤2 — @DeadlyPG 😭❤️ — https://x.com/orangie/status/2126724243693948955
+- 11-28 18:53 UTC · ответ · ❤0 — @harrygestetner1 @elonmusk @chamath @bryan_johnson @Jason @justindross @pmarca @GadzhiIman @jakepaul @SahilBloom @AravSrinivas @davidsenra @MollySOShea @brezscales free — https://x.com/orangie/status/2126751476009595227
+- 11-28 20:43 UTC · пост · ❤3599 — https://t.co/n4feQTEN1C — https://x.com/orangie/status/2126779112605798530
+- 11-29 03:05 UTC · ответ · ❤1 — @paulerlanger @MadeByWoven ayo — https://x.com/orangie/status/2126875166299042132
+- 11-29 03:19 UTC · ответ · ❤1 — @Crazyy @chrxspy_ man — https://x.com/orangie/status/2126878670274904132
+- 11-29 03:19 UTC · цитата · ❤149 — https://t.co/soJIEkivXl https://t.co/zZlqNobaPY — https://x.com/orangie/status/2126878716647121151
+- 11-29 03:22 UTC · ответ · ❤4 — @TheDazzleNovak lol i am not shilling any tokens here haha i sold that weeks ago the picture just resonates — https://x.com/orangie/status/2126879368085651614
+- 11-29 03:22 UTC · ответ · ❤5 — @DanielKuhn77510 bro — https://x.com/orangie/status/2126879456338059412
+- 11-29 05:37 UTC · ответ · ❤6 — @SawyerMerritt why does 7pm look like 3am lol — https://x.com/orangie/status/2126913529735266378
+- 11-29 05:45 UTC · ответ · ❤1 — @samirmadeit @harshith aura outreach — https://x.com/orangie/status/2126915426420478184
 
 ### @0xVonGogh — 0
 Постов в окне нет.
 
-### @Theunipcs — 1
-- 11-27 08:43 UTC · пост · ❤1219 — one of the most important lessons i've learnt as a trader: sometimes, the best trade you can take is NO TRADE as uncomfortable as that may feel especially after periods of extreme losses, roundtrips,  — https://x.com/theunipcs/status/2126235357767160131
-
-### @NotChaseColeman — 5
-- 11-27 21:38 UTC · цитата · ❤7 — GigaChat 4 https://t.co/5ag4nCthfY — https://x.com/NotChaseColeman/status/2126430480622817285
-- 11-27 23:15 UTC · репост · ❤0 — RT @intangiblecoins: will chamath’s SPACs inevitably go to zero? https://t.co/aAT4tVpcVu — https://x.com/NotChaseColeman/status/2126454964935639082
-- 11-28 01:17 UTC · репост · ❤0 — RT @The_Airmass: All these low-T pussies shitting themselves over AI breaking Bitcoin private keys. Meanwhile, Elon Musk, one of the most h… — https://x.com/NotChaseColeman/status/2126485552942006467
-- 11-28 01:21 UTC · цитата · ❤3 — https://t.co/mqqB2nodQZ https://t.co/gz2Q7jG976 — https://x.com/NotChaseColeman/status/2126486508643487995
-- 11-28 05:02 UTC · цитата · ❤7 — Damn AI collapsing banks bro https://t.co/BeMSl4XY9W — https://x.com/NotChaseColeman/status/2126542132387467652
-
-### @JamesWynnReal — 4
-- 11-27 10:53 UTC · ответ · ❤1 — @jamesjasmy The brakes failed so I hit the handbrake and rolled over into a ditch. Thank you for your kind words. — https://x.com/JamesWynnReal/status/2126268221355635075
-- 11-27 10:57 UTC · ответ · ❤2 — In the moment it wasn’t the money, it was the ego, the competition and the adrenaline seeking ego I had. Some would take the money and run at $1m. But that ain’t me, I’m a gambler, you don’t know my p — https://x.com/JamesWynnReal/status/2126269296758456627
-- 11-27 11:00 UTC · ответ · ❤5 — @JBerkeleyClarke I’d argue every successful person no matter the industry needs to possess an ego. Yes, I have a massive fucking ego. Elon Musk - ego Donald Trump - ego Cristiano Ronaldo - ego LeBron  — https://x.com/JamesWynnReal/status/2126269849450197219
-- 11-27 16:14 UTC · ответ · ❤1 — @ddotb88 Agree completely! — https://x.com/JamesWynnReal/status/2126348986101714954
-
-### @AltcoinPsycho — 1
-- 11-27 20:07 UTC · ответ · ❤3 — @MoonOverlord @SMtrades_ @EclipseCharts looks great nice work — https://x.com/AltcoinPsycho/status/2126407542171639994
-
-### @AshCrypto — 13
-- 11-27 08:20 UTC · пост · ❤1925 — Bitcoin is pumping back up https://t.co/g58Sgin70C — https://x.com/AshCrypto/status/2126229691615121735
-- 11-27 09:29 UTC · пост · ❤580 — BREAKING: 🇪🇺 The EU will launch an upgraded crypto registry in mid-2027, making it easier to check which crypto companies are officially approved. This will help investors avoid fake or unapproved cry — https://x.com/AshCrypto/status/2126246916472307958
-- 11-27 10:16 UTC · пост · ❤1522 — 🔥MASSIVE ACCUMULATION: An institution bought $102 Million in BTC today. Since it dropped to $55K, they have bought $1.29 Billion in Bitcoin. https://t.co/lIeRyjqi7L — https://x.com/AshCrypto/status/2126258960655429801
-- 11-27 10:59 UTC · пост · ❤833 — $10,000 invested in $ETH this year is now worth $5,800. $10,000 invested in rice this year is now worth $19,700. Bro, we got outperformed by fucking rice. https://t.co/03yVXpHVkJ — https://x.com/AshCrypto/status/2126269796220285240
-- 11-27 12:42 UTC · пост · ❤1920 — Bitcoin bear markets have historically lasted around 14 months, and we're now in the 14th month. Bottom is close and real bull run is loading soon. https://t.co/qnYCKSmrrB — https://x.com/AshCrypto/status/2126295561024532727
-- 11-27 13:55 UTC · пост · ❤1179 — A whale with $10 Million in profits has just opened a $150 Million BTC long. He definitely knows something. https://t.co/b4pTdyDx6G — https://x.com/AshCrypto/status/2126314041828323761
-- 11-27 14:31 UTC · пост · ❤1460 — Over $1 Trillion added to the US stock market at open. https://t.co/Lp1fJTubg1 — https://x.com/AshCrypto/status/2126323019564150897
-- 11-27 14:45 UTC · пост · ❤3272 — US stock market added $1 Trillion at open. And crypto is doing this shit. https://t.co/o8maKxiV6C — https://x.com/AshCrypto/status/2126326531110887749
-- 11-27 17:05 UTC · пост · ❤2557 — Never in my life am I calling crypto easy money again. — https://x.com/AshCrypto/status/2126361707148919199
-- 11-27 17:37 UTC · пост · ❤750 — BREAKING: 🇷🇺 VTB, Russia's second-largest bank with over 31 million customers, launches crypto trading. Crypto adoption in Russia is growing fast. https://t.co/mKQuAvsmxh — https://x.com/AshCrypto/status/2126369887799091389
-- 11-27 19:45 UTC · пост · ❤1066 — If ETH hits $10K, I'll become a homeowner. If ETH hits $1K, I'll become a housekeeper. — https://x.com/AshCrypto/status/2126401925373685989
-- 11-28 05:20 UTC · пост · ❤412 — 🚨BREAKING: 🇺🇸 BlackRock and other ETFs sold $1.64 Billion worth of Bitcoin this week https://t.co/7vMApeMSNY — https://x.com/AshCrypto/status/2126546852959093033
-- 11-28 05:55 UTC · пост · ❤688 — 🚨 World liberty Financial $WLFI just crashed -50% in the last 60 minutes. https://t.co/bgdQrwbtDV — https://x.com/AshCrypto/status/2126555516843544635
-
-### @frankdegods — 0
+### @Theunipcs — 0
 Постов в окне нет.
 
-### @CryptoKaleo — 10
-- 11-27 14:01 UTC · ответ · ❤12 — @Aurelius0121 Hmm 🤔🐈 gg — https://x.com/CryptoKaleo/status/2126315406562320816
-- 11-27 15:05 UTC · пост · ❤32 — If you've ever remotely considered upgrading your TradingView plan, Black Friday is the best day to do it. Up to 80% off for no ads on your charts, way more historical data, indicators, AI integration — https://x.com/CryptoKaleo/status/2126331501012733960
-- 11-27 16:01 UTC · пост · ❤190 — Bitcoin is down less than 1% and you’d think quantum cracked cryptography and nuked the price to zero based on the timeline’s reaction. Quit playing with high leverage. Just stack, chill, be patient a — https://x.com/CryptoKaleo/status/2126345552887775362
-- 11-27 16:41 UTC · ответ · ❤1 — @makinuke Nice! — https://x.com/CryptoKaleo/status/2126355733637632346
-- 11-27 18:05 UTC · цитата · ❤166 — Wtf are you guys doing??? Makes a lot more sense why the timeline is so depressed. https://t.co/vkfsfK277Z — https://x.com/CryptoKaleo/status/2126376879016087590
-- 11-28 03:57 UTC · цитата · ❤523 — NORTH KOREAN HACKERS WITH QUANTUM POWERED AI MODELS BUILT WITH STOLEN GOVERNMENT SECRETS FROM CHINESE SPIES JUST CRACKED CRYPTOGRAPHY IT’S OVER https://t.co/SbjSe3p3Ka — https://x.com/CryptoKaleo/status/2126525809397751966
-- 11-28 05:16 UTC · репост · ❤0 — RT @CryptoKaleo: If you've ever remotely considered upgrading your TradingView plan, Black Friday is the best day to do it. Up to 80% off… — https://x.com/CryptoKaleo/status/2126545761420636326
-- 11-28 05:22 UTC · ответ · ❤8 — @remyhewhippet I’m shaking — https://x.com/CryptoKaleo/status/2126547265682542612
-- 11-28 06:19 UTC · ответ · ❤11 — @PropStrategist And I really hoped y’all were smart enough to pick up on the satire of a post that includes every single major FUD headline from the last year slopped together into one fictional event — https://x.com/CryptoKaleo/status/2126561603541696968
-- 11-28 06:20 UTC · ответ · ❤3 — @PropStrategist Or maybe it’s real and I’m just messing with you on that reply! Can confidently say based on your first you’ll probably never know — https://x.com/CryptoKaleo/status/2126561887588405348
+### @NotChaseColeman — 8
+- 11-28 15:03 UTC · ответ · ❤0 — @DingDong_Jr Its a joke bozo — https://x.com/NotChaseColeman/status/2126693464456749499
+- 11-28 20:55 UTC · ответ · ❤0 — @alexmcgregor @LaunchOnSF Raydium sub account — https://x.com/NotChaseColeman/status/2126782033443844314
+- 11-28 21:08 UTC · ответ · ❤1 — @alexmcgregor @LaunchOnSF Stonkfun is literally just raydium — https://x.com/NotChaseColeman/status/2126785269554610539
+- 11-28 21:17 UTC · ответ · ❤1 — @alexmcgregor @LaunchOnSF Same team lol promise u — https://x.com/NotChaseColeman/status/2126787704126161161
+- 11-29 01:35 UTC · цитата · ❤3 — Citadel 2027 profit est: $50B https://t.co/tc6iZY9VQy — https://x.com/NotChaseColeman/status/2126852437797744857
+- 11-29 01:39 UTC · цитата · ❤0 — The cryptography cracking fud feels like a payop at this point. Tradfi is $200T. Crypto is $2T. There are bigger fish to fry than gripto. https://t.co/fOox0Q4CTh — https://x.com/NotChaseColeman/status/2126853437123883035
+- 11-29 01:39 UTC · цитата · ❤7 — The cryptography cracking fud feels like a psyop at this point. Tradfi is $200T. Crypto is $2T. There are bigger fish to fry than gripto. https://t.co/fOox0Q5aIP — https://x.com/NotChaseColeman/status/2126853495924175181
+- 11-29 04:55 UTC · цитата · ❤4 — Neet https://t.co/o6zmJ73X5C — https://x.com/NotChaseColeman/status/2126902882826154240
 
-### @inversebrah — 57
-- 11-27 20:30 UTC · пост · ❤88 — discuss dis alert https://t.co/e5K6WQyj7L — https://x.com/inversebrah/status/2126413256436879415
-- 11-27 20:31 UTC · цитата · ❤37 — .0. https://t.co/ZKGyqmALXC https://t.co/EtpqNiTASr — https://x.com/inversebrah/status/2126413524666819010
-- 11-27 20:31 UTC · репост · ❤0 — RT @DavionTheDK: @wassie @ledgerstatus @JensenHuang @vnovakovski I miss them https://t.co/HUvmokrllE — https://x.com/inversebrah/status/2126413660579119527
-- 11-27 20:33 UTC · цитата · ❤34 — twas a banger watafak such is hooman nature init :| https://t.co/yLGsXl3a36 — https://x.com/inversebrah/status/2126414250239467614
-- 11-27 20:35 UTC · пост · ❤210 — issa smol circle and ur not in it or possibly u r https://t.co/2Hc0urGJCX — https://x.com/inversebrah/status/2126414754520629426
-- 11-27 20:36 UTC · репост · ❤0 — RT @MemeHubCo: @inversebrah Buongiorno Smolting https://t.co/XJkaoIQP63 — https://x.com/inversebrah/status/2126414916815073520
-- 11-27 20:38 UTC · ответ · ❤5 — @Onlycryptonopo2 moar children should drink coffee? — https://x.com/inversebrah/status/2126415503254274063
-- 11-27 20:40 UTC · цитата · ❤120 — u can just own a country tbw https://t.co/FvIzdg7Ogg — https://x.com/inversebrah/status/2126415789981147180
-- 11-27 20:42 UTC · цитата · ❤21 — dey were erring on le side of caution a tad https://t.co/GxwgF6YlmO — https://x.com/inversebrah/status/2126416437246124225
-- 11-27 20:45 UTC · ответ · ❤17 — @Notsu311406 @avgcryptoguy @ssefXBT @grok @inversebrah &gt;_&lt; — https://x.com/inversebrah/status/2126417154568532444
-- 11-27 20:47 UTC · цитата · ❤52 — discuss https://t.co/htCjsPHrEt — https://x.com/inversebrah/status/2126417532060058032
-- 11-27 20:47 UTC · цитата · ❤42 — https://t.co/ngAWL9atEe https://t.co/jJS5LBqvMb — https://x.com/inversebrah/status/2126417708946543025
-- 11-27 20:51 UTC · репост · ❤0 — RT @inversebrah: pls share 'round 💚 — https://x.com/inversebrah/status/2126418599267217814
-- 11-27 20:51 UTC · репост · ❤0 — RT @Nairobi00000: 3 days left to mint 🥹 — https://x.com/inversebrah/status/2126418647254261945
-- 11-27 20:54 UTC · цитата · ❤25 — debate https://t.co/h4i68IQf6X https://t.co/JdT2V0XkLc — https://x.com/inversebrah/status/2126419410080747747
-- 11-27 21:45 UTC · цитата · ❤28 — le key to happiness is to be subsidized for deeds smart mans see le connection and moves to manifest it https://t.co/LbnTfsauxC https://t.co/B6KIoeo0nt — https://x.com/inversebrah/status/2126432342755725333
-- 11-27 21:46 UTC · репост · ❤0 — RT @DavionTheDK: @inversebrah @CryptoCronkite @0xbags @frok yet the ping somehow arrived, curious https://t.co/AgswresB3j — https://x.com/inversebrah/status/2126432530006147349
-- 11-27 21:46 UTC · пост · ❤682 — https://t.co/6OKm1irlYn — https://x.com/inversebrah/status/2126432582590136542
-- 11-27 21:47 UTC · цитата · ❤101 — four typa hoomans on dis planet one who screeches epstein class incessantly but never a word bout dese two who ignores le epsteins and screeches bout dese three who support at least one of dese well i — https://x.com/inversebrah/status/2126432864602636441
-- 11-27 21:50 UTC · пост · ❤433 — occam be razoring https://t.co/2nmDYbVvhq — https://x.com/inversebrah/status/2126433541303206187
-- 11-27 21:52 UTC · репост · ❤0 — RT @Bonecondor: I dropped my airpods on the tracks over the summer. When I went back to get them, the MTA worker advised me to “be cool” if… — https://x.com/inversebrah/status/2126434004379603370
-- 11-27 21:53 UTC · ответ · ❤7 — @Bonecondor deres a future yet for smolting https://t.co/b6TyTIEElF — https://x.com/inversebrah/status/2126434146537107933
-- 11-27 21:55 UTC · цитата · ❤97 — todays snapshot ui bug manifested on le blocc chain https://t.co/lc4zDZowZ5 https://t.co/fGwOhdsTyQ — https://x.com/inversebrah/status/2126434750655324540
-- 11-27 21:56 UTC · репост · ❤0 — RT @MichaelDell: 25 million American kids. $6.25 billion. $250 each. Susan and I have already funded these investment accounts with a cash… — https://x.com/inversebrah/status/2126435110866337831
-- 11-27 21:59 UTC · ответ · ❤5 — @frizzaud made everyone sick ngw — https://x.com/inversebrah/status/2126435822002159728
-- 11-27 22:00 UTC · ответ · ❤4 — @magicponzitoken otay :3 *goes* — https://x.com/inversebrah/status/2126435942622019943
-- 11-27 22:02 UTC · ответ · ❤40 — @BigTrout300 few seem to understand — https://x.com/inversebrah/status/2126436590771949581
-- 11-27 22:11 UTC · пост · ❤83 — seriously tho https://t.co/h4AN10fmKG — https://x.com/inversebrah/status/2126438744874205322
-- 11-27 22:15 UTC · репост · ❤0 — RT @Polymarket: JUST IN: Vitalik Buterin published the Ethereum whitepaper 13 years ago today. https://t.co/JL7Zw5dKdy — https://x.com/inversebrah/status/2126439825293410326
-- 11-27 22:19 UTC · репост · ❤0 — RT @MonkeyCharts: very excited to watch this grow over time. being a part of it is simple- 1) submit your wassie pics anonymously or with… — https://x.com/inversebrah/status/2126440896380158189
-- 11-27 22:22 UTC · пост · ❤53 — in other news... https://t.co/NKQJMCVJLh — https://x.com/inversebrah/status/2126441682979946650
-- 11-28 01:00 UTC · ответ · ❤7 — @AethelwulfCap @BigTrout300 NOT FROG D:&lt; — https://x.com/inversebrah/status/2126481220154585148
-- 11-28 01:00 UTC · ответ · ❤9 — @moodyMeerkatMee @BigTrout300 SMOLTING NO FROK &gt;:C — https://x.com/inversebrah/status/2126481256896679945
-- 11-28 01:58 UTC · цитата · ❤210 — 💀🤌 https://t.co/lJSi8iPnkM https://t.co/Ygbi2WEuRb — https://x.com/inversebrah/status/2126495821634150764
-- 11-28 01:58 UTC · репост · ❤0 — RT @Pledditor: https://t.co/N5c5SqeJLm — https://x.com/inversebrah/status/2126495872867545092
-- 11-28 02:06 UTC · цитата · ❤57 — https://t.co/6tRGD86hAo https://t.co/4mUYNphcax — https://x.com/inversebrah/status/2126497857901646030
-- 11-28 02:15 UTC · репост · ❤0 — RT @roobzey: ct rebranding terms with negative connotations as something else to try remove the stigma &amp; make it more socially acceptable… — https://x.com/inversebrah/status/2126500294179889275
-- 11-28 02:17 UTC · пост · ❤9 — tl snippet https://t.co/rowXN0sqyo — https://x.com/inversebrah/status/2126500682131984471
-- 11-28 02:20 UTC · репост · ❤0 — RT @inversebrah: bro ate off dat https://t.co/QaIML5oEj5 — https://x.com/inversebrah/status/2126501358962618866
-- 11-28 03:08 UTC · пост · ❤47 — meanwhile on 'nance https://t.co/aCNf6Xqapc — https://x.com/inversebrah/status/2126513475572961581
-- 11-28 03:09 UTC · пост · ❤36 — market commentary late q4 2026 https://t.co/7Z8nB7JT03 — https://x.com/inversebrah/status/2126513873335533702
-- 11-28 03:27 UTC · репост · ❤0 — RT @Cryptofung: “They’re gonna solve P=NP” “No they aren’t. Do you even know what that means?” “No. Do you?” “No.” https://t.co/oNR1dKSw… — https://x.com/inversebrah/status/2126518315854221424
-- 11-28 03:43 UTC · цитата · ❤13 — bit Coin solves dis mostly https://t.co/pKIywb5i3O — https://x.com/inversebrah/status/2126522269254185164
-- 11-28 04:09 UTC · репост · ❤0 — RT @ReviewsPossum: These are the people who, in prehistoric times, would have said "why are we planting the seeds when we can just eat them… — https://x.com/inversebrah/status/2126528803224859116
-- 11-28 04:13 UTC · пост · ❤31 — algo https://t.co/hpgdOFCqP2 — https://x.com/inversebrah/status/2126529791901991218
-- 11-28 04:13 UTC · пост · ❤42 — https://t.co/UyEpOnf9yY — https://x.com/inversebrah/status/2126529907278925991
-- 11-28 04:16 UTC · репост · ❤0 — RT @MeanHash: This is actually bonkers. Are we in the singularity? https://t.co/BaTdZvj5FC — https://x.com/inversebrah/status/2126530656780128354
-- 11-28 04:24 UTC · репост · ❤0 — RT @SalsaTekila: The fact CZ retweeted 😭😭😭 — https://x.com/inversebrah/status/2126532661611221472
-- 11-28 04:25 UTC · пост · ❤117 — dis mf (smolchained) https://t.co/ep4ztZQXb7 — https://x.com/inversebrah/status/2126532860802916854
-- 11-28 04:31 UTC · пост · ❤43 — banger 😭 https://t.co/XYlJmE20c8 — https://x.com/inversebrah/status/2126534297355972925
-- 11-28 04:41 UTC · пост · ❤31 — BANG BANG BANG https://t.co/GPfNpEj4VS — https://x.com/inversebrah/status/2126536900597178373
-- 11-28 04:41 UTC · цитата · ❤21 — https://t.co/Lk1gL3uUxu https://t.co/qtR6lOxdAi — https://x.com/inversebrah/status/2126537055547371729
-- 11-28 05:09 UTC · цитата · ❤16 — quotes and replies https://t.co/Xv1RYqxhRH — https://x.com/inversebrah/status/2126543860230668794
-- 11-28 06:53 UTC · цитата · ❤28 — https://t.co/ph5N3MdJFw https://t.co/W1AreRnpIO — https://x.com/inversebrah/status/2126570173192974720
-- 11-28 07:00 UTC · цитата · ❤35 — https://t.co/E62gzF1fgF https://t.co/2YkPe2aQxM — https://x.com/inversebrah/status/2126571811311931780
-- 11-28 07:02 UTC · пост · ❤10 — in other news https://t.co/XN85HDV3eS — https://x.com/inversebrah/status/2126572386367791259
-- 11-28 07:02 UTC · репост · ❤0 — RT @DavionTheDK: @inversebrah This is how the original tweet gets displayed and I think that's beautiful https://t.co/R67TxXd7oq — https://x.com/inversebrah/status/2126572448850329684
+### @JamesWynnReal — 0
+Постов в окне нет.
 
-### @CryptoWendyO — 46
-- 11-27 13:00 UTC · пост · ❤456 — 🚨 $XRP was the only crypto to record US spot ETF inflows on Nov. 25, with Franklin Templeton adding $4.07M https://t.co/KmEghbXUNw — https://x.com/CryptoWendyO/status/2126300011709522169
-- 11-27 14:41 UTC · ответ · ❤1 — @IanCalderon So happy you are all ok! — https://x.com/CryptoWendyO/status/2126325607676219684
-- 11-27 14:52 UTC · пост · ❤129 — Happy Black Friday to those who celebrate. — https://x.com/CryptoWendyO/status/2126328418765771027
-- 11-27 14:53 UTC · ответ · ❤5 — @cubantobacco Good morning Cuban. Happy Thanksgiving. — https://x.com/CryptoWendyO/status/2126328586722484561
-- 11-27 15:01 UTC · ответ · ❤1 — @RektPlanet We use to be a proper country — https://x.com/CryptoWendyO/status/2126330642095054976
-- 11-27 15:04 UTC · ответ · ❤2 — @sablepixxie I don’t camp — https://x.com/CryptoWendyO/status/2126331343571448198
-- 11-27 15:08 UTC · ответ · ❤1 — @Patrick40837199 Love to hear it! — https://x.com/CryptoWendyO/status/2126332405804040640
-- 11-27 15:08 UTC · ответ · ❤2 — @Corlacxxx I love them so bad 😂 — https://x.com/CryptoWendyO/status/2126332462754349440
-- 11-27 15:10 UTC · ответ · ❤4 — @ifillwicks So adorable — https://x.com/CryptoWendyO/status/2126332733236674617
-- 11-27 15:10 UTC · ответ · ❤2 — @CaptCreatin3 Oh I see — https://x.com/CryptoWendyO/status/2126332778648367298
-- 11-27 17:00 UTC · пост · ❤88 — Crypto things you might have missed: -JPM: $BTC capitulation, $MSTR record-low NAV -US banks look to offload AI debt - $NVDA turns negative on chip allegations -Old Glory Bank praises $XRP -Solana lau — https://x.com/CryptoWendyO/status/2126360413000339804
-- 11-27 18:33 UTC · пост · ❤75 — WARNING SIGNS EVERYWHERE! Huge XRP Development! Bitcoin Capitulation PLUS Crypto Firms COLLAPSING! ✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/u9Z8OWb6qa — https://x.com/CryptoWendyO/status/2126383840025285022
-- 11-27 18:42 UTC · цитата · ❤6 — Congrats! @0xharukie https://t.co/K4w0eFGmNe https://t.co/5NMnH5Zfya — https://x.com/CryptoWendyO/status/2126386081822343579
-- 11-27 19:17 UTC · цитата · ❤281 — Wow on top of giving away 20 free spins, somebody just won $1M on @MetaWin… Their Black Friday is going absolutely CRAZY Make sure you go take advantage of the free spins while you can There’s no turn — https://x.com/CryptoWendyO/status/2126395047029637172
-- 11-27 19:51 UTC · ответ · ❤4 — @danheld Mr. Held has officially become a bitcoin boomer with the dad jokes — https://x.com/CryptoWendyO/status/2126403646023975306
-- 11-27 19:57 UTC · ответ · ❤1 — @danheld That makes me 67 — https://x.com/CryptoWendyO/status/2126405139229770132
-- 11-27 20:00 UTC · цитата · ❤153 — Crypto is going to zero because the class of 2026 does not understand the CRYPTO culture of copy-paste and trolling HIGHER https://t.co/CMz6eMqO2g — https://x.com/CryptoWendyO/status/2126405704798052482
-- 11-27 20:33 UTC · ответ · ❤4 — @baddo345xyz They are buttholes — https://x.com/CryptoWendyO/status/2126414037777097078
-- 11-27 20:33 UTC · ответ · ❤2 — @mixingassets Uncle is so cute — https://x.com/CryptoWendyO/status/2126414071767724062
-- 11-27 20:37 UTC · ответ · ❤8 — @ifillwicks Troll me harder — https://x.com/CryptoWendyO/status/2126415073514291694
-- 11-27 21:04 UTC · ответ · ❤5 — @orangie Reading a real book — https://x.com/CryptoWendyO/status/2126421861986885709
-- 11-27 22:00 UTC · пост · ❤156 — $30,000 Bitcoin is fine by me. We’re in a bear market again. https://t.co/kxqaz0fivB — https://x.com/CryptoWendyO/status/2126435911814795685
-- 11-27 22:24 UTC · ответ · ❤1 — @ShibaSoldier444 I have some — https://x.com/CryptoWendyO/status/2126441972303102014
-- 11-27 22:24 UTC · ответ · ❤1 — @CryptoP15735258 I can’t bc house isn’t in mine lol — https://x.com/CryptoWendyO/status/2126442040062062672
-- 11-27 22:26 UTC · ответ · ❤13 — @ScottPresler Why are yall so damn difficult? Signed a Leo who loves Taurus — https://x.com/CryptoWendyO/status/2126442457714008232
-- 11-27 22:27 UTC · ответ · ❤2 — @ScottPresler @JondavidRLongo And we love you back! — https://x.com/CryptoWendyO/status/2126442822987600280
-- 11-27 22:41 UTC · ответ · ❤1 — @mineyour_biz Good — https://x.com/CryptoWendyO/status/2126446331715883150
-- 11-27 22:42 UTC · ответ · ❤4 — @playmatejaylene I can’t post it bc it’s so very strange but it’s true! — https://x.com/CryptoWendyO/status/2126446508002414776
-- 11-27 22:48 UTC · ответ · ❤1 — @playmatejaylene I’ll dm you later bc I was genuinely shocked It’s a girl thing anyways Ps ily so much 💜 — https://x.com/CryptoWendyO/status/2126448077833982460
-- 11-27 22:51 UTC · ответ · ❤4 — @itsthatgigi That was in fact not me — https://x.com/CryptoWendyO/status/2126448772452700570
-- 11-27 22:52 UTC · ответ · ❤12 — @saylor @BitcoinJesusETH @chamath Michael what does this mean? — https://x.com/CryptoWendyO/status/2126449038551838928
-- 11-27 22:53 UTC · цитата · ❤73 — Long your $BTC longs immediately https://t.co/cake1xY1W6 — https://x.com/CryptoWendyO/status/2126449246996193561
-- 11-27 23:46 UTC · ответ · ❤5 — @JENNIWOWW @TMZ I’m supporting my Italian Americans always ✨ — https://x.com/CryptoWendyO/status/2126462772762583488
-- 11-28 00:36 UTC · пост · ❤94 — 2026 has been emotionally taxing, here is what I’m grateful for. https://t.co/4hjVKc0DQo — https://x.com/CryptoWendyO/status/2126475158017741096
-- 11-28 02:40 UTC · ответ · ❤10 — @realsixfig Yes but no one listens to me and I don’t get credit — https://x.com/CryptoWendyO/status/2126506381004202384
-- 11-28 02:40 UTC · ответ · ❤1 — @HawkCryptoTech Gud tech — https://x.com/CryptoWendyO/status/2126506427971961297
-- 11-28 03:13 UTC · пост · ❤457 — Goodnight I love you so bad. https://t.co/v9xQu0F1dV — https://x.com/CryptoWendyO/status/2126514668046836004
-- 11-28 04:29 UTC · ответ · ❤4 — @KenTheroux I love that for us — https://x.com/CryptoWendyO/status/2126533885739876689
-- 11-28 04:30 UTC · ответ · ❤1 — @miagia Mommy hi — https://x.com/CryptoWendyO/status/2126534105215189370
-- 11-28 04:30 UTC · ответ · ❤1 — @woofBIGDAWG Higher — https://x.com/CryptoWendyO/status/2126534152350814339
-- 11-28 04:31 UTC · ответ · ❤4 — @TheWontonShawn Both — https://x.com/CryptoWendyO/status/2126534543893299328
-- 11-28 04:33 UTC · ответ · ❤3 — @KenTheroux Am I suppose to block you for this bc I don’t like the untie verbiage I’m actually the woman who tells on the cheater when I see something off — https://x.com/CryptoWendyO/status/2126535043359404120
-- 11-28 05:15 UTC · ответ · ❤3 — @KenTheroux Ok tysm — https://x.com/CryptoWendyO/status/2126545471254729138
-- 11-28 05:34 UTC · ответ · ❤4 — @jessicasmw Love it! — https://x.com/CryptoWendyO/status/2126550331404525799
-- 11-28 06:24 UTC · цитата · ❤53 — A normal evening on the blockchain. https://t.co/UDNP8fmxu9 — https://x.com/CryptoWendyO/status/2126562920440168579
-- 11-28 06:39 UTC · ответ · ❤1 — @CryptoEmpressX Wine tomorrow? 🤣 — https://x.com/CryptoWendyO/status/2126566682810519586
+### @AltcoinPsycho — 0
+Постов в окне нет.
 
-### @playmatejaylene — 124
-- 11-27 09:00 UTC · ответ · ❤2 — @phamartology she’s driving stick.. — https://x.com/playmatejaylene/status/2126239697035046999
-- 11-27 09:00 UTC · ответ · ❤0 — @papideguaracha in your opinion what was the good part? — https://x.com/playmatejaylene/status/2126239841910411308
-- 11-27 09:40 UTC · ответ · ❤1 — @steferretto give it one more cycle then — https://x.com/playmatejaylene/status/2126249785435062595
-- 11-27 09:40 UTC · ответ · ❤1 — @CriticasterUK you have a better idea? — https://x.com/playmatejaylene/status/2126249874836656151
-- 11-27 09:41 UTC · ответ · ❤0 — @the_LisaLoveCat perfect petite asian lady shoulder width coincidence? — https://x.com/playmatejaylene/status/2126250128780779969
-- 11-27 09:47 UTC · ответ · ❤2 — @jo5htheboss much love josh 🫂❤️ — https://x.com/playmatejaylene/status/2126251541678235891
-- 11-27 09:48 UTC · ответ · ❤4 — @Rus_Khairullin lemme see your porsche 👀 — https://x.com/playmatejaylene/status/2126251750659391706
-- 11-27 16:50 UTC · ответ · ❤0 — @Rus_Khairullin oh my 🥵 — https://x.com/playmatejaylene/status/2126358069525541046
-- 11-27 20:33 UTC · ответ · ❤2 — @Arcanic 😞🫂 — https://x.com/playmatejaylene/status/2126414015861751848
-- 11-27 22:18 UTC · ответ · ❤1 — @HanPGL fcking proud of you bro! — https://x.com/playmatejaylene/status/2126440540271153485
-- 11-27 22:19 UTC · ответ · ❤2 — @maxwin i wrote this the other day about kids with headphones.. apparently it’s because of sensory overload or something but since when was that a “thing” — https://x.com/playmatejaylene/status/2126440844425338999
-- 11-27 22:21 UTC · ответ · ❤14 — @orangie start the morning with no ph, stretching, feet to ground, lemon water 💦 — https://x.com/playmatejaylene/status/2126441212626514153
-- 11-27 22:22 UTC · ответ · ❤0 — @auntiepaca you left its little socks on 🥹 — https://x.com/playmatejaylene/status/2126441446698021299
-- 11-27 22:24 UTC · ответ · ❤2 — @darrelldotsui @web3rj @web3pingu @ToshiBet i mean.. — https://x.com/playmatejaylene/status/2126441943525986712
-- 11-27 22:24 UTC · ответ · ❤0 — @cozypront his chin is the same shape as his neck line. wouldn’t. — https://x.com/playmatejaylene/status/2126442091454812630
-- 11-27 22:35 UTC · пост · ❤239 — getting used to long train rides.. gm, tell me something interesting 👀 https://t.co/HUR86rWog0 — https://x.com/playmatejaylene/status/2126444770574909664
-- 11-27 22:41 UTC · ответ · ❤1 — @hodl_4love i’ve actually never been in a hot air balloon! you? — https://x.com/playmatejaylene/status/2126446402222031332
-- 11-27 22:42 UTC · ответ · ❤1 — @peanutt every hour is golden when i’m talking to you peanut 😌 — https://x.com/playmatejaylene/status/2126446478034108649
-- 11-27 22:42 UTC · ответ · ❤1 — @psychononumber gm kinggg — https://x.com/playmatejaylene/status/2126446519129919658
-- 11-27 22:42 UTC · ответ · ❤1 — @liltheo gm theo — https://x.com/playmatejaylene/status/2126446539757490345
-- 11-27 22:42 UTC · ответ · ❤1 — @junlojunlo morning legend — https://x.com/playmatejaylene/status/2126446562805235932
-- 11-27 22:42 UTC · ответ · ❤0 — @RockieRockie hiii fren — https://x.com/playmatejaylene/status/2126446583986397205
-- 11-27 22:42 UTC · ответ · ❤0 — @AntoChi90 wowww 🤯 — https://x.com/playmatejaylene/status/2126446625245765765
-- 11-27 22:42 UTC · ответ · ❤6 — @FLvZyn can relate — https://x.com/playmatejaylene/status/2126446661262323991
-- 11-27 22:42 UTC · ответ · ❤1 — @yalcn_tuncayy gm fam 🩵 — https://x.com/playmatejaylene/status/2126446690186240289
-- 11-27 22:42 UTC · ответ · ❤7 — @squeezeGPT think harder — https://x.com/playmatejaylene/status/2126446717449183566
-- 11-27 22:43 UTC · ответ · ❤1 — @g8digital i feel smarter already — https://x.com/playmatejaylene/status/2126446767432675715
-- 11-27 22:43 UTC · ответ · ❤0 — @WorldExotic21 you are — https://x.com/playmatejaylene/status/2126446786525245585
-- 11-27 22:43 UTC · ответ · ❤0 — @0xganny deliciously warm — https://x.com/playmatejaylene/status/2126446875121488182
-- 11-27 22:43 UTC · ответ · ❤0 — @papiioflagos gmgmgmgm — https://x.com/playmatejaylene/status/2126446893995790754
-- 11-27 22:44 UTC · ответ · ❤1 — @0xlekun ty hon 🥹 — https://x.com/playmatejaylene/status/2126446972207087703
-- 11-27 22:44 UTC · ответ · ❤0 — @abiola_turner gm AT 🫡 — https://x.com/playmatejaylene/status/2126447009339244891
-- 11-27 22:44 UTC · ответ · ❤0 — @5thwav3s we running back nfts!? 👀 — https://x.com/playmatejaylene/status/2126447054121836700
-- 11-27 22:45 UTC · ответ · ❤1 — @CryptoWendyO POST IT! POST IT! https://t.co/yOVaZPsinr — https://x.com/playmatejaylene/status/2126447313342406665
-- 11-27 22:53 UTC · ответ · ❤2 — @DrDentalAI could be right person, wrong time.. it’ll work out the way it’s supposed to truss — https://x.com/playmatejaylene/status/2126449239308095873
-- 11-27 22:53 UTC · ответ · ❤1 — @javrpelayo could use a v strong coffee 🫶 — https://x.com/playmatejaylene/status/2126449423681241364
-- 11-27 22:54 UTC · ответ · ❤0 — @CryptoWendyO ilysm sister! i’m dming you now actually — https://x.com/playmatejaylene/status/2126449666040737794
-- 11-27 22:57 UTC · ответ · ❤8 — @1BEASTonX @swordcatsolana love this energy 💅 — https://x.com/playmatejaylene/status/2126450274516832343
-- 11-27 22:58 UTC · ответ · ❤1 — @mcwojak777 oh no way! that’s pretty cool! and i’m sure it did keep you out of trouble hahah i was driving when i was 14 and ahhh yeah.. lots of trouble 🤣 — https://x.com/playmatejaylene/status/2126450574526992721
-- 11-27 22:58 UTC · ответ · ❤1 — @SweetTaterDiff gm sweetie pie — https://x.com/playmatejaylene/status/2126450651563794523
-- 11-27 23:00 UTC · ответ · ❤2 — @ikxdotcom you just said what everyone else was thinking — https://x.com/playmatejaylene/status/2126451227739492462
-- 11-27 23:09 UTC · ответ · ❤1 — @eyeabject i can see why, they’re very soothing (sound on) https://t.co/zdSFs91PkY — https://x.com/playmatejaylene/status/2126453484065370248
-- 11-27 23:10 UTC · ответ · ❤1 — @0xShadmehr can we switch? — https://x.com/playmatejaylene/status/2126453702513086676
-- 11-27 23:15 UTC · ответ · ❤1 — @eyeabject he proceeded to repeat “red bucket, blue bucket, red bucket, blue bucket” for a solid 30mins — https://x.com/playmatejaylene/status/2126454856298999934
-- 11-27 23:19 UTC · ответ · ❤0 — @CryptoStorm__ thank you storm 🤍 — https://x.com/playmatejaylene/status/2126455817390162090
-- 11-27 23:19 UTC · ответ · ❤1 — @swandogs my idol — https://x.com/playmatejaylene/status/2126455946595692716
-- 11-27 23:19 UTC · ответ · ❤0 — @theblondebroker damn… GREAT genes 🧬 — https://x.com/playmatejaylene/status/2126456020549714068
-- 11-27 23:20 UTC · ответ · ❤0 — @sunnymaanz that’s my hat — https://x.com/playmatejaylene/status/2126456053139382550
-- 11-27 23:20 UTC · ответ · ❤1 — @retardmode 🤣 — https://x.com/playmatejaylene/status/2126456143887376504
-- 11-27 23:21 UTC · ответ · ❤1 — @SideQuest35 https://t.co/ZjjJwTWs4P — https://x.com/playmatejaylene/status/2126456452902724085
-- 11-27 23:23 UTC · ответ · ❤1 — @SideQuest35 who doesn’t? — https://x.com/playmatejaylene/status/2126457003744837981
-- 11-27 23:24 UTC · ответ · ❤1 — @Ministerr i have all the above but i’m not a bro so — https://x.com/playmatejaylene/status/2126457108208271690
-- 11-27 23:24 UTC · ответ · ❤0 — @jords starting with… — https://x.com/playmatejaylene/status/2126457149543076231
-- 11-27 23:26 UTC · пост · ❤119 — it’s been black friday for a year i swear — https://x.com/playmatejaylene/status/2126457599268917732
-- 11-27 23:26 UTC · ответ · ❤0 — @Ministerr https://t.co/qBBaCbozs6 — https://x.com/playmatejaylene/status/2126457758660850171
-- 11-27 23:33 UTC · ответ · ❤1 — @Lorrentz white and blue dress but i’ll take it 🫶 https://t.co/SmNDTYleKR — https://x.com/playmatejaylene/status/2126459459275022632
-- 11-27 23:38 UTC · ответ · ❤1 — @mcwojak777 he’s a runner he’s a track starrrr 🤣 we could share some stories i’m sure hahaha — https://x.com/playmatejaylene/status/2126460811376017809
-- 11-27 23:43 UTC · ответ · ❤1 — @Skyler_Tea ew. — https://x.com/playmatejaylene/status/2126461986305364365
-- 11-27 23:44 UTC · ответ · ❤1 — @RAnSacks this makes sense — https://x.com/playmatejaylene/status/2126462129154961725
-- 11-27 23:45 UTC · ответ · ❤3 — @Fityeth neither — https://x.com/playmatejaylene/status/2126462398009897254
-- 11-28 00:05 UTC · пост · ❤95 — I wasn’t expecting this from my uber driver 😳 https://t.co/SNksooqOYN — https://x.com/playmatejaylene/status/2126467392801051008
-- 11-28 00:05 UTC · ответ · ❤8 — what’s your @phantom handle? 👀 https://t.co/3jKrxeT3Lt For entertainment purposes only. Not financial advice. Do your own research before you trade. Not intended for UK audiences. — https://x.com/playmatejaylene/status/2126467396936613981
-- 11-28 00:05 UTC · ответ · ❤1 — @peanutt you can set it so only ppl you follow can add you.. but they’re the problem 🤣 — https://x.com/playmatejaylene/status/2126467400073920796
-- 11-28 00:05 UTC · ответ · ❤1 — @Lorrentz hahahahahahah i’m ded 😭 — https://x.com/playmatejaylene/status/2126467403190260099
-- 11-28 00:05 UTC · ответ · ❤1 — @kolhub kol gets it. but also i need new toaster — https://x.com/playmatejaylene/status/2126467539677159620
-- 11-28 00:06 UTC · ответ · ❤1 — @peanutt ikr, it’s so simple — https://x.com/playmatejaylene/status/2126467842925293605
-- 11-28 00:13 UTC · ответ · ❤3 — @oscarandthew0lf i don’t read boundaries well — https://x.com/playmatejaylene/status/2126469554415247656
-- 11-28 00:13 UTC · ответ · ❤1 — @yalcn_tuncayy i’m glad you said crypto — https://x.com/playmatejaylene/status/2126469605938053123
-- 11-28 00:14 UTC · ответ · ❤1 — @Cjayson4444 hahahah i wonder if he still checks it every day 🤔 — https://x.com/playmatejaylene/status/2126469676595302492
-- 11-28 00:14 UTC · ответ · ❤1 — @Maziiiarkrm can’t let us have all the fun 🥹 — https://x.com/playmatejaylene/status/2126469816458555412
-- 11-28 00:18 UTC · ответ · ❤1 — @____J_R____ it’s my secret weapon ngl — https://x.com/playmatejaylene/status/2126470834315502014
-- 11-28 00:19 UTC · ответ · ❤1 — @watchdotfun do you think he will thank me for it later? — https://x.com/playmatejaylene/status/2126470954801136025
-- 11-28 00:20 UTC · ответ · ❤0 — @____J_R____ i didn’t know that! what shape are your follicles? https://t.co/AdLCI1EJW5 — https://x.com/playmatejaylene/status/2126471139551813867
-- 11-28 00:26 UTC · ответ · ❤1 — @watchdotfun https://t.co/A2c69d7m7o — https://x.com/playmatejaylene/status/2126472885778923938
-- 11-28 00:27 UTC · ответ · ❤1 — @Lorrentz https://t.co/0hcZ1jkQPz — https://x.com/playmatejaylene/status/2126473005216022851
-- 11-28 00:28 UTC · ответ · ❤1 — @adam_x_mentis awww thank you Mentis 🥹🙏 100% not scripted either, he was genuinely interested which was so cool 😃 — https://x.com/playmatejaylene/status/2126473187395571852
-- 11-28 00:28 UTC · ответ · ❤0 — @____J_R____ 😭 https://t.co/6cA7UwC2tY — https://x.com/playmatejaylene/status/2126473285286379627
-- 11-28 00:28 UTC · ответ · ❤2 — @jjefjj it wasn’t fake thoooo 😭 — https://x.com/playmatejaylene/status/2126473362847469870
-- 11-28 00:29 UTC · ответ · ❤0 — @____J_R____ don’t be frigid. show me your follicles — https://x.com/playmatejaylene/status/2126473610449814003
-- 11-28 00:30 UTC · ответ · ❤2 — @kolhub 7 cooking functions you say https://t.co/YFCiJmwMtd — https://x.com/playmatejaylene/status/2126473815182250221
-- 11-28 00:31 UTC · ответ · ❤1 — @peanutt if we all unboarded at least 1 uber driver a week…. 👀 — https://x.com/playmatejaylene/status/2126474073601716655
-- 11-28 01:44 UTC · ответ · ❤1 — @adam_x_mentis 1. what is piroshkis? 2. HOLY SHT! tell me more!! — https://x.com/playmatejaylene/status/2126492296405537060
-- 11-28 02:00 UTC · ответ · ❤1 — @MartinezOnChain hahahaha what is it with XRP hey!? — https://x.com/playmatejaylene/status/2126496316390019509
-- 11-28 02:00 UTC · ответ · ❤1 — @LosSwayze pigs really have all the luck — https://x.com/playmatejaylene/status/2126496394777383076
-- 11-28 02:01 UTC · ответ · ❤1 — @adam_x_mentis oh i eat these all the time! hahah but at gunpoint is so fcked up 😭 https://t.co/DUJfodPfHg — https://x.com/playmatejaylene/status/2126496757064540616
-- 11-28 02:06 UTC · ответ · ❤0 — @Rocketdyor you’re phantom too 👀 — https://x.com/playmatejaylene/status/2126497923114602512
-- 11-28 02:06 UTC · ответ · ❤1 — @jjefjj appreciate you Juan 🙏 — https://x.com/playmatejaylene/status/2126498015854973259
-- 11-28 02:07 UTC · ответ · ❤0 — @ifillwicks cutest driver ever — https://x.com/playmatejaylene/status/2126498096075112570
-- 11-28 02:07 UTC · ответ · ❤0 — @Tabgdoueth watch 😭 — https://x.com/playmatejaylene/status/2126498148793344312
-- 11-28 02:07 UTC · ответ · ❤0 — @samiez_0x What’s your phantom username? — https://x.com/playmatejaylene/status/2126498152010412218
-- 11-28 02:07 UTC · ответ · ❤1 — @ABisthename__ thank you fam 🫶 — https://x.com/playmatejaylene/status/2126498203579367744
-- 11-28 02:14 UTC · ответ · ❤0 — @ChrisGhent please elaborate for those playing at home… 🤣 — https://x.com/playmatejaylene/status/2126499937433288736
-- 11-28 02:33 UTC · ответ · ❤1 — @Mogmania69 don’t know if that’s going in or coming out — https://x.com/playmatejaylene/status/2126504736765661247
-- 11-28 02:33 UTC · ответ · ❤1 — @SweetTaterDiff i shilled him out bags off camera dw — https://x.com/playmatejaylene/status/2126504839316406530
-- 11-28 02:39 UTC · пост · ❤58 — how is christmas trifle a thing? you take like 8 delicious ingredients, throw them all together until they taste like sht, and serve. what a waste. — https://x.com/playmatejaylene/status/2126506141157105893
-- 11-28 02:46 UTC · ответ · ❤0 — @____J_R____ maybe they just need to close their eyelids — https://x.com/playmatejaylene/status/2126507897568084110
-- 11-28 02:46 UTC · ответ · ❤1 — @0xadot you feel me tho? — https://x.com/playmatejaylene/status/2126507982301376537
-- 11-28 02:46 UTC · ответ · ❤1 — @Hyakki_hah LIKE HOWWWW — https://x.com/playmatejaylene/status/2126508016556183977
-- 11-28 02:48 UTC · ответ · ❤7 — p*ss me owf just looking at this monstrosity https://t.co/XTWI1loQMd — https://x.com/playmatejaylene/status/2126508516819227081
-- 11-28 02:49 UTC · ответ · ❤1 — @____J_R____ i know what they getting for xmas https://t.co/ykD7c6cGNm — https://x.com/playmatejaylene/status/2126508765046534317
-- 11-28 02:49 UTC · ответ · ❤1 — @Zenul_Abidin is that sooo 🤔 — https://x.com/playmatejaylene/status/2126508834168725904
-- 11-28 02:55 UTC · ответ · ❤0 — @DougRewards doing the lords work — https://x.com/playmatejaylene/status/2126510204066136238
-- 11-28 02:55 UTC · ответ · ❤1 — @TheHillson i’m not wrong tho am i — https://x.com/playmatejaylene/status/2126510249352007917
-- 11-28 02:55 UTC · ответ · ❤1 — @TripleJJJ43 gm gm JJ!!!!!!!! — https://x.com/playmatejaylene/status/2126510285922120045
-- 11-28 02:58 UTC · ответ · ❤1 — @____J_R____ if you’re a good boy. now sit. — https://x.com/playmatejaylene/status/2126510930238525651
-- 11-28 02:58 UTC · ответ · ❤1 — @mcwojak777 seeee now we’re talking — https://x.com/playmatejaylene/status/2126511118055346439
-- 11-28 03:17 UTC · ответ · ❤0 — @andrewsaunders it’s sooo dense — https://x.com/playmatejaylene/status/2126515687028105534
-- 11-28 03:20 UTC · ответ · ❤3 — @mattrife best one yet 🤣 — https://x.com/playmatejaylene/status/2126516459732136087
-- 11-28 03:20 UTC · ответ · ❤1 — @swandogs @pudgypenguins really? couldn’t tell — https://x.com/playmatejaylene/status/2126516505852661798
-- 11-28 03:20 UTC · ответ · ❤0 — @_namegame no one wants dairy when they’re smashed 😭 — https://x.com/playmatejaylene/status/2126516580330955062
-- 11-28 03:28 UTC · ответ · ❤3 — sorry, you were saying!? 💅🎯 https://t.co/rqoAStIWXh — https://x.com/playmatejaylene/status/2126518562147934409
-- 11-28 03:31 UTC · пост · ❤61 — i’m on an absolute heaterrrr 😤💸 watch Madrid win this.. https://t.co/PeVtsUk1mj — https://x.com/playmatejaylene/status/2126519212973883460
-- 11-28 03:35 UTC · ответ · ❤0 — @Mac3eee love your energy mac 😌 — https://x.com/playmatejaylene/status/2126520397046952275
-- 11-28 03:35 UTC · ответ · ❤21 — what’s your RB username? — https://x.com/playmatejaylene/status/2126520438813810879
-- 11-28 03:51 UTC · ответ · ❤1 — @0xWarri_san maybe you’ll also agree with the next one! — https://x.com/playmatejaylene/status/2126524389638418746
-- 11-28 03:56 UTC · ответ · ❤15 — last time i was in Madrid 🇪🇸 https://t.co/Hg4YXPPrR7 — https://x.com/playmatejaylene/status/2126525652698566973
-- 11-28 03:57 UTC · ответ · ❤1 — @decircusmaster girl moooove (to nz) — https://x.com/playmatejaylene/status/2126525816494559276
-- 11-28 04:44 UTC · ответ · ❤1 — @CoyodyUgly double or nothing — https://x.com/playmatejaylene/status/2126537585204101298
-- 11-28 06:26 UTC · ответ · ❤0 — @hopfulmee i do but i also love being home sooo much — https://x.com/playmatejaylene/status/2126563299143909807
-- 11-28 06:34 UTC · ответ · ❤1 — @decircusmaster all the more reason 😌 — https://x.com/playmatejaylene/status/2126565475748581490
-- 11-28 06:59 UTC · пост · ❤63 — can’t believe there was a time we thought we were buying homes in the metaverse 😭 — https://x.com/playmatejaylene/status/2126571756878237980
-- 11-28 07:02 UTC · ответ · ❤0 — @decircusmaster he was so excited, was v sweet 😄 — https://x.com/playmatejaylene/status/2126572538591613040
-- 11-28 07:18 UTC · ответ · ❤0 — @yymacun bro wtffff 😭 — https://x.com/playmatejaylene/status/2126576546030981149
-- 11-28 07:19 UTC · ответ · ❤0 — @HarveySGhuman i have the link in the comments of this post 🤗 — https://x.com/playmatejaylene/status/2126576736804720933
+### @AshCrypto — 8
+- 11-28 08:04 UTC · пост · ❤2281 — Age: 30 Job: Unemployed Sleep schedule: None Social life: Zero Savings: $0 PS5: nope Hair: Gone Crypto portfolio: -90% — https://x.com/AshCrypto/status/2126588076248219972
+- 11-28 10:37 UTC · пост · ❤5222 — 🇮🇩 Indonesian Rupiah has crashed to new lows $55 makes you millionaire in Indonesia. https://t.co/7hBEiuasvg — https://x.com/AshCrypto/status/2126626554822508734
+- 11-28 13:25 UTC · пост · ❤1904 — We are much closer to the Fed pivot than most people think. AI stocks are crashing, US banks are collapsing, the credit market is in stress, and the US housing market is in trouble. If this situation  — https://x.com/AshCrypto/status/2126668767262335410
+- 11-28 15:56 UTC · пост · ❤2102 — It's been 17 years since Bitcoin started trading. For the first time, daily RSI for BTC has remained in the oversold zone for 16 consecutive days. When I say this bear market has been the most brutal, — https://x.com/AshCrypto/status/2126706789098103274
+- 11-28 17:36 UTC · пост · ❤12759 — BREAKING: 🇺🇸 The US stock market will now trade 23 hours a day from Dec 6. Things are about to get wild. https://t.co/IetP6AogMT — https://x.com/AshCrypto/status/2126732017912221776
+- 11-28 20:31 UTC · пост · ❤1777 — Crypto was a much better place before the governments got involved. — https://x.com/AshCrypto/status/2126776053909856319
+- 11-29 04:14 UTC · пост · ❤462 — BREAKING: 🇺🇸 BlackRock and other ETFs sold $286.8 million worth of Ethereum this week. That's 9 straight weeks of outflows. https://t.co/ER3wJwRDuP — https://x.com/AshCrypto/status/2126892544286212396
+- 11-29 07:23 UTC · пост · ❤162 — After getting rekt all year, we deserve a December rally like this. https://t.co/EHBQxbWPFo — https://x.com/AshCrypto/status/2126940109664874891
 
-### @bon_g — 2
-- 11-27 10:58 UTC · пост · ❤77 — Chelsea win away at Nottingham Forest today Forest are struggling to score and Chelsea have won their last 3 visits 2.86 is an absolute gift https://t.co/dAxOaIadb6 — https://x.com/bon_g/status/2126269513180250601
-- 11-27 19:31 UTC · ответ · ❤0 — @carolcao_ flap x fomo look like lv — https://x.com/bon_g/status/2126398437188927527
+### @frankdegods — 1
+- 11-28 22:37 UTC · репост · ❤0 — RT @HJDoogan: How life been looking lately https://t.co/nzASTkp4jW — https://x.com/frankdegods/status/2126807621307093332
+
+### @CryptoKaleo — 4
+- 11-28 16:34 UTC · цитата · ❤90 — The traders might be higher than the forecast https://t.co/doIdcKgam4 https://t.co/4b3HeCcX1V — https://x.com/CryptoKaleo/status/2126716436756185365
+- 11-28 23:34 UTC · ответ · ❤5 — $HMM Every day you have the opportunity to stack more in this circle is a gift. God candle szn is coming. Think bigger. 🤔🐈 https://t.co/80Z8ENI82t — https://x.com/CryptoKaleo/status/2126822179723469300
+- 11-29 04:38 UTC · пост · ❤336 — What if I told you Bitcoin goes back to all time highs by July — https://x.com/CryptoKaleo/status/2126898647484781000
+- 11-29 06:36 UTC · ответ · ❤4 — @BluntCap Hmm 🤔🐈 — https://x.com/CryptoKaleo/status/2126928366498709954
+
+### @inversebrah — 58
+- 11-28 07:57 UTC · ответ · ❤7 — @waleswoosh @Jeremybtc https://t.co/uAoTFDg2GY — https://x.com/inversebrah/status/2126586194607984863
+- 11-28 08:05 UTC · пост · ❤90 — whos he talmbout https://t.co/NFigFAhVnu — https://x.com/inversebrah/status/2126588300999942472
+- 11-28 11:59 UTC · пост · ❤117 — snippet https://t.co/SbB6uYtWTx — https://x.com/inversebrah/status/2126647067401769085
+- 11-28 12:02 UTC · репост · ❤0 — RT @stogolp: 😭😭 https://t.co/lvMlPVlTKZ — https://x.com/inversebrah/status/2126647937174516147
+- 11-28 12:06 UTC · ответ · ❤6 — @andyburnham banger — https://x.com/inversebrah/status/2126648989844218317
+- 11-28 12:07 UTC · пост · ❤83 — https://t.co/rRS8KOzDnX — https://x.com/inversebrah/status/2126649287845245251
+- 11-28 12:08 UTC · репост · ❤0 — RT @inversebrah: occam be razoring https://t.co/2nmDYbVvhq — https://x.com/inversebrah/status/2126649345831583923
+- 11-28 12:08 UTC · репост · ❤0 — RT @inversebrah: https://t.co/6OKm1irlYn — https://x.com/inversebrah/status/2126649450710118586
+- 11-28 12:08 UTC · репост · ❤0 — RT @inversebrah: .0. https://t.co/ZKGyqmALXC — https://x.com/inversebrah/status/2126649551608324264
+- 11-28 12:19 UTC · цитата · ❤121 — https://t.co/aQWcA7n8R4 https://t.co/S1IqpaTNAu — https://x.com/inversebrah/status/2126652166777831729
+- 11-28 12:23 UTC · репост · ❤0 — RT @levelsio: "We have to fight back" https://t.co/NBm5SsOjJ9 — https://x.com/inversebrah/status/2126653262153843099
+- 11-28 12:29 UTC · цитата · ❤55 — https://t.co/l2qlSEO8bK https://t.co/hVvqkUl0js — https://x.com/inversebrah/status/2126654801404703038
+- 11-28 12:35 UTC · пост · ❤163 — u can give smolting existential crisis just by looking at it fyi — https://x.com/inversebrah/status/2126656101106032690
+- 11-28 12:36 UTC · репост · ❤0 — RT @Evan_ss6: The new Leopold manifesto is like if Murad and Cathie Wood had a baby https://t.co/j4KgwsPZd0 — https://x.com/inversebrah/status/2126656402332479672
+- 11-28 13:27 UTC · репост · ❤0 — RT @hellojintao: new dune coming soon https://t.co/YqcNZqT6ks — https://x.com/inversebrah/status/2126669379731653032
+- 11-28 20:23 UTC · репост · ❤0 — RT @inversebrah: https://t.co/aQWcA7n8R4 — https://x.com/inversebrah/status/2126773881474281799
+- 11-28 20:23 UTC · ответ · ❤4 — @apesmartchain BASED — https://x.com/inversebrah/status/2126774052706734128
+- 11-28 20:24 UTC · репост · ❤0 — RT @rektdiomedes: @inversebrah https://t.co/x93cg1giL7 — https://x.com/inversebrah/status/2126774247771230338
+- 11-28 20:26 UTC · репост · ❤0 — RT @BullTheoryio: BREAKING: US stock markets will start trading 23 hours a day, 5 days a week, from December 6. https://t.co/pxS4QODqRE — https://x.com/inversebrah/status/2126774659253493821
+- 11-28 20:27 UTC · репост · ❤0 — RT @benjitaylor: We’re exploring an ‘Undo refresh’ feature, which lets you easily go back to what you were just looking at in one tap. What… — https://x.com/inversebrah/status/2126775087080862176
+- 11-28 21:20 UTC · репост · ❤0 — RT @inversebrah: quotes and replies for yalls entertainment ^.^ — https://x.com/inversebrah/status/2126788239793275115
+- 11-28 21:21 UTC · ответ · ❤31 — @hedgedhog7 tweet reported ^-^ — https://x.com/inversebrah/status/2126788579393499213
+- 11-28 21:22 UTC · репост · ❤0 — RT @hedgedhog7: @panicselling good time for me to launch a $HOG memecoin and then claim hack in 2028 — https://x.com/inversebrah/status/2126788805307109470
+- 11-28 21:23 UTC · пост · ❤206 — 💀🤌 https://t.co/59938qupsW — https://x.com/inversebrah/status/2126789017211658537
+- 11-28 21:24 UTC · репост · ❤0 — RT @hedgedhog7: @inversebrah don't make me feed you to my dog again https://t.co/Q3GUaSoZAI — https://x.com/inversebrah/status/2126789325065171147
+- 11-28 21:24 UTC · ответ · ❤7 — @hedgedhog7 dont tempt smolting wif a gud tiem watafak — https://x.com/inversebrah/status/2126789397349892344
+- 11-28 23:14 UTC · пост · ❤50 — the sun brings lite and warmth to pipls lyfs https://t.co/ffRNaAeJDb — https://x.com/inversebrah/status/2126817147334864928
+- 11-28 23:24 UTC · репост · ❤0 — RT @swarmister: My big eared girl is growing up right before my eyes https://t.co/aGULN43U1o — https://x.com/inversebrah/status/2126819604047745454
+- 11-28 23:30 UTC · пост · ❤47 — tl snippets https://t.co/qa2qlN9RSt — https://x.com/inversebrah/status/2126821066639286371
+- 11-28 23:59 UTC · цитата · ❤63 — quotes and replies https://t.co/LslaaZNJHs — https://x.com/inversebrah/status/2126828483519418755
+- 11-29 00:00 UTC · цитата · ❤26 — takes one to https://t.co/eG7UWp4c3S — https://x.com/inversebrah/status/2126828730823885262
+- 11-29 01:32 UTC · репост · ❤0 — RT @corsaren: Semi-related, but there is a noticeable schism between those who see AI safety as a Formal Science akin to math and philosoph… — https://x.com/inversebrah/status/2126851719397257383
+- 11-29 01:32 UTC · репост · ❤0 — RT @Evan_ss6: Leopold be like “real estate will go to 0 because robots, gold will go to 0 because asteroids, NVDA will go to 0 because RSI,… — https://x.com/inversebrah/status/2126851788787917018
+- 11-29 03:21 UTC · цитата · ❤22 — deyll be in our hell in no tiem based on dis trend ^-^ https://t.co/2LBfLwgKlH — https://x.com/inversebrah/status/2126879121200529813
+- 11-29 03:23 UTC · пост · ❤37 — *goes dere* https://t.co/mPkTgJMHam — https://x.com/inversebrah/status/2126879650068738048
+- 11-29 03:24 UTC · пост · ❤27 — tl snippet https://t.co/K1XfNpe49v — https://x.com/inversebrah/status/2126880015648464998
+- 11-29 03:25 UTC · репост · ❤0 — RT @pierre_crypt0: doggos https://t.co/O2xT4hY3eE — https://x.com/inversebrah/status/2126880089157849539
+- 11-29 03:30 UTC · цитата · ❤25 — discuss https://t.co/9Du4cdNORX — https://x.com/inversebrah/status/2126881350632550625
+- 11-29 03:59 UTC · репост · ❤0 — RT @inversebrah: pls share 'round 💚 — https://x.com/inversebrah/status/2126888711627612526
+- 11-29 04:04 UTC · репост · ❤0 — RT @venturetwins: Claude whenever you try to do ML research https://t.co/dleYGiGI5y — https://x.com/inversebrah/status/2126889955729527250
+- 11-29 04:04 UTC · ответ · ❤4 — @MaxiHielo @venturetwins gigabanger coded ngw — https://x.com/inversebrah/status/2126889982577262660
+- 11-29 04:10 UTC · репост · ❤0 — RT @dethective: "News pages" rushing to delete their previous shills to WLFI https://t.co/SgfhuLV3II — https://x.com/inversebrah/status/2126891424549679315
+- 11-29 04:13 UTC · цитата · ❤27 — https://t.co/9anjMgDv2u https://t.co/lYXmGD5f35 — https://x.com/inversebrah/status/2126892159072870617
+- 11-29 04:19 UTC · цитата · ❤60 — oke https://t.co/m5B7MgWw6B https://t.co/eNVa8fvpJj — https://x.com/inversebrah/status/2126893871775039621
+- 11-29 06:19 UTC · репост · ❤0 — RT @inversebrah: u can give smolting existential crisis just by looking at it fyi — https://x.com/inversebrah/status/2126924026169942129
+- 11-29 06:20 UTC · репост · ❤0 — RT @inversebrah: dis mf (smolchained) https://t.co/ep4ztZQXb7 — https://x.com/inversebrah/status/2126924161809625148
+- 11-29 06:22 UTC · пост · ❤19 — dih and buh mentioned https://t.co/mXZmu85Oz4 — https://x.com/inversebrah/status/2126924619907264597
+- 11-29 06:23 UTC · пост · ❤8 — retar dio https://t.co/cKjlJquvsO — https://x.com/inversebrah/status/2126924942247866842
+- 11-29 06:23 UTC · пост · ❤19 — we gon ate off dat 😭 https://t.co/LPGKKT64Fo — https://x.com/inversebrah/status/2126925094392094877
+- 11-29 06:25 UTC · цитата · ❤19 — https://t.co/04APllwXFg https://t.co/UffdarlZe2 — https://x.com/inversebrah/status/2126925406372855837
+- 11-29 06:26 UTC · цитата · ❤16 — is smolting homesick yet yes https://t.co/7M8alsHgYJ https://t.co/8bhu3ljfvc — https://x.com/inversebrah/status/2126925825698418819
+- 11-29 06:27 UTC · цитата · ❤14 — uhm? https://t.co/FvPR7jVUPa — https://x.com/inversebrah/status/2126926097497649378
+- 11-29 06:29 UTC · репост · ❤0 — RT @based_d0m: The UK so zesty bruh cause wym you need a license for BBC 😭🤣 freaky ahh place man hell nah — https://x.com/inversebrah/status/2126926384081801479
+- 11-29 06:30 UTC · репост · ❤0 — RT @RichardPtardio: Rowan sat at the end of our trading desk in a corduroy suit and spent most afternoons happily stoned. On Black Monday… — https://x.com/inversebrah/status/2126926721970762083
+- 11-29 06:30 UTC · пост · ❤30 — ptardio https://t.co/vLvn2uQ2Zi — https://x.com/inversebrah/status/2126926867722854403
+- 11-29 06:35 UTC · пост · ❤14 — cctv vs broadcast https://t.co/7QcfE5kZaJ — https://x.com/inversebrah/status/2126927899307680147
+- 11-29 06:35 UTC · ответ · ❤2 — @Onlycryptonopo2 @roobzey https://t.co/GGwTg15a5H — https://x.com/inversebrah/status/2126928009026470264
+- 11-29 07:18 UTC · цитата · ❤8 — dey gon do dis to smolting tomorrow hopefully https://t.co/Yl1KRGBrSY — https://x.com/inversebrah/status/2126938712139575709
+
+### @CryptoWendyO — 43
+- 11-28 09:03 UTC · пост · ❤170 — Do you remember when you joined X? I do! 9+years in crypto and unlimited mental illness. #MyXAnniversary https://t.co/Em4xCLnGOQ — https://x.com/CryptoWendyO/status/2126602866089734613
+- 11-28 09:27 UTC · ответ · ❤2 — @CryptoParadyme You — https://x.com/CryptoWendyO/status/2126609026171728288
+- 11-28 09:28 UTC · ответ · ❤2 — @brockpierson @sablepixxie Hotdogs — https://x.com/CryptoWendyO/status/2126609111030858128
+- 11-28 09:28 UTC · ответ · ❤3 — @ifillwicks Nowhere near an OG but ty — https://x.com/CryptoWendyO/status/2126609236344107180
+- 11-28 09:29 UTC · ответ · ❤1 — @Arm_strong0x Never this is my playground — https://x.com/CryptoWendyO/status/2126609358280954336
+- 11-28 14:16 UTC · пост · ❤291 — 🚨 XRP Ledger’s native lending protocol is one validator vote away from triggering its 14-day activation countdown 🚨 The protocol will enable fixed-term loans directly on the XRPL without relying on ex — https://x.com/CryptoWendyO/status/2126681517363745047
+- 11-28 17:01 UTC · пост · ❤171 — Life isn’t fair and it’s not meant to be fair It’s a consistent struggle if YOU allow it to be We are our thoughts and no matter how hard things get stay in control of them Change does NOT happen over — https://x.com/CryptoWendyO/status/2126723041224990728
+- 11-28 17:31 UTC · пост · ❤231 — EARTHQUAKE! — https://x.com/CryptoWendyO/status/2126730720643272805
+- 11-28 18:21 UTC · пост · ❤63 — Did TRUMP Just Rug WLFI Token? Insane Price Collapse! ✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/RbXWKgYDO1 — https://x.com/CryptoWendyO/status/2126743369309118606
+- 11-28 18:47 UTC · ответ · ❤0 — @MotowarriorX Yes I stated that and have stated it in the past — https://x.com/CryptoWendyO/status/2126749858317087183
+- 11-28 19:31 UTC · ответ · ❤1 — @usdcymeme I hope you enjoyed LISTENING to the stream — https://x.com/CryptoWendyO/status/2126760844482756982
+- 11-28 19:42 UTC · цитата · ❤240 — ANOTHER EARTHQUAKE https://t.co/TWsqj9hBo2 — https://x.com/CryptoWendyO/status/2126763653856940209
+- 11-28 19:51 UTC · ответ · ❤2 — @DanielSilvasUSA Crazy stuff reminds me of the 90s — https://x.com/CryptoWendyO/status/2126765955707699493
+- 11-28 19:51 UTC · ответ · ❤1 — @__ProjectMayhem Sure did. I hope everyone is safe! — https://x.com/CryptoWendyO/status/2126766056455000205
+- 11-28 19:52 UTC · ответ · ❤2 — @JayAntXRP Wow I didn’t see that — https://x.com/CryptoWendyO/status/2126766108388860228
+- 11-28 19:52 UTC · ответ · ❤5 — @adamkapit If so I hope it’s today and get done My baby is out of town and safe — https://x.com/CryptoWendyO/status/2126766225305047149
+- 11-28 19:53 UTC · ответ · ❤5 — @Luke360 I just felt one! — https://x.com/CryptoWendyO/status/2126766372026028520
+- 11-28 20:24 UTC · ответ · ❤1 — @EdMusicHills Yep! — https://x.com/CryptoWendyO/status/2126774338888315390
+- 11-28 20:26 UTC · ответ · ❤6 — @arrington Big Trouble in Little China… — https://x.com/CryptoWendyO/status/2126774678333350266
+- 11-28 20:27 UTC · ответ · ❤8 — @KalaniTheGreat Yes and yes! — https://x.com/CryptoWendyO/status/2126775116126405068
+- 11-28 20:53 UTC · ответ · ❤22 — @catturd2 My homeowners insurance almost doubled and my healthcare increased 7% — https://x.com/CryptoWendyO/status/2126781456685084788
+- 11-28 21:44 UTC · ответ · ❤1 — @jordan_mack @catturd2 I have a realtor in TN and I’m actively looking It’s just absurd The kicker for me was Newsom letting child unalivers off death row. That’s my hill — https://x.com/CryptoWendyO/status/2126794387082629205
+- 11-28 22:00 UTC · пост · ❤104 — Trump shouldn't have launched a memecoin or a crypto project before we had real regulation. I’ve said this the whole time. https://t.co/gQEQyfmEJm — https://x.com/CryptoWendyO/status/2126798290888888513
+- 11-28 23:30 UTC · ответ · ❤2 — @richardpasqua Yep! — https://x.com/CryptoWendyO/status/2126820947328106819
+- 11-28 23:30 UTC · ответ · ❤3 — @SarcasticTexan_ Yeah he had some very bad advisors on this — https://x.com/CryptoWendyO/status/2126821006400729207
+- 11-28 23:32 UTC · ответ · ❤97 — @Gemini No thanks IRS — https://x.com/CryptoWendyO/status/2126821620488736839
+- 11-29 00:33 UTC · пост · ❤213 — $WLFI is awesome tech So good so revolutionary We are going so much higher https://t.co/26O7YEaMV2 — https://x.com/CryptoWendyO/status/2126837001920147864
+- 11-29 00:41 UTC · ответ · ❤2 — @ApexBlockLLC Guess — https://x.com/CryptoWendyO/status/2126839040943292922
+- 11-29 00:45 UTC · ответ · ❤1 — @WadiCryptoX Blast from the past — https://x.com/CryptoWendyO/status/2126839983952765203
+- 11-29 00:46 UTC · ответ · ❤4 — @EricBalchunas I have it too and so good! — https://x.com/CryptoWendyO/status/2126840122809467109
+- 11-29 01:32 UTC · ответ · ❤3 — @SarcasticTexan_ Inverse trumps — https://x.com/CryptoWendyO/status/2126851726397640840
+- 11-29 01:32 UTC · ответ · ❤1 — @bjnesbitt Oh my no lol — https://x.com/CryptoWendyO/status/2126851795893072280
+- 11-29 01:32 UTC · ответ · ❤2 — @capitalbayberry Massive L — https://x.com/CryptoWendyO/status/2126851839656362389
+- 11-29 01:33 UTC · ответ · ❤3 — @TrumptyMemecoin Trumpets — https://x.com/CryptoWendyO/status/2126851902793236775
+- 11-29 01:33 UTC · ответ · ❤3 — @stellarxlmstar On you this is NOT an endorsement but a fun post — https://x.com/CryptoWendyO/status/2126851978357817604
+- 11-29 01:33 UTC · ответ · ❤1 — @junlojunlo NO LOL — https://x.com/CryptoWendyO/status/2126852051888148552
+- 11-29 01:33 UTC · ответ · ❤3 — @noble_ques19370 Iconic — https://x.com/CryptoWendyO/status/2126852090177978648
+- 11-29 03:15 UTC · пост · ❤407 — Goodnight, if no one has told you lately I appreciate you very much. https://t.co/JMYviO0PSe — https://x.com/CryptoWendyO/status/2126877559262728377
+- 11-29 03:28 UTC · ответ · ❤8 — @JanaCryptoQueen 💜💜💜 — https://x.com/CryptoWendyO/status/2126881002069070043
+- 11-29 03:28 UTC · ответ · ❤3 — @Raynman099 Sjhhh I’m sleeping — https://x.com/CryptoWendyO/status/2126881055575887902
+- 11-29 03:29 UTC · ответ · ❤6 — @cDJClash I’m 57 — https://x.com/CryptoWendyO/status/2126881087238689138
+- 11-29 07:12 UTC · ответ · ❤2 — @SarcasticTexan_ Can’t — https://x.com/CryptoWendyO/status/2126937422571421725
+- 11-29 07:13 UTC · ответ · ❤2 — @EmilioDeLosSa20 I appreciate that thank you — https://x.com/CryptoWendyO/status/2126937497032966433
+
+### @playmatejaylene — 134
+- 11-28 07:37 UTC · ответ · ❤1 — @Novanoodle5165 he was a real sweet dude tbh 😃 — https://x.com/playmatejaylene/status/2126581315403432327
+- 11-28 08:02 UTC · ответ · ❤2 — @Sina_hms it might come back…………… — https://x.com/playmatejaylene/status/2126587430765814257
+- 11-28 08:18 UTC · ответ · ❤1 — @degenghosty i’ve actually never even put on a headset 😭 — https://x.com/playmatejaylene/status/2126591469234638870
+- 11-28 08:29 UTC · ответ · ❤1 — @adam_x_mentis @rainbetcom hahahah who knows what happened once the cameras tuned off 😏 — https://x.com/playmatejaylene/status/2126594386733744184
+- 11-28 08:30 UTC · ответ · ❤1 — @anglio my money gone in a week tho — https://x.com/playmatejaylene/status/2126594662337290402
+- 11-28 18:50 UTC · ответ · ❤42 — @Ministerr okay your cat is v cute! but mines a badass feral https://t.co/mEsrlKXvsd — https://x.com/playmatejaylene/status/2126750630169686321
+- 11-28 19:27 UTC · пост · ❤419 — hiiii happy weekend fam 🤎 https://t.co/AiKyBn2g3o — https://x.com/playmatejaylene/status/2126759912239989086
+- 11-28 19:40 UTC · ответ · ❤1 — @bradgearon that’s really kind, ty! 🙏 — https://x.com/playmatejaylene/status/2126763260112494717
+- 11-28 19:40 UTC · ответ · ❤1 — @pjayy_motion hiiii pjay — https://x.com/playmatejaylene/status/2126763295021678842
+- 11-28 19:42 UTC · ответ · ❤2 — @TheHillson this is incredible!! thank you so much! i love it 😭🖤 did you actual draw this? — https://x.com/playmatejaylene/status/2126763698153029733
+- 11-28 19:45 UTC · ответ · ❤1 — @hodl_4love it’s hot and it’s strong so it’s pretty good! ❤️ — https://x.com/playmatejaylene/status/2126764383523271012
+- 11-28 19:46 UTC · ответ · ❤2 — @hannahhughes hi loml 🫂 — https://x.com/playmatejaylene/status/2126764620425855413
+- 11-28 19:47 UTC · ответ · ❤1 — @Gainz42069 same to you king 💙 — https://x.com/playmatejaylene/status/2126764965189357876
+- 11-28 19:47 UTC · ответ · ❤0 — @Fluxio_eth same to you homie! 💙 — https://x.com/playmatejaylene/status/2126764999989469606
+- 11-28 19:48 UTC · ответ · ❤2 — @LilyBennett88 hiiii lily 🥹 — https://x.com/playmatejaylene/status/2126765100539535802
+- 11-28 20:05 UTC · ответ · ❤0 — @SweetTaterDiff is that us? — https://x.com/playmatejaylene/status/2126769560196100549
+- 11-28 20:06 UTC · ответ · ❤0 — @Mindfuljessx have a good one my love! 🌻 — https://x.com/playmatejaylene/status/2126769623878254845
+- 11-28 20:06 UTC · ответ · ❤1 — @Mister_X might go for a walk in the countryside and drink copious amounts of coffee 🤗 wbu? — https://x.com/playmatejaylene/status/2126769759765323990
+- 11-28 20:06 UTC · ответ · ❤0 — @BigE_sol same to you king! 🤎 — https://x.com/playmatejaylene/status/2126769805298741641
+- 11-28 20:06 UTC · ответ · ❤0 — @sol_promise sup — https://x.com/playmatejaylene/status/2126769836038783247
+- 11-28 20:07 UTC · ответ · ❤1 — @psychononumber ty! i have it in every colour 😆 — https://x.com/playmatejaylene/status/2126769934546202708
+- 11-28 20:07 UTC · ответ · ❤1 — @workaholicTom have a good one Tomeee 🧡 — https://x.com/playmatejaylene/status/2126770004335222919
+- 11-28 20:07 UTC · ответ · ❤1 — @Davemconte hey legend!!!!!! 😁 — https://x.com/playmatejaylene/status/2126770050615115980
+- 11-28 20:09 UTC · ответ · ❤1 — @LemonCooks i just want to be like you 🥹🍋 — https://x.com/playmatejaylene/status/2126770464878141802
+- 11-28 20:17 UTC · ответ · ❤1 — @CryptoZeusReal hi 🤓 — https://x.com/playmatejaylene/status/2126772499191083249
+- 11-28 20:17 UTC · ответ · ❤1 — @NFTyboii same to you darlin — https://x.com/playmatejaylene/status/2126772574499815500
+- 11-28 20:18 UTC · ответ · ❤0 — @thanksy_ hiiiiii hon 🥹 chilled day for me today, wbu!? — https://x.com/playmatejaylene/status/2126772675796484328
+- 11-28 20:18 UTC · ответ · ❤1 — @niffywontmiss hey homie 😎 — https://x.com/playmatejaylene/status/2126772734508290187
+- 11-28 20:18 UTC · ответ · ❤0 — @DoctorKrepto never sad 🧡 — https://x.com/playmatejaylene/status/2126772780020773195
+- 11-28 20:18 UTC · ответ · ❤1 — @Itsjavari hiiii java — https://x.com/playmatejaylene/status/2126772811461181951
+- 11-28 20:18 UTC · ответ · ❤0 — @saggzisback same to you saggz 🙏 — https://x.com/playmatejaylene/status/2126772859100107029
+- 11-28 20:19 UTC · ответ · ❤0 — @Uniquesmau @meetmusty i do — https://x.com/playmatejaylene/status/2126772946303881662
+- 11-28 20:23 UTC · ответ · ❤1 — @junlojunlo you too bb 🧡 — https://x.com/playmatejaylene/status/2126773887627382873
+- 11-28 20:23 UTC · ответ · ❤0 — @Lolamhi and to you dami 🙏 — https://x.com/playmatejaylene/status/2126773940551143492
+- 11-28 20:23 UTC · ответ · ❤0 — @garnachoszn17 my jack 🥹 — https://x.com/playmatejaylene/status/2126773974868840922
+- 11-28 20:23 UTC · ответ · ❤0 — @garnachoszn17 hiiiii jackkkk — https://x.com/playmatejaylene/status/2126774012131078178
+- 11-28 20:26 UTC · ответ · ❤1 — @shotguncaio and to you shotgun!! 🤍 — https://x.com/playmatejaylene/status/2126774808935584173
+- 11-28 20:26 UTC · ответ · ❤1 — @BigDave58975 oh heyyyy big D 🤗🤍 — https://x.com/playmatejaylene/status/2126774878783369408
+- 11-28 20:27 UTC · ответ · ❤1 — @Not_Ducked ☺️ — https://x.com/playmatejaylene/status/2126774933921644823
+- 11-28 20:27 UTC · ответ · ❤1 — @admtw1 what’s your plans adam!?😃 — https://x.com/playmatejaylene/status/2126774996240585125
+- 11-28 20:32 UTC · ответ · ❤1 — @Amystreet caption hahaha — https://x.com/playmatejaylene/status/2126776355723583975
+- 11-28 20:33 UTC · ответ · ❤1 — @KylesastupidHue @Ministerr how lucky you are to be their servant 🥹 — https://x.com/playmatejaylene/status/2126776521339892158
+- 11-28 20:33 UTC · ответ · ❤1 — @JoMatheujo @Ministerr meeeow — https://x.com/playmatejaylene/status/2126776561299071029
+- 11-28 20:36 UTC · ответ · ❤2 — okay.. not looking great so far… — https://x.com/playmatejaylene/status/2126777270866166217
+- 11-28 20:37 UTC · ответ · ❤0 — @miaferrariii you’re so pretty 🤍 — https://x.com/playmatejaylene/status/2126777559589564471
+- 11-28 20:37 UTC · ответ · ❤0 — @wizardofsoho doesn’t even look real 🙌 — https://x.com/playmatejaylene/status/2126777625075241338
+- 11-28 20:38 UTC · ответ · ❤1 — @HanPGL fckn 💯 — https://x.com/playmatejaylene/status/2126777676707025177
+- 11-28 20:38 UTC · ответ · ❤1 — @yymacun stoked i was able to catch you! — https://x.com/playmatejaylene/status/2126777767534727602
+- 11-28 20:39 UTC · ответ · ❤1 — @DancingEddie_ have your harness and ropes at the ready — https://x.com/playmatejaylene/status/2126777914314350767
+- 11-28 20:39 UTC · ответ · ❤1 — @cryptoleon my g — https://x.com/playmatejaylene/status/2126777966676111675
+- 11-28 20:39 UTC · ответ · ❤4 — @hannahhughes is your name grass? — https://x.com/playmatejaylene/status/2126778013954273433
+- 11-28 20:39 UTC · ответ · ❤1 — @LemonCooks you’re just the cutest ever 😭🖤 — https://x.com/playmatejaylene/status/2126778120753803596
+- 11-28 20:40 UTC · ответ · ❤0 — @notcelon gib plz celon — https://x.com/playmatejaylene/status/2126778234402722037
+- 11-28 20:40 UTC · ответ · ❤0 — @TroyCaylak fck 😂 — https://x.com/playmatejaylene/status/2126778305055768773
+- 11-28 20:41 UTC · ответ · ❤1 — @Booksey did you make that up — https://x.com/playmatejaylene/status/2126778483309453744
+- 11-28 20:41 UTC · ответ · ❤7 — @MarioNawfal obviously. vegas is ass — https://x.com/playmatejaylene/status/2126778566318883303
+- 11-28 20:41 UTC · ответ · ❤0 — @winternet 😭 — https://x.com/playmatejaylene/status/2126778613760688242
+- 11-28 20:42 UTC · ответ · ❤1 — @pokornstar 💀 — https://x.com/playmatejaylene/status/2126778663723278730
+- 11-28 20:42 UTC · ответ · ❤0 — @Helloimmorgan i thought that was a myth — https://x.com/playmatejaylene/status/2126778794824593638
+- 11-28 20:49 UTC · ответ · ❤1 — @blancxbt neither 😭 — https://x.com/playmatejaylene/status/2126780423149867047
+- 11-28 20:49 UTC · ответ · ❤2 — @j0xnah 🫂🤍 love to you and your family Jonah — https://x.com/playmatejaylene/status/2126780512778027307
+- 11-28 20:50 UTC · пост · ❤108 — dubai is an echo chamber — https://x.com/playmatejaylene/status/2126780878835892706
+- 11-28 20:51 UTC · ответ · ❤3 — @tribeonchain as i said… easyyyy floooow — https://x.com/playmatejaylene/status/2126781023879139822
+- 11-28 20:54 UTC · ответ · ❤3 — @SideQuest35 bro wtf — https://x.com/playmatejaylene/status/2126781699761787096
+- 11-28 21:17 UTC · ответ · ❤1 — @jerseyhillranch echoooo — https://x.com/playmatejaylene/status/2126787478925529570
+- 11-28 21:28 UTC · ответ · ❤1 — @WaltDisneyIF yum gib pls — https://x.com/playmatejaylene/status/2126790359724507236
+- 11-28 21:28 UTC · ответ · ❤1 — @coinempress gm honey — https://x.com/playmatejaylene/status/2126790386689724777
+- 11-28 21:31 UTC · ответ · ❤0 — @crystalxbtt can’t name a better combo tbh 💯 — https://x.com/playmatejaylene/status/2126791004150010102
+- 11-28 21:41 UTC · ответ · ❤1 — @mcwojak777 winter clothing my fav 😍 — https://x.com/playmatejaylene/status/2126793724797841582
+- 11-28 21:42 UTC · ответ · ❤0 — @ken_w3b3 wanna try that again? 😭 — https://x.com/playmatejaylene/status/2126793778531008661
+- 11-28 21:43 UTC · репост · ❤0 — RT @TheHillson: gm gm 🧡 Had sometime to make this piece for @playmatejaylene It was a fun one, glad she liked it as well. 🙂🎨 https://t.c… — https://x.com/playmatejaylene/status/2126794041912398111
+- 11-28 21:43 UTC · ответ · ❤4 — @TheHillson @jaylenex_ coolest thing ever!! thank you so much Hillson, appreciate you and your talent 🙏 — https://x.com/playmatejaylene/status/2126794132651946044
+- 11-28 22:41 UTC · ответ · ❤1 — @TheWombatyn i don’t believe that — https://x.com/playmatejaylene/status/2126808648420843540
+- 11-28 22:42 UTC · ответ · ❤0 — @RyanLawless wasn’t it being bombed just afew months ago? — https://x.com/playmatejaylene/status/2126808885373829477
+- 11-28 22:42 UTC · ответ · ❤2 — @JakesVision @rainnen23 @kenziesays_ smart — https://x.com/playmatejaylene/status/2126809015514783853
+- 11-28 22:46 UTC · ответ · ❤1 — @itsthatgigi my love 🥹 — https://x.com/playmatejaylene/status/2126809962185896279
+- 11-28 23:07 UTC · ответ · ❤1 — @SlM0NR @hannahhughes please don’t tell lily — https://x.com/playmatejaylene/status/2126815239165599898
+- 11-28 23:46 UTC · ответ · ❤1 — @WealthG5924 i’m a chameleon https://t.co/hwDwD7Q41Q — https://x.com/playmatejaylene/status/2126825145054748751
+- 11-29 00:20 UTC · ответ · ❤1 — @push108 tell us how you really feel paul 😂 — https://x.com/playmatejaylene/status/2126833601413353840
+- 11-29 00:36 UTC · ответ · ❤5 — @tiffhuangx this makes me blood boil fr — https://x.com/playmatejaylene/status/2126837724464435287
+- 11-29 01:35 UTC · пост · ❤135 — some things are good to try one time and NEVER again — https://x.com/playmatejaylene/status/2126852585156186541
+- 11-29 01:52 UTC · ответ · ❤2 — @DoctorKrepto ate dog. in my defence it was an accident — https://x.com/playmatejaylene/status/2126856689286889947
+- 11-29 01:56 UTC · ответ · ❤1 — @eyeabject @Ministerr both tbh — https://x.com/playmatejaylene/status/2126857837792072102
+- 11-29 02:01 UTC · ответ · ❤0 — @MattWhitneyReal okay this one we can do many times lol — https://x.com/playmatejaylene/status/2126858964960960831
+- 11-29 02:01 UTC · ответ · ❤1 — @bitwarez haha are you saying that as a currently married man? — https://x.com/playmatejaylene/status/2126859095198355799
+- 11-29 02:02 UTC · ответ · ❤1 — @JamesHillier85 hahahah i love how you circled back to this 😂😭 — https://x.com/playmatejaylene/status/2126859197786767758
+- 11-29 02:09 UTC · ответ · ❤0 — @samiez_0x double or nothing — https://x.com/playmatejaylene/status/2126860975118938208
+- 11-29 02:09 UTC · ответ · ❤0 — @____J_R____ cause you said you liked it — https://x.com/playmatejaylene/status/2126861118610219348
+- 11-29 02:10 UTC · ответ · ❤0 — @psychononumber someone’s gotta do it 🥺 — https://x.com/playmatejaylene/status/2126861230380073411
+- 11-29 02:10 UTC · ответ · ❤2 — @SocialGabe @Uber @phantom thank you legend!! — https://x.com/playmatejaylene/status/2126861266807640396
+- 11-29 02:15 UTC · ответ · ❤0 — @samiez_0x i’ll just go make mooore — https://x.com/playmatejaylene/status/2126862474490286228
+- 11-29 02:23 UTC · ответ · ❤0 — @godspee96924957 why stop at once — https://x.com/playmatejaylene/status/2126864617397948671
+- 11-29 02:24 UTC · ответ · ❤2 — @germanarc1 ai changing the game — https://x.com/playmatejaylene/status/2126864762772553772
+- 11-29 02:24 UTC · ответ · ❤3 — @ayeejuju maybe you’re having a stroke — https://x.com/playmatejaylene/status/2126864870415237309
+- 11-29 02:26 UTC · пост · ❤53 — Yes i’m a Liverpool fan, so what!? 😭 https://t.co/dfwNeMzZjI — https://x.com/playmatejaylene/status/2126865465050005680
+- 11-29 02:33 UTC · ответ · ❤2 — @leet_xo @fxnction i remember this!! hahahaha 🤣 — https://x.com/playmatejaylene/status/2126867135431606558
+- 11-29 02:33 UTC · ответ · ❤6 — @fxnction and someone dev dying was bullish 😭 — https://x.com/playmatejaylene/status/2126867204767645703
+- 11-29 02:34 UTC · ответ · ❤2 — @Not_Ducked you’re not supposed to smoke her have her in a tea completely different experience — https://x.com/playmatejaylene/status/2126867325492326778
+- 11-29 02:34 UTC · ответ · ❤0 — @Budfox2334 sounds like something i would do twice — https://x.com/playmatejaylene/status/2126867414919119148
+- 11-29 02:34 UTC · ответ · ❤1 — @buckfastdotsol can’t say i’ve tried it tbh — https://x.com/playmatejaylene/status/2126867459517116882
+- 11-29 02:35 UTC · ответ · ❤0 — @buckfastdotsol am i missing out? — https://x.com/playmatejaylene/status/2126867520812646646
+- 11-29 02:35 UTC · ответ · ❤2 — @samiez_0x bro i never said i was tipping anyone — https://x.com/playmatejaylene/status/2126867591310545220
+- 11-29 02:35 UTC · ответ · ❤1 — @mcwojak777 as you should — https://x.com/playmatejaylene/status/2126867641843495208
+- 11-29 03:07 UTC · ответ · ❤0 — @newf0007 go on…. — https://x.com/playmatejaylene/status/2126875623050322244
+- 11-29 03:12 UTC · ответ · ❤1 — @ansem @rainbetcom the only one that can afford that — https://x.com/playmatejaylene/status/2126876853688471953
+- 11-29 03:12 UTC · ответ · ❤6 — @fxnction somehow* — https://x.com/playmatejaylene/status/2126877030746874353
+- 11-29 03:13 UTC · ответ · ❤1 — @98_jebin if you were a pick, you would be solid — https://x.com/playmatejaylene/status/2126877099281863010
+- 11-29 03:14 UTC · ответ · ❤3 — @CaleCrypto i feel this — https://x.com/playmatejaylene/status/2126877398369235408
+- 11-29 03:15 UTC · ответ · ❤1 — @DoctorKrepto that’s why i’m keeping you — https://x.com/playmatejaylene/status/2126877715219488808
+- 11-29 03:27 UTC · ответ · ❤1 — @ChinamanPsyop i meant things that aren’t fun — https://x.com/playmatejaylene/status/2126880624774680950
+- 11-29 03:27 UTC · ответ · ❤4 — @wizardofsoho they’re both demonic lolll — https://x.com/playmatejaylene/status/2126880708501418259
+- 11-29 04:35 UTC · ответ · ❤1 — @bunjil i love it here — https://x.com/playmatejaylene/status/2126897740873642312
+- 11-29 04:36 UTC · ответ · ❤1 — @VanHoVibes girls with black cats 🐈‍⬛ 🖤 — https://x.com/playmatejaylene/status/2126898014916845649
+- 11-29 05:25 UTC · пост · ❤47 — who actually wants this? https://t.co/6GeScsCd3J — https://x.com/playmatejaylene/status/2126910416949518336
+- 11-29 05:42 UTC · ответ · ❤2 — @coinempress @gmoneyNFT must be on the brain — https://x.com/playmatejaylene/status/2126914648285077645
+- 11-29 05:42 UTC · ответ · ❤1 — @MafuzNeverStop nah new X feature — https://x.com/playmatejaylene/status/2126914777889034739
+- 11-29 05:43 UTC · ответ · ❤0 — @ZR_0X yeah not a fan — https://x.com/playmatejaylene/status/2126914901088276955
+- 11-29 06:09 UTC · ответ · ❤1 — @WealthG5924 another soldier has fallen — https://x.com/playmatejaylene/status/2126921580454494375
+- 11-29 06:10 UTC · ответ · ❤0 — @LT_Navarro don’t be mad twin — https://x.com/playmatejaylene/status/2126921665489912007
+- 11-29 06:10 UTC · ответ · ❤1 — @yymacun is that the stinky fruit? — https://x.com/playmatejaylene/status/2126921722922496326
+- 11-29 06:11 UTC · ответ · ❤2 — @gozyy_world i should be somewhere between broke and cringe sis 😭 — https://x.com/playmatejaylene/status/2126921968230515194
+- 11-29 06:11 UTC · ответ · ❤1 — @silksteele @gozyy_world their loss tbh — https://x.com/playmatejaylene/status/2126922017752645913
+- 11-29 06:12 UTC · ответ · ❤1 — @WealthG5924 well in that case… — https://x.com/playmatejaylene/status/2126922314579407138
+- 11-29 06:32 UTC · ответ · ❤1 — @Zenul_Abidin you have some stories i take it… — https://x.com/playmatejaylene/status/2126927385522209105
+- 11-29 06:33 UTC · репост · ❤0 — RT @playmatejaylene: hiiii happy weekend fam 🤎 https://t.co/AiKyBn2g3o — https://x.com/playmatejaylene/status/2126927477583007938
+- 11-29 06:44 UTC · ответ · ❤0 — @akuxbt yup, what you think about it? — https://x.com/playmatejaylene/status/2126930337590817246
+- 11-29 06:45 UTC · ответ · ❤0 — @theblondebroker aw honey 🥺🫂🙏🤍 — https://x.com/playmatejaylene/status/2126930537961202118
+- 11-29 06:46 UTC · ответ · ❤0 — @lilybrodi i went liverpool cause you went liverpool — https://x.com/playmatejaylene/status/2126930714587472300
+- 11-29 06:46 UTC · ответ · ❤0 — @ShirleyXBT omg 😍 — https://x.com/playmatejaylene/status/2126930818912379257
+- 11-29 06:47 UTC · ответ · ❤2 — @janxyz look at the bright side.. none are down to -100 so there’s that — https://x.com/playmatejaylene/status/2126931135506845943
+- 11-29 06:48 UTC · ответ · ❤0 — @ggclx_ 😭🤣 — https://x.com/playmatejaylene/status/2126931182269198409
+- 11-29 06:54 UTC · цитата · ❤58 — how to spot a 45 year old retired party girl on a saturday night https://t.co/quaYXjvMiY https://t.co/UopjpDAiLP — https://x.com/playmatejaylene/status/2126932846355136706
+- 11-29 07:27 UTC · ответ · ❤0 — @OrdinalsPoker if by game changer you mean price go up then i’m all ears — https://x.com/playmatejaylene/status/2126941167602553028
+- 11-29 07:30 UTC · цитата · ❤0 — @helloramses https://t.co/CsueK7ZMou https://t.co/9qf4IRK03U — https://x.com/playmatejaylene/status/2126941910241837311
+
+### @bon_g — 4
+- 11-28 11:14 UTC · пост · ❤194 — 1 coin can change your life https://t.co/eczvTwrHaP — https://x.com/bon_g/status/2126635844463108249
+- 11-28 11:16 UTC · ответ · ❤1 — @Sol_dium hope you didnt lose too much — https://x.com/bon_g/status/2126636343929311394
+- 11-28 12:11 UTC · ответ · ❤1 — @rockifiedspirit https://t.co/UAG0zjDnhH — https://x.com/bon_g/status/2126650148923334992
+- 11-28 23:40 UTC · ответ · ❤1 — @BreezyDegens lmao — https://x.com/bon_g/status/2126823490791641102

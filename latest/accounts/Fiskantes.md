@@ -1,64 +1,68 @@
-# @Fiskantes — посты за 2026-11-28
+# @Fiskantes — посты за 2026-11-29
 
 Всего: 7
 
-## 2026-11-27 12:18 UTC · цитата
+## 2026-11-28 09:06 UTC · ответ
 
-I'd actually not be surprised if stock airdrops became a meta https://t.co/90l37dD6my
+@degenarcher28 Given that their stole 6bn for Binance just recently it seems they have enough workarounds for now
 
-❤ 57 · 🔁 0 · 💬 12 · цитат 3 · просмотров 9103  
-https://x.com/Fiskantes/status/2126289567435342069
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
+https://x.com/Fiskantes/status/2126603752052596939
 
-## 2026-11-27 12:41 UTC · ответ
+## 2026-11-28 10:30 UTC · ответ
 
-@CloutedMind unironically only with something like @worldnetwork
+@Evan_ss6 Either post 10y PnL audited by Big 4 or you are a larp
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 116  
-https://x.com/Fiskantes/status/2126295302852448346
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1169  
+https://x.com/Fiskantes/status/2126624884277318095
 
-## 2026-11-27 14:03 UTC · ответ
+## 2026-11-28 13:52 UTC · ответ
 
-After years of money printer experience that you benefitted more than average people, you got to a point where you are now forced to spend trillions on datacentre CAPEX, while firing employees...you simply want to re-align incentives with average voter - which was always the basic capitalist promise - companies prosper, economy grows, everyone benefitd
+Have the same experience in Brazil
 
-making people shareholders is the easiest way to do so
+Landed in Rio at midnight, taxi to Copacabana, empty road, I'm falling asleep, suddenly red/blue lights, police SUVs blocking the road
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 152  
-https://x.com/Fiskantes/status/2126316013058695630
+One huge guy (The Rock is good description, minus the benevolent face) in body armor, holding a long shotgun with a flashlight shone the light directly to my face through the passenger window...studied me for few seconds, then waved his hand and we could continue...no words were spoken, by my driver nor the cops
 
-## 2026-11-27 18:03 UTC · цитата
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2741  
+https://x.com/Fiskantes/status/2126675656381542568
 
-The more I think about it the more obvious of a move this is for big tech companies https://t.co/vg8pznRlM2
+## 2026-11-28 13:57 UTC · ответ
 
-❤ 37 · 🔁 0 · 💬 9 · цитат 1 · просмотров 4532  
-https://x.com/Fiskantes/status/2126376430158418302
+I also got my pocket knife confiscated in the train station in Valencia, metal detector flagged and the guard called the cops, despite it being a pretty small harmless laguiole knife
 
-## 2026-11-27 19:35 UTC · цитата
+Spanish cops arrived, body armor, one had SMP...they took my knife and my details, searched my stuff and let me go.
 
-I thought about this a lot, I think people don't fully appreciate the perverse reality and "game theory" of living under such regime, being brainwashed from young age and under constant threat of you and your whole family disappearing into a gulag based on the suspicion of slightest political disrespect towards the leader
+To their credit they were very cordial and apologised for having to follow such a stupid law
 
-Even if they were outright allowed by their supervisors to say it, they would still be scared it's some sick loyalty test, they would be scared that after saying it, it will be recorded and used against them and their families, or whatever
+But I am sure if it was Guardia Civil instead of normal cops I'd have a different experience
 
-And even if some of them eventually will be able to say it, I believe to the very least they will pause, or stutter, change expressions or provide another visual cue (at least on video)
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 950  
+https://x.com/Fiskantes/status/2126676911535341946
 
-Source: deflected north korean scammers with this method on video once and 3-4 times in a chat 
+## 2026-11-28 17:20 UTC · пост
 
-Semirelated - good reading on NK:
+Good job Leopold, this Q3 letter is a nice memetic comeback, triggered a reaction basically from my entire feed
 
-https://t.co/PKweox186e
+Sure he can't manage risk and shouldn't be let anywhere near leverage but let’s not forget he was early and directionally very right in the AI trade, so I wouldn’t dismiss his fwd looking insights about AI completely. 
 
-❤ 29 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3844  
-https://x.com/Fiskantes/status/2126399647828627895
+He continues to be the face of the AI trade and will continue to harness attention.
 
-## 2026-11-27 19:36 UTC · ответ
+❤ 58 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5649  
+https://x.com/Fiskantes/status/2126727915517739228
 
-imo the only NK agents that won't have problems with this are recruited foreigners working from outside of NK (there are a few)
+## 2026-11-28 17:48 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 645  
-https://x.com/Fiskantes/status/2126399896349483360
+@LogicalBTC agreed, unironically he would do much better as a VC
 
-## 2026-11-27 19:43 UTC · ответ
+but that would lead to a much less hilarious lore
 
-@m_goes_distance Invested in Science Corp, generational company if I ever saw one
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 176  
+https://x.com/Fiskantes/status/2126735033721340322
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3092  
-https://x.com/Fiskantes/status/2126401554534240559
+## 2026-11-28 18:28 UTC · пост
+
+Hyperliquid
+
+❤ 32 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3255  
+https://x.com/Fiskantes/status/2126745053666119991
