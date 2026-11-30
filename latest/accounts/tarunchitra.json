@@ -1,102 +1,22 @@
 [
  {
-  "id": "2126723630210146566",
+  "id": "2127061431195410627",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
-  "type": "quote",
-  "created_at": "2026-11-28T17:03:20.000Z",
-  "text": "I’d be personally way more impressed to see a coNP != NP proof than the one people are speculating about, despite that likely meaning factoring falls https://t.co/Q7wDMedz5h",
-  "url": "https://x.com/tarunchitra/status/2126723630210146566",
-  "likes": 17,
-  "retweets": 2,
-  "replies": 3,
-  "quotes": 0,
-  "impressions": 3054,
-  "bookmarks": 6,
-  "referenced": {
-   "type": "quoted",
-   "id": "2126637897327526174",
-   "text": "Didn't see anyone talk about this on my timeline so I thought I would highlight this.\n\nHidden inside OpenAI's recent paper on strongly poly-time linear programming are poly-time algorithms for mean-payoff and parity games. Parity games arise naturally in formal verification. In https://t.co/3RRsxEWPsG"
-  }
- },
- {
-  "id": "2126728762381455718",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "retweet",
-  "created_at": "2026-11-28T17:23:44.000Z",
-  "text": "RT @VitalikButerin: Contra @slatestarcodex on SURA\n\nhttps://t.co/3XP3NdqtQW\n\nI'm only medium-confident in all of this; I don't trust anyone…",
-  "url": "https://x.com/tarunchitra/status/2126728762381455718",
-  "likes": 0,
-  "retweets": 133,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 205,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2126600301142765627",
-   "text": "Contra @slatestarcodex on SURA\n\nhttps://t.co/3XP3NdqtQW\n\nI'm only medium-confident in all of this; I don't trust anyone who's confident about what's coming next. But to me, \"Plan C\" goes against the best and brightest of everything that the brilliant Scott Alexander taught me"
-  }
- },
- {
-  "id": "2126732660173344951",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "quote",
-  "created_at": "2026-11-28T17:39:13.000Z",
-  "text": "Remember all of the 2010s Erik Demaine &amp; Co. papers about how Mario was NP-hard? I’m now excited for the GTA VI is in PSPACE papers https://t.co/axQ3okGnEL",
-  "url": "https://x.com/tarunchitra/status/2126732660173344951",
-  "likes": 34,
+  "type": "reply",
+  "created_at": "2026-11-29T15:25:38.000Z",
+  "text": "@Tim_Roughgarden I guess the only reason I brought it up is the gap between worst case and average case is often more sensitive to constants/exponents whereas pure worst case completely ignores “finite size effects.” There’s also a sense in which average case often looks closer to “I have a",
+  "url": "https://x.com/tarunchitra/status/2127061431195410627",
+  "likes": 2,
   "retweets": 0,
-  "replies": 6,
-  "quotes": 0,
-  "impressions": 3333,
-  "bookmarks": 1,
-  "referenced": {
-   "type": "quoted",
-   "id": "2126723542612111791",
-   "text": "Big news in Linear Programming: The polynomial Hirsch Conjecture is false; Strongly polynomial algorithm for LP was found; Backgammon is in P.\n\nhttps://t.co/58fSfaxCWR"
-  }
- },
- {
-  "id": "2126844490468167844",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "retweet",
-  "created_at": "2026-11-29T01:03:36.000Z",
-  "text": "RT @Vinod_MIT: @henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape could…",
-  "url": "https://x.com/tarunchitra/status/2126844490468167844",
-  "likes": 0,
-  "retweets": 12,
   "replies": 0,
   "quotes": 0,
-  "impressions": 368,
+  "impressions": 224,
   "bookmarks": 0,
   "referenced": {
-   "type": "retweeted",
-   "id": "2126766988085395936",
-   "text": "@henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape couldn't be more different. LWE is a problem on completely unstructured lattices, while Ring LWE has a huge amount of mathematical structure, some of which has already been exploited for fast"
-  }
- },
- {
-  "id": "2126931071862513853",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "retweet",
-  "created_at": "2026-11-29T06:47:38.000Z",
-  "text": "RT @PI010101: From Michel Talagrand’s homepage:\n\n“I no longer offer prizes for solving my problems. In any case A.I. almost solved them all…",
-  "url": "https://x.com/tarunchitra/status/2126931071862513853",
-  "likes": 0,
-  "retweets": 23,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 232,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2126881252523557351",
-   "text": "From Michel Talagrand’s homepage:\n\n“I no longer offer prizes for solving my problems. In any case A.I. almost solved them all.” https://t.co/cGc3Kz6gk6"
+   "type": "replied_to",
+   "id": "2127003182987448410",
+   "text": "@tarunchitra I think they are orthogonal issues. BWCA focuses more on different ways of aggregating algorithm performance over different inputs (i.e., on methods of analysis). Here we may need a new theory of algorithms themselves (to capture \"galacticness\" in a useful way)"
   }
  }
 ]

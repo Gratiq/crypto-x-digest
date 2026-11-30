@@ -1,0 +1,132 @@
+[
+ {
+  "id": "2127070310717681765",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "quote",
+  "created_at": "2026-11-29T16:00:55.000Z",
+  "text": "Best explanation on X https://t.co/duQzBjLvAN",
+  "url": "https://x.com/CryptoKaleo/status/2127070310717681765",
+  "likes": 394,
+  "retweets": 25,
+  "replies": 21,
+  "quotes": 0,
+  "impressions": 32419,
+  "bookmarks": 16,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127048971809931684",
+   "text": "P=NP is just Y2K for Millennials"
+  }
+ },
+ {
+  "id": "2127085671915688179",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-11-29T17:01:58.000Z",
+  "text": "@vladtenev Hmm 🤔🐈 https://t.co/RVn1gHVobo",
+  "url": "https://x.com/CryptoKaleo/status/2127085671915688179",
+  "likes": 47,
+  "retweets": 4,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 2885,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127084640385339613",
+   "text": "Keep grinding https://t.co/3T3Zyxi9EJ"
+  }
+ },
+ {
+  "id": "2127100692909433140",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "original",
+  "created_at": "2026-11-29T18:01:39.000Z",
+  "text": "SIXTY THOUSAND UNITED STATES DOLLARS FOR ONE BITCOIN\n\nSTILL FREE",
+  "url": "https://x.com/CryptoKaleo/status/2127100692909433140",
+  "likes": 446,
+  "retweets": 8,
+  "replies": 63,
+  "quotes": 2,
+  "impressions": 27496,
+  "bookmarks": 3
+ },
+ {
+  "id": "2127120304715518137",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "original",
+  "created_at": "2026-11-29T19:19:35.000Z",
+  "text": "robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f \n\nPretty dang obvious what’s about to happen.\n\nYou ready for round 3 in the Robinhood Chain trenches? 🤔🐈 https://t.co/RBWkBS7FFi",
+  "url": "https://x.com/CryptoKaleo/status/2127120304715518137",
+  "likes": 125,
+  "retweets": 14,
+  "replies": 34,
+  "quotes": 3,
+  "impressions": 32597,
+  "bookmarks": 5
+ },
+ {
+  "id": "2127126887851774073",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "quote",
+  "created_at": "2026-11-29T19:45:44.000Z",
+  "text": "$CASHCAT also looks good here.\n\nBottom is in for Robinhood Chain. https://t.co/riMOhrsKeD https://t.co/QA4h4YJBbS",
+  "url": "https://x.com/CryptoKaleo/status/2127126887851774073",
+  "likes": 174,
+  "retweets": 6,
+  "replies": 34,
+  "quotes": 1,
+  "impressions": 20013,
+  "bookmarks": 5,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127120304715518137",
+   "text": "robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f \n\nPretty dang obvious what’s about to happen.\n\nYou ready for round 3 in the Robinhood Chain trenches? 🤔🐈 https://t.co/RBWkBS7FFi"
+  }
+ },
+ {
+  "id": "2127140802388189618",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-11-29T20:41:02.000Z",
+  "text": "@clocktoss 😭 https://t.co/2lKRP05ewf",
+  "url": "https://x.com/CryptoKaleo/status/2127140802388189618",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 412,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127138404282335539",
+   "text": ""
+  }
+ },
+ {
+  "id": "2127158781817614765",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-11-29T21:52:28.000Z",
+  "text": "thinking it's almost time https://t.co/smQFLsGV6c",
+  "url": "https://x.com/CryptoKaleo/status/2127158781817614765",
+  "likes": 18,
+  "retweets": 4,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 3986,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127120304715518137",
+   "text": "robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f \n\nPretty dang obvious what’s about to happen.\n\nYou ready for round 3 in the Robinhood Chain trenches? 🤔🐈 https://t.co/RBWkBS7FFi"
+  }
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2127061431195410627",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-11-29T15:25:38.000Z",
+  "text": "@Tim_Roughgarden I guess the only reason I brought it up is the gap between worst case and average case is often more sensitive to constants/exponents whereas pure worst case completely ignores “finite size effects.” There’s also a sense in which average case often looks closer to “I have a",
+  "url": "https://x.com/tarunchitra/status/2127061431195410627",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 224,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127003182987448410",
+   "text": "@tarunchitra I think they are orthogonal issues. BWCA focuses more on different ways of aggregating algorithm performance over different inputs (i.e., on methods of analysis). Here we may need a new theory of algorithms themselves (to capture \"galacticness\" in a useful way)"
+  }
+ }
+]

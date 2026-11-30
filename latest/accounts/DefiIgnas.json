@@ -1,37 +1,137 @@
 [
  {
-  "id": "2126626187401187363",
+  "id": "2126954401214374021",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-11-29T08:20:20.000Z",
+  "text": "@VictorLeeJW Where to find the alpha and signal do you think?",
+  "url": "https://x.com/DefiIgnas/status/2126954401214374021",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 201,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126939583501959567",
+   "text": "@DefiIgnas I deleted X from my homescreen and only subscribe notifications for people I followed (you included). Too many AI contents that just an echo chamber repeating same stuff and all FUD related to crypto or some get rich quick automation contents. The old X of alphas and signal is"
+  }
+ },
+ {
+  "id": "2126984935483511285",
   "username": "DefiIgnas",
   "username_canon": "DefiIgnas",
   "type": "original",
-  "created_at": "2026-11-28T10:36:08.000Z",
-  "text": "All the crypto feed is just FUD\n\n- ai hacking crypto\n- one after another big institution selling\n- long term holders exiting\n\nAfter years in crypto I can definitely say I’m the least bullish crypto since 2018. \n\nBut ‘least bullish’ is not perma bear. \n\nUpside is here for us to",
-  "url": "https://x.com/DefiIgnas/status/2126626187401187363",
-  "likes": 189,
-  "retweets": 9,
-  "replies": 63,
+  "created_at": "2026-11-29T10:21:40.000Z",
+  "text": "Most common question in crypto chats is:\n\n\"Are you planning to sell\"?",
+  "url": "https://x.com/DefiIgnas/status/2126984935483511285",
+  "likes": 80,
+  "retweets": 1,
+  "replies": 47,
   "quotes": 0,
-  "impressions": 21026,
-  "bookmarks": 20
+  "impressions": 10736,
+  "bookmarks": 2
  },
  {
-  "id": "2126910673179353220",
+  "id": "2126986474562424843",
   "username": "DefiIgnas",
   "username_canon": "DefiIgnas",
-  "type": "quote",
-  "created_at": "2026-11-29T05:26:35.000Z",
-  "text": "‘Once the business earns, buying the token with real money looks insane to any owner.’\n\nGreat take. \n\nEquity is owning the company but tokens are fundraising tools. \n\nEven with a benevolent owner like Mike, token holders are sitting ducks when team can change buybacks anytime. E.g Aave and Fluid freezing buybacks when things were tough. \n\nDAOs were supposed to be these accountability tools so token holders don’t get rekt. \n\nBut DAOs are fading while ownership tokens are still at the infancy stage. \n\nSo currently sexy tokens are those with Hardcoded buybacks like $HYPE \n\nAnd I see future where crypto projects IPO and we buy their tokenized stock tokens instead.",
-  "url": "https://x.com/DefiIgnas/status/2126910673179353220",
-  "likes": 45,
+  "type": "reply",
+  "created_at": "2026-11-29T10:27:47.000Z",
+  "text": "@0xNairolf agree\n\nmaybe should ask \"is it good enough to buy for long term\"?",
+  "url": "https://x.com/DefiIgnas/status/2126986474562424843",
+  "likes": 3,
   "retweets": 0,
-  "replies": 14,
-  "quotes": 4,
-  "impressions": 5784,
-  "bookmarks": 7,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 477,
+  "bookmarks": 1,
   "referenced": {
-   "type": "quoted",
-   "id": "2126876988866699631",
-   "text": "Never buy a token only because the company behind it is growing.\n\nHolders keep asking where the value goes. @MikeSilagadze answered with a graph of @ether_fi growth and \"I don't control the crypto market or token price.\"\n\nThe company is growing. The token keeps dropping.\n\nI get"
+   "type": "replied_to",
+   "id": "2126986204599984224",
+   "text": "@DefiIgnas too late"
+  }
+ },
+ {
+  "id": "2126986519575437393",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-11-29T10:27:58.000Z",
+  "text": "@crypto_linn so not selling forever",
+  "url": "https://x.com/DefiIgnas/status/2126986519575437393",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 560,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126985734536233441",
+   "text": "@DefiIgnas yes but when im in profit"
+  }
+ },
+ {
+  "id": "2126993823989420373",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-11-29T10:56:59.000Z",
+  "text": "@andyyy https://t.co/HgZ8dqhg1J",
+  "url": "https://x.com/DefiIgnas/status/2126993823989420373",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 574,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2126975545338450005",
+   "text": "Vibe check?????"
+  }
+ },
+ {
+  "id": "2127107585866404275",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-11-29T18:29:02.000Z",
+  "text": "@0xNairolf I like the idea of buying assets that the old boomers don't own.",
+  "url": "https://x.com/DefiIgnas/status/2127107585866404275",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 579,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127105180168528117",
+   "text": "i have this weird thesis that pension systems will be what breaks the fiat system and if that happens, bitcoin is actually the best hedge against ageing population, which is the most predictable macro trend of our lifetime\n\nhummmm"
+  }
+ },
+ {
+  "id": "2127108484210856059",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-11-29T18:32:37.000Z",
+  "text": "@0xNairolf a sexy narrative if France needs to get bailed out",
+  "url": "https://x.com/DefiIgnas/status/2127108484210856059",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 235,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127108165431156874",
+   "text": "@DefiIgnas what if it was the whole thesis?"
   }
  }
 ]

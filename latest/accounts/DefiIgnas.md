@@ -1,41 +1,56 @@
-# @DefiIgnas — посты за 2026-11-29
+# @DefiIgnas — посты за 2026-11-30
 
-Всего: 2
+Всего: 7
 
-## 2026-11-28 10:36 UTC · пост
+## 2026-11-29 08:20 UTC · ответ
 
-All the crypto feed is just FUD
+@VictorLeeJW Where to find the alpha and signal do you think?
 
-- ai hacking crypto
-- one after another big institution selling
-- long term holders exiting
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 201  
+https://x.com/DefiIgnas/status/2126954401214374021
 
-After years in crypto I can definitely say I’m the least bullish crypto since 2018. 
+## 2026-11-29 10:21 UTC · пост
 
-But ‘least bullish’ is not perma bear. 
+Most common question in crypto chats is:
 
-Upside is here for us to
+"Are you planning to sell"?
 
-❤ 189 · 🔁 9 · 💬 63 · цитат 0 · просмотров 21026  
-https://x.com/DefiIgnas/status/2126626187401187363
+❤ 80 · 🔁 1 · 💬 47 · цитат 0 · просмотров 10736  
+https://x.com/DefiIgnas/status/2126984935483511285
 
-## 2026-11-29 05:26 UTC · цитата
+## 2026-11-29 10:27 UTC · ответ
 
-‘Once the business earns, buying the token with real money looks insane to any owner.’
+@0xNairolf agree
 
-Great take. 
+maybe should ask "is it good enough to buy for long term"?
 
-Equity is owning the company but tokens are fundraising tools. 
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 477  
+https://x.com/DefiIgnas/status/2126986474562424843
 
-Even with a benevolent owner like Mike, token holders are sitting ducks when team can change buybacks anytime. E.g Aave and Fluid freezing buybacks when things were tough. 
+## 2026-11-29 10:27 UTC · ответ
 
-DAOs were supposed to be these accountability tools so token holders don’t get rekt. 
+@crypto_linn so not selling forever
 
-But DAOs are fading while ownership tokens are still at the infancy stage. 
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 560  
+https://x.com/DefiIgnas/status/2126986519575437393
 
-So currently sexy tokens are those with Hardcoded buybacks like $HYPE 
+## 2026-11-29 10:56 UTC · ответ
 
-And I see future where crypto projects IPO and we buy their tokenized stock tokens instead.
+@andyyy https://t.co/HgZ8dqhg1J
 
-❤ 45 · 🔁 0 · 💬 14 · цитат 4 · просмотров 5784  
-https://x.com/DefiIgnas/status/2126910673179353220
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 574  
+https://x.com/DefiIgnas/status/2126993823989420373
+
+## 2026-11-29 18:29 UTC · ответ
+
+@0xNairolf I like the idea of buying assets that the old boomers don't own.
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 579  
+https://x.com/DefiIgnas/status/2127107585866404275
+
+## 2026-11-29 18:32 UTC · ответ
+
+@0xNairolf a sexy narrative if France needs to get bailed out
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 235  
+https://x.com/DefiIgnas/status/2127108484210856059

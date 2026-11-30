@@ -1,44 +1,10 @@
-# @tarunchitra — посты за 2026-11-29
+# @tarunchitra — посты за 2026-11-30
 
-Всего: 5
+Всего: 1
 
-## 2026-11-28 17:03 UTC · цитата
+## 2026-11-29 15:25 UTC · ответ
 
-I’d be personally way more impressed to see a coNP != NP proof than the one people are speculating about, despite that likely meaning factoring falls https://t.co/Q7wDMedz5h
+@Tim_Roughgarden I guess the only reason I brought it up is the gap between worst case and average case is often more sensitive to constants/exponents whereas pure worst case completely ignores “finite size effects.” There’s also a sense in which average case often looks closer to “I have a
 
-❤ 17 · 🔁 2 · 💬 3 · цитат 0 · просмотров 3054  
-https://x.com/tarunchitra/status/2126723630210146566
-
-## 2026-11-28 17:23 UTC · репост
-
-RT @VitalikButerin: Contra @slatestarcodex on SURA
-
-https://t.co/3XP3NdqtQW
-
-I'm only medium-confident in all of this; I don't trust anyone…
-
-❤ 0 · 🔁 133 · 💬 0 · цитат 0 · просмотров 205  
-https://x.com/tarunchitra/status/2126728762381455718
-
-## 2026-11-28 17:39 UTC · цитата
-
-Remember all of the 2010s Erik Demaine &amp; Co. papers about how Mario was NP-hard? I’m now excited for the GTA VI is in PSPACE papers https://t.co/axQ3okGnEL
-
-❤ 34 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3333  
-https://x.com/tarunchitra/status/2126732660173344951
-
-## 2026-11-29 01:03 UTC · репост
-
-RT @Vinod_MIT: @henryquantum @geoffreyirving Despite the fact that Ring LWE and LWE sound similar, I believe their hardness landscape could…
-
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 368  
-https://x.com/tarunchitra/status/2126844490468167844
-
-## 2026-11-29 06:47 UTC · репост
-
-RT @PI010101: From Michel Talagrand’s homepage:
-
-“I no longer offer prizes for solving my problems. In any case A.I. almost solved them all…
-
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 232  
-https://x.com/tarunchitra/status/2126931071862513853
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 224  
+https://x.com/tarunchitra/status/2127061431195410627

@@ -1,39 +1,26 @@
-# @CryptoInsightsX — посты за 2026-11-29
+# @CryptoInsightsX — посты за 2026-11-30
 
-Всего: 3
+Всего: 2
 
-## 2026-11-28 09:16 UTC · репост
+## 2026-11-29 10:07 UTC · пост
 
-RT @durov: 🚨 iPhone users are being hacked on a massive scale.
+Imagine winning an Aster trading competition by doing absolutely nothing. 😂
 
-If your iOS is even slightly outdated, all your data is at risk.
+Bro secured the #1 spot on the leaderboard without placing a single trade. https://t.co/sys0fnUrmj
 
-Just open…
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 415  
+https://x.com/CryptoInsightsX/status/2126981363119313336
 
-❤ 0 · 🔁 1216 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoInsightsX/status/2126606076703576350
-
-## 2026-11-28 13:18 UTC · пост
-
-500 days left until the next Bitcoin halving! ⏳
-
-Are you bullish ?
-
-bitcoin:native https://t.co/L8MLB5VVK8
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 171  
-https://x.com/CryptoInsightsX/status/2126666980346446070
-
-## 2026-11-29 05:16 UTC · цитата
+## 2026-11-30 06:02 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Nov 29, 2026
+Nov 30, 2026
 
- #BTC price trades around $59K 
+ #BTC price trades around $60K 
  
-In the past 24 hours, 60,855 traders(71.8% Long) liquidated. Total liquidations were $122.19M.
+In the past 24 hours, 116,316 traders(50.3% Short) liquidated. Total liquidations were $418.64M.
 
-#CryptoNews #Crypto bitcoin:native https://t.co/9vSDwRrq1U https://t.co/XGpLbNqEeG
+#CryptoNews #Crypto bitcoin:native https://t.co/QVdsL8IY5a https://t.co/LNondZZVzE
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 120  
-https://x.com/CryptoInsightsX/status/2126908176763322618
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 100  
+https://x.com/CryptoInsightsX/status/2127281996120592697

@@ -1,10 +1,13 @@
-# @ZeMariaMacedo — посты за 2026-11-29
+# @ZeMariaMacedo — посты за 2026-11-30
 
 Всего: 1
 
-## 2026-11-28 11:27 UTC · цитата
+## 2026-11-29 12:27 UTC · репост
 
-Lisan Al Gaib! https://t.co/d8avhEtLvh https://t.co/n5YpFdx1kc
+RT @joshordonezzz: ICE arrested my wife &amp; she’s been in an ICE prison for the past 50 days. 
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4221  
-https://x.com/ZeMariaMacedo/status/2126639060185665983
+-She entered the U.S. legally
+- no criminal r…
+
+❤ 0 · 🔁 1439 · 💬 0 · цитат 0 · просмотров 706  
+https://x.com/ZeMariaMacedo/status/2127016605427069116

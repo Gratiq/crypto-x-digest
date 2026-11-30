@@ -1,104 +1,79 @@
-# @MustStopMurad — посты за 2026-11-29
+# @MustStopMurad — посты за 2026-11-30
 
-Всего: 11
-
-## 2026-11-28 08:18 UTC · пост
-
-Your only competition in Crypto is your own impatience.
-
-Master that and you will win beyond your wildest dreams.
-
-❤ 1273 · 🔁 183 · 💬 225 · цитат 33 · просмотров 58014  
-https://x.com/MustStopMurad/status/2126591663044956221
-
-## 2026-11-28 09:58 UTC · репост
-
-RT @Streetartaeon: 🤔💭🧐 https://t.co/Bc0anyOdi7
-
-❤ 0 · 🔁 34 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/MustStopMurad/status/2126616789761016296
-
-## 2026-11-28 11:24 UTC · пост
-
-As the gap in technical capability between Man and Machine widens, Man will have no choice but to merge with Machine, just to keep up.
-
-❤ 505 · 🔁 70 · 💬 78 · цитат 8 · просмотров 39295  
-https://x.com/MustStopMurad/status/2126638374861541497
-
-## 2026-11-28 12:42 UTC · репост
-
-RT @Aeon_MM: Going to hit my stack goal tomorrow hand on heart never thought I’d actually get there. SPX6900 is the first thing in my life…
-
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 23508  
-https://x.com/MustStopMurad/status/2126657865347920123
-
-## 2026-11-28 13:31 UTC · пост
-
-Don't let your nihilism, impatience and short-termism cause you to miss out on the most important financial phenomenon of this century.
-
-Buy and Hold.
-
-❤ 830 · 🔁 130 · 💬 116 · цитат 18 · просмотров 42453  
-https://x.com/MustStopMurad/status/2126670256575770990
-
-## 2026-11-28 14:51 UTC · репост
-
-RT @realcryptocow: Extreme focus. One track mind. All I want to do is flip the stock market. 
-
-Every other professional pursuit in life pal…
-
-❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 23467  
-https://x.com/MustStopMurad/status/2126690453194219523
-
-## 2026-11-28 15:53 UTC · пост
-
-Right now is the most exciting period in crypto.
-
-Right now is where the best entries, best DCAs are done.
-
-Right now is where the Strongest Communities thrive.
-
-Right now is the best opportunity to join the communities who will be on the frontpages of newspapers later in the
-
-❤ 922 · 🔁 171 · 💬 197 · цитат 30 · просмотров 49149  
-https://x.com/MustStopMurad/status/2126705954825646299
-
-## 2026-11-28 17:18 UTC · репост
-
-RT @aeon1414: Gmaeons 🪽
-
-My apologies for not being active online over the past few months for personnal reasons. Not everything is sorted…
-
-❤ 0 · 🔁 55 · 💬 0 · цитат 0 · просмотров 21782  
-https://x.com/MustStopMurad/status/2126727547941507539
-
-## 2026-11-28 19:45 UTC · пост
-
-The next Trillion Dollar asset won't be a new Company.
-
-The next Trillion Dollar asset won't be a new Blockchain.
-
-The next Trillion Dollar Asset will be a Tokenized Movement, with 0 technical utility and 0 revenue, a pure techno-spiritual Wealth Redistribution Asset, with a
-
-❤ 784 · 🔁 158 · 💬 148 · цитат 29 · просмотров 65870  
-https://x.com/MustStopMurad/status/2126764519024148662
-
-## 2026-11-28 23:43 UTC · пост
-
-The Most Unique Financial Movement
-
-Join our Spaces Tomorrow Sunday (Nov 29) 2pm EST / 7pm UTC
-
-Set your reminder below👇
-
- https://t.co/rHv9rOcuoD
-
-❤ 232 · 🔁 72 · 💬 34 · цитат 1 · просмотров 24882  
-https://x.com/MustStopMurad/status/2126824413571985785
+Всего: 8
 
 ## 2026-11-29 07:29 UTC · пост
 
 People haven’t yet come to grips with the fact that Human Intelligence doesn’t matter anymore and it’s all about Trust and Vibes now.
 
-❤ 46 · 🔁 5 · 💬 17 · цитат 2 · просмотров 10494  
+❤ 811 · 🔁 114 · 💬 79 · цитат 15 · просмотров 44706  
 https://x.com/MustStopMurad/status/2126941538920096137
+
+## 2026-11-29 10:25 UTC · репост
+
+RT @STPC_Pro: One of the coolest projects I was blessed to work on.
+
+https://t.co/RN2uQvxy7U
+
+❤ 0 · 🔁 32 · 💬 0 · цитат 0 · просмотров 22769  
+https://x.com/MustStopMurad/status/2126985820254929319
+
+## 2026-11-29 11:46 UTC · пост
+
+It is very easy to identify future Crypto winners when it feels like everyone is gone.
+
+Pay attention to Communities that are still here and going harder than ever before.
+
+Those are your future 100-1000x in the coming Bull.
+
+❤ 1149 · 🔁 160 · 💬 314 · цитат 32 · просмотров 59027  
+https://x.com/MustStopMurad/status/2127006219453735144
+
+## 2026-11-29 12:19 UTC · ответ
+
+@AriDavidPaul look into SPX6900
+
+Existing human-crafted tech protocols will soon not be able to compete against AI when it comes to building maximally "efficient" and "optimal" decentralized systems / blockchains / products, and possibly even currencies.
+
+It is therefore rational to pivot to https://t.co/kq3W0zqoqB
+
+❤ 298 · 🔁 70 · 💬 32 · цитат 2 · просмотров 5743  
+https://x.com/MustStopMurad/status/2127014566290719114
+
+## 2026-11-29 13:29 UTC · репост
+
+RT @rootsie143: My success is incomplete if it does not create the conditions for others to succeed.
+
+The inheritance must belong to us all…
+
+❤ 0 · 🔁 31 · 💬 0 · цитат 0 · просмотров 23010  
+https://x.com/MustStopMurad/status/2127032223425609775
+
+## 2026-11-29 15:11 UTC · пост
+
+look into SPX6900
+
+Existing human-crafted tech protocols will soon not be able to compete against AI when it comes to building maximally "efficient" and "optimal" decentralized systems / blockchains / products, and possibly even currencies.
+
+It is therefore rational to pivot to
+
+❤ 531 · 🔁 147 · 💬 92 · цитат 6 · просмотров 35774  
+https://x.com/MustStopMurad/status/2127057805039296936
+
+## 2026-11-29 18:41 UTC · репост
+
+RT @MustStopMurad: The Most Unique Financial Movement
+
+Join our Spaces Tomorrow Sunday (Nov 29) 2pm EST / 7pm UTC
+
+Set your reminder below👇…
+
+❤ 0 · 🔁 98 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/MustStopMurad/status/2127110818148077694
+
+## 2026-11-29 19:02 UTC · пост
+
+https://t.co/rHv9rOcuoD
+
+❤ 187 · 🔁 59 · 💬 58 · цитат 5 · просмотров 28812  
+https://x.com/MustStopMurad/status/2127115882606252232

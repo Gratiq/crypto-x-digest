@@ -1,17 +1,26 @@
-# @QwQiao — посты за 2026-11-29
+# @QwQiao — посты за 2026-11-30
 
-Всего: 2
+Всего: 3
 
-## 2026-11-28 11:44 UTC · пост
+## 2026-11-29 15:17 UTC · пост
 
-leopold’s long picks (labs, compute providers, memory, energy, robotics) all seem pretty reasonable to me but his short picks are full of rage bait like this it makes me think the letter was never written for his lps but to be leaked to the public. https://t.co/PlEK179E7n
+had fable on max assess the current cryptanalysis breakthrough rumors https://t.co/aheNrBCiRH
 
-❤ 237 · 🔁 11 · 💬 16 · цитат 1 · просмотров 29114  
-https://x.com/QwQiao/status/2126643456474833077
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3664  
+https://x.com/QwQiao/status/2127059362665693380
 
-## 2026-11-28 11:50 UTC · ответ
+## 2026-11-29 15:20 UTC · пост
 
-he did say tho he’s long his long picks but not short his short picks. watch what they do not what they say.
+had fable on max assess the current cryptanalysis breakthrough rumors 
 
-❤ 31 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3049  
-https://x.com/QwQiao/status/2126644984195711051
+tldr high chance of some academically interesting results but no short term practical impact to our day to day life (and bags) https://t.co/Pm3X5Qa7Uw
+
+❤ 170 · 🔁 19 · 💬 11 · цитат 4 · просмотров 16757  
+https://x.com/QwQiao/status/2127060260875829364
+
+## 2026-11-29 18:00 UTC · ответ
+
+also everyone is panicking over the risk of ai breaking cryptography. but no one is talking the fact that that ai is equally capable of strengthening it, by proving hardness, proposing new schemes, speeding up migration etc.
+
+❤ 29 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1908  
+https://x.com/QwQiao/status/2127100287467110894

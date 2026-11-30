@@ -1,0 +1,57 @@
+[
+ {
+  "id": "2127245439078670531",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "original",
+  "created_at": "2026-11-30T03:36:49.000Z",
+  "text": "Can we get a @Polymarket on factoring in P? And secondarily on RSA-2048 being factored by 2028?\n\nMy guess is 70% factoring in P, 10% RSA-2048 getting factored.",
+  "url": "https://x.com/hosseeb/status/2127245439078670531",
+  "likes": 45,
+  "retweets": 3,
+  "replies": 18,
+  "quotes": 1,
+  "impressions": 7577,
+  "bookmarks": 4
+ },
+ {
+  "id": "2127265115112354137",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-11-30T04:55:00.000Z",
+  "text": "@mokhtarbacha @Polymarket There's already a cash prize for it. https://t.co/VXwha1fgcI",
+  "url": "https://x.com/hosseeb/status/2127265115112354137",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 214,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127254484665700734",
+   "text": "@hosseeb @Polymarket A market for RSA-2048 getting factored is most likely a bad idea."
+  }
+ },
+ {
+  "id": "2127276615365222519",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-11-30T05:40:42.000Z",
+  "text": "@shamelesslymean @Polymarket Yeah but this is purely a constant factor improvement from just running on GPUs vs CPUs, and GPUs getting way better.\n\nThere have been no real algorithmic / number theory advancements. For RSA-2048 that's the only thing that matters.",
+  "url": "https://x.com/hosseeb/status/2127276615365222519",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 163,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127271282177872068",
+   "text": "@hosseeb @Polymarket nothing fell from 2020 till this year, and then 3 RSA numbers in under 3 months\n\n10% feels low tbh"
+  }
+ }
+]

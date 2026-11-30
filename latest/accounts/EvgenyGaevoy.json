@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2127106013216096423",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-11-29T18:22:47.000Z",
+  "text": "RT @PhilipDBunn: I think reading books is the best way to understand those books https://t.co/VuiEtTceZK",
+  "url": "https://x.com/EvgenyGaevoy/status/2127106013216096423",
+  "likes": 0,
+  "retweets": 86,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1373,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2126843328943489348",
+   "text": "I think reading books is the best way to understand those books https://t.co/VuiEtTceZK"
+  }
+ },
+ {
+  "id": "2127124480636129336",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-11-29T19:36:10.000Z",
+  "text": "RT @austincampbell: \"Real estate will go to zero\" is the most inside baseball totally wrong Silicon Valley \"everything is computer\" take po…",
+  "url": "https://x.com/EvgenyGaevoy/status/2127124480636129336",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1298,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127075723366035713",
+   "text": "\"Real estate will go to zero\" is the most inside baseball totally wrong Silicon Valley \"everything is computer\" take possible.\n\nConsider:\n\n1 - This puts zero premium on physical proximity to other human beings\n\n2 - This puts zero premium on catastrophe risk\n\n3 - This puts zero"
+  }
+ }
+]

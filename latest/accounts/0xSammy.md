@@ -1,233 +1,170 @@
-# @0xSammy — посты за 2026-11-29
+# @0xSammy — посты за 2026-11-30
 
-Всего: 30
+Всего: 21
 
-## 2026-11-28 08:30 UTC · цитата
+## 2026-11-29 08:24 UTC · ответ
 
-P = NP https://t.co/M4fy5f5htM
+@nansen_ai Is there a list of tokenized stocks included we can look through?
 
-❤ 2891 · 🔁 81 · 💬 38 · цитат 9 · просмотров 274815  
-https://x.com/0xSammy/status/2126594563976380418
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 359  
+https://x.com/0xSammy/status/2126955511555973568
 
-## 2026-11-28 08:30 UTC · ответ
+## 2026-11-29 08:26 UTC · ответ
 
-@WatcherGuru FTX of this cycle? 👀
+@keepfischin 😂😂😂
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 754  
-https://x.com/0xSammy/status/2126594665025769604
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 174  
+https://x.com/0xSammy/status/2126955824383770670
 
-## 2026-11-28 08:32 UTC · ответ
+## 2026-11-29 08:44 UTC · цитата
 
-@TraderTurtle69 Pimpin’
+This analogy is spot on! 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 6283  
-https://x.com/0xSammy/status/2126594986162753550
+The latest AI models breaking RSA encryption is akin to the enigma code in WW2:
 
-## 2026-11-28 08:53 UTC · ответ
+“Every day people keep trusting keys you can quietly break is another day that capability has value. Not just the trillions of crypto, but leading or maintaining world https://t.co/gDGzXBZmqt
 
-@Zun2025 solid solution, math checks out
+❤ 37 · 🔁 1 · 💬 11 · цитат 1 · просмотров 7861  
+https://x.com/0xSammy/status/2126960561833345497
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2221  
-https://x.com/0xSammy/status/2126600277726044374
+## 2026-11-29 08:55 UTC · цитата
 
-## 2026-11-28 12:08 UTC · ответ
+Crypto prevails in a world filled with trillions of AI Agents: 
 
-@7777chu 😭
+“AI agents are non-deterministic systems that optimize ruthlessly for outcomes, bending every soft constraint put in front of them.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3283  
-https://x.com/0xSammy/status/2126649389045157997
+The only way to unleash these machines safely is to box them inside deterministic, https://t.co/lHcJ3tk33H
 
-## 2026-11-28 12:08 UTC · ответ
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 777  
+https://x.com/0xSammy/status/2126963359123693831
 
-@NaturalIntelli4 Imagine millions of ancient untouched wallets all emptied to try fly under the radar 👀
-
-❤ 23 · 🔁 0 · 💬 0 · цитат 0 · просмотров 6272  
-https://x.com/0xSammy/status/2126649487276040465
-
-## 2026-11-28 12:09 UTC · цитата
-
-Fair point: https://t.co/sutU6BVhd8
-
-❤ 26 · 🔁 0 · 💬 1 · цитат 0 · просмотров 14998  
-https://x.com/0xSammy/status/2126649622001275029
-
-## 2026-11-28 12:31 UTC · репост
-
-RT @DAHHEADBOY: crypto is so back https://t.co/ULQthHoFl2
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3281  
-https://x.com/0xSammy/status/2126655121669140870
-
-## 2026-11-28 12:31 UTC · ответ
-
-@DAHHEADBOY 😂
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
-https://x.com/0xSammy/status/2126655135119970690
-
-## 2026-11-28 12:31 UTC · цитата
-
-Math checks out: https://t.co/s33der5rAz
-
-❤ 49 · 🔁 1 · 💬 1 · цитат 0 · просмотров 14626  
-https://x.com/0xSammy/status/2126655278414532990
-
-## 2026-11-28 12:50 UTC · репост
-
-RT @haitzu: With the current flight to quality across Bittensor, dTAO is clearly rewarding: 
-
-- strong leadership
-- profitable product 
-- t…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 3357  
-https://x.com/0xSammy/status/2126659929805324680
-
-## 2026-11-28 12:50 UTC · ответ
-
-@haitzu @0xarrash time to pay attention :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 257  
-https://x.com/0xSammy/status/2126659996473573662
-
-## 2026-11-28 18:11 UTC · ответ
-
-@AndrewAsksHow So you’re telling me an infographic compiled by grok bot is encouraging cancellation of your Claude subscription 😅
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 393  
-https://x.com/0xSammy/status/2126740757453414575
-
-## 2026-11-28 20:13 UTC · цитата
-
-@OGDfarmer I’m logging off from this app, not sure what’s going on 😂
-
-Sewer people = UFOs? https://t.co/uGPfXDhptk
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 581  
-https://x.com/0xSammy/status/2126771440653623615
-
-## 2026-11-28 22:25 UTC · ответ
-
-@skibipilled why hack a large obvious target when you can hack thousands of small balances that fly under the radar or have been forgotten about
-
-then nuke it and get out before the panic sets in
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 225  
-https://x.com/0xSammy/status/2126804586581107154
-
-## 2026-11-28 22:28 UTC · цитата
-
-Of course hackers target WOW + OSRS simultaneously... 
-
-https://t.co/fKnslVUAKG https://t.co/OZqHA4RRcV
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 1 · просмотров 8773  
-https://x.com/0xSammy/status/2126805544593686706
-
-## 2026-11-28 22:32 UTC · цитата
-
-What is going on?!
-
-First encryption concerns &amp; now hackers have targeted both WoW and RuneScape... both games have been taken offline simultaneously
-
-I really hope they don't hack our government records and delete all our tax liabilities &amp; mortgage data...! https://t.co/sJbYFQic5R https://t.co/JhGMVvS219
-
-❤ 19 · 🔁 1 · 💬 5 · цитат 1 · просмотров 6689  
-https://x.com/0xSammy/status/2126806559468773507
-
-## 2026-11-28 22:44 UTC · ответ
-
-@0xShadmehr one can hope
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 197  
-https://x.com/0xSammy/status/2126809395514511872
-
-## 2026-11-28 22:47 UTC · репост
+## 2026-11-29 08:56 UTC · репост
 
 RT @0xSammy: P = NP
 
-❤ 0 · 🔁 81 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2126810214485680319
+❤ 0 · 🔁 84 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2126963450777588018
 
-## 2026-11-28 22:53 UTC · ответ
+## 2026-11-29 10:05 UTC · ответ
 
-@DurantRaym93677 :)
+@OGDfarmer Time to buy shares in salty bread companies
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 739  
-https://x.com/0xSammy/status/2126811716646515019
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 313  
+https://x.com/0xSammy/status/2126980902949355886
 
-## 2026-11-28 22:54 UTC · цитата
+## 2026-11-29 16:22 UTC · ответ
 
-good take on the p = np debate for cryptography:
+@waleswoosh Awks
 
-https://t.co/0nyTmYAg57
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 314  
+https://x.com/0xSammy/status/2127075645523890446
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2883  
-https://x.com/0xSammy/status/2126812108537102473
+## 2026-11-29 16:22 UTC · репост
 
-## 2026-11-28 22:55 UTC · ответ
+RT @zackvoell: P=NP is just Y2K for Millennials
 
-@tradingtulips :)
+❤ 0 · 🔁 353 · 💬 0 · цитат 0 · просмотров 3110  
+https://x.com/0xSammy/status/2127075680810618912
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1523  
-https://x.com/0xSammy/status/2126812149272252610
+## 2026-11-29 16:26 UTC · цитата
 
-## 2026-11-28 22:59 UTC · репост
+Big wigs weighing in: https://t.co/pfGwaIalo3
 
-RT @merv_0x: “Sir a second mmorpg has been hit”
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 807  
+https://x.com/0xSammy/status/2127076795988238474
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2419  
-https://x.com/0xSammy/status/2126813235299180569
+## 2026-11-29 16:28 UTC · ответ
 
-## 2026-11-28 23:08 UTC · репост
+@returnofplym Will need to pay a Royal Mail licence soon
 
-RT @DiscGawlfer: The 0.00001% of the population who actually gets this and finds it funny
+Bought a pack of 8 1st class stamps last week… £16 of your finest bean on toast pounds
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 2541  
-https://x.com/0xSammy/status/2126815445923860620
+❤ 13 · 🔁 0 · 💬 0 · цитат 0 · просмотров 5657  
+https://x.com/0xSammy/status/2127077371886891286
 
-## 2026-11-28 23:08 UTC · ответ
+## 2026-11-29 16:32 UTC · цитата
 
-@DiscGawlfer it's like a bat signal 
+Good explainer + analysis: https://t.co/KyNFS9q3ZB
 
-finding those like minded terminally online folk https://t.co/uqS7l0cnWz
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 703  
+https://x.com/0xSammy/status/2127078334106579381
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 216  
-https://x.com/0xSammy/status/2126815563926364311
+## 2026-11-29 18:46 UTC · ответ
 
-## 2026-11-28 23:20 UTC · цитата
+@TrustlessState Even digital real estate was one of the most hyped things when you it became possible to make digital stuff finite
 
-@DegenerateNews @Jagex WoW also
+That spot next to Snoop Dogg in the sandbox fetching a pretty penny 😂
 
-both simultaneously... gamer hackers built different https://t.co/PQEsk2OujR
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 322  
+https://x.com/0xSammy/status/2127111879357288931
 
-❤ 1 · 🔁 1 · 💬 0 · цитат 0 · просмотров 906  
-https://x.com/0xSammy/status/2126818531551727664
+## 2026-11-29 18:46 UTC · ответ
 
-## 2026-11-28 23:38 UTC · ответ
+@vydamo_ 🙂
 
-@OGDfarmer i heard they're the new EL
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 311  
+https://x.com/0xSammy/status/2127111940522537352
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 362  
-https://x.com/0xSammy/status/2126823080852877723
+## 2026-11-29 18:52 UTC · цитата
 
-## 2026-11-28 23:40 UTC · цитата
+@notthreadguy P = NP
 
-Crypto TAM just expanded &amp; the new exit liquidity is finally here https://t.co/3AwMWsqKxk
+Apparently. https://t.co/ZMW6KmVDzq
 
-❤ 27 · 🔁 2 · 💬 5 · цитат 0 · просмотров 2456  
-https://x.com/0xSammy/status/2126823546856808941
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 733  
+https://x.com/0xSammy/status/2127113489185755511
 
-## 2026-11-28 23:41 UTC · ответ
+## 2026-11-29 18:53 UTC · ответ
 
-@Jampzey you and me both
+@guccitos77 Toxin of choice?
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 187  
-https://x.com/0xSammy/status/2126823943961190855
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 435  
+https://x.com/0xSammy/status/2127113778437239252
 
-## 2026-11-28 23:42 UTC · ответ
+## 2026-11-29 18:54 UTC · репост
 
-@Jampzey how many billies
+RT @Excellion: If P = NP:
+ 
+- No encryption
+- No ecommerce as we know it, so you can't even pay the AI companies
+- Any model served over an…
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 242  
-https://x.com/0xSammy/status/2126824026966241633
+❤ 0 · 🔁 92 · 💬 0 · цитат 0 · просмотров 2954  
+https://x.com/0xSammy/status/2127113925930168566
+
+## 2026-11-29 19:32 UTC · ответ
+
+@andyyy Not to mention you’re taxed at every opportunity, so disposable income is non existent
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 460  
+https://x.com/0xSammy/status/2127123609051447750
+
+## 2026-11-29 19:33 UTC · ответ
+
+@OGDfarmer 🎯
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 325  
+https://x.com/0xSammy/status/2127123768501817787
+
+## 2026-11-29 19:34 UTC · ответ
+
+@theonejvo Reading between the lines here
+
+Nobody knows anything
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 828  
+https://x.com/0xSammy/status/2127124105765749044
+
+## 2026-11-29 22:41 UTC · репост
+
+RT @AndrewCurran_: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago…
+
+❤ 0 · 🔁 2346 · 💬 0 · цитат 0 · просмотров 2645  
+https://x.com/0xSammy/status/2127171112203325616
+
+## 2026-11-29 23:01 UTC · ответ
+
+@0xslit @Dexerto Banger
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 170  
+https://x.com/0xSammy/status/2127176111406875118

@@ -1,57 +1,82 @@
 [
  {
-  "id": "2126671948147261909",
+  "id": "2127118461549597104",
   "username": "a1lon9",
   "username_canon": "a1lon9",
   "type": "retweet",
-  "created_at": "2026-11-28T13:37:58.000Z",
-  "text": "RT @lbexplorer: New ATH in perp volume on Pump app with $125.5m traded yesterday\n\nA 25x increase in the last 30 days when perp volume was $…",
-  "url": "https://x.com/a1lon9/status/2126671948147261909",
+  "created_at": "2026-11-29T19:12:15.000Z",
+  "text": "RT @Pumpfun: Orderbooks are live on Pumpfun perps!\n\n- Mark, mid and spread at a glance\n- Group levels by price step\n- Up to 20 levels a sid…",
+  "url": "https://x.com/a1lon9/status/2127118461549597104",
   "likes": 0,
-  "retweets": 13,
+  "retweets": 24,
   "replies": 0,
   "quotes": 0,
-  "impressions": 20543,
+  "impressions": 11551,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2126667655151329611",
-   "text": "New ATH in perp volume on Pump app with $125.5m traded yesterday\n\nA 25x increase in the last 30 days when perp volume was $5M \n\nWill be $1B+ in 2027\n\nSocial trading on perps will be the new norm. https://t.co/n57aCWYyUy"
+   "id": "2127116724034257103",
+   "text": "Orderbooks are live on Pumpfun perps!\n\n- Mark, mid and spread at a glance\n- Group levels by price step\n- Up to 20 levels a side\n- Tap any price to set your limit, then Long or Short\n\nThe $1M Perps Open Competition is still running, ends Dec 4, 16:00 UTC 👇 https://t.co/y1VfAzgsNG"
   }
  },
  {
-  "id": "2126672017948823879",
+  "id": "2127124014606741653",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-11-29T19:34:19.000Z",
+  "text": "nice PNLs for the Top 10 in the $1,000,000 Perps Open! https://t.co/PnGnhHtpLW https://t.co/spPLv54eHK",
+  "url": "https://x.com/a1lon9/status/2127124014606741653",
+  "likes": 268,
+  "retweets": 16,
+  "replies": 142,
+  "quotes": 8,
+  "impressions": 48103,
+  "bookmarks": 6,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127116724034257103",
+   "text": "Orderbooks are live on Pumpfun perps!\n\n- Mark, mid and spread at a glance\n- Group levels by price step\n- Up to 20 levels a side\n- Tap any price to set your limit, then Long or Short\n\nThe $1M Perps Open Competition is still running, ends Dec 4, 16:00 UTC 👇 https://t.co/y1VfAzgsNG"
+  }
+ },
+ {
+  "id": "2127141167850504290",
   "username": "a1lon9",
   "username_canon": "a1lon9",
   "type": "reply",
-  "created_at": "2026-11-28T13:38:15.000Z",
-  "text": "@lbexplorer higher.",
-  "url": "https://x.com/a1lon9/status/2126672017948823879",
-  "likes": 115,
+  "created_at": "2026-11-29T20:42:29.000Z",
+  "text": "@Schoen_xyz it’s been really cool to see how many more traders on the app have been trading coins on other chains compared to a few months ago!",
+  "url": "https://x.com/a1lon9/status/2127141167850504290",
+  "likes": 106,
   "retweets": 4,
-  "replies": 79,
-  "quotes": 4,
-  "impressions": 10051,
-  "bookmarks": 2,
+  "replies": 68,
+  "quotes": 1,
+  "impressions": 6719,
+  "bookmarks": 1,
   "referenced": {
    "type": "replied_to",
-   "id": "2126667655151329611",
-   "text": "New ATH in perp volume on Pump app with $125.5m traded yesterday\n\nA 25x increase in the last 30 days when perp volume was $5M \n\nWill be $1B+ in 2027\n\nSocial trading on perps will be the new norm. https://t.co/n57aCWYyUy"
+   "id": "2127139474517991767",
+   "text": "been an incredibly enjoyable experience trading Elysium coins on the pumpfun app\n\nElsyium tokens pop up quite often on the feed, movers, and trending which are the discovery tabs i primarily utilize\n\nexecution is super clean as well with limit orders &amp; good fills\n\none of the"
   }
  },
  {
-  "id": "2126684787679096858",
+  "id": "2127141178416267290",
   "username": "a1lon9",
   "username_canon": "a1lon9",
-  "type": "original",
-  "created_at": "2026-11-28T14:28:59.000Z",
-  "text": "In just over a month since launch, the Pumpfun app has become the fastest growing perps trading interface. https://t.co/1M24Y4xWrg",
-  "url": "https://x.com/a1lon9/status/2126684787679096858",
-  "likes": 838,
-  "retweets": 68,
-  "replies": 308,
-  "quotes": 34,
-  "impressions": 101216,
-  "bookmarks": 56
+  "type": "retweet",
+  "created_at": "2026-11-29T20:42:31.000Z",
+  "text": "RT @Schoen_xyz: been an incredibly enjoyable experience trading Elysium coins on the pumpfun app\n\nElsyium tokens pop up quite often on the…",
+  "url": "https://x.com/a1lon9/status/2127141178416267290",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 18053,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127139474517991767",
+   "text": "been an incredibly enjoyable experience trading Elysium coins on the pumpfun app\n\nElsyium tokens pop up quite often on the feed, movers, and trending which are the discovery tabs i primarily utilize\n\nexecution is super clean as well with limit orders &amp; good fills\n\none of the"
+  }
  }
 ]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "2127059362665693380",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-11-29T15:17:25.000Z",
+  "text": "had fable on max assess the current cryptanalysis breakthrough rumors https://t.co/aheNrBCiRH",
+  "url": "https://x.com/QwQiao/status/2127059362665693380",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3664,
+  "bookmarks": 3
+ },
+ {
+  "id": "2127060260875829364",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-11-29T15:20:59.000Z",
+  "text": "had fable on max assess the current cryptanalysis breakthrough rumors \n\ntldr high chance of some academically interesting results but no short term practical impact to our day to day life (and bags) https://t.co/Pm3X5Qa7Uw",
+  "url": "https://x.com/QwQiao/status/2127060260875829364",
+  "likes": 170,
+  "retweets": 19,
+  "replies": 11,
+  "quotes": 4,
+  "impressions": 16757,
+  "bookmarks": 50
+ },
+ {
+  "id": "2127100287467110894",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-11-29T18:00:02.000Z",
+  "text": "also everyone is panicking over the risk of ai breaking cryptography. but no one is talking the fact that that ai is equally capable of strengthening it, by proving hardness, proposing new schemes, speeding up migration etc.",
+  "url": "https://x.com/QwQiao/status/2127100287467110894",
+  "likes": 29,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 1908,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127060260875829364",
+   "text": "had fable on max assess the current cryptanalysis breakthrough rumors \n\ntldr high chance of some academically interesting results but no short term practical impact to our day to day life (and bags) https://t.co/Pm3X5Qa7Uw"
+  }
+ }
+]

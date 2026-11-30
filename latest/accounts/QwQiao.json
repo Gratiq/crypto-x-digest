@@ -1,37 +1,52 @@
 [
  {
-  "id": "2126643456474833077",
+  "id": "2127059362665693380",
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "original",
-  "created_at": "2026-11-28T11:44:45.000Z",
-  "text": "leopold’s long picks (labs, compute providers, memory, energy, robotics) all seem pretty reasonable to me but his short picks are full of rage bait like this it makes me think the letter was never written for his lps but to be leaked to the public. https://t.co/PlEK179E7n",
-  "url": "https://x.com/QwQiao/status/2126643456474833077",
-  "likes": 237,
-  "retweets": 11,
-  "replies": 16,
-  "quotes": 1,
-  "impressions": 29114,
-  "bookmarks": 113
+  "created_at": "2026-11-29T15:17:25.000Z",
+  "text": "had fable on max assess the current cryptanalysis breakthrough rumors https://t.co/aheNrBCiRH",
+  "url": "https://x.com/QwQiao/status/2127059362665693380",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3664,
+  "bookmarks": 3
  },
  {
-  "id": "2126644984195711051",
+  "id": "2127060260875829364",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-11-29T15:20:59.000Z",
+  "text": "had fable on max assess the current cryptanalysis breakthrough rumors \n\ntldr high chance of some academically interesting results but no short term practical impact to our day to day life (and bags) https://t.co/Pm3X5Qa7Uw",
+  "url": "https://x.com/QwQiao/status/2127060260875829364",
+  "likes": 170,
+  "retweets": 19,
+  "replies": 11,
+  "quotes": 4,
+  "impressions": 16757,
+  "bookmarks": 50
+ },
+ {
+  "id": "2127100287467110894",
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "reply",
-  "created_at": "2026-11-28T11:50:50.000Z",
-  "text": "he did say tho he’s long his long picks but not short his short picks. watch what they do not what they say.",
-  "url": "https://x.com/QwQiao/status/2126644984195711051",
-  "likes": 31,
+  "created_at": "2026-11-29T18:00:02.000Z",
+  "text": "also everyone is panicking over the risk of ai breaking cryptography. but no one is talking the fact that that ai is equally capable of strengthening it, by proving hardness, proposing new schemes, speeding up migration etc.",
+  "url": "https://x.com/QwQiao/status/2127100287467110894",
+  "likes": 29,
   "retweets": 0,
-  "replies": 1,
+  "replies": 4,
   "quotes": 0,
-  "impressions": 3049,
-  "bookmarks": 2,
+  "impressions": 1908,
+  "bookmarks": 1,
   "referenced": {
    "type": "replied_to",
-   "id": "2126643456474833077",
-   "text": "leopold’s long picks (labs, compute providers, memory, energy, robotics) all seem pretty reasonable to me but his short picks are full of rage bait like this it makes me think the letter was never written for his lps but to be leaked to the public. https://t.co/PlEK179E7n"
+   "id": "2127060260875829364",
+   "text": "had fable on max assess the current cryptanalysis breakthrough rumors \n\ntldr high chance of some academically interesting results but no short term practical impact to our day to day life (and bags) https://t.co/Pm3X5Qa7Uw"
   }
  }
 ]

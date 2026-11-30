@@ -1,31 +1,40 @@
-# @bon_g — посты за 2026-11-29
+# @bon_g — посты за 2026-11-30
 
-Всего: 4
+Всего: 5
 
-## 2026-11-28 11:14 UTC · пост
+## 2026-11-29 10:10 UTC · пост
 
-1 coin can change your life https://t.co/eczvTwrHaP
+North London is ready
 
-❤ 194 · 🔁 19 · 💬 45 · цитат 2 · просмотров 4776  
-https://x.com/bon_g/status/2126635844463108249
+Arsenal are the best team in England and they’re winning today 🔴⚪️ https://t.co/deuiIkVwoS
 
-## 2026-11-28 11:16 UTC · ответ
+❤ 87 · 🔁 17 · 💬 53 · цитат 0 · просмотров 3970  
+https://x.com/bon_g/status/2126982095008354313
 
-@Sol_dium hope you didnt lose too much
+## 2026-11-29 10:14 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 184  
-https://x.com/bon_g/status/2126636343929311394
+@Ieatlarps https://t.co/LSNjIgcxbj
 
-## 2026-11-28 12:11 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 125  
+https://x.com/bon_g/status/2126983193660211318
 
-@rockifiedspirit https://t.co/UAG0zjDnhH
+## 2026-11-29 21:48 UTC · пост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
-https://x.com/bon_g/status/2126650148923334992
+No one will ever believe what happened in 2024 https://t.co/1yBMem9i0k
 
-## 2026-11-28 23:40 UTC · ответ
+❤ 611 · 🔁 88 · 💬 72 · цитат 19 · просмотров 32931  
+https://x.com/bon_g/status/2127157872580866544
 
-@BreezyDegens lmao
+## 2026-11-29 22:01 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
-https://x.com/bon_g/status/2126823490791641102
+@klintOnbl just some screenshots and roundtrips
+
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 915  
+https://x.com/bon_g/status/2127161009660207576
+
+## 2026-11-29 23:27 UTC · ответ
+
+@JookCrypto 🪦
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 667  
+https://x.com/bon_g/status/2127182624720630049

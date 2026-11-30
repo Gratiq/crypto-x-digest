@@ -1,45 +1,45 @@
-# @andrewtalksdefi — посты за 2026-11-29
+# @andrewtalksdefi — посты за 2026-11-30
 
 Всего: 6
 
-## 2026-11-28 08:23 UTC · ответ
+## 2026-11-30 07:00 UTC · ответ
 
-@woryinX Gm Woryin
+@manganacrypto Good morning fam
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17  
-https://x.com/andrewtalksdefi/status/2126592793661362391
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13  
+https://x.com/andrewtalksdefi/status/2127296598237413617
 
-## 2026-11-28 08:23 UTC · ответ
+## 2026-11-30 07:07 UTC · ответ
 
-@MrPraetorian @BitunixOfficial Top of the morning fam
+@SebyCore Gm SebyG
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/andrewtalksdefi/status/2126592873097507152
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 13  
+https://x.com/andrewtalksdefi/status/2127298380116185428
 
-## 2026-11-28 08:23 UTC · ответ
+## 2026-11-30 07:07 UTC · ответ
 
-@AstaWeb3 Gm Asta
+@Krisbee Gm Krisbee
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17  
-https://x.com/andrewtalksdefi/status/2126592929191915621
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
+https://x.com/andrewtalksdefi/status/2127298458373472531
 
-## 2026-11-28 08:24 UTC · ответ
+## 2026-11-30 07:07 UTC · ответ
 
-@0xSofiya Good morning Sofiya
+@ItsNessaOnX Gm Nessa
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 49  
-https://x.com/andrewtalksdefi/status/2126592984909238273
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 9  
+https://x.com/andrewtalksdefi/status/2127298536500862997
 
-## 2026-11-28 08:24 UTC · ответ
+## 2026-11-30 07:20 UTC · ответ
 
-@kozei Gm Kozei
+@keenn_eth Gm Kenn
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/andrewtalksdefi/status/2126593012897914951
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 8  
+https://x.com/andrewtalksdefi/status/2127301689631719547
 
-## 2026-11-28 16:05 UTC · ответ
+## 2026-11-30 07:25 UTC · ответ
 
-@WatcherGuru @TrueGemHunter Trump family dumping on us..
+@0xSweep They farmed us
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 791  
-https://x.com/andrewtalksdefi/status/2126709036469142001
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 5  
+https://x.com/andrewtalksdefi/status/2127303036213092817

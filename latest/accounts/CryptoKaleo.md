@@ -1,37 +1,60 @@
-# @CryptoKaleo — посты за 2026-11-29
+# @CryptoKaleo — посты за 2026-11-30
 
-Всего: 4
+Всего: 7
 
-## 2026-11-28 16:34 UTC · цитата
+## 2026-11-29 16:00 UTC · цитата
 
-The traders might be higher than the forecast https://t.co/doIdcKgam4 https://t.co/4b3HeCcX1V
+Best explanation on X https://t.co/duQzBjLvAN
 
-❤ 90 · 🔁 1 · 💬 28 · цитат 1 · просмотров 20586  
-https://x.com/CryptoKaleo/status/2126716436756185365
+❤ 394 · 🔁 25 · 💬 21 · цитат 0 · просмотров 32419  
+https://x.com/CryptoKaleo/status/2127070310717681765
 
-## 2026-11-28 23:34 UTC · ответ
+## 2026-11-29 17:01 UTC · ответ
 
-$HMM 
+@vladtenev Hmm 🤔🐈 https://t.co/RVn1gHVobo
 
-Every day you have the opportunity to stack more in this circle is a gift.
+❤ 47 · 🔁 4 · 💬 7 · цитат 0 · просмотров 2885  
+https://x.com/CryptoKaleo/status/2127085671915688179
 
-God candle szn is coming.
+## 2026-11-29 18:01 UTC · пост
 
-Think bigger. 🤔🐈 https://t.co/80Z8ENI82t
+SIXTY THOUSAND UNITED STATES DOLLARS FOR ONE BITCOIN
 
-❤ 5 · 🔁 2 · 💬 2 · цитат 0 · просмотров 3351  
-https://x.com/CryptoKaleo/status/2126822179723469300
+STILL FREE
 
-## 2026-11-29 04:38 UTC · пост
+❤ 446 · 🔁 8 · 💬 63 · цитат 2 · просмотров 27496  
+https://x.com/CryptoKaleo/status/2127100692909433140
 
-What if I told you Bitcoin goes back to all time highs by July
+## 2026-11-29 19:19 UTC · пост
 
-❤ 336 · 🔁 7 · 💬 68 · цитат 2 · просмотров 19606  
-https://x.com/CryptoKaleo/status/2126898647484781000
+robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f 
 
-## 2026-11-29 06:36 UTC · ответ
+Pretty dang obvious what’s about to happen.
 
-@BluntCap Hmm 🤔🐈
+You ready for round 3 in the Robinhood Chain trenches? 🤔🐈 https://t.co/RBWkBS7FFi
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 297  
-https://x.com/CryptoKaleo/status/2126928366498709954
+❤ 125 · 🔁 14 · 💬 34 · цитат 3 · просмотров 32597  
+https://x.com/CryptoKaleo/status/2127120304715518137
+
+## 2026-11-29 19:45 UTC · цитата
+
+$CASHCAT also looks good here.
+
+Bottom is in for Robinhood Chain. https://t.co/riMOhrsKeD https://t.co/QA4h4YJBbS
+
+❤ 174 · 🔁 6 · 💬 34 · цитат 1 · просмотров 20013  
+https://x.com/CryptoKaleo/status/2127126887851774073
+
+## 2026-11-29 20:41 UTC · ответ
+
+@clocktoss 😭 https://t.co/2lKRP05ewf
+
+❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 412  
+https://x.com/CryptoKaleo/status/2127140802388189618
+
+## 2026-11-29 21:52 UTC · ответ
+
+thinking it's almost time https://t.co/smQFLsGV6c
+
+❤ 18 · 🔁 4 · 💬 3 · цитат 0 · просмотров 3986  
+https://x.com/CryptoKaleo/status/2127158781817614765

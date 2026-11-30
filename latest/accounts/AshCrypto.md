@@ -1,80 +1,84 @@
-# @AshCrypto — посты за 2026-11-29
+# @AshCrypto — посты за 2026-11-30
 
-Всего: 8
+Всего: 9
 
-## 2026-11-28 08:04 UTC · пост
+## 2026-11-29 08:29 UTC · пост
 
-Age: 30
-Job: Unemployed
-Sleep schedule: None
-Social life: Zero
-Savings: $0
-PS5: nope
-Hair: Gone
-Crypto portfolio: -90%
+Weekend dump is here. https://t.co/zxZIWHriwX
 
-❤ 2281 · 🔁 159 · 💬 252 · цитат 34 · просмотров 140327  
-https://x.com/AshCrypto/status/2126588076248219972
+❤ 2274 · 🔁 143 · 💬 213 · цитат 27 · просмотров 156901  
+https://x.com/AshCrypto/status/2126956699236052999
 
-## 2026-11-28 10:37 UTC · пост
+## 2026-11-29 10:50 UTC · пост
 
-🇮🇩 Indonesian Rupiah has crashed to new lows
+November 2022: Bitcoin dropped below the 2017 peak to form a bottom.
 
-$55 makes you millionaire in Indonesia. https://t.co/7hBEiuasvg
+November 2026: Bitcoin has dropped below the 2021 peak.
 
-❤ 5222 · 🔁 697 · 💬 260 · цитат 154 · просмотров 276515  
-https://x.com/AshCrypto/status/2126626554822508734
+If history repeats, we could be near the end of this bear market. https://t.co/rvEIlJleqt
 
-## 2026-11-28 13:25 UTC · пост
+❤ 1333 · 🔁 124 · 💬 171 · цитат 24 · просмотров 92015  
+https://x.com/AshCrypto/status/2126992190698299448
 
-We are much closer to the Fed pivot than most people think.
+## 2026-11-29 12:58 UTC · пост
 
-AI stocks are crashing, US banks are collapsing, the credit market is in stress, and the US housing market is in trouble.
+Strategy’s $MSTR will be removed from MSCI indexes on November 30. They already mentioned this in its Q3 SEC filing.
 
-If this situation gets a bit worse, the Fed's focus will shift from controlling inflation to https://t.co/I8OBw7wTG0
+This may already be priced in. https://t.co/KbqiJ8fTxd
 
-❤ 1904 · 🔁 177 · 💬 223 · цитат 29 · просмотров 130462  
-https://x.com/AshCrypto/status/2126668767262335410
+❤ 1100 · 🔁 76 · 💬 138 · цитат 16 · просмотров 91277  
+https://x.com/AshCrypto/status/2127024392060416083
 
-## 2026-11-28 15:56 UTC · пост
+## 2026-11-29 13:35 UTC · пост
 
-It's been 17 years since Bitcoin started trading.
+🇺🇸 Michael Saylor hints on buying more Bitcoin. 
 
-For the first time, daily RSI for BTC has remained in the oversold zone for 16 consecutive days.
+“The dots add up.” https://t.co/XUtDmc13kV
 
-When I say this bear market has been the most brutal, the data backs it. https://t.co/VKE5iB7om3
+❤ 1349 · 🔁 110 · 💬 157 · цитат 18 · просмотров 82143  
+https://x.com/AshCrypto/status/2127033621475475535
 
-❤ 2102 · 🔁 195 · 💬 213 · цитат 18 · просмотров 110705  
-https://x.com/AshCrypto/status/2126706789098103274
+## 2026-11-29 16:29 UTC · пост
 
-## 2026-11-28 17:36 UTC · пост
+May this be our last year being pre-rich. https://t.co/gHXSmqehnf
 
-BREAKING: 🇺🇸 The US stock market will now trade 23 hours a day from Dec 6.
+❤ 887 · 🔁 78 · 💬 125 · цитат 11 · просмотров 69594  
+https://x.com/AshCrypto/status/2127077485762515076
 
-Things are about to get wild. https://t.co/IetP6AogMT
+## 2026-11-29 17:58 UTC · пост
 
-❤ 12759 · 🔁 1114 · 💬 531 · цитат 213 · просмотров 957976  
-https://x.com/AshCrypto/status/2126732017912221776
+Iran’s Rial has collapsed to almost zero.
 
-## 2026-11-28 20:31 UTC · пост
+You can become a billionaire in Iran with just $350. https://t.co/mZPr6dvXMp
 
-Crypto was a much better place before the governments got involved.
+❤ 1148 · 🔁 63 · 💬 116 · цитат 12 · просмотров 118592  
+https://x.com/AshCrypto/status/2127099995958747227
 
-❤ 1777 · 🔁 90 · 💬 205 · цитат 14 · просмотров 81030  
-https://x.com/AshCrypto/status/2126776053909856319
+## 2026-11-29 20:22 UTC · пост
 
-## 2026-11-29 04:14 UTC · пост
+$BTC history seems to be repeating again. https://t.co/8WNS8w5Nr6
 
-BREAKING: 🇺🇸 BlackRock and other ETFs sold $286.8 million worth of Ethereum this week.
+❤ 1486 · 🔁 148 · 💬 169 · цитат 20 · просмотров 107072  
+https://x.com/AshCrypto/status/2127136167451570349
 
-That's 9 straight weeks of outflows. https://t.co/ER3wJwRDuP
+## 2026-11-30 05:35 UTC · пост
 
-❤ 462 · 🔁 33 · 💬 89 · цитат 3 · просмотров 43088  
-https://x.com/AshCrypto/status/2126892544286212396
+HUGE REVERSAL IN CHINA
 
-## 2026-11-29 07:23 UTC · пост
+¥1,700,000,000,000 added to Chinese stock markets today. https://t.co/ldSw7Qw6av
 
-After getting rekt all year, we deserve a December rally like this. https://t.co/EHBQxbWPFo
+❤ 809 · 🔁 57 · 💬 71 · цитат 10 · просмотров 46977  
+https://x.com/AshCrypto/status/2127275225876410433
 
-❤ 162 · 🔁 13 · 💬 44 · цитат 1 · просмотров 24279  
-https://x.com/AshCrypto/status/2126940109664874891
+## 2026-11-30 06:56 UTC · пост
+
+Bitcoin Weekly Analysis
+
+BTC closed its 8th consecutive red weekly candle, down around 2% last week.
+
+But there are a few interesting signs. RSI is making higher lows, and selling pressure seems to be slowing down.
+
+Historically, we've seen sharp drops around major IPOs, like https://t.co/l6ejOF4nXZ
+
+❤ 169 · 🔁 17 · 💬 42 · цитат 2 · просмотров 29697  
+https://x.com/AshCrypto/status/2127295765370536272
