@@ -1,42 +1,77 @@
 [
  {
-  "id": "2127106013216096423",
+  "id": "2127404982085550501",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-11-29T18:22:47.000Z",
-  "text": "RT @PhilipDBunn: I think reading books is the best way to understand those books https://t.co/VuiEtTceZK",
-  "url": "https://x.com/EvgenyGaevoy/status/2127106013216096423",
-  "likes": 0,
-  "retweets": 86,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1373,
-  "bookmarks": 0,
+  "type": "quote",
+  "created_at": "2026-11-30T14:10:47.000Z",
+  "text": "Bomb Anthropic data centers for “briefing” iohk on this https://t.co/TuHseHsmNp",
+  "url": "https://x.com/EvgenyGaevoy/status/2127404982085550501",
+  "likes": 497,
+  "retweets": 18,
+  "replies": 11,
+  "quotes": 2,
+  "impressions": 38674,
+  "bookmarks": 19,
   "referenced": {
-   "type": "retweeted",
-   "id": "2126843328943489348",
-   "text": "I think reading books is the best way to understand those books https://t.co/VuiEtTceZK"
+   "type": "quoted",
+   "id": "2127217335815778703",
+   "text": "Just got a briefing on what everyone is terrified about. It's resolvable, but frustrating. The title of the paper is cfbaf75b3a174da179befb0af94421f60a2cdfcf94b24ab1aa565978d6f335a4"
   }
  },
  {
-  "id": "2127124480636129336",
+  "id": "2127408769206239700",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "original",
+  "created_at": "2026-11-30T14:25:50.000Z",
+  "text": "Every week this year🤦‍♂️🤦‍♀️🤦 https://t.co/bQRCNx5Czo",
+  "url": "https://x.com/EvgenyGaevoy/status/2127408769206239700",
+  "likes": 424,
+  "retweets": 26,
+  "replies": 13,
+  "quotes": 2,
+  "impressions": 14131,
+  "bookmarks": 14
+ },
+ {
+  "id": "2127479157739393042",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-11-29T19:36:10.000Z",
-  "text": "RT @austincampbell: \"Real estate will go to zero\" is the most inside baseball totally wrong Silicon Valley \"everything is computer\" take po…",
-  "url": "https://x.com/EvgenyGaevoy/status/2127124480636129336",
+  "created_at": "2026-11-30T19:05:32.000Z",
+  "text": "RT @NeerajKA: You don't have a 'right' to privacy. You have a right to use tools that protect your privacy. \n\nThe former mindset punishes c…",
+  "url": "https://x.com/EvgenyGaevoy/status/2127479157739393042",
   "likes": 0,
-  "retweets": 8,
+  "retweets": 13,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1298,
+  "impressions": 1197,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2127075723366035713",
-   "text": "\"Real estate will go to zero\" is the most inside baseball totally wrong Silicon Valley \"everything is computer\" take possible.\n\nConsider:\n\n1 - This puts zero premium on physical proximity to other human beings\n\n2 - This puts zero premium on catastrophe risk\n\n3 - This puts zero"
+   "id": "2127478322980438293",
+   "text": "You don't have a 'right' to privacy. You have a right to use tools that protect your privacy. \n\nThe former mindset punishes companies after they collect and lose your data. The latter allows you to stop your data from being collected in the first place.  https://t.co/90In9vQGPa"
+  }
+ },
+ {
+  "id": "2127481383878541625",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "quote",
+  "created_at": "2026-11-30T19:14:23.000Z",
+  "text": "i'm ready to be hurt again https://t.co/loH6lQjqvJ",
+  "url": "https://x.com/EvgenyGaevoy/status/2127481383878541625",
+  "likes": 66,
+  "retweets": 0,
+  "replies": 5,
+  "quotes": 1,
+  "impressions": 9222,
+  "bookmarks": 5,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127447566669304141",
+   "text": "Ryan Gosling is Kade Auberon.\n\nExperience Star Wars: Starfighter only in theaters May 28, 2027. https://t.co/SzwHIFCpqs"
   }
  }
 ]

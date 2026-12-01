@@ -1,26 +1,32 @@
-# @QwQiao — посты за 2026-11-30
+# @QwQiao — посты за 2026-12-01
 
 Всего: 3
 
-## 2026-11-29 15:17 UTC · пост
+## 2026-11-30 13:02 UTC · пост
 
-had fable on max assess the current cryptanalysis breakthrough rumors https://t.co/aheNrBCiRH
+my bear thesis on anthropic: 
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3664  
-https://x.com/QwQiao/status/2127059362665693380
+the leadership, many of the employees, and the wider orbit all seem to overvalue intelligence and undervalue trust, humility, and not being a dick.
 
-## 2026-11-29 15:20 UTC · пост
+❤ 978 · 🔁 44 · 💬 49 · цитат 1 · просмотров 33896  
+https://x.com/QwQiao/status/2127387802925191618
 
-had fable on max assess the current cryptanalysis breakthrough rumors 
+## 2026-11-30 14:24 UTC · ответ
 
-tldr high chance of some academically interesting results but no short term practical impact to our day to day life (and bags) https://t.co/Pm3X5Qa7Uw
+so “Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings” it is.
 
-❤ 170 · 🔁 19 · 💬 11 · цитат 4 · просмотров 16757  
-https://x.com/QwQiao/status/2127060260875829364
+ai was right that “quantum attack on lattice” was the most likely scenario. but did it break or weaken it? https://t.co/OdHgStPQPn
 
-## 2026-11-29 18:00 UTC · ответ
+❤ 15 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2914  
+https://x.com/QwQiao/status/2127408419611291687
 
-also everyone is panicking over the risk of ai breaking cryptography. but no one is talking the fact that that ai is equally capable of strengthening it, by proving hardness, proposing new schemes, speeding up migration etc.
+## 2026-11-30 23:52 UTC · пост
 
-❤ 29 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1908  
-https://x.com/QwQiao/status/2127100287467110894
+so they fear-mongered the public whole weekend and all they have is :
+
+- an algo thats slower than the lifetime of the universe
+- which requires a quantum computer that doesn’t exist
+- for key sizes far beyond what anyone  uses https://t.co/ecjc1smJUk
+
+❤ 768 · 🔁 40 · 💬 18 · цитат 4 · просмотров 23736  
+https://x.com/QwQiao/status/2127551359893598444

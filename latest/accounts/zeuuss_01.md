@@ -1,19 +1,18 @@
-# @zeuuss_01 — посты за 2026-11-30
+# @zeuuss_01 — посты за 2026-12-01
 
 Всего: 1
 
-## 2026-11-29 22:03 UTC · цитата
+## 2026-12-01 01:54 UTC · цитата
 
-F*cking awesome… this GTA 6 controller mod pulled 31.1M views on one video 🤯
+WHAT THE F*CK IS THIS?! 🤯
 
-→ 129 posts
-→ 21K followers
-→ 31.1M views on a single video
-→ a store selling it with free worldwide shipping
+A faceless AI history channel pulled 8M views from 12 Shorts.
 
-The product is tiny: a little racing wheel you clip onto your controller. 
+→ 2.4M views → 2.1M views → 910K views → 0 AI image or video generators
 
-The https://t.co/rVFqQySs8e https://t.co/xGIavL5FBb
+The creator says every frame was drawn in code with Claude.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 847  
-https://x.com/zeuuss_01/status/2127161526876283030
+Paste this prompt into Claude Code and watch it https://t.co/PHdodJ4mxm https://t.co/5NYFFsboJa
+
+❤ 76 · 🔁 10 · 💬 3 · цитат 0 · просмотров 5637  
+https://x.com/zeuuss_01/status/2127582030212775977

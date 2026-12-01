@@ -1,63 +1,61 @@
-# @Route2FI — посты за 2026-11-30
+# @Route2FI — посты за 2026-12-01
 
-Всего: 8
+Всего: 6
 
-## 2026-11-29 08:23 UTC · ответ
+## 2026-11-30 12:59 UTC · пост
 
-@nansen_ai Good trading platform fr
+Bitcoin's mining cost is now higher than the price of bitcoin:native.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 400  
-https://x.com/Route2FI/status/2126955303618900054
+That's only happened once before, around the March 2020 crash.
 
-## 2026-11-29 12:32 UTC · цитата
+The mining cost here is the electricity cost to mine one BTC. On Nov 29, the Electric Floor Cost was about $61k while bitcoin:native traded https://t.co/RsWSKfUe5F
 
-I think this post is very well articulated, and it is spot on about why the mood feels so heavy rn, even compared to cycles that dumped harder.
+❤ 164 · 🔁 7 · 💬 13 · цитат 2 · просмотров 11158  
+https://x.com/Route2FI/status/2127387156284895635
 
-In 2022 you had UST/LUNA, then Celsius, then FTX. It sucked, but at least you could point at something and say that's why. There was a https://t.co/JlKVeXh17I
+## 2026-11-30 14:30 UTC · цитата
 
-❤ 143 · 🔁 8 · 💬 23 · цитат 1 · просмотров 36025  
-https://x.com/Route2FI/status/2127017865362489640
+Been checking out @byrrgis, which launched today. It's a spot trading terminal on Solana, Ethereum, BNB Chain, and Robinhood Chain.
 
-## 2026-11-29 13:52 UTC · пост
+The idea is that you don't need 15 tabs open to research a coin. It scores the coin, surfaces potential runners, and handles the chains for you. https://t.co/h7HHXpdvZy
 
-I've been tracking the Etherfi drama. Has anyone else seen this?
+❤ 142 · 🔁 5 · 💬 5 · цитат 0 · просмотров 26975  
+https://x.com/Route2FI/status/2127409969003688031
 
-"We announced this $50M buyback... we didn't have the money, but we figured eventually we'd get it. It was exciting and the token pumped, but then the market collapsed... so we just kind of stopped talking about https://t.co/eCeNv2tY6q
+## 2026-11-30 14:42 UTC · ответ
 
-❤ 824 · 🔁 22 · 💬 65 · цитат 7 · просмотров 67081  
-https://x.com/Route2FI/status/2127038017122476231
+@EthanDeFi_ favorite places to loop rn?
 
-## 2026-11-29 14:00 UTC · цитата
+❤ 1 · 🔁 0 · 💬 1 · цитат 1 · просмотров 2852  
+https://x.com/Route2FI/status/2127412978198716805
 
-https://t.co/CBEPhIQRnE
+## 2026-11-30 15:08 UTC · ответ
 
-❤ 15 · 🔁 0 · 💬 1 · цитат 0 · просмотров 13849  
-https://x.com/Route2FI/status/2127040059086082169
+@byrrgis congrats on the launch!
 
-## 2026-11-29 14:10 UTC · ответ
+❤ 5 · 🔁 1 · 💬 1 · цитат 0 · просмотров 322  
+https://x.com/Route2FI/status/2127419458822066658
 
-@Kiojame_ wdym by first
+## 2026-11-30 16:33 UTC · цитата
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1761  
-https://x.com/Route2FI/status/2127042411473858714
+I'm in on @nansen_ai's Stock Drop. Stock Drop is Nansen paying you tokenized stocks based on the fees you pay in their mobile app. Nvidia, Anthropic, Apple, Tesla and a few others. 
 
-## 2026-11-29 14:24 UTC · ответ
+The leaderboard is still what I'll use the most rn. It tracks people across all their wallets, not just one platform, so you get a better picture of how they actually trade. I'll follow a few I already respect, get notified when they open or close, and then decide myself. Not going to blindly copy anyone.
 
-@insomniac988 Yep
+Opened a position in $NBIS and hoping for a reversal here. Thesis: Got cut in half on AI funding fears and a site delay, but has a strong balance sheet and solid delivery.
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2184  
-https://x.com/Route2FI/status/2127046028474167694
+On the rewards, I'm not going to force trades just to farm them. That usually ends badly tbh. I'll trade like I normally would, and if I get some stocks on top, even better.
 
-## 2026-11-29 14:39 UTC · ответ
+Early access starts today, and it opens for everyone on Dec 7.
 
-@splinter0n @MikeSilagadze Makes sense. But it is a lot of money though
+If you want to try it, here's my ref link for 10% off fees: https://t.co/M4JfZcWgLp
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 524  
-https://x.com/Route2FI/status/2127049937225683171
+❤ 133 · 🔁 2 · 💬 4 · цитат 0 · просмотров 25809  
+https://x.com/Route2FI/status/2127440777907208627
 
-## 2026-11-29 14:45 UTC · ответ
+## 2026-11-30 16:47 UTC · ответ
 
-@Rager Prob have a huge treasury. Idk
+@nansen_ai 👀
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2122  
-https://x.com/Route2FI/status/2127051255935873054
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 236  
+https://x.com/Route2FI/status/2127444484669526192

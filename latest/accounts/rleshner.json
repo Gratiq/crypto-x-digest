@@ -1,0 +1,97 @@
+[
+ {
+  "id": "2127514504212922705",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "retweet",
+  "created_at": "2026-11-30T21:25:59.000Z",
+  "text": "RT @SuperstateInc: FundOS gives funds a power-up: they keep what works and reach new investors onchain.\n\nNo rebuild needed. Here's how: htt…",
+  "url": "https://x.com/rleshner/status/2127514504212922705",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 573,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127449869728322046",
+   "text": "FundOS gives funds a power-up: they keep what works and reach new investors onchain.\n\nNo rebuild needed. Here's how: https://t.co/C41Wx92yTx"
+  }
+ },
+ {
+  "id": "2127516245675143416",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "original",
+  "created_at": "2026-11-30T21:32:54.000Z",
+  "text": "Over the weekend, I had Astra and Neon running on Left to Solve (171 Lean proofs).\n\nMost of the site is solving low-value OEIS stuff, but the concept (coordinated agent swarms for collective knowledge) is truly incredible 👏\n\nhttps://t.co/VnX8GaoxAk",
+  "url": "https://x.com/rleshner/status/2127516245675143416",
+  "likes": 27,
+  "retweets": 1,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 5203,
+  "bookmarks": 7
+ },
+ {
+  "id": "2127517636041085112",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-11-30T21:38:26.000Z",
+  "text": "@GlitchyMagic_ pretty good for a weekend! but its the quality, not the quantity that counts",
+  "url": "https://x.com/rleshner/status/2127517636041085112",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 106,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127516415766978921",
+   "text": "@rleshner Are 171 proofs a lot for a weekend or just a start ?"
+  }
+ },
+ {
+  "id": "2127520769467183360",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-11-30T21:50:53.000Z",
+  "text": "@GlitchyMagic_ novelty that can be used to accelerate collective knowledge, instead of being mundane and repetitive",
+  "url": "https://x.com/rleshner/status/2127520769467183360",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 55,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127518493595881884",
+   "text": "@rleshner Makes sense, what makes a proof high quality to you ?"
+  }
+ },
+ {
+  "id": "2127521520599650375",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-11-30T21:53:52.000Z",
+  "text": "@GlitchyMagic_ indeed",
+  "url": "https://x.com/rleshner/status/2127521520599650375",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 50,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127521013646680561",
+   "text": "@rleshner Makes sense, so the OEIS ones are the mundane ones"
+  }
+ }
+]

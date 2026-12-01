@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2127402195100266583",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-11-30T13:59:43.000Z",
+  "text": "@compoundinpubli @Brunoschwalbach The SG Trend index used here is already net of management fees, performance fees, and trading costs.\n\nAs for the financing cost: in it's most efficient implementation, T-Bills is probably close.  Probably close to T-Bills + 10-15bp.\n\nBut, again, it's only a 20% overlay, so you're",
+  "url": "https://x.com/choffstein/status/2127402195100266583",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 43,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127395940294148334",
+   "text": "@Brunoschwalbach Disclosures not it doesn’t include fees and uses 3-month t-bills for the financing cost. Is that reasonable in the real world? Not trying to be a dick, just genuinely curious. 0.9% of per year additional return seems like it could get eaten up quickly."
+  }
+ },
+ {
+  "id": "2127587335348920406",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-01T02:15:24.000Z",
+  "text": "@0xLoris you're an equal opportunity critiquer and I appreciate that about you",
+  "url": "https://x.com/choffstein/status/2127587335348920406",
+  "likes": 15,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 759,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127586642449866926",
+   "text": "i am still banging the drum on this\n\nbad time for further CFTC roadblocks\n\nno further word from the HL team, my discord ticket was quietly closed after some back and forth with no resolution\n\nread priority needs to be refactored or removed. https://t.co/oSIujyJ7a7"
+  }
+ }
+]

@@ -1,40 +1,40 @@
-# @bon_g — посты за 2026-11-30
+# @bon_g — посты за 2026-12-01
 
 Всего: 5
 
-## 2026-11-29 10:10 UTC · пост
+## 2026-11-30 14:29 UTC · ответ
 
-North London is ready
+@Arcane_Crypto_ miss the old days
 
-Arsenal are the best team in England and they’re winning today 🔴⚪️ https://t.co/deuiIkVwoS
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1203  
+https://x.com/bon_g/status/2127409616858583318
 
-❤ 87 · 🔁 17 · 💬 53 · цитат 0 · просмотров 3970  
-https://x.com/bon_g/status/2126982095008354313
+## 2026-11-30 14:29 UTC · ответ
 
-## 2026-11-29 10:14 UTC · ответ
+@crocsmaxi 😢
 
-@Ieatlarps https://t.co/LSNjIgcxbj
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1575  
+https://x.com/bon_g/status/2127409668133683242
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 125  
-https://x.com/bon_g/status/2126983193660211318
+## 2026-11-30 14:31 UTC · цитата
 
-## 2026-11-29 21:48 UTC · пост
+@Falconcrypto_ https://t.co/LujBAGcICg https://t.co/XdPbOlGfW7
 
-No one will ever believe what happened in 2024 https://t.co/1yBMem9i0k
+❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2322  
+https://x.com/bon_g/status/2127410110506934394
 
-❤ 611 · 🔁 88 · 💬 72 · цитат 19 · просмотров 32931  
-https://x.com/bon_g/status/2127157872580866544
+## 2026-11-30 23:40 UTC · ответ
 
-## 2026-11-29 22:01 UTC · ответ
+@basedsnipez “Following ‘Melania’ and ‘MELANIA: The Series,’ Melania Trump is now onto another business venture: a $150 digital photo collection shot by photographer Ellen von Unwerth. Buyers can pay by credit card but, oddly, need a crypto wallet to store the digital collectible.
 
-@klintOnbl just some screenshots and roundtrips
+The First
 
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 915  
-https://x.com/bon_g/status/2127161009660207576
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/bon_g/status/2127548370939965824
 
-## 2026-11-29 23:27 UTC · ответ
+## 2026-11-30 23:52 UTC · ответ
 
-@JookCrypto 🪦
+@VinnetteP https://t.co/ItmpdwQ9S1
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 667  
-https://x.com/bon_g/status/2127182624720630049
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
+https://x.com/bon_g/status/2127551443557302662

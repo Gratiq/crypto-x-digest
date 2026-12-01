@@ -1,170 +1,177 @@
-# @0xSammy — посты за 2026-11-30
+# @0xSammy — посты за 2026-12-01
 
 Всего: 21
 
-## 2026-11-29 08:24 UTC · ответ
+## 2026-11-30 09:21 UTC · цитата
 
-@nansen_ai Is there a list of tokenized stocks included we can look through?
+This is where Bittensor gets REALLY interesting
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 359  
-https://x.com/0xSammy/status/2126955511555973568
+Several subnet teams are shipping working Grok @bot competitors on Bittensor inference + compute
 
-## 2026-11-29 08:26 UTC · ответ
+A week into this and 3 are live:
 
-@keepfischin 😂😂😂
+i) @bitts_io (Dendrite) stitches together 18 subnets. You pay for the compute + models you use, no https://t.co/zzDfl4v7Bm https://t.co/zNSJ3jEvN7
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 174  
-https://x.com/0xSammy/status/2126955824383770670
+❤ 126 · 🔁 16 · 💬 19 · цитат 3 · просмотров 10689  
+https://x.com/0xSammy/status/2127332256410677569
 
-## 2026-11-29 08:44 UTC · цитата
+## 2026-11-30 09:26 UTC · ответ
 
-This analogy is spot on! 
+@Carlitoswa_y @bot @bitts_io Yeah only a week in also, and machine a few months of subnet @bot integration
 
-The latest AI models breaking RSA encryption is akin to the enigma code in WW2:
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 250  
+https://x.com/0xSammy/status/2127333342848729417
 
-“Every day people keep trusting keys you can quietly break is another day that capability has value. Not just the trillions of crypto, but leading or maintaining world https://t.co/gDGzXBZmqt
+## 2026-11-30 09:28 UTC · ответ
 
-❤ 37 · 🔁 1 · 💬 11 · цитат 1 · просмотров 7861  
-https://x.com/0xSammy/status/2126960561833345497
+@Carlitoswa_y @bot @bitts_io How much you spending?
 
-## 2026-11-29 08:55 UTC · цитата
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 197  
+https://x.com/0xSammy/status/2127333979309400393
 
-Crypto prevails in a world filled with trillions of AI Agents: 
+## 2026-11-30 09:30 UTC · ответ
 
-“AI agents are non-deterministic systems that optimize ruthlessly for outcomes, bending every soft constraint put in front of them.
+@Loopify Can’t wait for them to fall off a cliff so I can finish collecting vintage 🙃
 
-The only way to unleash these machines safely is to box them inside deterministic, https://t.co/lHcJ3tk33H
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 545  
+https://x.com/0xSammy/status/2127334491953992072
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 777  
-https://x.com/0xSammy/status/2126963359123693831
+## 2026-11-30 09:31 UTC · репост
 
-## 2026-11-29 08:56 UTC · репост
+RT @damskotrades: linkedin: just got a new job
 
-RT @0xSammy: P = NP
+instagram: family holiday
 
-❤ 0 · 🔁 84 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2126963450777588018
+tiktok: 5 signs you have childhood trauma
 
-## 2026-11-29 10:05 UTC · ответ
+twitter: P = NP SHA-2…
 
-@OGDfarmer Time to buy shares in salty bread companies
+❤ 0 · 🔁 3238 · 💬 0 · цитат 0 · просмотров 3182  
+https://x.com/0xSammy/status/2127334617531482564
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 313  
-https://x.com/0xSammy/status/2126980902949355886
+## 2026-11-30 11:20 UTC · ответ
 
-## 2026-11-29 16:22 UTC · ответ
+@Maziiiarkrm @bot @bitts_io when you think about whats happened over the past 3-4 years, feels like a lifetime
 
-@waleswoosh Awks
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 219  
+https://x.com/0xSammy/status/2127362244585426983
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 314  
-https://x.com/0xSammy/status/2127075645523890446
+## 2026-11-30 11:34 UTC · ответ
 
-## 2026-11-29 16:22 UTC · репост
+@Maziiiarkrm @bot @bitts_io wild analogy but makes sense :D
 
-RT @zackvoell: P=NP is just Y2K for Millennials
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 198  
+https://x.com/0xSammy/status/2127365633285509528
 
-❤ 0 · 🔁 353 · 💬 0 · цитат 0 · просмотров 3110  
-https://x.com/0xSammy/status/2127075680810618912
+## 2026-11-30 13:17 UTC · ответ
 
-## 2026-11-29 16:26 UTC · цитата
+@bitts_io @bot 🎯 
 
-Big wigs weighing in: https://t.co/pfGwaIalo3
+Keep up the good work chaps
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 807  
-https://x.com/0xSammy/status/2127076795988238474
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 185  
+https://x.com/0xSammy/status/2127391606021967985
 
-## 2026-11-29 16:28 UTC · ответ
+## 2026-11-30 13:17 UTC · ответ
 
-@returnofplym Will need to pay a Royal Mail licence soon
+@shfentanyl @bot @bitts_io New UI layer
 
-Bought a pack of 8 1st class stamps last week… £16 of your finest bean on toast pounds
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 159  
+https://x.com/0xSammy/status/2127391663681122691
 
-❤ 13 · 🔁 0 · 💬 0 · цитат 0 · просмотров 5657  
-https://x.com/0xSammy/status/2127077371886891286
+## 2026-11-30 13:18 UTC · ответ
 
-## 2026-11-29 16:32 UTC · цитата
+@jonaswindridge @bot @bitts_io I don’t think the 70m is accurate 
 
-Good explainer + analysis: https://t.co/KyNFS9q3ZB
+But aggregate revenue from all subnets is not insignificant
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 703  
-https://x.com/0xSammy/status/2127078334106579381
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 170  
+https://x.com/0xSammy/status/2127391844652703855
 
-## 2026-11-29 18:46 UTC · ответ
+## 2026-11-30 13:51 UTC · ответ
 
-@TrustlessState Even digital real estate was one of the most hyped things when you it became possible to make digital stuff finite
+@ukhomeoffice Are we living in the 11th century?
 
-That spot next to Snoop Dogg in the sandbox fetching a pretty penny 😂
+❤ 18 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1248  
+https://x.com/0xSammy/status/2127400245403480270
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 322  
-https://x.com/0xSammy/status/2127111879357288931
+## 2026-11-30 13:55 UTC · ответ
 
-## 2026-11-29 18:46 UTC · ответ
+@DeItaone Monitoring the situation
 
-@vydamo_ 🙂
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3228  
+https://x.com/0xSammy/status/2127401068359254383
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 311  
-https://x.com/0xSammy/status/2127111940522537352
+## 2026-11-30 14:39 UTC · репост
 
-## 2026-11-29 18:52 UTC · цитата
+RT @Tradermayne: 🚨BREAKING: Every bank PIN number has been released. 
 
-@notthreadguy P = NP
+0123456789
 
-Apparently. https://t.co/ZMW6KmVDzq
+❤ 0 · 🔁 157 · 💬 0 · цитат 0 · просмотров 2662  
+https://x.com/0xSammy/status/2127412239325909104
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 733  
-https://x.com/0xSammy/status/2127113489185755511
+## 2026-11-30 15:09 UTC · ответ
 
-## 2026-11-29 18:53 UTC · ответ
+@yeahfortommy 😂
 
-@guccitos77 Toxin of choice?
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
+https://x.com/0xSammy/status/2127419745536495968
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 435  
-https://x.com/0xSammy/status/2127113778437239252
+## 2026-11-30 16:11 UTC · репост
 
-## 2026-11-29 18:54 UTC · репост
+RT @0xSammy: This is where Bittensor gets REALLY interesting
 
-RT @Excellion: If P = NP:
- 
-- No encryption
-- No ecommerce as we know it, so you can't even pay the AI companies
-- Any model served over an…
+Several subnet teams are shipping working Grok @bot competitors on Bittensor…
 
-❤ 0 · 🔁 92 · 💬 0 · цитат 0 · просмотров 2954  
-https://x.com/0xSammy/status/2127113925930168566
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2127435480467915110
 
-## 2026-11-29 19:32 UTC · ответ
+## 2026-11-30 16:15 UTC · ответ
 
-@andyyy Not to mention you’re taxed at every opportunity, so disposable income is non existent
+@dok2001 @Cloudflare Lads are doing the lords work in anti-AI/agent malware + bot protection 
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 460  
-https://x.com/0xSammy/status/2127123609051447750
+Keep it up sers
 
-## 2026-11-29 19:33 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 238  
+https://x.com/0xSammy/status/2127436371296215380
 
-@OGDfarmer 🎯
+## 2026-11-30 17:01 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 325  
-https://x.com/0xSammy/status/2127123768501817787
+RT @alexrastaGG: I bought more Tao, the progress I see in this ecosystem are just incredible.
+I prefer to buy it when everything is crashin…
 
-## 2026-11-29 19:34 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2928  
+https://x.com/0xSammy/status/2127447973927735599
 
-@theonejvo Reading between the lines here
+## 2026-11-30 17:02 UTC · ответ
 
-Nobody knows anything
+@Delphi_Digital Kudos chaps
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 828  
-https://x.com/0xSammy/status/2127124105765749044
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 358  
+https://x.com/0xSammy/status/2127448226768843233
 
-## 2026-11-29 22:41 UTC · репост
+## 2026-11-30 17:45 UTC · ответ
 
-RT @AndrewCurran_: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago…
+@turbochis No zaryte x-bow?
 
-❤ 0 · 🔁 2346 · 💬 0 · цитат 0 · просмотров 2645  
-https://x.com/0xSammy/status/2127171112203325616
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 469  
+https://x.com/0xSammy/status/2127459096916066399
 
-## 2026-11-29 23:01 UTC · ответ
+## 2026-12-01 01:51 UTC · ответ
 
-@0xslit @Dexerto Banger
+@OldSchoolRS I’d suggest bumping it to a free bond or smth similar 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 170  
-https://x.com/0xSammy/status/2127176111406875118
+The player base realising that their accounts are not immutable  could lead to a mass exodus… people won’t commit time into smth that may not be here in a few months or a year as a result of a security breach
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 253  
+https://x.com/0xSammy/status/2127581413956325453
+
+## 2026-12-01 01:53 UTC · репост
+
+RT @JLunglhofer: As we expected - very interesting news about Anthropic’s upcoming result - but not an emergency.
+
+What’s reportedly coming…
+
+❤ 0 · 🔁 210 · 💬 0 · цитат 0 · просмотров 2286  
+https://x.com/0xSammy/status/2127581766664032256

@@ -1,0 +1,1572 @@
+[
+ {
+  "id": "2127305211584917701",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T07:34:20.000Z",
+  "text": "@alessandrod @deanmlittle There isn’t a point to go through C, might as well emit llvm ir.",
+  "url": "https://x.com/toly/status/2127305211584917701",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1881,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127304851906547891",
+   "text": "@deanmlittle @toly err, *BPF target"
+  }
+ },
+ {
+  "id": "2127308189121368468",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T07:46:10.000Z",
+  "text": "@alessandrod @deanmlittle Implement sbpf isa as a monad, then the proofs cover the sbpf generation.  The fuzzing is just if isa is correct, which we can exhaustively cover.  \n\nThis way the proofs actually cover the machine code.",
+  "url": "https://x.com/toly/status/2127308189121368468",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1958,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127306447390433291",
+   "text": "@toly @deanmlittle lean can prove the lean code, then how that is translated into something that can execute is a separate step. lean provides a blessed way to do it, which feels like it's always going to be more trustworthy than what you cooked in the last few days\n\n\"we can fuzz it\" sure you can"
+  }
+ },
+ {
+  "id": "2127312826733928673",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T08:04:36.000Z",
+  "text": "All 16 rust version of percolator were drained or had a lof within 24 hours https://t.co/xOogJw5Qj7",
+  "url": "https://x.com/toly/status/2127312826733928673",
+  "likes": 209,
+  "retweets": 13,
+  "replies": 5,
+  "quotes": 9,
+  "impressions": 43947,
+  "bookmarks": 17,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126838750500335916",
+   "text": "Literally cannot be hacked.  $420.69 on the line https://t.co/CWwDGmbBIy https://t.co/86AfY270N6"
+  }
+ },
+ {
+  "id": "2127315860130046313",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T08:16:39.000Z",
+  "text": "@Credib1eGuy Human generated text isn’t adding more value to training.  Unless it’s super high quality like Google’s internal code reviews.  \n\nMine and yours mindless drivel is useless.  \n\nFb and Google don’t even want “your data” beyond figuring out what ads to sell you.  Handling the pii is",
+  "url": "https://x.com/toly/status/2127315860130046313",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 2226,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127272271500939727",
+   "text": "@toly is this a roast lol or you saying labs dont use customer data to train?"
+  }
+ },
+ {
+  "id": "2127321948418179163",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T08:40:50.000Z",
+  "text": "@alessandrod @deanmlittle Implement lean on top of the last pure Sun Microsystems release of Java as our source of truth.",
+  "url": "https://x.com/toly/status/2127321948418179163",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2117,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127320509281190394",
+   "text": "@deanmlittle @toly the conversation continued on slack but tldr it turns out that leanc is probably just a wrapper around latest clang, not hardened or audited or standardized or anything, so it's all a psyop we're all doomed"
+  }
+ },
+ {
+  "id": "2127414265305076103",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T14:47:40.000Z",
+  "text": "RT @Defi_Warhol: BREAKING: Solana just updated its Requests for Startups.\n\nHere are 11 ideas they want founders to build ↓ https://t.co/Ex6…",
+  "url": "https://x.com/toly/status/2127414265305076103",
+  "likes": 0,
+  "retweets": 206,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13420,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127374002943652097",
+   "text": "BREAKING: Solana just updated its Requests for Startups.\n\nHere are 11 ideas they want founders to build ↓ https://t.co/Ex6VTRsmqz"
+  }
+ },
+ {
+  "id": "2127419536374948281",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T15:08:37.000Z",
+  "text": "RT @ludo_txtx: Wow, this is exciting. A TON of stuff happened on formal verification on @solana over the past week:\n\n1) @HarmonicMath relea…",
+  "url": "https://x.com/toly/status/2127419536374948281",
+  "likes": 0,
+  "retweets": 12,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12806,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127418688059978167",
+   "text": "Wow, this is exciting. A TON of stuff happened on formal verification on @solana over the past week:\n\n1) @HarmonicMath released their self-serve platform. Apply your credits and formally verify your existing programs for free - link below.\n \n2) @toly open-sourced a brand new"
+  }
+ },
+ {
+  "id": "2127419682382926327",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T15:09:12.000Z",
+  "text": "Golden age of defi is coming https://t.co/epsR4u8fck",
+  "url": "https://x.com/toly/status/2127419682382926327",
+  "likes": 122,
+  "retweets": 8,
+  "replies": 2,
+  "quotes": 7,
+  "impressions": 32008,
+  "bookmarks": 12,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127418689850937719",
+   "text": "Apply for your Harmonic credits:\nhttps://t.co/tzPphmTPNZ"
+  }
+ },
+ {
+  "id": "2127420246785155115",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-11-30T15:11:27.000Z",
+  "text": ".@MidTermDev try the lazy trace jit in https://t.co/FsEFwjrqVN",
+  "url": "https://x.com/toly/status/2127420246785155115",
+  "likes": 87,
+  "retweets": 3,
+  "replies": 3,
+  "quotes": 7,
+  "impressions": 26494,
+  "bookmarks": 10
+ },
+ {
+  "id": "2127420742728065072",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T15:13:25.000Z",
+  "text": "Pick 2 frequency cache for the programs",
+  "url": "https://x.com/toly/status/2127420742728065072",
+  "likes": 12,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3097,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127420246785155115",
+   "text": ".@MidTermDev try the lazy trace jit in https://t.co/FsEFwjrqVN"
+  }
+ },
+ {
+  "id": "2127421116583141527",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T15:14:54.000Z",
+  "text": "Falcon cooked? https://t.co/l98UghdnxZ",
+  "url": "https://x.com/toly/status/2127421116583141527",
+  "likes": 39,
+  "retweets": 2,
+  "replies": 4,
+  "quotes": 3,
+  "impressions": 25960,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127374724791697629",
+   "text": "hello there \"Quasi-polynomial quantum algorithms for integral lattices and module lattices of small rank over power-of-two cyclotomic rings\" is not false thanx to my close friend gemini for asking about it and my other close friend fable for working during the world cup final https://t.co/QNnUsCZeYF"
+  }
+ },
+ {
+  "id": "2127421876897227145",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T15:17:55.000Z",
+  "text": "RT @dreamsin_3d: it’s over for lookuptablecels\n\nhttps://t.co/mfuzl9wAtA",
+  "url": "https://x.com/toly/status/2127421876897227145",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13144,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127416890356306151",
+   "text": "it’s over for lookuptablecels\n\nhttps://t.co/mfuzl9wAtA"
+  }
+ },
+ {
+  "id": "2127427925754724789",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T15:41:57.000Z",
+  "text": "Astronomers from Anchorage to Vladivostok have detected a disturbance in the ionosphere.  Please take all necessary precautions. https://t.co/Na0L0SFy8J",
+  "url": "https://x.com/toly/status/2127427925754724789",
+  "likes": 44,
+  "retweets": 2,
+  "replies": 2,
+  "quotes": 2,
+  "impressions": 23016,
+  "bookmarks": 8,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127420341110845801",
+   "text": "JUST IN: @Coinbase’s CSO @JLunglhofer says Anthropic is reportedly set to unveil a quantum algorithm targeting module lattices, the math behind two NIST post-quantum standards.\n\nIf the findings hold up, future post-quantum standards may need a different approach. He says the https://t.co/fYz41EcD5V"
+  }
+ },
+ {
+  "id": "2127431768261411092",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T15:57:13.000Z",
+  "text": "@zelimir__ @alessandrod In one night of me copying and pasting alessandros complaints to neon it beat agaves next jit",
+  "url": "https://x.com/toly/status/2127431768261411092",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1807,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127430609966338421",
+   "text": "@alessandrod @toly Like I just don’t see it replacing good engineering"
+  }
+ },
+ {
+  "id": "2127437740631576930",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T16:20:57.000Z",
+  "text": "RT @dumbcontract2: awful fucking name for a paper",
+  "url": "https://x.com/toly/status/2127437740631576930",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13005,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127306209011093530",
+   "text": "awful fucking name for a paper https://t.co/Yq7lQxq3OB"
+  }
+ },
+ {
+  "id": "2127440438651134185",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T16:31:41.000Z",
+  "text": "@fd_ripatel Claude thinks 6 years to break even at max 24/7 usage vs paying them :)",
+  "url": "https://x.com/toly/status/2127440438651134185",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1866,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127302167052648775",
+   "text": "@toly idk didnt try only use glm"
+  }
+ },
+ {
+  "id": "2127440581341462852",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T16:32:15.000Z",
+  "text": "A book!  Perhaps a perfect gift for that special someone https://t.co/OXrx10yXyX",
+  "url": "https://x.com/toly/status/2127440581341462852",
+  "likes": 42,
+  "retweets": 5,
+  "replies": 3,
+  "quotes": 2,
+  "impressions": 19219,
+  "bookmarks": 6,
+  "referenced": {
+   "type": "quoted",
+   "id": "2109982407520608506",
+   "text": "✨SOLANA PEOPLE✨: if you're wondering what I've been working on for the last 6 months. 😃 https://t.co/oYBAj1VZkF"
+  }
+ },
+ {
+  "id": "2127440798614700444",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T16:33:06.000Z",
+  "text": "@TheStalwart USA has too many millionaires.",
+  "url": "https://x.com/toly/status/2127440798614700444",
+  "likes": 42,
+  "retweets": 2,
+  "replies": 26,
+  "quotes": 1,
+  "impressions": 4311,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127439380751257628",
+   "text": "I understand why politicians like tax slopulism (no tax on tips, higher taxes on billionaires etc.)\n\nBut why is that, among left pundits (who don't have to stand for election) you almost never hear calls for broad-based tax increases, or elimination of tax-advantaged accounts?"
+  }
+ },
+ {
+  "id": "2127440909386260516",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T16:33:33.000Z",
+  "text": "RT @deanmlittle: winternitz remains undefeated.",
+  "url": "https://x.com/toly/status/2127440909386260516",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12480,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127434387637829771",
+   "text": "winternitz remains undefeated."
+  }
+ },
+ {
+  "id": "2127440972212781257",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T16:33:48.000Z",
+  "text": "@deanmlittle @cavemanloverboy So falcon is cooked?",
+  "url": "https://x.com/toly/status/2127440972212781257",
+  "likes": 9,
+  "retweets": 0,
+  "replies": 7,
+  "quotes": 1,
+  "impressions": 2762,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127434387637829771",
+   "text": "winternitz remains undefeated."
+  }
+ },
+ {
+  "id": "2127441111291670589",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T16:34:21.000Z",
+  "text": "@deanmlittle @cavemanloverboy @qkniep quantum glow over winternitz would be cool.  That’s our worst case working protocol",
+  "url": "https://x.com/toly/status/2127441111291670589",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 2690,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127434387637829771",
+   "text": "winternitz remains undefeated."
+  }
+ },
+ {
+  "id": "2127444474725015870",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T16:47:43.000Z",
+  "text": "@qkniep @deanmlittle @cavemanloverboy Does it work on test net?",
+  "url": "https://x.com/toly/status/2127444474725015870",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1990,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127443742122770672",
+   "text": "@toly @deanmlittle @cavemanloverboy that's what we propose in the paper"
+  }
+ },
+ {
+  "id": "2127448554340041174",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T17:03:56.000Z",
+  "text": "A very boring pqc bunker mode on solana\n\n@multisig wallet with 2/3 sig scheme \n* rotate pqc signatures the protocols change. \n* control the stake custodian, aka the lockup custodian of the asset.  \n\nPqc attacker needs to break your normal rock solid cold storage withdrawal key https://t.co/a0wPVWRs3u",
+  "url": "https://x.com/toly/status/2127448554340041174",
+  "likes": 75,
+  "retweets": 7,
+  "replies": 2,
+  "quotes": 12,
+  "impressions": 50468,
+  "bookmarks": 21,
+  "referenced": {
+   "type": "quoted",
+   "id": "2110056332023714037",
+   "text": "Tested and working on Solana mainnet. Post-quantum signing for voting members of your Squads @multisig  using Falcon-512. https://t.co/jbF3KLZ99e"
+  }
+ },
+ {
+  "id": "2127448736410583396",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T17:04:39.000Z",
+  "text": "@SashaBaksht Hyper scalers have massive efficiency gains at higher power draw.",
+  "url": "https://x.com/toly/status/2127448736410583396",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1961,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127448349838319929",
+   "text": "@toly why tho?\n\"attract\" stage?\nif so imagine how \"extract\" phase will look and feel like."
+  }
+ },
+ {
+  "id": "2127450186914148619",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T17:10:25.000Z",
+  "text": "Sol is money only in bunker mode.  There is only one rationalization of the money meme.  It’s not a shit coin, it’s an oh shit coin.  It’s the one final stash of something you can take with you when you have to grab your family in the middle of the night and run from the https://t.co/zPhZgzDQSH",
+  "url": "https://x.com/toly/status/2127450186914148619",
+  "likes": 365,
+  "retweets": 42,
+  "replies": 3,
+  "quotes": 32,
+  "impressions": 46163,
+  "bookmarks": 44,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127448554340041174",
+   "text": "A very boring pqc bunker mode on solana\n\n@multisig wallet with 2/3 sig scheme \n* rotate pqc signatures the protocols change. \n* control the stake custodian, aka the lockup custodian of the asset.  \n\nPqc attacker needs to break your normal rock solid cold storage withdrawal key https://t.co/a0wPVWRs3u"
+  }
+ },
+ {
+  "id": "2127451383179993383",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T17:15:10.000Z",
+  "text": "@ercwl Don’t be a discrete log panican",
+  "url": "https://x.com/toly/status/2127451383179993383",
+  "likes": 12,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 2,
+  "impressions": 2956,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127437117769089201",
+   "text": "https://t.co/vdkhJa7GPr"
+  }
+ },
+ {
+  "id": "2127451630673293390",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T17:16:09.000Z",
+  "text": "👑👑👑 https://t.co/wOovPG11GY",
+  "url": "https://x.com/toly/status/2127451630673293390",
+  "likes": 63,
+  "retweets": 7,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 19979,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127395336716972096",
+   "text": "📈 NEW: TOKENIZED STOCK ISSUER @xStocksFi SAYS IT'S THE FIRST TOKENIZED ISSUER ON @solana TO HIT $11 BILLION IN TOTAL TRADING VOLUME, ACROSS 1,500 TOKENIZED ASSETS\n\nTHE FIGURE WAS \"$1 BILLION LAST YEAR\" https://t.co/jC6y2RKFSx"
+  }
+ },
+ {
+  "id": "2127455250529521725",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T17:30:32.000Z",
+  "text": "@odysseas_eth @multisig The fork that burns all the non pq tokens is the only economically viable fork.",
+  "url": "https://x.com/toly/status/2127455250529521725",
+  "likes": 10,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 2,
+  "impressions": 21274,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127455074700148829",
+   "text": "@toly @multisig I don't understand how making yourself PQ makes sense. Either the whole system becomes and it retains value, or it doesn't, at which point you do have your tokens, but they are worthless.\n\nsome for bunker mode on eth, etc."
+  }
+ },
+ {
+  "id": "2127480086014439457",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T19:09:13.000Z",
+  "text": "👑👑👑 https://t.co/EYUScLaEO2",
+  "url": "https://x.com/toly/status/2127480086014439457",
+  "likes": 19,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11550,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127451015557353872",
+   "text": "Availiable here: https://t.co/bXQBrJSI7D"
+  }
+ },
+ {
+  "id": "2127480349915787585",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:10:16.000Z",
+  "text": "@fd_ripatel Why not just prove equivalence to it?",
+  "url": "https://x.com/toly/status/2127480349915787585",
+  "likes": 15,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 5400,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127478500378505630",
+   "text": "A Lean SVM by someone who can actually write Lean @toly 🦅 Kill the other one https://t.co/qH05z0SOUd"
+  }
+ },
+ {
+  "id": "2127480486813720577",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:10:49.000Z",
+  "text": "@fd_ripatel The proofs set us free to geek out on optimizations.",
+  "url": "https://x.com/toly/status/2127480486813720577",
+  "likes": 23,
+  "retweets": 10,
+  "replies": 14,
+  "quotes": 0,
+  "impressions": 4852,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127480349915787585",
+   "text": "@fd_ripatel Why not just prove equivalence to it?"
+  }
+ },
+ {
+  "id": "2127480624672121342",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T19:11:22.000Z",
+  "text": "🐐🐐🐐 https://t.co/qbN7ErMG5x",
+  "url": "https://x.com/toly/status/2127480624672121342",
+  "likes": 38,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 21656,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127450969432821936",
+   "text": "Wrote a spec of the Solana runtime in Lean. The cool thing about it can execute real mainnet blocks and arrive at the same bank hash. With it, you can prove things about on-chain programs, and the SVM itself. ⬇️"
+  }
+ },
+ {
+  "id": "2127481859131281900",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:16:16.000Z",
+  "text": "@NearBeteigeuze Why lean nightly?",
+  "url": "https://x.com/toly/status/2127481859131281900",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 1940,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127451406110175728",
+   "text": "I tried to keep the Spec nice and clean while I am happy with the LLM to hill climb on execution speed and proof details."
+  }
+ },
+ {
+  "id": "2127483374566793678",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:22:17.000Z",
+  "text": "@fd_ripatel Make a slop lean validator that matches mainnet.  Then generate a slop spec from that.  Then reduce the spec into a succinct form.  \n\nIt’s 3 llm steps",
+  "url": "https://x.com/toly/status/2127483374566793678",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 1982,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127482255123923190",
+   "text": "@toly You need a good non-slopped spec at the core"
+  }
+ },
+ {
+  "id": "2127485732155707774",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T19:31:39.000Z",
+  "text": "Trace jit is normally like a 6 months project.  🤯🤯🤯 https://t.co/XGYP18yWZp",
+  "url": "https://x.com/toly/status/2127485732155707774",
+  "likes": 69,
+  "retweets": 3,
+  "replies": 1,
+  "quotes": 5,
+  "impressions": 24422,
+  "bookmarks": 9,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127468882369900625",
+   "text": "12% fewer CPU cycles per mainnet block.\n\nLean Client now compiles Solana programs lazily: each block of a program becomes machine code the first time it runs, and code that never runs is never compiled.\n\nLive on our mainnet node, every bank hash matching the network. https://t.co/K73I6tjeC9"
+  }
+ },
+ {
+  "id": "2127486095793492209",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:33:06.000Z",
+  "text": "@fd_ripatel Typical eMacs user",
+  "url": "https://x.com/toly/status/2127486095793492209",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1812,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127484148902433081",
+   "text": "@toly guy who's never written a Lean spec\nNo you do a clean spec core first (like the theorems around CPI) because your entire proof system collapses if you try to change it ad-hoc afterwards"
+  }
+ },
+ {
+  "id": "2127486726402883957",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:35:37.000Z",
+  "text": "@NearBeteigeuze Ah I see.   I self compile the jit into the x86-64 target, not using the lean toolchain. Machine is a monad, and it just spits the elf out directly and proves over that.",
+  "url": "https://x.com/toly/status/2127486726402883957",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2302,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127483667211849766",
+   "text": "@toly About a 1.24x speedup for replaying a typical block, because Lean recently made some optimizations to their small-object allocator and some other stuff. We don't use a feature that is not in the latest release."
+  }
+ },
+ {
+  "id": "2127486889334833601",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:36:15.000Z",
+  "text": "@NearBeteigeuze https://t.co/FsEFwjrqVN",
+  "url": "https://x.com/toly/status/2127486889334833601",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 5005,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127486726402883957",
+   "text": "@NearBeteigeuze Ah I see.   I self compile the jit into the x86-64 target, not using the lean toolchain. Machine is a monad, and it just spits the elf out directly and proves over that."
+  }
+ },
+ {
+  "id": "2127487724395626578",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:39:34.000Z",
+  "text": "@NearBeteigeuze I want proofs over every emitted byte, without trusting libc or llvm",
+  "url": "https://x.com/toly/status/2127487724395626578",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 4224,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127486889334833601",
+   "text": "@NearBeteigeuze https://t.co/FsEFwjrqVN"
+  }
+ },
+ {
+  "id": "2127489668711412019",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:47:18.000Z",
+  "text": "@alessandrod Why audit? Publish the spec and everyone generates their own client",
+  "url": "https://x.com/toly/status/2127489668711412019",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2258,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127488947131666912",
+   "text": "@toly dw it'll take longer than that to audit the slop"
+  }
+ },
+ {
+  "id": "2127491436098801995",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T19:54:19.000Z",
+  "text": "@alessandrod It doesn’t matter to me how it’s derived.",
+  "url": "https://x.com/toly/status/2127491436098801995",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2199,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127490916760137784",
+   "text": "@toly yes the lean spec proves that the tracing jit is correct https://t.co/neugqkMF0h"
+  }
+ },
+ {
+  "id": "2127492877886660877",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T20:00:03.000Z",
+  "text": "@NearBeteigeuze This worked really well for sbpf. https://t.co/ZVGAbJOjpg\n\nNo libc in svm anyways.",
+  "url": "https://x.com/toly/status/2127492877886660877",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1740,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127491650402329071",
+   "text": "@toly I really like the idea, would probably not use a handwritten x86 lean model though"
+  }
+ },
+ {
+  "id": "2127496047094329744",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T20:12:39.000Z",
+  "text": "Unhackable defi.  \n\nI have read zero lines of this code yet I have more confidence in it than any code I’ve personally written.  \n\nThat’s why I am putting $4206.90 post singularity dollars at risk. The largest percolator bounty ever. https://t.co/liiNeou9X6 https://t.co/86AfY270N6",
+  "url": "https://x.com/toly/status/2127496047094329744",
+  "likes": 294,
+  "retweets": 16,
+  "replies": 10,
+  "quotes": 12,
+  "impressions": 39160,
+  "bookmarks": 61,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126747376102859008",
+   "text": "Bug Bounty, round 4!\n\nThere is a ton more surface area to hack, even an always on amm to drain.  You eat what you kill 🥩🥩🥩\n\nhttps://t.co/dQa9JbDUUM"
+  }
+ },
+ {
+  "id": "2127496229139709982",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T20:13:22.000Z",
+  "text": "https://t.co/dQa9JbDUUM",
+  "url": "https://x.com/toly/status/2127496229139709982",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 4196,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127496047094329744",
+   "text": "Unhackable defi.  \n\nI have read zero lines of this code yet I have more confidence in it than any code I’ve personally written.  \n\nThat’s why I am putting $4206.90 post singularity dollars at risk. The largest percolator bounty ever. https://t.co/liiNeou9X6 https://t.co/86AfY270N6"
+  }
+ },
+ {
+  "id": "2127504537502257327",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T20:46:23.000Z",
+  "text": "Huge if activated https://t.co/tim7m8RDx2",
+  "url": "https://x.com/toly/status/2127504537502257327",
+  "likes": 62,
+  "retweets": 3,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 29557,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127503679708438646",
+   "text": "big day for simd enjoyers\n\nhttps://t.co/shBlPvpwRq"
+  }
+ },
+ {
+  "id": "2127504662278590935",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T20:46:53.000Z",
+  "text": "@rajgokal Don’t trust anyone who didn’t grow up on the 90s internet",
+  "url": "https://x.com/toly/status/2127504662278590935",
+  "likes": 106,
+  "retweets": 4,
+  "replies": 23,
+  "quotes": 3,
+  "impressions": 6946,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127494487442354394",
+   "text": "between grok bot for agents and gemini neon for coding, I’m thrilled to be fully weaned off of openAI and anthropic.\n\nvibes are way off with both of those companies tbh"
+  }
+ },
+ {
+  "id": "2127505153108721993",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T20:48:50.000Z",
+  "text": "@NearBeteigeuze I was able to get an equivalence proof to the trace jit.  Would be awesome if we had a full L1 protocol in lean and then we could emit equivalent machine code with whatever optimizations we want.",
+  "url": "https://x.com/toly/status/2127505153108721993",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1828,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127451406110175728",
+   "text": "I tried to keep the Spec nice and clean while I am happy with the LLM to hill climb on execution speed and proof details."
+  }
+ },
+ {
+  "id": "2127530928390254857",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T22:31:15.000Z",
+  "text": "RT @anza_xyz: Introducing the Activation Update.\n\nThe ecosystem asked for a better way to plan around feature gate activations, so the Agav…",
+  "url": "https://x.com/toly/status/2127530928390254857",
+  "likes": 0,
+  "retweets": 35,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11248,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127515953898672454",
+   "text": "Introducing the Activation Update.\n\nThe ecosystem asked for a better way to plan around feature gate activations, so the Agave release notes you know now cover more: what activated on Solana mainnet, what is trending next, and what changes on upgrade.\n\nhttps://t.co/Oir6aI9jkT"
+  }
+ },
+ {
+  "id": "2127531501483098112",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T22:33:32.000Z",
+  "text": "@redacted_noah AI is too dumb to reason about code without proofs",
+  "url": "https://x.com/toly/status/2127531501483098112",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2054,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127519637193785824",
+   "text": "@toly Thanks, I hate it.\n\nhttps://t.co/blnYXNtFyU"
+  }
+ },
+ {
+  "id": "2127532090287952177",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T22:35:52.000Z",
+  "text": "Didn’t know this wasn’t obvious.  Protecting your own stash is important. https://t.co/aDQNfEhW1R",
+  "url": "https://x.com/toly/status/2127532090287952177",
+  "likes": 35,
+  "retweets": 2,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 19335,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127455250529521725",
+   "text": "@odysseas_eth @multisig The fork that burns all the non pq tokens is the only economically viable fork."
+  }
+ },
+ {
+  "id": "2127533156698046749",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T22:40:06.000Z",
+  "text": "RT @SolPlay_jonas: All of @solana history in one archive!! \n\n@jacobvcreech i might need some more hard drives i want the whole ledger in my…",
+  "url": "https://x.com/toly/status/2127533156698046749",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11561,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127502914318987402",
+   "text": "All of @solana history in one archive!! \n\n@jacobvcreech i might need some more hard drives i want the whole ledger in my flat :D https://t.co/Q2BS4ioyPJ"
+  }
+ },
+ {
+  "id": "2127537772626083915",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-11-30T22:58:27.000Z",
+  "text": "RT @netcapgirl: i knew neon was good i didn’t know it was that good",
+  "url": "https://x.com/toly/status/2127537772626083915",
+  "likes": 0,
+  "retweets": 245,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11571,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127480421894263065",
+   "text": "i knew neon was good i didn’t know it was that good https://t.co/s4FC16PTLQ"
+  }
+ },
+ {
+  "id": "2127545714549145978",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T23:30:00.000Z",
+  "text": "🎄🎄🎄 https://t.co/cQvgvP6MU5",
+  "url": "https://x.com/toly/status/2127545714549145978",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 15334,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127510400920920397",
+   "text": "🎵 It's Beginning to Look a Lot Like Christmas 🎵 https://t.co/DADyLvKamk"
+  }
+ },
+ {
+  "id": "2127545871390982350",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T23:30:38.000Z",
+  "text": "🧠🧠🧠 https://t.co/JHDXYaGXe9",
+  "url": "https://x.com/toly/status/2127545871390982350",
+  "likes": 27,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 24139,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127499899629347103",
+   "text": "@FournesMaxime You may think I'm out of touch. \nYou may think it's because I'm 10 years behind. \nBut it's actually because I'm 5 years ahead."
+  }
+ },
+ {
+  "id": "2127547452043718914",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-11-30T23:36:55.000Z",
+  "text": "Is burning non pq coins rev? https://t.co/aDQNfEhW1R",
+  "url": "https://x.com/toly/status/2127547452043718914",
+  "likes": 27,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 6,
+  "impressions": 24687,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127455250529521725",
+   "text": "@odysseas_eth @multisig The fork that burns all the non pq tokens is the only economically viable fork."
+  }
+ },
+ {
+  "id": "2127547676560617634",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-11-30T23:37:48.000Z",
+  "text": "@netcapgirl 🤌🤌🤌",
+  "url": "https://x.com/toly/status/2127547676560617634",
+  "likes": 11,
+  "retweets": 0,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 3959,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127480421894263065",
+   "text": "i knew neon was good i didn’t know it was that good https://t.co/s4FC16PTLQ"
+  }
+ },
+ {
+  "id": "2127564961065132178",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-01T00:46:29.000Z",
+  "text": "RT @qrazhan_ultd: JIT routing for everyone :)\n\nhttps://t.co/bQt2Ed5OV5",
+  "url": "https://x.com/toly/status/2127564961065132178",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10752,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127523426424263120",
+   "text": "JIT routing for everyone :)\n\nhttps://t.co/bQt2Ed5OV5"
+  }
+ },
+ {
+  "id": "2127565091390533921",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-01T00:47:00.000Z",
+  "text": "@ercwl Everything is actually fine and even getting better.",
+  "url": "https://x.com/toly/status/2127565091390533921",
+  "likes": 18,
+  "retweets": 0,
+  "replies": 9,
+  "quotes": 2,
+  "impressions": 2703,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127553177096732777",
+   "text": "ok you guys get tonight to huff and haw about how it wasn’t p=np, factoring in p, rsa or even a practical quantum attack on whatever ringlwe in lattices is, even if quantum computers existed, because of the galactic constants. but you also need to get reminded that you did not"
+  }
+ },
+ {
+  "id": "2127565883690324148",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-01T00:50:09.000Z",
+  "text": "@gizmothegizzer 🫳🎤 https://t.co/vaLdEV3uFK",
+  "url": "https://x.com/toly/status/2127565883690324148",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 1954,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127565515044340110",
+   "text": "@toly How can you be so certain that it's unhackable?"
+  }
+ },
+ {
+  "id": "2127566204693078080",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-01T00:51:26.000Z",
+  "text": "@ercwl The nerds have like 3 other options.  We are blessed to learn that falcon isn’t the right thing 20 years before quantum computing is relevant.",
+  "url": "https://x.com/toly/status/2127566204693078080",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 1682,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127565837997351206",
+   "text": "@toly Including Falcon?"
+  }
+ },
+ {
+  "id": "2127571004033814981",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-01T01:10:30.000Z",
+  "text": "@buffalu__ I one shot a perp DEX without any lof/dos bugs just by asking neon to prove no one can claim my bug bounty",
+  "url": "https://x.com/toly/status/2127571004033814981",
+  "likes": 26,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 1,
+  "impressions": 4122,
+  "bookmarks": 8,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127561856180981818",
+   "text": "someone lean pill me"
+  }
+ },
+ {
+  "id": "2127571650749354397",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-01T01:13:04.000Z",
+  "text": "RT @CorvusLabsio: 1/\n Every Solana account, at any slot, back to genesis.\n\nOne getAccountInfo call. No archive node. No indexer. No backfil…",
+  "url": "https://x.com/toly/status/2127571650749354397",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10602,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127380898924368360",
+   "text": "1/\n Every Solana account, at any slot, back to genesis.\n\nOne getAccountInfo call. No archive node. No indexer. No backfill job.\n\nCORVUS Historical Accounts breakdown 🧵 https://t.co/UHfbftuahX"
+  }
+ },
+ {
+  "id": "2127572745181593859",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T01:17:25.000Z",
+  "text": "Pace the frontier! https://t.co/GcDwNQEBJc",
+  "url": "https://x.com/toly/status/2127572745181593859",
+  "likes": 16,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 16483,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127443247828238363",
+   "text": "🚨 Mainnet validators: we need volunteers to bring 20% of stake to Agave v4.5.0-rc.1 per routine upgrade procedure. Upgrade now.\n\nhttps://t.co/6Ym9Nd4lYG"
+  }
+ },
+ {
+  "id": "2127573374197203240",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T01:19:55.000Z",
+  "text": "Only uncs https://t.co/prV5n0pJom",
+  "url": "https://x.com/toly/status/2127573374197203240",
+  "likes": 35,
+  "retweets": 4,
+  "replies": 3,
+  "quotes": 3,
+  "impressions": 14504,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127564069569974764",
+   "text": "https://t.co/DdIW41T02M https://t.co/YlfBaek6Zj"
+  }
+ },
+ {
+  "id": "2127573537326309730",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T01:20:34.000Z",
+  "text": "If your cto has this much grey hair, you are learning lean https://t.co/prV5n0pJom",
+  "url": "https://x.com/toly/status/2127573537326309730",
+  "likes": 78,
+  "retweets": 3,
+  "replies": 3,
+  "quotes": 6,
+  "impressions": 16494,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127564069569974764",
+   "text": "https://t.co/DdIW41T02M https://t.co/YlfBaek6Zj"
+  }
+ },
+ {
+  "id": "2127573953657065535",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T01:22:13.000Z",
+  "text": "👑👑👑 https://t.co/a50IRsSjaX",
+  "url": "https://x.com/toly/status/2127573953657065535",
+  "likes": 75,
+  "retweets": 17,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 18121,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127529898747298091",
+   "text": "ORE century https://t.co/hDc0kE83tg"
+  }
+ },
+ {
+  "id": "2127579283292139885",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-01T01:43:24.000Z",
+  "text": "@GuiBibeau No chance https://t.co/zMwevcqLpF",
+  "url": "https://x.com/toly/status/2127579283292139885",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 2427,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127578992085745932",
+   "text": "Let's send 128 million tokens of Abliterated swarms on this using artex-program.\n\nhttps://t.co/3j6dZrU8AL https://t.co/nueYV52ZjA https://t.co/hfekGtcgU1"
+  }
+ },
+ {
+  "id": "2127582428315422979",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T01:55:54.000Z",
+  "text": "👑👑👑 https://t.co/NFrLnCJhPZ",
+  "url": "https://x.com/toly/status/2127582428315422979",
+  "likes": 4,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 6465,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127568430089847110",
+   "text": "No matter what you think of the name, helping kids get a financial head start is a good idea.​\n\nWe signed our kids up for 530A Accounts (also known as “Trump Accounts” or “Child IRAs”), and I encourage all Colorado parents of kids under age 18 to get started too. Who knows what https://t.co/1saQd79gox"
+  }
+ },
+ {
+  "id": "2127582685849858120",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T01:56:55.000Z",
+  "text": "🐐🐐🐐 https://t.co/SXzRHFsWg2",
+  "url": "https://x.com/toly/status/2127582685849858120",
+  "likes": 32,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 5,
+  "impressions": 16328,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127403163921899857",
+   "text": "Four years ago today, ChatGPT launched, and AI started reading everything we type.\n\nToday we’re releasing Bel-0, a research preview of the first end-to-end encrypted LLM.\n\nYour prompt and the answer stay encrypted the entire time, even while the model works on them. \n\nNobody but https://t.co/ORwafIVIKM"
+  }
+ },
+ {
+  "id": "2127591035157287401",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T02:30:06.000Z",
+  "text": "🐐🐐🐐 https://t.co/1OsXRxfxTF",
+  "url": "https://x.com/toly/status/2127591035157287401",
+  "likes": 17,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 8712,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127575874430206049",
+   "text": "SIMD-0449 is going live on mainnet in about 5 hours. This will make a program entrypoint much more efficient – latest pinocchio version already includes support for it.\n\nhttps://t.co/DlqV9tIzs1"
+  }
+ },
+ {
+  "id": "2127591098747158637",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-01T02:30:21.000Z",
+  "text": "RT @harkl_: Marco Rubio realizing that the entire app he just refactored in Rust now has to be refactored in Lean https://t.co/uTTyF7p9Dp",
+  "url": "https://x.com/toly/status/2127591098747158637",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9799,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127497942567407970",
+   "text": "Marco Rubio realizing that the entire app he just refactored in Rust now has to be refactored in Lean https://t.co/uTTyF7p9Dp"
+  }
+ },
+ {
+  "id": "2127594092800655402",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-01T02:42:15.000Z",
+  "text": "RT @edgarpavlovsky: hello fluid systems X\n\nshopping components today and staring down TWENTY ONE WEEK LEAD TIMES\n\npretty simple bom too\n\nwh…",
+  "url": "https://x.com/toly/status/2127594092800655402",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9459,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127573201123434760",
+   "text": "hello fluid systems X\n\nshopping components today and staring down TWENTY ONE WEEK LEAD TIMES\n\npretty simple bom too\n\nwho's solving for this? https://t.co/i64wFxwgxE"
+  }
+ },
+ {
+  "id": "2127603441824616901",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-01T03:19:24.000Z",
+  "text": "@edgarpavlovsky @aernata Maybe atomic machines @jeffholden",
+  "url": "https://x.com/toly/status/2127603441824616901",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1456,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127573201123434760",
+   "text": "hello fluid systems X\n\nshopping components today and staring down TWENTY ONE WEEK LEAD TIMES\n\npretty simple bom too\n\nwho's solving for this? https://t.co/i64wFxwgxE"
+  }
+ },
+ {
+  "id": "2127612240618799282",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-12-01T03:54:21.000Z",
+  "text": "Claude and codex are like an L5 Aws engineer maliciously complying with the corporate values and neon is like a Google L6 preparing for the promo package.",
+  "url": "https://x.com/toly/status/2127612240618799282",
+  "likes": 98,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 20941,
+  "bookmarks": 8
+ },
+ {
+  "id": "2127616734588993625",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T04:12:13.000Z",
+  "text": "Percolator not mediocre.  \n\nQ. E. D. https://t.co/NQMipcdVix",
+  "url": "https://x.com/toly/status/2127616734588993625",
+  "likes": 27,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 16211,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127539856800989584",
+   "text": "All mediocre software is going to get hacked. Which is most software.\n\nhttps://t.co/qEPTnwkzXI"
+  }
+ },
+ {
+  "id": "2127619796212838523",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T04:24:23.000Z",
+  "text": "@GuiBibeau @orithellama No chance https://t.co/83vYUofjll",
+  "url": "https://x.com/toly/status/2127619796212838523",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1309,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127565883690324148",
+   "text": "@gizmothegizzer 🫳🎤 https://t.co/vaLdEV3uFK"
+  }
+ },
+ {
+  "id": "2127622801351934267",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T04:36:19.000Z",
+  "text": "🐐🐐🐐 https://t.co/lmCY7M29y1",
+  "url": "https://x.com/toly/status/2127622801351934267",
+  "likes": 59,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 18538,
+  "bookmarks": 6,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127540305389863283",
+   "text": "we are miserably stuck at the mercy of these sociopathic ea cult anthropic fucking lunatics because the united states math department was so underfunded nobody with any dignity or a lick of iq worked on these “millennium” problems that maybe 1,000 people in the world understand"
+  }
+ },
+ {
+  "id": "2127622990213099626",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T04:37:04.000Z",
+  "text": "Geek out on cold storage https://t.co/WOpQvMve4f",
+  "url": "https://x.com/toly/status/2127622990213099626",
+  "likes": 32,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 12589,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127450932762017810",
+   "text": "🚨BREAKING: @TOLY SAYS SOL HOLDERS CAN QUANTUM-PROOF THEIR STAKE WITH A 2-OF-3 MULTISIG SETUP!!!🚨\n\n@gansersol has tested post-quantum signing for Squads voting members on Solana mainnet using Falcon-512, and it's working.\n\nToly quote-tweeted the test and described what he calls https://t.co/BIYYaA0h2e"
+  }
+ },
+ {
+  "id": "2127623252948476202",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-01T04:38:07.000Z",
+  "text": "👑👑👑 https://t.co/cmdWViLBku",
+  "url": "https://x.com/toly/status/2127623252948476202",
+  "likes": 23,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 14169,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127559748522320111",
+   "text": "Hosting a private dinner with @PhoenixTrade and @joinfrontier in Hong Kong next week \n\nIf you're a large trader or @jtx_trade user reach out for info! https://t.co/1cUXWBREEh"
+  }
+ }
+]

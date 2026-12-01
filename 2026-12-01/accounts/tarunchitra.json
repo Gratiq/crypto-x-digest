@@ -1,0 +1,202 @@
+[
+ {
+  "id": "2127430397797777778",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-11-30T15:51:47.000Z",
+  "text": "RT @eshita: Does a lower price per token mean a lower bill for AI agents?\n\nNot necessarily. Agents reuse the same input across steps, and p…",
+  "url": "https://x.com/tarunchitra/status/2127430397797777778",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 406,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127406769689219359",
+   "text": "Does a lower price per token mean a lower bill for AI agents?\n\nNot necessarily. Agents reuse the same input across steps, and providers can charge less for it through caching. But if a provider bills that repeated input at its regular rate, a much lower token price can still cost https://t.co/OPWKqkYfW1 https://t.co/nMIiI1LVAH"
+  }
+ },
+ {
+  "id": "2127454481587581138",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-11-30T17:27:29.000Z",
+  "text": "RT @gauntlet_xyz: Earn Vault is live on @arc.\n\nSupply USDC through Arc Portal into a vault curated by Gauntlet and built on @veda_labs vaul…",
+  "url": "https://x.com/tarunchitra/status/2127454481587581138",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 360,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127453439508758800",
+   "text": "Earn Vault is live on @arc.\n\nSupply USDC through Arc Portal into a vault curated by Gauntlet and built on @veda_labs vault infrastructure.\n\nAt launch, the vault supplies the cirBTC/USDC market on @Morpho, with a radYC/USDC market collateralized by tokenized treasuries to follow. https://t.co/0aeKZA8RCS"
+  }
+ },
+ {
+  "id": "2127482730212401517",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-11-30T19:19:44.000Z",
+  "text": "@andyyy haha my timing on when we recorded this was ... lucky",
+  "url": "https://x.com/tarunchitra/status/2127482730212401517",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 212,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127476696387293516",
+   "text": "Time to go gigabrain (@tarunchitra) mode on em' fam...we gotta be close to the pico top of bear market FUD now.\n\nTrust In Tarun ™️ https://t.co/rzOYYz8IG0"
+  }
+ },
+ {
+  "id": "2127533751886303413",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-11-30T22:42:28.000Z",
+  "text": "RT @TheStalwart: In @matt_levine's latest newsletter, he says that if the stock market were to be built from the ground up today, it would…",
+  "url": "https://x.com/tarunchitra/status/2127533751886303413",
+  "likes": 0,
+  "retweets": 29,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 360,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127487149184561183",
+   "text": "In @matt_levine's latest newsletter, he says that if the stock market were to be built from the ground up today, it would probably be more crypto/blockchainish https://t.co/OhuLRYTD6H https://t.co/IGkTGBObu5"
+  }
+ },
+ {
+  "id": "2127585265468481799",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-01T02:07:10.000Z",
+  "text": "RT @secparam: To journalists covering the recent cryptographic results from Anthropic and,  more importantly, future results : These result…",
+  "url": "https://x.com/tarunchitra/status/2127585265468481799",
+  "likes": 0,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 327,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127498560363016456",
+   "text": "To journalists covering the recent cryptographic results from Anthropic and,  more importantly, future results : These results make headlines because they raise one question. Could attackers break the cryptography we rely on, now or in the future? That is a question for"
+  }
+ },
+ {
+  "id": "2127585298544476196",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-01T02:07:18.000Z",
+  "text": "RT @ChrisPeikert: Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few…",
+  "url": "https://x.com/tarunchitra/status/2127585298544476196",
+  "likes": 0,
+  "retweets": 220,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 361,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127543051232907656",
+   "text": "Now that Anthropic's papers on lattice cryptography are finally public, let's shed some light on them -- including a few less-obvious points and new questions they raise...\nhttps://t.co/kXwNmglJpz"
+  }
+ },
+ {
+  "id": "2127591003901096046",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-01T02:29:58.000Z",
+  "text": "RT @NVIDIARTXSpark: Watch @NousResearch’s Hermes agent tackle an architectural proposal fully locally on NVIDIA DGX Station. 🏗️\n\nFrom requi…",
+  "url": "https://x.com/tarunchitra/status/2127591003901096046",
+  "likes": 0,
+  "retweets": 36,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 340,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127536190517567761",
+   "text": "Watch @NousResearch’s Hermes agent tackle an architectural proposal fully locally on NVIDIA DGX Station. 🏗️\n\nFrom requirements in @msexcel to modeling in Rhino and FreeCAD, simulations in SAP2000, and visuals with @Blender and @ComfyUI, the whole workflow runs on one local https://t.co/OU2ABWgaFu"
+  }
+ },
+ {
+  "id": "2127630766289076293",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-01T05:07:58.000Z",
+  "text": "Lower bounds are the path to unconditional cryptographic freedom \n\nmatmul and VNP != NP are hopefully the first of many — would be awesome if the common and novel tensor network technique in both proofs leads to an unconditionally safe crypto system https://t.co/vqdmaYJMvW",
+  "url": "https://x.com/tarunchitra/status/2127630766289076293",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1258,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127586485075665160",
+   "text": "Some non-consensus optimistic predictions / prescriptions on the future of FHE (and obfuscation) given recent lattice news\n\nhttps://t.co/VtwNRuEK2U https://t.co/9OzpAE0Snl"
+  }
+ },
+ {
+  "id": "2127649437564448955",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-01T06:22:10.000Z",
+  "text": "RT @LindellYehuda: Fantastic detailed blog from Cloudflare for those who want to go into more depth. https://t.co/oQM8gr8HU5",
+  "url": "https://x.com/tarunchitra/status/2127649437564448955",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 219,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127649090188239306",
+   "text": "Fantastic detailed blog from Cloudflare for those who want to go into more depth. https://t.co/oQM8gr8HU5"
+  }
+ },
+ {
+  "id": "2127662189183893647",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-01T07:12:50.000Z",
+  "text": "2010s: I was obsessed with the tensor factorization literature (e.g. Ankur Moitra, et. al)\n\nBut now, it is clear this magic might be thing that far supersedes the dreams of that era; it is also beautiful because every field seems to be able to cloak it in their vernacular in it https://t.co/Ew0debz0I2",
+  "url": "https://x.com/tarunchitra/status/2127662189183893647",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 502,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127616642175885814",
+   "text": "Finally got to sit down with the \"foundational\" work openai released that proved omega = 9/4 - there's a LOT more in here for related fields. I wrote some thoughts about its connection to Optimal Transport theory https://t.co/QAVcw89JOB"
+  }
+ }
+]

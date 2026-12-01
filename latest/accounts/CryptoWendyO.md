@@ -1,277 +1,265 @@
-# @CryptoWendyO — посты за 2026-11-30
+# @CryptoWendyO — посты за 2026-12-01
 
-Всего: 35
+Всего: 31
 
-## 2026-11-29 16:18 UTC · цитата
+## 2026-11-30 13:00 UTC · пост
 
-Everyday there is a new threat or rumor of everything breaking. 
+UPDATE: XRPL’s native lending protocol secures 30 of 35 validator votes, paving the way for a December 11 launch and yield on over $820M in stablecoins
 
-Until things actually break I’m not going to worry. 
+$XRP
 
-I imagine eventually something will happen but I’ve become numb to all of the doom posting. 
+❤ 326 · 🔁 24 · 💬 35 · цитат 2 · просмотров 12747  
+https://x.com/CryptoWendyO/status/2127387251772420281
 
-Have a great day and enjoy life! https://t.co/VG10eWt8Mo
+## 2026-11-30 14:21 UTC · цитата
 
-❤ 160 · 🔁 7 · 💬 39 · цитат 0 · просмотров 11195  
-https://x.com/CryptoWendyO/status/2127074702686638487
+TRANSLATION: 
 
-## 2026-11-29 16:33 UTC · ответ
+US banks are really bad about gambling with your money which they borrow from you for next to nothing and once they collapse, you will be bailing them out with your taxpayer dollars. https://t.co/53FMlkoCQV
 
-@ElPadrinoTexas Thank you.
+❤ 260 · 🔁 37 · 💬 20 · цитат 1 · просмотров 11644  
+https://x.com/CryptoWendyO/status/2127407584940556647
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
-https://x.com/CryptoWendyO/status/2127078468643123229
+## 2026-11-30 14:51 UTC · ответ
 
-## 2026-11-29 16:33 UTC · ответ
+@jimi_patriot2 @BarackObama It didn’t just start with him. They’ve been doing it forever.
 
-@cryptotruth2026 One day soon
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 165  
+https://x.com/CryptoWendyO/status/2127415267756232816
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 245  
-https://x.com/CryptoWendyO/status/2127078557147165076
+## 2026-11-30 14:52 UTC · ответ
 
-## 2026-11-29 16:46 UTC · ответ
+@DecryptinCrypt0 People get so mad at me when I tell them the current financial system in the stock market is a Ponzi for rich people lol
 
-@BuckazoidsWorld I’m just over it.
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 194  
+https://x.com/CryptoWendyO/status/2127415406646464689
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 204  
-https://x.com/CryptoWendyO/status/2127081801172898233
+## 2026-11-30 15:25 UTC · ответ
 
-## 2026-11-29 16:46 UTC · ответ
+@cDJClash see ya!
 
-@groks_therapist @Polymarket Real porn is better
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 150  
+https://x.com/CryptoWendyO/status/2127423832445346213
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 231  
-https://x.com/CryptoWendyO/status/2127081876565487667
+## 2026-11-30 17:00 UTC · пост
 
-## 2026-11-29 16:48 UTC · ответ
+Crypto things you might have missed:
 
-@yo_itsmatt @ParibuCom @SuperteamTR @superteam Love watching these and seeing them on the timeline!
+-AI lab may have cracked RSA-2048
+-Arthur Hayes: talent returns to crypto if AI dies
+- $NVDA GTC conference begins
+-Chip stocks recover
+- $BTC at $59,000
+-I'm betting on crypto &amp; stocks at @getonmoon 
+-Telcoin $TEL Network L1 launches Dec 2
 
-Super cool it’s global and everyone gets a chance to be a part of it
+❤ 264 · 🔁 49 · 💬 35 · цитат 3 · просмотров 16776  
+https://x.com/CryptoWendyO/status/2127447581467013310
 
-Old school crypto community
+## 2026-11-30 17:40 UTC · ответ
 
-❤ 5 · 🔁 1 · 💬 2 · цитат 0 · просмотров 470  
-https://x.com/CryptoWendyO/status/2127082350890889642
+@lilybrodi That is an autism sampler platter I know because well
 
-## 2026-11-29 16:49 UTC · ответ
+❤ 9 · 🔁 0 · 💬 4 · цитат 0 · просмотров 548  
+https://x.com/CryptoWendyO/status/2127457838205481053
 
-@dom_kwok Once Dom and Wendy leaves you knows it’s over
+## 2026-11-30 17:42 UTC · цитата
 
-❤ 22 · 🔁 1 · 💬 7 · цитат 0 · просмотров 1891  
-https://x.com/CryptoWendyO/status/2127082489600753909
+Congrats! @journeyofchandu 
 
-## 2026-11-29 16:56 UTC · цитата
+https://t.co/8d0e7jRCwu https://t.co/mxoXGtlYSs
 
-A large bank just collapsed, and this time they weren’t able to blame it on crypto.
+❤ 6 · 🔁 1 · 💬 5 · цитат 1 · просмотров 1550  
+https://x.com/CryptoWendyO/status/2127458246466142351
 
-Interesting. https://t.co/sU59z6CSRb
+## 2026-11-30 17:58 UTC · цитата
 
-❤ 233 · 🔁 11 · 💬 33 · цитат 0 · просмотров 16718  
-https://x.com/CryptoWendyO/status/2127084409086218636
+If you gamble with size this is the best VIP Transfer program I’ve seen in awhile
 
-## 2026-11-29 16:58 UTC · ответ
+If you deposit $10k, they’re crediting you an additional $15k
 
-@cwagner52177 I don’t see why it wouldn’t be
+$5k gets credited immediately and $10k unlocks while you wager
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 279  
-https://x.com/CryptoWendyO/status/2127084862503096540
+Use code VIPT when you deposit on https://t.co/yAo3PCES5L and you’ll https://t.co/c4W2Yg1Ffy
 
-## 2026-11-29 18:36 UTC · пост
+❤ 241 · 🔁 142 · 💬 254 · цитат 1 · просмотров 6116  
+https://x.com/CryptoWendyO/status/2127462277116760329
 
-MASSIVE BANK COLLAPSES WHILE AI THREATS AGAINST CRYPTO ESCALATE! ✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/vuHvrb3DvY
+## 2026-11-30 18:33 UTC · ответ
 
-❤ 69 · 🔁 6 · 💬 19 · цитат 1 · просмотров 7976  
-https://x.com/CryptoWendyO/status/2127109372761321490
+@getonmoon Thank you @getonmoon!
 
-## 2026-11-29 19:14 UTC · ответ
-
-@hannahhughes very sweet and kind
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
-https://x.com/CryptoWendyO/status/2127118963163398536
-
-## 2026-11-29 20:07 UTC · пост
-
-The only good Trump did for crypto was to bring @SECPaulSAtkins from the SEC and @MichaelSelig from the CFTC, and to end Gary Gensler's reign of terror. 
-
-And maybe a Bitcoin Strategic Reserve...
-
-❤ 274 · 🔁 6 · 💬 59 · цитат 2 · просмотров 17464  
-https://x.com/CryptoWendyO/status/2127132355492229524
-
-## 2026-11-29 20:13 UTC · ответ
-
-Bet on crypto, RNG, stocks, futures, commodities, and FX at @getonmoon 
-
-Sign up here:
+Check it out here:
 https://t.co/M2dBvxXdqB
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1424  
-https://x.com/CryptoWendyO/status/2127133948102754471
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1671  
+https://x.com/CryptoWendyO/status/2127471082965729414
 
-## 2026-11-29 20:25 UTC · ответ
+## 2026-11-30 18:40 UTC · пост
 
-@SallyMayweather @SECPaulSAtkins @MichaelSelig I didn’t think of that. 
+PREPARE FOR ABSOLUTE CHAOS! Are We Losing Control of Crypto?! Bitcoin and Global Security at Risk✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/qocJMQ2Nz1
 
-I’m not opposed to them confiscating assets from people who do real crime replenishing the victims, and then adding TO to a strategic reserve, especially criminals from overseas that are stealing from American Americans
+❤ 44 · 🔁 6 · 💬 11 · цитат 0 · просмотров 7149  
+https://x.com/CryptoWendyO/status/2127472953461747996
 
-❤ 3 · 🔁 0 · 💬 4 · цитат 0 · просмотров 456  
-https://x.com/CryptoWendyO/status/2127136982090576193
+## 2026-11-30 19:17 UTC · ответ
 
-## 2026-11-29 20:26 UTC · ответ
+@TheJoeySwoll This is actually hilarious people are mad at you for promoting health food companies.
 
-@joecarlsonshow What about Obamacare?
+I’ve bought the sauces they’re amazing and I wish you the most success
 
-❤ 188 · 🔁 4 · 💬 11 · цитат 3 · просмотров 3889  
-https://x.com/CryptoWendyO/status/2127137207882551676
+❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1886  
+https://x.com/CryptoWendyO/status/2127482126593655097
 
-## 2026-11-29 21:00 UTC · ответ
+## 2026-11-30 19:55 UTC · цитата
 
-@yashar I have a deep dislike for Gavin Newsom, but I will always call out his good takes and this is a wonderful one and I appreciate it
+The government had 4 years to start working on potential AI threats and has simply taken our tax dollars and done nothing 
 
-❤ 202 · 🔁 1 · 💬 14 · цитат 0 · просмотров 12227  
-https://x.com/CryptoWendyO/status/2127145790011589016
+Put all government spending on a public blockchain immediately as a solution https://t.co/04DxgS1aaQ
 
-## 2026-11-29 21:29 UTC · ответ
+❤ 134 · 🔁 13 · 💬 21 · цитат 0 · просмотров 4938  
+https://x.com/CryptoWendyO/status/2127491605200298481
 
-@turdferguson589 @joecarlsonshow Thank you for the clarification. I actually looked into it and in the early conversations it was called Obama care, but they changed the name.
+## 2026-11-30 20:19 UTC · ответ
 
-So I do agree they should’ve not called it a Trump account. I understand why they did it, but in this political climate they should have
+@johnfkjuniorq names we havent heard since the 60s but an economy that is only unique to 2026
 
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 365  
-https://x.com/CryptoWendyO/status/2127153097965445582
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1463  
+https://x.com/CryptoWendyO/status/2127497741614109057
 
-## 2026-11-29 21:33 UTC · ответ
+## 2026-11-30 20:45 UTC · ответ
 
-@elonmusk So funny that Forbes featured a lot of these people. We are not a serious country.
+@SpeakerPelosi Nancy, I live in California. 
 
-❤ 15 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1690  
-https://x.com/CryptoWendyO/status/2127154000822960547
+My health insurance increased again this year by 7%, and my homeowners insurance almost doubled. 
 
-## 2026-11-29 21:34 UTC · ответ
+What can you do to fix this? I'm not the only Californian this is impacting
 
-@JoelKatz @NovaXCode David …
+❤ 207 · 🔁 3 · 💬 33 · цитат 1 · просмотров 6488  
+https://x.com/CryptoWendyO/status/2127504282836766810
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 862  
-https://x.com/CryptoWendyO/status/2127154144121438656
+## 2026-11-30 20:45 UTC · ответ
 
-## 2026-11-29 21:34 UTC · ответ
+@hannahhughes gm lady friend
 
-@PatrickMcM79 @SECPaulSAtkins @MichaelSelig We would all be in jail
+❤ 7 · 🔁 1 · 💬 1 · цитат 0 · просмотров 364  
+https://x.com/CryptoWendyO/status/2127504328986624046
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 229  
-https://x.com/CryptoWendyO/status/2127154302687076405
+## 2026-11-30 20:51 UTC · ответ
 
-## 2026-11-29 21:35 UTC · ответ
+@theTweetinBitch If they want to stop corruption they would regardless of party
 
-@CryoVibeoiwx @SECPaulSAtkins @MichaelSelig This is absolutely not a lie. These two things are incredibly important.
+They are all massive buttholes
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 266  
-https://x.com/CryptoWendyO/status/2127154390373208566
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 168  
+https://x.com/CryptoWendyO/status/2127505906435031459
 
-## 2026-11-29 21:35 UTC · ответ
+## 2026-11-30 21:48 UTC · ответ
 
-@ElChristew @SECPaulSAtkins @MichaelSelig @realDonaldTrump My issue is that they need to stop all politicians from profiting not just him
+@GaryCardone Can you call my home insurer please. Mine doubled
 
-❤ 5 · 🔁 0 · 💬 3 · цитат 0 · просмотров 341  
-https://x.com/CryptoWendyO/status/2127154486485594254
+❤ 33 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3893  
+https://x.com/CryptoWendyO/status/2127520138690011370
 
-## 2026-11-29 21:57 UTC · ответ
+## 2026-11-30 21:49 UTC · ответ
 
-@kokid951 Hi
+@scottmelker Be grateful you’re not in California. You’re basically forced to have health insurance or you get fined so after you’ve paid out-of-pocket for things you might need throughout the year plus the fine it comes to about the same, which is all absurd.
 
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 355  
-https://x.com/CryptoWendyO/status/2127159989798412374
+❤ 21 · 🔁 1 · 💬 7 · цитат 0 · просмотров 2069  
+https://x.com/CryptoWendyO/status/2127520344932278348
 
-## 2026-11-29 22:00 UTC · пост
+## 2026-11-30 22:00 UTC · пост
 
-Banks will get drained by cyberattacks.
+Crypto is the least of your worries if this is real.
 
-Crypto won’t.
+RSA-2048 is the lock on the entire global financial system.
 
-$NEAR https://t.co/x6LfDy4dzL
+Elon Musk just said a Frontier AI lab might’ve already cracked it.
 
-❤ 76 · 🔁 7 · 💬 20 · цитат 1 · просмотров 6348  
-https://x.com/CryptoWendyO/status/2127160674493370553
+Anthropic already broke an 896-bit version with Claude.
 
-## 2026-11-29 22:16 UTC · ответ
+Banks, signatures, everything. https://t.co/wQdIBrVA8K
 
-@LPNational Everyone is taxed too much
+❤ 137 · 🔁 15 · 💬 31 · цитат 1 · просмотров 11574  
+https://x.com/CryptoWendyO/status/2127523075411583225
 
-❤ 72 · 🔁 1 · 💬 3 · цитат 1 · просмотров 1193  
-https://x.com/CryptoWendyO/status/2127164938674417719
+## 2026-11-30 22:57 UTC · ответ
 
-## 2026-11-29 22:52 UTC · ответ
+@begcoins Today maybe not tomorrow
 
-@Moriarty_winn ok
+❤ 2 · 🔁 1 · 💬 1 · цитат 0 · просмотров 163  
+https://x.com/CryptoWendyO/status/2127537524050735520
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
-https://x.com/CryptoWendyO/status/2127173867781431803
+## 2026-11-30 22:58 UTC · ответ
 
-## 2026-11-29 23:06 UTC · ответ
+@FHCrypto Before spreading more fud, you should watch the entire live stream
 
-@gootecks @yashar Yes but it’s so important to acknowledge when somebody does something good regardless how you feel about them
+❤ 3 · 🔁 1 · 💬 1 · цитат 0 · просмотров 170  
+https://x.com/CryptoWendyO/status/2127537787180298548
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 263  
-https://x.com/CryptoWendyO/status/2127177404003307533
+## 2026-11-30 23:52 UTC · ответ
 
-## 2026-11-29 23:07 UTC · ответ
+@AnthropicAI Can you just tell us if the world is ending or not?
 
-@zerohedge This was so insane 
+❤ 80 · 🔁 2 · 💬 13 · цитат 0 · просмотров 12500  
+https://x.com/CryptoWendyO/status/2127551278075281460
 
-I made a video about our taxpayer dollars and people don’t have a problem with that and where it comes from
+## 2026-12-01 00:03 UTC · цитата
 
-Goodwill and charity is charity at the end of the day
+The Blockchain can do more to catch child predators than any other technology. https://t.co/5QADVTGjkk
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 621  
-https://x.com/CryptoWendyO/status/2127177599441145983
+❤ 40 · 🔁 4 · 💬 6 · цитат 0 · просмотров 5888  
+https://x.com/CryptoWendyO/status/2127554016892875028
 
-## 2026-11-29 23:08 UTC · ответ
+## 2026-12-01 01:11 UTC · цитата
 
-@adamkapit @yashar Props but this is a good thing for our youth
+Short $ANT immediately https://t.co/EfQO1ILwgA
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 302  
-https://x.com/CryptoWendyO/status/2127177793268339078
+❤ 117 · 🔁 1 · 💬 9 · цитат 0 · просмотров 16655  
+https://x.com/CryptoWendyO/status/2127571248716898602
 
-## 2026-11-30 01:46 UTC · цитата
+## 2026-12-01 01:16 UTC · ответ
 
-Bitcoin fixes this https://t.co/TJrdHZqfLo
+@marcellovtv Thank you for posting this! I had no idea! Applying now
 
-❤ 172 · 🔁 9 · 💬 59 · цитат 4 · просмотров 17219  
-https://x.com/CryptoWendyO/status/2127217620365791304
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 361  
+https://x.com/CryptoWendyO/status/2127572514335596673
 
-## 2026-11-30 01:59 UTC · ответ
+## 2026-12-01 01:19 UTC · ответ
 
-@cloud9markets Congrats!
+@heyibinance Loved watching all the fun! What a great event!
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 204  
-https://x.com/CryptoWendyO/status/2127221067496444331
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 239  
+https://x.com/CryptoWendyO/status/2127573197038215643
 
-## 2026-11-30 02:01 UTC · ответ
+## 2026-12-01 01:22 UTC · ответ
 
-@I_H8_liberals @SECPaulSAtkins @MichaelSelig That too and free the samurai wallet devs
+@skunkcryptoking @getonmoon I talk about things that have relevant news so I covered $TEL
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 171  
-https://x.com/CryptoWendyO/status/2127221338557587477
+❤ 15 · 🔁 0 · 💬 0 · цитат 0 · просмотров 394  
+https://x.com/CryptoWendyO/status/2127574142673428690
 
-## 2026-11-30 02:01 UTC · ответ
+## 2026-12-01 02:12 UTC · ответ
 
-@beardown2930 @SECPaulSAtkins @MichaelSelig Everyone was getting sued
+@DoorDash 98% of LA will starve
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 147  
-https://x.com/CryptoWendyO/status/2127221406979280983
+❤ 115 · 🔁 0 · 💬 9 · цитат 1 · просмотров 7896  
+https://x.com/CryptoWendyO/status/2127586515958247597
 
-## 2026-11-30 02:01 UTC · ответ
+## 2026-12-01 03:12 UTC · пост
 
-@WHTBOYRICKY @SECPaulSAtkins @MichaelSelig We have the crypto contagion with FTX so there’s that
+What a blast from the past seeing myself in the Amazon doc “The Boy Who Stole Billions” 
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 173  
-https://x.com/CryptoWendyO/status/2127221574831149258
+I remember when the story dropped while we were live streaming The Hash podcast on @CoinDesk https://t.co/SAUs6elioK
 
-## 2026-11-30 03:50 UTC · пост
+❤ 40 · 🔁 4 · 💬 3 · цитат 0 · просмотров 4925  
+https://x.com/CryptoWendyO/status/2127601580027383882
 
-Good night tomorrow’s Monday let’s see how many cyber attacks we have this week https://t.co/MOx9UDG8im
+## 2026-12-01 04:52 UTC · пост
 
-❤ 216 · 🔁 3 · 💬 49 · цитат 1 · просмотров 5911  
-https://x.com/CryptoWendyO/status/2127248930111189467
+Goodnight
+
+I do not know what tomorrow has in store, but i do know that one day things will work out, keep showing up https://t.co/exI4CnjTtw
+
+❤ 235 · 🔁 7 · 💬 61 · цитат 0 · просмотров 5020  
+https://x.com/CryptoWendyO/status/2127626745700372619

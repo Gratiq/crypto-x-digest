@@ -1,92 +1,102 @@
 [
  {
-  "id": "2126982095008354313",
-  "username": "bon_g",
-  "username_canon": "bon_g",
-  "type": "original",
-  "created_at": "2026-11-29T10:10:23.000Z",
-  "text": "North London is ready\n\nArsenal are the best team in England and they’re winning today 🔴⚪️ https://t.co/deuiIkVwoS",
-  "url": "https://x.com/bon_g/status/2126982095008354313",
-  "likes": 87,
-  "retweets": 17,
-  "replies": 53,
-  "quotes": 0,
-  "impressions": 3970,
-  "bookmarks": 2
- },
- {
-  "id": "2126983193660211318",
+  "id": "2127409616858583318",
   "username": "bon_g",
   "username_canon": "bon_g",
   "type": "reply",
-  "created_at": "2026-11-29T10:14:45.000Z",
-  "text": "@Ieatlarps https://t.co/LSNjIgcxbj",
-  "url": "https://x.com/bon_g/status/2126983193660211318",
+  "created_at": "2026-11-30T14:29:12.000Z",
+  "text": "@Arcane_Crypto_ miss the old days",
+  "url": "https://x.com/bon_g/status/2127409616858583318",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1203,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127371948477100375",
+   "text": "@bon_g what a great time"
+  }
+ },
+ {
+  "id": "2127409668133683242",
+  "username": "bon_g",
+  "username_canon": "bon_g",
+  "type": "reply",
+  "created_at": "2026-11-30T14:29:24.000Z",
+  "text": "@crocsmaxi 😢",
+  "url": "https://x.com/bon_g/status/2127409668133683242",
   "likes": 1,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 125,
+  "impressions": 1575,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2126982319357792661",
-   "text": "@bon_g You ragebaiting me sir.. Arsenal over Halland fc?"
+   "id": "2127251190685786381",
+   "text": "@bon_g Fuck"
   }
  },
  {
-  "id": "2127157872580866544",
+  "id": "2127410110506934394",
   "username": "bon_g",
   "username_canon": "bon_g",
-  "type": "original",
-  "created_at": "2026-11-29T21:48:52.000Z",
-  "text": "No one will ever believe what happened in 2024 https://t.co/1yBMem9i0k",
-  "url": "https://x.com/bon_g/status/2127157872580866544",
-  "likes": 611,
-  "retweets": 88,
-  "replies": 72,
-  "quotes": 19,
-  "impressions": 32931,
-  "bookmarks": 121
- },
- {
-  "id": "2127161009660207576",
-  "username": "bon_g",
-  "username_canon": "bon_g",
-  "type": "reply",
-  "created_at": "2026-11-29T22:01:20.000Z",
-  "text": "@klintOnbl just some screenshots and roundtrips",
-  "url": "https://x.com/bon_g/status/2127161009660207576",
+  "type": "quote",
+  "created_at": "2026-11-30T14:31:10.000Z",
+  "text": "@Falconcrypto_ https://t.co/LujBAGcICg https://t.co/XdPbOlGfW7",
+  "url": "https://x.com/bon_g/status/2127410110506934394",
   "likes": 8,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 915,
-  "bookmarks": 1,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127158752549761122",
-   "text": "@bon_g The good old days, is it even possible to relive the moment?"
-  }
- },
- {
-  "id": "2127182624720630049",
-  "username": "bon_g",
-  "username_canon": "bon_g",
-  "type": "reply",
-  "created_at": "2026-11-29T23:27:13.000Z",
-  "text": "@JookCrypto 🪦",
-  "url": "https://x.com/bon_g/status/2127182624720630049",
-  "likes": 4,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 667,
+  "impressions": 2322,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "1834287525810032772",
+   "text": "The Final Cult on my Top 10 Highest Conviction list is @SPX6900\n\nI acquired 2.8% of the Supply.\n\nThis isn’t just a Meme, or a Cult — it’s a Movement, with a ridiculously ambitious goal — To Flip the Stock Market.\n\nHow utterly batshit insane that sounds is Inspiring.\n\nThis is next https://t.co/59X39EXlOF"
+  }
+ },
+ {
+  "id": "2127548370939965824",
+  "username": "bon_g",
+  "username_canon": "bon_g",
+  "type": "reply",
+  "created_at": "2026-11-30T23:40:34.000Z",
+  "text": "@basedsnipez “Following ‘Melania’ and ‘MELANIA: The Series,’ Melania Trump is now onto another business venture: a $150 digital photo collection shot by photographer Ellen von Unwerth. Buyers can pay by credit card but, oddly, need a crypto wallet to store the digital collectible.\n\nThe First",
+  "url": "https://x.com/bon_g/status/2127548370939965824",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 95,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2127182477622157715",
-   "text": "@bon_g 🥀"
+   "id": "2127547891669459230",
+   "text": "@bon_g and we still come back"
+  }
+ },
+ {
+  "id": "2127551443557302662",
+  "username": "bon_g",
+  "username_canon": "bon_g",
+  "type": "reply",
+  "created_at": "2026-11-30T23:52:46.000Z",
+  "text": "@VinnetteP https://t.co/ItmpdwQ9S1",
+  "url": "https://x.com/bon_g/status/2127551443557302662",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 60,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127549484758679672",
+   "text": "@bon_g The crypto president"
   }
  }
 ]

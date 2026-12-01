@@ -1,24 +1,24 @@
-# @NotChaseColeman — посты за 2026-11-30
+# @NotChaseColeman — посты за 2026-12-01
 
 Всего: 3
 
-## 2026-11-29 16:44 UTC · ответ
+## 2026-12-01 00:27 UTC · репост
 
-@PerpetualGS @robinegiga @sibeleth Best to ever do it
+RT @BigDickBull69: Thanks For Playing https://t.co/oeX8rHQfrA
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 74  
-https://x.com/NotChaseColeman/status/2127081393142272099
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 521  
+https://x.com/NotChaseColeman/status/2127560285041078387
 
-## 2026-11-29 23:35 UTC · цитата
+## 2026-12-01 04:13 UTC · цитата
 
-https://t.co/0DqSDsyt40 https://t.co/vu7yVAKLQd
+The minimum threshold for being a “main character” last cycle was running a token up to $500M and above. https://t.co/WUbnYCHXY3
 
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1300  
-https://x.com/NotChaseColeman/status/2127184593413648733
+❤ 33 · 🔁 1 · 💬 4 · цитат 0 · просмотров 1804  
+https://x.com/NotChaseColeman/status/2127616981662867781
 
-## 2026-11-30 04:42 UTC · ответ
+## 2026-12-01 05:03 UTC · ответ
 
-@OddStats @JC_ParetsX Look at Apples profitability, cf, and balance sheet vs. then. That’s also different lol.
+@jo5htheboss https://t.co/g7KIOiCljN
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 394  
-https://x.com/NotChaseColeman/status/2127261992104972525
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
+https://x.com/NotChaseColeman/status/2127629533889151087

@@ -1,84 +1,176 @@
-# @AshCrypto — посты за 2026-11-30
+# @AshCrypto — посты за 2026-12-01
 
-Всего: 9
+Всего: 19
 
-## 2026-11-29 08:29 UTC · пост
+## 2026-11-30 07:50 UTC · пост
 
-Weekend dump is here. https://t.co/zxZIWHriwX
+A whale who made $4 Million in profits just opened a massive $50 MILLION $ETH long. 
 
-❤ 2274 · 🔁 143 · 💬 213 · цитат 27 · просмотров 156901  
-https://x.com/AshCrypto/status/2126956699236052999
+He is betting on a big ETH pump. https://t.co/vkxSTQDhRV
 
-## 2026-11-29 10:50 UTC · пост
+❤ 1145 · 🔁 90 · 💬 98 · цитат 6 · просмотров 85022  
+https://x.com/AshCrypto/status/2127309216138629392
 
-November 2022: Bitcoin dropped below the 2017 peak to form a bottom.
+## 2026-11-30 08:53 UTC · пост
 
-November 2026: Bitcoin has dropped below the 2021 peak.
+🇺🇸 The Fed will inject $5,268,000,000 into the economy this week. https://t.co/bRElAD4P9E
 
-If history repeats, we could be near the end of this bear market. https://t.co/rvEIlJleqt
+❤ 1584 · 🔁 133 · 💬 148 · цитат 14 · просмотров 90305  
+https://x.com/AshCrypto/status/2127325252468502961
 
-❤ 1333 · 🔁 124 · 💬 171 · цитат 24 · просмотров 92015  
-https://x.com/AshCrypto/status/2126992190698299448
+## 2026-11-30 09:51 UTC · пост
 
-## 2026-11-29 12:58 UTC · пост
+HUGE BITCOIN BREAKOUT IS LOADING. https://t.co/n7TOsiM5FV
 
-Strategy’s $MSTR will be removed from MSCI indexes on November 30. They already mentioned this in its Q3 SEC filing.
+❤ 1557 · 🔁 143 · 💬 248 · цитат 27 · просмотров 107966  
+https://x.com/AshCrypto/status/2127339844066312642
 
-This may already be priced in. https://t.co/KbqiJ8fTxd
+## 2026-11-30 11:20 UTC · пост
 
-❤ 1100 · 🔁 76 · 💬 138 · цитат 16 · просмотров 91277  
-https://x.com/AshCrypto/status/2127024392060416083
+Bitcoin Dominance is about to crash hard.
 
-## 2026-11-29 13:35 UTC · пост
+- Rejected 3 times
+- Forming big bearish flag
+- Been sideways for over a year
 
-🇺🇸 Michael Saylor hints on buying more Bitcoin. 
+A confirmed breakdown is good for Altcoins. https://t.co/yWxYNTiCfJ
 
-“The dots add up.” https://t.co/XUtDmc13kV
+❤ 857 · 🔁 92 · 💬 159 · цитат 16 · просмотров 84475  
+https://x.com/AshCrypto/status/2127362002138149085
 
-❤ 1349 · 🔁 110 · 💬 157 · цитат 18 · просмотров 82143  
-https://x.com/AshCrypto/status/2127033621475475535
+## 2026-11-30 11:48 UTC · пост
 
-## 2026-11-29 16:29 UTC · пост
+Gold is one of the oldest ways to store wealth, and it's now finding a new use in DeFi.
 
-May this be our last year being pre-rich. https://t.co/gHXSmqehnf
+@strato_net is building around that idea, making it possible to trade tokenized gold and silver or borrow against eligible assets instead of selling them.
 
-❤ 887 · 🔁 78 · 💬 125 · цитат 11 · просмотров 69594  
-https://x.com/AshCrypto/status/2127077485762515076
+Currently, they have $12.4M in TVL,
 
-## 2026-11-29 17:58 UTC · пост
+❤ 154 · 🔁 10 · 💬 29 · цитат 2 · просмотров 59620  
+https://x.com/AshCrypto/status/2127369088720834929
 
-Iran’s Rial has collapsed to almost zero.
+## 2026-11-30 12:56 UTC · пост
 
-You can become a billionaire in Iran with just $350. https://t.co/mZPr6dvXMp
+BREAKING: 🇺🇸 Michael Saylor's Strategy has bought another $71.38 MILLION worth of Bitcoin.
 
-❤ 1148 · 🔁 63 · 💬 116 · цитат 12 · просмотров 118592  
-https://x.com/AshCrypto/status/2127099995958747227
+Saylor keeps buying the dip. https://t.co/1KXyiRs0Ah
 
-## 2026-11-29 20:22 UTC · пост
+❤ 1483 · 🔁 133 · 💬 155 · цитат 15 · просмотров 71831  
+https://x.com/AshCrypto/status/2127386397049020490
 
-$BTC history seems to be repeating again. https://t.co/8WNS8w5Nr6
+## 2026-11-30 13:38 UTC · пост
 
-❤ 1486 · 🔁 148 · 💬 169 · цитат 20 · просмотров 107072  
-https://x.com/AshCrypto/status/2127136167451570349
+BREAKING: Tom Lee's BitMine bought $12.62 MILLION worth of $ETH, bringing its total holdings to $10.07 BILLION.
 
-## 2026-11-30 05:35 UTC · пост
+They see every dip as a buying opportunity. https://t.co/x0QYnQwois
 
-HUGE REVERSAL IN CHINA
+❤ 1159 · 🔁 106 · 💬 123 · цитат 14 · просмотров 79263  
+https://x.com/AshCrypto/status/2127396813741445335
 
-¥1,700,000,000,000 added to Chinese stock markets today. https://t.co/ldSw7Qw6av
+## 2026-11-30 14:13 UTC · пост
 
-❤ 809 · 🔁 57 · 💬 71 · цитат 10 · просмотров 46977  
-https://x.com/AshCrypto/status/2127275225876410433
+Saylor bought $70M in BTC.
 
-## 2026-11-30 06:56 UTC · пост
+Tom Lee bought $12M in ETH.
 
-Bitcoin Weekly Analysis
+And prices are doing this shit. https://t.co/anI793LgXh
 
-BTC closed its 8th consecutive red weekly candle, down around 2% last week.
+❤ 2430 · 🔁 166 · 💬 269 · цитат 16 · просмотров 142608  
+https://x.com/AshCrypto/status/2127405679778652247
 
-But there are a few interesting signs. RSI is making higher lows, and selling pressure seems to be slowing down.
+## 2026-11-30 14:34 UTC · пост
 
-Historically, we've seen sharp drops around major IPOs, like https://t.co/l6ejOF4nXZ
+BREAKING: 🇷🇺 Russia's largest bank, Sberbank with over 110 MILLION customers, adds a crypto wallet to its banking app.
 
-❤ 169 · 🔁 17 · 💬 42 · цитат 2 · просмотров 29697  
-https://x.com/AshCrypto/status/2127295765370536272
+Huge for crypto adoption 🚀 https://t.co/rhEbyEuEG6
+
+❤ 1276 · 🔁 153 · 💬 117 · цитат 13 · просмотров 76632  
+https://x.com/AshCrypto/status/2127410954153652229
+
+## 2026-11-30 15:43 UTC · пост
+
+ETH longs on Bitfinex are going vertical while the price keeps dumping.
+
+Whales definitely know something. https://t.co/Wn80fu1CFS
+
+❤ 913 · 🔁 63 · 💬 101 · цитат 3 · просмотров 86465  
+https://x.com/AshCrypto/status/2127428333222998261
+
+## 2026-11-30 17:56 UTC · пост
+
+Before crypto I had a 9-5 job, hot gf, stable income, weekends off and peace of mind.
+
+Now, I have Altcoins down 90% and a dream of getting all those things back.
+
+❤ 900 · 🔁 37 · 💬 105 · цитат 4 · просмотров 74858  
+https://x.com/AshCrypto/status/2127461843656741270
+
+## 2026-11-30 18:53 UTC · пост
+
+First day in crypto: https://t.co/K1EDsdvVQZ
+
+❤ 336 · 🔁 33 · 💬 66 · цитат 5 · просмотров 63095  
+https://x.com/AshCrypto/status/2127476052469637569
+
+## 2026-11-30 20:20 UTC · пост
+
+Bitcoin drops below $58,000.
+
+$350 Million liquidated in last 24 hours. https://t.co/x59zLC2PgN
+
+❤ 966 · 🔁 61 · 💬 139 · цитат 3 · просмотров 69295  
+https://x.com/AshCrypto/status/2127498001253827067
+
+## 2026-11-30 21:36 UTC · пост
+
+$BTC last 2 major bottoms happened at Electrical Cost.
+
+Current Electrical Cost: $53,091 https://t.co/NHjRlft52P
+
+❤ 672 · 🔁 44 · 💬 81 · цитат 8 · просмотров 72529  
+https://x.com/AshCrypto/status/2127517255160430972
+
+## 2026-12-01 01:43 UTC · пост
+
+BREAKING: Trump Media Group sells Bitcoin to repay $1 Billion in debt.
+
+The first pro-crypto president 🥲
+
+❤ 1389 · 🔁 93 · 💬 126 · цитат 19 · просмотров 101036  
+https://x.com/AshCrypto/status/2127579237771292844
+
+## 2026-12-01 02:34 UTC · пост
+
+Bitcoin reclaims $60,000.
+
+Ethereum is almost back at $1,700.
+
+$30B added to the crypto market in the last 30 minutes. https://t.co/GEWyiRg4lS
+
+❤ 1584 · 🔁 124 · 💬 132 · цитат 18 · просмотров 63144  
+https://x.com/AshCrypto/status/2127592069329993998
+
+## 2026-12-01 02:49 UTC · пост
+
+🚨 Bitcoin just recorded its worst monthly performance since June 2022 https://t.co/08FujXlgR8
+
+❤ 583 · 🔁 48 · 💬 58 · цитат 10 · просмотров 63805  
+https://x.com/AshCrypto/status/2127595817016168453
+
+## 2026-12-01 05:48 UTC · пост
+
+🚨BREAKING: 
+
+🇺🇸 BlackRock and other ETFs sold $6.20 Billion worth of Bitcoin in November.
+
+Largest monthly outflow in history. https://t.co/L0GOV3Pcqm
+
+❤ 372 · 🔁 32 · 💬 69 · цитат 9 · просмотров 44122  
+https://x.com/AshCrypto/status/2127641003721191596
+
+## 2026-12-01 07:20 UTC · пост
+
+BREAKING: 🇷🇺 110+ MILLION Russians can now legally trade $BTC and $ETH through the country's largest Sberbank and stock exchange, Moscow Exchange. https://t.co/qeO2FQXlar
+
+❤ 110 · 🔁 7 · 💬 22 · цитат 2 · просмотров 24217  
+https://x.com/AshCrypto/status/2127664083281588686

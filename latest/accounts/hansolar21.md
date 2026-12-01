@@ -1,55 +1,45 @@
-# @hansolar21 — посты за 2026-11-30
+# @hansolar21 — посты за 2026-12-01
 
 Всего: 6
 
-## 2026-11-30 00:33 UTC · цитата
+## 2026-11-30 08:51 UTC · ответ
 
-Great way to go schizo is to track x on the weekends
-Good Monday morning all 😅 https://t.co/ZkNVTLuIjn
+@alphayou_net Rekts are always long bias😅
 
-❤ 29 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3516  
-https://x.com/hansolar21/status/2127199221338275925
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 312  
+https://x.com/hansolar21/status/2127324529798381843
 
-## 2026-11-30 01:54 UTC · пост
+## 2026-11-30 11:29 UTC · ответ
 
-The most common phrase I'm seeing on the timeline rn : 
-   "what am I even doing here"
+@djkanzen Wouldnt expect them to be longing anything else tbh
 
-❤ 72 · 🔁 3 · 💬 12 · цитат 1 · просмотров 4521  
-https://x.com/hansolar21/status/2127219657451212914
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 287  
+https://x.com/hansolar21/status/2127364499548356829
 
-## 2026-11-30 02:57 UTC · цитата
+## 2026-11-30 13:25 UTC · цитата
 
-The lion is max long. https://t.co/O4n1fZJ7DM
+market clearing news? https://t.co/cRTXBRsTCJ
 
-❤ 44 · 🔁 1 · 💬 7 · цитат 0 · просмотров 3944  
-https://x.com/hansolar21/status/2127235485051523115
+❤ 52 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5764  
+https://x.com/hansolar21/status/2127393672794955848
 
-## 2026-11-30 05:36 UTC · пост
+## 2026-11-30 23:55 UTC · цитата
 
-There seems to be a change in vibes...
+@nev2labe https://t.co/uVZYz2Ado0
 
-Cohort Trends
-Extremely profitable traders have pivoted from adding short exposure from the 20th
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 125  
+https://x.com/hansolar21/status/2127552044303307057
 
-Unprofitable/Rekt traders look like they have now stopped bidding every dip and are reducing long exposure
+## 2026-12-01 01:22 UTC · ответ
 
-Koolcrypto 
-- Net 0.4x long / https://t.co/gVTQ9pUQzz
+@Only1temmy Variational is actually 9 in revenue ranking
 
-❤ 75 · 🔁 3 · 💬 12 · цитат 0 · просмотров 4119  
-https://x.com/hansolar21/status/2127275468831514626
+❤ 34 · 🔁 0 · 💬 1 · цитат 0 · просмотров 954  
+https://x.com/hansolar21/status/2127573908736147586
 
-## 2026-11-30 06:18 UTC · ответ
+## 2026-12-01 03:30 UTC · ответ
 
-@0xMoh808 yes
+@Edward__Park 좋은 접근인듯!
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 118  
-https://x.com/hansolar21/status/2127286134090932349
-
-## 2026-11-30 06:56 UTC · ответ
-
-@CashMontee https://t.co/KF0eeHY9y6
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
-https://x.com/hansolar21/status/2127295726287986988
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 309  
+https://x.com/hansolar21/status/2127606193850138881

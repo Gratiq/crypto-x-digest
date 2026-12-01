@@ -1,0 +1,422 @@
+[
+ {
+  "id": "2127332256410677569",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-11-30T09:21:48.000Z",
+  "text": "This is where Bittensor gets REALLY interesting\n\nSeveral subnet teams are shipping working Grok @bot competitors on Bittensor inference + compute\n\nA week into this and 3 are live:\n\ni) @bitts_io (Dendrite) stitches together 18 subnets. You pay for the compute + models you use, no https://t.co/zzDfl4v7Bm https://t.co/zNSJ3jEvN7",
+  "url": "https://x.com/0xSammy/status/2127332256410677569",
+  "likes": 126,
+  "retweets": 16,
+  "replies": 19,
+  "quotes": 3,
+  "impressions": 10689,
+  "bookmarks": 28,
+  "referenced": {
+   "type": "quoted",
+   "id": "2126769556471566738",
+   "text": "A new decentralized, private Grok Bot competitor on Bittensor just launched. \n\nThe teams behind subnets Ingot and Soma are behind it.\n\n\"We built it with SOMA (sn114) and connected 15+ subnets, so your agent can use the whole ecosystem. It can help you pick a subnet to mine and https://t.co/2xZDZSVxDI https://t.co/ShZrxRtm0Q"
+  }
+ },
+ {
+  "id": "2127333342848729417",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T09:26:07.000Z",
+  "text": "@Carlitoswa_y @bot @bitts_io Yeah only a week in also, and machine a few months of subnet @bot integration",
+  "url": "https://x.com/0xSammy/status/2127333342848729417",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 250,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127332751363932360",
+   "text": "@0xSammy @bot @bitts_io oh need to try this, very interesting"
+  }
+ },
+ {
+  "id": "2127333979309400393",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T09:28:39.000Z",
+  "text": "@Carlitoswa_y @bot @bitts_io How much you spending?",
+  "url": "https://x.com/0xSammy/status/2127333979309400393",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 197,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127333842444865747",
+   "text": "@0xSammy @bot @bitts_io groki is asking me daily for more credits, its annoying"
+  }
+ },
+ {
+  "id": "2127334491953992072",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T09:30:41.000Z",
+  "text": "@Loopify Can’t wait for them to fall off a cliff so I can finish collecting vintage 🙃",
+  "url": "https://x.com/0xSammy/status/2127334491953992072",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 545,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127326491340132688",
+   "text": "not going to say i called it but some people thought pokemon cards were the greatest asset of all time\n\nno asset is safe from simple supply and demand numbers https://t.co/gflq9QBFhM https://t.co/CmTsb3KcVq"
+  }
+ },
+ {
+  "id": "2127334617531482564",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-30T09:31:11.000Z",
+  "text": "RT @damskotrades: linkedin: just got a new job\n\ninstagram: family holiday\n\ntiktok: 5 signs you have childhood trauma\n\ntwitter: P = NP SHA-2…",
+  "url": "https://x.com/0xSammy/status/2127334617531482564",
+  "likes": 0,
+  "retweets": 3238,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3182,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127166326297026927",
+   "text": "linkedin: just got a new job\n\ninstagram: family holiday\n\ntiktok: 5 signs you have childhood trauma\n\ntwitter: P = NP SHA-256 CRACKED BANKS DEAD BTC ZERO GLOBAL BLACKOUT YOUR ENTIRE BLOODLINE IS FUCKED"
+  }
+ },
+ {
+  "id": "2127362244585426983",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T11:20:58.000Z",
+  "text": "@Maziiiarkrm @bot @bitts_io when you think about whats happened over the past 3-4 years, feels like a lifetime",
+  "url": "https://x.com/0xSammy/status/2127362244585426983",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 219,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127362101794754722",
+   "text": "@0xSammy @bot @bitts_io i remember the days i found this bittenson thingy\n\ndamn man how time flies lol"
+  }
+ },
+ {
+  "id": "2127365633285509528",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T11:34:26.000Z",
+  "text": "@Maziiiarkrm @bot @bitts_io wild analogy but makes sense :D",
+  "url": "https://x.com/0xSammy/status/2127365633285509528",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 198,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127362673297752423",
+   "text": "@0xSammy @bot @bitts_io yes bro, it was just the first days i migrated from iran to germany, like a no-way back home migration\n\nwhat a journey man"
+  }
+ },
+ {
+  "id": "2127391606021967985",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T13:17:38.000Z",
+  "text": "@bitts_io @bot 🎯 \n\nKeep up the good work chaps",
+  "url": "https://x.com/0xSammy/status/2127391606021967985",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 185,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127334105226641916",
+   "text": "@0xSammy @bot Agreed, the people who come back are what counts 🍐\n\nNobody should need to know what a subnet is to get something done. You tell your bitts what you want, and the work runs on Bittensor underneath.\n\nJudge us by who's still here next month"
+  }
+ },
+ {
+  "id": "2127391663681122691",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T13:17:52.000Z",
+  "text": "@shfentanyl @bot @bitts_io New UI layer",
+  "url": "https://x.com/0xSammy/status/2127391663681122691",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 159,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127343716335796722",
+   "text": "@0xSammy @bot @bitts_io two years of 'which subnet wins' and the answer was a chat box"
+  }
+ },
+ {
+  "id": "2127391844652703855",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T13:18:35.000Z",
+  "text": "@jonaswindridge @bot @bitts_io I don’t think the 70m is accurate \n\nBut aggregate revenue from all subnets is not insignificant",
+  "url": "https://x.com/0xSammy/status/2127391844652703855",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 170,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127355989548741060",
+   "text": "@0xSammy @bot @bitts_io Hey @0xSammy just curious what you make of this post linked below. I haven't verified any of the data and I am not sure if it's omitting anything either, but it got me thinking.\nhttps://t.co/8pSyrqbcKX"
+  }
+ },
+ {
+  "id": "2127400245403480270",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T13:51:58.000Z",
+  "text": "@ukhomeoffice Are we living in the 11th century?",
+  "url": "https://x.com/0xSammy/status/2127400245403480270",
+  "likes": 18,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1248,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127373253391839596",
+   "text": "Too many innocent lives have been lost to crossbows.\n \nWe are tightening the law to prevent unchecked sales of these deadly weapons.\n \nWe will stop new crossbows being sold and require existing owners to pass police checks and get a licence."
+  }
+ },
+ {
+  "id": "2127401068359254383",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T13:55:14.000Z",
+  "text": "@DeItaone Monitoring the situation",
+  "url": "https://x.com/0xSammy/status/2127401068359254383",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3228,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127400973417291872",
+   "text": "GERMAN CYBERSECURITY AGENCY BSI ON MUSK’S CLAIM THAT THE RSA-2048 ENCRYPTION CAN BE CRACKED: WE ARE AWARE OF THIS STATEMENT AND ARE CLOSELY MONITORING THE DISCUSSION AND RELATED DEVELOPMENTS"
+  }
+ },
+ {
+  "id": "2127412239325909104",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-30T14:39:37.000Z",
+  "text": "RT @Tradermayne: 🚨BREAKING: Every bank PIN number has been released. \n\n0123456789",
+  "url": "https://x.com/0xSammy/status/2127412239325909104",
+  "likes": 0,
+  "retweets": 157,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2662,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127394535273873617",
+   "text": "🚨BREAKING: Every bank PIN number has been released. \n\n0123456789 https://t.co/w7tQnWNLKO"
+  }
+ },
+ {
+  "id": "2127419745536495968",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T15:09:27.000Z",
+  "text": "@yeahfortommy 😂",
+  "url": "https://x.com/0xSammy/status/2127419745536495968",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 179,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127407375921635682",
+   "text": "the UK is actually just a meme https://t.co/alaInbkgM5"
+  }
+ },
+ {
+  "id": "2127435480467915110",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-30T16:11:59.000Z",
+  "text": "RT @0xSammy: This is where Bittensor gets REALLY interesting\n\nSeveral subnet teams are shipping working Grok @bot competitors on Bittensor…",
+  "url": "https://x.com/0xSammy/status/2127435480467915110",
+  "likes": 0,
+  "retweets": 16,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127332256410677569",
+   "text": "This is where Bittensor gets REALLY interesting\n\nSeveral subnet teams are shipping working Grok @bot competitors on Bittensor inference + compute\n\nA week into this and 3 are live:\n\ni) @bitts_io (Dendrite) stitches together 18 subnets. You pay for the compute + models you use, no https://t.co/zzDfl4v7Bm https://t.co/zNSJ3jEvN7"
+  }
+ },
+ {
+  "id": "2127436371296215380",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T16:15:31.000Z",
+  "text": "@dok2001 @Cloudflare Lads are doing the lords work in anti-AI/agent malware + bot protection \n\nKeep it up sers",
+  "url": "https://x.com/0xSammy/status/2127436371296215380",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 238,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127179469068661038",
+   "text": "Nick is to thank for putting @Cloudflare years ahead securing the Internet. https://t.co/XbQDNMdJjg"
+  }
+ },
+ {
+  "id": "2127447973927735599",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-11-30T17:01:37.000Z",
+  "text": "RT @alexrastaGG: I bought more Tao, the progress I see in this ecosystem are just incredible.\nI prefer to buy it when everything is crashin…",
+  "url": "https://x.com/0xSammy/status/2127447973927735599",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2928,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127443464749002760",
+   "text": "I bought more Tao, the progress I see in this ecosystem are just incredible.\nI prefer to buy it when everything is crashing... https://t.co/nbZ0Iee1hC"
+  }
+ },
+ {
+  "id": "2127448226768843233",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T17:02:37.000Z",
+  "text": "@Delphi_Digital Kudos chaps",
+  "url": "https://x.com/0xSammy/status/2127448226768843233",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 358,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127432061636247624",
+   "text": "Meet the new Delphi: All our research is now open, for everyone. \n\nBuilt for a world abundant in answers but scarce in conviction, Delphi is dedicated to understanding the defining technologies of our time, from crypto and AI to biotech and robotics. \n\nAsk less. Think deeper. https://t.co/8QtW4zZgzY"
+  }
+ },
+ {
+  "id": "2127459096916066399",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-11-30T17:45:49.000Z",
+  "text": "@turbochis No zaryte x-bow?",
+  "url": "https://x.com/0xSammy/status/2127459096916066399",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 469,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127397171934990487",
+   "text": "my mate got acb specced last week https://t.co/JhcOzKJoTY"
+  }
+ },
+ {
+  "id": "2127581413956325453",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-01T01:51:52.000Z",
+  "text": "@OldSchoolRS I’d suggest bumping it to a free bond or smth similar \n\nThe player base realising that their accounts are not immutable  could lead to a mass exodus… people won’t commit time into smth that may not be here in a few months or a year as a result of a security breach",
+  "url": "https://x.com/0xSammy/status/2127581413956325453",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 253,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127460680865665135",
+   "text": "First details on our Make Good, a little about what happened once our services first came back online, and some updated info for those of you still encountering issues getting logged in.\n\nRead more here: https://t.co/qcyXKTR7sk"
+  }
+ },
+ {
+  "id": "2127581766664032256",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-01T01:53:16.000Z",
+  "text": "RT @JLunglhofer: As we expected - very interesting news about Anthropic’s upcoming result - but not an emergency.\n\nWhat’s reportedly coming…",
+  "url": "https://x.com/0xSammy/status/2127581766664032256",
+  "likes": 0,
+  "retweets": 210,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2286,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127406235460739577",
+   "text": "As we expected - very interesting news about Anthropic’s upcoming result - but not an emergency.\n\nWhat’s reportedly coming is a quantum algorithm on module lattices, the type of lattices used in NIST’s ML-DSA and ML-KEM.  It’s very important to understand that it has no practical"
+  }
+ }
+]

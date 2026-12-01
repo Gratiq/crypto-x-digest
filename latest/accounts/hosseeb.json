@@ -1,57 +1,182 @@
 [
  {
-  "id": "2127245439078670531",
+  "id": "2127405141426848108",
   "username": "hosseeb",
   "username_canon": "hosseeb",
-  "type": "original",
-  "created_at": "2026-11-30T03:36:49.000Z",
-  "text": "Can we get a @Polymarket on factoring in P? And secondarily on RSA-2048 being factored by 2028?\n\nMy guess is 70% factoring in P, 10% RSA-2048 getting factored.",
-  "url": "https://x.com/hosseeb/status/2127245439078670531",
-  "likes": 45,
-  "retweets": 3,
-  "replies": 18,
-  "quotes": 1,
-  "impressions": 7577,
-  "bookmarks": 4
- },
- {
-  "id": "2127265115112354137",
-  "username": "hosseeb",
-  "username_canon": "hosseeb",
-  "type": "reply",
-  "created_at": "2026-11-30T04:55:00.000Z",
-  "text": "@mokhtarbacha @Polymarket There's already a cash prize for it. https://t.co/VXwha1fgcI",
-  "url": "https://x.com/hosseeb/status/2127265115112354137",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
+  "type": "quote",
+  "created_at": "2026-11-30T14:11:25.000Z",
+  "text": "Markets already didn't seem to believe it. \n\nBTC and ETH prices were not budging over the last week, even with all the rumors of a cryptographic break.\n\nMarkets are smarter than we give them credit for. https://t.co/pZWRTrP7KX https://t.co/OxdsM0yPTb",
+  "url": "https://x.com/hosseeb/status/2127405141426848108",
+  "likes": 190,
+  "retweets": 9,
+  "replies": 30,
   "quotes": 0,
-  "impressions": 214,
-  "bookmarks": 0,
+  "impressions": 14014,
+  "bookmarks": 33,
   "referenced": {
-   "type": "replied_to",
-   "id": "2127254484665700734",
-   "text": "@hosseeb @Polymarket A market for RSA-2048 getting factored is most likely a bad idea."
+   "type": "quoted",
+   "id": "2127377768606232665",
+   "text": "In order to help defuse economic uncertainty, which I think is a responsible thing to do, I will further disclose that I do not believe that this result affects major cryptocurrencies like Bitcoin or Ethereum as they are deployed today."
   }
  },
  {
-  "id": "2127276615365222519",
+  "id": "2127405197278519456",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-11-30T14:11:38.000Z",
+  "text": "RT @Polymarket: 🚨 NEW POLYMARKET: Will RSA-2048 be factored by...?\n\nhttps://t.co/VAPDdKoXa4",
+  "url": "https://x.com/hosseeb/status/2127405197278519456",
+  "likes": 0,
+  "retweets": 22,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127257814644998568",
+   "text": "🚨 NEW POLYMARKET: Will RSA-2048 be factored by...?\n\nhttps://t.co/VAPDdKoXa4"
+  }
+ },
+ {
+  "id": "2127405649063461248",
   "username": "hosseeb",
   "username_canon": "hosseeb",
   "type": "reply",
-  "created_at": "2026-11-30T05:40:42.000Z",
-  "text": "@shamelesslymean @Polymarket Yeah but this is purely a constant factor improvement from just running on GPUs vs CPUs, and GPUs getting way better.\n\nThere have been no real algorithmic / number theory advancements. For RSA-2048 that's the only thing that matters.",
-  "url": "https://x.com/hosseeb/status/2127276615365222519",
-  "likes": 1,
+  "created_at": "2026-11-30T14:13:26.000Z",
+  "text": "@Polymarket And there it is!\n\nNot much volume yet, but seems so far that the market agrees that it's long odds. https://t.co/XCy1BmyN0M",
+  "url": "https://x.com/hosseeb/status/2127405649063461248",
+  "likes": 5,
   "retweets": 0,
-  "replies": 1,
+  "replies": 2,
   "quotes": 0,
-  "impressions": 163,
+  "impressions": 1332,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2127271282177872068",
-   "text": "@hosseeb @Polymarket nothing fell from 2020 till this year, and then 3 RSA numbers in under 3 months\n\n10% feels low tbh"
+   "id": "2127245439078670531",
+   "text": "Can we get a @Polymarket on factoring in P? And secondarily on RSA-2048 being factored by 2028?\n\nMy guess is 70% factoring in P, 10% RSA-2048 getting factored."
+  }
+ },
+ {
+  "id": "2127406399256760567",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-11-30T14:16:25.000Z",
+  "text": "@shamelesslymean @Polymarket Nobody solved the Riemann hypothesis in centuries!",
+  "url": "https://x.com/hosseeb/status/2127406399256760567",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 112,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127279058706948403",
+   "text": "@hosseeb @Polymarket Fair. But if only a new algorithm can break it and nobody's found one in decades, isn't 10% kinda high?"
+  }
+ },
+ {
+  "id": "2127420528118141405",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-11-30T15:12:34.000Z",
+  "text": "@Mattmaximo @AndrewCurran_ LOL whoops, didn't notice that",
+  "url": "https://x.com/hosseeb/status/2127420528118141405",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 269,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127410751388467340",
+   "text": "@hosseeb @AndrewCurran_ Haseeb, what are these color choices 😂 https://t.co/rMtpBIpYnH"
+  }
+ },
+ {
+  "id": "2127528811407233227",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-11-30T22:22:50.000Z",
+  "text": "@obchakevich_ Accurate",
+  "url": "https://x.com/hosseeb/status/2127528811407233227",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 167,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127113502896640500",
+   "text": "Most aura in stablecoin payments https://t.co/vOHgDkRhVt"
+  }
+ },
+ {
+  "id": "2127528841115807764",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-11-30T22:22:57.000Z",
+  "text": "RT @obchakevich_: Most aura in stablecoin payments https://t.co/vOHgDkRhVt",
+  "url": "https://x.com/hosseeb/status/2127528841115807764",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1492,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127113502896640500",
+   "text": "Most aura in stablecoin payments https://t.co/vOHgDkRhVt"
+  }
+ },
+ {
+  "id": "2127529479438209363",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-11-30T22:25:30.000Z",
+  "text": "@TheStalwart Please run for office",
+  "url": "https://x.com/hosseeb/status/2127529479438209363",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 354,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127462854840528926",
+   "text": "Sports gambling is speculation, with no economic value.\n\nBut NBA stats futures could be useful hedging instruments for people who do sports gambling, and therefore fulfills a real economic need."
+  }
+ },
+ {
+  "id": "2127531210276561233",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-11-30T22:32:22.000Z",
+  "text": "The brilliance of venture capital is it *forces* you to be a long-term investor.\n\nIt's not the investment itself that forces you. OpenAI secondaries are pretty liquid; early investors can take money off the table in most of their winners.\n\nBut to stay in the game, you must have a reputation for holding. Founders demand it. So you stay long, even when everything in you is screaming to derisk.\n\nVC forces you to tie yourself to the mast and see the investment through.\n\nAnd it's why VC is one of the only asset classes that, for the right manager in the right environment, can generate ridiculous returns in spite of human nature. Our natural instinct to derisk ends up being insanely costly in a domain like tech that is dominated by power laws.",
+  "url": "https://x.com/hosseeb/status/2127531210276561233",
+  "likes": 73,
+  "retweets": 4,
+  "replies": 15,
+  "quotes": 1,
+  "impressions": 10173,
+  "bookmarks": 25,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127092260869476651",
+   "text": "I think something this SALP letter represents is the implicit cultural tension between the street and the valley at the moment. In the valley, the bigger risk is missing a right tail outcome, and on the street the existential risk is getting caught in the left tail."
   }
  }
 ]

@@ -1,22 +1,202 @@
 [
  {
-  "id": "2127016605427069116",
+  "id": "2127350261404586380",
   "username": "ZeMariaMacedo",
   "username_canon": "ZeMariaMacedo",
   "type": "retweet",
-  "created_at": "2026-11-29T12:27:31.000Z",
-  "text": "RT @joshordonezzz: ICE arrested my wife &amp; she’s been in an ICE prison for the past 50 days. \n\n-She entered the U.S. legally\n- no criminal r…",
-  "url": "https://x.com/ZeMariaMacedo/status/2127016605427069116",
+  "created_at": "2026-11-30T10:33:21.000Z",
+  "text": "RT @koolkrypto223: The only analysts more cracked than @Delphi_Digital analysts are ex-Delphi analysts",
+  "url": "https://x.com/ZeMariaMacedo/status/2127350261404586380",
   "likes": 0,
-  "retweets": 1439,
+  "retweets": 8,
   "replies": 0,
   "quotes": 0,
-  "impressions": 706,
+  "impressions": 617,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2126841422922068056",
-   "text": "ICE arrested my wife &amp; she’s been in an ICE prison for the past 50 days. \n\n-She entered the U.S. legally\n- no criminal record\n- married to U.S.  citizen (me)\n- she’s born in Finland (a country in that Trump has publicly said that america needs more immigrants from “Nordic” https://t.co/12Ac05qVRA"
+   "id": "2127177434693091422",
+   "text": "The only analysts more cracked than @Delphi_Digital analysts are ex-Delphi analysts"
+  }
+ },
+ {
+  "id": "2127435029097959643",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "quote",
+  "created_at": "2026-11-30T16:10:11.000Z",
+  "text": "Big day for Delphi. For nearly a decade we've written research to make sense of where the world is going, first in crypto and for the last 2 years in AI and everything it's pulling forward: robotics, biotech, energy, BCI.\n\nMost of it sat behind a paywall. Today it's all free. https://t.co/8MX2ef2APf",
+  "url": "https://x.com/ZeMariaMacedo/status/2127435029097959643",
+  "likes": 116,
+  "retweets": 4,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 7910,
+  "bookmarks": 22,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127432061636247624",
+   "text": "Meet the new Delphi: All our research is now open, for everyone. \n\nBuilt for a world abundant in answers but scarce in conviction, Delphi is dedicated to understanding the defining technologies of our time, from crypto and AI to biotech and robotics. \n\nAsk less. Think deeper. https://t.co/8QtW4zZgzY"
+  }
+ },
+ {
+  "id": "2127437374170808648",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "reply",
+  "created_at": "2026-11-30T16:19:30.000Z",
+  "text": "Tbh when deep research tools came out I thought research was cooked. If anyone can generate a report on anything in 5 minutes, what's the point of a research firm?\n\nI've since completely changed my mind. When reports cost nothing to make, the scarce thing is judgement: knowing",
+  "url": "https://x.com/ZeMariaMacedo/status/2127437374170808648",
+  "likes": 28,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1332,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127435029097959643",
+   "text": "Big day for Delphi. For nearly a decade we've written research to make sense of where the world is going, first in crypto and for the last 2 years in AI and everything it's pulling forward: robotics, biotech, energy, BCI.\n\nMost of it sat behind a paywall. Today it's all free. https://t.co/8MX2ef2APf"
+  }
+ },
+ {
+  "id": "2127437459306791373",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "reply",
+  "created_at": "2026-11-30T16:19:50.000Z",
+  "text": "@Delphi_Digital big day",
+  "url": "https://x.com/ZeMariaMacedo/status/2127437459306791373",
+  "likes": 11,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 779,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127432061636247624",
+   "text": "Meet the new Delphi: All our research is now open, for everyone. \n\nBuilt for a world abundant in answers but scarce in conviction, Delphi is dedicated to understanding the defining technologies of our time, from crypto and AI to biotech and robotics. \n\nAsk less. Think deeper. https://t.co/8QtW4zZgzY"
+  }
+ },
+ {
+  "id": "2127448904920650176",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "quote",
+  "created_at": "2026-11-30T17:05:19.000Z",
+  "text": "My favourite philosopher ever, and it's not really close https://t.co/yGo3VPKofk",
+  "url": "https://x.com/ZeMariaMacedo/status/2127448904920650176",
+  "likes": 15,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2482,
+  "bookmarks": 13,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127093733850058857",
+   "text": "Randomly got hooked on this 700 page biography of Wittgenstein and he's safely one of the most interesting men to have ever lived https://t.co/l57UyOyyVz"
+  }
+ },
+ {
+  "id": "2127449013636968554",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "retweet",
+  "created_at": "2026-11-30T17:05:45.000Z",
+  "text": "RT @KSimback: Delphi remains my #1 source for deep, high quality research across emerging tech -  AI, robotics, bio, and what's still relev…",
+  "url": "https://x.com/ZeMariaMacedo/status/2127449013636968554",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 564,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127448453085118757",
+   "text": "Delphi remains my #1 source for deep, high quality research across emerging tech -  AI, robotics, bio, and what's still relevant in crypto\n\nExcited to see all the research now open and free for everyone! \n\nDo yourself a favor and sign up https://t.co/5OTaVwM0wZ"
+  }
+ },
+ {
+  "id": "2127455911673545111",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "reply",
+  "created_at": "2026-11-30T17:33:10.000Z",
+  "text": "@mdudas @Shaughnessy119 @anildelphi Appreciate the kind words sir 🙏",
+  "url": "https://x.com/ZeMariaMacedo/status/2127455911673545111",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 126,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127454501561049100",
+   "text": "one of those teams that has been getting better every day for a decade, awesome to see them sharing their research abundance with everyone \n\nlove to see @Shaughnessy119, @anildelphi and team continue winning - and helping you win! https://t.co/6DrDczojN0"
+  }
+ },
+ {
+  "id": "2127456883162124440",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "reply",
+  "created_at": "2026-11-30T17:37:01.000Z",
+  "text": "@connorking @3xliquidated https://t.co/D8wjvEPvgQ",
+  "url": "https://x.com/ZeMariaMacedo/status/2127456883162124440",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 48,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127442976007749979",
+   "text": "@3xliquidated you guys need to include the hivemind pod as a factor within your macro regime \n\nbc rn it has a directional hit rate of 100%"
+  }
+ },
+ {
+  "id": "2127461998132875632",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "reply",
+  "created_at": "2026-11-30T17:57:21.000Z",
+  "text": "@grant__gregory @anildelphi @YanLiberman Really appreciate the kind words sir 🙏 You guys absolutely crush it and are an inspiration to us, not just on the investment side but on the research front too!\n\nP.S. you tagged the wrong Ze hehe",
+  "url": "https://x.com/ZeMariaMacedo/status/2127461998132875632",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 122,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127458340196241904",
+   "text": "Investing is all about relationships. The Delphi story is prob the best full circle example I have of that\n\nFunny enough, I actually started my career interning with @anildelphi, @YanLiberman, and some of the OG Delphi team. They were utterly obsessed with BTC, ETH, and the https://t.co/qmEVKB780y"
+  }
+ },
+ {
+  "id": "2127503661840363835",
+  "username": "ZeMariaMacedo",
+  "username_canon": "ZeMariaMacedo",
+  "type": "reply",
+  "created_at": "2026-11-30T20:42:54.000Z",
+  "text": "@Grant__Gordon @Delphi_Digital Too kind sir! Been a pleasure to back you and learn from you over the last year",
+  "url": "https://x.com/ZeMariaMacedo/status/2127503661840363835",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 149,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127492693987061818",
+   "text": "Not enough people know @Delphi_Digital in AI land, but they will. These guys are brilliant. \n\nHave been invaluable thought partners in research, robotics, and building a firm. Glad they're getting more public! https://t.co/cCS4oLnGTP"
   }
  }
 ]

@@ -1,37 +1,51 @@
-# @a1lon9 — посты за 2026-11-30
+# @a1lon9 — посты за 2026-12-01
 
-Всего: 4
+Всего: 6
 
-## 2026-11-29 19:12 UTC · репост
+## 2026-11-30 18:41 UTC · репост
 
-RT @Pumpfun: Orderbooks are live on Pumpfun perps!
+RT @Pumpfun: Perps trading via the Pumpfun app has crossed $2,000,000,000 in volume!
 
-- Mark, mid and spread at a glance
-- Group levels by price step
-- Up to 20 levels a sid…
+Compete in the $1M Perps Open trading competition bef…
 
-❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 11551  
-https://x.com/a1lon9/status/2127118461549597104
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 11801  
+https://x.com/a1lon9/status/2127473188858916986
 
-## 2026-11-29 19:34 UTC · цитата
+## 2026-12-01 04:03 UTC · репост
 
-nice PNLs for the Top 10 in the $1,000,000 Perps Open! https://t.co/PnGnhHtpLW https://t.co/spPLv54eHK
+RT @CookerFlips: Moving all of my trading to Terminal &amp; the pump app from now on
 
-❤ 268 · 🔁 16 · 💬 142 · цитат 8 · просмотров 48103  
-https://x.com/a1lon9/status/2127124014606741653
+Since Pumpfun rewards are so good &amp; the social graph is o…
 
-## 2026-11-29 20:42 UTC · ответ
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 11482  
+https://x.com/a1lon9/status/2127614642595999745
 
-@Schoen_xyz it’s been really cool to see how many more traders on the app have been trading coins on other chains compared to a few months ago!
+## 2026-12-01 04:04 UTC · ответ
 
-❤ 106 · 🔁 4 · 💬 68 · цитат 1 · просмотров 6719  
-https://x.com/a1lon9/status/2127141167850504290
+@CookerFlips welcome!
 
-## 2026-11-29 20:42 UTC · репост
+❤ 67 · 🔁 1 · 💬 42 · цитат 0 · просмотров 3931  
+https://x.com/a1lon9/status/2127614673524547708
 
-RT @Schoen_xyz: been an incredibly enjoyable experience trading Elysium coins on the pumpfun app
+## 2026-12-01 04:08 UTC · репост
 
-Elsyium tokens pop up quite often on the…
+RT @Limfork: Pumpfun just gave me a +$7k stimmy for today’s calls
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 18053  
-https://x.com/a1lon9/status/2127141178416267290
+It’s simple, set up your profile, make others win calling out your fav c…
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 11782  
+https://x.com/a1lon9/status/2127615772344152120
+
+## 2026-12-01 04:09 UTC · репост
+
+RT @PumpfunEco: Just keep calling. https://t.co/At0ACZcgYD
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11668  
+https://x.com/a1lon9/status/2127616174527778875
+
+## 2026-12-01 04:11 UTC · ответ
+
+@zilxbt @sapijiju chills
+
+❤ 95 · 🔁 4 · 💬 55 · цитат 0 · просмотров 5094  
+https://x.com/a1lon9/status/2127616462810468556

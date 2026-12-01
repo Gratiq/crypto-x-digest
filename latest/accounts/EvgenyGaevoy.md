@@ -1,17 +1,33 @@
-# @EvgenyGaevoy — посты за 2026-11-30
+# @EvgenyGaevoy — посты за 2026-12-01
 
-Всего: 2
+Всего: 4
 
-## 2026-11-29 18:22 UTC · репост
+## 2026-11-30 14:10 UTC · цитата
 
-RT @PhilipDBunn: I think reading books is the best way to understand those books https://t.co/VuiEtTceZK
+Bomb Anthropic data centers for “briefing” iohk on this https://t.co/TuHseHsmNp
 
-❤ 0 · 🔁 86 · 💬 0 · цитат 0 · просмотров 1373  
-https://x.com/EvgenyGaevoy/status/2127106013216096423
+❤ 497 · 🔁 18 · 💬 11 · цитат 2 · просмотров 38674  
+https://x.com/EvgenyGaevoy/status/2127404982085550501
 
-## 2026-11-29 19:36 UTC · репост
+## 2026-11-30 14:25 UTC · пост
 
-RT @austincampbell: "Real estate will go to zero" is the most inside baseball totally wrong Silicon Valley "everything is computer" take po…
+Every week this year🤦‍♂️🤦‍♀️🤦 https://t.co/bQRCNx5Czo
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 1298  
-https://x.com/EvgenyGaevoy/status/2127124480636129336
+❤ 424 · 🔁 26 · 💬 13 · цитат 2 · просмотров 14131  
+https://x.com/EvgenyGaevoy/status/2127408769206239700
+
+## 2026-11-30 19:05 UTC · репост
+
+RT @NeerajKA: You don't have a 'right' to privacy. You have a right to use tools that protect your privacy. 
+
+The former mindset punishes c…
+
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 1197  
+https://x.com/EvgenyGaevoy/status/2127479157739393042
+
+## 2026-11-30 19:14 UTC · цитата
+
+i'm ready to be hurt again https://t.co/loH6lQjqvJ
+
+❤ 66 · 🔁 0 · 💬 5 · цитат 1 · просмотров 9222  
+https://x.com/EvgenyGaevoy/status/2127481383878541625

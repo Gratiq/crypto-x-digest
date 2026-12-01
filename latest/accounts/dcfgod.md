@@ -1,122 +1,303 @@
-# @dcfgod — посты за 2026-11-30
+# @dcfgod — посты за 2026-12-01
 
-Всего: 9
+Всего: 33
 
-## 2026-11-29 18:32 UTC · пост
+## 2026-11-30 09:44 UTC · репост
 
-As someone who seeded @ether_fi  in small size and added much larger ethereum:0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb size far higher than current prices, it's been interesting to watch the debate 
+RT @_ndigo: Lately I've been feeling extremely thankful for eth's quick pivot towards PQ hardening. I remember in 2024 when the beam chain…
 
-Have seen plenty of bear takes but almost no bullish takes... so wanted to explain why we haven't capitulated and think this goes far higher at some point in the near-mid term future
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1571  
+https://x.com/dcfgod/status/2127337982105722958
 
-This is a thread so its easy to share pics that support the points
+## 2026-11-30 09:50 UTC · цитата
 
-On the "$50M Buyback that never happened"
-- This was also our main fud and frustration before the etherfi summer call, but I honestly thought it was old news
-- They were doing the buybacks pretty aggressively but around april 1st they just stopped. I remember always complaining "is this some april fools joke??"
-- Then at the summer call they added programmatic buybacks so instead of being random the buybacks would be tied to revenue and growth
-- Now etherfi does buyback programmatically
-- Explained on the most recent investor call, they buy about $1.2M a month and that's just from card volume revenues
-- Borrow just crossed $50M and now a piece of borrow revenue will be redirected to buybacks
-- Future revenue lines like perps and their focus on arpu growth will also contribute to this as they happen next year
--On top of these buybacks, users are buying ETHFI and staking it for higher reward tiers. This outpaces buybacks by 5x even.
-- Yes this number is lower than 50M but it also means you can price in years of ongoing buybacks instead of one off vibes based, and it means they have something near 50M of cash in the bank to grow the business / use for special situations.
+The best bitcoin is ethereum https://t.co/UOWQfNNOGh
 
-❤ 166 · 🔁 15 · 💬 28 · цитат 4 · просмотров 24612  
-https://x.com/dcfgod/status/2127108431991509153
+❤ 175 · 🔁 5 · 💬 18 · цитат 0 · просмотров 8393  
+https://x.com/dcfgod/status/2127339421590802797
 
-## 2026-11-29 18:32 UTC · ответ
+## 2026-11-30 16:03 UTC · цитата
 
-Well, the buybacks don't matter because they emit ETHFI as cashback
-- This is the newest wave of fud and does have legs because it's not a one off thing
-- Metrics are all below but essentially the buyback amount and the amount users exit is roughly the same
-- Result makes the buybacks a wash
-- This isn't the greatest, but its completely fine as it's not a negative flywheel where growing cash means increased sell pressure on ethfi holders like the timeline wants you to believe
-- Include the amount of ETHFI these same users bought to get higher tiers, and you're way above the amount emitted for cashback
-- Many crypto investors seem to still be unacquainted with how tech businesses grow fast, but the idea is you can spend a bit more upfront to acquire users to profit off them later
-- Cheap early uber rides is the famous example, but even today, do you think openai is profitable on your chatgpt subscription? no. But it's a loss leader to win data, brand, users, api subscribers, etc. 
-- Cash isn't exactly like that, but it's why I'm totally ok with them being aggressive with cashback to win users now 
-- The alternative is giving less cashback and perhaps not winning as many users, this is boring. Nobody is here to build a $400M outcome, to billionize they must grow aggressively.
-- Overtime as these users become perps users, vault depositors, borrowers, business / family card users, stock holders, they will create revenue expansion which can deliver buybacks that outside cashback (more on this in next tweet)
+Translation: derive oi has now surpassed lighter and is 2nd only to hyperliquid
 
-❤ 35 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2413  
-https://x.com/dcfgod/status/2127108436303204406
+It has no investor vests left, does buybacks with half of revenues, and trades at a fraction of the lighter fdv
 
-## 2026-11-29 18:32 UTC · цитата
+Note: dcf cap holds base:0x9d0e8f5b25384c7310cb8c6ae32c8fbeb645d083 https://t.co/yTdExvgVAM
 
-How do we get a multi bn token
-Highly recommend watching the most recent investor call as they explain it clearly: https://t.co/89sB1b17v7
+❤ 215 · 🔁 9 · 💬 18 · цитат 3 · просмотров 16833  
+https://x.com/dcfgod/status/2127433286616252844
 
-1) They are outpacing growth rates of every competitor that's larger than them, and both have raised rounds at multiples higher than the ethfi fdv. They already flipped KAST and will flip redot pay.
+## 2026-11-30 16:06 UTC · пост
 
-2) They dont even see these crypto cards as their competition, but instead tradfi local banks and neobanks. They have higher cashback, higher usd earning rates, better security and insurance, and more offerings than any other option in places like Brazil. 
+His name was @gametheorizing 
 
-This is why they just added direct spending in local currency (0 fx), 0% deposit fees, and support for the currencies like BRL directly. 
+(Beautiful chart from @definedfi) https://t.co/l8qfMXHOwg
 
-We don't see these things on CT because most of us are load in usdc and buy gta6 or whatever... but as they market to non crypto users the opportunity for growth is insane
+❤ 78 · 🔁 0 · 💬 4 · цитат 0 · просмотров 7312  
+https://x.com/dcfgod/status/2127434109597388820
 
-3) It's a very clear picture to getting to $1b revenue. It's often very hard to find a business that can even do this in the first place, or a team that knows exactly how to get there. Here it's clear - they make $700 per user now and have 50k users. By end of next year with the new product lines they expect to be at $950 per user with 150k users. That would translate to $150M/y rev. A very doable task given how they grew / executed this year. Then to 1b is just about getting the 150k users to 1M.
+## 2026-11-30 16:10 UTC · цитата
 
-4) There is 0 investor overhang, the token is basically fully diluted, and the team is still here grinding their asses off... clearly this isn't a equity rug or they'd be operating much differently. We have memecoins and projects with far higher emissions / lower revenues trading at higher valuations.... it's not a product with no users, you can see 450k transactions happening on chain every single week... thats 1 tx per second and at the current rate they'll do over $2b volume next year.
+Banger after banger https://t.co/yTdk73uEL5
 
-Yes @MikeSilagadze comparing his buyback to the hyperliquid one was a bit retardio as ethfi doesn't burn what they buyback... but there are hyperliquid like elements here. 
+❤ 73 · 🔁 2 · 💬 4 · цитат 0 · просмотров 5153  
+https://x.com/dcfgod/status/2127435187177062833
 
-Not every project can yeet 100% of revenues into buybacks... Compare to $VVV - it's $2b+ fdv with tiny buybacks and emissions that way outsize them. But the token is doing just fine even with the actual equity rug.
+## 2026-11-30 16:17 UTC · пост
 
-A team using crypto rails to compete with behemoths far larger than them, growing faster than ever, with excellent metrics, and true PMF. This is the future I want to see for every token - projects like this winning is what makes crypto grow up and that's where we're gonna bet.
+The ticker was in fact 000660
 
-Overall if you're holding ethfi on perps, you probably feel some pain as you're paying levered funding rates expecting a quick flip. But spot and staked is nice, take a mid term view, believe in cryptos first instance of PMF outside of gambling, watch the charts rip, collect staking rewards, and hopefully wagmi.
+❤ 20 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4814  
+https://x.com/dcfgod/status/2127436798800650478
 
-❤ 34 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2742  
-https://x.com/dcfgod/status/2127108440283664662
+## 2026-11-30 17:15 UTC · цитата
 
-## 2026-11-29 18:40 UTC · ответ
+🍆 https://t.co/3TfakgorEf
 
-Oh and completely forgot to mention the @Lighter_xyz integration
+❤ 38 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3578  
+https://x.com/dcfgod/status/2127451339211084118
 
-@vnovakovski was literally on the last investor call talking about it
+## 2026-11-30 17:15 UTC · ответ
 
-Basically all my IRL friends trade equities with their bank account 
+@rambo_xbt @Lighter_xyz their users learn about options and all boats rise
 
-Now these 50k users see etherfi as their bank... unlocking perps trading for them is a massive opportunity for both lighter and etherfi
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 334  
+https://x.com/dcfgod/status/2127451473378492752
 
-It's also a great revenue comparison as the two projects basically make the same revenue but ethfi trades at 1/5th the fdv with no incoming vests
+## 2026-11-30 18:17 UTC · ответ
 
-Just because they use their buybacks for cashback to fuel growth? Nah, seems like an opportunity gap
+@alexlmercer Factor in growth
 
-❤ 24 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1595  
-https://x.com/dcfgod/status/2127110428346191908
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 235  
+https://x.com/dcfgod/status/2127467151347126557
 
-## 2026-11-29 18:44 UTC · ответ
+## 2026-11-30 18:33 UTC · цитата
 
-@CloutedMind @ether_fi correct
+ATH all around - this is pure pmf and that’s why we basically hold them all
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 642  
-https://x.com/dcfgod/status/2127111495465021484
+ethereum:0x57e114b691db790c35207b2e685d4a43181e6061 plasma:native ethereum:0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb https://t.co/mcMtsIwQ3Q
 
-## 2026-11-29 18:55 UTC · репост
+❤ 53 · 🔁 1 · 💬 10 · цитат 0 · просмотров 7403  
+https://x.com/dcfgod/status/2127471107913724138
 
-RT @hantengri: fuck everyone who made it big off this industry and still keeps shitting on it
+## 2026-11-30 18:35 UTC · репост
 
-❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 1430  
-https://x.com/dcfgod/status/2127114270232269284
+RT @josefabregab: EtherFi this, EtherFi that.
 
-## 2026-11-29 19:12 UTC · репост
+Things I'm paying attention to:
 
-RT @MikeSilagadze: I’m going to post an explainer on how the buybacks work and how they scale along with @ether_fi growth and go way higher…
+- Weekly card revenue made a new ATH
+- Weekly spend made a…
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 1423  
-https://x.com/dcfgod/status/2127118635911238138
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1383  
+https://x.com/dcfgod/status/2127471614053011951
 
-## 2026-11-30 02:11 UTC · репост
+## 2026-11-30 18:36 UTC · ответ
 
-RT @ryanzarick: We’re sharing a final research release in advance of Zero’s launch tomorrow - a second path to quantum resistance with a ha…
+@hyeon__dev Broken
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 1119  
-https://x.com/dcfgod/status/2127224059645821159
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 534  
+https://x.com/dcfgod/status/2127471872380199219
 
-## 2026-11-30 06:11 UTC · репост
+## 2026-11-30 18:39 UTC · ответ
 
-RT @fede_intern: it’s obvious that @ethereum is one of the few lighthouses in this mess we call civilization. its relentless work and willi…
+@hyeon__dev Been tryna fix this the metrics were half as good and the prices were twice as high
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 829  
-https://x.com/dcfgod/status/2127284366938423473
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 123  
+https://x.com/dcfgod/status/2127472629493956857
+
+## 2026-11-30 18:41 UTC · ответ
+
+This is the user acquisition phase - as long as it’s be I’m pretty happy even small burn 
+
+Next is the revenue expansion phase 
+
+Etherfi has already shown numbers can crush even with a far worse Black Friday offering than others
+
+Now add borrowing growth, stock trading, fees on their lighter collab, etc. 
+
+Think about how banks give lots of upfront bonus for signups
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 176  
+https://x.com/dcfgod/status/2127473173411287543
+
+## 2026-11-30 18:50 UTC · цитата
+
+“A standard model for not getting equity rugged is yet to be figured out. We're working on it.”
+
+Strongly disagree that ethereum:0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb token is a token vs equity dual setup purposeful rug 
+
+From day 0 I’ve not one heard the team say a peep about equity value and seems to only care for the token 
+
+This fud point will be crushed in due time
+
+Note: dcf cap holds ethereum:0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb
+
+❤ 52 · 🔁 0 · 💬 7 · цитат 0 · просмотров 5674  
+https://x.com/dcfgod/status/2127475384317071569
+
+## 2026-11-30 19:12 UTC · ответ
+
+@DegenPolyKhan roughly... buybacks = amt ethfi exited / sold by cashback
+
+so if cash scales and ethfi given grows, then buybacks grow to match it anyway 
+
+why would you invest in openai to subsidize people's cheap retail subscriptions?
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 142  
+https://x.com/dcfgod/status/2127480924875219219
+
+## 2026-11-30 19:20 UTC · ответ
+
+@MonetSupply @BlockworksData
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 332  
+https://x.com/dcfgod/status/2127483007540117903
+
+## 2026-11-30 20:11 UTC · цитата
+
+As bitcoin goes down the miners become less profitable
+
+They have to sell all their rewards to cover staking costs and some even stop mining all together 
+
+The network is less secure and as each halving happens more and more need to dropoff unless bitcoin price goes up
+
+Meanwhile the core offering is “nothing changes” but in the face of AI and quantum that becomes a looming doomsday 
+
+The solution is a store of value which is years into cracking the quantum puzzle, that has no mining problems, isn’t competitive with ai, retains the best of bitcoin (transferability, storage, fungibility), and is actually useful for smart contracts 
+
+The best bitcoin is ethereum
+
+❤ 134 · 🔁 7 · 💬 18 · цитат 2 · просмотров 13369  
+https://x.com/dcfgod/status/2127495649872781427
+
+## 2026-11-30 20:20 UTC · ответ
+
+@jdorman81 But they are growing faster than the underlying assets
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 385  
+https://x.com/dcfgod/status/2127497997890314656
+
+## 2026-11-30 20:29 UTC · цитата
+
+Its true this is such a cursed income bracket
+
+The actual giga rich people aren't drawing incomes, mostly make money from cap gains, and aren't spending 12 hour days working a doctor/lawyer/dentist/finance job away from their families
+
+Meanwhile these are the absolute hardest https://t.co/Wm9ltGStr8
+
+❤ 2258 · 🔁 74 · 💬 59 · цитат 4 · просмотров 214481  
+https://x.com/dcfgod/status/2127500400219881779
+
+## 2026-11-30 20:31 UTC · ответ
+
+@tulipking I feel too uneducated to give you a good answer, and too afraid to bid size
+
+❤ 11 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1314  
+https://x.com/dcfgod/status/2127500775635239321
+
+## 2026-11-30 20:38 UTC · репост
+
+RT @binji_x: @andyyy @ethlabs_org Yes and we’re ready to communicate. Happy to answer this and any hard question within my domain live. 
+
+E…
+
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1344  
+https://x.com/dcfgod/status/2127502439498862751
+
+## 2026-11-30 20:40 UTC · ответ
+
+ruh roh https://t.co/cQIyQpFJac
+
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1018  
+https://x.com/dcfgod/status/2127503041675059375
+
+## 2026-11-30 20:42 UTC · цитата
+
+The ai guys used a single 4 year cycle quite well
+
+Inspiring https://t.co/t65buNvSCQ
+
+❤ 53 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4967  
+https://x.com/dcfgod/status/2127503586452275555
+
+## 2026-11-30 21:04 UTC · пост
+
+When Claude came for artists, I said nothing, because I wasn't an artist.
+
+When Claude came for software engineers, I said nothing, because I wasn't a software engineer.
+
+When Claude came for legal work, I said nothing, because I wasn't a lawyer.
+
+Then Claude came for encryption,
+
+❤ 112 · 🔁 7 · 💬 8 · цитат 0 · просмотров 8108  
+https://x.com/dcfgod/status/2127509096370995269
+
+## 2026-11-30 22:32 UTC · пост
+
+Everyone’s looking for a reason not to bid
+
+Try believing in something
+
+❤ 93 · 🔁 6 · 💬 6 · цитат 0 · просмотров 4259  
+https://x.com/dcfgod/status/2127531291159801958
+
+## 2026-11-30 22:32 UTC · репост
+
+RT @Nomaticcap: pgai27 for ethereum:native 
+
+"We think Ethereum can become post-quantum and (plausibly) post-AI in 2027: pqai27"
+
+-Ethlabs…
+
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 1228  
+https://x.com/dcfgod/status/2127531340367319437
+
+## 2026-11-30 23:11 UTC · ответ
+
+@zaheerebtikar Amazing work 
+
+Trillions (in volume this time)
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 326  
+https://x.com/dcfgod/status/2127540939543736806
+
+## 2026-11-30 23:19 UTC · цитата
+
+ANTHROPIC SAYS RESULTS DO NOT HAVE REAL-WORLD CONSEQUENCES
+
+Jfc r u serious we went to 0 for nothing? https://t.co/daGmGUL8nr
+
+❤ 121 · 🔁 3 · 💬 7 · цитат 0 · просмотров 6330  
+https://x.com/dcfgod/status/2127543012528132238
+
+## 2026-11-30 23:25 UTC · цитата
+
+moon literally everything https://t.co/HPMQyFsWXR
+
+❤ 184 · 🔁 5 · 💬 1 · цитат 0 · просмотров 19093  
+https://x.com/dcfgod/status/2127544481935401366
+
+## 2026-11-30 23:46 UTC · репост
+
+RT @koolkrypto223: Anyone who's talked to me about on chain options knows I've obnoxiously harped on about how big an unlock Derive V3 vaul…
+
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 1079  
+https://x.com/dcfgod/status/2127549851231818207
+
+## 2026-12-01 02:10 UTC · репост
+
+RT @DeFi_Dad: Rumor is Ethereum PQ devs and researchers are working harder than ever to be sure ethereum:native is the first pq SoV token.…
+
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 1059  
+https://x.com/dcfgod/status/2127586223170691227
+
+## 2026-12-01 02:28 UTC · репост
+
+RT @DeriveXYZ: $5B in notional volume in a single month. A new record for Derive.
+
+Volatile markets are when traders need options most, and…
+
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 1045  
+https://x.com/dcfgod/status/2127590579366408535
