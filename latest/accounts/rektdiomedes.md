@@ -1,835 +1,369 @@
-# @rektdiomedes — посты за 2026-12-01
+# @rektdiomedes — посты за 2026-12-02
 
-Всего: 89
+Всего: 48
 
-## 2026-11-30 19:35 UTC · ответ
+## 2026-12-01 16:13 UTC · пост
 
-@bowtied_nerd Nice! Love it man :) Bettas are beautiful...
+If I could go long the 'Van Life' phenomenon I would totally do so...
 
-I was a huge aquarium fish nerd as a kid... would love to get back into them eventually :)
+Really think this is going to 50x in the coming years...
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
-https://x.com/rektdiomedes/status/2127486593313214578
+Just seems increasingly +EV for a growing chunk of the population... especially if you're young and single... https://t.co/cdlPHby4iW
 
-## 2026-11-30 19:57 UTC · пост
+❤ 90 · 🔁 5 · 💬 36 · цитат 1 · просмотров 5085  
+https://x.com/rektdiomedes/status/2127798181295448399
 
-Crypto + Macro Stuff I'm Looking At Today
+## 2026-12-01 18:02 UTC · ответ
 
-...
+@simpleabcde Interesting... where did you do it if you don't mind me asking? Like what country/region?
 
-- $QQQ back up to $660
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 133  
+https://x.com/rektdiomedes/status/2127825758399697055
 
-- Crypto still in goblintown
+## 2026-12-01 18:03 UTC · ответ
 
-- $XTEN airdrop/TGE today 
+@dlannin05 @simpleabcde Yeah one of the huge problems with tiny houses was there really wasn't anywhere to park them... at least in US... because of weird jurisdictional stuff where they didn't count as manufactured homes but also didn't count as RV's and etc...
 
-- $VAR airdrop/TGE still on horizon
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 41  
+https://x.com/rektdiomedes/status/2127825940528971963
 
-- Bunch of jobs reports and ISM Manufacturing data coming out this week
+## 2026-12-01 18:03 UTC · ответ
 
-- Fed hike odds for Dec 9th at 95%
+@FranklinBobMor1 Lol
 
-- Anthropic apparently set to announce that it has discovered a way to "break" advanced encryption designed to withstand attacks from quantum computers, according to The Guardian (reported by Kobeissi a little while ago)
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
+https://x.com/rektdiomedes/status/2127826025933615143
 
-- Rune Christensen says he is "very close" to finalizing $SKY sales to institutional holders to pay down stUSDS debt
+## 2026-12-01 18:04 UTC · ответ
 
-- Binance fully lifts post-hack withdrawal suspension
+@0xAero8 Right?
 
-- $WLFI turmoil continues
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 82  
+https://x.com/rektdiomedes/status/2127826249795932526
 
-- SpaceX and Tesla in 'advanced talks' re: merger
+## 2026-12-01 18:07 UTC · ответ
 
-- Binance opening access to 1000+ Hong Kong listed stocks and ETF's
+@thehaiduk I would LOVE to go to NZ someday man...
 
-- Morgan Stanley says Fed hiking odds overestimated, time to long stocks
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 93  
+https://x.com/rektdiomedes/status/2127827017412559204
 
-- MSCI removing Strategy and Metaplanet from key indeces effective as of today's close
+## 2026-12-01 18:08 UTC · ответ
 
-- Mezzanine_Fi launching its second official market (The Onre Optimizer) on Dec 7th (link below)
+@sodnjm Very nice :)
 
-- US real estate still struggling immensely... no big crash like the Burry-LARPers predicted... but 41.2% of all US active listings have had price cuts per HousingWire...
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 65  
+https://x.com/rektdiomedes/status/2127827086219915570
 
-- Credit card and auto lodelinquencyan  almost back to 2010 GFC high's 
+## 2026-12-01 18:09 UTC · ответ
 
-- Crypto's "crisis of faith" continues
+@ClBlockchain Have you done it before? 
 
-- Chamath posts "Bitcoin to zero" article (is this a bottom signal?)
+It seems like it would be awful anywhere cold but if you could just park near the beach or in nature all day would be nice...
 
-- Leopold Aschenbrenner releases 160 page investor letter... whole thing sounds kinda ridiculous to me ("real estate going to zero") and like a long pitch for Anthropic, but is certainly provoking a lot of interesting conversation
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 139  
+https://x.com/rektdiomedes/status/2127827382773928255
 
-- Speaking of Anthropic, am seeing more and more concern about how incredibly weird Dario and the other people running it are, and also more and more reports of Claude sabotaging work (although $ANT is up 22% from IPO price interestingly)
+## 2026-12-01 18:09 UTC · ответ
 
-- Jensen Huang faces closed-door questioning by US House of Representatives tomorrow and will publicly testify before the Senate Banking Committee on Thursday
+@AlexBirgSM 💯
 
-- Also- interestingly- $NVDA is apparently looking at replacing its board, due to criticism over how they handled the whole Jensen resignation stuff
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 68  
+https://x.com/rektdiomedes/status/2127827479499059598
 
-- In Spain, Nunez Feijoo will lead new coalition gov made up of People's Party and Vox, after Pedro Sanchez defeated
+## 2026-12-01 18:10 UTC · ответ
 
-- Interesting stat that YZi Labs actually invested more into robotics startups than crypto ones the last two years... (link below)
+@baldmanworkng @Pickle_cRypto 🤝
 
-- Continued speculation on metricxyz points farming best practices (link below)
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 27  
+https://x.com/rektdiomedes/status/2127827589721145467
 
-Conclusion
+## 2026-12-01 18:10 UTC · ответ
 
-Another day in brypto lads!
-
-Remember that we have one month left in the year, so make sure to go through your wallets and sell old coins and dust that have gone down in value alot for tax harvesting purposes (to offset your gains basically). 
-
-I never did this in past years and probably could have saved quite a bit of money if I did, so learn from my mistake :)
-
-But yeah... a new year is on the horizon lads...
-
-Let's finish this one strong and stack some massive W's in 2027 💪
-
-❤ 57 · 🔁 8 · 💬 24 · цитат 2 · просмотров 4144  
-https://x.com/rektdiomedes/status/2127492208341500248
-
-## 2026-11-30 20:12 UTC · цитата
-
-New @mezzanine_fi vault mentioned above:
-
-https://t.co/hRiwUMw2W7
-
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 239  
-https://x.com/rektdiomedes/status/2127495983374491737
-
-## 2026-11-30 20:13 UTC · цитата
-
-@mezzanine_fi Continued talk on metricxyz farming best practices...
-
-From @NPC_68 (make sure to give him a follow!)
-
-https://t.co/8jbiJW3qJR
-
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 206  
-https://x.com/rektdiomedes/status/2127496332596097327
-
-## 2026-11-30 20:17 UTC · цитата
-
-@mezzanine_fi @NPC_68 Interesting aforementioned stat re: YZi... 
-
-2025-2026 investments were apparently $242M into robotics across just 6 ventures vs $224M into crypto across 87 ventures...
-
-h/t my man @Tyler_Did_It's fantastic 'Morning Minute': 
-
-https://t.co/y1ufQU28uj
-
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 171  
-https://x.com/rektdiomedes/status/2127497166457377018
-
-## 2026-11-30 20:18 UTC · цитата
-
-@mezzanine_fi @NPC_68 @Tyler_Did_It Newest SWC 💪
-
-https://t.co/LSQXip2NpZ
-
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 169  
-https://x.com/rektdiomedes/status/2127497416916258983
-
-## 2026-11-30 20:19 UTC · цитата
-
-@mezzanine_fi @NPC_68 @Tyler_Did_It Interesting note from the legend @safetyth1rd re: Rabby/DeBank adding a lot of old contracts and etc... 
-
-Good time to inventory your holdings too w it being the end of the year...
-
-https://t.co/Go9yFc1PvD
-
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 159  
-https://x.com/rektdiomedes/status/2127497827505061984
-
-## 2026-11-30 20:20 UTC · цитата
-
-@mezzanine_fi @NPC_68 @Tyler_Did_It @safetyth1rd Wisdom from @reisnertobias:
-
-https://t.co/CRbbLd0ikL
-
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 150  
-https://x.com/rektdiomedes/status/2127498022682796059
-
-## 2026-11-30 20:22 UTC · цитата
-
-@mezzanine_fi @NPC_68 @Tyler_Did_It @safetyth1rd @reisnertobias And finally... 
-
-DO NOT NEGLECT YOUR SLEEP ANON!
-
-Literally most foundational variable in health and self-improvement...
-
-h/t my bros @QuotableCrypto and @0xSalazar 💪
-
-https://t.co/bFEz76qVWH
-
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 421  
-https://x.com/rektdiomedes/status/2127498443664847210
-
-## 2026-11-30 20:22 UTC · цитата
-
-@mezzanine_fi @NPC_68 @Tyler_Did_It @safetyth1rd @reisnertobias @QuotableCrypto @0xSalazar Linking back to first tweet below...
-
-Please RT if you enjoyed! :)
-
-https://t.co/pFr4TVSjuG
-
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 415  
-https://x.com/rektdiomedes/status/2127498591879286957
-
-## 2026-11-30 20:23 UTC · ответ
-
-@sodnjm Lol exquisite image my good sodnj 🤝
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
-https://x.com/rektdiomedes/status/2127498762352492948
-
-## 2026-11-30 21:31 UTC · репост
-
-RT @VladKent2018: My bro dropped a whole macro thesis🤯
-
-The cherry on top: the same guy who says gold is going to zero is now writing 160 p…
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1037  
-https://x.com/rektdiomedes/status/2127515970960789647
-
-## 2026-11-30 21:32 UTC · ответ
-
-@VladKent2018 Appreciate ya Nemo 💪🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 73  
-https://x.com/rektdiomedes/status/2127516080604074105
-
-## 2026-11-30 21:32 UTC · ответ
-
-@NPC_68 🤝
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
-https://x.com/rektdiomedes/status/2127516161474539806
-
-## 2026-11-30 21:33 UTC · репост
-
-RT @0xCheeezzyyyy: 1/ Building an ecosystem is one thing, but establishing one that can sustainably finance + reinforce its own growth is a…
-
-❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 980  
-https://x.com/rektdiomedes/status/2127516400797323742
-
-## 2026-11-30 21:33 UTC · ответ
-
-@0xCheeezzyyyy @Mantle_Official Beautiful work Cheezy LFG 💪
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 54  
-https://x.com/rektdiomedes/status/2127516450281714144
-
-## 2026-11-30 21:34 UTC · ответ
-
-@BreakeyLachlan Oh man... IDK... too many good ones to mention :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 25  
-https://x.com/rektdiomedes/status/2127516744176820711
-
-## 2026-11-30 21:35 UTC · репост
-
-RT @joshthedoyen: hey, i'm jj. for 2+ years i made a mistake a lot of founders make. i went completely quiet, locked myself in a room to bu…
-
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 963  
-https://x.com/rektdiomedes/status/2127517002763997298
-
-## 2026-11-30 21:36 UTC · ответ
-
-@joshthedoyen 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 49  
-https://x.com/rektdiomedes/status/2127517038101033027
-
-## 2026-11-30 21:39 UTC · ответ
-
-@thehaiduk Fascinating parallel man... 
-
-I suppose in Tony's case he was right... but the same time... he was also a part of the very last manifestation of the Italian mob in America... it is totally non-existent today, so at least he got to be a part of the 'last hurrah'... 
-
-Will crypto
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 32  
-https://x.com/rektdiomedes/status/2127517822314033500
-
-## 2026-11-30 21:41 UTC · ответ
-
-@thehaiduk Oh also - re: a 'personal brand' in general... I don't think you've missed the mark at all... indeed if I was starting from scratch today I would immediately start posting like crazy on here... I think Twitter and social media are only going to go up in importance in the coming
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 25  
-https://x.com/rektdiomedes/status/2127518351979405637
-
-## 2026-11-30 21:41 UTC · ответ
-
-@rktbay https://t.co/imVM42txaa
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
-https://x.com/rektdiomedes/status/2127518476197929030
-
-## 2026-11-30 21:42 UTC · ответ
-
-@sodnjm @Walter_Su11ivan Well said sodnj 🤝
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 29  
-https://x.com/rektdiomedes/status/2127518749905264955
-
-## 2026-11-30 21:44 UTC · ответ
-
-@2crookedpinkies :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
-https://x.com/rektdiomedes/status/2127519057490444431
-
-## 2026-11-30 21:44 UTC · ответ
-
-@0xgodzubby Let's get it zubby 💪
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
-https://x.com/rektdiomedes/status/2127519137190834561
-
-## 2026-11-30 21:45 UTC · ответ
-
-@DanDeFiEd Beastly man 💪
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 68  
-https://x.com/rektdiomedes/status/2127519446747009232
-
-## 2026-11-30 21:46 UTC · ответ
-
-@0xbags Nothing more peaceful than looking out at the water man :)
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
-https://x.com/rektdiomedes/status/2127519584223637753
-
-## 2026-11-30 21:46 UTC · репост
-
-RT @0xbags: few things better then sitting by the water and just letting time drift by https://t.co/vKBh9Ob1fl
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 942  
-https://x.com/rektdiomedes/status/2127519596748169335
-
-## 2026-11-30 21:46 UTC · ответ
-
-@0xDevinG https://t.co/0pB0DG4a6t
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 78  
-https://x.com/rektdiomedes/status/2127519765854126277
-
-## 2026-11-30 21:50 UTC · ответ
-
-I lived in rural areas for like the first 60% of my life and I remember the first time I moved to a decent-sized area just being overwhelmed by the feel of 'economic opportunity'.... 
-
-Just like driving around and thinking about all the different businesses I could start...
-
-We like to glorify living way out in nature or in old-school 'small towns' but it can be really stifling in a lot of ways to do so...
-
-I think sweet spot is like medium-sized area 30-60 minutes outside major city... (at least in the US right now)
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 163  
-https://x.com/rektdiomedes/status/2127520583491653859
-
-## 2026-11-30 21:50 UTC · ответ
-
-@CryptoJonesRC Gm Jonesy 💪 https://t.co/mU8yiza95C
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
-https://x.com/rektdiomedes/status/2127520751720759750
-
-## 2026-11-30 21:55 UTC · ответ
-
-@crypto_linn They don't know the glorious truth of we're-so-back-ism... https://t.co/NfyX1fHjOT
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 190  
-https://x.com/rektdiomedes/status/2127521922426749025
-
-## 2026-11-30 21:56 UTC · ответ
-
-@345marcel Is one reason I love combat sports training is it literally burns so many calories I can basically eat anything I want... 
-
-I just gorge myself constantly and still never gain weight its incredible :)
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 524  
-https://x.com/rektdiomedes/status/2127522279336837132
-
-## 2026-11-30 21:58 UTC · ответ
-
-@2crookedpinkies :)
+@block_ecologist @Pickle_cRypto Either that or I just love kids books ;)
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 28  
-https://x.com/rektdiomedes/status/2127522648137851142
+https://x.com/rektdiomedes/status/2127827672114078034
 
-## 2026-11-30 21:59 UTC · ответ
+## 2026-12-01 18:11 UTC · ответ
 
-@MetaCvx I really can't believe we're getting to accumulate it at $12 right now man... it almost feels like stealing or something...
+@thegthunderbolt @Pickle_cRypto https://t.co/IWc0IpAldd
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 76  
-https://x.com/rektdiomedes/status/2127522961783505111
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 26  
+https://x.com/rektdiomedes/status/2127827836530720995
 
-## 2026-11-30 22:02 UTC · ответ
+## 2026-12-01 18:11 UTC · ответ
 
-@anzep13 Rest In Peace sweet $OHM forks... https://t.co/LSeKZrzMdp
+@VladKent2018 Nice - will be checking later tonight! :)
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 144  
-https://x.com/rektdiomedes/status/2127523700475859267
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 35  
+https://x.com/rektdiomedes/status/2127828045432033426
 
-## 2026-11-30 22:02 UTC · ответ
+## 2026-12-01 18:12 UTC · ответ
 
-@itstheghost Yup used to watch it with my dad :)
+@kphhfc @Pickle_cRypto 🤝
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
-https://x.com/rektdiomedes/status/2127523796911349944
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 35  
+https://x.com/rektdiomedes/status/2127828142832193894
 
-## 2026-11-30 22:08 UTC · ответ
+## 2026-12-01 18:12 UTC · ответ
 
-@dcfgod They're also the only folks in society without socialized medicine (Medicaid and Medicare) yet they pay virtually all the taxes to support it... 
+@Pickle_cRypto :)
 
-Even more so with small business owners as they aren't getting employer healthcare (which is heavily subsidized via tax advantages)..
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
+https://x.com/rektdiomedes/status/2127828240362545600
 
-❤ 111 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6467  
-https://x.com/rektdiomedes/status/2127525323202023441
+## 2026-12-01 18:13 UTC · ответ
 
-## 2026-11-30 22:10 UTC · ответ
-
-@200milxp Could not imagine not spending at least several hours alone each day 🤝
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
-https://x.com/rektdiomedes/status/2127525620494037258
-
-## 2026-11-30 22:12 UTC · ответ
-
-@blocmates On the bright side... the more they all hike now, the more they're going to have to cut on the other side :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 118  
-https://x.com/rektdiomedes/status/2127526117456466293
-
-## 2026-11-30 22:12 UTC · ответ
-
-@andyyy 💯
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 92  
-https://x.com/rektdiomedes/status/2127526299577270580
-
-## 2026-11-30 22:13 UTC · ответ
-
-@0xAlaric :)
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
-https://x.com/rektdiomedes/status/2127526408935088287
-
-## 2026-11-30 22:17 UTC · ответ
-
-@patfscott Grea work brother 🤝
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 276  
-https://x.com/rektdiomedes/status/2127527500477858243
-
-## 2026-11-30 22:17 UTC · ответ
-
-@patfscott Great*
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 259  
-https://x.com/rektdiomedes/status/2127527543154565616
-
-## 2026-11-30 22:18 UTC · ответ
-
-@crypto_linn https://t.co/XFIOHBNvmN
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 104  
-https://x.com/rektdiomedes/status/2127527799854645725
-
-## 2026-11-30 22:53 UTC · цитата
-
-This looks like a boring governance vote but its actually quite interesting...
-
-(and further ammunition for my theory that @Mantle_Official ends up being the surprise winner among all the 2022-era L2's in the end)
-
-When I wrote about that thesis the other day it was regarding Mantle's success in RWA's since pivoting in that direction...
-
-But the below vote (and MIP-35 as well) point to something equally significant, which is that Mantle actually reached cash break-even last year, and is a rare success story in this regard compared to most of their peers...
-
-As we know, most L2's are famous for losing money...
-
-They attract attention and TVL via airdrops and token emissions, but once the excitement dies down they are massively cashflow negative... 
-
-Mantle is proving a radical exception to this though. 
-
-Last budget year (Q3 2025-Q2 2026), Mantle made $18M revenue and spent $17.11M (in USD terms). 
-
-Most of that revenue came from yield on their massive $2.5B treasury - not token sales or anything short-term or -EV.  
-
-And... starting this year (Q3 2026-Q2 2027)... expenditures/budgets have been lowered just under 25% on the spending side. 
-
-And on the revenue side there continues to be the earnings from the treasury, but also all sorts of tangential reasons to be quite bullish...
-
-I would say the foremost of these is the arrival of mStocks, stemming from Mantle's status as the on-chain manifestation/partner/etc of Bybit. 
-
-Again, Mantle:Bybit is the same as BSC:Binance or Base:Coinbase...
-
-And thus Mantle becomes the onchain home for mStocks (the new tokenized stonks issued by Halo Prime (see below) offered on Bybit, which are also going to have massive utility within the onchain Mantle ecosystem). 
-
-Anyway... as always... I hold a ton of $MNT and they are a long-term partner of ours at @thedailydegenhq - this post is me explicity banging the drum and pumping my bags and etc etc etc... but I think its impossible to ignore the significance of the above...
-
-While the vast majority of L2's are ghost towns or in the midst of shutting down, Mantle is stacking massive W's and set up for an extremely bullish 2027...
-
-But yeah - will link to more info below - there's been a bunch of additional positive news the last couple weeks as well and a whole bunch of bullish developments to touch on :)
-
-❤ 35 · 🔁 6 · 💬 23 · цитат 1 · просмотров 2688  
-https://x.com/rektdiomedes/status/2127536411662336258
-
-## 2026-11-30 22:54 UTC · цитата
-
-@Mantle_Official Also... 
-
-New November Roundup from @Mantle_Official - going over all the recent bullish news/announcements:
-
-https://t.co/nHqcQNYxZI
-
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 190  
-https://x.com/rektdiomedes/status/2127536745541681470
-
-## 2026-11-30 22:56 UTC · цитата
-
-@Mantle_Official Excellent new interview with Mantle's @joshuacheong very much worth listening to!
-
-Time-stamps + info below and then find full interview in the QT'd tweet beneath it: 
-
-https://t.co/49jEtS3aTd
-
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 145  
-https://x.com/rektdiomedes/status/2127537154528346428
-
-## 2026-11-30 22:56 UTC · цитата
-
-@Mantle_Official @joshuacheong Also Mantle is now on PumpFun!
-
-h/t @andrewmoh (give him a follow!):
-
-https://t.co/dIoUAnotZh
-
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 190  
-https://x.com/rektdiomedes/status/2127537378894242285
-
-## 2026-11-30 22:57 UTC · цитата
-
-@Mantle_Official @joshuacheong @andrewmoh And a great recent thread from my very good friend @0xCheeezzyyyy on all the interesting things Mantle is doing in the RWA arena :)
-
-https://t.co/88epnWxrOa
-
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 188  
-https://x.com/rektdiomedes/status/2127537627083448598
-
-## 2026-11-30 23:05 UTC · ответ
-
-@Mantle_Official @joshuacheong @andrewmoh @0xCheeezzyyyy Tagging some fellow Mantle-enjoyoors :)
-
-@speicherx 
-@arndxt_xo 
-@crypto_linn 
-@Gem3a 
-@2lambro 
-@Tyler_Did_It 
-@raintures 
-@Nick_Researcher 
-@Kaffchad 
-@MeshClans 
-@belizardd 
-@kenodnb 
-@Jonasoeth 
-@0x99Gohan 
-@thelearningpill 
-@Eli5defi https://t.co/BZCU50FAcj
-
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 356  
-https://x.com/rektdiomedes/status/2127539504710127968
-
-## 2026-11-30 23:06 UTC · цитата
-
-@Mantle_Official @joshuacheong @andrewmoh @0xCheeezzyyyy @speicherx @arndxt_xo @crypto_linn @Gem3a @2lambro @Tyler_Did_It @raintures @Nick_Researcher @Kaffchad @MeshClans @belizardd @kenodnb @Jonasoeth @0x99Gohan @thelearningpill @Eli5defi Linking back to first tweet below...
-
-Please RT/comment/etc to support! :)
-
-https://t.co/mujr4cJknC
-
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 331  
-https://x.com/rektdiomedes/status/2127539739678908662
-
-## 2026-11-30 23:11 UTC · ответ
-
-@Delphi_Digital Love it ya'll lezgo 💪
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 130  
-https://x.com/rektdiomedes/status/2127540984808415390
-
-## 2026-12-01 05:26 UTC · ответ
-
-@Kaffchad 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
-https://x.com/rektdiomedes/status/2127635459480141940
-
-## 2026-12-01 05:27 UTC · ответ
-
-@Ceazor7 I guess I just think of it as like the ur-representation of US stonks... 
-
-Like if someone asked "how's the stock market doing?" I think $QQQ would be the ticker to check in response :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
-https://x.com/rektdiomedes/status/2127635710609969386
-
-## 2026-12-01 05:27 UTC · ответ
-
-@Nick_Researcher @Mantle_Official 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
-https://x.com/rektdiomedes/status/2127635795439710502
-
-## 2026-12-01 05:28 UTC · ответ
-
-@lampropeltis_ Amen my brother 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
-https://x.com/rektdiomedes/status/2127636037572673949
-
-## 2026-12-01 05:29 UTC · ответ
-
-@FIREDxyz @Mantle_Official 🤝
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17  
-https://x.com/rektdiomedes/status/2127636202719473841
-
-## 2026-12-01 05:29 UTC · ответ
-
-@lampropeltis_ @FX100Perp @protocol_fx 💪🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13  
-https://x.com/rektdiomedes/status/2127636301990236232
-
-## 2026-12-01 05:30 UTC · ответ
-
-@0xCheeezzyyyy Appreciate ya Cheezy :)
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 24  
-https://x.com/rektdiomedes/status/2127636397074870575
-
-## 2026-12-01 05:31 UTC · ответ
-
-@anzep13 Dude! Seriously...
-
-I remember when there were like 3-4 new Tomb forks every week lol...
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
-https://x.com/rektdiomedes/status/2127636791511658897
-
-## 2026-12-01 05:33 UTC · ответ
-
-@CryptoTeca__ Depths of goblintown man :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13  
-https://x.com/rektdiomedes/status/2127637240994254907
-
-## 2026-12-01 05:34 UTC · ответ
-
-@MeshClans @Mantle_Official 🤝
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 21  
-https://x.com/rektdiomedes/status/2127637399480242322
-
-## 2026-12-01 05:35 UTC · ответ
-
-@QuotableCrypto @0xSalazar https://t.co/fLgggc3s9N
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/rektdiomedes/status/2127637771166818693
-
-## 2026-12-01 05:36 UTC · ответ
-
-@VladKent2018 A bit :)
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
-https://x.com/rektdiomedes/status/2127637854809465138
-
-## 2026-12-01 05:37 UTC · ответ
-
-@crypto_linn @boros_fi @pendle_fi @Chainflip @mezzanine_fi @Mantle_Official @StaticsProtocol Gm 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 74  
-https://x.com/rektdiomedes/status/2127638158183399486
-
-## 2026-12-01 05:37 UTC · репост
-
-RT @lampropeltis_: My boss saw me trading perps at work last week. Once was enough.
-
-I've been testing the @FX100Perp mobile beta, so next…
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 639  
-https://x.com/rektdiomedes/status/2127638240576548901
-
-## 2026-12-01 05:37 UTC · ответ
-
-@lampropeltis_ @FX100Perp Beautiful work my dear Lamrpo - very well said 🤝
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 181  
-https://x.com/rektdiomedes/status/2127638297182695873
-
-## 2026-12-01 05:38 UTC · ответ
-
-@lampropeltis_ @FX100Perp Lampro*
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 176  
-https://x.com/rektdiomedes/status/2127638343613870188
-
-## 2026-12-01 05:38 UTC · репост
-
-RT @0xCheeezzyyyy: Don't forget the significance of @pendle_fi as a sector-wide value discovery platform.
-
-Pendle has consistently played a…
-
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 583  
-https://x.com/rektdiomedes/status/2127638406700101722
-
-## 2026-12-01 05:38 UTC · ответ
-
-@0xCheeezzyyyy @pendle_fi @ethena We like ze Pendle :)
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 41  
-https://x.com/rektdiomedes/status/2127638430033104900
-
-## 2026-12-01 05:38 UTC · репост
-
-RT @andrewmoh: 100% voted on the 2 latest MIPs of @Mantle_Official really shows the strategy intelligence:
-
-+ MIP-35 approved the 4th budge…
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 541  
-https://x.com/rektdiomedes/status/2127638512757551178
-
-## 2026-12-01 05:38 UTC · ответ
-
-@andrewmoh @Mantle_Official Gud stuff man 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 21  
-https://x.com/rektdiomedes/status/2127638552515371451
-
-## 2026-12-01 05:39 UTC · репост
-
-RT @Eli5defi: Delphi just handed their research to the public for free and you’re still glued to doom mode?
-
-I’ll be honest, I’ve chewed th…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 637  
-https://x.com/rektdiomedes/status/2127638630613254536
-
-## 2026-12-01 05:39 UTC · ответ
-
-@Eli5defi Yup agreed man 🤝
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 36  
-https://x.com/rektdiomedes/status/2127638760854819169
-
-## 2026-12-01 05:40 UTC · ответ
-
-@0xgodzubby Good image ser 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 17  
-https://x.com/rektdiomedes/status/2127638978723709312
-
-## 2026-12-01 05:47 UTC · ответ
-
-@Pickle_cRypto Some other stuff:
-
--Tell him the storylines of popular films from memory like its a 5-10 minute story
--Get started early on Tolkien
--Get those big books with tons of pictures on ancient castles and ships and different animals and stuff and read the text while looking at the
-
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 114  
-https://x.com/rektdiomedes/status/2127640697373180267
-
-## 2026-12-01 05:50 UTC · ответ
-
-@b1rdmania Tarantino is either the most overrated director in history OR his last 25 years of work have been a brilliant troll that nobody realizes is such...
-
-W that said Pulp Fiction is a masterpiece, but if taken at face value IB and KB and DU are unwatchable they're so bad lol...
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 42  
-https://x.com/rektdiomedes/status/2127641481477558480
-
-## 2026-12-01 05:51 UTC · репост
-
-RT @redphone: I've worked with this crew since 2021 and still learn something new about the world every day. Now everyone can
-
-Delphi's res…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 619  
-https://x.com/rektdiomedes/status/2127641610699845907
-
-## 2026-12-01 05:51 UTC · ответ
-
-@redphone Massive respect as always my friend 💪
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
-https://x.com/rektdiomedes/status/2127641717662982450
-
-## 2026-12-01 05:53 UTC · репост
-
-RT @CryptoISFreedom: The brake
-
-Perps did $18.5B in volume in the last 24h, with $9.7B still sitting in open interest.
-
-That’s a lot of peo…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 598  
-https://x.com/rektdiomedes/status/2127642169452409216
-
-## 2026-12-01 05:53 UTC · ответ
-
-@CryptoISFreedom @protocol_fx Absolutely insane we are getting to accumulate $FXN at these prices 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 26  
-https://x.com/rektdiomedes/status/2127642280874123635
-
-## 2026-12-01 05:53 UTC · репост
-
-RT @FX100Perp: Every trade needs liquidity. On FX100, it comes from a single USDC vault.
-
-BTC, ETH and all listed markets draw liquidity fr…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 692  
-https://x.com/rektdiomedes/status/2127642341582475514
-
-## 2026-12-01 05:54 UTC · ответ
-
-@FX100Perp 💪💪
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
-https://x.com/rektdiomedes/status/2127642450357604845
-
-## 2026-12-01 05:54 UTC · ответ
-
-@protocol_fx Exquisite 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 40  
-https://x.com/rektdiomedes/status/2127642534289801674
-
-## 2026-12-01 05:56 UTC · ответ
-
-@kenodnb Well said man 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 55  
-https://x.com/rektdiomedes/status/2127643002458055014
-
-## 2026-12-01 05:57 UTC · ответ
-
-@thegreatdane269 Un-earned blessings rarely end up being blessings 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 31  
-https://x.com/rektdiomedes/status/2127643353697116545
-
-## 2026-12-01 05:58 UTC · ответ
-
-@zariat Searching for the ETH/BTC bottom...
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
-https://x.com/rektdiomedes/status/2127643570639397112
-
-## 2026-12-01 05:59 UTC · ответ
-
-@roobzey Year is almost over my dear roobzey...
+@joshthedoyen @Mantle_Official 💯
 
 ❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
-https://x.com/rektdiomedes/status/2127643683789111665
+https://x.com/rektdiomedes/status/2127828396021624835
+
+## 2026-12-01 18:14 UTC · ответ
+
+@reinforce_fi Macroeconomics :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 21  
+https://x.com/rektdiomedes/status/2127828712477614292
+
+## 2026-12-02 02:31 UTC · ответ
+
+@itstheghost I've long thought 5th wheels were the best value for the money for human habitation in America and honestly I think really good sprinter vans with bathroom/shower might be even better at this point :)
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
+https://x.com/rektdiomedes/status/2127953852976566664
+
+## 2026-12-02 02:32 UTC · ответ
+
+@thisiswenzel Nice man! Let me know if you do it :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 40  
+https://x.com/rektdiomedes/status/2127953927962493432
+
+## 2026-12-02 02:32 UTC · ответ
+
+@FourVork @Trad_West_Art Lol seriously man...
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 35  
+https://x.com/rektdiomedes/status/2127953997537411231
+
+## 2026-12-02 02:32 UTC · ответ
+
+@0xBoolean Yeah that's right you've been killing it with this setup haven't you?
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 56  
+https://x.com/rektdiomedes/status/2127954133437268309
+
+## 2026-12-02 02:33 UTC · ответ
+
+@jedifractal Yeah it seems like it would pair perfectly with surfing...
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 94  
+https://x.com/rektdiomedes/status/2127954401599918426
+
+## 2026-12-02 02:34 UTC · ответ
+
+@zerototom Gotta ride that Evolian tiger baby :)
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 89  
+https://x.com/rektdiomedes/status/2127954508915638323
+
+## 2026-12-02 02:34 UTC · ответ
+
+@zariat @simpleabcde Interesting... where did you do it zariat?
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 46  
+https://x.com/rektdiomedes/status/2127954645033361807
+
+## 2026-12-02 02:35 UTC · ответ
+
+@simpleabcde Fascinating... yeah it seems like something that might be a bit more feasible in the US... since its such a car-based culture already, and there's tons of RV campgrounds and etc too...
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 28  
+https://x.com/rektdiomedes/status/2127954795247927490
+
+## 2026-12-02 02:36 UTC · ответ
+
+@joshthedoyen Lol well I can't logistically anyway at this point in my life... but if young and single I think it would be interesting :)
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 45  
+https://x.com/rektdiomedes/status/2127954964349952132
+
+## 2026-12-02 06:33 UTC · пост
+
+Hope you all absolutely cook on the $VAR airdrop my bros 💪
+
+People always say 'airdrops are dead'... 
+
+And then over and over again some big new one pops up...
+
+I remember in 2022-2023 people said it, and then we had $ARB ... 
+
+Then people said the same thing in 2024, and then https://t.co/6IuRsHOu4q
+
+❤ 25 · 🔁 1 · 💬 11 · цитат 1 · просмотров 1887  
+https://x.com/rektdiomedes/status/2128014795571863823
+
+## 2026-12-02 07:09 UTC · ответ
+
+@FIREDxyz Next time my bro 💪🤝
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 47  
+https://x.com/rektdiomedes/status/2128023670220272042
+
+## 2026-12-02 07:09 UTC · репост
+
+RT @pravijn: never blackpill
+
+bad for your health
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 615  
+https://x.com/rektdiomedes/status/2128023740588179949
+
+## 2026-12-02 07:11 UTC · ответ
+
+@pravijn 🤝 https://t.co/v9bN02Cban
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 23  
+https://x.com/rektdiomedes/status/2128024354751676790
+
+## 2026-12-02 07:12 UTC · ответ
+
+@CryptoJonesRC Gm Jonesy :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 25  
+https://x.com/rektdiomedes/status/2128024443414786510
+
+## 2026-12-02 07:12 UTC · ответ
+
+@kenodnb Is a good quote 🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 25  
+https://x.com/rektdiomedes/status/2128024549593842079
+
+## 2026-12-02 07:13 UTC · ответ
+
+@belizardd @splinter0n Wholesome :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
+https://x.com/rektdiomedes/status/2128024647124029923
+
+## 2026-12-02 07:13 UTC · ответ
+
+@splinter0n Lezgo 💪
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
+https://x.com/rektdiomedes/status/2128024813335638382
+
+## 2026-12-02 07:14 UTC · ответ
+
+@GuigsLuke Wholesome Guigs 🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17  
+https://x.com/rektdiomedes/status/2128025006093250871
+
+## 2026-12-02 07:15 UTC · ответ
+
+@thegreatdane269 The great Heirophant Santa :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
+https://x.com/rektdiomedes/status/2128025205578608938
+
+## 2026-12-02 07:20 UTC · ответ
+
+@200milxp I need to write a giant tweet on this because I geek out heavily on the sleep question... 
+
+But imo the best solutions are:
+
+- MASSIVE amounts of steps, like 15-25k per day if possible (our hunter gatherer ancestors apparently averaged 17k so that is what we're evolved for)
+-
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
+https://x.com/rektdiomedes/status/2128026535676276756
+
+## 2026-12-02 07:21 UTC · ответ
+
+@supernalmystic @200milxp Oh yeah I forgot to say Magnesium Glycinate - 100% life changer!
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
+https://x.com/rektdiomedes/status/2128026779411738813
+
+## 2026-12-02 07:23 UTC · ответ
+
+@TraderMercury Well said ser lezgo 🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 34  
+https://x.com/rektdiomedes/status/2128027280106463294
+
+## 2026-12-02 07:23 UTC · ответ
+
+@itstheghost 💪🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 16  
+https://x.com/rektdiomedes/status/2128027365507015031
+
+## 2026-12-02 07:25 UTC · репост
+
+RT @Nomaticcap: I'm proud to be in crypto. 
+
+It's still the most interesting place in the world to me and we've worked through a lot of our…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 465  
+https://x.com/rektdiomedes/status/2128027716255682954
+
+## 2026-12-02 07:26 UTC · ответ
+
+@Nomaticcap I agree with our good neighbor Nomat. 
+
+He speaks the truth 🤝 https://t.co/H1uSgqk1L6
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
+https://x.com/rektdiomedes/status/2128028060813267386
+
+## 2026-12-02 07:27 UTC · репост
+
+RT @Nomaticcap: Free Roman Storm
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 420  
+https://x.com/rektdiomedes/status/2128028211854635092
+
+## 2026-12-02 07:28 UTC · репост
+
+RT @FxIntern: zeroooooooo
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 415  
+https://x.com/rektdiomedes/status/2128028458517213625
+
+## 2026-12-02 07:28 UTC · ответ
+
+@FxIntern 💪🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3  
+https://x.com/rektdiomedes/status/2128028508945555538
+
+## 2026-12-02 07:28 UTC · ответ
+
+@roobzey Beautiful view roobzey 🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 5  
+https://x.com/rektdiomedes/status/2128028618102333691
+
+## 2026-12-02 07:29 UTC · репост
+
+RT @Ceazor7: This is pretty kewl
+
+Its a searcher for you.
+Tell it what swap you want to do.
+
+It compares and produces link to do those PRIV…
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 374  
+https://x.com/rektdiomedes/status/2128028733630013607
+
+## 2026-12-02 07:29 UTC · ответ
+
+@Ceazor7 Lots of frens building cool stuff - even in ze bear :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 9  
+https://x.com/rektdiomedes/status/2128028816983388233

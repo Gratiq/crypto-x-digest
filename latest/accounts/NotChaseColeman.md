@@ -1,24 +1,35 @@
-# @NotChaseColeman — посты за 2026-12-01
+# @NotChaseColeman — посты за 2026-12-02
 
-Всего: 3
+Всего: 4
 
-## 2026-12-01 00:27 UTC · репост
+## 2026-12-01 17:32 UTC · репост
 
-RT @BigDickBull69: Thanks For Playing https://t.co/oeX8rHQfrA
+RT @floordotsupply: Floor’s soft opening began today with our initial integrations on @fomo and @gmgnai. 
 
-❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 521  
-https://x.com/NotChaseColeman/status/2127560285041078387
+We’re pioneering a new onchain p…
 
-## 2026-12-01 04:13 UTC · цитата
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 596  
+https://x.com/NotChaseColeman/status/2127818239463899581
 
-The minimum threshold for being a “main character” last cycle was running a token up to $500M and above. https://t.co/WUbnYCHXY3
+## 2026-12-01 18:02 UTC · репост
 
-❤ 33 · 🔁 1 · 💬 4 · цитат 0 · просмотров 1804  
-https://x.com/NotChaseColeman/status/2127616981662867781
+RT @floordotsupply: There is no native Floor token (yet). 
 
-## 2026-12-01 05:03 UTC · ответ
+Any Floor token you see on the platform currently is fake.
 
-@jo5htheboss https://t.co/g7KIOiCljN
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 568  
+https://x.com/NotChaseColeman/status/2127825688829059291
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
-https://x.com/NotChaseColeman/status/2127629533889151087
+## 2026-12-02 01:55 UTC · репост
+
+RT @fomo: Rest in peace, legend. https://t.co/nfownJOBFX
+
+❤ 0 · 🔁 277 · 💬 0 · цитат 0 · просмотров 479  
+https://x.com/NotChaseColeman/status/2127944672135802963
+
+## 2026-12-02 03:31 UTC · репост
+
+RT @JeffBezos: Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per toke…
+
+❤ 0 · 🔁 10794 · 💬 0 · цитат 0 · просмотров 450  
+https://x.com/NotChaseColeman/status/2127968953091670328

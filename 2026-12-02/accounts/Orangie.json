@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2127813873210376280",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-01T17:15:34.000Z",
+  "text": "@MitcheIl devour",
+  "url": "https://x.com/orangie/status/2127813873210376280",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1358,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127768177664983525",
+   "text": "Just passed my first company in followers\n\nWild… https://t.co/SY4ZGndkn1"
+  }
+ },
+ {
+  "id": "2127832309919261180",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-01T18:28:50.000Z",
+  "text": "@memespaymyrent @fomo 👀👀👀",
+  "url": "https://x.com/orangie/status/2127832309919261180",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1354,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127831328217530544",
+   "text": "first @fomo content to hit over a million views!!\n\nmany more to come :) https://t.co/so52LWn5QM"
+  }
+ },
+ {
+  "id": "2127856325426299076",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-01T20:04:16.000Z",
+  "text": "@TapCapOfficial Huge!",
+  "url": "https://x.com/orangie/status/2127856325426299076",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1978,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127846101495795723",
+   "text": "TapCap X Fortnite Releasing December 3rd https://t.co/nJjfCeyyEa"
+  }
+ },
+ {
+  "id": "2127949910104277281",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T02:16:08.000Z",
+  "text": "@robotaxi ayeeeee",
+  "url": "https://x.com/orangie/status/2127949910104277281",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1491,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127949844925026805",
+   "text": "12/10 https://t.co/b6QpL7Clf3"
+  }
+ },
+ {
+  "id": "2127958997420384537",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T02:52:15.000Z",
+  "text": "@brezscales lowkey",
+  "url": "https://x.com/orangie/status/2127958997420384537",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1209,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127955434342383985",
+   "text": "mmmmm https://t.co/jCF1Pk0Jr6"
+  }
+ }
+]

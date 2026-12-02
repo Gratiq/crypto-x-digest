@@ -1,44 +1,30 @@
-# @rleshner — посты за 2026-12-01
+# @rleshner — посты за 2026-12-02
 
-Всего: 5
+Всего: 3
 
-## 2026-11-30 21:25 UTC · репост
+## 2026-12-01 17:18 UTC · репост
 
-RT @SuperstateInc: FundOS gives funds a power-up: they keep what works and reach new investors onchain.
+RT @SuperstateInc: How will tokenization change Wall Street?
 
-No rebuild needed. Here's how: htt…
+In about 15 minutes, @rleshner will join @BloombergTV live to talk 24/7 tradi…
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 573  
-https://x.com/rleshner/status/2127514504212922705
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 622  
+https://x.com/rleshner/status/2127814492067144156
 
-## 2026-11-30 21:32 UTC · пост
+## 2026-12-01 19:44 UTC · репост
 
-Over the weekend, I had Astra and Neon running on Left to Solve (171 Lean proofs).
+RT @SuperstateInc: Your broker has a view of the world. So do the exchanges. So does DTCC.
 
-Most of the site is solving low-value OEIS stuff, but the concept (coordinated agent swarms for collective knowledge) is truly incredible 👏
+What if there were just one?
 
-https://t.co/VnX8GaoxAk
+Watch @rleshner o…
 
-❤ 27 · 🔁 1 · 💬 7 · цитат 0 · просмотров 5203  
-https://x.com/rleshner/status/2127516245675143416
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 604  
+https://x.com/rleshner/status/2127851281750339733
 
-## 2026-11-30 21:38 UTC · ответ
+## 2026-12-01 23:12 UTC · пост
 
-@GlitchyMagic_ pretty good for a weekend! but its the quality, not the quantity that counts
+Warren Buffet 1930-2026, a man who will live forever in the hearts of capitalists and investors
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 106  
-https://x.com/rleshner/status/2127517636041085112
-
-## 2026-11-30 21:50 UTC · ответ
-
-@GlitchyMagic_ novelty that can be used to accelerate collective knowledge, instead of being mundane and repetitive
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 55  
-https://x.com/rleshner/status/2127520769467183360
-
-## 2026-11-30 21:53 UTC · ответ
-
-@GlitchyMagic_ indeed
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 50  
-https://x.com/rleshner/status/2127521520599650375
+❤ 31 · 🔁 1 · 💬 2 · цитат 0 · просмотров 10243  
+https://x.com/rleshner/status/2127903697808040188

@@ -1,177 +1,135 @@
-# @0xSammy — посты за 2026-12-01
+# @0xSammy — посты за 2026-12-02
 
-Всего: 21
+Всего: 16
 
-## 2026-11-30 09:21 UTC · цитата
+## 2026-12-01 07:45 UTC · ответ
 
-This is where Bittensor gets REALLY interesting
+@R3ACHNTWRK @kick Ggwp
 
-Several subnet teams are shipping working Grok @bot competitors on Bittensor inference + compute
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 245  
+https://x.com/0xSammy/status/2127670435798200361
 
-A week into this and 3 are live:
+## 2026-12-01 12:48 UTC · цитата
 
-i) @bitts_io (Dendrite) stitches together 18 subnets. You pay for the compute + models you use, no https://t.co/zzDfl4v7Bm https://t.co/zNSJ3jEvN7
+Robinhood (RH) was substantially larger; but Elysium is accelerating faster
 
-❤ 126 · 🔁 16 · 💬 19 · цитат 3 · просмотров 10689  
-https://x.com/0xSammy/status/2127332256410677569
+Below is a benchmark of the two chain metrics
 
-## 2026-11-30 09:26 UTC · ответ
+Elysium capital is working A LOT harder; it's generating roughly 3× as much daily DEX volume per dollar of DeFi TVL as RH Chain https://t.co/HJAILt2gKT https://t.co/JYI25KSooz
 
-@Carlitoswa_y @bot @bitts_io Yeah only a week in also, and machine a few months of subnet @bot integration
+❤ 114 · 🔁 2 · 💬 29 · цитат 2 · просмотров 12058  
+https://x.com/0xSammy/status/2127746651809104103
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 250  
-https://x.com/0xSammy/status/2127333342848729417
+## 2026-12-01 12:50 UTC · ответ
 
-## 2026-11-30 09:28 UTC · ответ
+@KhalaResearch Full analysis will be published shortly in my FREE newsletter later today: https://t.co/rWXrzFs2og
 
-@Carlitoswa_y @bot @bitts_io How much you spending?
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 850  
+https://x.com/0xSammy/status/2127747045318394136
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 197  
-https://x.com/0xSammy/status/2127333979309400393
+## 2026-12-01 12:50 UTC · репост
 
-## 2026-11-30 09:30 UTC · ответ
+RT @DAHHEADBOY: are we about to have another run on Elysium ?
 
-@Loopify Can’t wait for them to fall off a cliff so I can finish collecting vintage 🙃
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 3186  
+https://x.com/0xSammy/status/2127747083905954235
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 545  
-https://x.com/0xSammy/status/2127334491953992072
+## 2026-12-01 12:57 UTC · ответ
 
-## 2026-11-30 09:31 UTC · репост
+@theblockinator @KhalaResearch need sustained demand and fresh interest, worth monitoring stabelcoin + defi TVL + Volume metrics to see
 
-RT @damskotrades: linkedin: just got a new job
+certainly on the up
 
-instagram: family holiday
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 280  
+https://x.com/0xSammy/status/2127748880561483782
 
-tiktok: 5 signs you have childhood trauma
+## 2026-12-01 12:57 UTC · ответ
 
-twitter: P = NP SHA-2…
+@goon_crypto @KhalaResearch defo a leveraged bet on the eco
 
-❤ 0 · 🔁 3238 · 💬 0 · цитат 0 · просмотров 3182  
-https://x.com/0xSammy/status/2127334617531482564
+or bid hype / kntq as lower risk alternatives
 
-## 2026-11-30 11:20 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 361  
+https://x.com/0xSammy/status/2127749007749570574
 
-@Maziiiarkrm @bot @bitts_io when you think about whats happened over the past 3-4 years, feels like a lifetime
+## 2026-12-01 22:20 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 219  
-https://x.com/0xSammy/status/2127362244585426983
+RT @0xSammy: Robinhood (RH) was substantially larger; but Elysium is accelerating faster
 
-## 2026-11-30 11:34 UTC · ответ
+Below is a benchmark of the two chain metrics
 
-@Maziiiarkrm @bot @bitts_io wild analogy but makes sense :D
+El…
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 198  
-https://x.com/0xSammy/status/2127365633285509528
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2127890634564403574
 
-## 2026-11-30 13:17 UTC · ответ
+## 2026-12-01 22:21 UTC · ответ
 
-@bitts_io @bot 🎯 
+@avemoongod @KhalaResearch Want me to hand hold you by explaining the visual?
 
-Keep up the good work chaps
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 141  
+https://x.com/0xSammy/status/2127890750536880307
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 185  
-https://x.com/0xSammy/status/2127391606021967985
+## 2026-12-01 22:24 UTC · цитата
 
-## 2026-11-30 13:17 UTC · ответ
+Amazon have entered the frontier AI model race 
 
-@shfentanyl @bot @bitts_io New UI layer
+Watch what you say to Alexa https://t.co/oEct6pEa8A
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 159  
-https://x.com/0xSammy/status/2127391663681122691
+❤ 15 · 🔁 0 · 💬 4 · цитат 0 · просмотров 4444  
+https://x.com/0xSammy/status/2127891708906197336
 
-## 2026-11-30 13:18 UTC · ответ
+## 2026-12-01 23:48 UTC · ответ
 
-@jonaswindridge @bot @bitts_io I don’t think the 70m is accurate 
+@alexabelonix Personal personal agent
 
-But aggregate revenue from all subnets is not insignificant
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 104  
+https://x.com/0xSammy/status/2127912857342017688
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 170  
-https://x.com/0xSammy/status/2127391844652703855
+## 2026-12-01 23:50 UTC · цитата
 
-## 2026-11-30 13:51 UTC · ответ
+Rest in peace legend https://t.co/1sZUhlCd3L
 
-@ukhomeoffice Are we living in the 11th century?
+❤ 18 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3900  
+https://x.com/0xSammy/status/2127913191464395010
 
-❤ 18 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1248  
-https://x.com/0xSammy/status/2127400245403480270
+## 2026-12-01 23:53 UTC · ответ
 
-## 2026-11-30 13:55 UTC · ответ
+@farokh When the internet goes down globally from cyber crimes this could become insanely valuable 
 
-@DeItaone Monitoring the situation
+That and radios 😂
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3228  
-https://x.com/0xSammy/status/2127401068359254383
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1781  
+https://x.com/0xSammy/status/2127914062784942228
 
-## 2026-11-30 14:39 UTC · репост
+## 2026-12-01 23:54 UTC · ответ
 
-RT @Tradermayne: 🚨BREAKING: Every bank PIN number has been released. 
+@osf_rekt I keep flip flopping 
 
-0123456789
+Canned chatGPT but come back to it + other subs again
 
-❤ 0 · 🔁 157 · 💬 0 · цитат 0 · просмотров 2662  
-https://x.com/0xSammy/status/2127412239325909104
+Kinda need an all in one super model so I can consolidate my subscriptions
 
-## 2026-11-30 15:09 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 232  
+https://x.com/0xSammy/status/2127914363524956460
 
-@yeahfortommy 😂
+## 2026-12-02 01:40 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
-https://x.com/0xSammy/status/2127419745536495968
+RT @WarrenBuffett: Warren is in the house.
 
-## 2026-11-30 16:11 UTC · репост
+❤ 0 · 🔁 31265 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2127940989285171610
 
-RT @0xSammy: This is where Bittensor gets REALLY interesting
+## 2026-12-02 01:41 UTC · ответ
 
-Several subnet teams are shipping working Grok @bot competitors on Bittensor…
+@bricexeth 💯
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2127435480467915110
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 122  
+https://x.com/0xSammy/status/2127941081363091746
 
-## 2026-11-30 16:15 UTC · ответ
+## 2026-12-02 01:41 UTC · цитата
 
-@dok2001 @Cloudflare Lads are doing the lords work in anti-AI/agent malware + bot protection 
+Throw back to his first X post: https://t.co/Vtldv3oLJ8
 
-Keep it up sers
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 238  
-https://x.com/0xSammy/status/2127436371296215380
-
-## 2026-11-30 17:01 UTC · репост
-
-RT @alexrastaGG: I bought more Tao, the progress I see in this ecosystem are just incredible.
-I prefer to buy it when everything is crashin…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2928  
-https://x.com/0xSammy/status/2127447973927735599
-
-## 2026-11-30 17:02 UTC · ответ
-
-@Delphi_Digital Kudos chaps
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 358  
-https://x.com/0xSammy/status/2127448226768843233
-
-## 2026-11-30 17:45 UTC · ответ
-
-@turbochis No zaryte x-bow?
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 469  
-https://x.com/0xSammy/status/2127459096916066399
-
-## 2026-12-01 01:51 UTC · ответ
-
-@OldSchoolRS I’d suggest bumping it to a free bond or smth similar 
-
-The player base realising that their accounts are not immutable  could lead to a mass exodus… people won’t commit time into smth that may not be here in a few months or a year as a result of a security breach
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 253  
-https://x.com/0xSammy/status/2127581413956325453
-
-## 2026-12-01 01:53 UTC · репост
-
-RT @JLunglhofer: As we expected - very interesting news about Anthropic’s upcoming result - but not an emergency.
-
-What’s reportedly coming…
-
-❤ 0 · 🔁 210 · 💬 0 · цитат 0 · просмотров 2286  
-https://x.com/0xSammy/status/2127581766664032256
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 472  
+https://x.com/0xSammy/status/2127941244160561191

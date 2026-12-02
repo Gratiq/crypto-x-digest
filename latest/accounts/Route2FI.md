@@ -1,61 +1,51 @@
-# @Route2FI — посты за 2026-12-01
+# @Route2FI — посты за 2026-12-02
 
 Всего: 6
 
-## 2026-11-30 12:59 UTC · пост
+## 2026-12-01 11:21 UTC · цитата
 
-Bitcoin's mining cost is now higher than the price of bitcoin:native.
+Delphi is removing the paywall on all their research and widening the scope beyond crypto into AI, robotics, biotech, energy, and more.
 
-That's only happened once before, around the March 2020 crash.
+I think it's the right call, tbh. In a world where AI can summarize anything in seconds, the value isn't in locking research away anymore. https://t.co/CeqFGuALYg
 
-The mining cost here is the electricity cost to mine one BTC. On Nov 29, the Electric Floor Cost was about $61k while bitcoin:native traded https://t.co/RsWSKfUe5F
+❤ 340 · 🔁 4 · 💬 12 · цитат 0 · просмотров 21313  
+https://x.com/Route2FI/status/2127724688235167863
 
-❤ 164 · 🔁 7 · 💬 13 · цитат 2 · просмотров 11158  
-https://x.com/Route2FI/status/2127387156284895635
+## 2026-12-01 11:41 UTC · ответ
 
-## 2026-11-30 14:30 UTC · цитата
+@ZeMariaMacedo best of luck going forward!
 
-Been checking out @byrrgis, which launched today. It's a spot trading terminal on Solana, Ethereum, BNB Chain, and Robinhood Chain.
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 220  
+https://x.com/Route2FI/status/2127729838597472646
 
-The idea is that you don't need 15 tabs open to research a coin. It scores the coin, surfaces potential runners, and handles the chains for you. https://t.co/h7HHXpdvZy
+## 2026-12-01 14:00 UTC · цитата
 
-❤ 142 · 🔁 5 · 💬 5 · цитат 0 · просмотров 26975  
-https://x.com/Route2FI/status/2127409969003688031
+Think this is a good vid.
 
-## 2026-11-30 14:42 UTC · ответ
+Mippo says tokens are broken, and IMO he makes some fair points. 
 
-@EthanDeFi_ favorite places to loop rn?
+- Valuations were never right in the first place. Most tokens launched in the ZIRP (0% interest rate 2020-2022) era at crazy multiples, and we're only now getting back to something https://t.co/CLaaS3CmsW
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 1 · просмотров 2852  
-https://x.com/Route2FI/status/2127412978198716805
+❤ 354 · 🔁 5 · 💬 14 · цитат 0 · просмотров 20886  
+https://x.com/Route2FI/status/2127764731435860442
 
-## 2026-11-30 15:08 UTC · ответ
+## 2026-12-01 16:53 UTC · ответ
 
-@byrrgis congrats on the launch!
+@anildelphi Appreciate it, brother!
 
-❤ 5 · 🔁 1 · 💬 1 · цитат 0 · просмотров 322  
-https://x.com/Route2FI/status/2127419458822066658
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 126  
+https://x.com/Route2FI/status/2127808423626514805
 
-## 2026-11-30 16:33 UTC · цитата
+## 2026-12-01 21:53 UTC · ответ
 
-I'm in on @nansen_ai's Stock Drop. Stock Drop is Nansen paying you tokenized stocks based on the fees you pay in their mobile app. Nvidia, Anthropic, Apple, Tesla and a few others. 
+@agapestride any lessons you want to share on Twitter?
 
-The leaderboard is still what I'll use the most rn. It tracks people across all their wallets, not just one platform, so you get a better picture of how they actually trade. I'll follow a few I already respect, get notified when they open or close, and then decide myself. Not going to blindly copy anyone.
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3169  
+https://x.com/Route2FI/status/2127883890669002963
 
-Opened a position in $NBIS and hoping for a reversal here. Thesis: Got cut in half on AI funding fears and a site delay, but has a strong balance sheet and solid delivery.
+## 2026-12-01 22:05 UTC · ответ
 
-On the rewards, I'm not going to force trades just to farm them. That usually ends badly tbh. I'll trade like I normally would, and if I get some stocks on top, even better.
+@agapestride 🔥
 
-Early access starts today, and it opens for everyone on Dec 7.
-
-If you want to try it, here's my ref link for 10% off fees: https://t.co/M4JfZcWgLp
-
-❤ 133 · 🔁 2 · 💬 4 · цитат 0 · просмотров 25809  
-https://x.com/Route2FI/status/2127440777907208627
-
-## 2026-11-30 16:47 UTC · ответ
-
-@nansen_ai 👀
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 236  
-https://x.com/Route2FI/status/2127444484669526192
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1454  
+https://x.com/Route2FI/status/2127886754896363720

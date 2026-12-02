@@ -1,0 +1,277 @@
+[
+ {
+  "id": "2127743583176249650",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "original",
+  "created_at": "2026-12-01T12:36:16.000Z",
+  "text": "Social trading could become crypto’s most effective anti-bundling tool.\n\nEvery few months, a new tool comes out to detect bundles. And every time, bundlers adapt. Fresh wallets get flagged, so they use aged ones. Linked funding gets flagged, so they fund each wallet from a different source. It’s a constant cat and mouse game.\n\nSocial trading adds another layer: the people behind the wallets.\n\nThe holders tab on the Pumpfun App helps you see who’s in a coin through their linked social profiles. If the top holders look like the ones in the tweet below (h/t @Zeeeeeep), where it’s a bunch of anonymous wallets, you have much less context about who actually owns the supply. That alone doesn’t prove the coin is bundled, but being able to recognize traders and browse through their social history helps you make more informed decisions.\n\nAnd that history is extremely hard to fake at scale. Building multiple convincing social profiles with years of posts, interactions, and relationships is extremely costly and complicated.\n\nOur goal is to make bundles harder to hide and less attractive to run for a healthier eco. Growing our social graph and rolling out the upcoming block0 fee are two steps in that direction.",
+  "url": "https://x.com/a1lon9/status/2127743583176249650",
+  "likes": 717,
+  "retweets": 66,
+  "replies": 533,
+  "quotes": 87,
+  "impressions": 108552,
+  "bookmarks": 128
+ },
+ {
+  "id": "2127793328523808894",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-01T15:53:56.000Z",
+  "text": "RT @Pumpfun: Callout Rewards are BOOSTED on tokens on Elysium!\n\nWe’re adding $100,000 daily in boosted Callout Rewards for a LIMITED TIME!…",
+  "url": "https://x.com/a1lon9/status/2127793328523808894",
+  "likes": 0,
+  "retweets": 63,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11415,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127793137364213863",
+   "text": "Callout Rewards are BOOSTED on tokens on Elysium!\n\nWe’re adding $100,000 daily in boosted Callout Rewards for a LIMITED TIME! \n\nCallout a token on Elysium and earn Callout Rewards 👇 https://t.co/En9EsPFXmA"
+  }
+ },
+ {
+  "id": "2127793570220331159",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-12-01T15:54:54.000Z",
+  "text": "For context, we currently give out ~$400k-$450k in Callout Rewards daily, so adding this boost means tokens on Elysium will receive roughly 20% of the Callout Rewards pot.\n\nWe expect to see some MASSIVE individual payouts as traders notice and take advantage of this.\n\nThe Pumpfun App is hands down the MOST REWARDING place to trade Elysium tokens right now.",
+  "url": "https://x.com/a1lon9/status/2127793570220331159",
+  "likes": 360,
+  "retweets": 36,
+  "replies": 262,
+  "quotes": 23,
+  "impressions": 55428,
+  "bookmarks": 27,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127793137364213863",
+   "text": "Callout Rewards are BOOSTED on tokens on Elysium!\n\nWe’re adding $100,000 daily in boosted Callout Rewards for a LIMITED TIME! \n\nCallout a token on Elysium and earn Callout Rewards 👇 https://t.co/En9EsPFXmA"
+  }
+ },
+ {
+  "id": "2127793748306219429",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-01T15:55:36.000Z",
+  "text": "@Pumpfun HUGE",
+  "url": "https://x.com/a1lon9/status/2127793748306219429",
+  "likes": 139,
+  "retweets": 31,
+  "replies": 100,
+  "quotes": 4,
+  "impressions": 8370,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127793137364213863",
+   "text": "Callout Rewards are BOOSTED on tokens on Elysium!\n\nWe’re adding $100,000 daily in boosted Callout Rewards for a LIMITED TIME! \n\nCallout a token on Elysium and earn Callout Rewards 👇 https://t.co/En9EsPFXmA"
+  }
+ },
+ {
+  "id": "2127793986765238446",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-01T15:56:33.000Z",
+  "text": "@Schoen_xyz gg",
+  "url": "https://x.com/a1lon9/status/2127793986765238446",
+  "likes": 79,
+  "retweets": 11,
+  "replies": 51,
+  "quotes": 1,
+  "impressions": 5839,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127636989058883614",
+   "text": "+$290k in november, best month so far\n\ngrateful https://t.co/7TzJSc5zOo"
+  }
+ },
+ {
+  "id": "2127801752225517770",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-01T16:27:25.000Z",
+  "text": "RT @XScharo: I’m happy to announce that I’m partnering with Terminal and moving all my trading to Terminal &amp; the Pumpfun app.\n\nIt’s no secr…",
+  "url": "https://x.com/a1lon9/status/2127801752225517770",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 18361,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127800956590964926",
+   "text": "I’m happy to announce that I’m partnering with Terminal and moving all my trading to Terminal &amp; the Pumpfun app.\n\nIt’s no secret that most winners right now are being made on Terminal and Pump. The amount of new runners coming out of there is crazy.\n\nTerminal has the highest"
+  }
+ },
+ {
+  "id": "2127801827101913252",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-01T16:27:42.000Z",
+  "text": "@XScharo let’s win!",
+  "url": "https://x.com/a1lon9/status/2127801827101913252",
+  "likes": 149,
+  "retweets": 7,
+  "replies": 99,
+  "quotes": 6,
+  "impressions": 10034,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127800956590964926",
+   "text": "I’m happy to announce that I’m partnering with Terminal and moving all my trading to Terminal &amp; the Pumpfun app.\n\nIt’s no secret that most winners right now are being made on Terminal and Pump. The amount of new runners coming out of there is crazy.\n\nTerminal has the highest"
+  }
+ },
+ {
+  "id": "2127807451399405590",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-01T16:50:03.000Z",
+  "text": "RT @Flowslikeosmo: Another ATH for @Pumpfun perps. https://t.co/0nMYE2CRGr",
+  "url": "https://x.com/a1lon9/status/2127807451399405590",
+  "likes": 0,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 19133,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127802403093405916",
+   "text": "Another ATH for @Pumpfun perps. https://t.co/0nMYE2CRGr https://t.co/UCKrm7NQrG"
+  }
+ },
+ {
+  "id": "2127826003435352118",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-01T18:03:46.000Z",
+  "text": "RT @Heyitsyolotv: Switched to Terminal about a month ago, and it’s been nothing but a great experience.\n\nExcited to officially announce tha…",
+  "url": "https://x.com/a1lon9/status/2127826003435352118",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 19013,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127824163415224809",
+   "text": "Switched to Terminal about a month ago, and it’s been nothing but a great experience.\n\nExcited to officially announce that I’m partnering with @TradingTerminal and @Pumpfun! 🤝\n\nBetween the 35% cashback, powerful tools, and everything seamlessly integrated into one platform, the"
+  }
+ },
+ {
+  "id": "2127826025589440611",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-01T18:03:52.000Z",
+  "text": "@Heyitsyolotv @TradingTerminal @Pumpfun welcome!",
+  "url": "https://x.com/a1lon9/status/2127826025589440611",
+  "likes": 60,
+  "retweets": 2,
+  "replies": 47,
+  "quotes": 0,
+  "impressions": 5127,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127824163415224809",
+   "text": "Switched to Terminal about a month ago, and it’s been nothing but a great experience.\n\nExcited to officially announce that I’m partnering with @TradingTerminal and @Pumpfun! 🤝\n\nBetween the 35% cashback, powerful tools, and everything seamlessly integrated into one platform, the"
+  }
+ },
+ {
+  "id": "2127866195873263760",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-01T20:43:29.000Z",
+  "text": "RT @PumpfunEco: No matter where the meta goes, a trader's edge is found on Pumpfun.\n\nTrade tokens on Elysium, BNB, Robinhood &amp; 24 other cha…",
+  "url": "https://x.com/a1lon9/status/2127866195873263760",
+  "likes": 0,
+  "retweets": 12,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17185,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127865523191042123",
+   "text": "No matter where the meta goes, a trader's edge is found on Pumpfun.\n\nTrade tokens on Elysium, BNB, Robinhood &amp; 24 other chains with USDC without bridging, only on Pumpfun. https://t.co/mEpQA5QAIC"
+  }
+ },
+ {
+  "id": "2127877994920186132",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-01T21:30:22.000Z",
+  "text": "RT @Saint_pablo123: How I use the Pump app for daily trading\n\n+ How I built a following on it that pays me through callouts, even when the…",
+  "url": "https://x.com/a1lon9/status/2127877994920186132",
+  "likes": 0,
+  "retweets": 77,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17421,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127776510052548921",
+   "text": "How I use the Pump app for daily trading\n\n+ How I built a following on it that pays me through callouts, even when the market's slow\n\nI know there's mixed opinions on the new meta\n\nBut at the end of the day you either adapt or die\n\nLink below 👇 https://t.co/UT6tkyb6J2"
+  }
+ },
+ {
+  "id": "2127951968341573899",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-02T02:24:19.000Z",
+  "text": "RT @Pumpfun: 3 days left in the $1M Perps Open 🏆\n\n$1,000,000 goes to the top 10 eligible traders by PnL when it ends on December 4, 16:00 U…",
+  "url": "https://x.com/a1lon9/status/2127951968341573899",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 7561,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127898964351652071",
+   "text": "3 days left in the $1M Perps Open 🏆\n\n$1,000,000 goes to the top 10 eligible traders by PnL when it ends on December 4, 16:00 UTC.\n\nSign up in the Perps Open section in the Pumpfun app leaderboard 👇 https://t.co/XzoKGJXPPb"
+  }
+ },
+ {
+  "id": "2127952734418858420",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-02T02:27:21.000Z",
+  "text": "RT @PumpfunEco: Elysium callers are leading the Callout Rewards leaderboard!\n\n7 of the top 10 Callout Rewards earners called out Elysium to…",
+  "url": "https://x.com/a1lon9/status/2127952734418858420",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12937,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127937981818233088",
+   "text": "Elysium callers are leading the Callout Rewards leaderboard!\n\n7 of the top 10 Callout Rewards earners called out Elysium tokens today. https://t.co/q0marxytUU"
+  }
+ }
+]

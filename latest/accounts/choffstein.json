@@ -1,42 +1,82 @@
 [
  {
-  "id": "2127402195100266583",
+  "id": "2127777989052248408",
   "username": "choffstein",
   "username_canon": "choffstein",
-  "type": "reply",
-  "created_at": "2026-11-30T13:59:43.000Z",
-  "text": "@compoundinpubli @Brunoschwalbach The SG Trend index used here is already net of management fees, performance fees, and trading costs.\n\nAs for the financing cost: in it's most efficient implementation, T-Bills is probably close.  Probably close to T-Bills + 10-15bp.\n\nBut, again, it's only a 20% overlay, so you're",
-  "url": "https://x.com/choffstein/status/2127402195100266583",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 43,
-  "bookmarks": 0,
+  "type": "quote",
+  "created_at": "2026-12-01T14:52:59.000Z",
+  "text": "How many stocks are actually enough?\n\nConventional wisdom often cites 20-30.  \n\nBut if you change the measure to things like \"dispersion in terminal wealth\" or \"tracking error,\" the answer is substantially higher. https://t.co/SgTf8ampqZ",
+  "url": "https://x.com/choffstein/status/2127777989052248408",
+  "likes": 138,
+  "retweets": 7,
+  "replies": 19,
+  "quotes": 2,
+  "impressions": 16696,
+  "bookmarks": 79,
   "referenced": {
-   "type": "replied_to",
-   "id": "2127395940294148334",
-   "text": "@Brunoschwalbach Disclosures not it doesn’t include fees and uses 3-month t-bills for the financing cost. Is that reasonable in the real world? Not trying to be a dick, just genuinely curious. 0.9% of per year additional return seems like it could get eaten up quickly."
+   "type": "quoted",
+   "id": "2127759311069712846",
+   "text": "Textbooks claim 20 to 30 stocks are enough for a diversified portfolio. Our new paper shows you need hundreds.\n\nLong-short and low-vol strategies also need at least 100 stocks.\n\n👉 Full paper, free on SSRN: https://t.co/j25cAjCgRy https://t.co/0HMzE8Ux1G"
   }
  },
  {
-  "id": "2127587335348920406",
+  "id": "2127779498125082672",
   "username": "choffstein",
   "username_canon": "choffstein",
   "type": "reply",
-  "created_at": "2026-12-01T02:15:24.000Z",
-  "text": "@0xLoris you're an equal opportunity critiquer and I appreciate that about you",
-  "url": "https://x.com/choffstein/status/2127587335348920406",
-  "likes": 15,
+  "created_at": "2026-12-01T14:58:59.000Z",
+  "text": "This idea also ties to multi-manager diversification.\n\nhttps://t.co/VqSm7BSPGg",
+  "url": "https://x.com/choffstein/status/2127779498125082672",
+  "likes": 6,
   "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 759,
-  "bookmarks": 0,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 1602,
+  "bookmarks": 12,
   "referenced": {
    "type": "replied_to",
-   "id": "2127586642449866926",
-   "text": "i am still banging the drum on this\n\nbad time for further CFTC roadblocks\n\nno further word from the HL team, my discord ticket was quietly closed after some back and forth with no resolution\n\nread priority needs to be refactored or removed. https://t.co/oSIujyJ7a7"
+   "id": "2127777989052248408",
+   "text": "How many stocks are actually enough?\n\nConventional wisdom often cites 20-30.  \n\nBut if you change the measure to things like \"dispersion in terminal wealth\" or \"tracking error,\" the answer is substantially higher. https://t.co/SgTf8ampqZ"
+  }
+ },
+ {
+  "id": "2127796395038179656",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-01T16:06:07.000Z",
+  "text": "the last words of mankind will be, \"cool, it works!\" https://t.co/T3PyCvbZgo",
+  "url": "https://x.com/choffstein/status/2127796395038179656",
+  "likes": 25,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 4019,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127791194344194391",
+   "text": "humans are cool dude\n\nwe literally figured out how to spin rocks in circles so sand can think about how to make other rocks do stuff we don't wanna do"
+  }
+ },
+ {
+  "id": "2127804960712638741",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-01T16:40:09.000Z",
+  "text": "@Azimbayev See 👇\n\nhttps://t.co/KmqfMGgxbj",
+  "url": "https://x.com/choffstein/status/2127804960712638741",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 271,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127779498125082672",
+   "text": "This idea also ties to multi-manager diversification.\n\nhttps://t.co/VqSm7BSPGg"
   }
  }
 ]

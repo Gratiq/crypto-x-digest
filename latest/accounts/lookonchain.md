@@ -1,155 +1,118 @@
-# @lookonchain — посты за 2026-12-01
+# @lookonchain — посты за 2026-12-02
 
-Всего: 13
+Всего: 10
 
-## 2026-11-30 07:48 UTC · пост
+## 2026-12-01 08:49 UTC · пост
 
-From $356K to $3.85M in just 16 days — a more than 10x return!
+Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 $VVV ($13.05M), and deposited them into #CoinbasePrime, making a profit of $11.4M!
 
-Wallet 0xcD89 received 329,917 $EVAA from #GalaxyDigital 16 days ago, worth $356K at the time.
+https://t.co/pMzQh4T05s https://t.co/hUYEL2eIGc
 
-As $EVAA skyrocketed, those 329,917 $EVAA are now worth $3.85M!
+❤ 268 · 🔁 10 · 💬 50 · цитат 6 · просмотров 62412  
+https://x.com/lookonchain/status/2127686598712336858
 
-https://t.co/tzNt1jbatr https://t.co/ELXp7WOj42
+## 2026-12-01 13:33 UTC · пост
 
-❤ 286 · 🔁 20 · 💬 37 · цитат 2 · просмотров 65123  
-https://x.com/lookonchain/status/2127308878304162148
+BlackRock saw another outflow of 7,062 $BTC ($430M) and 61,512 $ETH ($105M).
 
-## 2026-11-30 12:43 UTC · пост
+https://t.co/YfaFJXVOID https://t.co/UyAZxXOtX5
 
-BlackRock has seen another outflow of 5,477 $BTC ($325M) and 34,376 $ETH ($56.86M).
+❤ 403 · 🔁 45 · 💬 56 · цитат 5 · просмотров 60454  
+https://x.com/lookonchain/status/2127757996201804050
 
-https://t.co/YfaFJXVOID https://t.co/rJDpUG8H0C
+## 2026-12-01 13:43 UTC · пост
 
-❤ 434 · 🔁 29 · 💬 67 · цитат 14 · просмотров 74278  
-https://x.com/lookonchain/status/2127383044772491773
-
-## 2026-11-30 13:27 UTC · пост
-
-Nov 30 Update:
+Dec 1 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: -7,558 $BTC(-$450.22M)🔴
-7D NetFlow: -28,906 $BTC(-$1.72B)🔴
+1D NetFlow: -7,781 $BTC(-$473.53M)🔴
+7D NetFlow: -26,469 $BTC(-$1.61B)🔴
 
 #Ethereum ETFs:
-1D NetFlow: -37,094 $ETH(-$61.49M)🔴
-7D NetFlow: -167,822 $ETH(-$278.22M)🔴 https://t.co/eC7VKevcBN
+1D NetFlow: -65,934 $ETH(-$112.6M)🔴
+7D NetFlow: -166,342 $ETH(-$284.06M)🔴 https://t.co/rXal5pcoFZ
 
-❤ 123 · 🔁 13 · 💬 35 · цитат 2 · просмотров 46385  
-https://x.com/lookonchain/status/2127394094213378371
+❤ 138 · 🔁 13 · 💬 59 · цитат 5 · просмотров 46694  
+https://x.com/lookonchain/status/2127760558204273140
 
-## 2026-11-30 13:39 UTC · пост
+## 2026-12-02 01:36 UTC · пост
 
-Nov 23–Nov 29, 2026 #LookonchainWeeklyReport
+Over the past 5 days, WLFI (@worldlibertyfi) has sold a total of 17,787 $ETH ($29.42M), 1,378 $mETH ($2.48M), and 18,392.55 $SOL ($1.3M).
 
-🟢 Overview
-Stablecoin supply fell by $2.27B last week, DEX spot volume fell and perp volume fell, while public companies added 750 BTC.
+It has now fully repaid all debt secured by $WLFI.
 
-🟢 Stablecoin Market
-The total stablecoin market cap decreased by $2.27B.
+https://t.co/eTLJ42dxV3 https://t.co/9qwC3joPtk
 
-🟢 Spot &amp; Perps https://t.co/4ApaevWdDx
+❤ 173 · 🔁 13 · 💬 39 · цитат 5 · просмотров 45026  
+https://x.com/lookonchain/status/2127939957155324409
 
-❤ 80 · 🔁 7 · 💬 20 · цитат 4 · просмотров 44550  
-https://x.com/lookonchain/status/2127397204059115985
+## 2026-12-02 02:00 UTC · пост
 
-## 2026-11-30 13:45 UTC · цитата
+11 days ago, James Wynn(@JamesWynnReal) got liquidated 15 times in just 1 hour.
 
-AguilaTrades (@AguilaTrades) closed his short on 1,500 $BTC ($89M) 1 hour ago, making $841K.
+Yesterday, he opened a tiny position on $PEPE, only to get liquidated again shortly after!
 
-He then flipped long again, opening a 40x long on 1,000 $BTC ($59.3M).
-https://t.co/ttyawRq3Tx https://t.co/9mCWXo6t3G
+https://t.co/Gk9K9GXeel https://t.co/51CbzsjPHb
 
-❤ 178 · 🔁 7 · 💬 41 · цитат 4 · просмотров 54807  
-https://x.com/lookonchain/status/2127398522572210458
+❤ 264 · 🔁 9 · 💬 57 · цитат 12 · просмотров 49765  
+https://x.com/lookonchain/status/2127945974085832801
 
-## 2026-12-01 01:30 UTC · цитата
+## 2026-12-02 02:32 UTC · пост
 
-WLFI(@worldlibertyfi) sold another 5,725 $ETH($9.36M) at $1,636 today.
-https://t.co/SZixfMUgoO https://t.co/V0vo2rbokD
+Trader "0xAaF7" bought 4,000 $ETH($4.71M) at $1,177 4 years ago.
 
-❤ 228 · 🔁 18 · 💬 36 · цитат 4 · просмотров 55408  
-https://x.com/lookonchain/status/2127575971322859864
+He then staked his $ETH for over 3 years, earning 431 $ETH($745K) in staking rewards.
 
-## 2026-12-01 01:38 UTC · пост
+He recently sold all his $ETH at an average price of $1,731, making $2.96M.
 
-Aguila Trades(@AguilaTrades) has gone into high-frequency trading mode!
+But at the peak, he was up over $15M! https://t.co/ZqUe1XKTxD
 
-In just 12 hours, he completed 11 trades with a win rate of only 27.27%, losing over $2.05M in total!
+❤ 152 · 🔁 7 · 💬 48 · цитат 4 · просмотров 41780  
+https://x.com/lookonchain/status/2127954079578271788
 
-https://t.co/jaJBeXPhew https://t.co/N9j8ox0HvN
+## 2026-12-02 03:03 UTC · пост
 
-❤ 151 · 🔁 3 · 💬 36 · цитат 5 · просмотров 42730  
-https://x.com/lookonchain/status/2127577930436165813
+Whale 0xd978 spent 14.19M $USDC to buy 79,538 solana:HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo ($8.21M), 4,837 $QQQon ($3.23M), and 3,691 $IVVon ($2.75M) over the past 2 days.
 
-## 2026-12-01 02:16 UTC · пост
+https://t.co/5WnXHAqZrG https://t.co/lKJZusrdIa
 
-Whales are accumulating $ETH!
+❤ 43 · 🔁 3 · 💬 24 · цитат 1 · просмотров 33182  
+https://x.com/lookonchain/status/2127961770715476147
 
-0x6EBB received 8,100 $ETH ($13.27M) from #GalaxyDigital 8 hours ago.
+## 2026-12-02 03:36 UTC · пост
 
-0xE0cd received 5,000 $ETH ($8.26M) from #BitGo 3 hours ago.
+A gambler opened 20x shorts on a total of 116,355 $AMZN ($30.5M) across 2 wallets.
 
-0x14A6 withdrew 3,000 $ETH ($4.98M) from #Binance after 4 months.
+He's already down $837K and is on the verge of liquidation!
 
-0x8587 withdrew 2,500 $ETH ($4.14M) from #Kraken https://t.co/efesQloJzc
+Liquidation prices: $266.27 and $266.35.
 
-❤ 224 · 🔁 23 · 💬 43 · цитат 6 · просмотров 38723  
-https://x.com/lookonchain/status/2127587619085427005
+https://t.co/PUgAc4uWri
+https://t.co/ojmqmGW7QW https://t.co/HqUhd2S3ip
 
-## 2026-12-01 02:50 UTC · цитата
+❤ 67 · 🔁 1 · 💬 34 · цитат 3 · просмотров 33153  
+https://x.com/lookonchain/status/2127970186364141969
 
-The white-hat hacker who previously returned 3,400 $BTC to Liquid Network and kept 598.5 $BTC has woken up after more than 2 months of dormancy.
+## 2026-12-02 03:52 UTC · пост
 
-Over the past 2 days, he has laundered all 598.5 $BTC ($35.63M) through WabiSabi CoinJoin.
-https://t.co/b9wTW5HYMb https://t.co/o22gZSMNkJ
+Whales are accumulating $ZEC.
 
-❤ 114 · 🔁 4 · 💬 26 · цитат 1 · просмотров 41413  
-https://x.com/lookonchain/status/2127596249100771587
+3 newly created wallets received 24,910 $ZEC($20.3M) from #Wintermute.
 
-## 2026-12-01 03:09 UTC · цитата
+https://t.co/fLwapynSOH
+https://t.co/Kh3Zq9Jedp
+https://t.co/AeoyX0HXpv https://t.co/uaTMxQGqNQ
 
-WLFI (@worldlibertyfi) also sold 18,392.55 $SOL ($1.3M) at $71 today to repay loans.
+❤ 178 · 🔁 15 · 💬 43 · цитат 4 · просмотров 41009  
+https://x.com/lookonchain/status/2127974081714860366
 
-https://t.co/ut7lrRiuig
-https://t.co/PMQjzJFh7b https://t.co/JXZfFvLPes
+## 2026-12-02 05:59 UTC · пост
 
-❤ 162 · 🔁 15 · 💬 24 · цитат 2 · просмотров 38832  
-https://x.com/lookonchain/status/2127601037490135359
+Warren Buffett received 1,930,829 $TRX (worth $33.45K then, now $561K) and 1 $BTC (worth $8,665 then, now $59.8K) 6 years ago.
 
-## 2026-12-01 03:42 UTC · пост
+These coins remain untouched to this day.
 
-A $PEPE whale woke up after nearly 3 years of dormancy and transferred out all 1.06T $PEPE ($3.67M).
+https://t.co/1v9bB9glSi https://t.co/b9eb9c5vBs
 
-The whale spent $1.49M to buy 1.06T $PEPE in December 2023.
-
-At the peak, he was up over $28M in unrealized profit, but now he's up just $2.18M!
-
-https://t.co/nmAgMo3vKT https://t.co/PDbxzPpsS7
-
-❤ 244 · 🔁 22 · 💬 64 · цитат 4 · просмотров 49235  
-https://x.com/lookonchain/status/2127609256446922962
-
-## 2026-12-01 06:10 UTC · цитата
-
-Trader 0x9c6a closed his long on 30,000 $ETH ($50.03M) 3 hours ago, making another $1M.
-
-He's now made over $5M in profit from 3 trades.
-https://t.co/SKPkS2YU4s https://t.co/PbWHke2Ql5
-
-❤ 81 · 🔁 1 · 💬 25 · цитат 0 · просмотров 28528  
-https://x.com/lookonchain/status/2127646381653528600
-
-## 2026-12-01 07:17 UTC · пост
-
-This dev made over $2M in less than 2 days just by launching tokens!
-
-He launched 20 tokens in under 2 days, bought up most of the supply at launch, then dumped them.
-
-Now that's a money-making machine!
-
-https://t.co/GH6ENgRcHI https://t.co/30ChaIU1Fc
-
-❤ 35 · 🔁 3 · 💬 14 · цитат 2 · просмотров 20970  
-https://x.com/lookonchain/status/2127663377610850804
+❤ 275 · 🔁 25 · 💬 51 · цитат 6 · просмотров 45387  
+https://x.com/lookonchain/status/2128006226357391590

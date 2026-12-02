@@ -1,82 +1,63 @@
-# @hosseeb — посты за 2026-12-01
+# @hosseeb — посты за 2026-12-02
 
-Всего: 9
+Всего: 6
 
-## 2026-11-30 14:11 UTC · цитата
+## 2026-12-01 15:09 UTC · репост
 
-Markets already didn't seem to believe it. 
+RT @dragonfly: .@hosseeb on why the "crypto fund" is heading the way of the semiconductor fund:
 
-BTC and ETH prices were not budging over the last week, even with all the rumors of a cryptographic break.
+"Sequoia, once upon a time, was considered…
 
-Markets are smarter than we give them credit for. https://t.co/pZWRTrP7KX https://t.co/OxdsM0yPTb
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 1460  
+https://x.com/hosseeb/status/2127782175097356503
 
-❤ 190 · 🔁 9 · 💬 30 · цитат 0 · просмотров 14014  
-https://x.com/hosseeb/status/2127405141426848108
+## 2026-12-01 15:49 UTC · цитата
 
-## 2026-11-30 14:11 UTC · репост
+This is striking to hear from @realGeorgeHotz. OGs will remember when he debated @ESYudkowsky in 2023 re: AI safety on the Dwarkesh Podcast.
 
-RT @Polymarket: 🚨 NEW POLYMARKET: Will RSA-2048 be factored by...?
+Scaling laws come at you fast.
 
-https://t.co/VAPDdKoXa4
+https://t.co/P6ioRFoGFX https://t.co/B5fdK2QZus https://t.co/bYi277Gx7Z
 
-❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/hosseeb/status/2127405197278519456
+❤ 47 · 🔁 3 · 💬 7 · цитат 0 · просмотров 6794  
+https://x.com/hosseeb/status/2127792086359384337
 
-## 2026-11-30 14:13 UTC · ответ
+## 2026-12-01 16:24 UTC · цитата
 
-@Polymarket And there it is!
+This @Polymarket is now the best indicator of cryptographic X-risk.
 
-Not much volume yet, but seems so far that the market agrees that it's long odds. https://t.co/XCy1BmyN0M
+17% risk by EO 2027, 26% risk of EO 2028.
 
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1332  
-https://x.com/hosseeb/status/2127405649063461248
+Cryptographers and protocol developers, take note. https://t.co/6fTu6gUG7Y https://t.co/ap29CIuDry
 
-## 2026-11-30 14:16 UTC · ответ
+❤ 49 · 🔁 2 · 💬 12 · цитат 1 · просмотров 7107  
+https://x.com/hosseeb/status/2127801091001663861
 
-@shamelesslymean @Polymarket Nobody solved the Riemann hypothesis in centuries!
+## 2026-12-02 03:40 UTC · пост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 112  
-https://x.com/hosseeb/status/2127406399256760567
+Every year I do #AdventOfCode, a coding advent calendar. I always told myself it was to keep my coding skill sharp.
 
-## 2026-11-30 15:12 UTC · ответ
+This is the first year that isn't true. There is no longer any point in keeping my coding skills sharp.
 
-@Mattmaximo @AndrewCurran_ LOL whoops, didn't notice that
+I'm doing it anyway, for a different reason: because coding is beautiful.
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 269  
-https://x.com/hosseeb/status/2127420528118141405
+Humans still play chess even though machines beat us at it. Years from now, programming will be a strange hobby. But I'll continue believing there's something special about a human expressing an algorithm, line-by-line, in an imperative language. It is the ultimate conceptual expression of human reasoning.
 
-## 2026-11-30 22:22 UTC · ответ
+Day 1 is down. Let's see how far I get.
 
-@obchakevich_ Accurate
+❤ 46 · 🔁 2 · 💬 8 · цитат 0 · просмотров 4477  
+https://x.com/hosseeb/status/2127971057352998949
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
-https://x.com/hosseeb/status/2127528811407233227
+## 2026-12-02 03:40 UTC · ответ
 
-## 2026-11-30 22:22 UTC · репост
+To follow along: https://t.co/We6ITn1YLM
 
-RT @obchakevich_: Most aura in stablecoin payments https://t.co/vOHgDkRhVt
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 965  
+https://x.com/hosseeb/status/2127971181449843110
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 1492  
-https://x.com/hosseeb/status/2127528841115807764
+## 2026-12-02 04:07 UTC · ответ
 
-## 2026-11-30 22:25 UTC · ответ
+@cryptoheadline1 Nothing stopping us!
 
-@TheStalwart Please run for office
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 354  
-https://x.com/hosseeb/status/2127529479438209363
-
-## 2026-11-30 22:32 UTC · цитата
-
-The brilliance of venture capital is it *forces* you to be a long-term investor.
-
-It's not the investment itself that forces you. OpenAI secondaries are pretty liquid; early investors can take money off the table in most of their winners.
-
-But to stay in the game, you must have a reputation for holding. Founders demand it. So you stay long, even when everything in you is screaming to derisk.
-
-VC forces you to tie yourself to the mast and see the investment through.
-
-And it's why VC is one of the only asset classes that, for the right manager in the right environment, can generate ridiculous returns in spite of human nature. Our natural instinct to derisk ends up being insanely costly in a domain like tech that is dominated by power laws.
-
-❤ 73 · 🔁 4 · 💬 15 · цитат 1 · просмотров 10173  
-https://x.com/hosseeb/status/2127531210276561233
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 128  
+https://x.com/hosseeb/status/2127977848707379273

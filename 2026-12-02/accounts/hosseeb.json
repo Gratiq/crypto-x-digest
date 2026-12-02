@@ -1,0 +1,117 @@
+[
+ {
+  "id": "2127782175097356503",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-01T15:09:37.000Z",
+  "text": "RT @dragonfly: .@hosseeb on why the \"crypto fund\" is heading the way of the semiconductor fund:\n\n\"Sequoia, once upon a time, was considered…",
+  "url": "https://x.com/hosseeb/status/2127782175097356503",
+  "likes": 0,
+  "retweets": 9,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1460,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127775224154517544",
+   "text": ".@hosseeb on why the \"crypto fund\" is heading the way of the semiconductor fund:\n\n\"Sequoia, once upon a time, was considered to be a semiconductor investor… Kleiner Perkins used to be a biotech firm. There's a natural evolution to investing. And if you cannot evolve with the https://t.co/ompp5nwsgf"
+  }
+ },
+ {
+  "id": "2127792086359384337",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-01T15:49:00.000Z",
+  "text": "This is striking to hear from @realGeorgeHotz. OGs will remember when he debated @ESYudkowsky in 2023 re: AI safety on the Dwarkesh Podcast.\n\nScaling laws come at you fast.\n\nhttps://t.co/P6ioRFoGFX https://t.co/B5fdK2QZus https://t.co/bYi277Gx7Z",
+  "url": "https://x.com/hosseeb/status/2127792086359384337",
+  "likes": 47,
+  "retweets": 3,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 6794,
+  "bookmarks": 18,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127385269561123237",
+   "text": "AI is Now Smarter than Me https://t.co/dgYY2MTV2K"
+  }
+ },
+ {
+  "id": "2127801091001663861",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-01T16:24:47.000Z",
+  "text": "This @Polymarket is now the best indicator of cryptographic X-risk.\n\n17% risk by EO 2027, 26% risk of EO 2028.\n\nCryptographers and protocol developers, take note. https://t.co/6fTu6gUG7Y https://t.co/ap29CIuDry",
+  "url": "https://x.com/hosseeb/status/2127801091001663861",
+  "likes": 49,
+  "retweets": 2,
+  "replies": 12,
+  "quotes": 1,
+  "impressions": 7107,
+  "bookmarks": 5,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127245439078670531",
+   "text": "Can we get a @Polymarket on factoring in P? And secondarily on RSA-2048 being factored by 2028?\n\nMy guess is 70% factoring in P, 10% RSA-2048 getting factored."
+  }
+ },
+ {
+  "id": "2127971057352998949",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "original",
+  "created_at": "2026-12-02T03:40:10.000Z",
+  "text": "Every year I do #AdventOfCode, a coding advent calendar. I always told myself it was to keep my coding skill sharp.\n\nThis is the first year that isn't true. There is no longer any point in keeping my coding skills sharp.\n\nI'm doing it anyway, for a different reason: because coding is beautiful.\n\nHumans still play chess even though machines beat us at it. Years from now, programming will be a strange hobby. But I'll continue believing there's something special about a human expressing an algorithm, line-by-line, in an imperative language. It is the ultimate conceptual expression of human reasoning.\n\nDay 1 is down. Let's see how far I get.",
+  "url": "https://x.com/hosseeb/status/2127971057352998949",
+  "likes": 46,
+  "retweets": 2,
+  "replies": 8,
+  "quotes": 0,
+  "impressions": 4477,
+  "bookmarks": 7
+ },
+ {
+  "id": "2127971181449843110",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-02T03:40:40.000Z",
+  "text": "To follow along: https://t.co/We6ITn1YLM",
+  "url": "https://x.com/hosseeb/status/2127971181449843110",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 965,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127971057352998949",
+   "text": "Every year I do #AdventOfCode, a coding advent calendar. I always told myself it was to keep my coding skill sharp.\n\nThis is the first year that isn't true. There is no longer any point in keeping my coding skills sharp.\n\nI'm doing it anyway, for a different reason: because https://t.co/hV2RrykTAY"
+  }
+ },
+ {
+  "id": "2127977848707379273",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-02T04:07:09.000Z",
+  "text": "@cryptoheadline1 Nothing stopping us!",
+  "url": "https://x.com/hosseeb/status/2127977848707379273",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 128,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127973996650209534",
+   "text": "@hosseeb Not only is there no reason to code, there is absolutely no reason to code in Ruby. Sad, she is a beauty."
+  }
+ }
+]

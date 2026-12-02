@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2127777989052248408",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-01T14:52:59.000Z",
+  "text": "How many stocks are actually enough?\n\nConventional wisdom often cites 20-30.  \n\nBut if you change the measure to things like \"dispersion in terminal wealth\" or \"tracking error,\" the answer is substantially higher. https://t.co/SgTf8ampqZ",
+  "url": "https://x.com/choffstein/status/2127777989052248408",
+  "likes": 138,
+  "retweets": 7,
+  "replies": 19,
+  "quotes": 2,
+  "impressions": 16696,
+  "bookmarks": 79,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127759311069712846",
+   "text": "Textbooks claim 20 to 30 stocks are enough for a diversified portfolio. Our new paper shows you need hundreds.\n\nLong-short and low-vol strategies also need at least 100 stocks.\n\n👉 Full paper, free on SSRN: https://t.co/j25cAjCgRy https://t.co/0HMzE8Ux1G"
+  }
+ },
+ {
+  "id": "2127779498125082672",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-01T14:58:59.000Z",
+  "text": "This idea also ties to multi-manager diversification.\n\nhttps://t.co/VqSm7BSPGg",
+  "url": "https://x.com/choffstein/status/2127779498125082672",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 1602,
+  "bookmarks": 12,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2127777989052248408",
+   "text": "How many stocks are actually enough?\n\nConventional wisdom often cites 20-30.  \n\nBut if you change the measure to things like \"dispersion in terminal wealth\" or \"tracking error,\" the answer is substantially higher. https://t.co/SgTf8ampqZ"
+  }
+ },
+ {
+  "id": "2127796395038179656",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-01T16:06:07.000Z",
+  "text": "the last words of mankind will be, \"cool, it works!\" https://t.co/T3PyCvbZgo",
+  "url": "https://x.com/choffstein/status/2127796395038179656",
+  "likes": 25,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 4019,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127791194344194391",
+   "text": "humans are cool dude\n\nwe literally figured out how to spin rocks in circles so sand can think about how to make other rocks do stuff we don't wanna do"
+  }
+ },
+ {
+  "id": "2127804960712638741",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-01T16:40:09.000Z",
+  "text": "@Azimbayev See 👇\n\nhttps://t.co/KmqfMGgxbj",
+  "url": "https://x.com/choffstein/status/2127804960712638741",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 271,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127779498125082672",
+   "text": "This idea also ties to multi-manager diversification.\n\nhttps://t.co/VqSm7BSPGg"
+  }
+ }
+]

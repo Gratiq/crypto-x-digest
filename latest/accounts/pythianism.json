@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2127802975930487231",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-01T16:32:16.000Z",
+  "text": "RT @Polymarket: BREAKING: 28-year study of nearly 82,000 people finds men who exceed the recommended weekly alcohol limit tend to live long…",
+  "url": "https://x.com/pythianism/status/2127802975930487231",
+  "likes": 0,
+  "retweets": 2692,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127786720607265240",
+   "text": "BREAKING: 28-year study of nearly 82,000 people finds men who exceed the recommended weekly alcohol limit tend to live longer than light drinkers."
+  }
+ },
+ {
+  "id": "2127850932281155937",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-01T19:42:50.000Z",
+  "text": "RT @Game_Set_Max: Thank you to @RuneKek and the @SkyEcosystem team for a smooth process on a genuinely innovative onchain transaction. We b…",
+  "url": "https://x.com/pythianism/status/2127850932281155937",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 835,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127829891920085093",
+   "text": "Thank you to @RuneKek and the @SkyEcosystem team for a smooth process on a genuinely innovative onchain transaction. We believe in what Sky can become. We intend to be active, constructive participants in Sky governance. https://t.co/8n047HZol5"
+  }
+ }
+]

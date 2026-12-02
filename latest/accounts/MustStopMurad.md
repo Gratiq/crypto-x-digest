@@ -1,83 +1,82 @@
-# @MustStopMurad — посты за 2026-12-01
+# @MustStopMurad — посты за 2026-12-02
 
-Всего: 9
+Всего: 8
 
-## 2026-11-30 08:37 UTC · пост
+## 2026-12-01 09:26 UTC · пост
 
-If you don’t think that another cryptoasset will inevitably have Bitcoin scale success
+Capital owners aside…
 
-You are in for a big surprise.
+120-160 IQ Nerds have the most to LOSE due to AGI.
 
-❤ 878 · 🔁 124 · 💬 137 · цитат 7 · просмотров 53119  
-https://x.com/MustStopMurad/status/2127321169439428942
+Hot People and Hippies have the most to WIN due to AGI.
 
-## 2026-11-30 10:37 UTC · репост
+❤ 591 · 🔁 88 · 💬 63 · цитат 5 · просмотров 45545  
+https://x.com/MustStopMurad/status/2127695888491626909
 
-RT @_czarcan_: Dropping two videos today to celebrate hitting the halfway mark on my 100 day Reddit drops.  
-IlyAeons 🪽✨ thank you for the…
+## 2026-12-01 11:55 UTC · пост
 
-❤ 0 · 🔁 68 · 💬 0 · цитат 0 · просмотров 23576  
-https://x.com/MustStopMurad/status/2127351369191268742
+If your community had fun during the bear market.
 
-## 2026-11-30 11:15 UTC · пост
+You will be having A LOT of fun during the Bull Market.
 
-There are years when nothing happens.
+❤ 1197 · 🔁 196 · 💬 209 · цитат 33 · просмотров 55684  
+https://x.com/MustStopMurad/status/2127733250907099479
 
-And there are weeks when life-changing things happen.
+## 2026-12-01 13:01 UTC · репост
 
-Only those who persist through the former, will get to enjoy the latter.
+RT @neversleep111: The longer I'm in crypto, the more I realize how rare it is to find something worth believing in beyond the price. Marke…
 
-❤ 879 · 🔁 148 · 💬 132 · цитат 9 · просмотров 42271  
-https://x.com/MustStopMurad/status/2127360967872762007
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 22581  
+https://x.com/MustStopMurad/status/2127750011249414378
 
-## 2026-11-30 12:29 UTC · репост
+## 2026-12-01 14:16 UTC · пост
 
-RT @GhostOfTanzCho: Stop overthinking it. https://t.co/yVrSXfqNOs
+As AI makes technology, software and content abundant, value will flow to things that are truly scarce.
 
-❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 22368  
-https://x.com/MustStopMurad/status/2127379588409852403
+One of the most scarce things will be real human collectives. The best among them will be tokenized with onchain proof of years of persistence. 
 
-## 2026-11-30 13:21 UTC · пост
+AI will be able to disrupt
 
-The Crypto market rewards patience more than anything else.
+❤ 443 · 🔁 94 · 💬 80 · цитат 3 · просмотров 32773  
+https://x.com/MustStopMurad/status/2127768923571446070
 
-❤ 910 · 🔁 136 · 💬 166 · цитат 18 · просмотров 44847  
-https://x.com/MustStopMurad/status/2127392495890043084
+## 2026-12-01 15:37 UTC · репост
 
-## 2026-11-30 14:46 UTC · репост
+RT @SPX_FILMMAKER: SPX6900 is the first fully self-conscious investment vehicle.
 
-RT @realcryptocow: I’m a fan of simple heuristics
+We have no rationalizations about why it has value.
 
-Regarding crypto as a whole, I see very little exposure, even amongst natives, and an en…
+It h…
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 21400  
-https://x.com/MustStopMurad/status/2127413958374215736
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 21223  
+https://x.com/MustStopMurad/status/2127789232253284609
 
-## 2026-11-30 15:46 UTC · пост
+## 2026-12-01 17:09 UTC · пост
 
-Some of my very best crypto entries and DCAs happened in late 2018 and late 2022 (you can scroll back to my tweets)
+The winners have already been chosen.
 
-Think hard about this.
+Now it’s only a matter of Holding.
 
-The next couple of months is exactly when people will make life-changing wealth.
+❤ 938 · 🔁 144 · 💬 174 · цитат 24 · просмотров 46083  
+https://x.com/MustStopMurad/status/2127812403861615037
 
-It’s just going to be collected later.
+## 2026-12-01 19:21 UTC · репост
 
-❤ 827 · 🔁 132 · 💬 172 · цитат 13 · просмотров 46506  
-https://x.com/MustStopMurad/status/2127429152923853011
+RT @realcryptocow: If you wanted a clean summary of our last episode, @Cryptic_Mang has got you.
 
-## 2026-11-30 17:31 UTC · репост
+Watch this highlight from FTSM:
+https://t…
 
-RT @MatiasGuadagna: When it feels like everyone in crypto is gone… that’s when winners are made. 🔥#SPX6900 https://t.co/sRTeAxLdGa
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 20481  
+https://x.com/MustStopMurad/status/2127845478247399908
 
-❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 20818  
-https://x.com/MustStopMurad/status/2127455614301561182
+## 2026-12-01 20:40 UTC · пост
 
-## 2026-11-30 19:46 UTC · пост
+Understanding SPX6900 in 2026 is like understanding Bitcoin in 2011.
 
-Crazy that spx6900 has a 262,357x to go from here.
+Not everyone is capable of it.
 
-There is no other asset you can say this about with a straight face.
+But those who are, will end up making life-changing wealth and world-changing impact.
 
-❤ 770 · 🔁 137 · 💬 108 · цитат 14 · просмотров 51423  
-https://x.com/MustStopMurad/status/2127489480630096320
+❤ 693 · 🔁 148 · 💬 75 · цитат 9 · просмотров 38781  
+https://x.com/MustStopMurad/status/2127865504752947377

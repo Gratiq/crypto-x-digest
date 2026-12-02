@@ -1,40 +1,59 @@
-# @bon_g — посты за 2026-12-01
+# @bon_g — посты за 2026-12-02
 
-Всего: 5
+Всего: 8
 
-## 2026-11-30 14:29 UTC · ответ
+## 2026-12-01 10:51 UTC · ответ
 
-@Arcane_Crypto_ miss the old days
+@itsthatgigi zeydcareycrypto?? hahaha tf is this
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1203  
-https://x.com/bon_g/status/2127409616858583318
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
+https://x.com/bon_g/status/2127717300622987337
 
-## 2026-11-30 14:29 UTC · ответ
+## 2026-12-01 11:52 UTC · пост
 
-@crocsmaxi 😢
+no bad days in december
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1575  
-https://x.com/bon_g/status/2127409668133683242
+❤ 81 · 🔁 24 · 💬 32 · цитат 1 · просмотров 2110  
+https://x.com/bon_g/status/2127732445705650467
 
-## 2026-11-30 14:31 UTC · цитата
+## 2026-12-01 11:57 UTC · ответ
 
-@Falconcrypto_ https://t.co/LujBAGcICg https://t.co/XdPbOlGfW7
+@jorge_okkk happy new month
 
-❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2322  
-https://x.com/bon_g/status/2127410110506934394
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
+https://x.com/bon_g/status/2127733701198983382
 
-## 2026-11-30 23:40 UTC · ответ
+## 2026-12-01 11:59 UTC · ответ
 
-@basedsnipez “Following ‘Melania’ and ‘MELANIA: The Series,’ Melania Trump is now onto another business venture: a $150 digital photo collection shot by photographer Ellen von Unwerth. Buyers can pay by credit card but, oddly, need a crypto wallet to store the digital collectible.
+@Ieatlarps december will be better than november 💸
 
-The First
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 97  
+https://x.com/bon_g/status/2127734311457525899
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
-https://x.com/bon_g/status/2127548370939965824
+## 2026-12-01 11:59 UTC · ответ
 
-## 2026-11-30 23:52 UTC · ответ
+@feyisodee 🙏
 
-@VinnetteP https://t.co/ItmpdwQ9S1
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
+https://x.com/bon_g/status/2127734419368689670
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
-https://x.com/bon_g/status/2127551443557302662
+## 2026-12-01 12:00 UTC · ответ
+
+@okx happy new month!
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 411  
+https://x.com/bon_g/status/2127734610788589846
+
+## 2026-12-01 16:15 UTC · ответ
+
+@nina_rong wish u the best
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 147  
+https://x.com/bon_g/status/2127798685543305606
+
+## 2026-12-01 23:56 UTC · пост
+
+what “be fearful when others are greedy and greedy when others are fearful” looks like in 2026 https://t.co/mob78DONhJ
+
+❤ 48 · 🔁 7 · 💬 21 · цитат 0 · просмотров 1231  
+https://x.com/bon_g/status/2127914756531241044

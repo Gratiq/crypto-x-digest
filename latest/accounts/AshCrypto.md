@@ -1,176 +1,174 @@
-# @AshCrypto — посты за 2026-12-01
+# @AshCrypto — посты за 2026-12-02
 
-Всего: 19
+Всего: 17
 
-## 2026-11-30 07:50 UTC · пост
+## 2026-12-01 08:05 UTC · пост
 
-A whale who made $4 Million in profits just opened a massive $50 MILLION $ETH long. 
+$ETH just broke out to the upside.
 
-He is betting on a big ETH pump. https://t.co/vkxSTQDhRV
+Send it 🚀 https://t.co/tfLOVdREpp
 
-❤ 1145 · 🔁 90 · 💬 98 · цитат 6 · просмотров 85022  
-https://x.com/AshCrypto/status/2127309216138629392
+❤ 1531 · 🔁 150 · 💬 191 · цитат 11 · просмотров 90166  
+https://x.com/AshCrypto/status/2127675491415142402
 
-## 2026-11-30 08:53 UTC · пост
+## 2026-12-01 09:06 UTC · пост
 
-🇺🇸 The Fed will inject $5,268,000,000 into the economy this week. https://t.co/bRElAD4P9E
+Bitcoin is back above $61,000 🚀 https://t.co/cyauzXjsMc
 
-❤ 1584 · 🔁 133 · 💬 148 · цитат 14 · просмотров 90305  
-https://x.com/AshCrypto/status/2127325252468502961
+❤ 2280 · 🔁 259 · 💬 222 · цитат 33 · просмотров 90269  
+https://x.com/AshCrypto/status/2127690800414998715
 
-## 2026-11-30 09:51 UTC · пост
+## 2026-12-01 10:02 UTC · цитата
 
-HUGE BITCOIN BREAKOUT IS LOADING. https://t.co/n7TOsiM5FV
+BITCOIN HAS BROKEN TO THE UPSIDE.
 
-❤ 1557 · 🔁 143 · 💬 248 · цитат 27 · просмотров 107966  
-https://x.com/AshCrypto/status/2127339844066312642
+It’s now up +$3,500 in the last 24 hours, liquidating $232 Million in shorts. https://t.co/6EWp7UbvNz https://t.co/UR1xlawNaO
 
-## 2026-11-30 11:20 UTC · пост
+❤ 1304 · 🔁 131 · 💬 166 · цитат 12 · просмотров 98211  
+https://x.com/AshCrypto/status/2127704867695427787
 
-Bitcoin Dominance is about to crash hard.
+## 2026-12-01 11:38 UTC · пост
 
-- Rejected 3 times
-- Forming big bearish flag
-- Been sideways for over a year
+December, give us a crypto rally we've been waiting for all year please.
 
-A confirmed breakdown is good for Altcoins. https://t.co/yWxYNTiCfJ
+❤ 1688 · 🔁 88 · 💬 168 · цитат 6 · просмотров 86774  
+https://x.com/AshCrypto/status/2127729012999065873
 
-❤ 857 · 🔁 92 · 💬 159 · цитат 16 · просмотров 84475  
-https://x.com/AshCrypto/status/2127362002138149085
+## 2026-12-01 12:50 UTC · пост
 
-## 2026-11-30 11:48 UTC · пост
+BREAKING: 🇷🇺 President Putin says Russia is among the few countries developing its own national cryptocurrency.
 
-Gold is one of the oldest ways to store wealth, and it's now finding a new use in DeFi.
+Russia is going all in on crypto 🚀 https://t.co/SCHMfdkpgl
 
-@strato_net is building around that idea, making it possible to trade tokenized gold and silver or borrow against eligible assets instead of selling them.
+❤ 1697 · 🔁 158 · 💬 155 · цитат 13 · просмотров 82951  
+https://x.com/AshCrypto/status/2127747074414580085
 
-Currently, they have $12.4M in TVL,
+## 2026-12-01 13:41 UTC · пост
 
-❤ 154 · 🔁 10 · 💬 29 · цитат 2 · просмотров 59620  
-https://x.com/AshCrypto/status/2127369088720834929
+MASSIVE: 🇺🇸 Fed pumped $41.66 billion into the US banking system yesterday.
 
-## 2026-11-30 12:56 UTC · пост
+This is the largest single day liquidity injection in 2026. https://t.co/u2kGsGLZfw
 
-BREAKING: 🇺🇸 Michael Saylor's Strategy has bought another $71.38 MILLION worth of Bitcoin.
+❤ 1049 · 🔁 124 · 💬 86 · цитат 13 · просмотров 75145  
+https://x.com/AshCrypto/status/2127759978438259170
 
-Saylor keeps buying the dip. https://t.co/1KXyiRs0Ah
+## 2026-12-01 14:22 UTC · пост
 
-❤ 1483 · 🔁 133 · 💬 155 · цитат 15 · просмотров 71831  
-https://x.com/AshCrypto/status/2127386397049020490
+MetaMask is becoming an entirely different app now.
 
-## 2026-11-30 13:38 UTC · пост
+You can trade perps, access prediction markets, swap tokens, spend crypto and even earn up to 6% APY through its Money Account.
 
-BREAKING: Tom Lee's BitMine bought $12.62 MILLION worth of $ETH, bringing its total holdings to $10.07 BILLION.
+With MetaMask Social, you can now track traders' actual positions and P&L and copy their trades in a single tap.
 
-They see every dip as a buying opportunity. https://t.co/x0QYnQwois
+Pretty bullish to see how far @MetaMask has come from just being a crypto wallet.
 
-❤ 1159 · 🔁 106 · 💬 123 · цитат 14 · просмотров 79263  
-https://x.com/AshCrypto/status/2127396813741445335
+❤ 269 · 🔁 17 · 💬 45 · цитат 2 · просмотров 59269  
+https://x.com/AshCrypto/status/2127770251253412136
 
-## 2026-11-30 14:13 UTC · пост
+## 2026-12-01 14:23 UTC · ответ
 
-Saylor bought $70M in BTC.
+Join MetaMask: https://t.co/UVg4QQe01T
 
-Tom Lee bought $12M in ETH.
+❤ 21 · 🔁 1 · 💬 1 · цитат 0 · просмотров 13959  
+https://x.com/AshCrypto/status/2127770465313882537
 
-And prices are doing this shit. https://t.co/anI793LgXh
+## 2026-12-01 15:00 UTC · пост
 
-❤ 2430 · 🔁 166 · 💬 269 · цитат 16 · просмотров 142608  
-https://x.com/AshCrypto/status/2127405679778652247
+BREAKING: 🇺🇸 US ISM PMI came in at 55.4
 
-## 2026-11-30 14:34 UTC · пост
+Expectations: 55
 
-BREAKING: 🇷🇺 Russia's largest bank, Sberbank with over 110 MILLION customers, adds a crypto wallet to its banking app.
+Economy is in expansion phase. https://t.co/WQl0bsQfLs
 
-Huge for crypto adoption 🚀 https://t.co/rhEbyEuEG6
+❤ 1854 · 🔁 157 · 💬 87 · цитат 12 · просмотров 158082  
+https://x.com/AshCrypto/status/2127779891081032088
 
-❤ 1276 · 🔁 153 · 💬 117 · цитат 13 · просмотров 76632  
-https://x.com/AshCrypto/status/2127410954153652229
+## 2026-12-01 15:03 UTC · цитата
 
-## 2026-11-30 15:43 UTC · пост
+THIS IS GIGA BULLISH FOR ALTS.
 
-ETH longs on Bitfinex are going vertical while the price keeps dumping.
+🇺🇸 ISM PMI just came in at 55.4%, while the expectations were of 55%.
 
-Whales definitely know something. https://t.co/Wn80fu1CFS
+This is a sign that the US economy is expanding at a strong pace, and this has positively impacted alts.
 
-❤ 913 · 🔁 63 · 💬 101 · цитат 3 · просмотров 86465  
-https://x.com/AshCrypto/status/2127428333222998261
+During both 2017 and 2021 AltSeason, ISM remained in the expansion phase, and the same is happening now.
 
-## 2026-11-30 17:56 UTC · пост
+If this continues, we are getting closer to AltSeason 3.0.
 
-Before crypto I had a 9-5 job, hot gf, stable income, weekends off and peace of mind.
+❤ 1609 · 🔁 167 · 💬 93 · цитат 6 · просмотров 105936  
+https://x.com/AshCrypto/status/2127780660467437619
 
-Now, I have Altcoins down 90% and a dream of getting all those things back.
+## 2026-12-01 16:39 UTC · пост
 
-❤ 900 · 🔁 37 · 💬 105 · цитат 4 · просмотров 74858  
-https://x.com/AshCrypto/status/2127461843656741270
+BREAKING: 🇺🇸 Democrats say a new version of the Crypto Market Structure Bill could be introduced in 2027.
 
-## 2026-11-30 18:53 UTC · пост
+We might finally get CLARITY next year.
 
-First day in crypto: https://t.co/K1EDsdvVQZ
+❤ 2175 · 🔁 147 · 💬 161 · цитат 20 · просмотров 125857  
+https://x.com/AshCrypto/status/2127804829032755290
 
-❤ 336 · 🔁 33 · 💬 66 · цитат 5 · просмотров 63095  
-https://x.com/AshCrypto/status/2127476052469637569
+## 2026-12-01 16:58 UTC · репост
 
-## 2026-11-30 20:20 UTC · пост
+RT @liquidtrading: Options are now available on Liquid.
 
-Bitcoin drops below $58,000.
+Trade fractionalized calls and puts on stocks, indices, pre-IPO companies, and cry…
 
-$350 Million liquidated in last 24 hours. https://t.co/x59zLC2PgN
+❤ 0 · 🔁 66 · 💬 0 · цитат 0 · просмотров 34202  
+https://x.com/AshCrypto/status/2127809515068293593
 
-❤ 966 · 🔁 61 · 💬 139 · цитат 3 · просмотров 69295  
-https://x.com/AshCrypto/status/2127498001253827067
+## 2026-12-01 17:33 UTC · пост
 
-## 2026-11-30 21:36 UTC · пост
+🚨 BREAKING: Trump Media plans to sell more Bitcoin.
 
-$BTC last 2 major bottoms happened at Electrical Cost.
+Mr. President, we are winning too much please stop. https://t.co/JqDFwznsXH
 
-Current Electrical Cost: $53,091 https://t.co/NHjRlft52P
+❤ 1237 · 🔁 72 · 💬 157 · цитат 12 · просмотров 80490  
+https://x.com/AshCrypto/status/2127818326772428816
 
-❤ 672 · 🔁 44 · 💬 81 · цитат 8 · просмотров 72529  
-https://x.com/AshCrypto/status/2127517255160430972
+## 2026-12-01 18:53 UTC · цитата
 
-## 2026-12-01 01:43 UTC · пост
+Injective is cooking https://t.co/K2pJaRf7zd
 
-BREAKING: Trump Media Group sells Bitcoin to repay $1 Billion in debt.
+❤ 435 · 🔁 43 · 💬 52 · цитат 3 · просмотров 56737  
+https://x.com/AshCrypto/status/2127838523923341732
 
-The first pro-crypto president 🥲
+## 2026-12-01 19:48 UTC · пост
 
-❤ 1389 · 🔁 93 · 💬 126 · цитат 19 · просмотров 101036  
-https://x.com/AshCrypto/status/2127579237771292844
+Dear Santa, all I want this Christmas is no stress and lots of money.
 
-## 2026-12-01 02:34 UTC · пост
+Last year you got the two confused.
 
-Bitcoin reclaims $60,000.
+❤ 951 · 🔁 45 · 💬 88 · цитат 3 · просмотров 67492  
+https://x.com/AshCrypto/status/2127852396198171088
 
-Ethereum is almost back at $1,700.
+## 2026-12-02 05:05 UTC · пост
 
-$30B added to the crypto market in the last 30 minutes. https://t.co/GEWyiRg4lS
+BREAKING: 🇺🇸 BlackRock and other ETFs sold $314.4 Million worth of Bitcoin.
 
-❤ 1584 · 🔁 124 · 💬 132 · цитат 18 · просмотров 63144  
-https://x.com/AshCrypto/status/2127592069329993998
+10th consecutive day of net outflows. https://t.co/g7D7wId3Aa
 
-## 2026-12-01 02:49 UTC · пост
+❤ 589 · 🔁 50 · 💬 93 · цитат 11 · просмотров 47963  
+https://x.com/AshCrypto/status/2127992491853099187
 
-🚨 Bitcoin just recorded its worst monthly performance since June 2022 https://t.co/08FujXlgR8
+## 2026-12-02 07:04 UTC · пост
 
-❤ 583 · 🔁 48 · 💬 58 · цитат 10 · просмотров 63805  
-https://x.com/AshCrypto/status/2127595817016168453
+Warren Buffett's life is probably the greatest example of what patience can do in investing.
 
-## 2026-12-01 05:48 UTC · пост
+1. He started investing at just 11 years old and built a $158 Billion fortune (7th richest person). Not by trading, just by holding. 
 
-🚨BREAKING: 
+“Our favourite holding period is forever.”
 
-🇺🇸 BlackRock and other ETFs sold $6.20 Billion worth of Bitcoin in November.
+2. Under Buffett, Berkshire grew nearly 61,000x in 6 decades, roughly 132x the S&P 500's returns.
 
-Largest monthly outflow in history. https://t.co/L0GOV3Pcqm
+3. Built Berkshire Hathaway into a $1 Trillion company.
 
-❤ 372 · 🔁 32 · 💬 69 · цитат 9 · просмотров 44122  
-https://x.com/AshCrypto/status/2127641003721191596
+4. Invested $1.3 Billion in Coca-Cola, which grew to $39 Billion in nearly 4 decades and now generates $848 Million in annual dividends.
 
-## 2026-12-01 07:20 UTC · пост
+One of his greatest lessons: "Be fearful when others are greedy and greedy when others are fearful."
 
-BREAKING: 🇷🇺 110+ MILLION Russians can now legally trade $BTC and $ETH through the country's largest Sberbank and stock exchange, Moscow Exchange. https://t.co/qeO2FQXlar
+In crypto, we all want to make millions in a single bull run, but Buffett taught us that building real wealth takes time.
 
-❤ 110 · 🔁 7 · 💬 22 · цитат 2 · просмотров 24217  
-https://x.com/AshCrypto/status/2127664083281588686
+Rest in peace, legend.
+
+❤ 198 · 🔁 16 · 💬 35 · цитат 3 · просмотров 28769  
+https://x.com/AshCrypto/status/2128022383391048184
