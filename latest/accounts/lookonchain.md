@@ -1,118 +1,146 @@
-# @lookonchain — посты за 2026-12-02
+# @lookonchain — посты за 2026-12-03
 
-Всего: 10
+Всего: 13
 
-## 2026-12-01 08:49 UTC · пост
+## 2026-12-02 09:14 UTC · пост
 
-Whale 0x6776 woke up after more than 10 months of dormancy, unstaked all 552,781 $VVV ($13.05M), and deposited them into #CoinbasePrime, making a profit of $11.4M!
+A whale deposited 2,000 $BTC($121.4M) into #Binance over the past 24 hours.
 
-https://t.co/pMzQh4T05s https://t.co/hUYEL2eIGc
+https://t.co/mDzmHuCEug https://t.co/MZ2SETDh3Y
 
-❤ 268 · 🔁 10 · 💬 50 · цитат 6 · просмотров 62412  
-https://x.com/lookonchain/status/2127686598712336858
+❤ 375 · 🔁 21 · 💬 59 · цитат 6 · просмотров 75213  
+https://x.com/lookonchain/status/2128055278080012316
 
-## 2026-12-01 13:33 UTC · пост
+## 2026-12-02 09:52 UTC · пост
 
-BlackRock saw another outflow of 7,062 $BTC ($430M) and 61,512 $ETH ($105M).
+Trader 0x4de4 on @Aster_DEX chased the pump and opened a 5x long on 5M $FIGHT ($140K).
 
-https://t.co/YfaFJXVOID https://t.co/UyAZxXOtX5
+He's already up $91K in unrealized profit, with a 326.26% ROI!
 
-❤ 403 · 🔁 45 · 💬 56 · цитат 5 · просмотров 60454  
-https://x.com/lookonchain/status/2127757996201804050
+https://t.co/lfmqN6V7aA https://t.co/svdrhmwx8K
 
-## 2026-12-01 13:43 UTC · пост
+❤ 104 · 🔁 2 · 💬 16 · цитат 1 · просмотров 50788  
+https://x.com/lookonchain/status/2128064703637475413
 
-Dec 1 Update:
+## 2026-12-02 10:04 UTC · цитата
+
+Whales keep accumulating $ETH!
+
+Whale 0x14A6 just withdrew another 3,047 $ETH ($5.09M) from #Binance.
+
+https://t.co/yRK2cUN1V0
+https://t.co/FnIvGAIhM6 https://t.co/7ykr4riPSw
+
+❤ 317 · 🔁 22 · 💬 31 · цитат 4 · просмотров 53851  
+https://x.com/lookonchain/status/2128067769128354234
+
+## 2026-12-02 13:24 UTC · пост
+
+Dec 2 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: -7,781 $BTC(-$473.53M)🔴
-7D NetFlow: -26,469 $BTC(-$1.61B)🔴
+1D NetFlow: -6,795 $BTC(-$406.31M)🔴
+7D NetFlow: -28,258 $BTC(-$1.69B)🔴
 
 #Ethereum ETFs:
-1D NetFlow: -65,934 $ETH(-$112.6M)🔴
-7D NetFlow: -166,342 $ETH(-$284.06M)🔴 https://t.co/rXal5pcoFZ
+1D NetFlow: -4,925 $ETH(-$8.27M)🔴
+7D NetFlow: -150,850 $ETH(-$253.23M)🔴 https://t.co/seKIyvSPer
 
-❤ 138 · 🔁 13 · 💬 59 · цитат 5 · просмотров 46694  
-https://x.com/lookonchain/status/2127760558204273140
+❤ 131 · 🔁 7 · 💬 52 · цитат 6 · просмотров 46619  
+https://x.com/lookonchain/status/2128118045189304348
 
-## 2026-12-02 01:36 UTC · пост
+## 2026-12-02 13:34 UTC · цитата
 
-Over the past 5 days, WLFI (@worldlibertyfi) has sold a total of 17,787 $ETH ($29.42M), 1,378 $mETH ($2.48M), and 18,392.55 $SOL ($1.3M).
+This whale just deposited another 1,000 $BTC ($59.85M) into #Binance.
+https://t.co/e8lODQJXXV https://t.co/eT0cnYS5UH
 
-It has now fully repaid all debt secured by $WLFI.
+❤ 267 · 🔁 14 · 💬 48 · цитат 3 · просмотров 52483  
+https://x.com/lookonchain/status/2128120519262458021
 
-https://t.co/eTLJ42dxV3 https://t.co/9qwC3joPtk
+## 2026-12-03 01:25 UTC · пост
 
-❤ 173 · 🔁 13 · 💬 39 · цитат 5 · просмотров 45026  
-https://x.com/lookonchain/status/2127939957155324409
+ApeCoin was exploited, with the hacker stealing 138M $APE ($9.89M)!
 
-## 2026-12-02 02:00 UTC · пост
+The hacker then dumped 136.8M $APE onchain for 4,432 $ETH ($7.3M) and deposited another 1M $APE ($60K) into #Gate and #KuCoin.
 
-11 days ago, James Wynn(@JamesWynnReal) got liquidated 15 times in just 1 hour.
+https://t.co/mMdJKywSjL https://t.co/d5eecXsVPD
 
-Yesterday, he opened a tiny position on $PEPE, only to get liquidated again shortly after!
+❤ 137 · 🔁 22 · 💬 48 · цитат 7 · просмотров 42942  
+https://x.com/lookonchain/status/2128299543922159725
 
-https://t.co/Gk9K9GXeel https://t.co/51CbzsjPHb
+## 2026-12-03 01:35 UTC · пост
 
-❤ 264 · 🔁 9 · 💬 57 · цитат 12 · просмотров 49765  
-https://x.com/lookonchain/status/2127945974085832801
+Aguila Trades(@AguilaTrades) got fully liquidated on 173.6 $BTC ($10.44M)!
 
-## 2026-12-02 02:32 UTC · пост
+Over the past month, he went from an $814K loss to a $10.79M profit, but his profit has now dropped to just $4.01M.
 
-Trader "0xAaF7" bought 4,000 $ETH($4.71M) at $1,177 4 years ago.
+He's completed over 100 trades in the past month, with a win rate of only 37%. https://t.co/AgN87dRLgL
 
-He then staked his $ETH for over 3 years, earning 431 $ETH($745K) in staking rewards.
+❤ 171 · 🔁 5 · 💬 53 · цитат 6 · просмотров 46731  
+https://x.com/lookonchain/status/2128302143644061740
 
-He recently sold all his $ETH at an average price of $1,731, making $2.96M.
+## 2026-12-03 03:05 UTC · пост
 
-But at the peak, he was up over $15M! https://t.co/ZqUe1XKTxD
+After $MEME surged over 200%, two wallets deposited a total of 2.81B $MEME ($2.09M) into #Binance.
 
-❤ 152 · 🔁 7 · 💬 48 · цитат 4 · просмотров 41780  
-https://x.com/lookonchain/status/2127954079578271788
+https://t.co/8x9va9iEyN
+https://t.co/WF7ci1qXM0 https://t.co/rQk6JZENmZ
 
-## 2026-12-02 03:03 UTC · пост
+❤ 70 · 🔁 7 · 💬 29 · цитат 2 · просмотров 39502  
+https://x.com/lookonchain/status/2128324650644156699
 
-Whale 0xd978 spent 14.19M $USDC to buy 79,538 solana:HjrN6ChZK2QRL6hMXayjGPLFvxhgjwKEy135VRjondo ($8.21M), 4,837 $QQQon ($3.23M), and 3,691 $IVVon ($2.75M) over the past 2 days.
+## 2026-12-03 04:39 UTC · пост
 
-https://t.co/5WnXHAqZrG https://t.co/lKJZusrdIa
+A Bitcoin miner wallet woke up after over 16 years of dormancy and transferred out $1.29 worth of $BTC!
 
-❤ 43 · 🔁 3 · 💬 24 · цитат 1 · просмотров 33182  
-https://x.com/lookonchain/status/2127961770715476147
+The miner earned 50 $BTC ($2.95M) from mining on March 5, 2010.
 
-## 2026-12-02 03:36 UTC · пост
+https://t.co/0fMt3VpRpK https://t.co/WRGuWM0sUh
 
-A gambler opened 20x shorts on a total of 116,355 $AMZN ($30.5M) across 2 wallets.
+❤ 226 · 🔁 22 · 💬 38 · цитат 6 · просмотров 48975  
+https://x.com/lookonchain/status/2128348442313548206
 
-He's already down $837K and is on the verge of liquidation!
+## 2026-12-03 06:02 UTC · пост
 
-Liquidation prices: $266.27 and $266.35.
+Bitcoin treasury company #MetaPlanet has just deposited 2,100 $BTC($122M) into #CoinbasePrime.
 
-https://t.co/PUgAc4uWri
-https://t.co/ojmqmGW7QW https://t.co/HqUhd2S3ip
+According to its latest holdings report, #Metaplanet holds 44,000 $BTC($2.5B) at an average purchase price of $96,639, with an unrealized loss of $1.75B.
 
-❤ 67 · 🔁 1 · 💬 34 · цитат 3 · просмотров 33153  
-https://x.com/lookonchain/status/2127970186364141969
+https://t.co/HGljOETBsX https://t.co/JekKR3wkj0
 
-## 2026-12-02 03:52 UTC · пост
+❤ 158 · 🔁 16 · 💬 26 · цитат 15 · просмотров 44852  
+https://x.com/lookonchain/status/2128369238037639424
 
-Whales are accumulating $ZEC.
+## 2026-12-03 06:09 UTC · пост
 
-3 newly created wallets received 24,910 $ZEC($20.3M) from #Wintermute.
+As $BTC dropped below $57,000, trader 0xbd90 got liquidated 8 times in just 40 minutes, with a total of 240.59 $BTC ($13.78M) liquidated!
 
-https://t.co/fLwapynSOH
-https://t.co/Kh3Zq9Jedp
-https://t.co/AeoyX0HXpv https://t.co/uaTMxQGqNQ
+https://t.co/lrvXkfPTC6 https://t.co/PcrLhR8RNC
 
-❤ 178 · 🔁 15 · 💬 43 · цитат 4 · просмотров 41009  
-https://x.com/lookonchain/status/2127974081714860366
+❤ 174 · 🔁 12 · 💬 31 · цитат 6 · просмотров 44246  
+https://x.com/lookonchain/status/2128370977562403186
 
-## 2026-12-02 05:59 UTC · пост
+## 2026-12-03 06:24 UTC · пост
 
-Warren Buffett received 1,930,829 $TRX (worth $33.45K then, now $561K) and 1 $BTC (worth $8,665 then, now $59.8K) 6 years ago.
+Trader 0x007d sold 3,980 $ETH ($6.54M) at $1,643 just 1 hour ago.
 
-These coins remain untouched to this day.
+He bought 6,985 $ETH ($18.49M) at an average price of $2,647 about 2 months ago and is now down ~$7.2M in total.
 
-https://t.co/1v9bB9glSi https://t.co/b9eb9c5vBs
+https://t.co/FUJnk2y2oc https://t.co/x0UCfukEyX
 
-❤ 275 · 🔁 25 · 💬 51 · цитат 6 · просмотров 45387  
-https://x.com/lookonchain/status/2128006226357391590
+❤ 76 · 🔁 8 · 💬 18 · цитат 1 · просмотров 32681  
+https://x.com/lookonchain/status/2128374813798654280
+
+## 2026-12-03 07:19 UTC · пост
+
+AI and quantum computing threats appear to be waking up long-dormant #Bitcoin miners and OGs holding a combined 1,100 $BTC ($62.6M).
+
+Over the past 3 hours, 6 miner wallets holding 300 $BTC ($17M) woke up after nearly 17 years of dormancy and moved small amounts of $BTC.
+
+Bitcoin OG "1L6Y7B" also moved all 800 $BTC ($45.6M) after more than 10 years of inactivity.
+
+https://t.co/zyLQZ7SHXc
+https://t.co/Qum3QGb28R
+
+❤ 73 · 🔁 10 · 💬 12 · цитат 3 · просмотров 22960  
+https://x.com/lookonchain/status/2128388690829594964

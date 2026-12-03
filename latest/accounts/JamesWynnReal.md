@@ -1,379 +1,429 @@
-# @JamesWynnReal — посты за 2026-12-02
+# @JamesWynnReal — посты за 2026-12-03
 
-Всего: 38
+Всего: 54
 
-## 2026-12-01 10:27 UTC · пост
+## 2026-12-02 08:24 UTC · пост
 
-If you walk into a casino with $1k
+Warren Buffet is living on Solana
  
-Run it up to $10k
+$RIP 
  
-But then lose the $10k and walk out with zero
+3r61RHamt3KV64xSNHNJKwZPXbwLKR4xSduZhyMhpump https://t.co/9ebHDlCZmM
+
+❤ 24 · 🔁 0 · 💬 19 · цитат 5 · просмотров 23032  
+https://x.com/JamesWynnReal/status/2128042639568368095
+
+## 2026-12-02 08:53 UTC · репост
+
+RT @JamesWynnReal: What are people buying? Bottom is feeling more and more like it’s in.
  
-How much have you lost? $10k or $1k
+I think ETH, RobinHood and GRAM will be the next…
 
-❤ 72 · 🔁 1 · 💬 50 · цитат 2 · просмотров 45609  
-https://x.com/JamesWynnReal/status/2127711158513905945
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2128049983299703131
 
-## 2026-12-01 10:49 UTC · пост
+## 2026-12-02 09:00 UTC · пост
 
-Lmao, @blknoiz06 @a1lon9 @Pumpfun 
+I don’t know which perp dex to trade on?
  
-https://t.co/xrnBCeVxZH 
+Should I go back to the OG HyperLiquid account which is down $22m, or start a fresh account.
  
-84UauCURALnCEaPBDLctXMoj6k1EBpPQzknu12xXpump https://t.co/1sXhv8hWWM
+Or trade on @fomo, lots of extra rake back happening over there.
 
-❤ 21 · 🔁 1 · 💬 18 · цитат 0 · просмотров 25034  
-https://x.com/JamesWynnReal/status/2127716642016932084
+❤ 46 · 🔁 0 · 💬 54 · цитат 1 · просмотров 31128  
+https://x.com/JamesWynnReal/status/2128051654457184338
 
-## 2026-12-01 14:57 UTC · пост
+## 2026-12-02 09:12 UTC · ответ
 
-Pearl the World’s Smallest Dog - pearl-2:native just launched on Solana via PumpFun. I called it here:
+@replyguymeme @fomo Haha
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1914  
+https://x.com/JamesWynnReal/status/2128054763673792761
+
+## 2026-12-02 09:12 UTC · ответ
+
+@activated33 @fomo Tell me why? @fomo
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1682  
+https://x.com/JamesWynnReal/status/2128054800566964604
+
+## 2026-12-02 09:13 UTC · ответ
+
+@TheWombatyn @fomo Never
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1829  
+https://x.com/JamesWynnReal/status/2128054818484957296
+
+## 2026-12-02 09:19 UTC · ответ
+
+@JimmyBrown35334 @fomo Has pro’s and con’s
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1585  
+https://x.com/JamesWynnReal/status/2128056471351153001
+
+## 2026-12-02 09:21 UTC · цитата
+
+Nothing like living a little normality. Everyday struggles for a lot of people. It’s nice to have been humbled! https://t.co/HqlUD7HcAj
+
+❤ 32 · 🔁 2 · 💬 9 · цитат 2 · просмотров 22832  
+https://x.com/JamesWynnReal/status/2128056886985629988
+
+## 2026-12-02 09:21 UTC · ответ
+
+@MMCrypto 🙏🙏🙏
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1715  
+https://x.com/JamesWynnReal/status/2128056969395351670
+
+## 2026-12-02 09:24 UTC · ответ
+
+@PoorGoat_ Good post 👍
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1448  
+https://x.com/JamesWynnReal/status/2128057680044700122
+
+## 2026-12-02 09:39 UTC · пост
+
+Love you all ❤️
+
+❤ 71 · 🔁 2 · 💬 34 · цитат 0 · просмотров 24655  
+https://x.com/JamesWynnReal/status/2128061535931269475
+
+## 2026-12-02 09:42 UTC · ответ
+
+@OachyO Thanks man but not always a good thing. Can get reckless and be a double edged sword. But I’ll be back I know that ✊
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1518  
+https://x.com/JamesWynnReal/status/2128062266411249726
+
+## 2026-12-02 09:44 UTC · ответ
+
+@metajobhunter Cheers son
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1476  
+https://x.com/JamesWynnReal/status/2128062849201377460
+
+## 2026-12-02 09:49 UTC · ответ
+
+@justinsuntron He was amongst all the business and trading books I read while growing up!
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3821  
+https://x.com/JamesWynnReal/status/2128063939200389610
+
+## 2026-12-02 09:52 UTC · цитата
+
+The results of this poll is concerning and I’m genuinely a little shocked at the results. https://t.co/hxSYFtkVBR
+
+❤ 25 · 🔁 0 · 💬 9 · цитат 0 · просмотров 32135  
+https://x.com/JamesWynnReal/status/2128064875838742813
+
+## 2026-12-02 09:55 UTC · ответ
+
+@dr_minan Nobody had a gun to your head. I didn’t encourage anyone. If I promo my own affiliate link that’s my business. I never ever claimed to be a financial expert. I was just having fun and loved the thrill.
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1759  
+https://x.com/JamesWynnReal/status/2128065450009657810
+
+## 2026-12-02 09:55 UTC · ответ
+
+@activated33 @fomo activated ✅
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1269  
+https://x.com/JamesWynnReal/status/2128065552061231477
+
+## 2026-12-02 09:56 UTC · ответ
+
+@jamesriicc @FabianoSolana Or a Porsche 911 GT3 Rs, or a G Wagon or a Lamborghini.. oh wait
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1175  
+https://x.com/JamesWynnReal/status/2128065763085029516
+
+## 2026-12-02 10:13 UTC · пост
+
+Get ready for a big day today in the markets, feeling bullish!
+
+❤ 432 · 🔁 11 · 💬 42 · цитат 0 · просмотров 34767  
+https://x.com/JamesWynnReal/status/2128069990230479168
+
+## 2026-12-02 10:20 UTC · пост
+
+https://t.co/VU5DipR2K5
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 15927  
+https://x.com/JamesWynnReal/status/2128071820733739254
+
+## 2026-12-02 10:20 UTC · пост
+
+3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump
+
+❤ 7 · 🔁 1 · 💬 6 · цитат 0 · просмотров 17750  
+https://x.com/JamesWynnReal/status/2128071866661433449
+
+## 2026-12-02 10:20 UTC · пост
+
+3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump https://t.co/E0Sc5BZ6XH
+
+❤ 12 · 🔁 0 · 💬 6 · цитат 0 · просмотров 5324  
+https://x.com/JamesWynnReal/status/2128071916040954153
+
+## 2026-12-02 10:21 UTC · пост
+
+https://t.co/VU5DipR2K5 https://t.co/Y0iowPOi8s
+
+❤ 6 · 🔁 1 · 💬 1 · цитат 0 · просмотров 16726  
+https://x.com/JamesWynnReal/status/2128071991320330547
+
+## 2026-12-02 10:22 UTC · пост
+
+$KABOSU PAIRED WITH $DOGE
  
-Guinness World Record + huge following online.
+https://t.co/VU5DipR2K5
  
-HwiJea9pXt9YZAPE1UzBQUULgmKnGkNiXBdYRXkpump
+3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump https://t.co/hauNqcD66B
+
+❤ 6 · 🔁 2 · 💬 5 · цитат 0 · просмотров 17620  
+https://x.com/JamesWynnReal/status/2128072186783215770
+
+## 2026-12-02 10:22 UTC · репост
+
+RT @JamesWynnReal: https://t.co/VU5DipR2K5 https://t.co/Y0iowPOi8s
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2128072274549071907
+
+## 2026-12-02 10:22 UTC · репост
+
+RT @JamesWynnReal: $KABOSU PAIRED WITH $DOGE
  
-https://t.co/MP2WyhMsEl https://t.co/QCFgq5GPOV
-
-❤ 11 · 🔁 3 · 💬 9 · цитат 1 · просмотров 19070  
-https://x.com/JamesWynnReal/status/2127779203106095351
-
-## 2026-12-01 15:14 UTC · репост
-
-RT @JamesWynnReal: Pearl the World’s Smallest Dog - pearl-2:native just launched on Solana via PumpFun. I called it here:
+https://t.co/VU5DipR2K5
  
-Guinness World…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/JamesWynnReal/status/2127783341269401892
-
-## 2026-12-01 15:28 UTC · пост
-
-Devs contacting owners of Pearl’s IG page 
- 
-Guiness World Records verified, worlds smallest dog verified
- 
-HwiJea9pXt9YZAPE1UzBQUULgmKnGkNiXBdYRXkpump https://t.co/JXEFPFKM7O
-
-❤ 15 · 🔁 2 · 💬 7 · цитат 1 · просмотров 21156  
-https://x.com/JamesWynnReal/status/2127787049243881536
-
-## 2026-12-01 15:35 UTC · цитата
-
-ticker: $PEARL
- 
-https://t.co/hK6jXyg9SO
- 
-probably nothing:  
- 
-https://t.co/2ouU40Pn0m https://t.co/0JoI9lnMcG
-
-❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 17574  
-https://x.com/JamesWynnReal/status/2127788667406254402
-
-## 2026-12-01 15:40 UTC · пост
-
-Tail me here, 
- 
-https://t.co/MP2WyhMsEl
- 
-Or ca: HwiJea9pXt9YZAPE1UzBQUULgmKnGkNiXBdYRXkpump
-
-❤ 10 · 🔁 2 · 💬 1 · цитат 0 · просмотров 17325  
-https://x.com/JamesWynnReal/status/2127789957372936485
-
-## 2026-12-01 16:10 UTC · пост
-
-fuck fuck fuck, ive got it
-
-❤ 62 · 🔁 0 · 💬 16 · цитат 0 · просмотров 42192  
-https://x.com/JamesWynnReal/status/2127797418016338164
-
-## 2026-12-01 16:10 UTC · пост
-
-load up your solana
-
-❤ 143 · 🔁 4 · 💬 15 · цитат 2 · просмотров 23578  
-https://x.com/JamesWynnReal/status/2127797446327914515
-
-## 2026-12-01 16:10 UTC · пост
-
-hahaahahaha its coming to solana baby
-
-❤ 133 · 🔁 5 · 💬 15 · цитат 0 · просмотров 33721  
-https://x.com/JamesWynnReal/status/2127797506017017923
-
-## 2026-12-01 16:18 UTC · пост
-
-https://t.co/hbaXVlSvys
-
-❤ 8 · 🔁 0 · 💬 4 · цитат 0 · просмотров 15734  
-https://x.com/JamesWynnReal/status/2127799412026208388
-
-## 2026-12-01 16:19 UTC · пост
-
-Solana Pepe
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/Zkado8Y6Wh
-
-❤ 14 · 🔁 1 · 💬 10 · цитат 0 · просмотров 17148  
-https://x.com/JamesWynnReal/status/2127799834249990410
-
-## 2026-12-01 16:21 UTC · пост
-
-12bn+ on Eth. Multi Billion dollar meme
- 
-$SPEPE on Solana NOW!
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump
- 
-https://t.co/hbaXVlSvys https://t.co/ZTjMWaVDjy
-
-❤ 12 · 🔁 0 · 💬 11 · цитат 0 · просмотров 18119  
-https://x.com/JamesWynnReal/status/2127800374430208446
-
-## 2026-12-01 16:28 UTC · пост
-
-https://t.co/hbaXVlSvys
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/mPgobKGXQL
-
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15734  
-https://x.com/JamesWynnReal/status/2127801929254506918
-
-## 2026-12-01 16:30 UTC · пост
-
-Explosive growth
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump
- 
-That’s SPEPE for you
- 
-https://t.co/hbaXVlSvys https://t.co/pI3sREukXs
-
-❤ 17 · 🔁 0 · 💬 14 · цитат 1 · просмотров 20833  
-https://x.com/JamesWynnReal/status/2127802543195763132
-
-## 2026-12-01 16:33 UTC · пост
-
-Nearly ath 
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/wFXfaqa3s0
-
-❤ 8 · 🔁 1 · 💬 2 · цитат 0 · просмотров 16129  
-https://x.com/JamesWynnReal/status/2127803274942447815
-
-## 2026-12-01 16:34 UTC · пост
-
-Buy here through my tail link
- 
-https://t.co/hbaXVlSvys
-
-❤ 5 · 🔁 1 · 💬 0 · цитат 0 · просмотров 15190  
-https://x.com/JamesWynnReal/status/2127803580984004966
-
-## 2026-12-01 16:35 UTC · пост
-
-Ath https://t.co/LJVAmw0RPF
-
-❤ 15 · 🔁 0 · 💬 3 · цитат 1 · просмотров 16704  
-https://x.com/JamesWynnReal/status/2127803683316625686
-
-## 2026-12-01 16:37 UTC · пост
-
-Can’t be stopped
- 
-https://t.co/hbaXVlSvys
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/mwIsBXf5HV
-
-❤ 31 · 🔁 1 · 💬 25 · цитат 1 · просмотров 23116  
-https://x.com/JamesWynnReal/status/2127804216161014104
-
-## 2026-12-01 16:40 UTC · пост
-
-Follow me on PF:
- 
- https://t.co/luty3lyQYe
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/x3RYlHAJM8
-
-❤ 12 · 🔁 0 · 💬 5 · цитат 1 · просмотров 17860  
-https://x.com/JamesWynnReal/status/2127805151834710381
-
-## 2026-12-01 16:43 UTC · пост
-
-He’s going for it on Solana!!!
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/mRRVhxxXAC
-
-❤ 11 · 🔁 1 · 💬 10 · цитат 0 · просмотров 17577  
-https://x.com/JamesWynnReal/status/2127805900220207387
-
-## 2026-12-01 16:44 UTC · ответ
-
-https://t.co/hbaXVlSvys
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4700  
-https://x.com/JamesWynnReal/status/2127805998568247625
-
-## 2026-12-01 16:47 UTC · пост
-
-new ath incoming $SPEPE 
- 
-just launched.
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/MY6T36mRct
-
-❤ 8 · 🔁 1 · 💬 4 · цитат 2 · просмотров 18756  
-https://x.com/JamesWynnReal/status/2127806711805407311
-
-## 2026-12-01 16:49 UTC · пост
-
-let him breath
-
-❤ 20 · 🔁 0 · 💬 7 · цитат 0 · просмотров 20764  
-https://x.com/JamesWynnReal/status/2127807203486933154
-
-## 2026-12-01 16:50 UTC · пост
-
-this is precisely what the trenches needed
-
-❤ 54 · 🔁 0 · 💬 7 · цитат 0 · просмотров 24095  
-https://x.com/JamesWynnReal/status/2127807439886258247
-
-## 2026-12-01 16:58 UTC · пост
-
-thanks for the call @AlwaysMcEarly see you have big PF following, lets send $SPEPE
-
-❤ 13 · 🔁 0 · 💬 6 · цитат 0 · просмотров 19684  
-https://x.com/JamesWynnReal/status/2127809692022046952
-
-## 2026-12-01 17:01 UTC · пост
-
-Link here
- 
-Solana Pepe 🟣🐸
- 
-https://t.co/hbaXVlSvys
-
-❤ 12 · 🔁 0 · 💬 9 · цитат 0 · просмотров 20768  
-https://x.com/JamesWynnReal/status/2127810234404176310
-
-## 2026-12-01 17:01 UTC · ответ
-
-Ca here:
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump
-
-❤ 6 · 🔁 0 · 💬 5 · цитат 0 · просмотров 7577  
-https://x.com/JamesWynnReal/status/2127810332722856271
-
-## 2026-12-02 03:17 UTC · пост
-
-https://t.co/hbaXVlRXIU
- 
-FJg5jdMZ92oaugXdtYnYz1oHkTGXSJqy3Jg8cL1Rpump https://t.co/4jus5GbrtD
-
-❤ 13 · 🔁 0 · 💬 14 · цитат 2 · просмотров 14887  
-https://x.com/JamesWynnReal/status/2127965418446876699
-
-## 2026-12-02 05:17 UTC · пост
-
-What are people buying? Bottom is feeling more and more like it’s in.
- 
-I think ETH, RobinHood and GRAM will be the next flow of metas, starting with ETH runners.
- 
-Need to start positioning and getting them trades ready now!
-
-❤ 106 · 🔁 1 · 💬 25 · цитат 0 · просмотров 16987  
-https://x.com/JamesWynnReal/status/2127995534275453206
-
-## 2026-12-02 05:29 UTC · пост
-
-https://t.co/MGtKZFLtNi
- 
-3r61RHamt3KV64xSNHNJKwZPXbwLKR4xSduZhyMhpump
- 
-This one’s for Buffet, let’s $RIP it!
- 
-#Legend #WarrenBuffett https://t.co/rd5ktEHsyA
-
-❤ 19 · 🔁 2 · 💬 18 · цитат 1 · просмотров 13485  
-https://x.com/JamesWynnReal/status/2127998545395622171
-
-## 2026-12-02 05:40 UTC · пост
-
-Warren Buffet is LIVE on Solana!
- 
-3r61RHamt3KV64xSNHNJKwZPXbwLKR4xSduZhyMhpump https://t.co/sXVImft7BN
-
-❤ 31 · 🔁 2 · 💬 24 · цитат 4 · просмотров 16084  
-https://x.com/JamesWynnReal/status/2128001305667125362
-
-## 2026-12-02 05:41 UTC · пост
-
-https://t.co/MGtKZFLtNi https://t.co/UeIrJLmbQ1
-
-❤ 18 · 🔁 0 · 💬 2 · цитат 1 · просмотров 12143  
-https://x.com/JamesWynnReal/status/2128001479579709568
-
-## 2026-12-02 05:51 UTC · пост
-
-Warren Buffett famously stopped at McDonald’s for breakfast on his five-minute drive to work in Omaha, Nebraska.
- 
-As revealed in his 2017 documentary, Becoming Warren Buffett, he would tell his wife, Astrid, which of three exact amounts to put in his car’s cup holder:
- 
-$2.61 — Two sausage patties.
-$2.95 — A sausage, egg and cheese biscuit.
-$3.17 — A bacon, egg and cheese biscuit.
- 
-He joked that when the stock market was down, he would opt for the cheaper breakfast.
- 
-https://t.co/eCwbSUpO7z
- 
-CXwTswZXs32kktcKLziUT2AxfLpW1qwCAhugN3RaqCAj
-
-❤ 41 · 🔁 2 · 💬 3 · цитат 0 · просмотров 15783  
-https://x.com/JamesWynnReal/status/2128004036431417443
-
-## 2026-12-02 06:43 UTC · пост
-
-Legends never die. $RIP
- 
-https://t.co/MGtKZFLtNi
- 
-3r61RHamt3KV64xSNHNJKwZPXbwLKR4xSduZhyMhpump https://t.co/9E4XehidC6
-
-❤ 12 · 🔁 2 · 💬 5 · цитат 1 · просмотров 10549  
-https://x.com/JamesWynnReal/status/2128017210337845744
-
-## 2026-12-02 07:19 UTC · репост
-
-RT @JamesWynnReal: Legends never die. $RIP
- 
-https://t.co/MGtKZFLtNi
- 
-3r61RHamt3KV64xSNHNJKwZPXbwLKR4xSduZhyMhpump https://t.co/9E4XehidC6
+3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump https://t.co/hauNqcD6…
 
 ❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/JamesWynnReal/status/2128026299134534115
+https://x.com/JamesWynnReal/status/2128072293746430442
 
-## 2026-12-02 07:24 UTC · пост
+## 2026-12-02 10:22 UTC · репост
 
-Warren Buffett famously drove two relatively modest Cadillacs for approximately two decades.
+RT @JamesWynnReal: 3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2128072317616238974
+
+## 2026-12-02 10:23 UTC · пост
+
+KABOSU DOGE REAL NAME ON SOLANA
+
+3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump https://t.co/lf1g2YNyr2
+
+❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 17339  
+https://x.com/JamesWynnReal/status/2128072501083422982
+
+## 2026-12-02 10:23 UTC · пост
+
+Tail me
  
-https://t.co/MGtKZFLtNi
+https://t.co/VU5DipR2K5 https://t.co/FSYujeB7RD
+
+❤ 14 · 🔁 1 · 💬 7 · цитат 2 · просмотров 21278  
+https://x.com/JamesWynnReal/status/2128072629500440838
+
+## 2026-12-02 10:24 UTC · цитата
+
+Tail me here!! 
+
+https://t.co/VU5DipR2K5
  
-3r61RHamt3KV64xSNHNJKwZPXbwLKR4xSduZhyMhpump $RIP https://t.co/xYatRPRQbN
+$KABOSU https://t.co/H70Iz3NVVG
 
-❤ 7 · 🔁 2 · 💬 2 · цитат 0 · просмотров 7228  
-https://x.com/JamesWynnReal/status/2128027387640295772
+❤ 9 · 🔁 0 · 💬 12 · цитат 0 · просмотров 19787  
+https://x.com/JamesWynnReal/status/2128072735591190602
 
-## 2026-12-02 07:24 UTC · ответ
+## 2026-12-02 11:14 UTC · ответ
 
-@DougPolkVids @RealKidPoker He got Amanda’s after all these years 😅
+@krakenpro lfg 🙏
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 437  
-https://x.com/JamesWynnReal/status/2128027605198843906
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1743  
+https://x.com/JamesWynnReal/status/2128085369182986505
+
+## 2026-12-02 11:40 UTC · пост
+
+@blknoiz06 I’m currently 93kg weight (fat fuck considering my alcohol abuse over the past 2 years.
+ 
+I can cut and we can both agree on a weight you fought BitBoy at 84.8kg.
+ 
+Will be good fun and we can put all money to charity. No bad blood. Not doing this for any attention, but I know you’re probably game.
+ 
+We can get it in motion if you fancy it. Will be fun. I know you know CFN so it’s something we can do.
+
+❤ 72 · 🔁 0 · 💬 24 · цитат 2 · просмотров 47559  
+https://x.com/JamesWynnReal/status/2128091976876818644
+
+## 2026-12-02 11:44 UTC · ответ
+
+This is not for clout. No hatred attached. But will be fun and great for crypto and charity while testing ourselves.
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2897  
+https://x.com/JamesWynnReal/status/2128092848935555509
+
+## 2026-12-02 12:09 UTC · ответ
+
+@TKralow @fomo Long time no speak, keep up the great content you’re killing it in life. Stay humble and blessed brother!!❤️
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1711  
+https://x.com/JamesWynnReal/status/2128099166291386641
+
+## 2026-12-02 12:35 UTC · репост
+
+RT @APompliano: Good morning. Today is going to be a great day. Let’s get after it relentlessly.
+
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 13708  
+https://x.com/JamesWynnReal/status/2128105681500971374
+
+## 2026-12-02 12:46 UTC · пост
+
+Still live:
+ 
+https://t.co/VU5DipR2K5
+ 
+3jShcg3PRFXbEkQ9SsEpCbjmTxKB1ygDReRz6q75pump https://t.co/vAvtFHazqx
+
+❤ 9 · 🔁 0 · 💬 4 · цитат 0 · просмотров 17541  
+https://x.com/JamesWynnReal/status/2128108425888588286
+
+## 2026-12-02 12:47 UTC · пост
+
+https://t.co/VU5DipR2K5
+
+❤ 5 · 🔁 0 · 💬 3 · цитат 0 · просмотров 18521  
+https://x.com/JamesWynnReal/status/2128108681397162252
+
+## 2026-12-02 13:02 UTC · пост
+
+https://t.co/sGz5MeGdp9 https://t.co/gUMvUtINYS
+
+❤ 8 · 🔁 1 · 💬 5 · цитат 1 · просмотров 20256  
+https://x.com/JamesWynnReal/status/2128112657333211491
+
+## 2026-12-02 13:04 UTC · пост
+
+D6QcH8G6pfELCUPc8SJaS3t4J5iK7v1MKGqoNtYYpump https://t.co/J6gL8xtwAr
+
+❤ 6 · 🔁 1 · 💬 2 · цитат 0 · просмотров 16936  
+https://x.com/JamesWynnReal/status/2128113100947886541
+
+## 2026-12-02 13:06 UTC · цитата
+
+In theory the coin will show the demand 
+ 
+$FIGHT
+ 
+D6QcH8G6pfELCUPc8SJaS3t4J5iK7v1MKGqoNtYYpump https://t.co/F6GUEkSYfR
+
+❤ 5 · 🔁 1 · 💬 2 · цитат 0 · просмотров 18175  
+https://x.com/JamesWynnReal/status/2128113635239362741
+
+## 2026-12-02 13:08 UTC · цитата
+
+The basketball 🏀 ⚫️ 🐂 is in your court.
+ 
+D6QcH8G6pfELCUPc8SJaS3t4J5iK7v1MKGqoNtYYpump https://t.co/XLpKrzfwft
+
+❤ 9 · 🔁 0 · 💬 5 · цитат 2 · просмотров 23321  
+https://x.com/JamesWynnReal/status/2128114044066541657
+
+## 2026-12-02 13:09 UTC · цитата
+
+Sponsored by @Polymarket … https://t.co/jxOrc3Hlvz
+
+❤ 6 · 🔁 0 · 💬 2 · цитат 1 · просмотров 22696  
+https://x.com/JamesWynnReal/status/2128114428403208448
+
+## 2026-12-02 13:16 UTC · цитата
+
+Create the market for it. https://t.co/xtqbJCwep4 https://t.co/4RWqkPcVTP
+
+❤ 10 · 🔁 1 · 💬 1 · цитат 0 · просмотров 20341  
+https://x.com/JamesWynnReal/status/2128115985064620512
+
+## 2026-12-02 15:46 UTC · пост
+
+Nigga BitBoy whooped your ass. Let’s run it back, in the name of the black bull
+
+❤ 25 · 🔁 2 · 💬 8 · цитат 0 · просмотров 32075  
+https://x.com/JamesWynnReal/status/2128153726435373359
+
+## 2026-12-02 15:56 UTC · ответ
+
+@crypto_bitlord7 Come meet me you know im not far, we’ll get thru this together. I’m in the same boat. DM me now, lets help each other
+
+❤ 94 · 🔁 0 · 💬 7 · цитат 0 · просмотров 11789  
+https://x.com/JamesWynnReal/status/2128156284398821440
+
+## 2026-12-02 16:24 UTC · цитата
+
+I get it man. They’ll never ever understand. Times have changed. https://t.co/66SSjdt42E
+
+❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 18056  
+https://x.com/JamesWynnReal/status/2128163288370610459
+
+## 2026-12-02 16:27 UTC · цитата
+
+I resonate. For the record I know bitlord on and offline. We both came from the same era of real memes. Know him when his down, I’ll kill you, know me instead.
+ 
+Bitlord is a legend and always will be and I’ll be by his side. I hope he’s ok, I’m still waiting for his reply. https://t.co/66SSjdswd6
+
+❤ 27 · 🔁 0 · 💬 11 · цитат 0 · просмотров 27429  
+https://x.com/JamesWynnReal/status/2128164247230206312
+
+## 2026-12-02 16:29 UTC · ответ
+
+@GoofysConcern Why you have darkness in your heart?
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1197  
+https://x.com/JamesWynnReal/status/2128164641247572281
+
+## 2026-12-02 16:39 UTC · пост
+
+8afaRXmzzKUSMT3St6vYM4Wk3JYHbwtQvNmoNPR5pump
+ 
+$RETARD https://t.co/9qvYfSDNkV
+
+❤ 8 · 🔁 0 · 💬 2 · цитат 1 · просмотров 18578  
+https://x.com/JamesWynnReal/status/2128167193451876423
+
+## 2026-12-02 16:40 UTC · цитата
+
+https://t.co/BtwYwWdHhS https://t.co/gJQiNEXsVH
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 15858  
+https://x.com/JamesWynnReal/status/2128167374432223669
+
+## 2026-12-02 16:41 UTC · пост
+
+https://t.co/BtwYwWdHhS
+
+8afaRXmzzKUSMT3St6vYM4Wk3JYHbwtQvNmoNPR5pump https://t.co/0rdGHAHxOA
+
+❤ 11 · 🔁 1 · 💬 8 · цитат 0 · просмотров 17120  
+https://x.com/JamesWynnReal/status/2128167567848358032
+
+## 2026-12-02 16:41 UTC · пост
+
+Fucking retard
+
+❤ 43 · 🔁 0 · 💬 14 · цитат 0 · просмотров 40424  
+https://x.com/JamesWynnReal/status/2128167727831646702
+
+## 2026-12-02 16:43 UTC · цитата
+
+I miss the real days I know you do too. https://t.co/wdlOt45hzX
+
+❤ 15 · 🔁 0 · 💬 6 · цитат 0 · просмотров 19609  
+https://x.com/JamesWynnReal/status/2128168139053572273
+
+## 2026-12-03 06:28 UTC · репост
+
+RT @elonmusk: Ur btc is safe (for now) 😂
+
+❤ 0 · 🔁 2983 · 💬 0 · цитат 0 · просмотров 4003  
+https://x.com/JamesWynnReal/status/2128375837959532632

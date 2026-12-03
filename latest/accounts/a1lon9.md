@@ -1,129 +1,195 @@
-# @a1lon9 — посты за 2026-12-02
+# @a1lon9 — посты за 2026-12-03
 
-Всего: 14
+Всего: 21
 
-## 2026-12-01 12:36 UTC · пост
+## 2026-12-02 14:21 UTC · репост
 
-Social trading could become crypto’s most effective anti-bundling tool.
+RT @J777Crypto: The stats don’t lie, another ATH volume for perps traded on @Pumpfun 
 
-Every few months, a new tool comes out to detect bundles. And every time, bundlers adapt. Fresh wallets get flagged, so they use aged ones. Linked funding gets flagged, so they fund each wallet from a different source. It’s a constant cat and mouse game.
+Also if you pay attention to my previous few tweets…
 
-Social trading adds another layer: the people behind the wallets.
+❤ 0 · 🔁 32 · 💬 0 · цитат 0 · просмотров 20293  
+https://x.com/a1lon9/status/2128132460068389120
 
-The holders tab on the Pumpfun App helps you see who’s in a coin through their linked social profiles. If the top holders look like the ones in the tweet below (h/t @Zeeeeeep), where it’s a bunch of anonymous wallets, you have much less context about who actually owns the supply. That alone doesn’t prove the coin is bundled, but being able to recognize traders and browse through their social history helps you make more informed decisions.
+## 2026-12-02 19:44 UTC · пост
 
-And that history is extremely hard to fake at scale. Building multiple convincing social profiles with years of posts, interactions, and relationships is extremely costly and complicated.
+The Pumpfun app is the most relevant and most rewarding social trading app with tens of thousands of Daily Active Traders.
 
-Our goal is to make bundles harder to hide and less attractive to run for a healthier eco. Growing our social graph and rolling out the upcoming block0 fee are two steps in that direction.
+If you’re building hooks, privacy tech, a launchpad or anything else onchain, we want your product discoverable on Pumpfun from day 1 to give our traders maximum exposure to new opportunities.
 
-❤ 717 · 🔁 66 · 💬 533 · цитат 87 · просмотров 108552  
-https://x.com/a1lon9/status/2127743583176249650
+Use the form below to get in contact with our team to ensure that we support your product as early as possible.
 
-## 2026-12-01 15:53 UTC · репост
+❤ 742 · 🔁 54 · 💬 348 · цитат 37 · просмотров 70440  
+https://x.com/a1lon9/status/2128213728302649721
 
-RT @Pumpfun: Callout Rewards are BOOSTED on tokens on Elysium!
+## 2026-12-02 19:44 UTC · ответ
 
-We’re adding $100,000 daily in boosted Callout Rewards for a LIMITED TIME!…
+Help us help you:
 
-❤ 0 · 🔁 63 · 💬 0 · цитат 0 · просмотров 11415  
-https://x.com/a1lon9/status/2127793328523808894
+https://t.co/L2Lv84mKK3
 
-## 2026-12-01 15:54 UTC · цитата
+❤ 114 · 🔁 6 · 💬 42 · цитат 7 · просмотров 8587  
+https://x.com/a1lon9/status/2128213733998805457
 
-For context, we currently give out ~$400k-$450k in Callout Rewards daily, so adding this boost means tokens on Elysium will receive roughly 20% of the Callout Rewards pot.
+## 2026-12-02 20:05 UTC · репост
 
-We expect to see some MASSIVE individual payouts as traders notice and take advantage of this.
+RT @topGzed: “pumpfun rewards only big accounts bro”
 
-The Pumpfun App is hands down the MOST REWARDING place to trade Elysium tokens right now.
+i got 60 followers, started trading on pumpfun app 4 days ago
 
-❤ 360 · 🔁 36 · 💬 262 · цитат 23 · просмотров 55428  
-https://x.com/a1lon9/status/2127793570220331159
+maybe your callouts ar…
 
-## 2026-12-01 15:55 UTC · ответ
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 19225  
+https://x.com/a1lon9/status/2128219030175563851
 
-@Pumpfun HUGE
+## 2026-12-02 21:24 UTC · репост
 
-❤ 139 · 🔁 31 · 💬 100 · цитат 4 · просмотров 8370  
-https://x.com/a1lon9/status/2127793748306219429
+RT @Pumpfun: Pump Wrapped 2026 is LIVE!
 
-## 2026-12-01 15:56 UTC · ответ
+Share your best moments... and your worst. See who you traded with and so much more! 
 
-@Schoen_xyz gg
+Available t…
 
-❤ 79 · 🔁 11 · 💬 51 · цитат 1 · просмотров 5839  
-https://x.com/a1lon9/status/2127793986765238446
+❤ 0 · 🔁 84 · 💬 0 · цитат 0 · просмотров 10709  
+https://x.com/a1lon9/status/2128238837163843651
 
-## 2026-12-01 16:27 UTC · репост
+## 2026-12-02 21:31 UTC · цитата
 
-RT @XScharo: I’m happy to announce that I’m partnering with Terminal and moving all my trading to Terminal &amp; the Pumpfun app.
+Wrapped is here!
 
-It’s no secr…
+thanks for the wrapped example @wirelyss! https://t.co/HlwuQo6Y77 https://t.co/VMtjpsJb6t
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 18361  
-https://x.com/a1lon9/status/2127801752225517770
+❤ 345 · 🔁 37 · 💬 151 · цитат 16 · просмотров 44478  
+https://x.com/a1lon9/status/2128240756880196067
 
-## 2026-12-01 16:27 UTC · ответ
+## 2026-12-02 21:32 UTC · репост
 
-@XScharo let’s win!
+RT @CookerFlips: Wow @Pumpfun @PumpfunEco did a year wrapped 
 
-❤ 149 · 🔁 7 · 💬 99 · цитат 6 · просмотров 10034  
-https://x.com/a1lon9/status/2127801827101913252
+Made it to rank #11 on total volume 
 
-## 2026-12-01 16:50 UTC · репост
+https://t.co/MwzMRgbXLV https://t.co/P…
 
-RT @Flowslikeosmo: Another ATH for @Pumpfun perps. https://t.co/0nMYE2CRGr
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 15111  
+https://x.com/a1lon9/status/2128240999373693335
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 19133  
-https://x.com/a1lon9/status/2127807451399405590
+## 2026-12-02 21:33 UTC · репост
 
-## 2026-12-01 18:03 UTC · репост
+RT @Schoen_xyz: just got my Pump Wrapped for 2026
 
-RT @Heyitsyolotv: Switched to Terminal about a month ago, and it’s been nothing but a great experience.
+how did i do this year? https://t.co/Gq1nlCf1ne
 
-Excited to officially announce tha…
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 17039  
+https://x.com/a1lon9/status/2128241045930443173
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 19013  
-https://x.com/a1lon9/status/2127826003435352118
+## 2026-12-02 21:37 UTC · репост
 
-## 2026-12-01 18:03 UTC · ответ
+RT @wirelyss: They’re fast!! @a1lon9  
+PUMP WRAPPED LETS GOO https://t.co/a8oMCblQhi
 
-@Heyitsyolotv @TradingTerminal @Pumpfun welcome!
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 17303  
+https://x.com/a1lon9/status/2128242099040473574
 
-❤ 60 · 🔁 2 · 💬 47 · цитат 0 · просмотров 5127  
-https://x.com/a1lon9/status/2127826025589440611
+## 2026-12-02 21:44 UTC · репост
 
-## 2026-12-01 20:43 UTC · репост
+RT @0GAntD: This didn’t even count my MEME win either
 
-RT @PumpfunEco: No matter where the meta goes, a trader's edge is found on Pumpfun.
+Gyattt
 
-Trade tokens on Elysium, BNB, Robinhood &amp; 24 other cha…
+@Pumpfun https://t.co/sLhzvb5O2i
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 17185  
-https://x.com/a1lon9/status/2127866195873263760
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 15380  
+https://x.com/a1lon9/status/2128243889144267119
 
-## 2026-12-01 21:30 UTC · репост
+## 2026-12-02 21:44 UTC · репост
 
-RT @Saint_pablo123: How I use the Pump app for daily trading
+RT @BagCalls: Wow this is so cool @Pumpfun app 
 
-+ How I built a following on it that pays me through callouts, even when the…
+Thank you for a great Wrapped year!!! 
 
-❤ 0 · 🔁 77 · 💬 0 · цитат 0 · просмотров 17421  
-https://x.com/a1lon9/status/2127877994920186132
+https://t.co/dTBbZQggZ7 https://t.co/Kj0Yj4YLTj
 
-## 2026-12-02 02:24 UTC · репост
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 17283  
+https://x.com/a1lon9/status/2128243907532366043
 
-RT @Pumpfun: 3 days left in the $1M Perps Open 🏆
+## 2026-12-02 21:50 UTC · ответ
 
-$1,000,000 goes to the top 10 eligible traders by PnL when it ends on December 4, 16:00 U…
+@Pumpfun what the FUCK??? https://t.co/q0p1jqzDC3
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 7561  
-https://x.com/a1lon9/status/2127951968341573899
+❤ 742 · 🔁 66 · 💬 251 · цитат 64 · просмотров 41102  
+https://x.com/a1lon9/status/2128245469578985630
 
-## 2026-12-02 02:27 UTC · репост
+## 2026-12-02 21:58 UTC · ответ
 
-RT @PumpfunEco: Elysium callers are leading the Callout Rewards leaderboard!
+@shaams you been getting full twin
 
-7 of the top 10 Callout Rewards earners called out Elysium to…
+❤ 134 · 🔁 9 · 💬 53 · цитат 7 · просмотров 9777  
+https://x.com/a1lon9/status/2128247380525154519
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 12937  
-https://x.com/a1lon9/status/2127952734418858420
+## 2026-12-02 22:06 UTC · репост
+
+RT @sized_in: I spend way too much time on this app ☠️
+
+rank 60 on total volume
+
+@Pumpfun super fun wrapped feature! https://t.co/Pf6ksPZqFs
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 17088  
+https://x.com/a1lon9/status/2128249598237888773
+
+## 2026-12-02 22:18 UTC · репост
+
+RT @KayTheDoc: oh oh https://t.co/jlAwrJzPfe
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 16604  
+https://x.com/a1lon9/status/2128252493876568122
+
+## 2026-12-02 22:28 UTC · репост
+
+RT @goyimpnl: shoutout the goats 
+
+@a1lon9 remove the left on the table section
+
+almost got a heart attack https://t.co/7tj5VLv4xz
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 16402  
+https://x.com/a1lon9/status/2128254892620063023
+
+## 2026-12-02 22:36 UTC · репост
+
+RT @hexiecs: It was fun https://t.co/3wcWCv4EYN
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 16643  
+https://x.com/a1lon9/status/2128256920972640696
+
+## 2026-12-02 22:36 UTC · ответ
+
+@hexiecs gg!
+
+❤ 34 · 🔁 0 · 💬 18 · цитат 0 · просмотров 3950  
+https://x.com/a1lon9/status/2128256930623660214
+
+## 2026-12-02 22:43 UTC · репост
+
+RT @gr3gor14n: https://t.co/S3xeEexhIo
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 15997  
+https://x.com/a1lon9/status/2128258834216910942
+
+## 2026-12-02 22:43 UTC · ответ
+
+@gr3gor14n wow
+
+❤ 85 · 🔁 11 · 💬 60 · цитат 5 · просмотров 6093  
+https://x.com/a1lon9/status/2128258840877572354
+
+## 2026-12-02 22:55 UTC · репост
+
+RT @Mike_Ess_: The Plumber lmao so accurate 
+
+Top 0.05% volume trader on Pumpfun
+
+Come trade with me and input my referral code Mike_Ess to…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 17117  
+https://x.com/a1lon9/status/2128261843093512253

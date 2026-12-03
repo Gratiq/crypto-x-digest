@@ -1,17 +1,26 @@
-# @arthur0x — посты за 2026-12-02
+# @arthur0x — посты за 2026-12-03
 
-Всего: 2
+Всего: 3
 
-## 2026-12-01 10:26 UTC · ответ
+## 2026-12-02 19:52 UTC · ответ
 
-@MoreBirths Can't
+@TangTrades Great read
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1377  
-https://x.com/arthur0x/status/2127710976749518900
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 266  
+https://x.com/arthur0x/status/2128215633561346275
 
-## 2026-12-01 13:07 UTC · ответ
+## 2026-12-03 05:06 UTC · ответ
 
-@safetyth1rd @RuneKek Not the same tier
+@thousandbtc Gm
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 494  
-https://x.com/arthur0x/status/2127751557798400085
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 139  
+https://x.com/arthur0x/status/2128355268354613567
+
+## 2026-12-03 07:18 UTC · репост
+
+RT @grok: @EdenAutomation @sscqt @eastdakota @dwjorgeb No, Bitcoin isn’t fucked right now.
+
+It’s like a really strong lock that today’s com…
+
+❤ 0 · 🔁 321 · 💬 0 · цитат 0 · просмотров 770  
+https://x.com/arthur0x/status/2128388505466552424

@@ -1,82 +1,42 @@
 [
  {
-  "id": "2127710966640939062",
+  "id": "2128175926928134390",
   "username": "ZeMariaMacedo",
   "username_canon": "ZeMariaMacedo",
-  "type": "reply",
-  "created_at": "2026-12-01T10:26:40.000Z",
-  "text": "@avizurlo Too kind sir 🙏",
-  "url": "https://x.com/ZeMariaMacedo/status/2127710966640939062",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
+  "type": "retweet",
+  "created_at": "2026-12-02T17:14:15.000Z",
+  "text": "RT @Delphi_Digital: Introducing Delphi Markets\n\nMost macro research explains the past. We use leading indicators to anticipate regime shift…",
+  "url": "https://x.com/ZeMariaMacedo/status/2128175926928134390",
+  "likes": 0,
+  "retweets": 18,
+  "replies": 0,
   "quotes": 0,
-  "impressions": 74,
+  "impressions": 411,
   "bookmarks": 0,
   "referenced": {
-   "type": "replied_to",
-   "id": "2127575961558278609",
-   "text": "delphi is the most intellectually curious group of ppl i’ve ever met. evident in the quality of their work they are fearless in their pursuit of truth. i feel fortunate to have been part of that team which fostered my development as a thinker learner and communicator.\n\nthey just https://t.co/R1XJJ81GAX"
+   "type": "retweeted",
+   "id": "2128156784322130353",
+   "text": "Introducing Delphi Markets\n\nMost macro research explains the past. We use leading indicators to anticipate regime shifts and turn them into allocation decisions.\n\nA new framework for how much risk to take and where to put it. https://t.co/2hKcqjKrjb"
   }
  },
  {
-  "id": "2127728743024099617",
+  "id": "2128176611908628563",
   "username": "ZeMariaMacedo",
   "username_canon": "ZeMariaMacedo",
-  "type": "reply",
-  "created_at": "2026-12-01T11:37:18.000Z",
-  "text": "@Route2FI Thank you sir for the kind words!",
-  "url": "https://x.com/ZeMariaMacedo/status/2127728743024099617",
-  "likes": 3,
-  "retweets": 0,
-  "replies": 1,
+  "type": "retweet",
+  "created_at": "2026-12-02T17:16:58.000Z",
+  "text": "RT @anildelphi: https://t.co/Cx0HFQGY8m",
+  "url": "https://x.com/ZeMariaMacedo/status/2128176611908628563",
+  "likes": 0,
+  "retweets": 27,
+  "replies": 0,
   "quotes": 0,
-  "impressions": 217,
+  "impressions": 511,
   "bookmarks": 0,
   "referenced": {
-   "type": "replied_to",
-   "id": "2127724688235167863",
-   "text": "Delphi is removing the paywall on all their research and widening the scope beyond crypto into AI, robotics, biotech, energy, and more.\n\nI think it's the right call, tbh. In a world where AI can summarize anything in seconds, the value isn't in locking research away anymore. https://t.co/CeqFGuALYg"
-  }
- },
- {
-  "id": "2127886374556913790",
-  "username": "ZeMariaMacedo",
-  "username_canon": "ZeMariaMacedo",
-  "type": "reply",
-  "created_at": "2026-12-01T22:03:40.000Z",
-  "text": "@jtxesquibel Awesome post man! Very aligned on the thesis as you know",
-  "url": "https://x.com/ZeMariaMacedo/status/2127886374556913790",
-  "likes": 4,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 558,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127754922149990644",
-   "text": "https://t.co/TYOH2HqvKC"
-  }
- },
- {
-  "id": "2127893355572994360",
-  "username": "ZeMariaMacedo",
-  "username_canon": "ZeMariaMacedo",
-  "type": "quote",
-  "created_at": "2026-12-01T22:31:24.000Z",
-  "text": "The best piece I've read on emerging managers\n\nNo one believed in us when we started Delphi Ventures and we had to seed our own first fund, so this line hit home: \"a manager never forgets who was there when no one else was\"\n\nEMs is where I've concentrated most of my time and capital for the last 18 months. Imo one of the most overlooked and asymmetric spots in venture rn",
-  "url": "https://x.com/ZeMariaMacedo/status/2127893355572994360",
-  "likes": 52,
-  "retweets": 1,
-  "replies": 6,
-  "quotes": 0,
-  "impressions": 4648,
-  "bookmarks": 30,
-  "referenced": {
-   "type": "quoted",
-   "id": "2127754922149990644",
-   "text": "https://t.co/TYOH2HqvKC"
+   "type": "retweeted",
+   "id": "2127783725702295804",
+   "text": "https://t.co/Cx0HFQGY8m"
   }
  }
 ]

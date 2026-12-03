@@ -1,39 +1,50 @@
-# @choffstein — посты за 2026-12-02
+# @choffstein — посты за 2026-12-03
 
-Всего: 4
+Всего: 5
 
-## 2026-12-01 14:52 UTC · цитата
+## 2026-12-02 18:49 UTC · цитата
 
-How many stocks are actually enough?
+https://t.co/G04sm3jb1B https://t.co/GAL0qPqEwv
 
-Conventional wisdom often cites 20-30.  
+❤ 16 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4179  
+https://x.com/choffstein/status/2128199822280622327
 
-But if you change the measure to things like "dispersion in terminal wealth" or "tracking error," the answer is substantially higher. https://t.co/SgTf8ampqZ
+## 2026-12-02 21:31 UTC · пост
 
-❤ 138 · 🔁 7 · 💬 19 · цитат 2 · просмотров 16696  
-https://x.com/choffstein/status/2127777989052248408
+If you drive for 2 hours at 70mph, you spend ~9.5 miles with your eyes closed due to blinking.  
 
-## 2026-12-01 14:58 UTC · ответ
+Or, put another way, ~8 minutes completely blind.
 
-This idea also ties to multi-manager diversification.
+❤ 38 · 🔁 0 · 💬 12 · цитат 0 · просмотров 6420  
+https://x.com/choffstein/status/2128240726622523408
 
-https://t.co/VqSm7BSPGg
+## 2026-12-02 21:31 UTC · ответ
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 1 · просмотров 1602  
-https://x.com/choffstein/status/2127779498125082672
+Here's the math.
 
-## 2026-12-01 16:06 UTC · цитата
+~20.3 blinks per minute while driving.
 
-the last words of mankind will be, "cool, it works!" https://t.co/T3PyCvbZgo
+Time of vision lost to a blink is ~200ms.
 
-❤ 25 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4019  
-https://x.com/choffstein/status/2127796395038179656
+20.3 blinks / min  x 60 min / hour x 2 hours = 2436 blinks
 
-## 2026-12-01 16:40 UTC · цитата
+2436 blinks x 0.2 s = 487.2 sec = 8.12 min
 
-@Azimbayev See 👇
+70 miles / hour x 8.12 min x 1 hour / 60 min = 9.47 miles
 
-https://t.co/KmqfMGgxbj
+❤ 6 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1812  
+https://x.com/choffstein/status/2128240728950329467
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 271  
-https://x.com/choffstein/status/2127804960712638741
+## 2026-12-02 22:14 UTC · ответ
+
+@fakegingerbitch @priceactionlab https://t.co/XteU17zPy0
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
+https://x.com/choffstein/status/2128251397774922182
+
+## 2026-12-02 22:19 UTC · ответ
+
+@clarkjames7000 I personally just keep my eyes closed for the first 8 minutes of the drive
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
+https://x.com/choffstein/status/2128252771841319212

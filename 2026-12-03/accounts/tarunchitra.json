@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2128311437357383996",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-03T02:12:43.000Z",
+  "text": "👀 https://t.co/9ECAAxGDjD",
+  "url": "https://x.com/tarunchitra/status/2128311437357383996",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2141,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128245621245026774",
+   "text": "we have formalized the statement of the generalized Hodge conjecture in Lean. this is the first successful effort of its kind of which we're aware. https://t.co/g1HYR6phWS\n\nexisting attempts to formalize the Hodge conjecture have largely adhered to Deligne's Clay treatment."
+  }
+ }
+]

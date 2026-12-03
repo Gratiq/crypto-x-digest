@@ -1,48 +1,58 @@
-# @tomhschmidt — посты за 2026-12-02
+# @tomhschmidt — посты за 2026-12-03
 
-Всего: 5
+Всего: 7
 
-## 2026-12-01 14:48 UTC · пост
+## 2026-12-02 14:07 UTC · репост
 
-we think they got alpha? https://t.co/vgs85CA50V
+RT @_choppingblock: The Altruists missed the netflix top 10 but we're still soft launching a reaction episode
 
-❤ 40 · 🔁 0 · 💬 15 · цитат 1 · просмотров 5304  
-https://x.com/tomhschmidt/status/2127776927901696117
+Timestamps
+00:00 Intro
+01:09…
 
-## 2026-12-01 16:15 UTC · репост
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 220  
+https://x.com/tomhschmidt/status/2128128963814080943
 
-RT @hellotradeapp: Spot is live on HelloTrade.
+## 2026-12-02 14:23 UTC · ответ
 
-1,200+ tokenized equities powered by @xStocksFi.
+@andy8052 @eightsleep @orionsleep should you buy Apple or Samsung? tough call
 
-First stop on the way to every market, ev…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 281  
+https://x.com/tomhschmidt/status/2128132880740335973
 
-❤ 0 · 🔁 37 · 💬 0 · цитат 0 · просмотров 208  
-https://x.com/tomhschmidt/status/2127798738362290282
+## 2026-12-02 14:37 UTC · цитата
 
-## 2026-12-01 16:59 UTC · репост
+promises made, promises kept 
 
-RT @Cbb0fe: i'm moving some of my daily spending to @EthenaPay as it's probably the most competitive crypto neobank right now:
+https://t.co/3KhxQrPulK https://t.co/tPucEi3fVb https://t.co/nOL9Mk7FgR
 
-&gt; up to 5%…
+❤ 51 · 🔁 1 · 💬 10 · цитат 0 · просмотров 4365  
+https://x.com/tomhschmidt/status/2128136515540938977
 
-❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 150  
-https://x.com/tomhschmidt/status/2127809860691718461
+## 2026-12-02 17:22 UTC · ответ
 
-## 2026-12-01 19:38 UTC · ответ
+@ktrivs 🤫
 
-@TheStalwart it's true, we've noticed https://t.co/h0q1AEdju0
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/tomhschmidt/status/2128178103432147366
 
-❤ 43 · 🔁 1 · 💬 3 · цитат 0 · просмотров 11562  
-https://x.com/tomhschmidt/status/2127849766822596880
+## 2026-12-02 17:24 UTC · ответ
 
-## 2026-12-02 02:21 UTC · репост
+@noampomsky 8 mins, 0 likes … I think this is the world saying it ain’t gonna happen 😂
 
-RT @EthenaPay: Black Friday, wrapped.
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 780  
+https://x.com/tomhschmidt/status/2128178458102731055
 
-Thank you to everyone who took part. We were blown away by the response and excitement.
+## 2026-12-02 17:29 UTC · ответ
 
-More to com…
+@noampomsky I’ll believe it when Gagosian re-opens
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 161  
-https://x.com/tomhschmidt/status/2127951258157998225
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 155  
+https://x.com/tomhschmidt/status/2128179784639471959
+
+## 2026-12-02 17:38 UTC · ответ
+
+@0xdasha @oklou_ taste
+
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 188  
+https://x.com/tomhschmidt/status/2128181947885080603

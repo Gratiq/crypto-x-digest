@@ -1,53 +1,31 @@
-# @EvgenyGaevoy — посты за 2026-12-02
+# @EvgenyGaevoy — посты за 2026-12-03
 
-Всего: 6
+Всего: 4
 
-## 2026-12-01 09:03 UTC · пост
+## 2026-12-02 11:03 UTC · репост
 
-3533452089046c474037952c7c79df74d203af4dd2832ff6cfa15e2a74853019
+RT @katiabanina: In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is…
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2162  
-https://x.com/EvgenyGaevoy/status/2127690129347420199
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1462  
+https://x.com/EvgenyGaevoy/status/2128082511599108370
 
-## 2026-12-01 09:10 UTC · пост
+## 2026-12-02 14:02 UTC · репост
 
-e17fabcf64781737dfcc8dfc07f6a88d0d11c1dd3649eefe9a53240c10b869c6cd9c474b7d5233da06f73960be3a5949a3cc1080be00cd76454fa7ce23d7893b
+RT @xStocksFi: Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w
 
-❤ 68 · 🔁 1 · 💬 26 · цитат 1 · просмотров 22714  
-https://x.com/EvgenyGaevoy/status/2127691727796412731
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1234  
+https://x.com/EvgenyGaevoy/status/2128127576476668119
 
-## 2026-12-01 13:22 UTC · ответ
+## 2026-12-02 14:48 UTC · пост
 
-@RepAOC would only accelerate them being replaced by drones
+Spotify wrapped is out https://t.co/b1rYhiIwwu
 
-❤ 18 · 🔁 1 · 💬 4 · цитат 0 · просмотров 1195  
-https://x.com/EvgenyGaevoy/status/2127755189784547408
+❤ 28 · 🔁 0 · 💬 9 · цитат 1 · просмотров 5594  
+https://x.com/EvgenyGaevoy/status/2128139285144723596
 
-## 2026-12-01 15:37 UTC · цитата
+## 2026-12-02 16:34 UTC · ответ
 
-moar options with bebop! https://t.co/TeRhaNPYJv
+@vinz9119 what being girl dad does to mf
 
-❤ 122 · 🔁 3 · 💬 3 · цитат 0 · просмотров 12383  
-https://x.com/EvgenyGaevoy/status/2127789129685725332
-
-## 2026-12-01 18:55 UTC · репост
-
-RT @stsdigital_io: Birds of a feather. 🐦
-
-STS Digital 🤝 Wintermute.
-
-Two liquidity providers. One new chapter for onchain options.
-
-@bebop_…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1254  
-https://x.com/EvgenyGaevoy/status/2127839054314033296
-
-## 2026-12-01 22:01 UTC · репост
-
-RT @bebop_dex: Bebop Options built with @GreekDotFi now live in open beta.
-
-More to come. https://t.co/9NGlJejlpQ
-
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1119  
-https://x.com/EvgenyGaevoy/status/2127885704747511842
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 195  
+https://x.com/EvgenyGaevoy/status/2128165852734161366

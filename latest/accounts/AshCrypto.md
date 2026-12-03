@@ -1,174 +1,163 @@
-# @AshCrypto — посты за 2026-12-02
+# @AshCrypto — посты за 2026-12-03
 
-Всего: 17
+Всего: 15
 
-## 2026-12-01 08:05 UTC · пост
+## 2026-12-02 08:18 UTC · пост
 
-$ETH just broke out to the upside.
+BREAKING: 🇺🇸 Fed 25 bps rate odds for December have surged to 95%, an all-time high. https://t.co/FESGoFNf2V
 
-Send it 🚀 https://t.co/tfLOVdREpp
+❤ 1347 · 🔁 125 · 💬 121 · цитат 27 · просмотров 187451  
+https://x.com/AshCrypto/status/2128041042633175446
 
-❤ 1531 · 🔁 150 · 💬 191 · цитат 11 · просмотров 90166  
-https://x.com/AshCrypto/status/2127675491415142402
+## 2026-12-02 09:56 UTC · пост
 
-## 2026-12-01 09:06 UTC · пост
+🔥CRAZY ACCUMULATION:
 
-Bitcoin is back above $61,000 🚀 https://t.co/cyauzXjsMc
+Big whales have bought $6.5 Billion worth of Bitcoin this Q4.
 
-❤ 2280 · 🔁 259 · 💬 222 · цитат 33 · просмотров 90269  
-https://x.com/AshCrypto/status/2127690800414998715
+While retail is selling on every FUD, smart money is doing the opposite. https://t.co/vgfVaQw0vT
 
-## 2026-12-01 10:02 UTC · цитата
+❤ 1696 · 🔁 260 · 💬 156 · цитат 27 · просмотров 100096  
+https://x.com/AshCrypto/status/2128065802016584096
 
-BITCOIN HAS BROKEN TO THE UPSIDE.
+## 2026-12-02 10:44 UTC · пост
 
-It’s now up +$3,500 in the last 24 hours, liquidating $232 Million in shorts. https://t.co/6EWp7UbvNz https://t.co/UR1xlawNaO
+MASSIVE BREAKTHROUGH 🚀
 
-❤ 1304 · 🔁 131 · 💬 166 · цитат 12 · просмотров 98211  
-https://x.com/AshCrypto/status/2127704867695427787
+Bitcoin transactions could become quantum-resistant without a network upgrade.
 
-## 2026-12-01 11:38 UTC · пост
+One of the biggest concerns around Bitcoin is that future quantum computers could break its security.
 
-December, give us a crypto rally we've been waiting for all year please.
+Now, Fireblocks has introduced a new system called PQB that could help protect Bitcoin transactions from these attacks without changing the Bitcoin network.
 
-❤ 1688 · 🔁 88 · 💬 168 · цитат 6 · просмотров 86774  
-https://x.com/AshCrypto/status/2127729012999065873
+They've already completed a transaction on Bitcoin's mainnet, and the improvement is impressive.
 
-## 2026-12-01 12:50 UTC · пост
+Earlier, the computing power needed to create one of these protected transactions cost around $59. Fireblocks has brought that down to just $3, making the process nearly 20 times cheaper.
 
-BREAKING: 🇷🇺 President Putin says Russia is among the few countries developing its own national cryptocurrency.
+It's still early and doesn't fully solve every quantum threat, but this is a good step toward making Bitcoin safer in the future.
 
-Russia is going all in on crypto 🚀 https://t.co/SCHMfdkpgl
+❤ 2896 · 🔁 409 · 💬 161 · цитат 34 · просмотров 160452  
+https://x.com/AshCrypto/status/2128077815178514771
 
-❤ 1697 · 🔁 158 · 💬 155 · цитат 13 · просмотров 82951  
-https://x.com/AshCrypto/status/2127747074414580085
+## 2026-12-02 11:36 UTC · пост
 
-## 2026-12-01 13:41 UTC · пост
+🚨 BIG DUMP:
 
-MASSIVE: 🇺🇸 Fed pumped $41.66 billion into the US banking system yesterday.
+Over ₹4.5 TRILLION wiped out from the Indian stock market today. https://t.co/iv7v1k7OaD
 
-This is the largest single day liquidity injection in 2026. https://t.co/u2kGsGLZfw
+❤ 898 · 🔁 75 · 💬 86 · цитат 6 · просмотров 101761  
+https://x.com/AshCrypto/status/2128090869844873487
 
-❤ 1049 · 🔁 124 · 💬 86 · цитат 13 · просмотров 75145  
-https://x.com/AshCrypto/status/2127759978438259170
+## 2026-12-02 12:12 UTC · пост
 
-## 2026-12-01 14:22 UTC · пост
+What the actual fuck??
 
-MetaMask is becoming an entirely different app now.
+280% pump in just 60 minutes. https://t.co/xYRCJuUu72
 
-You can trade perps, access prediction markets, swap tokens, spend crypto and even earn up to 6% APY through its Money Account.
+❤ 1086 · 🔁 69 · 💬 241 · цитат 8 · просмотров 367538  
+https://x.com/AshCrypto/status/2128100099893137893
 
-With MetaMask Social, you can now track traders' actual positions and P&L and copy their trades in a single tap.
+## 2026-12-02 14:00 UTC · пост
 
-Pretty bullish to see how far @MetaMask has come from just being a crypto wallet.
+Warren Buffett made over 150 billion by simply buying and holding.
 
-❤ 269 · 🔁 17 · 💬 45 · цитат 2 · просмотров 59269  
-https://x.com/AshCrypto/status/2127770251253412136
+Meanwhile, crypto bros panic sell on every FUD and wonder why they're still broke.
 
-## 2026-12-01 14:23 UTC · ответ
+❤ 986 · 🔁 70 · 💬 137 · цитат 8 · просмотров 72686  
+https://x.com/AshCrypto/status/2128127112662167654
 
-Join MetaMask: https://t.co/UVg4QQe01T
+## 2026-12-02 15:21 UTC · ответ
 
-❤ 21 · 🔁 1 · 💬 1 · цитат 0 · просмотров 13959  
-https://x.com/AshCrypto/status/2127770465313882537
+@BullTheoryio The legend
 
-## 2026-12-01 15:00 UTC · пост
+❤ 12 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3176  
+https://x.com/AshCrypto/status/2128147597588349358
 
-BREAKING: 🇺🇸 US ISM PMI came in at 55.4
+## 2026-12-02 16:21 UTC · пост
 
-Expectations: 55
+If you are wondering where are we in this bear market..
 
-Economy is in expansion phase. https://t.co/WQl0bsQfLs
+Yesterday, Russia's largest stock exchange enabled BTC, ETH, and USDT trading.
 
-❤ 1854 · 🔁 157 · 💬 87 · цитат 12 · просмотров 158082  
-https://x.com/AshCrypto/status/2127779891081032088
+On the first day, a total of 50 trades happened in BTC and ETH, while USDT had zero.
 
-## 2026-12-01 15:03 UTC · цитата
+No one is interested in crypto at this point, and that's usually how the bottom forms.
 
-THIS IS GIGA BULLISH FOR ALTS.
+❤ 1302 · 🔁 71 · 💬 139 · цитат 12 · просмотров 136209  
+https://x.com/AshCrypto/status/2128162591772123281
 
-🇺🇸 ISM PMI just came in at 55.4%, while the expectations were of 55%.
+## 2026-12-02 18:15 UTC · пост
 
-This is a sign that the US economy is expanding at a strong pace, and this has positively impacted alts.
+Bottom formation takes time.
 
-During both 2017 and 2021 AltSeason, ISM remained in the expansion phase, and the same is happening now.
+In 2018, BTC consolidated for 3.5 months before breakout.
 
-If this continues, we are getting closer to AltSeason 3.0.
+In 2022, BTC went sideways for 2 months before a rally.
 
-❤ 1609 · 🔁 167 · 💬 93 · цитат 6 · просмотров 105936  
-https://x.com/AshCrypto/status/2127780660467437619
+This time, we are seeing something similar as BTC is stuck between $58K and $62K.
 
-## 2026-12-01 16:39 UTC · пост
+Utilize this time to accumulate, as once Bitcoin starts to pump, we may never see these prices again.
 
-BREAKING: 🇺🇸 Democrats say a new version of the Crypto Market Structure Bill could be introduced in 2027.
+❤ 894 · 🔁 83 · 💬 126 · цитат 9 · просмотров 82993  
+https://x.com/AshCrypto/status/2128191344288080147
 
-We might finally get CLARITY next year.
+## 2026-12-02 19:04 UTC · пост
 
-❤ 2175 · 🔁 147 · 💬 161 · цитат 20 · просмотров 125857  
-https://x.com/AshCrypto/status/2127804829032755290
+BREAKING: 🇺🇸 US Treasury just bought back $6 Billion of its own debt, 3x higher than its usual buybacks.
 
-## 2026-12-01 16:58 UTC · репост
+Good for markets. https://t.co/Ema4gzM5ZL
 
-RT @liquidtrading: Options are now available on Liquid.
+❤ 1405 · 🔁 119 · 💬 102 · цитат 10 · просмотров 76286  
+https://x.com/AshCrypto/status/2128203581975347592
 
-Trade fractionalized calls and puts on stocks, indices, pre-IPO companies, and cry…
+## 2026-12-02 20:41 UTC · пост
 
-❤ 0 · 🔁 66 · 💬 0 · цитат 0 · просмотров 34202  
-https://x.com/AshCrypto/status/2127809515068293593
+If you feel bad about your investment decisions... 
 
-## 2026-12-01 17:33 UTC · пост
+Japan has spent $300 billion since 2022 to pump its currency, the yen. 
 
-🚨 BREAKING: Trump Media plans to sell more Bitcoin.
+And the Yen chart looks like this. https://t.co/Tly4zydh82
 
-Mr. President, we are winning too much please stop. https://t.co/JqDFwznsXH
+❤ 877 · 🔁 59 · 💬 94 · цитат 7 · просмотров 90454  
+https://x.com/AshCrypto/status/2128228045479891450
 
-❤ 1237 · 🔁 72 · 💬 157 · цитат 12 · просмотров 80490  
-https://x.com/AshCrypto/status/2127818326772428816
+## 2026-12-03 05:11 UTC · пост
 
-## 2026-12-01 18:53 UTC · цитата
+🚨BREAKING🚨
 
-Injective is cooking https://t.co/K2pJaRf7zd
+Blackrock and other ETFs have bought  $190.2 million worth of Bitcoin.
 
-❤ 435 · 🔁 43 · 💬 52 · цитат 3 · просмотров 56737  
-https://x.com/AshCrypto/status/2127838523923341732
+First daily inflow since November 16. https://t.co/Y8Tg4n1LLK
 
-## 2026-12-01 19:48 UTC · пост
+❤ 1108 · 🔁 96 · 💬 120 · цитат 10 · просмотров 72484  
+https://x.com/AshCrypto/status/2128356517325984173
 
-Dear Santa, all I want this Christmas is no stress and lots of money.
+## 2026-12-03 05:32 UTC · пост
 
-Last year you got the two confused.
+Bitcoin crashed -$1,700 in the last 60 minutes and liquidated $200 million in longs. 
 
-❤ 951 · 🔁 45 · 💬 88 · цитат 3 · просмотров 67492  
-https://x.com/AshCrypto/status/2127852396198171088
+BTC falls below $58,000
+ETH dropped below $1,650. https://t.co/emcQzBhxmw
 
-## 2026-12-02 05:05 UTC · пост
+❤ 945 · 🔁 84 · 💬 132 · цитат 14 · просмотров 79052  
+https://x.com/AshCrypto/status/2128361781265658015
 
-BREAKING: 🇺🇸 BlackRock and other ETFs sold $314.4 Million worth of Bitcoin.
+## 2026-12-03 06:34 UTC · пост
 
-10th consecutive day of net outflows. https://t.co/g7D7wId3Aa
+BREAKING: Elon musk says Bitcoin is safe for now from the Quantum attack FUD.
 
-❤ 589 · 🔁 50 · 💬 93 · цитат 11 · просмотров 47963  
-https://x.com/AshCrypto/status/2127992491853099187
+Stop panic selling. https://t.co/JPmlTcYBJI
 
-## 2026-12-02 07:04 UTC · пост
+❤ 685 · 🔁 63 · 💬 71 · цитат 5 · просмотров 49976  
+https://x.com/AshCrypto/status/2128377436488573042
 
-Warren Buffett's life is probably the greatest example of what patience can do in investing.
+## 2026-12-03 06:55 UTC · пост
 
-1. He started investing at just 11 years old and built a $158 Billion fortune (7th richest person). Not by trading, just by holding. 
+Is Bitcoin and Crypto fucked ? 
 
-“Our favourite holding period is forever.”
+Amazon, Anthropic, Apple, Google, Microsoft, and OpenAI just dropped a rare joint statement urging the entire internet to accelerate the shift to post-quantum cryptography.
 
-2. Under Buffett, Berkshire grew nearly 61,000x in 6 decades, roughly 132x the S&P 500's returns.
+Everyone is panic selling on the headlines but here is the reality in 10 https://t.co/KgBcPxoG1x
 
-3. Built Berkshire Hathaway into a $1 Trillion company.
-
-4. Invested $1.3 Billion in Coca-Cola, which grew to $39 Billion in nearly 4 decades and now generates $848 Million in annual dividends.
-
-One of his greatest lessons: "Be fearful when others are greedy and greedy when others are fearful."
-
-In crypto, we all want to make millions in a single bull run, but Buffett taught us that building real wealth takes time.
-
-Rest in peace, legend.
-
-❤ 198 · 🔁 16 · 💬 35 · цитат 3 · просмотров 28769  
-https://x.com/AshCrypto/status/2128022383391048184
+❤ 881 · 🔁 165 · 💬 115 · цитат 15 · просмотров 67734  
+https://x.com/AshCrypto/status/2128382490364854498

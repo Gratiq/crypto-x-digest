@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2128239352048242915",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-02T21:26:16.000Z",
+  "text": "RT @Auki: Retail is a strategy game that AI will beat humans at.\n\nTo prove the point, one of our devs is making this actual retail game. La…",
+  "url": "https://x.com/Fiskantes/status/2128239352048242915",
+  "likes": 0,
+  "retweets": 14,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 564,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128213138117923184",
+   "text": "Retail is a strategy game that AI will beat humans at.\n\nTo prove the point, one of our devs is making this actual retail game. Later we'll see if @CactusXR can beat us at it. 🙃 https://t.co/vutCRrXvDr"
+  }
+ },
+ {
+  "id": "2128239436949229894",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-02T21:26:37.000Z",
+  "text": "Central Bank of AI continues https://t.co/HBwHbchb8s",
+  "url": "https://x.com/Fiskantes/status/2128239436949229894",
+  "likes": 13,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2396,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128044253171368275",
+   "text": "JUST IN: Nvidia agrees to provide over $10 billion credit support for OpenAI"
+  }
+ },
+ {
+  "id": "2128245989962129720",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-02T21:52:39.000Z",
+  "text": "Lesgo no more edging https://t.co/ji2qyzmmhQ",
+  "url": "https://x.com/Fiskantes/status/2128245989962129720",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2382,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128241831599317033",
+   "text": "Final load test completed ✅\n\nSee you all in 90 minutes"
+  }
+ },
+ {
+  "id": "2128251334164095398",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-02T22:13:53.000Z",
+  "text": "What if the take off already happened but we are too dumb to even notice.\n\nDid ants even notice when humans evolved from apes? https://t.co/1KfWTCsZ74",
+  "url": "https://x.com/Fiskantes/status/2128251334164095398",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 2272,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128227689589047663",
+   "text": "What happens after the hard take off? https://t.co/oJRnMyxtyp"
+  }
+ },
+ {
+  "id": "2128273576981573766",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-02T23:42:16.000Z",
+  "text": "RT @LayerZero_Core: LayerZero ATLAS is live. The initial slate of trading venues is now open. https://t.co/48k50vox8G",
+  "url": "https://x.com/Fiskantes/status/2128273576981573766",
+  "likes": 0,
+  "retweets": 118,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 461,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128263154023186816",
+   "text": "LayerZero ATLAS is live. The initial slate of trading venues is now open. https://t.co/48k50vox8G"
+  }
+ }
+]

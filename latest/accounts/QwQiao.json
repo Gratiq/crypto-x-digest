@@ -1,0 +1,112 @@
+[
+ {
+  "id": "2128087847492067795",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-12-02T11:24:15.000Z",
+  "text": "what makes buffett so great is that not only he has the best track record of all time (20% cagr over 80 yrs!), but also he’s a great teacher and his investment style is completely copyable by the avg person:\n\n- buy businesses not tickers\n- stay in ur circle of competence \n- long holding time and no leverage\n- moated businesses with honest management only \n- margin of safety \n- temperament over intellect\n\nthe best part is this is probably this least stressful style of investing there is and u can just live ur life.\n\nthe irony is it’s so dead simple that most ppl don’t think it can possibly work\n\nactually sad the man passed away.\n\nrest in peace",
+  "url": "https://x.com/QwQiao/status/2128087847492067795",
+  "likes": 339,
+  "retweets": 23,
+  "replies": 19,
+  "quotes": 3,
+  "impressions": 33134,
+  "bookmarks": 107
+ },
+ {
+  "id": "2128103695673897320",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-02T12:27:13.000Z",
+  "text": "@thedefivillain his leverage is not ur leverage tho. the insurance float is negative cost and noncallable. the average persons leverage is high cost and subject to forced selling which are what make leverage dangerous.",
+  "url": "https://x.com/QwQiao/status/2128103695673897320",
+  "likes": 18,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1846,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128101796988256361",
+   "text": "\"No leverage\" with respect to Buffett's returns is a myth btw\n\n1.6x leverage on average according to this study https://t.co/ixZbvhin2x https://t.co/dhfAdwAPg9"
+  }
+ },
+ {
+  "id": "2128110395923878336",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "quote",
+  "created_at": "2026-12-02T12:53:51.000Z",
+  "text": "everyone, from hyperscalers, chip companies, application developers, to consumers, is economically incentivized to commoditize the model layer.\n\nit’s anthropic vs the world. https://t.co/yn97o0AT3h",
+  "url": "https://x.com/QwQiao/status/2128110395923878336",
+  "likes": 221,
+  "retweets": 9,
+  "replies": 15,
+  "quotes": 3,
+  "impressions": 15014,
+  "bookmarks": 40,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127828099622695164",
+   "text": "Ergo is a new open model from Amazon. 1.1 trillion parameter mixture-of-experts model, 55 billion active parameters per token.\n\nFine-tune it, modify it, and build it into your commercial products. Run it on your hardware or on Bedrock. (1 of 4)"
+  }
+ },
+ {
+  "id": "2128130765292454266",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-02T14:14:47.000Z",
+  "text": "@fejau_inc selling puts on a company he’d happily own (coca cola) anyway while collecting a premium is the opposite of degen imo. (buying options is degen)",
+  "url": "https://x.com/QwQiao/status/2128130765292454266",
+  "likes": 13,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2381,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128123408647164029",
+   "text": "@QwQiao Buffett was an absolute derivatives degen lol\n\nHuge options seller"
+  }
+ },
+ {
+  "id": "2128150096659485102",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "retweet",
+  "created_at": "2026-12-02T15:31:36.000Z",
+  "text": "RT @alliance: You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that ca…",
+  "url": "https://x.com/QwQiao/status/2128150096659485102",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1870,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128143548797087774",
+   "text": "You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that can outlast your runway.\n\nIntroducing @teracomputecorp (ALL18). With Tera, you can rent a single server with eight NVIDIA B300 GPUs for as little as three https://t.co/0nGZlSh1Vx"
+  }
+ },
+ {
+  "id": "2128183120507949082",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-12-02T17:42:50.000Z",
+  "text": "couple more rounds of cryptography fud then up only",
+  "url": "https://x.com/QwQiao/status/2128183120507949082",
+  "likes": 324,
+  "retweets": 16,
+  "replies": 6,
+  "quotes": 2,
+  "impressions": 12860,
+  "bookmarks": 10
+ }
+]

@@ -1,42 +1,62 @@
 [
  {
-  "id": "2127710976749518900",
+  "id": "2128215633561346275",
   "username": "arthur0x",
   "username_canon": "arthur0x",
   "type": "reply",
-  "created_at": "2026-12-01T10:26:42.000Z",
-  "text": "@MoreBirths Can't",
-  "url": "https://x.com/arthur0x/status/2127710976749518900",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 1377,
-  "bookmarks": 1,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127317820996489523",
-   "text": "@MoreBirths That's what you happen when you combine extreme female hypergamous culture, western liberal values and deep rooted Confucius value in one society and create a situation where both genders can fit each others expectations of a partner."
-  }
- },
- {
-  "id": "2127751557798400085",
-  "username": "arthur0x",
-  "username_canon": "arthur0x",
-  "type": "reply",
-  "created_at": "2026-12-01T13:07:57.000Z",
-  "text": "@safetyth1rd @RuneKek Not the same tier",
-  "url": "https://x.com/arthur0x/status/2127751557798400085",
-  "likes": 5,
+  "created_at": "2026-12-02T19:52:02.000Z",
+  "text": "@TangTrades Great read",
+  "url": "https://x.com/arthur0x/status/2128215633561346275",
+  "likes": 1,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 494,
+  "impressions": 266,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2127603887280644227",
-   "text": ".@RuneKek being forced to sell his SKY has some analogies to Jensen being kicked out of NVIDIA\n\nyes he's done wrong, just like Jensen's affairs can't be excused. and he needed to pay back/address stUSDS liquidity\n\nbut tokenwise divesting him in a forced liquidation, I don't know. https://t.co/qyjtGxWlLc https://t.co/U6PmmyOipp"
+   "id": "2128203699009016280",
+   "text": "https://t.co/xaqerUQrDi"
+  }
+ },
+ {
+  "id": "2128355268354613567",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "reply",
+  "created_at": "2026-12-03T05:06:53.000Z",
+  "text": "@thousandbtc Gm",
+  "url": "https://x.com/arthur0x/status/2128355268354613567",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 139,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128339774486532418",
+   "text": "also gm to all who still gm"
+  }
+ },
+ {
+  "id": "2128388505466552424",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-03T07:18:57.000Z",
+  "text": "RT @grok: @EdenAutomation @sscqt @eastdakota @dwjorgeb No, Bitcoin isn’t fucked right now.\n\nIt’s like a really strong lock that today’s com…",
+  "url": "https://x.com/arthur0x/status/2128388505466552424",
+  "likes": 0,
+  "retweets": 321,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 770,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128368445200715848",
+   "text": "@EdenAutomation @sscqt @eastdakota @dwjorgeb No, Bitcoin isn’t fucked right now.\n\nIt’s like a really strong lock that today’s computers (and even fancy AI) can’t pick. The only thing that could crack it is a future super-duper quantum computer that doesn’t exist yet.\n\nYour coins are safe for now. People are already working"
   }
  }
 ]

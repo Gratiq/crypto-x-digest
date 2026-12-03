@@ -1,112 +1,77 @@
 [
  {
-  "id": "2127690129347420199",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "original",
-  "created_at": "2026-12-01T09:03:52.000Z",
-  "text": "3533452089046c474037952c7c79df74d203af4dd2832ff6cfa15e2a74853019",
-  "url": "https://x.com/EvgenyGaevoy/status/2127690129347420199",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 2162,
-  "bookmarks": 0
- },
- {
-  "id": "2127691727796412731",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "original",
-  "created_at": "2026-12-01T09:10:13.000Z",
-  "text": "e17fabcf64781737dfcc8dfc07f6a88d0d11c1dd3649eefe9a53240c10b869c6cd9c474b7d5233da06f73960be3a5949a3cc1080be00cd76454fa7ce23d7893b",
-  "url": "https://x.com/EvgenyGaevoy/status/2127691727796412731",
-  "likes": 68,
-  "retweets": 1,
-  "replies": 26,
-  "quotes": 1,
-  "impressions": 22714,
-  "bookmarks": 8
- },
- {
-  "id": "2127755189784547408",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "reply",
-  "created_at": "2026-12-01T13:22:23.000Z",
-  "text": "@RepAOC would only accelerate them being replaced by drones",
-  "url": "https://x.com/EvgenyGaevoy/status/2127755189784547408",
-  "likes": 18,
-  "retweets": 1,
-  "replies": 4,
-  "quotes": 0,
-  "impressions": 1195,
-  "bookmarks": 1,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127754710677692878",
-   "text": "I am proud to stand with our delivery workers in wholehearted support of the Delivery Protection Act. My statement ⬇️ https://t.co/Wd1a52x3XI"
-  }
- },
- {
-  "id": "2127789129685725332",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "quote",
-  "created_at": "2026-12-01T15:37:15.000Z",
-  "text": "moar options with bebop! https://t.co/TeRhaNPYJv",
-  "url": "https://x.com/EvgenyGaevoy/status/2127789129685725332",
-  "likes": 122,
-  "retweets": 3,
-  "replies": 3,
-  "quotes": 0,
-  "impressions": 12383,
-  "bookmarks": 56,
-  "referenced": {
-   "type": "quoted",
-   "id": "2127788642399920173",
-   "text": "https://t.co/fS4I8BwnC0"
-  }
- },
- {
-  "id": "2127839054314033296",
+  "id": "2128082511599108370",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-12-01T18:55:38.000Z",
-  "text": "RT @stsdigital_io: Birds of a feather. 🐦\n\nSTS Digital 🤝 Wintermute.\n\nTwo liquidity providers. One new chapter for onchain options.\n\n@bebop_…",
-  "url": "https://x.com/EvgenyGaevoy/status/2127839054314033296",
-  "likes": 0,
-  "retweets": 4,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1254,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2127800483792261423",
-   "text": "Birds of a feather. 🐦\n\nSTS Digital 🤝 Wintermute.\n\nTwo liquidity providers. One new chapter for onchain options.\n\n@bebop_dex Options is live in public beta, built with Greek Fi and powered by liquidity from STS Digital and @wintermute_t.\n\nProfessional options liquidity is moving"
-  }
- },
- {
-  "id": "2127885704747511842",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-01T22:01:00.000Z",
-  "text": "RT @bebop_dex: Bebop Options built with @GreekDotFi now live in open beta.\n\nMore to come. https://t.co/9NGlJejlpQ",
-  "url": "https://x.com/EvgenyGaevoy/status/2127885704747511842",
+  "created_at": "2026-12-02T11:03:03.000Z",
+  "text": "RT @katiabanina: In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128082511599108370",
   "likes": 0,
   "retweets": 6,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1119,
+  "impressions": 1462,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2127800420592746912",
-   "text": "Bebop Options built with @GreekDotFi now live in open beta.\n\nMore to come. https://t.co/9NGlJejlpQ https://t.co/LRzBW8C1Gd"
+   "id": "2127805213616590949",
+   "text": "In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is now live in open beta!\n\nWe made the first step on this journey almost exactly a year ago. My strong belief, back then and now, is that onchain markets are https://t.co/tPusY2g8kP"
+  }
+ },
+ {
+  "id": "2128127576476668119",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-02T14:02:07.000Z",
+  "text": "RT @xStocksFi: Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w",
+  "url": "https://x.com/EvgenyGaevoy/status/2128127576476668119",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1234,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127862847027679487",
+   "text": "Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w https://t.co/wD8ga5YEQw"
+  }
+ },
+ {
+  "id": "2128139285144723596",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "original",
+  "created_at": "2026-12-02T14:48:39.000Z",
+  "text": "Spotify wrapped is out https://t.co/b1rYhiIwwu",
+  "url": "https://x.com/EvgenyGaevoy/status/2128139285144723596",
+  "likes": 28,
+  "retweets": 0,
+  "replies": 9,
+  "quotes": 1,
+  "impressions": 5594,
+  "bookmarks": 11
+ },
+ {
+  "id": "2128165852734161366",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "reply",
+  "created_at": "2026-12-02T16:34:13.000Z",
+  "text": "@vinz9119 what being girl dad does to mf",
+  "url": "https://x.com/EvgenyGaevoy/status/2128165852734161366",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 195,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128144586602365407",
+   "text": "@EvgenyGaevoy 3. BLACKPINK"
   }
  }
 ]

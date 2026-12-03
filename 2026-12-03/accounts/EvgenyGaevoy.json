@@ -1,0 +1,77 @@
+[
+ {
+  "id": "2128082511599108370",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-02T11:03:03.000Z",
+  "text": "RT @katiabanina: In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128082511599108370",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1462,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127805213616590949",
+   "text": "In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is now live in open beta!\n\nWe made the first step on this journey almost exactly a year ago. My strong belief, back then and now, is that onchain markets are https://t.co/tPusY2g8kP"
+  }
+ },
+ {
+  "id": "2128127576476668119",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-02T14:02:07.000Z",
+  "text": "RT @xStocksFi: Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w",
+  "url": "https://x.com/EvgenyGaevoy/status/2128127576476668119",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1234,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127862847027679487",
+   "text": "Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w https://t.co/wD8ga5YEQw"
+  }
+ },
+ {
+  "id": "2128139285144723596",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "original",
+  "created_at": "2026-12-02T14:48:39.000Z",
+  "text": "Spotify wrapped is out https://t.co/b1rYhiIwwu",
+  "url": "https://x.com/EvgenyGaevoy/status/2128139285144723596",
+  "likes": 28,
+  "retweets": 0,
+  "replies": 9,
+  "quotes": 1,
+  "impressions": 5594,
+  "bookmarks": 11
+ },
+ {
+  "id": "2128165852734161366",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "reply",
+  "created_at": "2026-12-02T16:34:13.000Z",
+  "text": "@vinz9119 what being girl dad does to mf",
+  "url": "https://x.com/EvgenyGaevoy/status/2128165852734161366",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 195,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128144586602365407",
+   "text": "@EvgenyGaevoy 3. BLACKPINK"
+  }
+ }
+]

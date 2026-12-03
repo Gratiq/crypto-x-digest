@@ -1,0 +1,382 @@
+[
+ {
+  "id": "2128137950345195852",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-02T14:43:20.000Z",
+  "text": "Netflix butchered the FTX story. We break down some scenes to show why the writing is ridiculous.\n\nThis week on The Chopping Block:\n\n&gt; What Netflix got wrong\n&gt; Did AI actually break cryptography? (no)\n&gt; Is gold going to 0 after AGI?\n&gt; Will VCs still have jobs?\n\nCheck it! https://t.co/YEp7mvTp7S",
+  "url": "https://x.com/hosseeb/status/2128137950345195852",
+  "likes": 36,
+  "retweets": 5,
+  "replies": 12,
+  "quotes": 0,
+  "impressions": 9120,
+  "bookmarks": 20,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128127294795616725",
+   "text": "The Altruists missed the netflix top 10 but we're still soft launching a reaction episode\n\nTimestamps\n00:00 Intro\n01:09 The Altruists\n07:00 The CZ Scene\n16:50 The Lattice Leak\n20:06 Is Factoring in P?\n41:07 Leopold's Letter\n47:53 Will AI Kill VC?\n\n🔥Stay updated with all the https://t.co/jjUy4tjLgE"
+  }
+ },
+ {
+  "id": "2128145008913940570",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T15:11:23.000Z",
+  "text": "RT @_choppingblock: The Altruists missed the netflix top 10 but we're still soft launching a reaction episode\n\nTimestamps\n00:00 Intro\n01:09…",
+  "url": "https://x.com/hosseeb/status/2128145008913940570",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1618,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128127294795616725",
+   "text": "The Altruists missed the netflix top 10 but we're still soft launching a reaction episode\n\nTimestamps\n00:00 Intro\n01:09 The Altruists\n07:00 The CZ Scene\n16:50 The Lattice Leak\n20:06 Is Factoring in P?\n41:07 Leopold's Letter\n47:53 Will AI Kill VC?\n\n🔥Stay updated with all the https://t.co/jjUy4tjLgE"
+  }
+ },
+ {
+  "id": "2128152267379380676",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T15:40:14.000Z",
+  "text": "RT @ErikVoorhees: Venice going down and to the right https://t.co/JhJN3k1Sp2",
+  "url": "https://x.com/hosseeb/status/2128152267379380676",
+  "likes": 0,
+  "retweets": 51,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1361,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128144942753009732",
+   "text": "Venice going down and to the right https://t.co/JhJN3k1Sp2"
+  }
+ },
+ {
+  "id": "2128152764710617551",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-02T15:42:12.000Z",
+  "text": "😱 \n\nWe're going lower... https://t.co/mhCoLEWwFe",
+  "url": "https://x.com/hosseeb/status/2128152764710617551",
+  "likes": 109,
+  "retweets": 2,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 14192,
+  "bookmarks": 11,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128144942753009732",
+   "text": "Venice going down and to the right https://t.co/JhJN3k1Sp2"
+  }
+ },
+ {
+  "id": "2128197898672467983",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T18:41:33.000Z",
+  "text": "RT @RyanWatkins_: Lot of people panicking about this press release, while not realizing the NSA also put out a second press release today s…",
+  "url": "https://x.com/hosseeb/status/2128197898672467983",
+  "likes": 0,
+  "retweets": 35,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1422,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128188198174310837",
+   "text": "Lot of people panicking about this press release, while not realizing the NSA also put out a second press release today saying that “recent SI advances do not present an immediate and widespread threat to [currently in use] cryptography.” https://t.co/2dtcdN2Ym7 https://t.co/MdfXbVL8LR"
+  }
+ },
+ {
+  "id": "2128198948699406707",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-02T18:45:44.000Z",
+  "text": "@balajis Seems like the other advisory implies the \"breakthroughs\" don't yet have practical implications.\n\nhttps://t.co/mQFxGpdnX5",
+  "url": "https://x.com/hosseeb/status/2128198948699406707",
+  "likes": 36,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 4457,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128188198174310837",
+   "text": "Lot of people panicking about this press release, while not realizing the NSA also put out a second press release today saying that “recent SI advances do not present an immediate and widespread threat to [currently in use] cryptography.” https://t.co/2dtcdN2Ym7 https://t.co/MdfXbVL8LR"
+  }
+ },
+ {
+  "id": "2128199093377786035",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T18:46:18.000Z",
+  "text": "RT @cz_binance: 👀",
+  "url": "https://x.com/hosseeb/status/2128199093377786035",
+  "likes": 0,
+  "retweets": 29,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 903,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128187842937626816",
+   "text": "👀 https://t.co/XoGV5aG2qh"
+  }
+ },
+ {
+  "id": "2128243833389646152",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T21:44:05.000Z",
+  "text": "RT @_choppingblock: The Altruists says going all in every hand is mathematically optimal.\n\nHaseeb: \"The central story is that they believe…",
+  "url": "https://x.com/hosseeb/status/2128243833389646152",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1444,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128151988450042169",
+   "text": "The Altruists says going all in every hand is mathematically optimal.\n\nHaseeb: \"The central story is that they believe that they're supposed to go all in every hand.\"\n\nTarun: \"RIP Kelly betting.\"\n\nHaseeb: \"That's like obviously not correct. You're not supposed to do that. That's https://t.co/iSxXHHxDfw"
+  }
+ },
+ {
+  "id": "2128255390555029904",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T22:30:00.000Z",
+  "text": "RT @signulll: my absolute fav quote from warren buffet which i cite a lot:\n\n“imagine a jar containing eight billion marbles, each represent…",
+  "url": "https://x.com/hosseeb/status/2128255390555029904",
+  "likes": 0,
+  "retweets": 4375,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1439,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2127994454191571167",
+   "text": "my absolute fav quote from warren buffet which i cite a lot:\n\n“imagine a jar containing eight billion marbles, each representing a human life, including your own.\n\nyou’re given one opportunity to put your marble back, shake the jar &amp; draw another at random. whatever life you"
+  }
+ },
+ {
+  "id": "2128272060552028525",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-02T23:36:15.000Z",
+  "text": "Everyone calm the fuck down. \n\nFilippo's read that 256-bit ECC keys are broken is a wild leap. 256-bit ECC has NEVER been approved by the NSA, that's why it's missing. The NSA has recommended 384-bit ECC keys for over a decade. There is no signal to be read there. \n\nIt there's an https://t.co/zgzPwGVqHl",
+  "url": "https://x.com/hosseeb/status/2128272060552028525",
+  "likes": 439,
+  "retweets": 40,
+  "replies": 35,
+  "quotes": 7,
+  "impressions": 38955,
+  "bookmarks": 76,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128257041261043889",
+   "text": "There's a breathless, self-admittedly hastily written blog post making the rounds about today's NSA advisory, peddling some remarkably ill-supported conclusions.\n\nChief among them is that 256-bit elliptic curves are likely broken or significantly weaker than previously believed."
+  }
+ },
+ {
+  "id": "2128272226654839104",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-02T23:36:54.000Z",
+  "text": "@grok can we get a fact check here",
+  "url": "https://x.com/hosseeb/status/2128272226654839104",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2701,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128272060552028525",
+   "text": "Everyone calm the fuck down. \n\nFilippo's read that 256-bit ECC keys are broken is a wild leap. 256-bit ECC has NEVER been approved by the NSA, that's why it's missing. The NSA has recommended 384-bit ECC keys for over a decade. There is no signal to be read there. \n\nIt there's an https://t.co/zgzPwGVqHl"
+  }
+ },
+ {
+  "id": "2128273027938889965",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-02T23:40:05.000Z",
+  "text": "s/has never/already wasn't",
+  "url": "https://x.com/hosseeb/status/2128273027938889965",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1752,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128272060552028525",
+   "text": "Everyone calm the fuck down. \n\nFilippo's read that 256-bit ECC keys are broken is a wild leap. 256-bit ECC has NEVER been approved by the NSA, that's why it's missing. The NSA has recommended 384-bit ECC keys for over a decade. There is no signal to be read there. \n\nIt there's an https://t.co/zgzPwGVqHl"
+  }
+ },
+ {
+  "id": "2128275705859637397",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-02T23:50:44.000Z",
+  "text": "RT @_bendersgreat_: https://t.co/06keVaS1xx",
+  "url": "https://x.com/hosseeb/status/2128275705859637397",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1433,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128255069657121072",
+   "text": "https://t.co/06keVaS1xx"
+  }
+ },
+ {
+  "id": "2128281883612237920",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-03T00:15:17.000Z",
+  "text": "@DPGSpurs @apruden08 Correct. https://t.co/Fs0aO3ziRz",
+  "url": "https://x.com/hosseeb/status/2128281883612237920",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 169,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128280786080014793",
+   "text": "@apruden08 @hosseeb Didn’t the advisory right after basically dispute this?"
+  }
+ },
+ {
+  "id": "2128284324021883250",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-03T00:24:59.000Z",
+  "text": "@apruden08 @DPGSpurs Yes you can rule out ECC being broken because there P-384 is explicitly approved! That's ECC!",
+  "url": "https://x.com/hosseeb/status/2128284324021883250",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 150,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128283325324488945",
+   "text": "@hosseeb @DPGSpurs Guys, the advice was \"immediately begin migrating to PQC\" on the basis of a \"disclosed vulnerability to a deployed cryptosystem. That is not RSA btw because it's on the list of \"safe\" options if you use 3072 bits. \n\nAt minimum we can't *rule out* ECC. Of course it's not a"
+  }
+ },
+ {
+  "id": "2128286635888365863",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-03T00:34:10.000Z",
+  "text": "@apruden08 @DPGSpurs I have no idea. It's likely a theoretical attack with terrible constant factors a la the ML-KEM attack. But claiming this is evidence that it's 256-bit curves specifically is ridiculous. If so many bits of security have been lost that 386 is needed, then it's obviously only a",
+  "url": "https://x.com/hosseeb/status/2128286635888365863",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 162,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128285345381028038",
+   "text": "@hosseeb @DPGSpurs Or why don't you tell us on what you think the \"deployed cryptosystem\" might be?"
+  }
+ },
+ {
+  "id": "2128289230841667931",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-03T00:44:28.000Z",
+  "text": "@apruden08 @DPGSpurs Dude. It's not me who claiming it's not a practical attack, the NSA said it EXPLICITLY. That is not speculation in ANY sense of the word, and it's irresponsible of you to suggest otherwise.\n\nThe answer, which I've been saying for a while, is the obvious thing. Math is moving fast",
+  "url": "https://x.com/hosseeb/status/2128289230841667931",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 170,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128288065680806251",
+   "text": "@hosseeb @DPGSpurs EdDSA and pairings explicitly listed here, and P-256 by exclusion (along w/ the k curves blockchains use). \n\nYou can say all you want it's a ridiculous theoretical attack with terrible constant factors, but your speculation has no more basis than anyone else's.\n\nDon't panic. I https://t.co/TGUsAkE0oD"
+  }
+ },
+ {
+  "id": "2128292606807527571",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-03T00:57:53.000Z",
+  "text": "@apruden08 @DPGSpurs If it concerns existing crypto systems and \"does not present an immediate threat to that cryptography\" then it's a theoretical attack.\n\nThere is no other way to square that.",
+  "url": "https://x.com/hosseeb/status/2128292606807527571",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 164,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128290548591346108",
+   "text": "@hosseeb @DPGSpurs &gt; It's likely a theoretical attack with terrible constant factors a la the ML-KEM attack\n\n^^ the NSA/CISA did not say that. \n\n&gt; everyone needs a cryptographic migration plan.\n\n^^ and when do you start implementing that plan? The NSA has said \"immediately\"\n\nThis is not panic. It's"
+  }
+ },
+ {
+  "id": "2128320890085720495",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-03T02:50:17.000Z",
+  "text": "RT @hosseeb: Netflix butchered the FTX story. We break down some scenes to show why the writing is ridiculous.\n\nThis week on The Chopping B…",
+  "url": "https://x.com/hosseeb/status/2128320890085720495",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128137950345195852",
+   "text": "Netflix butchered the FTX story. We break down some scenes to show why the writing is ridiculous.\n\nThis week on The Chopping Block:\n\n&gt; What Netflix got wrong\n&gt; Did AI actually break cryptography? (no)\n&gt; Is gold going to 0 after AGI?\n&gt; Will VCs still have jobs?\n\nCheck it! https://t.co/YEp7mvTp7S"
+  }
+ }
+]

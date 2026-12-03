@@ -1,42 +1,42 @@
-# @Fiskantes — посты за 2026-12-02
+# @Fiskantes — посты за 2026-12-03
 
 Всего: 5
 
-## 2026-12-01 13:51 UTC · ответ
+## 2026-12-02 21:26 UTC · репост
 
-@ASvanevik Sponsored by Binance
+RT @Auki: Retail is a strategy game that AI will beat humans at.
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 327  
-https://x.com/Fiskantes/status/2127762544416735624
+To prove the point, one of our devs is making this actual retail game. La…
 
-## 2026-12-01 22:37 UTC · ответ
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 564  
+https://x.com/Fiskantes/status/2128239352048242915
 
-@goodalexander You need to commit to the bit,
+## 2026-12-02 21:26 UTC · цитата
 
-you need to be Hiro Onoda-maxxing
+Central Bank of AI continues https://t.co/HBwHbchb8s
 
-❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1126  
-https://x.com/Fiskantes/status/2127894818722574463
+❤ 13 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2396  
+https://x.com/Fiskantes/status/2128239436949229894
 
-## 2026-12-01 23:04 UTC · пост
+## 2026-12-02 21:52 UTC · цитата
 
-RIP Warren Buffett
+Lesgo no more edging https://t.co/ji2qyzmmhQ
 
-The real OG
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2382  
+https://x.com/Fiskantes/status/2128245989962129720
 
-❤ 22 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1882  
-https://x.com/Fiskantes/status/2127901690200494216
+## 2026-12-02 22:13 UTC · цитата
 
-## 2026-12-01 23:04 UTC · репост
+What if the take off already happened but we are too dumb to even notice.
 
-RT @goodalexander: Leopold's essay sent his biggest long +39% in a week. easy to forget you live in a market entirely defined by memes http…
+Did ants even notice when humans evolved from apes? https://t.co/1KfWTCsZ74
 
-❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 431  
-https://x.com/Fiskantes/status/2127901707543994453
+❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2272  
+https://x.com/Fiskantes/status/2128251334164095398
 
-## 2026-12-02 06:35 UTC · цитата
+## 2026-12-02 23:42 UTC · репост
 
-Cramer is a 70yo talking head and yet still runs circles around people who clown him https://t.co/p31rW77it1
+RT @LayerZero_Core: LayerZero ATLAS is live. The initial slate of trading venues is now open. https://t.co/48k50vox8G
 
-❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1186  
-https://x.com/Fiskantes/status/2128015160568910278
+❤ 0 · 🔁 118 · 💬 0 · цитат 0 · просмотров 461  
+https://x.com/Fiskantes/status/2128273576981573766

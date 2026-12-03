@@ -1,82 +1,87 @@
-# @MustStopMurad — посты за 2026-12-02
+# @MustStopMurad — посты за 2026-12-03
 
 Всего: 8
 
-## 2026-12-01 09:26 UTC · пост
+## 2026-12-02 08:11 UTC · пост
 
-Capital owners aside…
+People making less than $200k per year are gradually being “pushed out” of Large Cities and major Metropolitan areas.
 
-120-160 IQ Nerds have the most to LOSE due to AGI.
+It's like the "Attack on Titan" map layout emerging in real life.
 
-Hot People and Hippies have the most to WIN due to AGI.
+It feels like there used to be *way more* Artists, Hippies, Freaks, Eccentric types in both New York and San Francisco 25 years ago.
 
-❤ 591 · 🔁 88 · 💬 63 · цитат 5 · просмотров 45545  
-https://x.com/MustStopMurad/status/2127695888491626909
+People who don’t make their work / job / career their entire life and their entire identity.
 
-## 2026-12-01 11:55 UTC · пост
+But now you go sipping coffee at a park bench in either city and it’s mostly corporate types walking around.
 
-If your community had fun during the bear market.
+And in cities like Hong Kong and Singapore, where there is nowhere to be pushed “out”, people are being pushed “in” to increasingly tiny apartments instead.
 
-You will be having A LOT of fun during the Bull Market.
+A techno-capitalistic, market-driven gentrification, inflation, shrinkflation, enshittification and a rat race  are all happening and accelerating simultaneously.
 
-❤ 1197 · 🔁 196 · 💬 209 · цитат 33 · просмотров 55684  
-https://x.com/MustStopMurad/status/2127733250907099479
+❤ 709 · 🔁 108 · 💬 70 · цитат 7 · просмотров 49051  
+https://x.com/MustStopMurad/status/2128039229485662367
 
-## 2026-12-01 13:01 UTC · репост
+## 2026-12-02 11:04 UTC · репост
 
-RT @neversleep111: The longer I'm in crypto, the more I realize how rare it is to find something worth believing in beyond the price. Marke…
+RT @CountryBitcoin: Persist Forever 079 with @ilyaeon_alt is out now!
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 22581  
-https://x.com/MustStopMurad/status/2127750011249414378
+https://t.co/lPDBXlCFBx
 
-## 2026-12-01 14:16 UTC · пост
+❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 23161  
+https://x.com/MustStopMurad/status/2128082874985316764
 
-As AI makes technology, software and content abundant, value will flow to things that are truly scarce.
+## 2026-12-02 11:32 UTC · пост
 
-One of the most scarce things will be real human collectives. The best among them will be tokenized with onchain proof of years of persistence. 
+When I stopped trading entirely and started HOLDING exclusively…
 
-AI will be able to disrupt
+Not only did I avoid a ton of losses, stress, sleepless nights and cortisol…
 
-❤ 443 · 🔁 94 · 💬 80 · цитат 3 · просмотров 32773  
-https://x.com/MustStopMurad/status/2127768923571446070
+I also made far greater returns than ever before.
 
-## 2026-12-01 15:37 UTC · репост
+❤ 811 · 🔁 127 · 💬 124 · цитат 14 · просмотров 42773  
+https://x.com/MustStopMurad/status/2128089811248644514
 
-RT @SPX_FILMMAKER: SPX6900 is the first fully self-conscious investment vehicle.
+## 2026-12-02 12:39 UTC · репост
 
-We have no rationalizations about why it has value.
+RT @andrewi8899: Ay yo @GhostOfTanzCho say it louder for the people in the back
 
-It h…
+"Heavy accumulation zone."
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 21223  
-https://x.com/MustStopMurad/status/2127789232253284609
+New month, same mission, DCA #…
 
-## 2026-12-01 17:09 UTC · пост
+❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 23029  
+https://x.com/MustStopMurad/status/2128106712586752071
 
-The winners have already been chosen.
+## 2026-12-02 13:56 UTC · пост
 
-Now it’s only a matter of Holding.
+The smartest investors right now are investing in things that have as little technical utility and revenue as possible.
 
-❤ 938 · 🔁 144 · 💬 174 · цитат 24 · просмотров 46083  
-https://x.com/MustStopMurad/status/2127812403861615037
+The greatest returns of the future will come from the Relational Economy i.e. everything to do with Humans, Community, Belonging, Relationships etc.
 
-## 2026-12-01 19:21 UTC · репост
+This is
 
-RT @realcryptocow: If you wanted a clean summary of our last episode, @Cryptic_Mang has got you.
+❤ 566 · 🔁 109 · 💬 97 · цитат 8 · просмотров 37337  
+https://x.com/MustStopMurad/status/2128126260891029916
 
-Watch this highlight from FTSM:
-https://t…
+## 2026-12-02 14:55 UTC · репост
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 20481  
-https://x.com/MustStopMurad/status/2127845478247399908
+RT @aeon1414: Will you be there at Barcelonaeon in 2027 ?
 
-## 2026-12-01 20:40 UTC · пост
+❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 22067  
+https://x.com/MustStopMurad/status/2128141109285294351
 
-Understanding SPX6900 in 2026 is like understanding Bitcoin in 2011.
+## 2026-12-02 17:43 UTC · пост
 
-Not everyone is capable of it.
+Our goal is to build a Movement coin which is worth holding for &gt;10 years
 
-But those who are, will end up making life-changing wealth and world-changing impact.
+The coin that is doing this will be worth Trillions.
 
-❤ 693 · 🔁 148 · 💬 75 · цитат 9 · просмотров 38781  
-https://x.com/MustStopMurad/status/2127865504752947377
+❤ 660 · 🔁 129 · 💬 134 · цитат 13 · просмотров 39186  
+https://x.com/MustStopMurad/status/2128183330965426278
+
+## 2026-12-02 21:25 UTC · пост
+
+spx6900 will flip the entire stock market
+
+❤ 670 · 🔁 130 · 💬 86 · цитат 14 · просмотров 37500  
+https://x.com/MustStopMurad/status/2128239245605384665

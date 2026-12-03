@@ -1,57 +1,22 @@
 [
  {
-  "id": "2127814492067144156",
+  "id": "2128185479925223892",
   "username": "rleshner",
   "username_canon": "rleshner",
   "type": "retweet",
-  "created_at": "2026-12-01T17:18:02.000Z",
-  "text": "RT @SuperstateInc: How will tokenization change Wall Street?\n\nIn about 15 minutes, @rleshner will join @BloombergTV live to talk 24/7 tradi…",
-  "url": "https://x.com/rleshner/status/2127814492067144156",
+  "created_at": "2026-12-02T17:52:12.000Z",
+  "text": "RT @steinRWA: Nine public companies have tokenized their own shares.\n\nBut who keeps the official list of shareholders? \n\n- Exodus (EXOD): k…",
+  "url": "https://x.com/rleshner/status/2128185479925223892",
   "likes": 0,
   "retweets": 3,
   "replies": 0,
   "quotes": 0,
-  "impressions": 622,
+  "impressions": 698,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2127813727756186075",
-   "text": "How will tokenization change Wall Street?\n\nIn about 15 minutes, @rleshner will join @BloombergTV live to talk 24/7 trading, settlement, and ownership.\n\nTune in at 12:30 PM ET: https://t.co/TM6MPmfiKR"
+   "id": "2127903164422652093",
+   "text": "Nine public companies have tokenized their own shares.\n\nBut who keeps the official list of shareholders? \n\n- Exodus (EXOD): keeps every share onchain via @Securitize and @SuperstateInc.\n\n7 companies are hybrid with their regular shares recorded offchain and tokenized shares https://t.co/Y4BSEo1xYW"
   }
- },
- {
-  "id": "2127851281750339733",
-  "username": "rleshner",
-  "username_canon": "rleshner",
-  "type": "retweet",
-  "created_at": "2026-12-01T19:44:13.000Z",
-  "text": "RT @SuperstateInc: Your broker has a view of the world. So do the exchanges. So does DTCC.\n\nWhat if there were just one?\n\nWatch @rleshner o…",
-  "url": "https://x.com/rleshner/status/2127851281750339733",
-  "likes": 0,
-  "retweets": 2,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 604,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2127850672016224600",
-   "text": "Your broker has a view of the world. So do the exchanges. So does DTCC.\n\nWhat if there were just one?\n\nWatch @rleshner on @BloombergTV: https://t.co/zasjxoZAjr"
-  }
- },
- {
-  "id": "2127903697808040188",
-  "username": "rleshner",
-  "username_canon": "rleshner",
-  "type": "original",
-  "created_at": "2026-12-01T23:12:30.000Z",
-  "text": "Warren Buffet 1930-2026, a man who will live forever in the hearts of capitalists and investors",
-  "url": "https://x.com/rleshner/status/2127903697808040188",
-  "likes": 31,
-  "retweets": 1,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 10243,
-  "bookmarks": 2
  }
 ]

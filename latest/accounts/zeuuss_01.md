@@ -1,21 +1,20 @@
-# @zeuuss_01 — посты за 2026-12-02
+# @zeuuss_01 — посты за 2026-12-03
 
 Всего: 1
 
-## 2026-12-02 00:58 UTC · цитата
+## 2026-12-03 00:19 UTC · цитата
 
-F*cking genius… 2.1M views on a cartoon about an old man and a pack of dogs 🤯
+NO F*CKING WAY ONE WORD GOT 6.7M VIEWS?! 🤯
 
-One faceless history channel, same format every time:
+A blocky cartoon hero, and "HUSS" is all he ever says.
 
-→ 2.1M views
-→ 1.4M views
-→ 925K views
-→ 737K views
+Huss Hero, right now:
 
-Old hand-inked cartoon look, one wild story, under 90 seconds.
+→ 6.7M views → 5.9M views → 4.8M views → 70.5K followers from 39 posts
 
-Here's how I'd make the https://t.co/sJEHoKFo4S https://t.co/5NYFFsboJa
+The whole show is one joke. 
 
-❤ 28 · 🔁 3 · 💬 3 · цитат 0 · просмотров 2888  
-https://x.com/zeuuss_01/status/2127930325728686297
+In his town words are sold in a shop, and all https://t.co/6sEyBlyol0 https://t.co/5NYFFsboJa
+
+❤ 8 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1491  
+https://x.com/zeuuss_01/status/2128282993303113856

@@ -1,35 +1,19 @@
-# @ZeMariaMacedo — посты за 2026-12-02
+# @ZeMariaMacedo — посты за 2026-12-03
 
-Всего: 4
+Всего: 2
 
-## 2026-12-01 10:26 UTC · ответ
+## 2026-12-02 17:14 UTC · репост
 
-@avizurlo Too kind sir 🙏
+RT @Delphi_Digital: Introducing Delphi Markets
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 74  
-https://x.com/ZeMariaMacedo/status/2127710966640939062
+Most macro research explains the past. We use leading indicators to anticipate regime shift…
 
-## 2026-12-01 11:37 UTC · ответ
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 411  
+https://x.com/ZeMariaMacedo/status/2128175926928134390
 
-@Route2FI Thank you sir for the kind words!
+## 2026-12-02 17:16 UTC · репост
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 217  
-https://x.com/ZeMariaMacedo/status/2127728743024099617
+RT @anildelphi: https://t.co/Cx0HFQGY8m
 
-## 2026-12-01 22:03 UTC · ответ
-
-@jtxesquibel Awesome post man! Very aligned on the thesis as you know
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 558  
-https://x.com/ZeMariaMacedo/status/2127886374556913790
-
-## 2026-12-01 22:31 UTC · цитата
-
-The best piece I've read on emerging managers
-
-No one believed in us when we started Delphi Ventures and we had to seed our own first fund, so this line hit home: "a manager never forgets who was there when no one else was"
-
-EMs is where I've concentrated most of my time and capital for the last 18 months. Imo one of the most overlooked and asymmetric spots in venture rn
-
-❤ 52 · 🔁 1 · 💬 6 · цитат 0 · просмотров 4648  
-https://x.com/ZeMariaMacedo/status/2127893355572994360
+❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 511  
+https://x.com/ZeMariaMacedo/status/2128176611908628563

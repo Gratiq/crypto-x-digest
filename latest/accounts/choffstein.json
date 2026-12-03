@@ -1,82 +1,97 @@
 [
  {
-  "id": "2127777989052248408",
+  "id": "2128199822280622327",
   "username": "choffstein",
   "username_canon": "choffstein",
   "type": "quote",
-  "created_at": "2026-12-01T14:52:59.000Z",
-  "text": "How many stocks are actually enough?\n\nConventional wisdom often cites 20-30.  \n\nBut if you change the measure to things like \"dispersion in terminal wealth\" or \"tracking error,\" the answer is substantially higher. https://t.co/SgTf8ampqZ",
-  "url": "https://x.com/choffstein/status/2127777989052248408",
-  "likes": 138,
-  "retweets": 7,
-  "replies": 19,
-  "quotes": 2,
-  "impressions": 16696,
-  "bookmarks": 79,
+  "created_at": "2026-12-02T18:49:12.000Z",
+  "text": "https://t.co/G04sm3jb1B https://t.co/GAL0qPqEwv",
+  "url": "https://x.com/choffstein/status/2128199822280622327",
+  "likes": 16,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 4179,
+  "bookmarks": 0,
   "referenced": {
    "type": "quoted",
-   "id": "2127759311069712846",
-   "text": "Textbooks claim 20 to 30 stocks are enough for a diversified portfolio. Our new paper shows you need hundreds.\n\nLong-short and low-vol strategies also need at least 100 stocks.\n\n👉 Full paper, free on SSRN: https://t.co/j25cAjCgRy https://t.co/0HMzE8Ux1G"
+   "id": "2128191497656832167",
+   "text": "Where's Trabucco???\n\nMaking board games, apparently. Pre-order my first one now!\n\nhttps://t.co/DR6YBPKFYB"
   }
  },
  {
-  "id": "2127779498125082672",
+  "id": "2128240726622523408",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-02T21:31:44.000Z",
+  "text": "If you drive for 2 hours at 70mph, you spend ~9.5 miles with your eyes closed due to blinking.  \n\nOr, put another way, ~8 minutes completely blind.",
+  "url": "https://x.com/choffstein/status/2128240726622523408",
+  "likes": 38,
+  "retweets": 0,
+  "replies": 12,
+  "quotes": 0,
+  "impressions": 6420,
+  "bookmarks": 5
+ },
+ {
+  "id": "2128240728950329467",
   "username": "choffstein",
   "username_canon": "choffstein",
   "type": "reply",
-  "created_at": "2026-12-01T14:58:59.000Z",
-  "text": "This idea also ties to multi-manager diversification.\n\nhttps://t.co/VqSm7BSPGg",
-  "url": "https://x.com/choffstein/status/2127779498125082672",
+  "created_at": "2026-12-02T21:31:45.000Z",
+  "text": "Here's the math.\n\n~20.3 blinks per minute while driving.\n\nTime of vision lost to a blink is ~200ms.\n\n20.3 blinks / min  x 60 min / hour x 2 hours = 2436 blinks\n\n2436 blinks x 0.2 s = 487.2 sec = 8.12 min\n\n70 miles / hour x 8.12 min x 1 hour / 60 min = 9.47 miles",
+  "url": "https://x.com/choffstein/status/2128240728950329467",
   "likes": 6,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 1,
-  "impressions": 1602,
-  "bookmarks": 12,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127777989052248408",
-   "text": "How many stocks are actually enough?\n\nConventional wisdom often cites 20-30.  \n\nBut if you change the measure to things like \"dispersion in terminal wealth\" or \"tracking error,\" the answer is substantially higher. https://t.co/SgTf8ampqZ"
-  }
- },
- {
-  "id": "2127796395038179656",
-  "username": "choffstein",
-  "username_canon": "choffstein",
-  "type": "quote",
-  "created_at": "2026-12-01T16:06:07.000Z",
-  "text": "the last words of mankind will be, \"cool, it works!\" https://t.co/T3PyCvbZgo",
-  "url": "https://x.com/choffstein/status/2127796395038179656",
-  "likes": 25,
-  "retweets": 0,
-  "replies": 0,
+  "retweets": 1,
+  "replies": 2,
   "quotes": 0,
-  "impressions": 4019,
-  "bookmarks": 2,
-  "referenced": {
-   "type": "quoted",
-   "id": "2127791194344194391",
-   "text": "humans are cool dude\n\nwe literally figured out how to spin rocks in circles so sand can think about how to make other rocks do stuff we don't wanna do"
-  }
- },
- {
-  "id": "2127804960712638741",
-  "username": "choffstein",
-  "username_canon": "choffstein",
-  "type": "quote",
-  "created_at": "2026-12-01T16:40:09.000Z",
-  "text": "@Azimbayev See 👇\n\nhttps://t.co/KmqfMGgxbj",
-  "url": "https://x.com/choffstein/status/2127804960712638741",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 271,
+  "impressions": 1812,
   "bookmarks": 1,
   "referenced": {
-   "type": "quoted",
-   "id": "2127779498125082672",
-   "text": "This idea also ties to multi-manager diversification.\n\nhttps://t.co/VqSm7BSPGg"
+   "type": "replied_to",
+   "id": "2128240726622523408",
+   "text": "If you drive for 2 hours at 70mph, you spend ~9.5 miles with your eyes closed due to blinking.  \n\nOr, put another way, ~8 minutes completely blind."
+  }
+ },
+ {
+  "id": "2128251397774922182",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-02T22:14:08.000Z",
+  "text": "@fakegingerbitch @priceactionlab https://t.co/XteU17zPy0",
+  "url": "https://x.com/choffstein/status/2128251397774922182",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 31,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128158648236929377",
+   "text": "@priceactionlab Trolling shitty ETF vendors works too; I'd start with Mr. \"Return Stacking\"."
+  }
+ },
+ {
+  "id": "2128252771841319212",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-02T22:19:36.000Z",
+  "text": "@clarkjames7000 I personally just keep my eyes closed for the first 8 minutes of the drive",
+  "url": "https://x.com/choffstein/status/2128252771841319212",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 45,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128251659927400591",
+   "text": "@choffstein So it’s a good idea to space them out, rather than do them all at once?"
   }
  }
 ]

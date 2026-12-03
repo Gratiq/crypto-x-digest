@@ -1,102 +1,317 @@
 [
  {
-  "id": "2127813873210376280",
+  "id": "2128151251032453151",
   "username": "orangie",
   "username_canon": "Orangie",
   "type": "reply",
-  "created_at": "2026-12-01T17:15:34.000Z",
-  "text": "@MitcheIl devour",
-  "url": "https://x.com/orangie/status/2127813873210376280",
-  "likes": 4,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 1358,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127768177664983525",
-   "text": "Just passed my first company in followers\n\nWild… https://t.co/SY4ZGndkn1"
-  }
- },
- {
-  "id": "2127832309919261180",
-  "username": "orangie",
-  "username_canon": "Orangie",
-  "type": "reply",
-  "created_at": "2026-12-01T18:28:50.000Z",
-  "text": "@memespaymyrent @fomo 👀👀👀",
-  "url": "https://x.com/orangie/status/2127832309919261180",
-  "likes": 8,
-  "retweets": 0,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 1354,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127831328217530544",
-   "text": "first @fomo content to hit over a million views!!\n\nmany more to come :) https://t.co/so52LWn5QM"
-  }
- },
- {
-  "id": "2127856325426299076",
-  "username": "orangie",
-  "username_canon": "Orangie",
-  "type": "reply",
-  "created_at": "2026-12-01T20:04:16.000Z",
-  "text": "@TapCapOfficial Huge!",
-  "url": "https://x.com/orangie/status/2127856325426299076",
-  "likes": 4,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 1978,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127846101495795723",
-   "text": "TapCap X Fortnite Releasing December 3rd https://t.co/nJjfCeyyEa"
-  }
- },
- {
-  "id": "2127949910104277281",
-  "username": "orangie",
-  "username_canon": "Orangie",
-  "type": "reply",
-  "created_at": "2026-12-02T02:16:08.000Z",
-  "text": "@robotaxi ayeeeee",
-  "url": "https://x.com/orangie/status/2127949910104277281",
-  "likes": 7,
+  "created_at": "2026-12-02T15:36:12.000Z",
+  "text": "@nikitabier alr this was funny",
+  "url": "https://x.com/orangie/status/2128151251032453151",
+  "likes": 10,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1491,
+  "impressions": 3502,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2127949844925026805",
-   "text": "12/10 https://t.co/b6QpL7Clf3"
+   "id": "2128151101690040578",
+   "text": "I asked my agent to get me a good deal on a car. It ended up getting 30% off sticker. \n\nBut when I listened to the phone call it made: it scheduled a conference call with the salespeople of all the competing dealerships. \n\nAnd the call opened with, “You might be wondering why I"
   }
  },
  {
-  "id": "2127958997420384537",
+  "id": "2128166465807458696",
   "username": "orangie",
   "username_canon": "Orangie",
   "type": "reply",
-  "created_at": "2026-12-02T02:52:15.000Z",
-  "text": "@brezscales lowkey",
-  "url": "https://x.com/orangie/status/2127958997420384537",
-  "likes": 5,
+  "created_at": "2026-12-02T16:36:39.000Z",
+  "text": "@johnbai @poteto Finally",
+  "url": "https://x.com/orangie/status/2128166465807458696",
+  "likes": 2,
   "retweets": 0,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 1209,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 1348,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2127955434342383985",
-   "text": "mmmmm https://t.co/jCF1Pk0Jr6"
+   "id": "2128155866834854252",
+   "text": "Just shipped Grok Bot widgets so it’s time for a new Home Screen view https://t.co/QYEcBXF82b"
+  }
+ },
+ {
+  "id": "2128238803030864354",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T21:24:06.000Z",
+  "text": "@robotaxi Robotaxi team stays shipping",
+  "url": "https://x.com/orangie/status/2128238803030864354",
+  "likes": 48,
+  "retweets": 34,
+  "replies": 37,
+  "quotes": 1,
+  "impressions": 3735,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128238271448973561",
+   "text": "Getting even bigger in Austin https://t.co/iaRNjeMYgR"
+  }
+ },
+ {
+  "id": "2128263047705919551",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:00:26.000Z",
+  "text": "@ImJustGroovy @Solsnxtch groovy i like u so i'll reply, i'm not selling anything idk where that rumor came from\n\nand i mean i took an L in november on a memecoin- gotta move on as a trader haha\n\ni've lost a lot more than that on trades!\n\nonward 🦾",
+  "url": "https://x.com/orangie/status/2128263047705919551",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 792,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128261239902208248",
+   "text": "@Solsnxtch @orangie Selling assets as big as a business is a huge red flag but only time will tell🤷‍♂️"
+  }
+ },
+ {
+  "id": "2128263183827599592",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:00:58.000Z",
+  "text": "@seyong hyperliquid?",
+  "url": "https://x.com/orangie/status/2128263183827599592",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1267,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128262657082110355",
+   "text": "building a product means you become hyperfixated on things at a micro level. \n\nits very easy to overexpect what should happen in one day &amp; to underexpect what can accomplish in one year. \n\nimportant to zoom out every once in a while to see the full picture. \n\nfomo. https://t.co/Ie5XSxVylb"
+  }
+ },
+ {
+  "id": "2128263740495675699",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:03:11.000Z",
+  "text": "@mileshighclubb @paulerlanger when",
+  "url": "https://x.com/orangie/status/2128263740495675699",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1082,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128261269614428615",
+   "text": "Before I joined fomo, I had no intention of moving back to NYC. When @paulerlanger invited me to spend a few days in office to see how I liked it, I told him that I'd do it but that I realistically still had no intention of being in New York long term.\n\nAfter the first 24 hours https://t.co/fsfOIqpgQw"
+  }
+ },
+ {
+  "id": "2128263882900901934",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "quote",
+  "created_at": "2026-12-02T23:03:45.000Z",
+  "text": "making my phone look like this brb https://t.co/XdvEnW5ecU",
+  "url": "https://x.com/orangie/status/2128263882900901934",
+  "likes": 46,
+  "retweets": 2,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 14400,
+  "bookmarks": 9,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128155866834854252",
+   "text": "Just shipped Grok Bot widgets so it’s time for a new Home Screen view https://t.co/QYEcBXF82b"
+  }
+ },
+ {
+  "id": "2128264904993821071",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:07:49.000Z",
+  "text": "@eeelistar cook",
+  "url": "https://x.com/orangie/status/2128264904993821071",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1087,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128212676988055640",
+   "text": "I think we have another winner on our hands https://t.co/usFqY5r2wS"
+  }
+ },
+ {
+  "id": "2128265157033726147",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "original",
+  "created_at": "2026-12-02T23:08:49.000Z",
+  "text": "it's difficult to be on X, particularly ct and scroll through the replies of a lot of the participants\n\nSo many comments are just bots",
+  "url": "https://x.com/orangie/status/2128265157033726147",
+  "likes": 188,
+  "retweets": 6,
+  "replies": 63,
+  "quotes": 0,
+  "impressions": 19174,
+  "bookmarks": 3
+ },
+ {
+  "id": "2128265729229152400",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:11:05.000Z",
+  "text": "@cobiwhite2 lol",
+  "url": "https://x.com/orangie/status/2128265729229152400",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 972,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128265296985362717",
+   "text": "@orangie it’s so hard being famous. i get it too orangie."
+  }
+ },
+ {
+  "id": "2128271681865064924",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:34:44.000Z",
+  "text": "@nft_dreww wat",
+  "url": "https://x.com/orangie/status/2128271681865064924",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 921,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128268248563269889",
+   "text": "@orangie It’s 83% of bots last time a scan check overall CT (at least what it could)"
+  }
+ },
+ {
+  "id": "2128271724932399472",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:34:55.000Z",
+  "text": "@senscrs nah has been terrible even before bot",
+  "url": "https://x.com/orangie/status/2128271724932399472",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 970,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128265950197653764",
+   "text": "@orangie It’s legitimately 90% bots  under every post and it’s straight slop. I blame grok bot tbh."
+  }
+ },
+ {
+  "id": "2128271775326703683",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:35:07.000Z",
+  "text": "@wakeuptrav nah the problem isn’t regional",
+  "url": "https://x.com/orangie/status/2128271775326703683",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1104,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128270716600754456",
+   "text": "@orangie 99% nigerians 1% legend"
+  }
+ },
+ {
+  "id": "2128275529388486884",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-02T23:50:02.000Z",
+  "text": "@Nourekx forever my goat",
+  "url": "https://x.com/orangie/status/2128275529388486884",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 954,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128272934439432349",
+   "text": "@orangie Human supporting here lol"
+  }
+ },
+ {
+  "id": "2128310831981162583",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-03T02:10:19.000Z",
+  "text": "@TRUEMETA_US true",
+  "url": "https://x.com/orangie/status/2128310831981162583",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 745,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128306011551191416",
+   "text": "@orangie That how I feel about you! You never reply just like many that post the same post, just saying lol"
+  }
+ },
+ {
+  "id": "2128310844509540713",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-03T02:10:22.000Z",
+  "text": "@loshmi +2",
+  "url": "https://x.com/orangie/status/2128310844509540713",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 775,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128308205553897733",
+   "text": "@orangie +1"
   }
  }
 ]

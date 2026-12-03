@@ -1,0 +1,37 @@
+[
+ {
+  "id": "2128145110533615683",
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "retweet",
+  "created_at": "2026-12-02T15:11:48.000Z",
+  "text": "RT @alliance: You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that ca…",
+  "url": "https://x.com/lmrankhan/status/2128145110533615683",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 604,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128143548797087774",
+   "text": "You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that can outlast your runway.\n\nIntroducing @teracomputecorp (ALL18). With Tera, you can rent a single server with eight NVIDIA B300 GPUs for as little as three https://t.co/0nGZlSh1Vx"
+  }
+ },
+ {
+  "id": "2128202273448714639",
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "original",
+  "created_at": "2026-12-02T18:58:56.000Z",
+  "text": "What I learned most from Buffett had very little to do with investing and more to do with internal happiness and how to look at life.\n\nHe looked at life from a very rational standpoint. Beyond a certain IQ he argued that being smarter than someone else wasn't necessarily going to",
+  "url": "https://x.com/lmrankhan/status/2128202273448714639",
+  "likes": 83,
+  "retweets": 3,
+  "replies": 9,
+  "quotes": 1,
+  "impressions": 4709,
+  "bookmarks": 25
+ }
+]

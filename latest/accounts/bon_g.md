@@ -1,59 +1,80 @@
-# @bon_g — посты за 2026-12-02
+# @bon_g — посты за 2026-12-03
 
-Всего: 8
+Всего: 9
 
-## 2026-12-01 10:51 UTC · ответ
+## 2026-12-02 21:30 UTC · пост
 
-@itsthatgigi zeydcareycrypto?? hahaha tf is this
+Excited to announce that I’m officially partnering with the @Pumpfun app
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
-https://x.com/bon_g/status/2127717300622987337
+Starting today, I’ll be doing all my trading and calls there
 
-## 2026-12-01 11:52 UTC · пост
+They’ve already made onchain and perps trading incredibly easy, while offering the highest rewards among social trading apps
 
-no bad days in december
+Daily callout rewards are huge
 
-❤ 81 · 🔁 24 · 💬 32 · цитат 1 · просмотров 2110  
-https://x.com/bon_g/status/2127732445705650467
+There’s a million dollars stuck in your phone, you just gotta press the right fucking button
 
-## 2026-12-01 11:57 UTC · ответ
+Let’s tap it!
 
-@jorge_okkk happy new month
+❤ 137 · 🔁 25 · 💬 55 · цитат 0 · просмотров 22305  
+https://x.com/bon_g/status/2128240335218266150
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
-https://x.com/bon_g/status/2127733701198983382
+## 2026-12-02 21:30 UTC · ответ
 
-## 2026-12-01 11:59 UTC · ответ
+https://t.co/DZKopJnRid
 
-@Ieatlarps december will be better than november 💸
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2749  
+https://x.com/bon_g/status/2128240338712076569
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 97  
-https://x.com/bon_g/status/2127734311457525899
+## 2026-12-02 21:38 UTC · ответ
 
-## 2026-12-01 11:59 UTC · ответ
+@chats_and_chart @Pumpfun no red days in december
 
-@feyisodee 🙏
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 104  
+https://x.com/bon_g/status/2128242431372263667
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/bon_g/status/2127734419368689670
+## 2026-12-02 21:51 UTC · ответ
 
-## 2026-12-01 12:00 UTC · ответ
+@a1lon9 @Pumpfun https://t.co/a7nNWoegM9
 
-@okx happy new month!
+❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1986  
+https://x.com/bon_g/status/2128245645735850019
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 411  
-https://x.com/bon_g/status/2127734610788589846
+## 2026-12-02 22:02 UTC · ответ
 
-## 2026-12-01 16:15 UTC · ответ
+@SOLitudeGains @Pumpfun thank you brother!
 
-@nina_rong wish u the best
+let’s print https://t.co/bbSJlN54WQ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 147  
-https://x.com/bon_g/status/2127798685543305606
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 115  
+https://x.com/bon_g/status/2128248467277672579
 
-## 2026-12-01 23:56 UTC · пост
+## 2026-12-02 22:17 UTC · ответ
 
-what “be fearful when others are greedy and greedy when others are fearful” looks like in 2026 https://t.co/mob78DONhJ
+@RainsRevenge @Pumpfun my g! 🫡
 
-❤ 48 · 🔁 7 · 💬 21 · цитат 0 · просмотров 1231  
-https://x.com/bon_g/status/2127914756531241044
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
+https://x.com/bon_g/status/2128252122038960605
+
+## 2026-12-02 22:51 UTC · ответ
+
+@EduRio_ @Pumpfun my brother!!
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 80  
+https://x.com/bon_g/status/2128260768189800622
+
+## 2026-12-02 23:20 UTC · ответ
+
+@NowMiri @Pumpfun 🫡🫡
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 68  
+https://x.com/bon_g/status/2128268152282763392
+
+## 2026-12-03 01:26 UTC · репост
+
+RT @bon_g: Excited to announce that I’m officially partnering with the @Pumpfun app
+
+Starting today, I’ll be doing all my trading and calls…
+
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/bon_g/status/2128299808117174581

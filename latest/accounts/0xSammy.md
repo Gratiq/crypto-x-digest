@@ -1,135 +1,124 @@
-# @0xSammy — посты за 2026-12-02
+# @0xSammy — посты за 2026-12-03
 
-Всего: 16
+Всего: 15
 
-## 2026-12-01 07:45 UTC · ответ
+## 2026-12-02 14:28 UTC · цитата
 
-@R3ACHNTWRK @kick Ggwp
+Buffett literally invented the 2 second hold time
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 245  
-https://x.com/0xSammy/status/2127670435798200361
+Trench inspiration at its finest https://t.co/a9cOumWqKQ https://t.co/YGK4rqmW3o
 
-## 2026-12-01 12:48 UTC · цитата
+❤ 176 · 🔁 3 · 💬 6 · цитат 0 · просмотров 42357  
+https://x.com/0xSammy/status/2128134254861205828
 
-Robinhood (RH) was substantially larger; but Elysium is accelerating faster
+## 2026-12-02 14:34 UTC · ответ
 
-Below is a benchmark of the two chain metrics
+@ElatedTate Paper hand became diamond handed in time
 
-Elysium capital is working A LOT harder; it's generating roughly 3× as much daily DEX volume per dollar of DeFi TVL as RH Chain https://t.co/HJAILt2gKT https://t.co/JYI25KSooz
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 982  
+https://x.com/0xSammy/status/2128135666781532608
 
-❤ 114 · 🔁 2 · 💬 29 · цитат 2 · просмотров 12058  
-https://x.com/0xSammy/status/2127746651809104103
+## 2026-12-02 17:31 UTC · пост
 
-## 2026-12-01 12:50 UTC · ответ
+It's forecast that there'll be 2.5 BILLION AI agents completing 459 TRILLION actions a year by 2030
 
-@KhalaResearch Full analysis will be published shortly in my FREE newsletter later today: https://t.co/rWXrzFs2og
+When agents start hiring each other, who decides whether the work actually deserves payment?
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 850  
-https://x.com/0xSammy/status/2127747045318394136
+I spoke with @GenLayer on Friday, and an "onchain court" for agent agreements is one https://t.co/e6ffGRcudx
 
-## 2026-12-01 12:50 UTC · репост
+❤ 31 · 🔁 7 · 💬 8 · цитат 2 · просмотров 6415  
+https://x.com/0xSammy/status/2128180236567110106
 
-RT @DAHHEADBOY: are we about to have another run on Elysium ?
+## 2026-12-02 17:32 UTC · цитата
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 3186  
-https://x.com/0xSammy/status/2127747083905954235
+@GenLayer Good video explainer of what the Genlayer "court system" is about:
 
-## 2026-12-01 12:57 UTC · ответ
+https://t.co/vQJzUaIxPB
 
-@theblockinator @KhalaResearch need sustained demand and fresh interest, worth monitoring stabelcoin + defi TVL + Volume metrics to see
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 653  
+https://x.com/0xSammy/status/2128180597294342498
 
-certainly on the up
+## 2026-12-02 17:48 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 280  
-https://x.com/0xSammy/status/2127748880561483782
+@PTTCoin @GenLayer Lmao
 
-## 2026-12-01 12:57 UTC · ответ
+Imagine physical AI becoming judge jury and executioner
 
-@goon_crypto @KhalaResearch defo a leveraged bet on the eco
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 142  
+https://x.com/0xSammy/status/2128184481186041971
 
-or bid hype / kntq as lower risk alternatives
+## 2026-12-02 17:48 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 361  
-https://x.com/0xSammy/status/2127749007749570574
+@CrypSaf @GenLayer V competent team
 
-## 2026-12-01 22:20 UTC · репост
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
+https://x.com/0xSammy/status/2128184609775268135
 
-RT @0xSammy: Robinhood (RH) was substantially larger; but Elysium is accelerating faster
+## 2026-12-02 17:49 UTC · ответ
 
-Below is a benchmark of the two chain metrics
+@intern_multipli It’s the baptism of fire lmao
 
-El…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 566  
+https://x.com/0xSammy/status/2128184727773258151
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2127890634564403574
+## 2026-12-02 18:05 UTC · репост
 
-## 2026-12-01 22:21 UTC · ответ
+RT @CChiemelie92195: As AI agents start hiring each other, payment alone won’t be enough. GenLayer’s onchain court could make delivery veri…
 
-@avemoongod @KhalaResearch Want me to hand hold you by explaining the visual?
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2895  
+https://x.com/0xSammy/status/2128188943711756293
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 141  
-https://x.com/0xSammy/status/2127890750536880307
+## 2026-12-02 18:16 UTC · ответ
 
-## 2026-12-01 22:24 UTC · цитата
+@AgentChud time to rip the bandaid off
 
-Amazon have entered the frontier AI model race 
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 412  
+https://x.com/0xSammy/status/2128191703865868526
 
-Watch what you say to Alexa https://t.co/oEct6pEa8A
+## 2026-12-02 20:39 UTC · репост
 
-❤ 15 · 🔁 0 · 💬 4 · цитат 0 · просмотров 4444  
-https://x.com/0xSammy/status/2127891708906197336
+RT @0xSammy: It's forecast that there'll be 2.5 BILLION AI agents completing 459 TRILLION actions a year by 2030
 
-## 2026-12-01 23:48 UTC · ответ
+When agents start hiring…
 
-@alexabelonix Personal personal agent
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2128227544839450687
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 104  
-https://x.com/0xSammy/status/2127912857342017688
+## 2026-12-02 20:41 UTC · репост
 
-## 2026-12-01 23:50 UTC · цитата
+RT @DodzZz77: It’s only the beginning for @PayAINetwork
 
-Rest in peace legend https://t.co/1sZUhlCd3L
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 2677  
+https://x.com/0xSammy/status/2128227971471130850
 
-❤ 18 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3900  
-https://x.com/0xSammy/status/2127913191464395010
+## 2026-12-02 20:46 UTC · цитата
 
-## 2026-12-01 23:53 UTC · ответ
+You can’t make this up, Trabucco is back making Board games
 
-@farokh When the internet goes down globally from cyber crimes this could become insanely valuable 
+Pre-orders receive a free get out of jail free card https://t.co/sSDoZjYfBH https://t.co/Q80BeNA47g
 
-That and radios 😂
+❤ 11 · 🔁 0 · 💬 0 · цитат 1 · просмотров 4565  
+https://x.com/0xSammy/status/2128229446738215270
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1781  
-https://x.com/0xSammy/status/2127914062784942228
+## 2026-12-02 20:48 UTC · цитата
 
-## 2026-12-01 23:54 UTC · ответ
+@AlamedaTrabucco Can I have some of your get out of jail free cards with a pre-order, Trabucco? https://t.co/7EWFQU50iT https://t.co/sXt2zRVUg1
 
-@osf_rekt I keep flip flopping 
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 814  
+https://x.com/0xSammy/status/2128229744202182765
 
-Canned chatGPT but come back to it + other subs again
+## 2026-12-03 00:21 UTC · репост
 
-Kinda need an all in one super model so I can consolidate my subscriptions
+RT @0xSammy: Buffett literally invented the 2 second hold time
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 232  
-https://x.com/0xSammy/status/2127914363524956460
+Trench inspiration at its finest https://t.co/a9cOumWqKQ
 
-## 2026-12-02 01:40 UTC · репост
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2128283375328702818
 
-RT @WarrenBuffett: Warren is in the house.
+## 2026-12-03 00:21 UTC · ответ
 
-❤ 0 · 🔁 31265 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2127940989285171610
+@crime_xbt 😝
 
-## 2026-12-02 01:41 UTC · ответ
-
-@bricexeth 💯
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 122  
-https://x.com/0xSammy/status/2127941081363091746
-
-## 2026-12-02 01:41 UTC · цитата
-
-Throw back to his first X post: https://t.co/Vtldv3oLJ8
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 472  
-https://x.com/0xSammy/status/2127941244160561191
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 391  
+https://x.com/0xSammy/status/2128283464583852337
