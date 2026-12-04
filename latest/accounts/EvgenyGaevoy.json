@@ -1,77 +1,222 @@
 [
  {
-  "id": "2128082511599108370",
+  "id": "2128409476596170905",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-12-02T11:03:03.000Z",
-  "text": "RT @katiabanina: In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is…",
-  "url": "https://x.com/EvgenyGaevoy/status/2128082511599108370",
+  "created_at": "2026-12-03T08:42:17.000Z",
+  "text": "RT @VitalikButerin: I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting w…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128409476596170905",
   "likes": 0,
-  "retweets": 6,
+  "retweets": 4508,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1462,
+  "impressions": 839,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2127805213616590949",
-   "text": "In the doom and gloom of the current market and builder vibes, I have a great reason to be excited today. Bebop Options is now live in open beta!\n\nWe made the first step on this journey almost exactly a year ago. My strong belief, back then and now, is that onchain markets are https://t.co/tPusY2g8kP"
+   "id": "2128284044098220408",
+   "text": "I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting we just got the results directly in a proper open-science way.\n\n(and if it's \"too dangerous to publish\", meaning it meets the criteria that if it were a software"
   }
  },
  {
-  "id": "2128127576476668119",
+  "id": "2128421555222835451",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-02T14:02:07.000Z",
-  "text": "RT @xStocksFi: Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w",
-  "url": "https://x.com/EvgenyGaevoy/status/2128127576476668119",
-  "likes": 0,
-  "retweets": 6,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1234,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2127862847027679487",
-   "text": "Coming soon to @bebop_dex Options 👀 https://t.co/UBCfLYXp1w https://t.co/wD8ga5YEQw"
-  }
- },
- {
-  "id": "2128139285144723596",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "original",
-  "created_at": "2026-12-02T14:48:39.000Z",
-  "text": "Spotify wrapped is out https://t.co/b1rYhiIwwu",
-  "url": "https://x.com/EvgenyGaevoy/status/2128139285144723596",
-  "likes": 28,
-  "retweets": 0,
-  "replies": 9,
+  "type": "quote",
+  "created_at": "2026-12-03T09:30:17.000Z",
+  "text": "https://t.co/BsnYLfMOew https://t.co/LD8L7MpQrG",
+  "url": "https://x.com/EvgenyGaevoy/status/2128421555222835451",
+  "likes": 114,
+  "retweets": 2,
+  "replies": 4,
   "quotes": 1,
-  "impressions": 5594,
-  "bookmarks": 11
+  "impressions": 17503,
+  "bookmarks": 55,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128218141952262595",
+   "text": "Introducing the AI Compass:\n\nhttps://t.co/HEISub9yfT"
+  }
  },
  {
-  "id": "2128165852734161366",
+  "id": "2128431515457687585",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-03T10:09:52.000Z",
+  "text": "RT @dcsandbrook: Today on @TheRestHistory, a special episode on the greed and cruelty of history's worst people, the DUTCH.\n\nWe investigate…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128431515457687585",
+  "likes": 0,
+  "retweets": 71,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1355,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128413544538689717",
+   "text": "Today on @TheRestHistory, a special episode on the greed and cruelty of history's worst people, the DUTCH.\n\nWe investigate one of their darkest moments, a tragic tale of sadism and gluttony. Also features dodos.\n\n🐦 https://t.co/DKhOzSiykV https://t.co/7pGoQMecnn"
+  }
+ },
+ {
+  "id": "2128431555626598883",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "reply",
-  "created_at": "2026-12-02T16:34:13.000Z",
-  "text": "@vinz9119 what being girl dad does to mf",
-  "url": "https://x.com/EvgenyGaevoy/status/2128165852734161366",
-  "likes": 5,
+  "created_at": "2026-12-03T10:10:01.000Z",
+  "text": "@dcsandbrook @TheRestHistory @inversebrah",
+  "url": "https://x.com/EvgenyGaevoy/status/2128431555626598883",
+  "likes": 4,
   "retweets": 0,
-  "replies": 1,
+  "replies": 3,
   "quotes": 0,
-  "impressions": 195,
+  "impressions": 1241,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2128144586602365407",
-   "text": "@EvgenyGaevoy 3. BLACKPINK"
+   "id": "2128413544538689717",
+   "text": "Today on @TheRestHistory, a special episode on the greed and cruelty of history's worst people, the DUTCH.\n\nWe investigate one of their darkest moments, a tragic tale of sadism and gluttony. Also features dodos.\n\n🐦 https://t.co/DKhOzSiykV https://t.co/7pGoQMecnn"
+  }
+ },
+ {
+  "id": "2128450699767758934",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "quote",
+  "created_at": "2026-12-03T11:26:06.000Z",
+  "text": "wanted to post something about this, but this sums it quite well🙃\n\nfor those who need a reminder, trabucco 99.9% knew about customer funds being used (the remaining 0.1% is him being an absolute incompetent [redacted]) https://t.co/B8U9QoFPBu",
+  "url": "https://x.com/EvgenyGaevoy/status/2128450699767758934",
+  "likes": 354,
+  "retweets": 7,
+  "replies": 12,
+  "quotes": 2,
+  "impressions": 23446,
+  "bookmarks": 23,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128215380078494179",
+   "text": "This is like Hitler coming back from the dead and posting an Etsy link to an oil painting https://t.co/bbiXLMOu0j"
+  }
+ },
+ {
+  "id": "2128453575231824164",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "reply",
+  "created_at": "2026-12-03T11:37:31.000Z",
+  "text": "@Nib_bio me seeing nibbio on timeline🤗 https://t.co/WfNIyM3Az0",
+  "url": "https://x.com/EvgenyGaevoy/status/2128453575231824164",
+  "likes": 27,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2498,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128452251362746699",
+   "text": "CRYPTO MARKET - \nThis is what happens when MM removes their quotes. \n\nHave a great day 🫰"
+  }
+ },
+ {
+  "id": "2128469112820994259",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-03T12:39:16.000Z",
+  "text": "RT @LindellYehuda: We have all seen the announcements by the NSA, CISA, and some major public companies.\n\nRight now, given the wording in t…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128469112820994259",
+  "likes": 0,
+  "retweets": 989,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1387,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128466105882624504",
+   "text": "We have all seen the announcements by the NSA, CISA, and some major public companies.\n\nRight now, given the wording in the announcements, this is not a break that can be run today. This means that cryptography and blockchain assets are *not at risk today*. This is really"
+  }
+ },
+ {
+  "id": "2128482452243103942",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "reply",
+  "created_at": "2026-12-03T13:32:16.000Z",
+  "text": "@AndyCroghan how is it remotely possible to be a co-ceo (or COO for that reason!) and have zero clue about where your capital is coming from?",
+  "url": "https://x.com/EvgenyGaevoy/status/2128482452243103942",
+  "likes": 45,
+  "retweets": 1,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 3876,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128219500403155055",
+   "text": "Seeing a lot of \"how did Trabucco get away with it\" today. I worked directly with Trabs and Caroline for years and I think that question is mostly wrong.\n\n- Sam and I were some of the only non-EAs in Alameda management. The fraud was run by a small inner circle and he wasn't in"
+  }
+ },
+ {
+  "id": "2128509702720073902",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-03T15:20:33.000Z",
+  "text": "RT @AlpacaHQ: Wintermute, a global algorithmic trading firm and OTC desk with more than $3.5 trillion in annual trading volume, is live as…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128509702720073902",
+  "likes": 0,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1173,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128507272909168755",
+   "text": "Wintermute, a global algorithmic trading firm and OTC desk with more than $3.5 trillion in annual trading volume, is live as a liquidity provider (Authorized Participant) on Alpaca’s Instant Tokenization Network (ITN).\n\nThrough Alpaca’s ITN and brokerage infrastructure, https://t.co/HGp0wDMMDJ"
+  }
+ },
+ {
+  "id": "2128554968831361377",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-03T18:20:25.000Z",
+  "text": "RT @bebop_dex: Options built for Builders.\n\nOne API, the best quote from competing market makers and a premium paid straight to your users.…",
+  "url": "https://x.com/EvgenyGaevoy/status/2128554968831361377",
+  "likes": 0,
+  "retweets": 9,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1184,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128542830855705062",
+   "text": "Options built for Builders.\n\nOne API, the best quote from competing market makers and a premium paid straight to your users.\n\n→ Start here: https://t.co/nnxO1sfAjo https://t.co/YfhgD3PBUh"
+  }
+ },
+ {
+  "id": "2128587866527908080",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "reply",
+  "created_at": "2026-12-03T20:31:09.000Z",
+  "text": "@ConstanceWaing you really believe trabucco had no clue about customer funds (while being co-CEO of trading business)?",
+  "url": "https://x.com/EvgenyGaevoy/status/2128587866527908080",
+  "likes": 45,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 4473,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128471832101867660",
+   "text": "This all lines up with how I remember it https://t.co/QxJNQvCUpg"
   }
  }
 ]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2128479235274883234",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-03T13:19:29.000Z",
+  "text": "RT @crypto_bitlord7: We forgive you Sam.\n\nPlease come back and re-start FTX",
+  "url": "https://x.com/NotChaseColeman/status/2128479235274883234",
+  "likes": 0,
+  "retweets": 35,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 551,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128476992022647020",
+   "text": "We forgive you Sam.\n\nPlease come back and re-start FTX"
+  }
+ },
+ {
+  "id": "2128479782333731024",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-12-03T13:21:40.000Z",
+  "text": "Ey man https://t.co/Liucd6hj1W",
+  "url": "https://x.com/NotChaseColeman/status/2128479782333731024",
+  "likes": 12,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1401,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127564127300399121",
+   "text": "The entire crypto space will crash next Saturday, and 99% of cryptocurrencies will be wiped out."
+  }
+ },
+ {
+  "id": "2128605864286421215",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-03T21:42:40.000Z",
+  "text": "RT @TreeNewsFeed: [🎄] *BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS",
+  "url": "https://x.com/NotChaseColeman/status/2128605864286421215",
+  "likes": 0,
+  "retweets": 323,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 500,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128599993187545204",
+   "text": "[🎄] *BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS"
+  }
+ },
+ {
+  "id": "2128608215902339517",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-03T21:52:00.000Z",
+  "text": "RT @floordotsupply: The best products are built during the worst market conditions.\n\nDuring poor on-chain conditions like today, we're prio…",
+  "url": "https://x.com/NotChaseColeman/status/2128608215902339517",
+  "likes": 0,
+  "retweets": 14,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 602,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128607580666700199",
+   "text": "The best products are built during the worst market conditions.\n\nDuring poor on-chain conditions like today, we're prioritizing onboarding early Floor adopters (deployers and traders), educating them about why Floor will re-wire the trenches to a better environment than the past,"
+  }
+ },
+ {
+  "id": "2128738498132013284",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-04T06:29:42.000Z",
+  "text": "RT @floordotsupply: What if we just made the game better than it ever was?",
+  "url": "https://x.com/NotChaseColeman/status/2128738498132013284",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 377,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128737656968220843",
+   "text": "What if we just made the game better than it ever was? https://t.co/Vtvl9O1v3v"
+  }
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "id": "2128492862161707369",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-03T14:13:38.000Z",
+  "text": "@lvgtoft Not sure what's worse: what she thinks it is about or what she'll think of you when she realizes what it's actually about.",
+  "url": "https://x.com/choffstein/status/2128492862161707369",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 36,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128489370768626020",
+   "text": "@choffstein   You got me in trouble with my wife man! https://t.co/sUB3VwkwIR"
+  }
+ },
+ {
+  "id": "2128508593276076040",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-03T15:16:09.000Z",
+  "text": "By giving you terminal certainty, bond maturity choice often comes down to \"volatility along the path\" versus \"volatility at the destination.\"\n\nFeels like the last several years have scared a lot of people away from accepting volatility along the path.\n\nI wonder how many realize they're accepting volatility in their destination.",
+  "url": "https://x.com/choffstein/status/2128508593276076040",
+  "likes": 191,
+  "retweets": 9,
+  "replies": 20,
+  "quotes": 1,
+  "impressions": 12998,
+  "bookmarks": 134
+ },
+ {
+  "id": "2128526292643659783",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-03T16:26:28.000Z",
+  "text": "@KrisAbdelmessih Well, rather than zero, it's probably more like, \"a known, up-front risk premium for bearing inflation risk.\"\n\nBut measured in real terms, you definitely get volatility in the destination.",
+  "url": "https://x.com/choffstein/status/2128526292643659783",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 775,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128521773373325772",
+   "text": "@choffstein Nice\n\nA bit of a toy way to see it could be to consider the real volatility would be a bond that yields zero so that the destination return would have been 100% driven by the inflation rate over the period \n\nIn real world bonds move around so if yields are positively correlated"
+  }
+ },
+ {
+  "id": "2128538452949905413",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-03T17:14:48.000Z",
+  "text": "@MichaelENewton1 Yes, in nominal terms. \n\nYour sqrt(t) is going to very much depend upon how you model inflation and the correlation between inflation and rates.",
+  "url": "https://x.com/choffstein/status/2128538452949905413",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 198,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128533140008554917",
+   "text": "@choffstein Is this / are you implying zero volatility at the destination? Only true in nominal terms. In real terms, volatility at the destination scales at the square root of time (give or take) to volatility along the path."
+  }
+ },
+ {
+  "id": "2128542308480283107",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-03T17:30:07.000Z",
+  "text": "@MichaelENewton1 fwiw https://t.co/GeDW9Ohpou",
+  "url": "https://x.com/choffstein/status/2128542308480283107",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 74,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128540754595439016",
+   "text": "@choffstein \"give or take\""
+  }
+ },
+ {
+  "id": "2128579168757862854",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-03T19:56:35.000Z",
+  "text": "@volatrader @MichaelENewton1 Historically, it's given largely the same downside risk at the destination but a lower potential upside.  Which makes sense, as you'd expect to be compensated with an inflation-risk premium in the longer-dated bonds.",
+  "url": "https://x.com/choffstein/status/2128579168757862854",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 46,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128571864050008467",
+   "text": "@choffstein @MichaelENewton1 suddenly rolling gives you lower volatility at the destination"
+  }
+ },
+ {
+  "id": "2128687720624976363",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-04T03:07:56.000Z",
+  "text": "I mean, finance text books are pretty clear on this.\n\nA nominal 10-year yield is roughly the expected path of real short rates, plus expected inflation, plus a term premium.\n\nSo, in an inverted yield curve, one of two things are true:\n\n1. Short rates are expected to fall.\n2. The term premium is negative (usually because investors are valuing the longer-dated bonds as a hedge or there is some sort of structural demand for duration like LDI).",
+  "url": "https://x.com/choffstein/status/2128687720624976363",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 73,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128682023485157567",
+   "text": "@choffstein Finance textbooks don’t tell you what to do when the curve is inverted.  In a rational world, an inverted curve doesn’t exist.  When the curve is flat, like it is today, things aren’t much different.  If you want to take on more risk for the same reward, good luck.  Only in a"
+  }
+ },
+ {
+  "id": "2128691805851894129",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-04T03:24:10.000Z",
+  "text": "spotify wrapped but for claude https://t.co/KfJH54gB08",
+  "url": "https://x.com/choffstein/status/2128691805851894129",
+  "likes": 22,
+  "retweets": 1,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2346,
+  "bookmarks": 1
+ }
+]

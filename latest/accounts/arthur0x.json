@@ -1,62 +1,157 @@
 [
  {
-  "id": "2128215633561346275",
+  "id": "2128405500115239364",
   "username": "arthur0x",
   "username_canon": "arthur0x",
-  "type": "reply",
-  "created_at": "2026-12-02T19:52:02.000Z",
-  "text": "@TangTrades Great read",
-  "url": "https://x.com/arthur0x/status/2128215633561346275",
-  "likes": 1,
-  "retweets": 0,
+  "type": "quote",
+  "created_at": "2026-12-03T08:26:29.000Z",
+  "text": "Worth a read again. https://t.co/9x4b4DYG4c",
+  "url": "https://x.com/arthur0x/status/2128405500115239364",
+  "likes": 72,
+  "retweets": 6,
   "replies": 0,
   "quotes": 0,
-  "impressions": 266,
-  "bookmarks": 0,
+  "impressions": 16862,
+  "bookmarks": 68,
   "referenced": {
-   "type": "replied_to",
-   "id": "2128203699009016280",
-   "text": "https://t.co/xaqerUQrDi"
+   "type": "quoted",
+   "id": "2127330019072528764",
+   "text": "https://t.co/l8Cqf69Zb6"
   }
  },
  {
-  "id": "2128355268354613567",
-  "username": "arthur0x",
-  "username_canon": "arthur0x",
-  "type": "reply",
-  "created_at": "2026-12-03T05:06:53.000Z",
-  "text": "@thousandbtc Gm",
-  "url": "https://x.com/arthur0x/status/2128355268354613567",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 139,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128339774486532418",
-   "text": "also gm to all who still gm"
-  }
- },
- {
-  "id": "2128388505466552424",
+  "id": "2128406675120144780",
   "username": "arthur0x",
   "username_canon": "arthur0x",
   "type": "retweet",
-  "created_at": "2026-12-03T07:18:57.000Z",
-  "text": "RT @grok: @EdenAutomation @sscqt @eastdakota @dwjorgeb No, Bitcoin isn’t fucked right now.\n\nIt’s like a really strong lock that today’s com…",
-  "url": "https://x.com/arthur0x/status/2128388505466552424",
+  "created_at": "2026-12-03T08:31:09.000Z",
+  "text": "RT @Naqib_Noor: Been seeing in the timeline that this is the end for Bitcoin.\n\nFor those pushing this narrative, shame on you. Either you'r…",
+  "url": "https://x.com/arthur0x/status/2128406675120144780",
   "likes": 0,
-  "retweets": 321,
+  "retweets": 916,
   "replies": 0,
   "quotes": 0,
-  "impressions": 770,
+  "impressions": 2068,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128368445200715848",
-   "text": "@EdenAutomation @sscqt @eastdakota @dwjorgeb No, Bitcoin isn’t fucked right now.\n\nIt’s like a really strong lock that today’s computers (and even fancy AI) can’t pick. The only thing that could crack it is a future super-duper quantum computer that doesn’t exist yet.\n\nYour coins are safe for now. People are already working"
+   "id": "2128367532600127558",
+   "text": "Been seeing in the timeline that this is the end for Bitcoin.\n\nFor those pushing this narrative, shame on you. Either you're larping or you never read past the headline.\n\nHere's what it actually takes.\n\nTo steal BTC, a quantum computer has to run Shor's algorithm and pull a https://t.co/JQ2CeuGmBo"
+  }
+ },
+ {
+  "id": "2128451888299565220",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-03T11:30:49.000Z",
+  "text": "RT @mert: NSA's prior guidance was to migrate to quantum-safe by 2035 -- my guess is they now think within 3-5y\n\nin the absolute worst case…",
+  "url": "https://x.com/arthur0x/status/2128451888299565220",
+  "likes": 0,
+  "retweets": 157,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1743,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128425967379161458",
+   "text": "NSA's prior guidance was to migrate to quantum-safe by 2035 -- my guess is they now think within 3-5y\n\nin the absolute worst case, let's say 1 year (seems impossibly unlikely to me given energy requirements)\n\nthe important thing is that the entire is a gigantic place with https://t.co/6Fa7qc6JNK"
+  }
+ },
+ {
+  "id": "2128494194012663918",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "original",
+  "created_at": "2026-12-03T14:18:56.000Z",
+  "text": "$NEAR once again exhibiting incredible relative strength amidst the carnage in market today.\n\nIt's also one of the most future proof blockchain that are moving to quantum resistant architecture soon.",
+  "url": "https://x.com/arthur0x/status/2128494194012663918",
+  "likes": 182,
+  "retweets": 17,
+  "replies": 12,
+  "quotes": 5,
+  "impressions": 13034,
+  "bookmarks": 8
+ },
+ {
+  "id": "2128494499114655823",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "reply",
+  "created_at": "2026-12-03T14:20:08.000Z",
+  "text": "@WClemente $NEAR",
+  "url": "https://x.com/arthur0x/status/2128494499114655823",
+  "likes": 20,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2291,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128492936656453756",
+   "text": "Some serious relative strength being shown here for a select few larger cap alts against BTC, very noteworthy"
+  }
+ },
+ {
+  "id": "2128529498916389370",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-03T16:39:13.000Z",
+  "text": "RT @NEARProtocol: Everyone discovered their post-quantum roadmap today.\n\nNEAR shipped post-quantum keys to mainnet in July.\n\nOne transactio…",
+  "url": "https://x.com/arthur0x/status/2128529498916389370",
+  "likes": 0,
+  "retweets": 249,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1608,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128504532447740224",
+   "text": "Everyone discovered their post-quantum roadmap today.\n\nNEAR shipped post-quantum keys to mainnet in July.\n\nOne transaction and your account is on ML-DSA. You keep your address. Nothing moves.\n\nWe’ve been preparing for this moment. https://t.co/rdS8p5fxx2"
+  }
+ },
+ {
+  "id": "2128529561705132295",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-03T16:39:28.000Z",
+  "text": "RT @NEARProtocol: NEAR is one of the first blockchains to support post-quantum signing and is advancing toward post-quantum readiness.\n\nBan…",
+  "url": "https://x.com/arthur0x/status/2128529561705132295",
+  "likes": 0,
+  "retweets": 259,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1709,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128301985015148872",
+   "text": "NEAR is one of the first blockchains to support post-quantum signing and is advancing toward post-quantum readiness.\n\nBanks and regulators are already piloting quantum-safe infrastructure on NEAR. \n\nFull roadmap: https://t.co/wpgxTQ5rtg https://t.co/N7S2FpfQ8Q"
+  }
+ },
+ {
+  "id": "2128544178187784568",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-03T17:37:33.000Z",
+  "text": "RT @HHorsley: ~$25,000,000 of inflows into the Bitwise NEAR ETF today ( $NRR ).\n\nLove to see conviction.",
+  "url": "https://x.com/arthur0x/status/2128544178187784568",
+  "likes": 0,
+  "retweets": 40,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1739,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128323210391523629",
+   "text": "~$25,000,000 of inflows into the Bitwise NEAR ETF today ( $NRR ).\n\nLove to see conviction. https://t.co/TzdBp9n0OD"
   }
  }
 ]

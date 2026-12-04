@@ -1,62 +1,80 @@
-# @QwQiao — посты за 2026-12-03
+# @QwQiao — посты за 2026-12-04
 
-Всего: 6
+Всего: 9
 
-## 2026-12-02 11:24 UTC · пост
+## 2026-12-03 11:42 UTC · пост
 
-what makes buffett so great is that not only he has the best track record of all time (20% cagr over 80 yrs!), but also he’s a great teacher and his investment style is completely copyable by the avg person:
+given everything i've seen so far, especially the nsa statement, i highly doubt the cryptography underlying bitcoin is cracked today/imminently.
 
-- buy businesses not tickers
-- stay in ur circle of competence 
-- long holding time and no leverage
-- moated businesses with honest management only 
-- margin of safety 
-- temperament over intellect
+i also think more likely than not the bitcoin community will ultimately migrate successfully.
 
-the best part is this is probably this least stressful style of investing there is and u can just live ur life.
+but this probably does mean btc price will be suppressed for years to come as it may now be a career risk for institutions to hold btc.
 
-the irony is it’s so dead simple that most ppl don’t think it can possibly work
+but this also probably means the much smaller crypto-agile protocols like zcash will shine as they don't have this institutional overhang that bitcoin does.
 
-actually sad the man passed away.
+now, in the unlikely scenario that bitcoin is cracked imminently, all other coins go to zero as the very idea of a digitally native store of value is shattered for years if not decades.
 
-rest in peace
+❤ 471 · 🔁 32 · 💬 32 · цитат 5 · просмотров 44557  
+https://x.com/QwQiao/status/2128454889151902059
 
-❤ 339 · 🔁 23 · 💬 19 · цитат 3 · просмотров 33134  
-https://x.com/QwQiao/status/2128087847492067795
+## 2026-12-03 11:55 UTC · ответ
 
-## 2026-12-02 12:27 UTC · ответ
+@0xStrider zec is small enough that it doesnt require “outside institutional money” to do well imo
 
-@thedefivillain his leverage is not ur leverage tho. the insurance float is negative cost and noncallable. the average persons leverage is high cost and subject to forced selling which are what make leverage dangerous.
+❤ 7 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1816  
+https://x.com/QwQiao/status/2128458222851821818
 
-❤ 18 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1846  
-https://x.com/QwQiao/status/2128103695673897320
+## 2026-12-03 12:00 UTC · ответ
 
-## 2026-12-02 12:53 UTC · цитата
+@Dragan__V the lion is dead (and bidding zcash)
 
-everyone, from hyperscalers, chip companies, application developers, to consumers, is economically incentivized to commoditize the model layer.
+❤ 18 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1816  
+https://x.com/QwQiao/status/2128459451145322896
 
-it’s anthropic vs the world. https://t.co/yn97o0AT3h
+## 2026-12-03 14:28 UTC · пост
 
-❤ 221 · 🔁 9 · 💬 15 · цитат 3 · просмотров 15014  
-https://x.com/QwQiao/status/2128110395923878336
+the market is its hand https://t.co/v4N2OYeqKZ
 
-## 2026-12-02 14:14 UTC · ответ
+❤ 9 · 🔁 3 · 💬 2 · цитат 0 · просмотров 3134  
+https://x.com/QwQiao/status/2128496646472217017
 
-@fejau_inc selling puts on a company he’d happily own (coca cola) anyway while collecting a premium is the opposite of degen imo. (buying options is degen)
+## 2026-12-03 14:30 UTC · пост
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2381  
-https://x.com/QwQiao/status/2128130765292454266
+the market is showing its hand https://t.co/kl7GFjc1rg
 
-## 2026-12-02 15:31 UTC · репост
+❤ 127 · 🔁 7 · 💬 14 · цитат 5 · просмотров 13077  
+https://x.com/QwQiao/status/2128497065554489739
 
-RT @alliance: You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that ca…
+## 2026-12-03 14:35 UTC · репост
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1870  
-https://x.com/QwQiao/status/2128150096659485102
+RT @alliance: Stablecoin cards, now issued locally in euros and pounds.
 
-## 2026-12-02 17:42 UTC · пост
+Congrats @raincards on acquiring Dipocket and taking Rain to Europ…
 
-couple more rounds of cryptography fud then up only
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1813  
+https://x.com/QwQiao/status/2128498279445102686
 
-❤ 324 · 🔁 16 · 💬 6 · цитат 2 · просмотров 12860  
-https://x.com/QwQiao/status/2128183120507949082
+## 2026-12-03 15:30 UTC · репост
+
+RT @alliance: More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1746  
+https://x.com/QwQiao/status/2128512323220382193
+
+## 2026-12-03 20:17 UTC · пост
+
+if we truly live in a simulation, this is the moment satoshi rises from the ashes, logs into bitcointalk dot org, and drops the quantum migration plan. btc insta-pumps 30%, jensen-returns-to-nvidia style.
+
+❤ 824 · 🔁 29 · 💬 71 · цитат 7 · просмотров 51689  
+https://x.com/QwQiao/status/2128584361310044650
+
+## 2026-12-03 23:11 UTC · пост
+
+zecbtc is up 40% on the day holy wow
+
+as far as i can remember the last time an alt ran this hard against a falling btc was 2017, when eth emerged as the first genuinely interesting project since btc, while btc was headed to the climax of the block size war
+
+almost the same setup
+
+❤ 418 · 🔁 21 · 💬 20 · цитат 2 · просмотров 22725  
+https://x.com/QwQiao/status/2128628175483658257

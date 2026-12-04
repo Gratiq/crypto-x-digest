@@ -1,87 +1,68 @@
-# @MustStopMurad — посты за 2026-12-03
+# @MustStopMurad — посты за 2026-12-04
 
 Всего: 8
 
-## 2026-12-02 08:11 UTC · пост
+## 2026-12-03 08:53 UTC · пост
 
-People making less than $200k per year are gradually being “pushed out” of Large Cities and major Metropolitan areas.
+spx6900 will be the savior of Crypto.
 
-It's like the "Attack on Titan" map layout emerging in real life.
+❤ 882 · 🔁 161 · 💬 106 · цитат 17 · просмотров 52049  
+https://x.com/MustStopMurad/status/2128412394770858313
 
-It feels like there used to be *way more* Artists, Hippies, Freaks, Eccentric types in both New York and San Francisco 25 years ago.
+## 2026-12-03 11:05 UTC · репост
 
-People who don’t make their work / job / career their entire life and their entire identity.
+RT @Ramderresse: It’s been 2 years since I started DCAing into $SPX , all the way up and all the way down.
+I’ve never felt so much peace du…
 
-But now you go sipping coffee at a park bench in either city and it’s mostly corporate types walking around.
+❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 22661  
+https://x.com/MustStopMurad/status/2128445522314662337
 
-And in cities like Hong Kong and Singapore, where there is nowhere to be pushed “out”, people are being pushed “in” to increasingly tiny apartments instead.
+## 2026-12-03 12:00 UTC · пост
 
-A techno-capitalistic, market-driven gentrification, inflation, shrinkflation, enshittification and a rat race  are all happening and accelerating simultaneously.
+Crypto is a marathon, not a sprint.
 
-❤ 709 · 🔁 108 · 💬 70 · цитат 7 · просмотров 49051  
-https://x.com/MustStopMurad/status/2128039229485662367
+And only Holders come to the finish line.
 
-## 2026-12-02 11:04 UTC · репост
+❤ 937 · 🔁 156 · 💬 127 · цитат 12 · просмотров 42363  
+https://x.com/MustStopMurad/status/2128459385043382338
 
-RT @CountryBitcoin: Persist Forever 079 with @ilyaeon_alt is out now!
+## 2026-12-03 13:42 UTC · репост
 
-https://t.co/lPDBXlCFBx
+RT @Ayeisha_Nigaru: What a time to be alive!
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 23161  
-https://x.com/MustStopMurad/status/2128082874985316764
+I've reach my objective over the years of pure #DCA no matter what no matter who say some shi…
 
-## 2026-12-02 11:32 UTC · пост
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 21809  
+https://x.com/MustStopMurad/status/2128484911397109838
 
-When I stopped trading entirely and started HOLDING exclusively…
+## 2026-12-03 14:15 UTC · пост
 
-Not only did I avoid a ton of losses, stress, sleepless nights and cortisol…
+A small handful of crypto communities have proven that they will be persisting for many years to come.
 
-I also made far greater returns than ever before.
+Simply holding crypto assets with this type of community will outperform everything else.
 
-❤ 811 · 🔁 127 · 💬 124 · цитат 14 · просмотров 42773  
-https://x.com/MustStopMurad/status/2128089811248644514
+❤ 959 · 🔁 148 · 💬 283 · цитат 23 · просмотров 75741  
+https://x.com/MustStopMurad/status/2128493362969719163
 
-## 2026-12-02 12:39 UTC · репост
+## 2026-12-03 15:26 UTC · репост
 
-RT @andrewi8899: Ay yo @GhostOfTanzCho say it louder for the people in the back
+RT @SlowAeon: https://t.co/5rp0KfDvtu
 
-"Heavy accumulation zone."
+❤ 0 · 🔁 36 · 💬 0 · цитат 0 · просмотров 20818  
+https://x.com/MustStopMurad/status/2128511287265276353
 
-New month, same mission, DCA #…
+## 2026-12-03 19:08 UTC · репост
 
-❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 23029  
-https://x.com/MustStopMurad/status/2128106712586752071
+RT @NIKA6900_: Upgraded the stuff on the car. What was added:
 
-## 2026-12-02 13:56 UTC · пост
+- Social Media logos with focus towards pulling people into the sub-reddit…
 
-The smartest investors right now are investing in things that have as little technical utility and revenue as possible.
+❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 20014  
+https://x.com/MustStopMurad/status/2128566966789067259
 
-The greatest returns of the future will come from the Relational Economy i.e. everything to do with Humans, Community, Belonging, Relationships etc.
+## 2026-12-03 20:30 UTC · пост
 
-This is
+I think there is a high chance spx6900 will become the biggest crypto asset
 
-❤ 566 · 🔁 109 · 💬 97 · цитат 8 · просмотров 37337  
-https://x.com/MustStopMurad/status/2128126260891029916
-
-## 2026-12-02 14:55 UTC · репост
-
-RT @aeon1414: Will you be there at Barcelonaeon in 2027 ?
-
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 22067  
-https://x.com/MustStopMurad/status/2128141109285294351
-
-## 2026-12-02 17:43 UTC · пост
-
-Our goal is to build a Movement coin which is worth holding for &gt;10 years
-
-The coin that is doing this will be worth Trillions.
-
-❤ 660 · 🔁 129 · 💬 134 · цитат 13 · просмотров 39186  
-https://x.com/MustStopMurad/status/2128183330965426278
-
-## 2026-12-02 21:25 UTC · пост
-
-spx6900 will flip the entire stock market
-
-❤ 670 · 🔁 130 · 💬 86 · цитат 14 · просмотров 37500  
-https://x.com/MustStopMurad/status/2128239245605384665
+❤ 858 · 🔁 154 · 💬 130 · цитат 13 · просмотров 49625  
+https://x.com/MustStopMurad/status/2128587591200977220

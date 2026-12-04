@@ -1,19 +1,21 @@
-# @ZeMariaMacedo — посты за 2026-12-03
+# @ZeMariaMacedo — посты за 2026-12-04
 
 Всего: 2
 
-## 2026-12-02 17:14 UTC · репост
+## 2026-12-03 13:11 UTC · цитата
 
-RT @Delphi_Digital: Introducing Delphi Markets
+Delphi Markets has been super helpful for many of us internally in managing risk, e.g. 5 weeks ago it took its crypto allocation down to zero, which helped a lot of us de-risk
 
-Most macro research explains the past. We use leading indicators to anticipate regime shift…
+Excited for more ppl to get access, and even more excited to have @WClemente working with us on it. https://t.co/pWlNA31Jac
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 411  
-https://x.com/ZeMariaMacedo/status/2128175926928134390
+❤ 34 · 🔁 4 · 💬 2 · цитат 1 · просмотров 11111  
+https://x.com/ZeMariaMacedo/status/2128477288131899692
 
-## 2026-12-02 17:16 UTC · репост
+## 2026-12-03 15:02 UTC · пост
 
-RT @anildelphi: https://t.co/Cx0HFQGY8m
+The craziest thing about this moment is that for all the Millennium Prize problems, post-quantum crypto attacks, and other madness the models are already pulling off, progress next year is set to accelerate.
 
-❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 511  
-https://x.com/ZeMariaMacedo/status/2128176611908628563
+We're adding ~2.5x more chip capacity next year, consensus among
+
+❤ 19 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3596  
+https://x.com/ZeMariaMacedo/status/2128505052658843855

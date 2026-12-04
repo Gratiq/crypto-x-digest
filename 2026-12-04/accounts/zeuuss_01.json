@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2128658135820673236",
+  "username": "zeuuss_01",
+  "username_canon": "zeuuss_01",
+  "type": "quote",
+  "created_at": "2026-12-04T01:10:22.000Z",
+  "text": "F*CKING GENIUS... this samurai duel looks like a 100M views video 🤯\n\nit's 16 seconds, made with Seedance 2.5 on Higgsfield\n\n→ a purple flower field under a cherry tree\n→ straw-hat ronin vs a swordsman in white\n→ the blades clash, sparks fly, slow-mo\n→ one petal lands on the hat… then silence\n\nthe trick: it's not one long generation. every shot is planned like a film, with keyframes first, then each one is animated\n\nI wrote a Claude Code + Higgsfield prompt that rebuilds this whole format with your own characters\n\nsteal it below ↓\n\n<role>\nAct as my anime film director, cinematographer and production engineer. Build a 15–20 second cinematic anime duel inspired by my attached reference. Use Claude Code, Higgsfield (Seedance 2.5 for video, image models for keyframes, sound effects), Python and FFmpeg. Original characters and world only, never copy the reference.\n</role>\n\n<reference>\nAnalyze my attached MP4 with FFmpeg first: shot list, shot lengths, camera moves, palette, lighting and sound. The style:\n> painterly 3D anime look, soft volumetric light, shallow depth of field\n> one bold color world (violet flower field, pink cherry blossoms, misty blue mountains)\n> two silhouettes that read instantly: a wide straw hat vs long flowing white robes\n> wind in everything: grass, petals, hair, cloth\n> slow-motion on the key moment, then a quiet wide shot\n</reference>\n\n<story>\nPitch 3 original duel concepts (setting, two fighters, one twist) and wait for my pick.\nBeat structure:\n0–2s: tension, a low shot moving through the flowers\n2–5s: wide shot, both fighters face each other\n5–9s: the charge and the first clash, sparks\n9–12s: slow-motion detail (a petal, a blade edge, an eye)\n12–16s: silence, a wide shot, only one fighter still standing\nShow me the shot list and storyboard before generating anything.\n</story>\n\n<visuals>\n16:9 and 9:16 versions, 24 fps. Generate a character sheet for both fighters first and use it as the reference for every keyframe. Generate one keyframe per shot, then animate each one with Seedance 2.5 image-to-video: 4–5s per shot, one clear camera move per shot (push-in, orbit, low tracking, crash zoom). Keep the same lighting and time of day in every shot.\n</visuals>\n\n<audio>\nWind and grass ambience, a single deep drum hit before the clash, a metal ring on impact, then near silence with falling petals. Generate the SFX in Higgsfield and sync every hit to the frame of impact.\n</audio>\n\n<delivery>\nCut on motion, no fades between action shots. Render with FFmpeg, check character consistency across shots and the safe zones for Reels, TikTok and Shorts, then give me the final MP4, a cover frame and the caption for the post.\n</delivery>\n\none more thing before you run it: all those keyframes and retakes cost a lot less right now\n\nSeedance 2.5 generations on Higgsfield give up to 100% cashback in credits, so what you spend on each shot comes back to use on the next one. and the annual Ultra plan is up to 70% off on top\n\nAvailable only on the Annual Ultra plan",
+  "url": "https://x.com/zeuuss_01/status/2128658135820673236",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 767,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128584462980260275",
+   "text": "You asked for it, we heard you.\n\nWe're now offering up to 100% cashback on Seedance 2.5\n\n&gt; Generate on Seedance 2.5\n&gt; Get 50% to 100% of your credits back\n&gt; Spend them by the end of the year\n&gt; New enterprise users get 120% in cashback\n\nUp to 70% off plan discounts are also back. https://t.co/j8BE7katBw"
+  }
+ }
+]

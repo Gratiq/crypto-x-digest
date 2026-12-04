@@ -1,142 +1,42 @@
 [
  {
-  "id": "2128128963814080943",
-  "username": "tomhschmidt",
-  "username_canon": "tomhschmidt",
-  "type": "retweet",
-  "created_at": "2026-12-02T14:07:38.000Z",
-  "text": "RT @_choppingblock: The Altruists missed the netflix top 10 but we're still soft launching a reaction episode\n\nTimestamps\n00:00 Intro\n01:09…",
-  "url": "https://x.com/tomhschmidt/status/2128128963814080943",
-  "likes": 0,
-  "retweets": 4,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 220,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128127294795616725",
-   "text": "The Altruists missed the netflix top 10 but we're still soft launching a reaction episode\n\nTimestamps\n00:00 Intro\n01:09 The Altruists\n07:00 The CZ Scene\n16:50 The Lattice Leak\n20:06 Is Factoring in P?\n41:07 Leopold's Letter\n47:53 Will AI Kill VC?\n\n🔥Stay updated with all the https://t.co/jjUy4tjLgE"
-  }
- },
- {
-  "id": "2128132880740335973",
-  "username": "tomhschmidt",
-  "username_canon": "tomhschmidt",
-  "type": "reply",
-  "created_at": "2026-12-02T14:23:12.000Z",
-  "text": "@andy8052 @eightsleep @orionsleep should you buy Apple or Samsung? tough call",
-  "url": "https://x.com/tomhschmidt/status/2128132880740335973",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 281,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127821421413904749",
-   "text": "Okay going to actually make the jump for our bedding. Should I buy @eightsleep or @orionsleep?"
-  }
- },
- {
-  "id": "2128136515540938977",
+  "id": "2128472566738170321",
   "username": "tomhschmidt",
   "username_canon": "tomhschmidt",
   "type": "quote",
-  "created_at": "2026-12-02T14:37:38.000Z",
-  "text": "promises made, promises kept \n\nhttps://t.co/3KhxQrPulK https://t.co/tPucEi3fVb https://t.co/nOL9Mk7FgR",
-  "url": "https://x.com/tomhschmidt/status/2128136515540938977",
-  "likes": 51,
-  "retweets": 1,
-  "replies": 10,
+  "created_at": "2026-12-03T12:52:59.000Z",
+  "text": "is this responsible disclosure? https://t.co/SZ6FZXSY3w https://t.co/TSfOFCgnkE",
+  "url": "https://x.com/tomhschmidt/status/2128472566738170321",
+  "likes": 98,
+  "retweets": 3,
+  "replies": 6,
   "quotes": 0,
-  "impressions": 4365,
+  "impressions": 5064,
   "bookmarks": 1,
   "referenced": {
    "type": "quoted",
-   "id": "2077532692229284104",
-   "text": "@sfspacesquid @OpenAI one like and i’ll wear it on the next chopping block"
+   "id": "2128333858798186982",
+   "text": "@dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography."
   }
  },
  {
-  "id": "2128178103432147366",
+  "id": "2128518142439600167",
   "username": "tomhschmidt",
   "username_canon": "tomhschmidt",
-  "type": "reply",
-  "created_at": "2026-12-02T17:22:54.000Z",
-  "text": "@ktrivs 🤫",
-  "url": "https://x.com/tomhschmidt/status/2128178103432147366",
-  "likes": 1,
-  "retweets": 0,
+  "type": "retweet",
+  "created_at": "2026-12-03T15:54:05.000Z",
+  "text": "RT @_choppingblock: weird morning ... @hosseeb just left me this video message and said he's logging off forever? https://t.co/DkIJ5o0N3Y",
+  "url": "https://x.com/tomhschmidt/status/2128518142439600167",
+  "likes": 0,
+  "retweets": 1,
   "replies": 0,
   "quotes": 0,
-  "impressions": 95,
+  "impressions": 192,
   "bookmarks": 0,
   "referenced": {
-   "type": "replied_to",
-   "id": "2128168008367403312",
-   "text": "@tomhschmidt drop the fckn link rn"
-  }
- },
- {
-  "id": "2128178458102731055",
-  "username": "tomhschmidt",
-  "username_canon": "tomhschmidt",
-  "type": "reply",
-  "created_at": "2026-12-02T17:24:18.000Z",
-  "text": "@noampomsky 8 mins, 0 likes … I think this is the world saying it ain’t gonna happen 😂",
-  "url": "https://x.com/tomhschmidt/status/2128178458102731055",
-  "likes": 7,
-  "retweets": 0,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 780,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128176234987454465",
-   "text": "eagerly awaiting the impending nycfication of sf (avant garde beverage popups, pretty girls, 90s prada arbitrage)"
-  }
- },
- {
-  "id": "2128179784639471959",
-  "username": "tomhschmidt",
-  "username_canon": "tomhschmidt",
-  "type": "reply",
-  "created_at": "2026-12-02T17:29:34.000Z",
-  "text": "@noampomsky I’ll believe it when Gagosian re-opens",
-  "url": "https://x.com/tomhschmidt/status/2128179784639471959",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 155,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128179452106465403",
-   "text": "@tomhschmidt you have to speak into existence the world you want to see"
-  }
- },
- {
-  "id": "2128181947885080603",
-  "username": "tomhschmidt",
-  "username_canon": "tomhschmidt",
-  "type": "reply",
-  "created_at": "2026-12-02T17:38:10.000Z",
-  "text": "@0xdasha @oklou_ taste",
-  "url": "https://x.com/tomhschmidt/status/2128181947885080603",
-  "likes": 4,
-  "retweets": 0,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 188,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128151358633394296",
-   "text": "hey, it was a rough year ok https://t.co/TIFQXYRKJj"
+   "type": "retweeted",
+   "id": "2128497832701353992",
+   "text": "weird morning ... @hosseeb just left me this video message and said he's logging off forever? https://t.co/DkIJ5o0N3Y https://t.co/4PukqAlxVd"
   }
  }
 ]

@@ -1,0 +1,1224 @@
+# Крипто-X дайджест — 4 декабря 2026
+Окно: 2026-12-03 07:31 – 2026-12-04 07:31 UTC
+
+**Статистика:** проанализировано 40 из 44 аккаунтов · 1092 поста (253 оригинальных, 145 цитат, 495 ответов, 199 репостов) · в среднем 27,3 поста на аккаунт.
+
+## 1. Общие темы дня
+
+**Квантовый/криптографический FUD и обвал рынка — тема, которая затмила всё остальное.** После советов NSA и совместного заявления крупных технологических компаний лента разделилась:
+- **Эволюция взгляда у @hosseeb:** сначала «это реально, NSA-рекомендации — что-то новое» ([пост](https://x.com/hosseeb/status/2128470941499810049)), затем: со ссылкой на @drakefjustin и Polymarket большинство признаков указывает на ослабление ECC ([пост](https://x.com/hosseeb/status/2128638553739444458)); при этом хорошо, что рынок гэпнул вниз: после перехода сетей на PQC всё вернётся с лихвой, а сети, где PQC уже есть, сегодня растут ([пост](https://x.com/hosseeb/status/2128481509891825732)).
+- **Скептики:** @QwQiao сильно сомневается, что криптографию биткоина взломали сегодня или вот-вот взломают ([пост](https://x.com/QwQiao/status/2128454889151902059)), и шутит про Сатоши, который вернётся с планом миграции ([пост](https://x.com/QwQiao/status/2128584361310044650)); @JamesWynnReal: «не покупайте страх, покупайте дип» ([пост](https://x.com/JamesWynnReal/status/2128399536951566750)); @dcfgod: даже Северной Корее не нужно, чтобы всё сломалось ([пост](https://x.com/dcfgod/status/2128495242789761062)).
+- **Злость на источники паники:** @0xSammy называет заявление CEO Cloudflare безответственным и «вейгпостингом» ([пост](https://x.com/0xSammy/status/2128434047869391303), [пост](https://x.com/0xSammy/status/2128527560296612308)); @CryptoKaleo считает, что Cloudflare «изучила плейбук Anthropic» и нагнетает страх ([пост](https://x.com/CryptoKaleo/status/2128520804434592062)), а Маск первым остановил FUD ([пост](https://x.com/CryptoKaleo/status/2128499439178252320)).
+- **Бычья интерпретация:** @CryptoKaleo: решение главного экзистенциального риска — это бычий сигнал ([пост](https://x.com/CryptoKaleo/status/2128675307800469569)); @DefiIgnas, как держатель BTC, хочет видеть именно такую коммуникацию, и крипта будет готова к PQC раньше тradfi ([пост](https://x.com/DefiIgnas/status/2128619356812689766)).
+- **@toly** — самая активная «PQC-позиция»: «пора протолкнуть все PQC-апгрейды» ([пост](https://x.com/toly/status/2128477794992865722)), крипта по сути «борется с ФРС», и если бы не PQC, был бы другой повод ([пост](https://x.com/toly/status/2128485558385324353)), «спасите биткоин, включите OP_CAT» ([пост](https://x.com/toly/status/2128597303581909141), [пост](https://x.com/toly/status/2128598268263461092)).
+- **Централизация:** @frankdegods: «крипта скоро станет очень централизованной» ([пост](https://x.com/frankdegods/status/2128413084415045716)), «новый бычий кейс — насколько централизована твоя монета» ([пост](https://x.com/frankdegods/status/2128564926079967715)); после выживания появится новая волна радикальных биткоин-максималистов ([пост](https://x.com/frankdegods/status/2128572815704010808)). @Fiskantes предлагает снизить «баунти» за атаку: 1M монет Сатоши (~$50B) — главная цель ([пост](https://x.com/Fiskantes/status/2128572564305768949)).
+
+**Цены и потоки (по постам @AshCrypto):** BTC упал до нового минимума цикла $52 200, ликвидации лонгов $1,11B ([пост](https://x.com/AshCrypto/status/2128440743333384527)), затем ниже $51 000 ([пост](https://x.com/AshCrypto/status/2128464592636723302)) и отскок с $50 800 до $55 000 ([пост](https://x.com/AshCrypto/status/2128521792788840551)); доминация BTC упала ниже 56,6% ([пост](https://x.com/AshCrypto/status/2128556223142502400)), ETH/BTC на месячном максимуме ([пост](https://x.com/AshCrypto/status/2128548366456078561)); оттоки из ETF $715,6M — крупнейшие за 6+ месяцев ([пост](https://x.com/AshCrypto/status/2128717591464321106)).
+
+## 2. Горячие темы
+
+- **Самый вирусный пост дня:** @AshCrypto — FT подтвердила, что OpenAI и Anthropic не взламывали криптографию биткоина, «квантовый FUD — PR-ход» (5,1K лайков, [пост](https://x.com/AshCrypto/status/2128586771525177772)); там же — инженер, поставивший $250M на то, что техгиганты не сломают BTC ([пост](https://x.com/AshCrypto/status/2128580389832978531)).
+- **@drakefjustin: «мы в режиме криптографической войны»** — ИИ якобы нашёл улучшенную классическую атаку на эллиптическую кривую BTC/ETH без квантового компьютера (по @DegenerateNews, [пост](https://x.com/DegenerateNews/status/2128554340357181466)); Виталик: переход на PQC «довольно простой», нужно ждать кошелёк LeanSPHINCS ([пост](https://x.com/DegenerateNews/status/2128674680416473128)).
+- **Ответ разработчиков:** BTC-разработчики готовят предложения к январю 2027 ([пост](https://x.com/AshCrypto/status/2128605448832237932)); Saylor — биткоин готовится к постквантовой эре ([пост](https://x.com/AshCrypto/status/2128499971238629548)); Solana обещает PQC-защиту на мейннете (цитата @toly, [пост](https://x.com/toly/status/2128477794992865722)).
+- **Пробуждение старых кошельков:** 6 майнерских кошельков с 300 BTC после ~17 лет ([пост](https://x.com/lookonchain/status/2128401900634775936)), OG-кошелёк «1KEBcw» с 555,556 BTC ([пост](https://x.com/lookonchain/status/2128476705161679098)), кошелёк 2009 года перевёл 3 700 BTC ($194M) ([пост](https://x.com/DegenerateNews/status/2128664251258515825)); кит bc1q7g занёс 4 501 BTC ($252,8M) на FalconX и Binance ([пост](https://x.com/lookonchain/status/2128403828462739828)).
+- **Покупки дипа и продажи:** Abraxas Capital докупила 1 000 BTC ([пост](https://x.com/lookonchain/status/2128434184184275211)); «7 Siblings» купили 11 392 ETH по $1 524 ([пост](https://x.com/lookonchain/status/2128460304581562674)); кошелёк, связанный с Ethereum Foundation, продал 2 800 ETH ([пост](https://x.com/lookonchain/status/2128469774879568347)); Trump Media вывела 481,3 BTC ([пост](https://x.com/lookonchain/status/2128502694356955396)); Metaplanet может продать до 15% BTC и отказывается от цели в 100K BTC ([пост](https://x.com/AshCrypto/status/2128702888470024627)).
+- **Ansem (@blknoiz06):** раскрыл детали взлома своего Solana-кошелька — ключ был импортирован в Bullpen, аккаунт Bullpen взломан ([пост](https://x.com/blknoiz06/status/2128590129803526594)); уходит от обсуждения лоукапов как −EV для репутации ([пост](https://x.com/blknoiz06/status/2128606907590185160)) и ждёт дна в 1П 2027 ([пост](https://x.com/blknoiz06/status/2128711124388651139)).
+- **Pump.fun (@a1lon9):** с завтрашнего дня вводится комиссия block0 против бандлинга и снайпинга, с постепенным повышением ([пост](https://x.com/a1lon9/status/2128620293908295932), [пост](https://x.com/a1lon9/status/2128620298358685758)).
+- **Драма:** @EvgenyGaevoy о Trabucco — «на 99,9% знал об использовании клиентских средств» ([пост](https://x.com/EvgenyGaevoy/status/2128450699767758934)).
+
+## 3. Интересное
+
+- **«PQC-ротация» в альтах:** $ZEC +20% при BTC −10% — по @blknoiz06, один из самых ясных кросс-активных сигналов; дно он видит в низких-средних $40K при недельном закрытии ниже $56K ([пост](https://x.com/blknoiz06/status/2128596341496647741)); $ALGO +15% на переходе к PQC ([пост](https://x.com/DefiIgnas/status/2128416674290475495)); $NEAR показывает относительную силу ([пост](https://x.com/arthur0x/status/2128494194012663918)); $STRK +47%, Никита Бир стал советником Starknet ([пост](https://x.com/DegenerateNews/status/2128540610042692074)). Контртезис: @frankdegods — «относительной силы в крипте не существует, это пара кошельков» ([пост](https://x.com/frankdegods/status/2128731327461523951)).
+- **Выручка perp/опционных DEX в медвежьем рынке:** Variational — рекорд выручки, $1,07M за 24 ч ([пост](https://x.com/hansolar21/status/2128741563413209375)); Derive — рекорд комиссий ([пост](https://x.com/dcfgod/status/2128608418097242184)).
+- **Мемы:** @MustStopMurad — у spx6900 «высокий шанс стать крупнейшим криптоактивом» ([пост](https://x.com/MustStopMurad/status/2128587591200977220)); @Theunipcs — $STONK выкупает 1,3–2M токенов в день ([пост](https://x.com/Theunipcs/status/2128402330337083480)) и защищает $SI ([пост](https://x.com/Theunipcs/status/2128418966456430952)).
+- **Продукты:** Phantom Trade Notes ([пост](https://x.com/Route2FI/status/2128496717498573095)), Axis Season 2 ([пост](https://x.com/Route2FI/status/2128516157678227581)); @CryptoKaleo скептически о развороте $STANDARD ([пост](https://x.com/CryptoKaleo/status/2128523246303592641)).
+- **Вне рынка:** @choffstein — выбор срока облигаций как «волатильность на пути vs в точке назначения» ([пост](https://x.com/choffstein/status/2128508593276076040)); @rleshner доказал проблему Эрдёша #561 в Lean ([пост](https://x.com/rleshner/status/2128639882000052258)); @ZeMariaMacedo: Delphi Markets 5 недель назад обнулил крипто-аллокацию ([пост](https://x.com/ZeMariaMacedo/status/2128477288131899692)).
+
+**Не прочитаны / нет постов в окне:** @LucaNetz, @zachxbt, @0xVonGogh, @AltcoinPsycho.
+
+
+## По аккаунтам (все посты окна, время UTC)
+
+### @hosseeb — 18
+- 12-03 12:46 UTC · цитата · ❤706 — It's now confirmed the NSA advisories are something new, unrelated to the structured lattices result. This is real. The urgency and broadness with which this is getting trumpeted makes me think this a — https://x.com/hosseeb/status/2128470941499810049
+- 12-03 12:55 UTC · ответ · ❤4 — @NAUT_so The problem is that AI advancements are totally unpredictable. AI went from solving 1 Erdos problem to multiple Millennium Prize problems in the span of months. IF there's now a proven path t — https://x.com/hosseeb/status/2128473087184146915
+- 12-03 12:57 UTC · ответ · ❤11 — @yarodegen Yes, because upgrading takes time. Assuming this is a theoretical result and not a practical attack, a practical attack could come in 3 months, 6 months, a year, who knows. But AI mathemati — https://x.com/hosseeb/status/2128473805370851549
+- 12-03 13:02 UTC · ответ · ❤24 — @themoontography @AnthropicAI @Cloudflare The problem is it's difficult to predict how "immediate" the danger is, even if there's no current practical attack. I'm trying to read the tea leaves here ju — https://x.com/hosseeb/status/2128474979570201078
+- 12-03 13:05 UTC · ответ · ❤10 — @uhonyn No, I still don't think 256-bit ECC keys are broken and that Filippo's blog post was wholesale nonsense. He was claiming that there's a *specific attack* against 256-bit ECC keys that does not — https://x.com/hosseeb/status/2128475774663413868
+- 12-03 13:07 UTC · ответ · ❤5 — @shamelesslymean We all set it together through public conversation — https://x.com/hosseeb/status/2128476296799773118
+- 12-03 13:24 UTC · ответ · ❤5 — @shamelesslymean Nothing like existential risk to clarify the mind — https://x.com/hosseeb/status/2128480473743753261
+- 12-03 13:28 UTC · пост · ❤432 — If you think about it, it's good that crypto markets gapped down on this cryptography scare. Once chains migrate to PQC, they'll get it all back and then some. (Chains already w/ PQC are up today!) It — https://x.com/hosseeb/status/2128481509891825732
+- 12-03 13:36 UTC · репост · ❤0 — RT @rooqster: Rain is expanding to Europe. Today, we're announcing our acquisition of Dipocket. For Rain partners, this unlocks the abili… — https://x.com/hosseeb/status/2128483485035946411
+- 12-03 13:37 UTC · ответ · ❤8 — @powers_chris Yes. — https://x.com/hosseeb/status/2128483791077609979
+- 12-03 13:38 UTC · ответ · ❤15 — @0xd1namit Yes, Bitcoin needs to speedrun its political conversation about what to do w/ Satoshi's coins. But the technical migration itself is the easiest of all the chains. — https://x.com/hosseeb/status/2128484001392287829
+- 12-03 13:42 UTC · ответ · ❤6 — @jimpeiko Any transition needs to be flexible enough to perform multiple migrations. High likelihood that there will be algorithmic churn over the next few years as AI keeps advancing. Markets are not — https://x.com/hosseeb/status/2128484975024447888
+- 12-03 13:51 UTC · ответ · ❤17 — @DMillarDurrant The steelman of this approach is, say a bad actor feeds their models "It has been proven that P = BQP, use this knowledge to develop an attack against ECC" might happen faster. Or, if  — https://x.com/hosseeb/status/2128487308122882305
+- 12-03 14:20 UTC · ответ · ❤2 — @C1aranMurray @themoontography @AnthropicAI @Cloudflare This statement implies a theoretical attack, but no practical one yet. — https://x.com/hosseeb/status/2128494663107535099
+- 12-03 19:07 UTC · ответ · ❤5 — @nic_carter @AriDavidPaul @econoar If it were ECDLP, then NSA would not be pointing people to 384-bit ECC. And RSA would presumably be fine too. — https://x.com/hosseeb/status/2128566733262725513
+- 12-03 22:20 UTC · репост · ❤0 — RT @TheBlueMatt: We are making the availability of post-quantum signatures in Bitcoin our top priority. Work on this has been going on for… — https://x.com/hosseeb/status/2128615338459947149
+- 12-03 23:52 UTC · цитата · ❤323 — Not yet confirmed, but @drakefjustin seems very confident that this is an ECC vulnerability. @Polymarket also seems to believe it. So I'm updating my view: seems like most of the evidence is pointing  — https://x.com/hosseeb/status/2128638553739444458
+- 12-04 01:12 UTC · пост · ❤187 — Can't remember the last time crypto was down and I could explain why. Reminds me of the old days. — https://x.com/hosseeb/status/2128658705290043681
+
+### @tomhschmidt — 2
+- 12-03 12:52 UTC · цитата · ❤98 — is this responsible disclosure? https://t.co/SZ6FZXSY3w https://t.co/TSfOFCgnkE — https://x.com/tomhschmidt/status/2128472566738170321
+- 12-03 15:54 UTC · репост · ❤0 — RT @_choppingblock: weird morning ... @hosseeb just left me this video message and said he's logging off forever? https://t.co/DkIJ5o0N3Y — https://x.com/tomhschmidt/status/2128518142439600167
+
+### @QwQiao — 9
+- 12-03 11:42 UTC · пост · ❤471 — given everything i've seen so far, especially the nsa statement, i highly doubt the cryptography underlying bitcoin is cracked today/imminently. i also think more likely than not the bitcoin community — https://x.com/QwQiao/status/2128454889151902059
+- 12-03 11:55 UTC · ответ · ❤7 — @0xStrider zec is small enough that it doesnt require “outside institutional money” to do well imo — https://x.com/QwQiao/status/2128458222851821818
+- 12-03 12:00 UTC · ответ · ❤18 — @Dragan__V the lion is dead (and bidding zcash) — https://x.com/QwQiao/status/2128459451145322896
+- 12-03 14:28 UTC · пост · ❤9 — the market is its hand https://t.co/v4N2OYeqKZ — https://x.com/QwQiao/status/2128496646472217017
+- 12-03 14:30 UTC · пост · ❤127 — the market is showing its hand https://t.co/kl7GFjc1rg — https://x.com/QwQiao/status/2128497065554489739
+- 12-03 14:35 UTC · репост · ❤0 — RT @alliance: Stablecoin cards, now issued locally in euros and pounds. Congrats @raincards on acquiring Dipocket and taking Rain to Europ… — https://x.com/QwQiao/status/2128498279445102686
+- 12-03 15:30 UTC · репост · ❤0 — RT @alliance: More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain… — https://x.com/QwQiao/status/2128512323220382193
+- 12-03 20:17 UTC · пост · ❤824 — if we truly live in a simulation, this is the moment satoshi rises from the ashes, logs into bitcointalk dot org, and drops the quantum migration plan. btc insta-pumps 30%, jensen-returns-to-nvidia st — https://x.com/QwQiao/status/2128584361310044650
+- 12-03 23:11 UTC · пост · ❤418 — zecbtc is up 40% on the day holy wow as far as i can remember the last time an alt ran this hard against a falling btc was 2017, when eth emerged as the first genuinely interesting project since btc,  — https://x.com/QwQiao/status/2128628175483658257
+
+### @lmrankhan — 3
+- 12-03 16:12 UTC · репост · ❤0 — RT @alliance: More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain… — https://x.com/lmrankhan/status/2128522661462478920
+- 12-03 21:24 UTC · репост · ❤0 — RT @solidintel_x: INTEL: BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS — https://x.com/lmrankhan/status/2128601350892036390
+- 12-03 21:31 UTC · репост · ❤0 — RT @TheBlueMatt: We are making the availability of post-quantum signatures in Bitcoin our top priority. Work on this has been going on for… — https://x.com/lmrankhan/status/2128602934007206275
+
+### @arthur0x — 8
+- 12-03 08:26 UTC · цитата · ❤72 — Worth a read again. https://t.co/9x4b4DYG4c — https://x.com/arthur0x/status/2128405500115239364
+- 12-03 08:31 UTC · репост · ❤0 — RT @Naqib_Noor: Been seeing in the timeline that this is the end for Bitcoin. For those pushing this narrative, shame on you. Either you'r… — https://x.com/arthur0x/status/2128406675120144780
+- 12-03 11:30 UTC · репост · ❤0 — RT @mert: NSA's prior guidance was to migrate to quantum-safe by 2035 -- my guess is they now think within 3-5y in the absolute worst case… — https://x.com/arthur0x/status/2128451888299565220
+- 12-03 14:18 UTC · пост · ❤182 — $NEAR once again exhibiting incredible relative strength amidst the carnage in market today. It's also one of the most future proof blockchain that are moving to quantum resistant architecture soon. — https://x.com/arthur0x/status/2128494194012663918
+- 12-03 14:20 UTC · ответ · ❤20 — @WClemente $NEAR — https://x.com/arthur0x/status/2128494499114655823
+- 12-03 16:39 UTC · репост · ❤0 — RT @NEARProtocol: Everyone discovered their post-quantum roadmap today. NEAR shipped post-quantum keys to mainnet in July. One transactio… — https://x.com/arthur0x/status/2128529498916389370
+- 12-03 16:39 UTC · репост · ❤0 — RT @NEARProtocol: NEAR is one of the first blockchains to support post-quantum signing and is advancing toward post-quantum readiness. Ban… — https://x.com/arthur0x/status/2128529561705132295
+- 12-03 17:37 UTC · репост · ❤0 — RT @HHorsley: ~$25,000,000 of inflows into the Bitwise NEAR ETF today ( $NRR ). Love to see conviction. — https://x.com/arthur0x/status/2128544178187784568
+
+### @pythianism — 2
+- 12-03 17:31 UTC · пост · ❤249 — You got shook out by this guy? https://t.co/rOzQxTBSUF — https://x.com/pythianism/status/2128542552165081187
+- 12-03 20:56 UTC · ответ · ❤17 — @eastdakota @dwjorgeb Jail — https://x.com/pythianism/status/2128594200048648457
+
+### @ZeMariaMacedo — 2
+- 12-03 13:11 UTC · цитата · ❤34 — Delphi Markets has been super helpful for many of us internally in managing risk, e.g. 5 weeks ago it took its crypto allocation down to zero, which helped a lot of us de-risk Excited for more ppl to  — https://x.com/ZeMariaMacedo/status/2128477288131899692
+- 12-03 15:02 UTC · пост · ❤19 — The craziest thing about this moment is that for all the Millennium Prize problems, post-quantum crypto attacks, and other madness the models are already pulling off, progress next year is set to acce — https://x.com/ZeMariaMacedo/status/2128505052658843855
+
+### @Fiskantes — 14
+- 12-03 08:35 UTC · пост · ❤21 — https://t.co/3yuPwnaASs — https://x.com/Fiskantes/status/2128407825281864037
+- 12-03 08:38 UTC · репост · ❤0 — RT @Fiskantes: I expect Bitcoin quantum fud/threat to capture lot more headlines and become a major timeline topic / flamewar in next 1-3… — https://x.com/Fiskantes/status/2128408583939424652
+- 12-03 08:42 UTC · репост · ❤0 — RT @Fiskantes: Please note I specifically said Bitcoin quantum fud/threat will capture HEADLINES and not that it will actually materialise… — https://x.com/Fiskantes/status/2128409508552531974
+- 12-03 09:55 UTC · репост · ❤0 — RT @cryptoquick: Hey, maybe don't take the word of a sad, pathetic, disgraced, failure, homosexual cat owner furry as to whether you should… — https://x.com/Fiskantes/status/2128427968682926416
+- 12-03 11:28 UTC · пост · ❤14 — "Never let a good crisis go to waste" Some entities sure as hell abide by this motto — https://x.com/Fiskantes/status/2128451238371152335
+- 12-03 12:10 UTC · ответ · ❤0 — @mattigags Fun to see you becoming AI power user at last — https://x.com/Fiskantes/status/2128461803860492777
+- 12-03 12:19 UTC · репост · ❤0 — RT @goodalexander: This is hall of fame tweet for value destruction I think I’m sure the NSA briefing was like, “so guys the way to handl… — https://x.com/Fiskantes/status/2128464157993517151
+- 12-03 12:20 UTC · цитата · ❤8 — I am afraid there is only enough of it for a little spoon maybe https://t.co/aug2JGBc9l — https://x.com/Fiskantes/status/2128464269628830036
+- 12-03 19:29 UTC · репост · ❤0 — RT @airballdan: @Acyn “You see Senator, the thing is…I get bitches on the regular. So my antennas don’t go up when a baddie wants The Huang… — https://x.com/Fiskantes/status/2128572291965710344
+- 12-03 19:30 UTC · пост · ❤31 — So the biggest bounty for breaking crypto is 1M satoshi's coins, currently worth 50B USD One practical way for BTC immune system to protect itself is to decrease the bounty size for the attack to be l — https://x.com/Fiskantes/status/2128572564305768949
+- 12-03 19:57 UTC · пост · ❤20 — TIL there are many crypto(graphy) OGs who have no idea what a responsible disclosure should look like — https://x.com/Fiskantes/status/2128579501320003856
+- 12-03 21:06 UTC · пост · ❤13 — 2026, the year when social coordination layer became valuable — https://x.com/Fiskantes/status/2128596679389491508
+- 12-03 22:15 UTC · ответ · ❤2 — @TheBlueMatt Is there any work done on solving the vulnerability of satoshi's bitcoins? — https://x.com/Fiskantes/status/2128614208652873962
+- 12-03 22:17 UTC · репост · ❤0 — RT @nic_carter: Saylor is the same guy that wrote in July "bitcoin evolves by not changing". And now he is saying Bitcoin will "keep pace w… — https://x.com/Fiskantes/status/2128614665165103160
+
+### @santiagoroel — 4
+- 12-03 12:33 UTC · пост · ❤763 — I struggled to understand why Buffett and Munger avoided tech (except Apple, mainly for its brand). It felt like a huge miss Now I get it. Tech businesses are more easily disrupted by new tech, and AI — https://x.com/santiagoroel/status/2128467634685419674
+- 12-03 16:52 UTC · пост · ❤29 — we're in an AI arms race and the demand for compute will not - cannot - slow down at risk of letting adversaries have more compute and defeat our systems — https://x.com/santiagoroel/status/2128532748113695118
+- 12-03 18:02 UTC · ответ · ❤56 — @NataliaCrypto1 See’s Candies — https://x.com/santiagoroel/status/2128550367415713987
+- 12-03 21:21 UTC · репост · ❤0 — RT @benafisch: I’m a computer science professor at Yale and co-founder of Espresso Systems. With all the concern about quantum computers an… — https://x.com/santiagoroel/status/2128600432637284825
+
+### @EvgenyGaevoy — 11
+- 12-03 08:42 UTC · репост · ❤0 — RT @VitalikButerin: I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting w… — https://x.com/EvgenyGaevoy/status/2128409476596170905
+- 12-03 09:30 UTC · цитата · ❤114 — https://t.co/BsnYLfMOew https://t.co/LD8L7MpQrG — https://x.com/EvgenyGaevoy/status/2128421555222835451
+- 12-03 10:09 UTC · репост · ❤0 — RT @dcsandbrook: Today on @TheRestHistory, a special episode on the greed and cruelty of history's worst people, the DUTCH. We investigate… — https://x.com/EvgenyGaevoy/status/2128431515457687585
+- 12-03 10:10 UTC · ответ · ❤4 — @dcsandbrook @TheRestHistory @inversebrah — https://x.com/EvgenyGaevoy/status/2128431555626598883
+- 12-03 11:26 UTC · цитата · ❤354 — wanted to post something about this, but this sums it quite well🙃 for those who need a reminder, trabucco 99.9% knew about customer funds being used (the remaining 0.1% is him being an absolute incomp — https://x.com/EvgenyGaevoy/status/2128450699767758934
+- 12-03 11:37 UTC · ответ · ❤27 — @Nib_bio me seeing nibbio on timeline🤗 https://t.co/WfNIyM3Az0 — https://x.com/EvgenyGaevoy/status/2128453575231824164
+- 12-03 12:39 UTC · репост · ❤0 — RT @LindellYehuda: We have all seen the announcements by the NSA, CISA, and some major public companies. Right now, given the wording in t… — https://x.com/EvgenyGaevoy/status/2128469112820994259
+- 12-03 13:32 UTC · ответ · ❤45 — @AndyCroghan how is it remotely possible to be a co-ceo (or COO for that reason!) and have zero clue about where your capital is coming from? — https://x.com/EvgenyGaevoy/status/2128482452243103942
+- 12-03 15:20 UTC · репост · ❤0 — RT @AlpacaHQ: Wintermute, a global algorithmic trading firm and OTC desk with more than $3.5 trillion in annual trading volume, is live as… — https://x.com/EvgenyGaevoy/status/2128509702720073902
+- 12-03 18:20 UTC · репост · ❤0 — RT @bebop_dex: Options built for Builders. One API, the best quote from competing market makers and a premium paid straight to your users.… — https://x.com/EvgenyGaevoy/status/2128554968831361377
+- 12-03 20:31 UTC · ответ · ❤45 — @ConstanceWaing you really believe trabucco had no clue about customer funds (while being co-CEO of trading business)? — https://x.com/EvgenyGaevoy/status/2128587866527908080
+
+### @gametheorizing — 1
+- 12-03 20:04 UTC · репост · ❤0 — RT @kai_xbt: Jordi Alexander on whether AI kills discretionary trading over the next decade "I think it's gonna make it harder for people… — https://x.com/gametheorizing/status/2128581043536138252
+
+### @tarunchitra — 6
+- 12-03 16:18 UTC · ответ · ❤0 — @theemozilla @RBehiel AGI is when the number 1/137 isn’t a random constant but comes from some deep geometric truth about spin-2 particles 😛 — https://x.com/tarunchitra/status/2128524347165835492
+- 12-03 16:42 UTC · цитата · ❤30 — First we had dining philosophers, then we had: https://t.co/Bi4xxNP1aT — https://x.com/tarunchitra/status/2128530277756711052
+- 12-03 18:42 UTC · репост · ❤0 — RT @TimothyDuignan: Congratulations to D. E. Shaw Research on a milestone result: the first unbiased simulation of a miniprotein folding us… — https://x.com/tarunchitra/status/2128560408684269978
+- 12-03 18:55 UTC · цитата · ❤32 — AI people learning in 2026 about the @hashbreaker v. USA Supreme Court case (1996) https://t.co/UwIVjGUZnC — https://x.com/tarunchitra/status/2128563680228864416
+- 12-03 19:51 UTC · репост · ❤0 — RT @gauntlet_xyz: We've been following this week's news on discoveries that affect some cryptographic systems, and the NSA's call to accele… — https://x.com/tarunchitra/status/2128577823766139365
+- 12-03 22:33 UTC · репост · ❤0 — RT @DEShawResearch: Our article “PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale” is now on arXiv. https://t.co/qrl9u7QS… — https://x.com/tarunchitra/status/2128618638781632979
+
+### @choffstein — 8
+- 12-03 14:13 UTC · ответ · ❤0 — @lvgtoft Not sure what's worse: what she thinks it is about or what she'll think of you when she realizes what it's actually about. — https://x.com/choffstein/status/2128492862161707369
+- 12-03 15:16 UTC · пост · ❤191 — By giving you terminal certainty, bond maturity choice often comes down to "volatility along the path" versus "volatility at the destination." Feels like the last several years have scared a lot of pe — https://x.com/choffstein/status/2128508593276076040
+- 12-03 16:26 UTC · ответ · ❤3 — @KrisAbdelmessih Well, rather than zero, it's probably more like, "a known, up-front risk premium for bearing inflation risk." But measured in real terms, you definitely get volatility in the destinat — https://x.com/choffstein/status/2128526292643659783
+- 12-03 17:14 UTC · ответ · ❤1 — @MichaelENewton1 Yes, in nominal terms. Your sqrt(t) is going to very much depend upon how you model inflation and the correlation between inflation and rates. — https://x.com/choffstein/status/2128538452949905413
+- 12-03 17:30 UTC · ответ · ❤4 — @MichaelENewton1 fwiw https://t.co/GeDW9Ohpou — https://x.com/choffstein/status/2128542308480283107
+- 12-03 19:56 UTC · ответ · ❤2 — @volatrader @MichaelENewton1 Historically, it's given largely the same downside risk at the destination but a lower potential upside. Which makes sense, as you'd expect to be compensated with an infla — https://x.com/choffstein/status/2128579168757862854
+- 12-04 03:07 UTC · ответ · ❤1 — I mean, finance text books are pretty clear on this. A nominal 10-year yield is roughly the expected path of real short rates, plus expected inflation, plus a term premium. So, in an inverted yield cu — https://x.com/choffstein/status/2128687720624976363
+- 12-04 03:24 UTC · пост · ❤22 — spotify wrapped but for claude https://t.co/KfJH54gB08 — https://x.com/choffstein/status/2128691805851894129
+
+### @toly — 77
+- 12-03 12:45 UTC · репост · ❤0 — RT @solana: NEW: Solana protocol developers will bring post-quantum asset security to Solana mainnet by March 31, 2027. Simply put: Assets… — https://x.com/toly/status/2128470797358625022
+- 12-03 12:48 UTC · репост · ❤0 — RT @CoinDesk: LATEST: @Solana targets March 2027 for post-quantum security, letting users register backup keys protected by quantum-resista… — https://x.com/toly/status/2128471550374625291
+- 12-03 13:13 UTC · цитата · ❤164 — It’s time to push all the pqc the upgrades. https://t.co/znzuRvFjay — https://x.com/toly/status/2128477685202432222
+- 12-03 13:13 UTC · цитата · ❤581 — It’s time to push all the pqc the upgrades. https://t.co/SRzXXIx8dU — https://x.com/toly/status/2128477794992865722
+- 12-03 13:28 UTC · цитата · ❤217 — The folks at anza have been working on this for quite a while. https://t.co/5W6S0fTbSn — https://x.com/toly/status/2128481543131939122
+- 12-03 13:31 UTC · репост · ❤0 — RT @alessandrod: I have now made 3 Solana clients faster just this week — https://x.com/toly/status/2128482276808012152
+- 12-03 13:31 UTC · ответ · ❤12 — @alessandrod We are all looking for someone to tell us how to prompt better — https://x.com/toly/status/2128482331367456989
+- 12-03 13:44 UTC · цитата · ❤459 — Fundamentally crypto is fighting the fed. Any bad news makes the risk free rate look attractive. If it wasn’t pqc it would have been something else. This is a fantastic opportunity to push all the pqc — https://x.com/toly/status/2128485558385324353
+- 12-03 14:49 UTC · ответ · ❤11 — @wedtm Every individual dev is entitled to their own opinion — https://x.com/toly/status/2128501923657793563
+- 12-03 14:50 UTC · репост · ❤0 — RT @alessandrod: Life is fucking electric bro. Don’t fall for the doomer shit. That’s for losers and normies scared of their own shadows. W… — https://x.com/toly/status/2128502141627363370
+- 12-03 14:59 UTC · ответ · ❤21 — @dankrad Everyone is gonna finally move on it. — https://x.com/toly/status/2128504413010771995
+- 12-03 15:06 UTC · ответ · ❤10 — @joaomendoncaaaa I don’t think there is a break, but you’d be an absolute midwit to not do anything about it even if you thought there is no break. — https://x.com/toly/status/2128506236090106328
+- 12-03 15:08 UTC · цитата · ❤112 — 🚂🚂🚂 https://t.co/TC3Qz62RnN — https://x.com/toly/status/2128506752689934551
+- 12-03 15:13 UTC · ответ · ❤18 — @LeanClient One of the self optimization loop goals you can give is “make the proofs pristine complete and succinct and easy for a user to audit all the things they care about, funds and network safet — https://x.com/toly/status/2128507818173206736
+- 12-03 15:13 UTC · ответ · ❤10 — @LeanClient Loop until no major issues — https://x.com/toly/status/2128507909470671083
+- 12-03 15:17 UTC · репост · ❤0 — RT @moo9000: Carpe diem — https://x.com/toly/status/2128508853084164236
+- 12-03 15:18 UTC · ответ · ❤3 — @wedtm He tells the same thing to all the devs. We are fighting the people who don’t argue, not the ones we disagree with. — https://x.com/toly/status/2128509115945423294
+- 12-03 15:19 UTC · ответ · ❤6 — @joaomendoncaaaa Cloudflare has seen some shit — https://x.com/toly/status/2128509343293399229
+- 12-03 15:22 UTC · ответ · ❤18 — @mert I can lift the bytes into lean and prove it for a few mil tokens — https://x.com/toly/status/2128510274974208472
+- 12-03 15:37 UTC · ответ · ❤5 — @alessandrod @0xla771ce Bro, it’s x86-64 self compiled from lean — https://x.com/toly/status/2128513964372091202
+- 12-03 15:39 UTC · репост · ❤0 — RT @deanmlittle: if you’re reading this, i’ve been fighting with all of the knowledge, skills and resources at my disposal to protect you a… — https://x.com/toly/status/2128514353997705287
+- 12-03 16:24 UTC · репост · ❤0 — RT @Ashwinningg: we ride at dawn https://t.co/FNWUEkUL9o — https://x.com/toly/status/2128525866166837302
+- 12-03 16:25 UTC · пост · ❤578 — Pls yell at bitcoin to migrate — https://x.com/toly/status/2128526038640767028
+- 12-03 16:27 UTC · цитата · ❤99 — ABC’s https://t.co/Y9QMJcbJJ7 — https://x.com/toly/status/2128526509355024668
+- 12-03 16:33 UTC · репост · ❤0 — RT @solana: Superstate launches APRIME on Solana, the first fund dedicated to Apollo’s $35B AMAPS structured credit program Shares in a fu… — https://x.com/toly/status/2128527970746912984
+- 12-03 16:34 UTC · репост · ❤0 — RT @solana: Quantum Solana — https://x.com/toly/status/2128528377221099583
+- 12-03 16:34 UTC · ответ · ❤297 — @solana sqlana — https://x.com/toly/status/2128528418170089793
+- 12-03 18:21 UTC · цитата · ❤94 — 👑👑👑 https://t.co/XEkdN5D7KX — https://x.com/toly/status/2128555341952733562
+- 12-03 18:26 UTC · репост · ❤0 — RT @dankrad: MIGRATE BITCOIN — https://x.com/toly/status/2128556387861193008
+- 12-03 18:26 UTC · цитата · ❤78 — Huge! https://t.co/JMHCKghNzj — https://x.com/toly/status/2128556459399291237
+- 12-03 18:26 UTC · репост · ❤0 — RT @RossAngeles: Just one more hard quarter — https://x.com/toly/status/2128556513640042887
+- 12-03 19:35 UTC · ответ · ❤4 — @alessandrod @0xla771ce Tag @MidTermDev; pretty sure that’s what it says, no clue if that’s what it does — https://x.com/toly/status/2128573910421778721
+- 12-03 19:38 UTC · ответ · ❤5 — @alessandrod @0xla771ce @MidTermDev Get with the times old man — https://x.com/toly/status/2128574567748956255
+- 12-03 19:47 UTC · цитата · ❤59 — 🧠🧠🧠 https://t.co/PDJr6Gj3KG — https://x.com/toly/status/2128576912297734279
+- 12-03 19:56 UTC · пост · ❤145 — .@bw_solana rn https://t.co/VfY5hjhY1l — https://x.com/toly/status/2128579140622401869
+- 12-03 20:05 UTC · цитата · ❤36 — 🤵‍♂️🤵‍♂️🤵‍♂️ https://t.co/O7IKi1HQwJ — https://x.com/toly/status/2128581529744093302
+- 12-03 20:15 UTC · репост · ❤0 — RT @mert: Fyi this is the former head of NSA cybersecurity and the head of its hacking unit so about as credible as it gets https://t.co/n… — https://x.com/toly/status/2128583995063759142
+- 12-03 20:17 UTC · цитата · ❤61 — 💀💀💀 https://t.co/VsSkmITzOB — https://x.com/toly/status/2128584405421903975
+- 12-03 20:32 UTC · ответ · ❤19 — @gizmothegizzer 22 was the date we started the standard work, not the target ship date 🤦‍♂️ There wasn’t a fire at the time since most of the features could work via the freeze authority in Metaplex — https://x.com/toly/status/2128588259060260874
+- 12-03 20:50 UTC · ответ · ❤9 — @gizmothegizzer If labs/anza didn’t change the network fd would have shipped on time. But we needed to change to keep up with the time. Pqc was already in the works for a year. It’s the time to ship i — https://x.com/toly/status/2128592672462094683
+- 12-03 20:59 UTC · цитата · ❤53 — 🤯🤯🤯 https://t.co/XFTkJpBMRZ — https://x.com/toly/status/2128594965270045078
+- 12-03 21:06 UTC · цитата · ❤81 — It’s your time @udiWertheimer OP_CAT: one additional opcode, is sufficient for WOTS https://t.co/gk0ea1SBtF — https://x.com/toly/status/2128596870805250071
+- 12-03 21:07 UTC · ответ · ❤2 — @johnrobertreed @nic_carter lol — https://x.com/toly/status/2128596904074481811
+- 12-03 21:08 UTC · пост · ❤365 — Save bitcoin, enable OP_CAT — https://x.com/toly/status/2128597303581909141
+- 12-03 21:12 UTC · цитата · ❤201 — OP_CAT is all you need. If an attack actually becomes possible the attacker will move the funds to a wots address and all the btc will eventually be pqc. You dont need to monkey with anything else or  — https://x.com/toly/status/2128598268263461092
+- 12-03 21:14 UTC · ответ · ❤34 — @nic_carter OP_CAT is all you need — https://x.com/toly/status/2128598869391114671
+- 12-03 21:15 UTC · ответ · ❤8 — @nic_carter @kale_abe OP_CAT is all you need — https://x.com/toly/status/2128599012689486137
+- 12-03 21:17 UTC · ответ · ❤20 — @trentdotsol Boden 2028, he will forgive all our tech debt. — https://x.com/toly/status/2128599564374638700
+- 12-03 21:21 UTC · ответ · ❤12 — One additional op code that was there originally. Come on sheeple — https://x.com/toly/status/2128600603798675705
+- 12-03 21:33 UTC · ответ · ❤13 — @mert https://t.co/Kao6ePuVc9 — https://x.com/toly/status/2128603574724903180
+- 12-03 21:34 UTC · цитата · ❤58 — 🚂🚂🚂 https://t.co/hhMDJ4mzHF — https://x.com/toly/status/2128603736587350069
+- 12-03 21:38 UTC · цитата · ❤97 — 🐐🐐🐐 https://t.co/dfyPFIe9WF — https://x.com/toly/status/2128604697502364058
+- 12-03 21:41 UTC · ответ · ❤23 — @udiWertheimer Who is blocking it? — https://x.com/toly/status/2128605632785940875
+- 12-03 22:17 UTC · цитата · ❤30 — That’s the encryption on my suit case! https://t.co/LZX8P8sojR — https://x.com/toly/status/2128614705841528995
+- 12-03 22:20 UTC · репост · ❤0 — RT @udiWertheimer: for the first time in 10 years, since the 2017 blocksize wars, all eyes are on the bitcoin development community hardwo… — https://x.com/toly/status/2128615268175995129
+- 12-03 22:23 UTC · ответ · ❤14 — @AriDavidPaul No, its more like we went from 10 billion years at bitcoin hash power to break ECC to 10,000 years. Maybe 5000 for bls. And technology will shrink that margin by 2x every 2 years at leas — https://x.com/toly/status/2128616123302371456
+- 12-03 22:41 UTC · ответ · ❤11 — @udiWertheimer Delayers are traitors to the revolution https://t.co/0l5FOa9EAb — https://x.com/toly/status/2128620766971441300
+- 12-03 22:43 UTC · ответ · ❤9 — @cremieuxrecueil In practice no, but in practice yes — https://x.com/toly/status/2128621199500714304
+- 12-03 22:45 UTC · ответ · ❤0 — @K_Lykov @gizmothegizzer Pls no. Maybe for the 4th client. The whole point is fault tolerance to human bugs — https://x.com/toly/status/2128621681614975113
+- 12-03 22:49 UTC · ответ · ❤2 — @SashaBaksht @AriDavidPaul Everything — https://x.com/toly/status/2128622690626134214
+- 12-03 23:25 UTC · ответ · ❤1 — @davidrhodus @AriDavidPaul I don’t think ECC classic speed up helps there. — https://x.com/toly/status/2128631851858481241
+- 12-03 23:36 UTC · пост · ❤96 — If you are a defi dev, you don’t have anything to do with PQC or ECC. Focus on breaking https://t.co/dQa9JbDUUM bounty instead https://t.co/07YodK5G0M — https://x.com/toly/status/2128634468454060311
+- 12-03 23:48 UTC · цитата · ❤44 — 🧠🧠🧠 https://t.co/ihK89HkfCx — https://x.com/toly/status/2128637547727462579
+- 12-04 02:03 UTC · ответ · ❤1 — @deanmlittle @udiWertheimer Why is it doa? Largest would pay the highest fee to move during congestion. The remaining accounts are small, and the cost of the attack is larger then the value of the non — https://x.com/toly/status/2128671539738669114
+- 12-04 02:09 UTC · ответ · ❤4 — @deanmlittle @udiWertheimer Anyone who steals satoshis coins would put them in a pqc wallet — https://x.com/toly/status/2128673118080426096
+- 12-04 02:19 UTC · репост · ❤0 — RT @eddylazzarin: If there has ever been a Mandate from Heaven to finally upgrade bitcoin it is now, no more sandbagging — just do it — https://x.com/toly/status/2128675646989914287
+- 12-04 02:27 UTC · цитата · ❤30 — 🐐👑 https://t.co/QyvlXNV966 — https://x.com/toly/status/2128677516969910619
+- 12-04 02:55 UTC · цитата · ❤89 — What’s really cool about this is that basically anyone can now build their own validator and verify the chain and assert their own guarantees about the state. https://t.co/QTgUqQvRmU — https://x.com/toly/status/2128684589870936330
+- 12-04 02:57 UTC · цитата · ❤32 — To survive the post singularity you have to actually produce 100% ai-like content by hand. https://t.co/iPseR8FrvS — https://x.com/toly/status/2128685102058328141
+- 12-04 02:59 UTC · цитата · ❤60 — It’s like the entire system is kabuki for the 2 times a decade they get together and do something actually meaningful. https://t.co/UIn8lr1BVe — https://x.com/toly/status/2128685593236537457
+- 12-04 03:01 UTC · ответ · ❤46 — @newmichwill Whoever steals satoshi’s coins would move them to a pqc address — https://x.com/toly/status/2128686030622752926
+- 12-04 04:51 UTC · ответ · ❤0 — @JaEsf Yes — https://x.com/toly/status/2128713731047923743
+- 12-04 04:58 UTC · цитата · ❤66 — The inability to say that we’ll do this boring routine upgrade within a reasonable time is the only thing that’s undermining bitcoin. https://t.co/A2CZIekFlJ — https://x.com/toly/status/2128715644216729937
+- 12-04 05:10 UTC · ответ · ❤17 — @basche42 Proof denies faith, and without faith there can be no God. QED — https://x.com/toly/status/2128718631261634793
+- 12-04 05:12 UTC · цитата · ❤33 — 🐐🐐🐐 https://t.co/QMz6VY2c0V — https://x.com/toly/status/2128719175715819996
+- 12-04 05:15 UTC · ответ · ❤12 — @kyle The worst case is that they clear at some price and now are owned by someone who would put them into a pqc wallet. It’s a one time thing. — https://x.com/toly/status/2128719735005315337
+- 12-04 05:47 UTC · цитата · ❤35 — 👑👑👑 https://t.co/h3FhF1FKVN — https://x.com/toly/status/2128727836320272879
+
+### @a1lon9 — 14
+- 12-03 14:24 UTC · ответ · ❤258 — @blockgraze Callout Rewards are post-quantum. — https://x.com/a1lon9/status/2128495603386843531
+- 12-03 17:52 UTC · ответ · ❤80 — @EliBenSasson insane — https://x.com/a1lon9/status/2128547820080599303
+- 12-03 17:53 UTC · репост · ❤0 — RT @json1444: the only social trading app that supports Starknet! /nikita_mode — https://x.com/a1lon9/status/2128548194095075357
+- 12-03 17:53 UTC · репост · ❤0 — RT @Pumpfun: Starknet is live on the Pumpfun app! Buy and sell Starknet coins in the same app you trade everything else. One USDC balance,… — https://x.com/a1lon9/status/2128548208980971725
+- 12-03 18:01 UTC · ответ · ❤194 — @Pumpfun @Starknet post quantum memeography https://t.co/jCAHD2AW1L — https://x.com/a1lon9/status/2128550188960879082
+- 12-03 18:48 UTC · репост · ❤0 — RT @initwithcarl: Pump Bridge is experiencing a huge amount of traffic from Starknet. We’re pushing optimizations by the minute, thanks for… — https://x.com/a1lon9/status/2128561951055733173
+- 12-03 19:41 UTC · репост · ❤0 — RT @Starknet: @Pumpfun 🤝 — https://x.com/a1lon9/status/2128575429103800534
+- 12-03 22:19 UTC · репост · ❤0 — RT @TradingTerminal: No more ALT-tabbing to post Callouts Auto-open the Callout panel whenever you place a trade on your connected Pumpfun… — https://x.com/a1lon9/status/2128615086462025804
+- 12-03 22:37 UTC · репост · ❤0 — RT @Pumpfun: Perps liquidation levels are live on the Pumpfun app &amp; web See liquidation levels on perps charts &amp; tap liquidation bars to s… — https://x.com/a1lon9/status/2128619547351535866
+- 12-03 22:37 UTC · ответ · ❤53 — @Pumpfun iterating all day every day — https://x.com/a1lon9/status/2128619566570115343
+- 12-03 22:40 UTC · пост · ❤940 — We’re rolling out the block0 fee tomorrow. The goal is to curb bundling behavior and improve transparency, all in the interest of a healthier ecosystem. Here’s what to expect, and what it means for yo — https://x.com/a1lon9/status/2128620293908295932
+- 12-03 22:40 UTC · ответ · ❤105 — The goal is to significantly reduce block0 sniping and bundling while minimizing any potential negative impact on people launching and trading lowcaps in a healthy manner. A gradual rollout gives us r — https://x.com/a1lon9/status/2128620298358685758
+- 12-03 22:40 UTC · ответ · ❤126 — Every couple of days after the initial rollout, the fee will incrementally ramp up until an impact on bundling behavior can be observed. I should make it abundantly clear that we see your feedback and — https://x.com/a1lon9/status/2128620295875674309
+- 12-03 23:00 UTC · ответ · ❤44 — @Dominus_____ then that will become the next thing to analyze — https://x.com/a1lon9/status/2128625570753937474
+
+### @rleshner — 8
+- 12-03 17:13 UTC · репост · ❤0 — RT @SuperstateInc: 1/ Today, Superstate launches APRIME, the first onchain fund dedicated to AMAPS (Apollo Multi-Asset Prime Securities), l… — https://x.com/rleshner/status/2128538159738691897
+- 12-03 20:10 UTC · репост · ❤0 — RT @SuperstateInc: Superstate is live on @tempo. Tempo was built to move money. Superstate is bringing securities. APRIME is the first fu… — https://x.com/rleshner/status/2128582582967136309
+- 12-03 23:57 UTC · пост · ❤164 — I just proved Erdős Problem #561 in a ghastly quantity of Lean. This was incredibly fun to work on and an educational journey. Thank you Google Neon. https://t.co/z4Z0sj8E5f — https://x.com/rleshner/status/2128639882000052258
+- 12-04 01:59 UTC · ответ · ❤1 — @max_otc That was a different problem but also cool — https://x.com/rleshner/status/2128670402419601518
+- 12-04 02:15 UTC · ответ · ❤1 — @introsp3ctor I picked one and just focused intensely on it — https://x.com/rleshner/status/2128674553949831673
+- 12-04 02:23 UTC · ответ · ❤5 — @RedditHelp01 Oh ok what do you think of the solution, did you compile it in Lean? Do you think there are simplifications and reductions we can make to the proof? — https://x.com/rleshner/status/2128676490103726497
+- 12-04 02:24 UTC · цитата · ❤3 — @LigengZhu And #561 https://t.co/CW0FfHApvY — https://x.com/rleshner/status/2128676887425659163
+- 12-04 04:03 UTC · ответ · ❤3 — @DavidTurturean Uhggggggg I totally just wasted five days on this my query to look for prior art did not pick this up 🤢 — https://x.com/rleshner/status/2128701639108276284
+
+### @LucaNetz — 0
+Постов в окне нет.
+
+### @hansolar21 — 7
+- 12-03 12:54 UTC · пост · ❤62 — Might need to touch some non-cryptography-enabled grass or something. https://t.co/lF89PalPJI — https://x.com/hansolar21/status/2128472835140301076
+- 12-03 21:39 UTC · репост · ❤0 — RT @InsilicoTrading: "I take profit much better on the short side than I do on the long side." @hansolar21 joins the Insilico Terminal Pod… — https://x.com/hansolar21/status/2128605164525465682
+- 12-04 00:08 UTC · ответ · ❤0 — @T00TJE_T @variational_io Thanks for flagging. It was using Coingecko's apis for volume Now updated source directly — https://x.com/hansolar21/status/2128642478949708192
+- 12-04 01:08 UTC · ответ · ❤2 — @insomniac988 if only i had the time 😅 — https://x.com/hansolar21/status/2128657564376408271
+- 12-04 05:08 UTC · ответ · ❤4 — @x256xx @variational_io Raised limits on Lighter👀 — https://x.com/hansolar21/status/2128718145502523659
+- 12-04 06:41 UTC · цитата · ❤80 — Highest ATH for revenue at Variational too! 😍 $1.07m in gross revenues for the past 24 hours! https://t.co/xFrVFY3xqU https://t.co/Z3N7Vz0G92 — https://x.com/hansolar21/status/2128741563413209375
+- 12-04 06:45 UTC · цитата · ❤3 — h/t https://t.co/BqvpqG9r9e — https://x.com/hansolar21/status/2128742463846433230
+
+### @DefiIgnas — 20
+- 12-03 07:33 UTC · ответ · ❤1 — @Pledditor ‘ @grok is Luke still part of bitcoin core devs? — https://x.com/DefiIgnas/status/2128392133908594958
+- 12-03 07:51 UTC · ответ · ❤0 — @grok @Pledditor good news — https://x.com/DefiIgnas/status/2128396740982374825
+- 12-03 08:10 UTC · ответ · ❤1 — @mzeller lost access to gmail too? — https://x.com/DefiIgnas/status/2128401358596321706
+- 12-03 08:17 UTC · ответ · ❤1 — @intocryptoast @mzeller just cancelled my subscription — https://x.com/DefiIgnas/status/2128403113753137347
+- 12-03 08:21 UTC · пост · ❤178 — Crypto investors becoming the first to join the permanent underclass due to AI — https://x.com/DefiIgnas/status/2128404299604529315
+- 12-03 09:10 UTC · цитата · ❤94 — Algorand $ALGO is up 15% today because it transitioned to the post-quantum world. https://t.co/fhs88NPcO9 https://t.co/rseeFK48H5 — https://x.com/DefiIgnas/status/2128416674290475495
+- 12-03 09:37 UTC · цитата · ❤193 — Maybe the guy just hates crypto idk https://t.co/0NfDD8JzPU — https://x.com/DefiIgnas/status/2128423264221598154
+- 12-03 09:37 UTC · ответ · ❤1 — @JoestarCrypto But risk off sentiment affects all onchain assets — https://x.com/DefiIgnas/status/2128423385130840427
+- 12-03 09:47 UTC · цитата · ❤51 — I've met quite a few perp traders and all of them are addicted to it. They can't help themselves. Once they had a great trade and that sense of winning stuck to them. But now as they get liquidated th — https://x.com/DefiIgnas/status/2128425839117107482
+- 12-03 09:57 UTC · ответ · ❤5 — @lex_node we are at the "who shorted the market?" fud part. but he might have actually done it — https://x.com/DefiIgnas/status/2128428428886241674
+- 12-03 10:08 UTC · ответ · ❤46 — @0xNairolf because btc has hardest path to migration — https://x.com/DefiIgnas/status/2128431251896107301
+- 12-03 10:09 UTC · ответ · ❤3 — @0xNairolf old btc wallets selling — https://x.com/DefiIgnas/status/2128431402513531307
+- 12-03 10:59 UTC · ответ · ❤5 — @seanlippel but it is a new sov — https://x.com/DefiIgnas/status/2128444072977170873
+- 12-03 11:08 UTC · ответ · ❤2 — @Pickle_cRypto thx i feel even more poor now — https://x.com/DefiIgnas/status/2128446254174671183
+- 12-03 13:39 UTC · ответ · ❤1 — @SalsaTekila I hope 40k holds — https://x.com/DefiIgnas/status/2128484311154499877
+- 12-03 14:55 UTC · ответ · ❤5 — Repeat: no leverage https://t.co/kgyBHKxfJp — https://x.com/DefiIgnas/status/2128503469661204907
+- 12-03 15:20 UTC · пост · ❤78 — Got a feeling we will close daily candle in green. Alts leading BTC already. Few headlines can match this FUD and bitcoiners got the message now: they take Q- day seriously and the fud energizes them  — https://x.com/DefiIgnas/status/2128509623124537618
+- 12-03 22:36 UTC · цитата · ❤100 — As a BTC holder, it’s exactly the communication I want to see. See the urgency-&gt; gather forces &amp; ideas -&gt; execute. Crypto will be ready for post-quantum future before tradfi. https://t.co/py — https://x.com/DefiIgnas/status/2128619356812689766
+- 12-03 23:23 UTC · пост · ❤75 — Ai/quantum FUD is finally giving crypto something to look forward to: As we had ran out of narratives for majors… But now every big bitcoin dev announcement might move the btc price. We’ve got more na — https://x.com/DefiIgnas/status/2128631193692487757
+- 12-04 00:53 UTC · цитата · ❤3 — The hopium for btc: https://t.co/viJZRFr5eO — https://x.com/DefiIgnas/status/2128653822948266339
+
+### @dcfgod — 10
+- 12-03 12:48 UTC · репост · ❤0 — RT @elonmusk: Ur btc is safe (for now) 😂 — https://x.com/dcfgod/status/2128471316634505598
+- 12-03 12:52 UTC · репост · ❤0 — RT @LindellYehuda: We have all seen the announcements by the NSA, CISA, and some major public companies. Right now, given the wording in t… — https://x.com/dcfgod/status/2128472458391093259
+- 12-03 13:06 UTC · репост · ❤0 — RT @DCinvestor: Ethereum is actually proving in realtime why it’s the most robust decentralized blockchain in existence, and nothing else e… — https://x.com/dcfgod/status/2128475955589226692
+- 12-03 13:10 UTC · пост · ❤77 — Might just log off for a week tbh — https://x.com/dcfgod/status/2128476873428770869
+- 12-03 14:23 UTC · пост · ❤172 — Even North Korea doesn’t want this shit to break If the coins are worth 0 they have no money to steal Really think our best are on it and we’ll make it through stronger and safer Otherwise take off yo — https://x.com/dcfgod/status/2128495242789761062
+- 12-03 21:52 UTC · пост · ❤106 — Once again the tokens went to 0 but @DeriveXYZ had such a high fee day it made the rest of the chart seem irrelevant All time high fees in the depths of the bear Note: dcf cap holds ethereum:0xb1d1eae — https://x.com/dcfgod/status/2128608418097242184
+- 12-04 00:02 UTC · репост · ❤0 — RT @nic_carter: let me ask you something. leave your coin partisan views at the door. who would you rather trust with your savings in a cr… — https://x.com/dcfgod/status/2128640967989510293
+- 12-04 03:52 UTC · ответ · ❤0 — @kihmyy @DeriveXYZ @MikeSilagadze @KoppKnows @MikeSilagadze — https://x.com/dcfgod/status/2128698812764201161
+- 12-04 04:10 UTC · цитата · ❤38 — ATH daily fees, ATH options fees, ATH users and ANT options ATHs and growing every day But not ATH price ? https://t.co/Up8JFPlCzt — https://x.com/dcfgod/status/2128703360773824541
+- 12-04 04:10 UTC · репост · ❤0 — RT @VitalikButerin: On the execution layer (what touches users directly), the transition to PQAI is fairly simple and now well-understood.… — https://x.com/dcfgod/status/2128703571776671792
+
+### @rektdiomedes — 87
+- 12-03 09:06 UTC · репост · ❤0 — RT @0xAero8: Locked $FXN pays 45% APR. during less-than-steller market conditions. The liquid wrappers ($cvxFXN / $sdFXN) pay around the sa… — https://x.com/rektdiomedes/status/2128415627400683919
+- 12-03 09:07 UTC · ответ · ❤1 — @0xAero8 @protocol_fx Feels like cheating getting to accumulate it this low man... is wild... — https://x.com/rektdiomedes/status/2128415745910665366
+- 12-03 09:08 UTC · ответ · ❤2 — @inversebrah Merry Christmas frok :) https://t.co/y3QnjvWiiZ — https://x.com/rektdiomedes/status/2128416078451593686
+- 12-03 09:09 UTC · ответ · ❤2 — @Bitcoineo Well said man 🤝 — https://x.com/rektdiomedes/status/2128416261923275109
+- 12-03 09:10 UTC · ответ · ❤0 — @Usoppu Lezgo man 💪 — https://x.com/rektdiomedes/status/2128416519025811470
+- 12-03 09:12 UTC · ответ · ❤1 — @scrypto_ This is art :) — https://x.com/rektdiomedes/status/2128416996278878367
+- 12-03 09:14 UTC · ответ · ❤5 — @palis Agreed man. This reminds me of the early days of the COVID stuff honestly when everyone was freaking out and then it ended up being a prime buy the dip opportunity. — https://x.com/rektdiomedes/status/2128417513830494433
+- 12-03 09:15 UTC · ответ · ❤1 — @TheDeFinvestor If we get a big crash I might accumulate a couple of those fr man 🤝 — https://x.com/rektdiomedes/status/2128417847235739905
+- 12-03 09:16 UTC · ответ · ❤1 — @eurocbull1 That is a good tweet man... very interesting... — https://x.com/rektdiomedes/status/2128418081039073309
+- 12-03 09:16 UTC · репост · ❤0 — RT @PhilMrlo: 🉐 8 Tech Giants Said Upgrade Your Encryption. BTC Fell to $56K 🧵 👉 https://t.co/ZL2hbtghiO - free for everyone today: the… — https://x.com/rektdiomedes/status/2128418208722116823
+- 12-03 09:17 UTC · ответ · ❤0 — @PhilMrlo @AnthropicAI We like the $FXN brother 💪🤝 — https://x.com/rektdiomedes/status/2128418269967335753
+- 12-03 09:17 UTC · ответ · ❤1 — @Ceazor7 Wake up babe new SWC just dropped :) — https://x.com/rektdiomedes/status/2128418443762467014
+- 12-03 09:19 UTC · ответ · ❤1 — @TJ_Bongiorno https://t.co/x7hVrr6mwI — https://x.com/rektdiomedes/status/2128418961536831633
+- 12-03 09:22 UTC · ответ · ❤1 — @Nomaticcap Lol seriously man — https://x.com/rektdiomedes/status/2128419477561983423
+- 12-03 09:22 UTC · ответ · ❤1 — @DgenFren Agreed man — https://x.com/rektdiomedes/status/2128419682613162396
+- 12-03 09:25 UTC · ответ · ❤1 — @splinter0n 🎯 — https://x.com/rektdiomedes/status/2128420338145095784
+- 12-03 09:26 UTC · ответ · ❤2 — @0xDevinG Agreed man 🤝 — https://x.com/rektdiomedes/status/2128420612028699055
+- 12-03 09:27 UTC · ответ · ❤1 — @0xMiaWallace 💯 — https://x.com/rektdiomedes/status/2128420820540150095
+- 12-03 09:30 UTC · ответ · ❤1 — @thegreatdane269 Aussie wild west period was crazy stuff man... I'm a big fan of Ned Kelly with Heath Ledger and Orlando Bloom... very underrated film... https://t.co/XGojBmg1S1 — https://x.com/rektdiomedes/status/2128421495231910278
+- 12-03 09:31 UTC · ответ · ❤4 — @inversebrah https://t.co/R7DnmWkpTk — https://x.com/rektdiomedes/status/2128421839483613638
+- 12-03 09:32 UTC · репост · ❤0 — RT @DgenFren: Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you a… — https://x.com/rektdiomedes/status/2128422023235805540
+- 12-03 09:32 UTC · ответ · ❤1 — @DgenFren :) — https://x.com/rektdiomedes/status/2128422207462473785
+- 12-03 09:34 UTC · ответ · ❤2 — @patfscott Lezgo man 💪 — https://x.com/rektdiomedes/status/2128422633637036224
+- 12-03 21:46 UTC · репост · ❤0 — RT @thedailydegenhq: The Daily Degen - Thursday, December 3rd, 2026 Vagueries, Crashes, Alfa, Airdrops, Macro, Videos, + New Projects! + $… — https://x.com/rektdiomedes/status/2128606815344832993
+- 12-03 21:48 UTC · ответ · ❤2 — @thedailydegenhq @Nomaticcap Gud work Frog! — https://x.com/rektdiomedes/status/2128607391985889771
+- 12-03 21:52 UTC · репост · ❤0 — RT @thedailydegenhq: Check out today's Spotlight section for more info on all the insanely bullish shipping @protocol_fx has been doing lat… — https://x.com/rektdiomedes/status/2128608236026626452
+- 12-03 21:52 UTC · ответ · ❤2 — @thedailydegenhq @protocol_fx @cyrille_briere Smart fella that Cyrille :) — https://x.com/rektdiomedes/status/2128608289927872613
+- 12-04 03:27 UTC · репост · ❤0 — RT @splinter0n: been sleeping great for the past few years, but i used to use this technique i heared from a fren, and it helped me: - sit… — https://x.com/rektdiomedes/status/2128692712736256061
+- 12-04 03:28 UTC · ответ · ❤2 — @splinter0n Fascinating... have never heard of that one 🤝 — https://x.com/rektdiomedes/status/2128692775134917003
+- 12-04 03:37 UTC · ответ · ❤1 — @goon_crypto 🤝 — https://x.com/rektdiomedes/status/2128695159718285504
+- 12-04 04:00 UTC · ответ · ❤1 — @2crookedpinkies Lol — https://x.com/rektdiomedes/status/2128700897580425289
+- 12-04 04:18 UTC · пост · ❤36 — FF - 6 Accounts That Are Highly Worth Following! 💪🫡 ... &gt; @BenBowden72 - exceptionally smart + exceptionally locked-in brypto + AI expert and long-term fren &gt; @E_Schhneider - excellent defi + li — https://x.com/rektdiomedes/status/2128705562938360246
+- 12-04 04:46 UTC · ответ · ❤4 — @sodnjm @BenBowden72 @E_Schhneider @2crookedpinkies Beautiful sodnj - I might have to steal that one from you :) — https://x.com/rektdiomedes/status/2128712422752133472
+- 12-04 04:46 UTC · ответ · ❤3 — @FIREDxyz @BenBowden72 @E_Schhneider @2crookedpinkies U da man Fired 💪 https://t.co/HdZB8bSNko — https://x.com/rektdiomedes/status/2128712599751500179
+- 12-04 04:47 UTC · ответ · ❤1 — @RWAfintern Ahhh love it man - that is very cool! Did you mean 'twice a day' though or is it actually year? — https://x.com/rektdiomedes/status/2128712854085742936
+- 12-04 04:48 UTC · ответ · ❤1 — @SYNEX98_36 Ahh bummer man, you'll get the next one 🤝 — https://x.com/rektdiomedes/status/2128712979709362599
+- 12-04 04:48 UTC · ответ · ❤0 — @ThePhunky1 We like the felines :) https://t.co/zEPVuDO4cv — https://x.com/rektdiomedes/status/2128713149717348597
+- 12-04 04:54 UTC · ответ · ❤0 — @CryptoGirlNova Yes, I'm actually a total libertarian on drugs and I think anyone who wants to take benzos for sleep or otherwise should have the right to - And I can imagine cases of insomnia bad eno — https://x.com/rektdiomedes/status/2128714553521217884
+- 12-04 04:54 UTC · ответ · ❤1 — @tradetheflow_ Lol I bet it does :) — https://x.com/rektdiomedes/status/2128714632592302260
+- 12-04 04:55 UTC · ответ · ❤0 — @BoatBuilder27 @Alvaro_SR_23 Ah yes I totally forgot weighted blanket! Those actually work well, shockingly enough :) — https://x.com/rektdiomedes/status/2128714732433719301
+- 12-04 04:55 UTC · ответ · ❤1 — @belizardd Thanks Belizardd 💪🤝 — https://x.com/rektdiomedes/status/2128714856320696595
+- 12-04 04:56 UTC · ответ · ❤0 — @VladKent2018 @safetyth1rd :) — https://x.com/rektdiomedes/status/2128714990429315196
+- 12-04 04:56 UTC · ответ · ❤1 — @0x6851 Interesting... I'll check it out 🤝 — https://x.com/rektdiomedes/status/2128715092422545685
+- 12-04 04:57 UTC · ответ · ❤1 — @splinter0n Yeah I can't stand wearing pajamas while being under the covers... weirdest thing in the world... I guess its leftover from when lots of people didn't have sufficient indoor heating... — https://x.com/rektdiomedes/status/2128715302691356835
+- 12-04 04:58 UTC · ответ · ❤1 — @KinorcKinorc @jackneel @Channel5iveNews 💯💯💯 — https://x.com/rektdiomedes/status/2128715526562320479
+- 12-04 04:58 UTC · ответ · ❤0 — @PandaSoulBoy Great quote man 🤝 — https://x.com/rektdiomedes/status/2128715631763632532
+- 12-04 05:00 UTC · цитата · ❤1 — @ilgottengainz Ha! Great memory man :) Stoked you remember it! https://t.co/ZfVT2XviW7 — https://x.com/rektdiomedes/status/2128716147617083605
+- 12-04 05:03 UTC · цитата · ❤2 — Another one I totally forgot is a weighted blanket... The idea sounds so ridiculously goofy but they actually work incredibly well- probably that same 'swaddling' dynamic mentioned above... Also, you  — https://x.com/rektdiomedes/status/2128716687579271359
+- 12-04 05:03 UTC · ответ · ❤2 — @0xMiaWallace Yup buying more $QQQ $ETH and especially $FXN right now :) — https://x.com/rektdiomedes/status/2128716878080348612
+- 12-04 05:03 UTC · ответ · ❤1 — @0xMiaWallace You? — https://x.com/rektdiomedes/status/2128716898200133845
+- 12-04 05:04 UTC · ответ · ❤1 — @VladKent2018 Oh nootropics are a fascinating tangent to the above... Are there any you have used for sleep specifically? (or others you like?) — https://x.com/rektdiomedes/status/2128717108271813027
+- 12-04 05:05 UTC · ответ · ❤1 — @VladKent2018 Yes! I actually do that last one myself :) — https://x.com/rektdiomedes/status/2128717182259347640
+- 12-04 05:05 UTC · ответ · ❤1 — @Ian_the_Minkey Ahh nice - well said Minkey 🤝 — https://x.com/rektdiomedes/status/2128717325839040593
+- 12-04 05:06 UTC · ответ · ❤1 — @crypto_linn @boros_fi @pendle_fi @Chainflip @mezzanine_fi @Mantle_Official @StaticsProtocol 💯 — https://x.com/rektdiomedes/status/2128717517749473305
+- 12-04 05:06 UTC · ответ · ❤0 — @Panchdontcurr Yes... I would love to try the no wi-fi thing eventually... — https://x.com/rektdiomedes/status/2128717627463815219
+- 12-04 05:11 UTC · ответ · ❤1 — Fascinating man... have you tried it? The claims are it is not physically addictive but I'm skeptical any compound that actually works for inducing sleep is not physically addictive somehow... (that d — https://x.com/rektdiomedes/status/2128718709317403026
+- 12-04 05:35 UTC · ответ · ❤0 — @YodaOnTheBlock Bunch of ways you can use them, they are great though :) — https://x.com/rektdiomedes/status/2128724912613229005
+- 12-04 05:36 UTC · ответ · ❤0 — @Ceazor7 3 story house?!? I love it man - that is based :) — https://x.com/rektdiomedes/status/2128725101466054893
+- 12-04 05:38 UTC · ответ · ❤1 — @crypto_linn @boros_fi @pendle_fi @Chainflip @mezzanine_fi @Mantle_Official @StaticsProtocol Algo always puts these at the absolute tippety top when I click on 'Home' :) — https://x.com/rektdiomedes/status/2128725487556182251
+- 12-04 05:38 UTC · ответ · ❤1 — @toplonging Imagine not loving cats :) — https://x.com/rektdiomedes/status/2128725565276664138
+- 12-04 05:39 UTC · ответ · ❤0 — @TheDeFinvestor @aave @Lighter_xyz @DeriveXYZ @LayerZero_Core We like the $TRUE :) — https://x.com/rektdiomedes/status/2128725782164127844
+- 12-04 05:39 UTC · репост · ❤0 — RT @0xCheeezzyyyy: At this point, I'm pretty sure most who've held $BTC long enough are already numb to drawdowns like these. The hardest… — https://x.com/rektdiomedes/status/2128725844449439807
+- 12-04 05:39 UTC · ответ · ❤2 — @0xCheeezzyyyy Definitely feels like it could be a historic bottom right now honestly... — https://x.com/rektdiomedes/status/2128725889839960343
+- 12-04 05:40 UTC · ответ · ❤2 — @TraderMercury https://t.co/wErKU1gYnX — https://x.com/rektdiomedes/status/2128726025186226494
+- 12-04 05:40 UTC · ответ · ❤1 — @zariat 2026 been a heck of a year :) — https://x.com/rektdiomedes/status/2128726097814753704
+- 12-04 05:40 UTC · репост · ❤0 — RT @QuotableCrypto: ♦️Truth. ♦️@retardsgonnawin https://t.co/MPhsjZRMuI — https://x.com/rektdiomedes/status/2128726194849972482
+- 12-04 05:41 UTC · ответ · ❤0 — @QuotableCrypto @retardsgonnawin Banger quote - we like the RGW 💪 — https://x.com/rektdiomedes/status/2128726257978490958
+- 12-04 05:41 UTC · ответ · ❤2 — @CryptoJonesRC 💪🎄 https://t.co/MZD4i1saQb — https://x.com/rektdiomedes/status/2128726448106004647
+- 12-04 05:42 UTC · ответ · ❤0 — @mezzanine_fi @onrefinance MEZZ-MAXXING Lezgo 💪💪💪 — https://x.com/rektdiomedes/status/2128726558646931923
+- 12-04 05:49 UTC · ответ · ❤1 — @LouisCooper_ "At times, the joy that life attacks me with is unbearable and leads to gasping hysterical laughter. I find myself completely out of control and wonder how could life could surprise me a — https://x.com/rektdiomedes/status/2128728448185298973
+- 12-04 05:51 UTC · ответ · ❤0 — @biohacker Taking magnesium for first time... Tracking calories for first time and actually learning about macro and micro nutrients... Lifting weights in general... And then combat sports I'd say too — https://x.com/rektdiomedes/status/2128728950960460043
+- 12-04 05:53 UTC · ответ · ❤1 — @KinorcKinorc Wholesome :) — https://x.com/rektdiomedes/status/2128729279869374960
+- 12-04 05:53 UTC · ответ · ❤1 — @richardnhsu 💪🤝 — https://x.com/rektdiomedes/status/2128729351264837697
+- 12-04 05:54 UTC · ответ · ❤3 — @binji_x Probably the coolest single species on the entire planet imho 🤝 — https://x.com/rektdiomedes/status/2128729542768333027
+- 12-04 05:54 UTC · репост · ❤0 — RT @binji_x: Okay i am a bit tired of only seeing quantum and cryptography stuff so here’s a picture of a snow leopard jumping. https://t.c… — https://x.com/rektdiomedes/status/2128729572829192229
+- 12-04 05:54 UTC · ответ · ❤1 — @DAdvisoor https://t.co/9xHTliFXzY — https://x.com/rektdiomedes/status/2128729698666725452
+- 12-04 05:55 UTC · ответ · ❤0 — @0xAero8 🤝 — https://x.com/rektdiomedes/status/2128729816652263863
+- 12-04 05:55 UTC · ответ · ❤1 — @defitea_ 💯 — https://x.com/rektdiomedes/status/2128729932390125714
+- 12-04 05:56 UTC · ответ · ❤0 — @gladiatorsats Based. What would you be doing for them? — https://x.com/rektdiomedes/status/2128730171268084092
+- 12-04 05:57 UTC · ответ · ❤0 — @MetaCvx Best stablecoin in crypto 💪 — https://x.com/rektdiomedes/status/2128730270920823151
+- 12-04 05:57 UTC · ответ · ❤1 — @litocoen 🫡🤝 — https://x.com/rektdiomedes/status/2128730423627043009
+- 12-04 06:08 UTC · репост · ❤0 — RT @hooeem: “don’t panic” meanwhile… https://t.co/3I7EUSVfHg — https://x.com/rektdiomedes/status/2128733076209668104
+- 12-04 06:08 UTC · ответ · ❤0 — @hooeem Exquisite collection of frog iconography my friend - RT'd 🤝 — https://x.com/rektdiomedes/status/2128733148229873911
+- 12-04 06:11 UTC · ответ · ❤0 — @belizardd @DegenSpartan I remember people would always tweet about 'all the alfa in DegenSpartan's replies' and then new folk would be tricked into going and looking at it lol... — https://x.com/rektdiomedes/status/2128733861068869737
+- 12-04 06:12 UTC · ответ · ❤0 — @belizardd I always think about that with Doomberg too... is no longer active on here but reads it like crazy... — https://x.com/rektdiomedes/status/2128734144741904529
+- 12-04 06:13 UTC · репост · ❤0 — RT @kenodnb: Our children will remember this era as the post-quantum depression. — https://x.com/rektdiomedes/status/2128734355770278383
+- 12-04 06:13 UTC · ответ · ❤0 — @kenodnb It really does feel like it should be an infamous bottom later on... — https://x.com/rektdiomedes/status/2128734414356275324
+
+### @Route2FI — 17
+- 12-03 08:31 UTC · пост · ❤85 — I don't think the AI vs. crypto encryption thing is nothing. Short term, it's mostly FUD. Long-term, it's a real question, and it needs to be solved for people to regain trust. — https://x.com/Route2FI/status/2128406797182521637
+- 12-03 09:42 UTC · пост · ❤211 — We're at $55,000, and ETF's haven't even started selling for the day. May 2021 selloff-ish? — https://x.com/Route2FI/status/2128424739710390732
+- 12-03 10:31 UTC · ответ · ❤1 — @larpcapitalwc imagine the smell — https://x.com/Route2FI/status/2128437065956172195
+- 12-03 13:02 UTC · пост · ❤140 — People selling bitcoin:native to long ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 was definitely not on my bingo card. $BTC -13% $STRK +40% https://t.co/TjwI5sEJIT — https://x.com/Route2FI/status/2128474849744146681
+- 12-03 14:28 UTC · пост · ❤318 — Phantom launched Trade Notes this week, and tbh it's a pretty simple idea I like -You open a position and write why you're in the trade -The note sits on the position page next to your entry -People f — https://x.com/Route2FI/status/2128496717498573095
+- 12-03 14:35 UTC · ответ · ❤0 — @galileowilson @phantom LFG — https://x.com/Route2FI/status/2128498303121625594
+- 12-03 15:46 UTC · цитата · ❤218 — Been looking at Axis Season 2 today and tbh I like how they set this up. It's a team that's run high-frequency trading infrastructure for 8 years, with more than $130B traded, and now they're bringing — https://x.com/Route2FI/status/2128516157678227581
+- 12-03 15:54 UTC · пост · ❤63 — Wild day. BTC dumped from 60k to under 51k after the NSA told everyone to speed up the move to quantum-resistant encryption. Add some big holders saying they sold + old wallets moving, and $2B+ in lon — https://x.com/Route2FI/status/2128518130150306244
+- 12-03 16:23 UTC · цитата · ❤158 — Agree with Tim here IMO. Lots of quantum fear rn, and tbh I get it, but the fixes are already being built. The teams that have been working on this problem for years are the ones I'm watching. $BTQ is — https://x.com/Route2FI/status/2128525632422228332
+- 12-03 16:26 UTC · ответ · ❤0 — @bitcoinPalmer bro, check TG — https://x.com/Route2FI/status/2128526376823349731
+- 12-03 17:02 UTC · ответ · ❤3 — @0xgaut banger — https://x.com/Route2FI/status/2128535305963585654
+- 12-03 19:00 UTC · пост · ❤80 — $BTC - 12% $ZEC +20% Not something you see every day, for sure! https://t.co/jgDsDqoMYZ — https://x.com/Route2FI/status/2128565135320981511
+- 12-03 19:22 UTC · пост · ❤161 — I think this is pretty spot on about why we're not going straight back to $60k. Maybe the guy is a larp, idk. But that's not really the point. There's something unclear about the road ahead for $BTC r — https://x.com/Route2FI/status/2128570629905653789
+- 12-03 20:19 UTC · ответ · ❤5 — @ThePumponomics kek...good point — https://x.com/Route2FI/status/2128584825703399796
+- 12-03 22:52 UTC · ответ · ❤0 — @cryptaxpt because you don't trust fiat banks? 🥹 — https://x.com/Route2FI/status/2128623363262451724
+- 12-04 05:47 UTC · пост · ❤27 — A TLDR on the $BTC situation rn: On Dec 2 the NSA and other US agencies said AI labs had found things that affect "some cryptography currently in use" and told government systems to speed up the switc — https://x.com/Route2FI/status/2128727936584876419
+- 12-04 06:19 UTC · пост · ❤31 — What if we just make lots of quantum proof altcoins, restart DeFi summer 2020/2021, plenty of airdrops and charts that goes up only. Everyone on CT would be happy. Well, in retrospect we didn’t knew h — https://x.com/Route2FI/status/2128735853425905925
+
+### @0xSammy — 49
+- 12-03 10:19 UTC · цитата · ❤263 — Is this not an incredibly irresponsible statement to make from the CEO of Cloudflare? https://t.co/aq4YH0wM3b — https://x.com/0xSammy/status/2128434047869391303
+- 12-03 10:21 UTC · цитата · ❤6 — TLDR: https://t.co/6LoQSdpRZb — https://x.com/0xSammy/status/2128434436148699546
+- 12-03 10:32 UTC · ответ · ❤3 — @ivaavimusic It’s wild Scare mongering — https://x.com/0xSammy/status/2128437104728506766
+- 12-03 10:32 UTC · ответ · ❤0 — @raidenkrn Yeah it’s wild — https://x.com/0xSammy/status/2128437138161332515
+- 12-03 10:32 UTC · ответ · ❤2 — @DrDoubtPhD Tbh probably restricted — https://x.com/0xSammy/status/2128437187431780541
+- 12-03 10:32 UTC · ответ · ❤0 — @web3coinanalyst Fair point Unless it’s not priced in? — https://x.com/0xSammy/status/2128437243748680059
+- 12-03 10:36 UTC · ответ · ❤1 — @Aizcalibur 💯 — https://x.com/0xSammy/status/2128438132727308672
+- 12-03 10:36 UTC · ответ · ❤1 — @RichardPtardio Bring back the FAX — https://x.com/0xSammy/status/2128438238998303068
+- 12-03 10:36 UTC · репост · ❤0 — RT @VitalikButerin: I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting w… — https://x.com/0xSammy/status/2128438300943990962
+- 12-03 10:37 UTC · цитата · ❤7 — 🎯 https://t.co/fTE4WcJK9Q — https://x.com/0xSammy/status/2128438363523055881
+- 12-03 11:02 UTC · ответ · ❤1 — @Cryptoinsightuk Wild — https://x.com/0xSammy/status/2128444788383072306
+- 12-03 11:02 UTC · ответ · ❤0 — @tdkimber Yeah like “I’m in the know and you’re not” — https://x.com/0xSammy/status/2128444856624468459
+- 12-03 11:03 UTC · ответ · ❤1 — @JolyOnChain 💯 How you doing ser, been a while! — https://x.com/0xSammy/status/2128444946097328276
+- 12-03 11:03 UTC · ответ · ❤1 — @AKamvisis 💯 — https://x.com/0xSammy/status/2128445043757449623
+- 12-03 11:03 UTC · ответ · ❤1 — @lorenzoxbt Amen — https://x.com/0xSammy/status/2128445079694213387
+- 12-03 11:05 UTC · ответ · ❤1 — @Maziiiarkrm Yeah seems to be the classic vague post scaremonger to funnel eye balls — https://x.com/0xSammy/status/2128445553126367572
+- 12-03 11:35 UTC · ответ · ❤0 — @Deebs_DeFi wild — https://x.com/0xSammy/status/2128453190362489311
+- 12-03 13:32 UTC · репост · ❤0 — RT @mert: cloudflare ceo: it's over cloudflare ceo: it's worse than over cloudflare ceo: nah, it's not all that doom. there's time. just… — https://x.com/0xSammy/status/2128482437449806086
+- 12-03 13:33 UTC · цитата · ❤1 — Narrator: it was indeed incredibly careless https://t.co/jkDxIoMOiH — https://x.com/0xSammy/status/2128482641867645228
+- 12-03 13:40 UTC · ответ · ❤1 — @blockgraze 🎯 — https://x.com/0xSammy/status/2128484446655640063
+- 12-03 13:42 UTC · ответ · ❤1 — @that1618guy Time to scan your eye balls for WLD token — https://x.com/0xSammy/status/2128485086425403758
+- 12-03 13:45 UTC · репост · ❤0 — RT @syphfenix: Quick reality check on the quantum panic after Cloudflare's warning: Yes, Anthropic poked at lattice math in a theoretical… — https://x.com/0xSammy/status/2128485663842693408
+- 12-03 14:25 UTC · ответ · ❤0 — @that1618guy You pay the photographer for that — https://x.com/0xSammy/status/2128495805963411899
+- 12-03 14:28 UTC · цитата · ❤1 — Insane value destruction from this post: https://t.co/JEEpWFjy3H — https://x.com/0xSammy/status/2128496655863599334
+- 12-03 14:28 UTC · ответ · ❤1 — @lokithebird Inevitable Check his trades — https://x.com/0xSammy/status/2128496716014047644
+- 12-03 16:11 UTC · цитата · ❤89 — Set your bids ladies and gentlemen, GCR has spoken This could be a life changing opportunity to get in at new astronomically low levels https://t.co/Yn85PWZkht https://t.co/2sRrPPfF83 — https://x.com/0xSammy/status/2128522577048162529
+- 12-03 16:17 UTC · ответ · ❤1 — @0xMav Covid renaissance — https://x.com/0xSammy/status/2128523939840463125
+- 12-03 16:21 UTC · ответ · ❤1 — @lokithebird Floor everything and buy NET puts — https://x.com/0xSammy/status/2128524998134607919
+- 12-03 16:24 UTC · репост · ❤0 — RT @TimDraper: Fear is the mind killer. Buying opportunity? #bitcoin . Quantum technology will first be used to protect your Bitcoin before… — https://x.com/0xSammy/status/2128525829722484782
+- 12-03 16:27 UTC · репост · ❤0 — RT @KhalaResearch: Cloudflare’s CEO is vagueposting about an encryption threat while urging everyone to upgrade Quite the way to remind pe… — https://x.com/0xSammy/status/2128526653911609710
+- 12-03 16:31 UTC · цитата · ❤28 — Cloudflare’s CEO saying they’ve been briefed but can’t share the details is completely reckless vagueposting Whatever sits behind the warning, it puts the infra protecting our digital lives firmly in  — https://x.com/0xSammy/status/2128527560296612308
+- 12-03 16:33 UTC · цитата · ❤34 — Privacy season imminent? Insane timing https://t.co/LtBfDiyRG9 https://t.co/Cu4ZkACcuJ — https://x.com/0xSammy/status/2128527960147898474
+- 12-03 16:34 UTC · ответ · ❤1 — @GianTheRios Prolly crime as he takes the BTC short he’s been insanely vocal about — https://x.com/0xSammy/status/2128528284376076461
+- 12-03 16:37 UTC · ответ · ❤1 — @intern_multipli 🙂 — https://x.com/0xSammy/status/2128529037584904693
+- 12-03 16:40 UTC · репост · ❤0 — RT @KhalaResearch: Read the full report here: https://t.co/YiOSYDq2Wc — https://x.com/0xSammy/status/2128529734141358554
+- 12-03 16:54 UTC · цитата · ❤1 — Privacy season? https://t.co/Cu4ZkACcuJ — https://x.com/0xSammy/status/2128533237991670072
+- 12-03 17:00 UTC · ответ · ❤3 — @standotsui Digital versions of them? — https://x.com/0xSammy/status/2128534976119583173
+- 12-03 17:03 UTC · ответ · ❤2 — @0xRacist Shouting into the void they be — https://x.com/0xSammy/status/2128535499241611543
+- 12-03 17:03 UTC · ответ · ❤1 — @Trenchofsol @tacitfi Will take a look — https://x.com/0xSammy/status/2128535603121938782
+- 12-03 17:12 UTC · ответ · ❤0 — @sytaylor Truly is the grapevine News channels don’t seem to report half the stuff that’s pretty material or when they do it’s weeks after the event — https://x.com/0xSammy/status/2128537870365606261
+- 12-03 19:07 UTC · ответ · ❤0 — @lokithebird NFT Capital about to be deployed — https://x.com/0xSammy/status/2128566759871725622
+- 12-03 19:07 UTC · репост · ❤0 — RT @monitalan: More from @0xSammy https://t.co/0XlxxbqIDR — https://x.com/0xSammy/status/2128566850321867012
+- 12-03 20:08 UTC · ответ · ❤1 — @Grantblocmates lmao insane — https://x.com/0xSammy/status/2128582201218408566
+- 12-03 21:45 UTC · ответ · ❤1 — @inversebrah 2028? We skip a year? — https://x.com/0xSammy/status/2128606639880393067
+- 12-03 21:51 UTC · ответ · ❤1 — @inversebrah US politics over my head — https://x.com/0xSammy/status/2128608022742389122
+- 12-03 21:52 UTC · репост · ❤0 — RT @muneeb: My analysis of the crypto situation: - Ignore the earlier Anthropic papers. They were a nothing burger. The real issue was dis… — https://x.com/0xSammy/status/2128608415782261169
+- 12-03 22:20 UTC · ответ · ❤0 — @mert He also published it on linkedin — https://x.com/0xSammy/status/2128615428289106073
+- 12-03 22:21 UTC · репост · ❤0 — RT @mononautical: i’m scared of AI breaking cryptography, so i’m gonna move all my money out of Bitcoin (trillion-dollar bug bounty, unclai… — https://x.com/0xSammy/status/2128615734024560856
+- 12-03 22:33 UTC · ответ · ❤0 — @holdupalight_ you can't GO to work it's all wfh now, but you work longer hours, move less and save the company rental costs — https://x.com/0xSammy/status/2128618712005529636
+
+### @zeuuss_01 — 1
+- 12-04 01:10 UTC · цитата · ❤0 — F*CKING GENIUS... this samurai duel looks like a 100M views video 🤯 it's 16 seconds, made with Seedance 2.5 on Higgsfield → a purple flower field under a cherry tree → straw-hat ronin vs a swordsman i — https://x.com/zeuuss_01/status/2128658135820673236
+
+### @CryptoInsightsX — 3
+- 12-03 12:52 UTC · пост · ❤2 — Please stop !!! bitcoin:native https://t.co/L4aIPiSoxm — https://x.com/CryptoInsightsX/status/2128472421800067177
+- 12-03 13:01 UTC · репост · ❤0 — RT @naiivememe: https://t.co/6TvxGygE3u — https://x.com/CryptoInsightsX/status/2128474590284591455
+- 12-03 13:18 UTC · репост · ❤0 — RT @durov: At Telegram, we never stop evolving. https://t.co/OkrA5w7WQH — https://x.com/CryptoInsightsX/status/2128479092219818155
+
+### @andrewtalksdefi — 91
+- 12-03 07:31 UTC · ответ · ❤0 — @JunoCrypto3 @perptools Bringing real efficiency into trading — https://x.com/andrewtalksdefi/status/2128391620378710090
+- 12-03 07:31 UTC · ответ · ❤1 — @juliadziesinska Gm Julia — https://x.com/andrewtalksdefi/status/2128391759600431146
+- 12-03 07:32 UTC · ответ · ❤0 — @TeGaReXx Morning Rex — https://x.com/andrewtalksdefi/status/2128391803120300360
+- 12-03 07:33 UTC · ответ · ❤0 — @simcarrd Gm Slimzy — https://x.com/andrewtalksdefi/status/2128392097564868658
+- 12-03 07:43 UTC · ответ · ❤0 — @EhDhizy Gm Creek — https://x.com/andrewtalksdefi/status/2128394696401543583
+- 12-03 07:44 UTC · ответ · ❤0 — @BeeFarig Gm Farig — https://x.com/andrewtalksdefi/status/2128394962480087184
+- 12-03 08:02 UTC · ответ · ❤0 — @LePro_1 Gm Lepro — https://x.com/andrewtalksdefi/status/2128399425483804675
+- 12-03 08:41 UTC · ответ · ❤1 — @Web3Niels Gm Niels — https://x.com/andrewtalksdefi/status/2128409366827340166
+- 12-03 10:00 UTC · репост · ❤0 — RT @andrewtalksdefi: I'm getting bullish on $HYPE. After the recent pullback, $HYPE is showing signs of recovery, with a bullish divergenc… — https://x.com/andrewtalksdefi/status/2128429040088363281
+- 12-03 13:11 UTC · ответ · ❤0 — @OzzyChina Gm Ozzy — https://x.com/andrewtalksdefi/status/2128477291327971609
+- 12-03 13:12 UTC · ответ · ❤1 — @H1TMAN_ I think saylor is gonna buy more. — https://x.com/andrewtalksdefi/status/2128477507737260149
+- 12-03 13:17 UTC · ответ · ❤1 — @elonmusk Elon fuding BTC is so unreal. — https://x.com/andrewtalksdefi/status/2128478683501387845
+- 12-03 14:16 UTC · ответ · ❤2 — @Kalshi That's alot — https://x.com/andrewtalksdefi/status/2128493701718561247
+- 12-03 14:30 UTC · ответ · ❤12 — @saylor Believe in something, stay bullish 💪 — https://x.com/andrewtalksdefi/status/2128497136631255244
+- 12-03 14:36 UTC · пост · ❤67 — I’ve bought every dip bro. Wen Moon😔 https://t.co/OqvTSTYFEf — https://x.com/andrewtalksdefi/status/2128498615614144565
+- 12-03 14:47 UTC · ответ · ❤1 — @WatcherGuru Who's selling?? https://t.co/Kd3izH70PT — https://x.com/andrewtalksdefi/status/2128501326996705478
+- 12-03 14:49 UTC · ответ · ❤0 — @WatcherGuru In CZ we believe — https://x.com/andrewtalksdefi/status/2128501880602902750
+- 12-03 15:07 UTC · ответ · ❤1 — @WatcherGuru Stay Safu ✌️ — https://x.com/andrewtalksdefi/status/2128506533034246537
+- 12-03 15:13 UTC · ответ · ❤1 — @Defi_Scribbler Quantum crisis — https://x.com/andrewtalksdefi/status/2128507838854996037
+- 12-03 15:27 UTC · ответ · ❤1 — @durov Did someone hack his account?? — https://x.com/andrewtalksdefi/status/2128511419637534962
+- 12-03 15:29 UTC · ответ · ❤1 — @mrbrown_nft Best time to buy — https://x.com/andrewtalksdefi/status/2128511927370559674
+- 12-03 16:31 UTC · ответ · ❤0 — @Real_TShelby So many exploits this year — https://x.com/andrewtalksdefi/status/2128527458399846844
+- 12-03 16:34 UTC · ответ · ❤0 — @RealJackPoor Gm Jack — https://x.com/andrewtalksdefi/status/2128528227425472690
+- 12-03 16:49 UTC · ответ · ❤1 — @Derick_Connect We’re here to stay — https://x.com/andrewtalksdefi/status/2128532058762780999
+- 12-03 16:50 UTC · ответ · ❤0 — @Lhzzr We try again next year — https://x.com/andrewtalksdefi/status/2128532426909757790
+- 12-03 18:41 UTC · ответ · ❤6 — @WatcherGuru Time to ape…. — https://x.com/andrewtalksdefi/status/2128560358277206030
+- 12-04 04:59 UTC · ответ · ❤1 — @H1TMAN_ Gm Fam, happy friday.. — https://x.com/andrewtalksdefi/status/2128715766950203593
+- 12-04 04:59 UTC · ответ · ❤1 — @dezydank Gm Dezydank — https://x.com/andrewtalksdefi/status/2128715824852595036
+- 12-04 04:59 UTC · ответ · ❤0 — @KongBTC Gm Kong — https://x.com/andrewtalksdefi/status/2128715916821045315
+- 12-04 05:01 UTC · ответ · ❤1 — @Heyy_Alvi Gm Alvi — https://x.com/andrewtalksdefi/status/2128716383991017765
+- 12-04 05:02 UTC · ответ · ❤2 — @WatcherGuru Let's make BTC great again — https://x.com/andrewtalksdefi/status/2128716547736658313
+- 12-04 05:02 UTC · ответ · ❤0 — @JunoCrypto3 Gm Juno — https://x.com/andrewtalksdefi/status/2128716608176627818
+- 12-04 05:04 UTC · ответ · ❤1 — @WatcherGuru What if satoshi is one step ahead already?. — https://x.com/andrewtalksdefi/status/2128716974557479013
+- 12-04 05:06 UTC · ответ · ❤0 — @Real_TShelby Career growth starts with understanding where you are and what you need to improve. — https://x.com/andrewtalksdefi/status/2128717537856618727
+- 12-04 05:34 UTC · репост · ❤0 — RT @andrewtalksdefi: Bitcoin has a habit of repeating history. Every cycle follows a familiar pattern: - BTC rallies to new highs. - A maj… — https://x.com/andrewtalksdefi/status/2128724587999604860
+- 12-04 05:34 UTC · ответ · ❤1 — @Derick_Connect Gm Derick — https://x.com/andrewtalksdefi/status/2128724630265635113
+- 12-04 05:35 UTC · ответ · ❤1 — @mr_ferdiansah Gm Ferdi — https://x.com/andrewtalksdefi/status/2128724730836623481
+- 12-04 05:35 UTC · ответ · ❤0 — @Lukechu997 Gm Champ — https://x.com/andrewtalksdefi/status/2128724876135481659
+- 12-04 05:48 UTC · ответ · ❤0 — @0xaegon_nft Gm Aegon — https://x.com/andrewtalksdefi/status/2128728047729700976
+- 12-04 06:00 UTC · ответ · ❤0 — @Akanimo_dx @quipnetwork Quips keeps leveling up — https://x.com/andrewtalksdefi/status/2128731055825867104
+- 12-04 06:01 UTC · ответ · ❤0 — @Wilsonpablo108 Primus is building something truly special here — https://x.com/andrewtalksdefi/status/2128731424425648332
+- 12-04 06:01 UTC · ответ · ❤0 — @0xHedCrypto Gm Hed — https://x.com/andrewtalksdefi/status/2128731460668420431
+- 12-04 06:02 UTC · ответ · ❤0 — @Akanimo_dx Love what they’re building here — https://x.com/andrewtalksdefi/status/2128731544198008837
+- 12-04 06:02 UTC · ответ · ❤0 — @LaxmiWeb3 @perptools @OrderlyNetwork Valuable insight right here — https://x.com/andrewtalksdefi/status/2128731619791880680
+- 12-04 06:03 UTC · ответ · ❤0 — @StevenAscher AI is moving from assisting people to actually getting things done. — https://x.com/andrewtalksdefi/status/2128731846296904163
+- 12-04 06:03 UTC · ответ · ❤0 — @RSami007 Gm Sami — https://x.com/andrewtalksdefi/status/2128731890849112295
+- 12-04 06:04 UTC · ответ · ❤0 — @EyoAugusti73181 @teneo_protocol Definitely keeping Teneo on my radar. — https://x.com/andrewtalksdefi/status/2128732149750677685
+- 12-04 06:05 UTC · ответ · ❤1 — @limpong1 Btc need to bounce back real quick.. — https://x.com/andrewtalksdefi/status/2128732458992427495
+- 12-04 06:06 UTC · ответ · ❤0 — @e4ma_officiall @primus_labs Primus is building something truly different here — https://x.com/andrewtalksdefi/status/2128732576009613676
+- 12-04 06:07 UTC · ответ · ❤0 — @FuryMetaa Billions lost to hacks is a serious problem. Better security is non-negotiable. — https://x.com/andrewtalksdefi/status/2128732830511268195
+- 12-04 06:08 UTC · ответ · ❤0 — @helenvn88 @Acurast @NousResearch Acurast is making decentralized compute more practical. — https://x.com/andrewtalksdefi/status/2128733134607052976
+- 12-04 06:08 UTC · ответ · ❤0 — @OzzyChina Gm Ozzy — https://x.com/andrewtalksdefi/status/2128733167578132536
+- 12-04 06:08 UTC · ответ · ❤1 — @OvoOnoETH @Other_Worlders Gm Fren — https://x.com/andrewtalksdefi/status/2128733202336424109
+- 12-04 06:08 UTC · ответ · ❤0 — @tgd_duu Good morning fam — https://x.com/andrewtalksdefi/status/2128733272092057747
+- 12-04 06:17 UTC · пост · ❤22 — Quantum computing is another fear surrounding Bitcoin. The concern is that future quantum computers could break the cryptography protecting BTC wallets. But current technology is nowhere near that lev — https://x.com/andrewtalksdefi/status/2128735464643326114
+- 12-04 06:17 UTC · ответ · ❤0 — @mahsa_tin Gm Mahsa — https://x.com/andrewtalksdefi/status/2128735470029038056
+- 12-04 06:18 UTC · ответ · ❤0 — @MtroX207 Gm MtroX — https://x.com/andrewtalksdefi/status/2128735575905886323
+- 12-04 06:20 UTC · ответ · ❤0 — @francinemeta Gm Francine — https://x.com/andrewtalksdefi/status/2128736174160179388
+- 12-04 06:20 UTC · ответ · ❤1 — @selor Gm Selor — https://x.com/andrewtalksdefi/status/2128736227943932397
+- 12-04 06:20 UTC · ответ · ❤0 — @hellerincrypto Gm heller — https://x.com/andrewtalksdefi/status/2128736253524742594
+- 12-04 06:21 UTC · ответ · ❤0 — @jaouad2d Gm Jaouad — https://x.com/andrewtalksdefi/status/2128736313520120049
+- 12-04 06:22 UTC · ответ · ❤0 — @Krisbee Absolutely. — https://x.com/andrewtalksdefi/status/2128736705272557819
+- 12-04 06:23 UTC · ответ · ❤1 — @0xdavid55 Good morning David — https://x.com/andrewtalksdefi/status/2128736844929978730
+- 12-04 06:24 UTC · ответ · ❤0 — @GenuineDegen Time to connect — https://x.com/andrewtalksdefi/status/2128737268059746498
+- 12-04 06:24 UTC · ответ · ❤0 — @ItsEshOnX Gm Esh — https://x.com/andrewtalksdefi/status/2128737299118608701
+- 12-04 06:25 UTC · ответ · ❤0 — @Victorerick001 Gm Victor — https://x.com/andrewtalksdefi/status/2128737364289708370
+- 12-04 06:25 UTC · ответ · ❤1 — @BR4ted Good morning fren — https://x.com/andrewtalksdefi/status/2128737424926707816
+- 12-04 06:25 UTC · ответ · ❤1 — @Victorxbt1 Gm Victor — https://x.com/andrewtalksdefi/status/2128737476059553893
+- 12-04 06:28 UTC · ответ · ❤0 — @princeNFA @termix_ai Termix is here to make real impact — https://x.com/andrewtalksdefi/status/2128738302056362083
+- 12-04 06:29 UTC · ответ · ❤0 — @zondaxx Thanks for sharing — https://x.com/andrewtalksdefi/status/2128738510010032273
+- 12-04 06:31 UTC · ответ · ❤0 — @mizan_717 Gm Mizan — https://x.com/andrewtalksdefi/status/2128738853460570168
+- 12-04 06:31 UTC · ответ · ❤1 — @JordanOnChain Gm Jordan — https://x.com/andrewtalksdefi/status/2128738954694234534
+- 12-04 06:32 UTC · ответ · ❤0 — @justinsuntron Amazing.. — https://x.com/andrewtalksdefi/status/2128739150937378910
+- 12-04 06:32 UTC · ответ · ❤0 — @DMLDeFi Gm DML — https://x.com/andrewtalksdefi/status/2128739215768801460
+- 12-04 06:33 UTC · ответ · ❤0 — @tgd_duu Good luck fam — https://x.com/andrewtalksdefi/status/2128739351798440254
+- 12-04 06:33 UTC · ответ · ❤2 — @keenn_eth Gm Kenn — https://x.com/andrewtalksdefi/status/2128739436942762242
+- 12-04 06:36 UTC · ответ · ❤2 — @SolAndrew_ Gm Andrew — https://x.com/andrewtalksdefi/status/2128740309399973982
+- 12-04 06:41 UTC · ответ · ❤0 — @Monothiez Gm Gm — https://x.com/andrewtalksdefi/status/2128741506299158591
+- 12-04 06:49 UTC · ответ · ❤0 — @rar3clover @termix_ai Agent-to-agent collaboration is where things get really interesting. — https://x.com/andrewtalksdefi/status/2128743384063909896
+- 12-04 06:49 UTC · ответ · ❤9 — @0xSofiya Good morning Sofiya — https://x.com/andrewtalksdefi/status/2128743539823591900
+- 12-04 06:49 UTC · ответ · ❤1 — @Web3Erfann @IThinkItsArt Morning Erfan — https://x.com/andrewtalksdefi/status/2128743603715428462
+- 12-04 06:50 UTC · ответ · ❤0 — @dezydank @KaitoAI @primus_labs Primus is building something truly special here — https://x.com/andrewtalksdefi/status/2128743737362678187
+- 12-04 06:52 UTC · ответ · ❤0 — @Real_TShelby @meetmotes Identity, execution, and settlement all need to be quantum-ready. Solid thinking. — https://x.com/andrewtalksdefi/status/2128744173905834294
+- 12-04 06:53 UTC · ответ · ❤1 — @nftbotx Gm Fam — https://x.com/andrewtalksdefi/status/2128744409797701984
+- 12-04 06:53 UTC · ответ · ❤0 — @chiragxik76787 Gm Embero — https://x.com/andrewtalksdefi/status/2128744516395905484
+- 12-04 06:54 UTC · ответ · ❤0 — @Dany_Crypto1 @primus_labs Primus is here to make real impact. — https://x.com/andrewtalksdefi/status/2128744785074614277
+- 12-04 06:55 UTC · ответ · ❤0 — @tvbzify Gm Tab — https://x.com/andrewtalksdefi/status/2128745065723961371
+- 12-04 07:03 UTC · ответ · ❤2 — @Krisbee @IThinkItsArt Gm Fam, happy friday — https://x.com/andrewtalksdefi/status/2128746908545962338
+- 12-04 07:03 UTC · ответ · ❤0 — @Sasuke101v Morning Sasuke — https://x.com/andrewtalksdefi/status/2128747038854566022
+- 12-04 07:03 UTC · ответ · ❤1 — @SebyCore Gm Seby — https://x.com/andrewtalksdefi/status/2128747095309848614
+- 12-04 07:07 UTC · ответ · ❤1 — @KongBTC Press release is just causing Fud — https://x.com/andrewtalksdefi/status/2128748030870339611
+
+### @lookonchain — 25
+- 12-03 08:07 UTC · цитата · ❤95 — James Fickel(@jamesfickel), who previously lost ~25K $ETH($40M now) on long ETH/BTC, deposited 15,074 $ETH ($23.78M) into #CoinbasePrime 1 hour ago. https://t.co/OcGk8UQ0YD https://t.co/sbTuloWrYJ htt — https://x.com/lookonchain/status/2128400710442365384
+- 12-03 08:12 UTC · цитата · ❤459 — Another 6 miner wallets holding a total of 300 $BTC ($16.83M) have woken up after nearly 17 years of dormancy! https://t.co/3WidUPGjPr https://t.co/fd55Ck5PG2 — https://x.com/lookonchain/status/2128401900634775936
+- 12-03 08:19 UTC · пост · ❤255 — Whale "bc1q7g" just deposited a total of 4,501 $BTC ($252.8M) into #FalconX and #Binance. https://t.co/miN7vYEWC1 https://t.co/FFLYCWh14R — https://x.com/lookonchain/status/2128403828462739828
+- 12-03 10:20 UTC · цитата · ❤873 — While many are panic-selling, Abraxas Capital is buying the dip again, adding another 1,000 $BTC ($52.98M)! During the previous market downturn, Abraxas Capital accumulated 21,520 $BTC ($1.285B) at an — https://x.com/lookonchain/status/2128434184184275211
+- 12-03 10:34 UTC · цитата · ❤122 — Aguila Trades (@AguilaTrades) made another 12 trades in just 2 hours, with a win rate of only 25%. He's now down to less than $8K in his account. https://t.co/wtsuFomu5x https://t.co/JVSpkeY375 — https://x.com/lookonchain/status/2128437707881988513
+- 12-03 12:04 UTC · пост · ❤487 — 7 Siblings, known for buying the dip during market crashes, are back again! Over the past 2 hours, they bought 11,392 $ETH ($17.36M) at $1,524. https://t.co/RTbNoZje7P https://t.co/LBN3wLHFN0 — https://x.com/lookonchain/status/2128460304581562674
+- 12-03 12:41 UTC · пост · ❤543 — JUST IN: The #EthereumFoundation-linked wallet (0x5CBC) dumped another 2,800 $ETH ($4.2M) at $1,501 in the past 25 minutes. https://t.co/d84lv1SQRT https://t.co/oaNIT23dM6 — https://x.com/lookonchain/status/2128469774879568347
+- 12-03 13:09 UTC · цитата · ❤449 — Another #Bitcoin OG wallet "1KEBcw" just moved all 555.556 $BTC ($28.38M) after over 13 years of dormancy! https://t.co/SeALuES2Ak https://t.co/kc1Cz9wP0k https://t.co/XZDmtMAOdY — https://x.com/lookonchain/status/2128476705161679098
+- 12-03 13:38 UTC · пост · ❤163 — Two wallets (possibly belonging to the same whale) bought the dip, spending 18.17M $DAI to buy 11,991 $ETH at $1,515. https://t.co/BKDN7vRdwY https://t.co/tAb4cuzPS6 https://t.co/ANwX21FowG — https://x.com/lookonchain/status/2128484001300230361
+- 12-03 13:39 UTC · пост · ❤108 — Dec 3 Update: #Bitcoin ETFs: 1D NetFlow: +4,868 $BTC(+$253.21M)🟢 7D NetFlow: -17,588 $BTC(-$914.91M)🔴 #Ethereum ETFs: 1D NetFlow: +8,180 $ETH(+$12.49M)🟢 7D NetFlow: -99,750 $ETH(-$152.32M)🔴 https://t. — https://x.com/lookonchain/status/2128484384835825738
+- 12-03 13:52 UTC · пост · ❤271 — A whale who previously bought 736 $BTC ($52.12M) at $70,776 deposited 500 $BTC ($25.54M) into #Binance to cut his losses. He's now down over $14M! https://t.co/PPbFU5CVp9 https://t.co/ZYcKWNiV1e — https://x.com/lookonchain/status/2128487519776014369
+- 12-03 14:52 UTC · пост · ❤306 — Trump Media just moved 481.3 $BTC($25.49M) out. https://t.co/b8FnEmGpPh https://t.co/WAKc84kNlf — https://x.com/lookonchain/status/2128502694356955396
+- 12-03 14:56 UTC · пост · ❤89 — Note that https://t.co/VxvlQCUn7f unlocked 12.5M $O ($9.07M) 3 days ago and keeps selling these tokens! So far, 673,210 $O has been sold for 359,396 $USDT, with 11.83M $O ($6.37M now) remaining. https — https://x.com/lookonchain/status/2128503663668965442
+- 12-03 15:15 UTC · пост · ❤182 — Ethereum OG 0x02e4 deposited 7,340 $ETH ($11.43M) into Coinbase after over 8 years of dormancy! He bought 7,340 $ETH (total cost: $213K) at an average price of $29 between 2015 and 2018. At the peak,  — https://x.com/lookonchain/status/2128508391064826318
+- 12-04 01:39 UTC · пост · ❤133 — In the past 24 hours, 329,025 traders got liquidated for a total of $2.81B, making it one of the top 10 liquidation events in crypto history! https://t.co/NOSh8TO3mO https://t.co/uiPqzp8FuJ — https://x.com/lookonchain/status/2128665530508939631
+- 12-04 02:15 UTC · пост · ❤158 — A wallet linked to Lido co-founder and early Ethereum investor @Lomashuk dumped 36,274 $stETH ($58.88M) in the past 4 hours. The wallet sold 20,000 $stETH ($32.46M) through #Wintermute and another 16, — https://x.com/lookonchain/status/2128674555548086545
+- 12-04 02:53 UTC · цитата · ❤64 — Two more wallets possibly linked to @Lomashuk sold 11,162 $stETH ($17.91M) and 7,277 $ETH ($11.35M). https://t.co/u66VNZh5q1 https://t.co/CzN60iF7SF https://t.co/Rxk9aZpRBo https://t.co/0LvbrsmNeP — https://x.com/lookonchain/status/2128684036063445322
+- 12-04 03:11 UTC · пост · ❤191 — This is the unluckiest trader I've ever seen! Just 2 trades, both fully liquidated, with a total loss of $10.26M. In February, he went long on 10,000 $ETH ($18.8M) and got fully liquidated in just 3 d — https://x.com/lookonchain/status/2128688517123576093
+- 12-04 03:30 UTC · пост · ❤258 — A hacker is buying the $ETH dip! An unknown hacker sold 3,080 $ETH ($11.64M) at $3,780 a year ago and bought back 7,137 $ETH ($11.57M) at $1,621 just 10 hours ago. Sold high and bought low — this hack — https://x.com/lookonchain/status/2128693281748090966
+- 12-04 05:00 UTC · цитата · ❤64 — Trader 0x4cee, who previously made $3.66M by buying $ETH low and selling high, just deposited 12,700 $ETH ($20.11M) into #Binance. He bought 25,564 $ETH ($60.87M) at an average price of $2,381 in Sept — https://x.com/lookonchain/status/2128716073034035585
+- 12-04 05:39 UTC · цитата · ❤117 — Whales keep accumulating $ZEC! Another 3 newly created wallets withdrew a total of 9,189 $ZEC ($7.79M) from #Wintermute and #Binance. https://t.co/FxuI9yeAfw https://t.co/JJeN17At0H https://t.co/4Oq3U — https://x.com/lookonchain/status/2128725782562509215
+- 12-04 06:14 UTC · пост · ❤172 — A whale holding 16,350 $BTC ($874M) deposited 1,000 $BTC ($53.45M) into #Coinbase. https://t.co/ROEd0cxxue https://t.co/kSdzlZzWlT — https://x.com/lookonchain/status/2128734544358683113
+- 12-04 06:23 UTC · репост · ❤0 — RT @binji_x: This is not the EF’s address. Besides, the EF only owns ~0.1% of ETH, this asset is actually decentralized unlike your 50% f… — https://x.com/lookonchain/status/2128737040066076846
+- 12-04 06:27 UTC · цитата · ❤46 — Clarification: According to @binji_x, wallet 0x5CBC does not belong to the #EthereumFoundation. https://t.co/0DdqDDp1q7 — https://x.com/lookonchain/status/2128738024209195464
+- 12-04 06:32 UTC · пост · ❤160 — LATEST: Over the past 26 hours, 61 Bitcoin miner wallets holding a total of 3,050 $BTC ($158.2M) have woken up after 16–17 years of dormancy! https://t.co/DENEjoSndz https://t.co/sa8BEQDcWi — https://x.com/lookonchain/status/2128739156381913258
+
+### @zachxbt — 0
+Постов в окне нет.
+
+### @DegenerateNews — 38
+- 12-03 09:51 UTC · пост · ❤116 — 📉 BREAKING: $BTC DIPS BELOW $54,000 https://t.co/WlEYRR1Jmu — https://x.com/DegenerateNews/status/2128426839978951144
+- 12-03 10:03 UTC · пост · ❤114 — 📉 BREAKING: $HYPE FALLS BELOW $60 https://t.co/k71WzyiwcV — https://x.com/DegenerateNews/status/2128429958900941180
+- 12-03 10:05 UTC · пост · ❤94 — 📉 NEW: $SOL DROPS 10% IN 24 HOURS TO $65.11 https://t.co/GRMiu23tnS — https://x.com/DegenerateNews/status/2128430400103997457
+- 12-03 10:11 UTC · пост · ❤166 — 📉 NEW: $BTC DROPS TO $52,103 - 58.71% BELOW ITS $126,198 ATH IT'S BACK AT $53,607 - DOWN 10.12% IN 24 HOURS https://t.co/VCBRE3o1fQ — https://x.com/DegenerateNews/status/2128431808043708446
+- 12-03 10:48 UTC · пост · ❤57 — 📉 NEW: $WLFI HITS $0.01185 - 97.43% BELOW ITS $0.46 ATH https://t.co/eiEzbxiu92 — https://x.com/DegenerateNews/status/2128441314257854777
+- 12-03 10:56 UTC · пост · ❤49 — 👀 NEW: ABRAXAS CAPITAL WALLET WITHDRAWS 1,000 $BTC ($53.2M) FROM KRAKEN IT PULLED 21,520 BTC FROM KRAKEN AND BINANCE BETWEEN NOV 20 AND NOV 27 https://t.co/ZVZMXtUoVF — https://x.com/DegenerateNews/status/2128443293558051107
+- 12-03 12:00 UTC · пост · ❤34 — 📉 NEW: $XMR DROPS 12.85% IN 24 HOURS TO $338.81 - 57.59% BELOW ITS $798.91 ATH https://t.co/gsL1BkGnXy — https://x.com/DegenerateNews/status/2128459272195657925
+- 12-03 12:06 UTC · пост · ❤60 — 📊 NEW: ON-CHAIN DATA FIRM @cryptoquant_com CEO @ki_young_ju SAYS $BTC "JUST HIT ITS REALIZED PRICE" REALIZED PRICE IS THE AVERAGE PRICE AT WHICH ALL BTC LAST MOVED ON-CHAIN - A ROUGH GAUGE OF HOLDERS' — https://x.com/DegenerateNews/status/2128460747042910383
+- 12-03 12:15 UTC · пост · ❤149 — 📉 BREAKING: $BTC DROPS BELOW $52,000 FOR THE FIRST TIME SINCE AUG 2024 - 58.97% BELOW ITS $126,198 ATH https://t.co/Ij1i8wGX5Z — https://x.com/DegenerateNews/status/2128463074004771244
+- 12-03 12:25 UTC · пост · ❤70 — 📉 BREAKING: $ETH DROPS BELOW $1,500 FOR THE FIRST TIME SINCE APRIL 2025 - 69.80% BELOW ITS $4,953.73 ATH https://t.co/0rUUcTJCgO — https://x.com/DegenerateNews/status/2128465598871212066
+- 12-03 12:53 UTC · пост · ❤78 — 📉 BREAKING: $BTC DROPS BELOW $51,000 FOR THE FIRST TIME SINCE AUG 2024 - 59.64% BELOW ITS $126,198 ATH https://t.co/3sBNQyRSKj — https://x.com/DegenerateNews/status/2128472695759106108
+- 12-03 13:20 UTC · пост · ❤56 — 🚨 NEW: WALLET FUNDED THREE HOPS BACK FROM AN ETHEREUM FOUNDATION ADDRESS SELLS 3,300 $ETH FOR 4.95M USDS BETWEEN 12:13 AND 12:56 UTC TODAY THE FUNDING TRAIL STARTS AT A 2015 ETHEREUM FOUNDATION WALLET — https://x.com/DegenerateNews/status/2128479589424943249
+- 12-03 13:34 UTC · пост · ❤67 — 📈 NEW: $STRK AND $ALGO JUMP OVER 30% IN 24 HOURS - TOP 2 GAINERS IN THE TOP 100 BY MARKET CAP 92 OF THE TOP 100 TOKENS ARE DOWN TODAY - STRK IS STILL 99% BELOW ITS ATH AND ALGO 96.78% https://t.co/SiK — https://x.com/DegenerateNews/status/2128483122690105802
+- 12-03 13:51 UTC · пост · ❤87 — 🎢 NEW: HYPERLIQUID TRADER CLOSES A 1,000 $BTC SHORT AFTER 4 MINUTES FOR A $702K LOSS - THEN FLIPS TO A $55.3M LONG AT 15X IT HAD CLOSED A 950 BTC SHORT FOR A $1.02M PROFIT EARLIER TODAY https://t.co/x — https://x.com/DegenerateNews/status/2128487393384894829
+- 12-03 13:57 UTC · пост · ❤92 — 🗣️ NEW: TRON FOUNDER @justinsuntron SAYS "THE MARKET HAS OVERREACTED TO RECENT AI ADVANCES IN CRYPTOGRAPHY" HE SAYS EXISTING CRYPTOGRAPHIC TOOLS ARE "SUFFICIENT TO KEEP EVERYTHING SECURE FOR THE NEXT  — https://x.com/DegenerateNews/status/2128488892001038728
+- 12-03 14:05 UTC · пост · ❤135 — 🗣️ NEW: SOLANA CO-FOUNDER @toly SAYS "FUNDAMENTALLY CRYPTO IS FIGHTING THE FED" - "IF IT WASN'T PQC IT WOULD HAVE BEEN SOMETHING ELSE" @solana SAID TODAY IT WILL BRING POST-QUANTUM ASSET SECURITY TO M — https://x.com/DegenerateNews/status/2128490692871958711
+- 12-03 14:15 UTC · пост · ❤48 — 🗣️ NEW: U.S. SEN. ELIZABETH WARREN SAYS "I'M NOT GOING TO TELL ANYBODY NOT TO WORRY" WHEN ASKED ON CNBC ABOUT $BTC'S DROP AND BANK AND BROKERAGE ACCOUNTS - "I WORRY ALL THE TIME" https://t.co/yHtBPESb — https://x.com/DegenerateNews/status/2128493364957888905
+- 12-03 14:36 UTC · пост · ❤1829 — NEW: @GiganticRebirth REPLIES FOR THE FIRST TIME SINCE JAN 2025 "A YEAR FROM NOW, PEOPLE WILL MAKE JOKES ABOUT THE TIME THEY THOUGHT AI WAS GOING TO SEND US TO 0" "50K HAS INTRIGUED MANY AS A VALUE ZO — https://x.com/DegenerateNews/status/2128498644554838022
+- 12-03 14:46 UTC · пост · ❤121 — 🐋 NEW: A DORMANT $BTC WALLET MOVES ALL 555.56 BTC (~$28.56M) AFTER 13 YEARS - IT RECEIVED THE COINS ON AUG 16, 2013 THE BTC WENT TO A FRESH ADDRESS AND HASN'T HIT AN EXCHANGE https://t.co/GmX32NVOv1 — https://x.com/DegenerateNews/status/2128501153100963855
+- 12-03 14:50 UTC · пост · ❤61 — 🗣️ NEW: @binance FOUNDER @cz_binance SAYS "THERE IS NO NEED TO PANIC - THERE IS A NEED FOR ACTION" ON QUANTUM - "I EXPECT THE CRYPTO INDUSTRY WILL BE ABLE TO UPGRADE FASTER THAN TRADFI" @BNBCHAIN SAID — https://x.com/DegenerateNews/status/2128502219322388966
+- 12-03 14:59 UTC · пост · ❤85 — 📉 NEW: $BTC SEES ITS LARGEST LIQUIDATIONS IN 5 YEARS - LONG LIQUIDATIONS ON CENTRALIZED EXCHANGES TOPPED OCT 10, 2025 IN BTC TERMS - SAYS @glassnode BTC HIT $50,785 TODAY - ITS LOWEST SINCE AUG 2024 h — https://x.com/DegenerateNews/status/2128504369649729852
+- 12-03 15:06 UTC · пост · ❤70 — 🚨 NEW: @binance SAYS "THERE IS NO PUBLIC EVIDENCE" BITCOIN'S CRYPTOGRAPHY HAS BEEN BROKEN - "YOUR FUNDS ON BINANCE AND ON-CHAIN REMAIN SAFE. NO ACTION IS REQUIRED" FOUNDER @cz_binance SAID EARLIER TOD — https://x.com/DegenerateNews/status/2128506074999177513
+- 12-03 15:42 UTC · пост · ❤58 — 🐋 NEW: A DORMANT $ETH WALLET DEPOSITS 7,339.9 ETH (~$11.72M) INTO COINBASE - ITS FIRST OUTGOING TRANSFER EVER THE WALLET RECEIVED THE ETH BETWEEN FEB 2016 AND JAN 2018 https://t.co/CoonoWBBk1 — https://x.com/DegenerateNews/status/2128515271556030501
+- 12-03 15:55 UTC · пост · ❤44 — NEW: @AnthropicAI STOCK $ANT UP 7.34% SINCE ITS POST-QUANTUM STATEMENT - $BTC DOWN 8.31% ANT HIT A NEW ALL-TIME HIGH OF $121.86 TODAY https://t.co/4ieXlxUhex — https://x.com/DegenerateNews/status/2128518517364343079
+- 12-03 17:23 UTC · пост · ❤306 — 🚨 BREAKING: FORMER X HEAD OF PRODUCT @nikitabier JOINS @Starknet AS AN ADVISOR - SAYS "TIME IS RUNNING OUT TO MIGRATE TO QUANTUM-RESISTANT SECURITY" $STRK UP 47% IN 24 HOURS STARKNET'S PROOFS USE HASH — https://x.com/DegenerateNews/status/2128540610042692074
+- 12-03 17:29 UTC · пост · ❤71 — NEW: @aave APP NOW TAKES $USDC AND $USDT DEPOSITS FROM @solana WALLETS - FOUNDER @StaniKulechov CALLS IT THE "EASIEST WAY TO SAVE FOR EVERYONE" https://t.co/tKYJFpxWy8 — https://x.com/DegenerateNews/status/2128542154276614332
+- 12-03 18:17 UTC · пост · ❤217 — 🚨 BREAKING: @drakefjustin DECLARES "WE ARE IN CRYPTOGRAPHIC WAR MODE" - SAYS AI FOUND AN IMPROVED CLASSICAL ATTACK ON THE ELLIPTIC CURVE BEHIND $BTC AND $ETH WITH "NO QUANTUM COMPUTER REQUIRED" HE URG — https://x.com/DegenerateNews/status/2128554340357181466
+- 12-03 18:25 UTC · пост · ❤139 — 🚨 BREAKING: @coinbase CEO @brian_armstrong DECLARES "CODE RED" TO ACCELERATE DELIVERING POST-QUANTUM PROTECTIONS "THE MAJORITY OF THE BITCOIN WE CUSTODY IS ALREADY QUANTUM RESISTANT" COMES SAME HOUR @ — https://x.com/DegenerateNews/status/2128556123183591765
+- 12-03 19:08 UTC · пост · ❤187 — 📈 NEW: $ZEC HITS $926 - UP 18.5% IN 24 HOURS AND AT A NEW 24-HOUR HIGH https://t.co/fe2ZRllCF4 — https://x.com/DegenerateNews/status/2128567052482797812
+- 12-03 19:20 UTC · цитата · ❤14 — TETHER'S @qvac LAUNCHES VISIONPSY2 - OPEN-SOURCE VISION AI THAT RUNS FULLY OFFLINE ON YOUR PHONE 490M AND 850M MODELS, ANSWERS IN UNDER 4 SECONDS ON A GALAXY S26+ Hugging Face collection page for Visi — https://x.com/DegenerateNews/status/2128569988466319850
+- 12-03 19:28 UTC · пост · ❤153 — ⚡ NEW: @solana SAYS @anza_xyz HAS BEEN RUNNING A POST-QUANTUM PROTOTYPE CLUSTER SINCE OCTOBER - "EVERY SIGNATURE USES POST-QUANTUM CRYPTOGRAPHY" AT ~18,500 TPS NSA URGED AN "IMMEDIATE" POST-QUANTUM MO — https://x.com/DegenerateNews/status/2128571975148904762
+- 12-03 19:53 UTC · пост · ❤69 — 🐋 NEW: THE LAST 24 HOURS RANK AMONG THE BIGGEST DAYS OF LARGE-HOLDER $BTC DEPOSITS TO EXCHANGES SINCE 2023 - @glassnode SAYS ANOTHER WAVE HIT AFTER TODAY'S BOUNCE $BTC IS DOWN 13.7% IN 24 HOURS TO $51 — https://x.com/DegenerateNews/status/2128578311156637718
+- 12-04 01:05 UTC · пост · ❤52 — 📉 NEW: $WLFI FALLS BELOW $0.011 IT'S DOWN 15.5% IN 24 HOURS AND 97.6% BELOW ITS $0.46 ATH FROM SEPT 2025 https://t.co/VHStspBLSZ — https://x.com/DegenerateNews/status/2128656999206531456
+- 12-04 01:25 UTC · пост · ❤127 — 🔥 NEW: CARDANO FOUNDER @IOHK_Charles SAYS "SATOSHI'S COINS ARE GOING TO GET STOLEN" AND "BITCOIN CANNOT HANDLE THIS ATTACK" - THEN SAYS "I'M GOING TO ENJOY EVERY ONE OF THESE F***ING ORANGE MAXIS GO T — https://x.com/DegenerateNews/status/2128661890167439524
+- 12-04 01:34 UTC · пост · ❤232 — 🐋 NEW: A WALLET HOLDING BITCOIN MINED IN 2009 JUST MOVED 3,700 $BTC ($194.35M) TO A BRAND-NEW ADDRESS THE COINS COME FROM 80 BLOCK REWARDS OF 50 $BTC EACH, MINED APRIL TO JUNE 2009 - NOT SOLD, STILL U — https://x.com/DegenerateNews/status/2128664251258515825
+- 12-04 02:16 UTC · пост · ❤195 — 🚨 NEW: @VitalikButerin SAYS THE POST-QUANTUM SHIFT IS "FAIRLY SIMPLE AND NOW WELL-UNDERSTOOD" - MOST USERS "JUST NEED TO WAIT FOR THE LEANSPHINCS WALLET TO COME OUT, AND THEN SWITCH TO IT" https://t.c — https://x.com/DegenerateNews/status/2128674680416473128
+- 12-04 03:21 UTC · пост · ❤37 — 🐋 NEW: 3 WALLETS SOLD 27,436 $STETH AND 7,277 $ETH FOR $55.43M $USDC - AND SENT ANOTHER 20,000 $STETH ($31.91M) TO A WINTERMUTE-LABELED ADDRESS ONE WAS FUNDED VIA A SAFE CARRYING AN ARKHAM TAG FOR @Li — https://x.com/DegenerateNews/status/2128691136265113763
+- 12-04 03:24 UTC · пост · ❤125 — 🏦 NEW: JAPANESE BITCOIN TREASURY FIRM @Metaplanet DROPS ITS 100,000 $BTC TARGET FOR END OF 2026 - AND SAYS IT "MAY SELL A PORTION OF ITS BITCOIN HOLDINGS", ABOUT 15% AS A GUIDELINE IT HELD 44,000 $BTC — https://x.com/DegenerateNews/status/2128691786038292811
+
+### @blknoiz06 — 59
+- 12-03 19:41 UTC · репост · ❤0 — RT @VentureCoinist: A conversation with @blknoiz06 on what really happened with the hack, his biggest regret, the market crash, market outl… — https://x.com/blknoiz06/status/2128575343212536098
+- 12-03 20:11 UTC · пост · ❤1438 — https://t.co/QR9G1PbiEm — https://x.com/blknoiz06/status/2128582937620906355
+- 12-03 20:12 UTC · репост · ❤0 — RT @VentureCoinist: @blknoiz06 Watch on youtube: https://t.co/LmnBxTsOAg Apple: https://t.co/ddaafJ2y36 Spotify: https://t.co/OiCjqHPqTE ht… — https://x.com/blknoiz06/status/2128583216659571040
+- 12-03 20:14 UTC · пост · ❤487 — art basel is like the super bowl for the unemployed — https://x.com/blknoiz06/status/2128583633594102023
+- 12-03 20:17 UTC · ответ · ❤38 — @frankdegods @wolfofshelby think this is old way of thinking honestly, dont think druckenmiller considered btc at all when he bought hype + invested in https://t.co/kr3PFUAevQ, alts live on their own  — https://x.com/blknoiz06/status/2128584379500839312
+- 12-03 20:40 UTC · ответ · ❤153 — @Sp1cytrenches the sol wallet priv key was imported to bullpen, and my bullpen account was hacked, the evm pump wallets werent compromised — https://x.com/blknoiz06/status/2128590129803526594
+- 12-03 20:42 UTC · пост · ❤638 — about what happened to my Solana wallet last week https://t.co/3jlmD0jdAB — https://x.com/blknoiz06/status/2128590685020606589
+- 12-03 20:46 UTC · репост · ❤0 — RT @cryptojourneyrs: TL;DR • Apologizes for Bullpen hack last week ~8-9% of Ansem token dumped, other wallets drained • Owns the mistake… — https://x.com/blknoiz06/status/2128591757784895792
+- 12-03 20:51 UTC · репост · ❤0 — RT @Kaiz_294: Ansem reveals how a security flaw in Bullpen's legacy infrastructure led to his $2.57M wallet hack despite having 2FA enabled… — https://x.com/blknoiz06/status/2128593010518819188
+- 12-03 21:04 UTC · цитата · ❤604 — believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here likely low-mid 40ks for bottom if we close weekly &lt; 56k $ZEC +20% while $BTC -10% is one of cle — https://x.com/blknoiz06/status/2128596341496647741
+- 12-03 21:05 UTC · репост · ❤0 — RT @AnthropicAI: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-qua… — https://x.com/blknoiz06/status/2128596513446039879
+- 12-03 21:09 UTC · ответ · ❤74 — @mvnd06 we move — https://x.com/blknoiz06/status/2128597544435613697
+- 12-03 21:12 UTC · ответ · ❤13 — @knlae_ hey knlae — https://x.com/blknoiz06/status/2128598260101320827
+- 12-03 21:15 UTC · репост · ❤0 — RT @VentureCoinist: @crypeii @blknoiz06 everyone is free to form their own opinion. I don't agree with some stuff Ansem has done but i also… — https://x.com/blknoiz06/status/2128598972902043716
+- 12-03 21:17 UTC · пост · ❤27 — https://t.co/soTthw461L — https://x.com/blknoiz06/status/2128599647023161451
+- 12-03 21:18 UTC · пост · ❤414 — i think trading education is still one of the most underexplored areas in crypto i'm building an app where traders can share ideas, learn from each other and improve their skills over time the long-te — https://x.com/blknoiz06/status/2128599694087733251
+- 12-03 21:18 UTC · пост · ❤465 — 2026 https://t.co/29P4MBCf8S — https://x.com/blknoiz06/status/2128599732549308780
+- 12-03 21:33 UTC · пост · ❤270 — It's much worse than you think w/ @banks - Presented by @Polymarket https://t.co/6pKLSQclyt — https://x.com/blknoiz06/status/2128603626633388181
+- 12-03 21:46 UTC · пост · ❤671 — memecoins will continue to exist and people will continue to trade them regardless of whether i talk about them or not at this point, the reputational risk of discussing low-cap is entirely -EV for me — https://x.com/blknoiz06/status/2128606907590185160
+- 12-03 22:12 UTC · репост · ❤0 — RT @Kaiz_294: Ansem confirms he's cooperating with the FBI following the wallet breach and suspects the hacker deliberately tried to frame… — https://x.com/blknoiz06/status/2128613248085958681
+- 12-03 23:01 UTC · ответ · ❤56 — @_imagyn 🙏🏾 — https://x.com/blknoiz06/status/2128625765356810717
+- 12-03 23:06 UTC · пост · ❤1361 — my biggest regret in crypto is putting my reputation on the line for low-cap https://t.co/P7V1kKkRjV — https://x.com/blknoiz06/status/2128626835546394727
+- 12-03 23:14 UTC · цитата · ❤168 — go birds https://t.co/NaVNJ59XbU — https://x.com/blknoiz06/status/2128629008191586416
+- 12-03 23:22 UTC · ответ · ❤39 — @CastilloTrading lmao — https://x.com/blknoiz06/status/2128631059646472608
+- 12-03 23:31 UTC · ответ · ❤109 — @MissionGains @rvttrades 16 hours to go. https://t.co/IMhr4mTugg — https://x.com/blknoiz06/status/2128633287220609310
+- 12-03 23:35 UTC · ответ · ❤15 — @JakeBonchain @MissionGains @rvttrades evm wallets werent compromised — https://x.com/blknoiz06/status/2128634207270551775
+- 12-03 23:45 UTC · пост · ❤90 — https://t.co/3YnZ3E9iTD — https://x.com/blknoiz06/status/2128636876693094456
+- 12-03 23:48 UTC · ответ · ❤44 — @_imagyn @notthreadguy for sure — https://x.com/blknoiz06/status/2128637495395143848
+- 12-03 23:53 UTC · репост · ❤0 — RT @BLESSEDJINGTAO: If my lasting legacy is the funny fat guy who changed a bunch of lives by accident I'll take it — https://x.com/blknoiz06/status/2128638876088664381
+- 12-04 00:10 UTC · пост · ❤461 — over the next six months, i want to focus more on trading education and consistent content helping people develop their own trading process is far more valuable than having them blindly follow my mark — https://x.com/blknoiz06/status/2128642941618999784
+- 12-04 00:12 UTC · ответ · ❤17 — @charcoded we'll do it live! — https://x.com/blknoiz06/status/2128643451088748656
+- 12-04 00:16 UTC · репост · ❤0 — RT @Saint10Fourteen: if nothing changes, nothing changes. i’m actually relieved by the pivot ansem’s making. it’s badly needed. we’ve been… — https://x.com/blknoiz06/status/2128644583806623904
+- 12-04 00:16 UTC · репост · ❤0 — RT @0x_Leo_: what a historic past 30 days in the markets never been a better time to be a trader bullish on mercenary capital — https://x.com/blknoiz06/status/2128644696805187858
+- 12-04 00:24 UTC · ответ · ❤165 — @zeroxkyle market just needs a new mini game — https://x.com/blknoiz06/status/2128646671836041600
+- 12-04 00:31 UTC · репост · ❤0 — RT @cmsholdings: I mean this kind of justifies all the bullying these ai people got when they were younger — https://x.com/blknoiz06/status/2128648312098009166
+- 12-04 00:36 UTC · пост · ❤73 — https://t.co/VS1ee0xoZq — https://x.com/blknoiz06/status/2128649592681935330
+- 12-04 00:39 UTC · репост · ❤0 — RT @stephenjohnii: This is real guys. Not a stunt. If anyone has a good immigration lawyer they can recommend, please reach out. DMs a… — https://x.com/blknoiz06/status/2128650288643067943
+- 12-04 01:03 UTC · репост · ❤0 — RT @udiWertheimer: for the first time in 10 years, since the 2017 blocksize wars, all eyes are on the bitcoin development community hardwo… — https://x.com/blknoiz06/status/2128656430890889332
+- 12-04 01:04 UTC · репост · ❤0 — RT @udiWertheimer: if bitcoin had OP_CAT (and P2MR), anyone could independently quantum-proof their coins today, without any further action… — https://x.com/blknoiz06/status/2128656626642989386
+- 12-04 01:04 UTC · репост · ❤0 — RT @udiWertheimer: @toly any upgrade would require overwhelming support across the ecosystem a contention i heard in the past from protoco… — https://x.com/blknoiz06/status/2128656644284514746
+- 12-04 01:04 UTC · репост · ❤0 — RT @udiWertheimer: if you’re in bitcoin/crypto, your coins are not disappearing out of your wallet anytime soon. you’ll be fine too but we… — https://x.com/blknoiz06/status/2128656725360198015
+- 12-04 01:04 UTC · репост · ❤0 — RT @udiWertheimer: none of my nothingburger indicators that applied to the cryptographer drama over the weekend apply to the new issue disc… — https://x.com/blknoiz06/status/2128656771174859241
+- 12-04 01:06 UTC · ответ · ❤9 — @knlae_ we fucking suck dude — https://x.com/blknoiz06/status/2128657094354309312
+- 12-04 01:21 UTC · репост · ❤0 — RT @joshyote: solana was already pushing hard on post-quantum readiness this last year, but the amount of coordination and mobilization tha… — https://x.com/blknoiz06/status/2128660810574549250
+- 12-04 01:30 UTC · репост · ❤0 — RT @minordissent: Everyone is looking at where the puck is and no one is looking at where the puck is going. So let me help you: Quantum,… — https://x.com/blknoiz06/status/2128663162945945811
+- 12-04 01:35 UTC · ответ · ❤13 — @cozypront @LBank_Exchange yo @LBank_Exchange — https://x.com/blknoiz06/status/2128664447669465227
+- 12-04 02:03 UTC · ответ · ❤22 — @Trader_CSK will take the other side of this re: will see it happen — https://x.com/blknoiz06/status/2128671619535053257
+- 12-04 02:25 UTC · пост · ❤179 — somebody tell goodalex to stop deleting his tweets — https://x.com/blknoiz06/status/2128677163897401844
+- 12-04 02:27 UTC · пост · ❤106 — https://t.co/nlFyBmUHaE — https://x.com/blknoiz06/status/2128677619688480956
+- 12-04 02:33 UTC · репост · ❤0 — RT @asparagoid: sometimes when my boyfriend leaves the apartment i follow him to the door and say goodbye. then when he's gone i will just… — https://x.com/blknoiz06/status/2128679084670812601
+- 12-04 02:33 UTC · репост · ❤0 — RT @socrypt: The whitest mf you know in Williamsburg is faded off the kombucha — https://x.com/blknoiz06/status/2128679106254635124
+- 12-04 02:35 UTC · ответ · ❤48 — @maybe_cmeister what if agi is the antichrist — https://x.com/blknoiz06/status/2128679476108136801
+- 12-04 02:59 UTC · ответ · ❤72 — @jack @saranormous when are you gonna move the coins bro — https://x.com/blknoiz06/status/2128685525011722414
+- 12-04 03:12 UTC · репост · ❤0 — RT @uncledoomer: satan, literally satan, is making you think this horrible cynical way about the absolute sublime beautiful miracle of life… — https://x.com/blknoiz06/status/2128688987892306308
+- 12-04 04:12 UTC · пост · ❤133 — https://t.co/xflmLOy2Zz — https://x.com/blknoiz06/status/2128703853822693463
+- 12-04 04:19 UTC · репост · ❤0 — RT @0xUmbreon: What’s the best perps group to join to start learning or to surround myself with aligned individuals? — https://x.com/blknoiz06/status/2128705831986221484
+- 12-04 04:20 UTC · репост · ❤0 — RT @tomkysar: 'btc broken' debate is an IQ test of principal understanding it literally cannot ever break it cannot ever die forking is the… — https://x.com/blknoiz06/status/2128705885560095191
+- 12-04 04:40 UTC · пост · ❤357 — i'm hoping we see a market bottom in the first half of 2027 from a risk-reward perspective, being as heavily exposed to crypto as in previous cycles no longer makes sense to me i'd rather be selective — https://x.com/blknoiz06/status/2128711124388651139
+- 12-04 05:16 UTC · репост · ❤0 — RT @onchainsorcerer: i dont believe for a second that crypto is over — https://x.com/blknoiz06/status/2128720055135244502
+
+### @MustStopMurad — 8
+- 12-03 08:53 UTC · пост · ❤882 — spx6900 will be the savior of Crypto. — https://x.com/MustStopMurad/status/2128412394770858313
+- 12-03 11:05 UTC · репост · ❤0 — RT @Ramderresse: It’s been 2 years since I started DCAing into $SPX , all the way up and all the way down. I’ve never felt so much peace du… — https://x.com/MustStopMurad/status/2128445522314662337
+- 12-03 12:00 UTC · пост · ❤937 — Crypto is a marathon, not a sprint. And only Holders come to the finish line. — https://x.com/MustStopMurad/status/2128459385043382338
+- 12-03 13:42 UTC · репост · ❤0 — RT @Ayeisha_Nigaru: What a time to be alive! I've reach my objective over the years of pure #DCA no matter what no matter who say some shi… — https://x.com/MustStopMurad/status/2128484911397109838
+- 12-03 14:15 UTC · пост · ❤959 — A small handful of crypto communities have proven that they will be persisting for many years to come. Simply holding crypto assets with this type of community will outperform everything else. — https://x.com/MustStopMurad/status/2128493362969719163
+- 12-03 15:26 UTC · репост · ❤0 — RT @SlowAeon: https://t.co/5rp0KfDvtu — https://x.com/MustStopMurad/status/2128511287265276353
+- 12-03 19:08 UTC · репост · ❤0 — RT @NIKA6900_: Upgraded the stuff on the car. What was added: - Social Media logos with focus towards pulling people into the sub-reddit… — https://x.com/MustStopMurad/status/2128566966789067259
+- 12-03 20:30 UTC · пост · ❤858 — I think there is a high chance spx6900 will become the biggest crypto asset — https://x.com/MustStopMurad/status/2128587591200977220
+
+### @Orangie — 4
+- 12-03 12:17 UTC · ответ · ❤9 — @elonmusk @VitalikButerin soo? are they here or...? — https://x.com/orangie/status/2128463647911682109
+- 12-03 12:17 UTC · цитата · ❤222 — what if the aliens are here and they are the ones trying to steal our bitcoin? https://t.co/NZH3ylB6OS — https://x.com/orangie/status/2128463729666769319
+- 12-03 12:53 UTC · репост · ❤0 — RT @intern: huge day for men who monitor the situation — https://x.com/orangie/status/2128472758002819234
+- 12-03 18:06 UTC · ответ · ❤38 — @ProdigyNelson @fomo bro was monitoring the situation all night — https://x.com/orangie/status/2128551415274733667
+
+### @0xVonGogh — 0
+Постов в окне нет.
+
+### @Theunipcs — 5
+- 12-03 07:51 UTC · ответ · ❤56 — @Aurelius0121 chadded trade 🫡 — https://x.com/theunipcs/status/2128396770140975172
+- 12-03 08:09 UTC · цитата · ❤543 — $STONK just closed another record-breaking revenue day yesterday ~$153K in revenue and more interestingly, we're only 8 hours into the new day and they've already generated over $100K INCREDIBLE! the  — https://x.com/theunipcs/status/2128401301138510034
+- 12-03 08:13 UTC · ответ · ❤104 — also worth noting that $STONK is now buying back ~1.3M to 2M tokens every single day the last time STONK was consistently buying back similar amounts, its market cap was sitting around $160M–$200M i f — https://x.com/theunipcs/status/2128402330337083480
+- 12-03 09:20 UTC · цитата · ❤473 — Super Inu / $SI is probably the most hated memecoin of the year it got an incredible amount of undeserved hate from $AI holders who aggressively FUDded it, claiming it was PVP'ing their coin and would — https://x.com/theunipcs/status/2128418966456430952
+- 12-03 20:39 UTC · репост · ❤0 — RT @mert: Fyi this is the former head of NSA cybersecurity and the head of its hacking unit so about as credible as it gets https://t.co/n… — https://x.com/theunipcs/status/2128589853285826651
+
+### @NotChaseColeman — 5
+- 12-03 13:19 UTC · репост · ❤0 — RT @crypto_bitlord7: We forgive you Sam. Please come back and re-start FTX — https://x.com/NotChaseColeman/status/2128479235274883234
+- 12-03 13:21 UTC · цитата · ❤12 — Ey man https://t.co/Liucd6hj1W — https://x.com/NotChaseColeman/status/2128479782333731024
+- 12-03 21:42 UTC · репост · ❤0 — RT @TreeNewsFeed: [🎄] *BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS — https://x.com/NotChaseColeman/status/2128605864286421215
+- 12-03 21:52 UTC · репост · ❤0 — RT @floordotsupply: The best products are built during the worst market conditions. During poor on-chain conditions like today, we're prio… — https://x.com/NotChaseColeman/status/2128608215902339517
+- 12-04 06:29 UTC · репост · ❤0 — RT @floordotsupply: What if we just made the game better than it ever was? — https://x.com/NotChaseColeman/status/2128738498132013284
+
+### @JamesWynnReal — 64
+- 12-03 08:02 UTC · пост · ❤991 — Don’t buy the fear of all this cryptography super duper quantum computing stuff. Buy the dip. They’ll be upgrades and already are. — https://x.com/JamesWynnReal/status/2128399536951566750
+- 12-03 09:55 UTC · пост · ❤16 — The Great Reset is underway. Du8NMfnt5BQ2bdHHCj3A9dQ5LPuFyg62bAwxjkPHpump https://t.co/Vttfgky8mh https://t.co/uAK2h23NnN — https://x.com/JamesWynnReal/status/2128427865985409277
+- 12-03 10:32 UTC · пост · ❤289 — Are we in The Great Reset? — https://x.com/JamesWynnReal/status/2128437165873107454
+- 12-03 10:41 UTC · пост · ❤557 — Maybe I wasn’t wrong about $48-$50k $BTC after-all.. — https://x.com/JamesWynnReal/status/2128439373163380896
+- 12-03 11:01 UTC · пост · ❤14 — $SBTC https://t.co/eouRxyxe97 Could be a billion dollar runner over night. AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/inuUZFqZY1 — https://x.com/JamesWynnReal/status/2128444530160796131
+- 12-03 11:03 UTC · пост · ❤223 — its gonna run so hard, i feel it in my gut https://t.co/WCcLKqyjGv — https://x.com/JamesWynnReal/status/2128444998257697046
+- 12-03 11:06 UTC · пост · ❤13 — Thank you for tailing! I have special feeling about this one. $SBTC once graduated, website and X will become live. Endless content and narrative. https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128445739202404530
+- 12-03 11:21 UTC · пост · ❤16 — if you want to be early, get in now: https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128449534221221958
+- 12-03 11:27 UTC · ответ · ❤0 — @gideonheilpern2 Cheers G I’ll be in touch in next few weeks — https://x.com/JamesWynnReal/status/2128451137653416017
+- 12-03 11:29 UTC · пост · ❤11 — https://t.co/gIClO8LuPJ — https://x.com/JamesWynnReal/status/2128451623521554622
+- 12-03 11:34 UTC · пост · ❤18 — Solana Bitcoin, $SBTC will run to a billion or somewhere in that ball park within 24hrs. https://t.co/eouRxyxe97 AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/gIClO8LuPJ Be quick the train — https://x.com/JamesWynnReal/status/2128452869343121918
+- 12-03 11:36 UTC · пост · ❤7 — https://t.co/KTV7Wo1yWK — https://x.com/JamesWynnReal/status/2128453377642348595
+- 12-03 11:39 UTC · пост · ❤6 — Definitely a narrative there, the amount of tailors (for me) is very very high. $sbtc could do monumental number IMO. https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128454060194038219
+- 12-03 11:43 UTC · пост · ❤25 — I’d be extremely happy if it broke the record for the fastest meme coin to go to $1bn. Bitcoin is a joke. This is the joke. Send it. AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump tg live web live x on  — https://x.com/JamesWynnReal/status/2128454955350863879
+- 12-03 11:47 UTC · пост · ❤12 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump $sbtc https://t.co/24WY3RNBcD — https://x.com/JamesWynnReal/status/2128456088802722090
+- 12-03 11:52 UTC · цитата · ❤18 — $150k within 60 minutes or I buy it to go to $150k (won’t be hard as micro cap) y’all don’t realize the meme that is brewing https://t.co/eouRxyxe97 AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https: — https://x.com/JamesWynnReal/status/2128457230022509035
+- 12-03 11:53 UTC · пост · ❤7 — https://t.co/Kh4PTsEKGM @SBTC_ON_SOLANA — https://x.com/JamesWynnReal/status/2128457651042591218
+- 12-03 12:00 UTC · пост · ❤14 — It helps me and you and your bags if you can buy through this link: https://t.co/eouRxyxe97 more tailors more attention. — https://x.com/JamesWynnReal/status/2128459385471188996
+- 12-03 12:01 UTC · пост · ❤149 — So $BTC is fucked, all cold wallets have been advised by to upgrade their software in anticipation of quantum computing. this sounds crazy, but its real. $sbtc is the next bitcoin and james wynn creat — https://x.com/JamesWynnReal/status/2128459721120334230
+- 12-03 12:03 UTC · пост · ❤10 — follow me on PF for immediate updates, https://t.co/luty3lyQYe we have a runner in our hands — https://x.com/JamesWynnReal/status/2128460156161925240
+- 12-03 12:11 UTC · пост · ❤52 — I’ve been told by the **** of the world to upgrade imminently because a catastrophic take down of $BTC is incoming. Stay safe, stay diversified and protect your capital at all costs. $SBTC billion dol — https://x.com/JamesWynnReal/status/2128462111932334229
+- 12-03 12:15 UTC · пост · ❤357 — please send as much as you can afford here: CXwTswZXs32kktcKLziUT2AxfLpW1qwCAhugN3RaqCAj can be anything on the solana network. you’ll see… — https://x.com/JamesWynnReal/status/2128463135229292612
+- 12-03 12:20 UTC · пост · ❤115 — if you knew what i knew. — https://x.com/JamesWynnReal/status/2128464359949307955
+- 12-03 12:32 UTC · пост · ❤10 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump — https://x.com/JamesWynnReal/status/2128467300290613649
+- 12-03 12:32 UTC · пост · ❤18 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump - $sbtc — https://x.com/JamesWynnReal/status/2128467452753490209
+- 12-03 12:40 UTC · пост · ❤50 — its gonna explode as USA wake up… hahaha so obvious $sbtc billion dollars or within that region within 24hrs. not financial advice blah blah but watch this.. this ain‘t a joke, its our safety net. AMV — https://x.com/JamesWynnReal/status/2128469400231817712
+- 12-03 13:04 UTC · цитата · ❤16 — $SBTC BE QUICK! AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump THIS COULD BE THE GREATEST CALL OF ALL TIME, https://t.co/eouRxyxe97 https://t.co/qe96itnlOE — https://x.com/JamesWynnReal/status/2128475434266603653
+- 12-03 13:08 UTC · пост · ❤19 — join the cult $sbtc https://t.co/KTV7Wo1yWK — https://x.com/JamesWynnReal/status/2128476463372583150
+- 12-03 13:18 UTC · пост · ❤21 — On chain data is showing extreme levels of money moving, nothing like I have ever seen before, EVER. This is not good. NOT GOOD. This is why $SBTC could be a dark horse meme narrative that goes to the — https://x.com/JamesWynnReal/status/2128479042320105627
+- 12-03 13:23 UTC · цитата · ❤211 — CZ also unfollowed me recently (irrelevant). But, explain to ***THE PEOPLE*** about October 10th what happened? I lose $25m cash in overnight liquidation. @carlmoon @MMCrypto @Davincij15 @TKralow. I t — https://x.com/JamesWynnReal/status/2128480209586544912
+- 12-03 13:35 UTC · цитата · ❤68 — LMFAO!!!! https://t.co/jKEqbFLsN5 — https://x.com/JamesWynnReal/status/2128483306933297411
+- 12-03 13:37 UTC · пост · ❤25 — I don’t hold a crystal ball but.. AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/qbkthyskeW — https://x.com/JamesWynnReal/status/2128483712916738106
+- 12-03 13:39 UTC · пост · ❤185 — On another note michael saylor is fucked. Be interesting to see if the US Gov bails him out — https://x.com/JamesWynnReal/status/2128484200433213874
+- 12-03 13:39 UTC · репост · ❤0 — RT @MMCrypto: BITCOIN BREAKING DOWN!! [confirmation pending] https://t.co/mKy9uXyafc — https://x.com/JamesWynnReal/status/2128484247187157480
+- 12-03 13:47 UTC · пост · ❤14 — When you buy $SBTC please use my link, it helps you and me. And ultra boosts the trend on PF. https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128486366145352002
+- 12-03 13:54 UTC · пост · ❤46 — I know my followers is exploding on PumpFun. I just want to say thank you for believing in me. — https://x.com/JamesWynnReal/status/2128487955132276953
+- 12-03 14:02 UTC · пост · ❤11 — Follow @SBTC_ON_SOLANA 1bn within 24hrs, always impossible until its done — https://x.com/JamesWynnReal/status/2128490028171169820
+- 12-03 14:07 UTC · цитата · ❤25 — Found the solution @elonmusk AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump $SBTC https://t.co/cyOBL6f0bL — https://x.com/JamesWynnReal/status/2128491313192644772
+- 12-03 14:10 UTC · цитата · ❤5 — Looking back, I knew I was right and I was right. - wynn AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/yZtSJw6g2H — https://x.com/JamesWynnReal/status/2128492111670698257
+- 12-03 14:11 UTC · цитата · ❤9 — They laughed while i profited. AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/eCNRQWL6re — https://x.com/JamesWynnReal/status/2128492309671236036
+- 12-03 14:14 UTC · цитата · ❤19 — I really really really tried to warn you out of the goodness of my heart. At least we have $sbtc wynn was right 🤔 why? AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/eouRxyxe97 https://t.co — https://x.com/JamesWynnReal/status/2128493069431644229
+- 12-03 14:18 UTC · пост · ❤20 — 100m to 1bn within 24hrs if you knew what I knew.. AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128494126530527430
+- 12-03 14:25 UTC · пост · ❤17 — time to bond, congrats on all early buyers! AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump — https://x.com/JamesWynnReal/status/2128495905397686565
+- 12-03 14:35 UTC · пост · ❤16 — This will be the final call before I unleash the candles.. AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/eouRxyxe97 - wynn — https://x.com/JamesWynnReal/status/2128498437742313978
+- 12-03 14:44 UTC · пост · ❤7 — https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128500512219922536
+- 12-03 14:44 UTC · репост · ❤0 — RT @carlmoon: 🚨 Bitcoin just dipped below $55,000. STOP PANIC SELLING YOUR BITCOIN. https://t.co/5bTl2PK7PK — https://x.com/JamesWynnReal/status/2128500552074203335
+- 12-03 14:44 UTC · репост · ❤0 — RT @PeterSchiff: The Bitcoin trolls I have eating out of my hand aren't this cute and fuzzy. https://t.co/7of5y9ujiJ — https://x.com/JamesWynnReal/status/2128500567450489325
+- 12-03 14:46 UTC · пост · ❤9 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump — https://x.com/JamesWynnReal/status/2128501085736517922
+- 12-03 14:46 UTC · пост · ❤8 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump. — https://x.com/JamesWynnReal/status/2128501141185159290
+- 12-03 14:46 UTC · пост · ❤9 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump. - — https://x.com/JamesWynnReal/status/2128501201633411412
+- 12-03 14:47 UTC · пост · ❤15 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/TpVctY5Z2l — https://x.com/JamesWynnReal/status/2128501291358003225
+- 12-03 14:52 UTC · пост · ❤55 — I knew it was gonna run. We hit it boys!! AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump https://t.co/UkIHMoTxe7 — https://x.com/JamesWynnReal/status/2128502713554223407
+- 12-03 14:58 UTC · пост · ❤7 — Please! Go through the link when buying. For yours mine and the coins sake. $1bn doesn’t come for no reason. https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128504201210921271
+- 12-03 15:01 UTC · пост · ❤10 — as soon as the bond happens i need everyone to stay calm. we have tg, x, etc and more to come. but it needs to be composed https://t.co/eouRxyxe97 — https://x.com/JamesWynnReal/status/2128504872563793944
+- 12-03 15:02 UTC · цитата · ❤9 — Love people who rectify wrong decision. At the end of the day @sircryptotips its all percentages, you wasn’t ever wrong. https://t.co/P9ytLWOpSn — https://x.com/JamesWynnReal/status/2128505189498077607
+- 12-03 15:06 UTC · пост · ❤18 — please upgrade your iOS and Trezors and Ledgers etc.. and don’t be using then tap the phone things as they are lethal its no different from swiping a visa chip. $sbtc AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToU — https://x.com/JamesWynnReal/status/2128506083287470274
+- 12-03 15:06 UTC · цитата · ❤12 — true lmao https://t.co/3fnFKpXMXE — https://x.com/JamesWynnReal/status/2128506185985004009
+- 12-03 15:06 UTC · ответ · ❤0 — @crypto_bitlord7 so true, he was just too early but right — https://x.com/JamesWynnReal/status/2128506274170146980
+- 12-03 15:13 UTC · пост · ❤44 — I believe $SBTC could be a multi billion dollar run. My reasons behind this is: 1. Mass fear in Bitcoin including major corps warning people to upgrade before quantum computing (Including @elonmusk!)  — https://x.com/JamesWynnReal/status/2128507991683199089
+- 12-03 15:52 UTC · пост · ❤12 — AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump — https://x.com/JamesWynnReal/status/2128517737605705825
+- 12-03 16:13 UTC · пост · ❤46 — unfortunately bitcoin is going to go lower AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump $sbtc — https://x.com/JamesWynnReal/status/2128523123427549562
+- 12-03 16:55 UTC · ответ · ❤4 — @crypto_bitlord7 Don’t say this and lose your aura — https://x.com/JamesWynnReal/status/2128533664191615167
+- 12-03 16:57 UTC · цитата · ❤49 — I was right all along. Btw $BTC is no longer your safe haven. If you’ve not realized then you’re behind the curve. https://t.co/VJKKrF6jwc — https://x.com/JamesWynnReal/status/2128533974360502547
+- 12-03 17:14 UTC · пост · ❤31 — get in before me AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump — https://x.com/JamesWynnReal/status/2128538379059077276
+
+### @AltcoinPsycho — 0
+Постов в окне нет.
+
+### @AshCrypto — 34
+- 12-03 08:02 UTC · ответ · ❤15 — @randgroup 🤝 — https://x.com/AshCrypto/status/2128399368206348703
+- 12-03 09:39 UTC · пост · ❤1027 — 🚨 BITCOIN JUST DROPPED BELOW $55,000 FOR THE FIRST TIME IN OVER 2 YEARS. FUCK THIS QUANTUM FUD!! https://t.co/Ck0nbVhjrM — https://x.com/AshCrypto/status/2128423791625977987
+- 12-03 10:07 UTC · пост · ❤2771 — BREAKING: Crypto holders can visit Burj Khalifa for FREE. https://t.co/rsc1sqXSCf — https://x.com/AshCrypto/status/2128430914640474168
+- 12-03 10:25 UTC · пост · ❤2079 — WHY ARE 2009 BITCOIN WHALES MOVING THEIR COINS AFTER 17 YEARS ? In the last few hours, 650 BTC mined in 2009 suddenly moved to a new address. This happened right after major companies urged everyone t — https://x.com/AshCrypto/status/2128435551464485283
+- 12-03 10:29 UTC · ответ · ❤170 — @BullTheoryio 2026 is the worst year for crypto https://t.co/cKPXXLzpXu — https://x.com/AshCrypto/status/2128436462953926918
+- 12-03 10:46 UTC · пост · ❤1399 — BITCOIN JUST HIT A NEW CYCLE LOW OF $52,200. It crashed -$7,200 (12%) in just 6 hours, liquidating $1.11 Billion in longs. https://t.co/9DQnKReOFy — https://x.com/AshCrypto/status/2128440743333384527
+- 12-03 11:50 UTC · пост · ❤3120 — Everyone's panicking over quantum threats, but Satoshi was prepared for this 16 years ago. Back in 2010, Satoshi had a plan for what Bitcoin could do if its hashing algorithm (SHA-256) was broken. He  — https://x.com/AshCrypto/status/2128456899654038000
+- 12-03 12:21 UTC · пост · ❤1198 — Bitcoin dropped below $51,000, the lowest since August 2024. Ethereum lost $1500, the lowest since April 2025. We are getting fcked in broad daylight. https://t.co/f4L1SaSv4J — https://x.com/AshCrypto/status/2128464592636723302
+- 12-03 12:39 UTC · пост · ❤1716 — STOP SELLING, Y'ALL. I HAVE A FAMILY TO FEED. https://t.co/1hEJAU16y5 — https://x.com/AshCrypto/status/2128469234904858710
+- 12-03 12:53 UTC · пост · ❤711 — BREAKING: Kalshi traders predict Bitcoin can crash to $46,000 this month. https://t.co/P2R67hCTqk — https://x.com/AshCrypto/status/2128472804102377661
+- 12-03 13:22 UTC · пост · ❤1040 — BItcoin dominance just dropped below 58% level for the first time in 15 months. ETH and Alts are holding better than BTC. https://t.co/E0zX61XTPE — https://x.com/AshCrypto/status/2128479872754540697
+- 12-03 13:22 UTC · ответ · ❤10 — @wallstreetbets 😂😂 — https://x.com/AshCrypto/status/2128480020272497086
+- 12-03 13:24 UTC · ответ · ❤29 — @BullTheoryio https://t.co/teN29G1vfu — https://x.com/AshCrypto/status/2128480432618680441
+- 12-03 14:07 UTC · цитата · ❤722 — Crypto and stocks are now moving together. Jim Cramer is a legend. https://t.co/0guwNlsZ4X https://t.co/1OpeGu5KYk — https://x.com/AshCrypto/status/2128491324194296115
+- 12-03 14:41 UTC · пост · ❤1592 — BREAKING: Michael Saylor says Bitcoin is preparing for the post-quantum era. “I expect Bitcoin to keep pace with the rest of the digital world” https://t.co/Xx4ebssfKT — https://x.com/AshCrypto/status/2128499971238629548
+- 12-03 15:04 UTC · пост · ❤110 — CZ says there is no need to panic about Quantum FUD. Bitcoin and crypto uses far stronger encryption than banking, healthcare, and government systems. https://t.co/48W2F1wIF8 — https://x.com/AshCrypto/status/2128505767900877002
+- 12-03 15:05 UTC · ответ · ❤10 — @BullTheoryio Hahaha — https://x.com/AshCrypto/status/2128506019521433875
+- 12-03 15:11 UTC · пост · ❤1612 — CZ says there is no need to panic about Quantum FUD. Bitcoin and crypto uses far stronger encryption than banking, healthcare, and government systems. ​He also added that crypto is easier to upgrade t — https://x.com/AshCrypto/status/2128507411250184364
+- 12-03 16:08 UTC · пост · ❤1898 — Did Quantum FUD just mark the bottom ? Bitcoin jumped +$4,000 (8%) from the low of $50,800 to $55,000 and ETH pumped nearly +10% from the low of $1480 to $1625. This came after CZ, Michael saylor and  — https://x.com/AshCrypto/status/2128521792788840551
+- 12-03 16:52 UTC · цитата · ❤1456 — I've never seen this in crypto. Bitcoin crashed -14% on Quantum FUD while Alts only dropped -8%. Alts have fully recovered from the low, but BTC is still stuck below $55,000. Altcoins are showing insa — https://x.com/AshCrypto/status/2128532833170034810
+- 12-03 17:54 UTC · пост · ❤1239 — This is shocking and very unexpected. Bitcoin is down -10.56%. ETH is down -3.50%. In this Quantum FUD Crash, ETH/BTC just pumped to a one-month high. https://t.co/8cAWCXICpc — https://x.com/AshCrypto/status/2128548366456078561
+- 12-03 17:56 UTC · ответ · ❤18 — @TedPillows Yesss — https://x.com/AshCrypto/status/2128548933819666633
+- 12-03 18:25 UTC · пост · ❤1434 — BREAKING: Bitcoin Dominance just dropped below 56.60% for the first time in 2 years. Good for ETH and Altcoins. https://t.co/39NsFOtiBx — https://x.com/AshCrypto/status/2128556223142502400
+- 12-03 20:01 UTC · пост · ❤3266 — An engineer bet $250,000,000 that Cloudflare and seven other tech giants cannot break Bitcoin. He published the keys and told them to use any AI model they want to crack it. He said these are just mar — https://x.com/AshCrypto/status/2128580389832978531
+- 12-03 20:26 UTC · пост · ❤5136 — BREAKING: The Financial Times just confirmed that OpenAI and Anthropic did NOT crack the cryptography behind Bitcoin. The whole Quantum FUD today was just a PR stunt. Your crypto wallets, passwords, a — https://x.com/AshCrypto/status/2128586771525177772
+- 12-03 21:08 UTC · пост · ❤863 — Bitcoin dominance crashed -4.20% in the past 24 hours, its largest single-day drop in over 5 years (May 2021). Never in crypto history have BTC dominance and BTC/USD fallen this hard at the same time. — https://x.com/AshCrypto/status/2128597147998445575
+- 12-03 21:27 UTC · пост · ❤413 — BREAKING: Bitcoin developers are preparing an upgrade for January 2027 to make Bitcoin safe from future quantum supercomputers. We are safe and going higher. https://t.co/PNPHDW1Ovm — https://x.com/AshCrypto/status/2128602155129114916
+- 12-03 21:30 UTC · ответ · ❤47 — @BullTheoryio Send it back up — https://x.com/AshCrypto/status/2128602810518569232
+- 12-03 21:41 UTC · пост · ❤2543 — BREAKING: Bitcoin developers are preparing proposals for January 2027 to make Bitcoin safe from future quantum supercomputers. We are safe and going higher. https://t.co/huBePuhE4k — https://x.com/AshCrypto/status/2128605448832237932
+- 12-03 22:42 UTC · пост · ❤2335 — BREAKING: 🇺🇸 Elon Musk says Bitcoin’s long-term future is good. https://t.co/qGXu3q6gJh — https://x.com/AshCrypto/status/2128620935754432953
+- 12-04 04:08 UTC · пост · ❤384 — BREAKING: Metaplanet may sell up to 15% of its Bitcoin holdings and abandons its 100,000 BTC target for 2026. Metaplanet is the world's second-largest Bitcoin treasury company, holding 44,000 BTC as o — https://x.com/AshCrypto/status/2128702888470024627
+- 12-04 05:06 UTC · пост · ❤787 — 🚨BREAKING: 🇺🇸 BlackRock and other ETFs sold $715.6 million worth of Bitcoin. Largest daily outflow in over 6 months. https://t.co/gN3tdisyil — https://x.com/AshCrypto/status/2128717591464321106
+- 12-04 06:27 UTC · пост · ❤374 — Wasted 5 years of my life for this shit. https://t.co/rkhL10XKjw — https://x.com/AshCrypto/status/2128737949789589679
+- 12-04 06:28 UTC · ответ · ❤3 — @PancakeFi Yes — https://x.com/AshCrypto/status/2128738158691156354
+
+### @frankdegods — 47
+- 12-03 08:47 UTC · репост · ❤0 — RT @0xMerp: the bright side is that if this FUD Is proven to be false then bitcoin could rip massively, maybe even as much as 3% — https://x.com/frankdegods/status/2128410824779735213
+- 12-03 08:56 UTC · пост · ❤1161 — crypto is about to become really centralized — https://x.com/frankdegods/status/2128413084415045716
+- 12-03 08:57 UTC · пост · ❤324 — don't hear the word decentralized much these days — https://x.com/frankdegods/status/2128413266678546883
+- 12-03 08:59 UTC · репост · ❤0 — RT @hedgedhog7: don’t bid this dogshit here — https://x.com/frankdegods/status/2128413894221676731
+- 12-03 09:15 UTC · пост · ❤12 — back in 2020-21, you didn't just buy bitcoin. you'd read the whitepaper, then The Sovereign Individual. you'd find endless reading lists and all of a sudden you're lecturing your friends about the M2  — https://x.com/frankdegods/status/2128417711730438400
+- 12-03 09:16 UTC · пост · ❤3 — back in 2020-21, you didn't just buy bitcoin. you'd read the whitepaper, then The Sovereign Individual. you'd find endless reading lists and all of a sudden you're lecturing your friends about the M2  — https://x.com/frankdegods/status/2128418050143646022
+- 12-03 09:17 UTC · пост · ❤639 — you didn't just buy bitcoin. you'd read the whitepaper, then The Sovereign Individual. you'd find endless reading lists and all of a sudden you're lecturing your friends about the M2 money supply or A — https://x.com/frankdegods/status/2128418235758359033
+- 12-03 09:22 UTC · ответ · ❤65 — @HodlMagoo @grok what was price of btc when matthew tweeted that — https://x.com/frankdegods/status/2128419683246469152
+- 12-03 10:12 UTC · репост · ❤0 — RT @seyong: @ThePumponomics ppl often care less about the truth, and more about their truth — https://x.com/frankdegods/status/2128432129004720518
+- 12-03 10:52 UTC · пост · ❤19 — https://t.co/DW3d0DfjXG — https://x.com/frankdegods/status/2128442195699212581
+- 12-03 10:53 UTC · пост · ❤422 — absolute scenes out here https://t.co/ChVCg4n1dL — https://x.com/frankdegods/status/2128442425714614618
+- 12-03 12:32 UTC · репост · ❤0 — RT @goodalexander: Turns out the intersection of crypto and AI wasn’t agentic payments it was just cracking encryption keys and panicking — https://x.com/frankdegods/status/2128467354052862296
+- 12-03 12:32 UTC · цитата · ❤159 — guess it lead somewhere https://t.co/DAh8gJt13J — https://x.com/frankdegods/status/2128467501042270510
+- 12-03 16:25 UTC · репост · ❤0 — RT @0GAntD: GCR vs Clav lets see. — https://x.com/frankdegods/status/2128525941450141960
+- 12-03 16:25 UTC · ответ · ❤20 — @0GAntD coinflip tbh — https://x.com/frankdegods/status/2128525984353972455
+- 12-03 16:29 UTC · ответ · ❤46 — @0x_Leo_ @picantetacos yo thx for lending me 50 bands g, i know shi nothing for u big dawg but for me it meant a lot — https://x.com/frankdegods/status/2128527099447415077
+- 12-03 17:00 UTC · репост · ❤0 — RT @frankdegods: lowkey been a software summer season of just buying stuff you actually use https://t.co/PEROOlW2r6 — https://x.com/frankdegods/status/2128534922751303710
+- 12-03 18:46 UTC · ответ · ❤103 — @callebtc lets increase the blocksize! — https://x.com/frankdegods/status/2128561503968124978
+- 12-03 18:59 UTC · цитата · ❤320 — new bullcase is how centralized ur coin is https://t.co/X3SSr3Pidb — https://x.com/frankdegods/status/2128564926079967715
+- 12-03 19:26 UTC · пост · ❤606 — the idea that Bitcoin will be replaced by something 'better' is innocent on the surface but deep down it's a suicide mission — https://x.com/frankdegods/status/2128571519651733734
+- 12-03 19:28 UTC · ответ · ❤3 — @Xrp_Ja literally — https://x.com/frankdegods/status/2128572047374811197
+- 12-03 19:31 UTC · пост · ❤1370 — when crypto survives this there will be a new wave of radicalized bitcoin maxis they'll be the only ones who can take us to all time highs — https://x.com/frankdegods/status/2128572815704010808
+- 12-03 19:33 UTC · ответ · ❤3 — @AviFelman many such cases — https://x.com/frankdegods/status/2128573426675700163
+- 12-03 19:38 UTC · ответ · ❤41 — @Tradermayne @grok what price did the first BTC ETF launch around — https://x.com/frankdegods/status/2128574585658655075
+- 12-03 19:48 UTC · ответ · ❤9 — @frontrunpro crazy how this created a civil war over block size limits now it's like "we'll upgrade to whatever as fast as possible" — https://x.com/frankdegods/status/2128577010360529075
+- 12-03 19:54 UTC · ответ · ❤119 — @wolfofshelby every altcoin's pitch intrinsically is "this is a better Bitcoin" there will always be something better and when that's pumped enough there will be something new that's even better nobod — https://x.com/frankdegods/status/2128578587053945037
+- 12-03 19:57 UTC · репост · ❤0 — RT @frankdegods: @wolfofshelby every altcoin's pitch intrinsically is "this is a better Bitcoin" there will always be something better and… — https://x.com/frankdegods/status/2128579442272542939
+- 12-03 21:03 UTC · репост · ❤0 — RT @TheoVon: Just so we're clear... https://t.co/PL35vAOZZ2 — https://x.com/frankdegods/status/2128595966341300560
+- 12-03 21:11 UTC · ответ · ❤191 — @TheoVon i wanted to thank you for saying this. your constant reminders of the fact that it is in fact over helped me preserve my wealth through this horrendous market downturn. if it wasn’t for you m — https://x.com/frankdegods/status/2128597915463811225
+- 12-04 03:02 UTC · пост · ❤407 — 💤 A dormant address containing 50,000,000,000,000 $ASTEROID (2,611 USD) has just been activated after 17 months! — https://x.com/frankdegods/status/2128686362480243064
+- 12-04 03:06 UTC · пост · ❤101 — spotify wrapped 26 https://t.co/sgcKzoNBhu — https://x.com/frankdegods/status/2128687330739339664
+- 12-04 03:07 UTC · ответ · ❤4 — @thejpegjunkie just the one song, but it’s peak — https://x.com/frankdegods/status/2128687709870764270
+- 12-04 03:08 UTC · ответ · ❤4 — @spyflips cant let gang know i fw orod 🫣 — https://x.com/frankdegods/status/2128687830993957147
+- 12-04 03:09 UTC · ответ · ❤4 — @P1199C spotify said i grew up a lil 😭 https://t.co/ZSXENMYpMF — https://x.com/frankdegods/status/2128688054776799409
+- 12-04 03:11 UTC · ответ · ❤5 — @saysosaysosays he’s concerned — https://x.com/frankdegods/status/2128688709734117394
+- 12-04 03:14 UTC · ответ · ❤2 — @nebb_1 ear training in progress — https://x.com/frankdegods/status/2128689484694757723
+- 12-04 03:15 UTC · ответ · ❤2 — @Dangeeyy no way this real — https://x.com/frankdegods/status/2128689554504757408
+- 12-04 03:21 UTC · ответ · ❤2 — @jorski42 mr. peak — https://x.com/frankdegods/status/2128691132380934411
+- 12-04 03:26 UTC · ответ · ❤9 — @painkillerbill soon u won’t even need to go irl to get its private key — https://x.com/frankdegods/status/2128692509492810192
+- 12-04 03:28 UTC · ответ · ❤11 — @icobeast nobody is doing this, everyone is lev longing their alts — https://x.com/frankdegods/status/2128692775873138951
+- 12-04 03:31 UTC · ответ · ❤14 — @kyle ye — https://x.com/frankdegods/status/2128693548966981839
+- 12-04 04:07 UTC · ответ · ❤3 — @fishnbrocolli whats prime nett to you — https://x.com/frankdegods/status/2128702810447560991
+- 12-04 04:09 UTC · репост · ❤0 — RT @nic_carter: people say this stuff but Chaincode estimated that upgrading Bitcoin to PQD on a "short term contingency" basis would take… — https://x.com/frankdegods/status/2128703099019698566
+- 12-04 05:33 UTC · ответ · ❤2 — @exuro_ @zeroxkyle 😂 — https://x.com/frankdegods/status/2128724425755209733
+- 12-04 06:01 UTC · пост · ❤130 — relative strength does not exist in crypto. its literally just a couple wallets and everyone hyperbolizing intraday moves. get a fucking grip. — https://x.com/frankdegods/status/2128731327461523951
+- 12-04 06:01 UTC · ответ · ❤2 — @fishnbrocolli might be best song ever made — https://x.com/frankdegods/status/2128731487096991991
+- 12-04 06:31 UTC · репост · ❤0 — RT @citrini: i regret to inform you — https://x.com/frankdegods/status/2128738876588171585
+
+### @CryptoKaleo — 22
+- 12-03 14:39 UTC · цитата · ❤185 — Elon was the first major figure last night to step in and stop the FUD from the Cloudflare CEO. Don’t see how it gets much worse than what everyone feared before he did. Everyone in the Bitcoin commun — https://x.com/CryptoKaleo/status/2128499439178252320
+- 12-03 14:57 UTC · пост · ❤501 — GOODDD MORNING TO EVERYONE EXCEPT THIS GUY https://t.co/wvGFKbqu1m — https://x.com/CryptoKaleo/status/2128503986391011725
+- 12-03 15:02 UTC · ответ · ❤6 — @TheDazzleNovak Agreed — https://x.com/CryptoKaleo/status/2128505042575691915
+- 12-03 15:02 UTC · ответ · ❤3 — @makinuke He just likes to troll Don’t think he would have put it in if it were more serious today — https://x.com/CryptoKaleo/status/2128505214143746363
+- 12-03 15:03 UTC · пост · ❤288 — BULLIEVE https://t.co/e5Mn4OsQ3R — https://x.com/CryptoKaleo/status/2128505491995369642
+- 12-03 15:22 UTC · цитата · ❤132 — So bullish for $SUI https://t.co/aD1muWGdII — https://x.com/CryptoKaleo/status/2128510070313169327
+- 12-03 15:24 UTC · пост · ❤53 — The algo is working. https://t.co/cAZpKiJVbM — https://x.com/CryptoKaleo/status/2128510669611757865
+- 12-03 15:28 UTC · ответ · ❤17 — robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f THE CAT STAYS THINKING STILL FREE https://t.co/nVYr6rpfH1 — https://x.com/CryptoKaleo/status/2128511811666563083
+- 12-03 15:55 UTC · ответ · ❤2 — @dave_papers mhmm — https://x.com/CryptoKaleo/status/2128518567687541193
+- 12-03 16:02 UTC · пост · ❤4 — RUN IT BACK TURBO — https://x.com/CryptoKaleo/status/2128520222999011716
+- 12-03 16:02 UTC · пост · ❤391 — RUN IT BACK TURBO (please) — https://x.com/CryptoKaleo/status/2128520354973016399
+- 12-03 16:04 UTC · цитата · ❤360 — Cloudflare studied the Anthropic playbook and realized how well fear sells. They wanted a piece of the pie. Should be criminal. https://t.co/gfo9i4hR3z https://t.co/uQlrcIWVr5 — https://x.com/CryptoKaleo/status/2128520804434592062
+- 12-03 16:14 UTC · цитата · ❤74 — Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain. If you didn't have your own charter, you weren't gonna make it. Today they just announced development — https://x.com/CryptoKaleo/status/2128523246303592641
+- 12-03 16:29 UTC · ответ · ❤10 — @Litcigz Amen sir Literally the most rock solid chart in the trenches the last couple of months — https://x.com/CryptoKaleo/status/2128527044241928233
+- 12-03 16:29 UTC · репост · ❤0 — RT @SuiNetwork: In line with NSA guidance, we’re accelerating the roadmap to a quantum/AI-safe Sui. User accounts changes coming soon: • A… — https://x.com/CryptoKaleo/status/2128527089422733492
+- 12-03 16:30 UTC · ответ · ❤4 — @SuiNetwork Impressive work y’all — https://x.com/CryptoKaleo/status/2128527180699414665
+- 12-03 22:35 UTC · пост · ❤16 — The odds of P vs NP being resolved before 2029 are still sitting more than 10x higher than they were just two weeks ago. Kalshi has it at nearly a coin flip before 2028 and 60% before 2029. Odds are s — https://x.com/CryptoKaleo/status/2128619080429306317
+- 12-03 22:38 UTC · цитата · ❤118 — WITHIN DAYS!???? https://t.co/RwlYE8zQJR — https://x.com/CryptoKaleo/status/2128619950109552810
+- 12-03 22:40 UTC · ответ · ❤3 — @AngeloBTC hmm welcome back my man — https://x.com/CryptoKaleo/status/2128620540269412747
+- 12-03 22:41 UTC · ответ · ❤3 — @EvanWeb3 @SuiNetwork insane — https://x.com/CryptoKaleo/status/2128620713519235507
+- 12-04 00:27 UTC · пост · ❤60 — Current snapshot of the top 22 on Robinhood Chain. Rough day in the trenches alongside the selloff in the broader crypto market. Biggest mover of the day was $STANDARD plummeting lower on news of the  — https://x.com/CryptoKaleo/status/2128647330832290198
+- 12-04 02:18 UTC · цитата · ❤632 — Y’all don’t realize how bullish all of this is. Quantum has been perceived as THE biggest existential threat to Bitcoin and the crypto space as a whole for the last several years. Up until the last 24 — https://x.com/CryptoKaleo/status/2128675307800469569
+
+### @inversebrah — 152
+- 12-03 07:38 UTC · цитата · ❤31 — dere https://t.co/PkzZ03jAxk https://t.co/Lduw3CmC43 — https://x.com/inversebrah/status/2128393394863079696
+- 12-03 07:40 UTC · цитата · ❤128 — since dis tweet btc is down $3k *runs for smol lyf* https://t.co/UCbwrUlc7I — https://x.com/inversebrah/status/2128393820488552744
+- 12-03 07:46 UTC · цитата · ❤47 — hoe unc q4 2026 https://t.co/KYzbrgDzuA https://t.co/WUw2uM8emH — https://x.com/inversebrah/status/2128395444862820580
+- 12-03 07:53 UTC · ответ · ❤10 — @Fibonaccious its business — https://x.com/inversebrah/status/2128397097041101275
+- 12-03 07:54 UTC · цитата · ❤110 — discuss https://t.co/brczbMmbXD — https://x.com/inversebrah/status/2128397333193007112
+- 12-03 07:54 UTC · репост · ❤0 — RT @ahitposter: people freaking out about broken cryptography dont understand how much runs on social consensus bitcoin exploited? no worr… — https://x.com/inversebrah/status/2128397400217899223
+- 12-03 07:54 UTC · репост · ❤0 — RT @0xMerp: the bright side is that if this FUD Is proven to be false then bitcoin could rip massively, maybe even as much as 3% — https://x.com/inversebrah/status/2128397441020145801
+- 12-03 07:57 UTC · репост · ❤0 — RT @CryptoParadyme: wallstreet out chuds in — https://x.com/inversebrah/status/2128398172234174845
+- 12-03 08:18 UTC · цитата · ❤27 — it also made smolting thin https://t.co/97wGbGvmrN — https://x.com/inversebrah/status/2128403603002179695
+- 12-03 08:19 UTC · репост · ❤0 — RT @tnuttin1: Mfw born too early to vague post on twitter https://t.co/6edL2FKlNz — https://x.com/inversebrah/status/2128403665212027353
+- 12-03 08:21 UTC · цитата · ❤33 — cobalt mines https://t.co/JyDE6sjRqJ — https://x.com/inversebrah/status/2128404144784650363
+- 12-03 08:23 UTC · цитата · ❤64 — he indeed did delet https://t.co/NtCGj5NOXL https://t.co/hwagE9FniF — https://x.com/inversebrah/status/2128404794171908145
+- 12-03 08:25 UTC · пост · ❤85 — today happened ^.^ https://t.co/WxOZvsFBoM — https://x.com/inversebrah/status/2128405162381492377
+- 12-03 08:31 UTC · репост · ❤0 — RT @mlmabc: 300 BTC mined between December 17, 2009, and January 9, 2010, just moved after nearly 17 years of dormancy. According to Kairo… — https://x.com/inversebrah/status/2128406705914724481
+- 12-03 08:31 UTC · репост · ❤0 — RT @notfrydoteth: WATAFAK https://t.co/y89jSx5qLM — https://x.com/inversebrah/status/2128406746729512977
+- 12-03 08:31 UTC · цитата · ❤17 — https://t.co/9waszNsuda https://t.co/rcZlRwgErE — https://x.com/inversebrah/status/2128406847300542717
+- 12-03 08:34 UTC · пост · ❤32 — service for information exchanged https://t.co/0MAjcK7jZP — https://x.com/inversebrah/status/2128407622613098655
+- 12-03 08:38 UTC · цитата · ❤44 — todays snapshot 💀🤌 https://t.co/eYnlkf5Fc1 https://t.co/STcu8Rm3mf — https://x.com/inversebrah/status/2128408422286848416
+- 12-03 08:38 UTC · цитата · ❤22 — . https://t.co/sLah5d7JzW https://t.co/STcu8Rm3mf — https://x.com/inversebrah/status/2128408584639947053
+- 12-03 08:41 UTC · репост · ❤0 — RT @kaepora: There's a breathless, self-admittedly hastily written blog post making the rounds about today's NSA advisory, peddling some re… — https://x.com/inversebrah/status/2128409330001342898
+- 12-03 08:50 UTC · цитата · ❤70 — dere https://t.co/LrTHOjV72L — https://x.com/inversebrah/status/2128411498703888810
+- 12-03 08:51 UTC · пост · ❤67 — well den https://t.co/5Fw8CjbFIZ — https://x.com/inversebrah/status/2128411844717211783
+- 12-03 09:00 UTC · репост · ❤0 — RT @inversebrah: hoomans live on an unserious planet — https://x.com/inversebrah/status/2128414116889211097
+- 12-03 09:09 UTC · ответ · ❤4 — @rektdiomedes not a frok fyi :3 — https://x.com/inversebrah/status/2128416235104956569
+- 12-03 09:11 UTC · репост · ❤0 — RT @beniduboss: @CL207 @justinsuntron you have the ability to do something very funny here — https://x.com/inversebrah/status/2128416934333170115
+- 12-03 09:16 UTC · пост · ❤36 — dese two https://t.co/DSojFvysYT — https://x.com/inversebrah/status/2128418027687592101
+- 12-03 09:16 UTC · репост · ❤0 — RT @solana: NEW: Solana protocol developers will bring post-quantum asset security to Solana mainnet by March 31, 2027. Simply put: Assets… — https://x.com/inversebrah/status/2128418099053596980
+- 12-03 09:16 UTC · цитата · ❤19 — WOW https://t.co/c4oJ2opJqm — https://x.com/inversebrah/status/2128418153827062151
+- 12-03 09:18 UTC · цитата · ❤40 — 690k bookmarks https://t.co/GHjtJLz9WZ — https://x.com/inversebrah/status/2128418487597215988
+- 12-03 09:22 UTC · пост · ❤67 — the last tiem btc saw the lien up close is barely visible now https://t.co/SBB1a5V2Ko — https://x.com/inversebrah/status/2128419710140305665
+- 12-03 09:25 UTC · пост · ❤51 — &lt;( ._.)&gt; https://t.co/kr8u4oIeTa — https://x.com/inversebrah/status/2128420436480602578
+- 12-03 09:30 UTC · ответ · ❤5 — @bright_125 https://t.co/dO3lZRbYFG — https://x.com/inversebrah/status/2128421593324138843
+- 12-03 09:32 UTC · репост · ❤0 — RT @BittexXBT: Where are we rn https://t.co/bxxcliqOSq — https://x.com/inversebrah/status/2128422109907177774
+- 12-03 09:33 UTC · пост · ❤89 — one mans dream anothers https://t.co/x3nkuj2Uby — https://x.com/inversebrah/status/2128422363343761415
+- 12-03 09:34 UTC · пост · ❤66 — algo https://t.co/YFvqFrZggY — https://x.com/inversebrah/status/2128422648996827608
+- 12-03 09:37 UTC · цитата · ❤46 — HAPPY $54K DAY TO DOSE WHO CELEBRATE https://t.co/cmZe4xOSRq https://t.co/bJdVdMzi4w — https://x.com/inversebrah/status/2128423447529423120
+- 12-03 09:40 UTC · цитата · ❤96 — HAPPY $53K DAY TO DOSE WHO CELEBRATE https://t.co/EpSTniVJyj https://t.co/eikyIfAbKH — https://x.com/inversebrah/status/2128424005015404629
+- 12-03 09:44 UTC · цитата · ❤86 — almost $6k now :| https://t.co/IfF1UOigfz — https://x.com/inversebrah/status/2128425056216940598
+- 12-03 09:53 UTC · цитата · ❤108 — HAPPY $52k DAY TO DOSE WHO CELEBRATE :| https://t.co/mFMHUvICAF https://t.co/nRit2Qe9c9 — https://x.com/inversebrah/status/2128427470047281599
+- 12-03 09:56 UTC · пост · ❤57 — AYO https://t.co/v1uuD9FCES — https://x.com/inversebrah/status/2128428226158776700
+- 12-03 09:57 UTC · цитата · ❤53 — over $7k now :s https://t.co/48RMESuDvN — https://x.com/inversebrah/status/2128428469411627276
+- 12-03 10:03 UTC · репост · ❤0 — RT @bright_125: @inversebrah take off the hat lil shid you are taking us to zero — https://x.com/inversebrah/status/2128429786762785238
+- 12-03 10:03 UTC · репост · ❤0 — RT @taiyoo: @inversebrah ser, bring back old pic — https://x.com/inversebrah/status/2128429793205260584
+- 12-03 10:03 UTC · репост · ❤0 — RT @moodyMeerkatMee: @inversebrah Christmas rally, but brah it’s inverse — https://x.com/inversebrah/status/2128429812805149117
+- 12-03 10:22 UTC · репост · ❤0 — RT @cryptoquick: If this prevailing theory is true, which coincides with all of the cyberattacks on Federal government agencies that have b… — https://x.com/inversebrah/status/2128434712398238140
+- 12-03 10:44 UTC · репост · ❤0 — RT @MoneyPrinter0x: warren buffett's final words to berkshire holders - 25 november 2026 https://t.co/u0tHXP9DVv — https://x.com/inversebrah/status/2128440352550109529
+- 12-03 10:48 UTC · репост · ❤0 — RT @Nairobi00000: current market mood https://t.co/rDbGLcpJ4V — https://x.com/inversebrah/status/2128441156715544892
+- 12-03 10:50 UTC · пост · ❤192 — [deleted] https://t.co/p7dqEP2M6x — https://x.com/inversebrah/status/2128441662976512134
+- 12-03 10:50 UTC · репост · ❤0 — RT @eveningxbt: This shit is light work when you lost it all 2 months ago — https://x.com/inversebrah/status/2128441836964585540
+- 12-03 10:51 UTC · репост · ❤0 — RT @bigmagicdao: More likely, the NSA got hacked, potentially exposing its cryptographic backdoors, hence the sudden urgency. The NSA has b… — https://x.com/inversebrah/status/2128441977847112116
+- 12-03 10:55 UTC · цитата · ❤142 — todays snapshot BANGER https://t.co/vAD0bQRThH https://t.co/4gzAoex75i — https://x.com/inversebrah/status/2128442925252243883
+- 12-03 11:00 UTC · репост · ❤0 — RT @frizzaud: https://t.co/dGLRMOjtOW — https://x.com/inversebrah/status/2128444352838156507
+- 12-03 11:05 UTC · репост · ❤0 — RT @NewsyJohnson: if cryptocurrency is over at least I have all the telegram sticker packs I added along the way Newsy Johnson — https://x.com/inversebrah/status/2128445503717470216
+- 12-03 11:05 UTC · репост · ❤0 — RT @RuiCarrilho5: have never seen a comeback like this on any social media. this is... biblical. https://t.co/5w7siSNwLW — https://x.com/inversebrah/status/2128445583878971572
+- 12-03 11:06 UTC · репост · ❤0 — RT @thedefivillain: All you had to do was buy every set of $1b long liquidations for about 75 days and you’d only be down -24% — https://x.com/inversebrah/status/2128445733967970346
+- 12-03 11:09 UTC · пост · ❤34 — tl snippet for dose who come after https://t.co/XnTpDiaq98 — https://x.com/inversebrah/status/2128446458525532207
+- 12-03 11:13 UTC · пост · ❤80 — btc and gold :3 https://t.co/NGaE5aPBqK — https://x.com/inversebrah/status/2128447473555579294
+- 12-03 11:15 UTC · пост · ❤69 — bits Coin dominance and ethbtc https://t.co/oYk3gPd27e — https://x.com/inversebrah/status/2128448145860473020
+- 12-03 11:40 UTC · репост · ❤0 — RT @hantengri: saylor will clear all this fud with an ai slop post soon — https://x.com/inversebrah/status/2128454412305903762
+- 12-03 11:41 UTC · репост · ❤0 — RT @yellowbrah69: Germany sold at this price and we laughed at them — https://x.com/inversebrah/status/2128454639586857234
+- 12-03 11:42 UTC · репост · ❤0 — RT @FreeZhol: they’re calling 25k to 200k as runners — https://x.com/inversebrah/status/2128454772399415775
+- 12-03 12:11 UTC · цитата · ❤64 — HAPPY $51K TO DOSE WHO CELEBRATE https://t.co/xkNaCqeV0O https://t.co/QlwO36kpF7 — https://x.com/inversebrah/status/2128462002154873207
+- 12-03 12:11 UTC · пост · ❤43 — https://t.co/FkrPuAjL2I — https://x.com/inversebrah/status/2128462136578060352
+- 12-03 12:15 UTC · цитата · ❤114 — HAPPY $50K TO DOSE WHO CELEBRATE https://t.co/RSJPcPLyRI https://t.co/SXMAdB6qYb — https://x.com/inversebrah/status/2128463156750278931
+- 12-03 12:17 UTC · ответ · ❤4 — @Saint_Shu at $60k :| — https://x.com/inversebrah/status/2128463630714974470
+- 12-03 12:19 UTC · цитата · ❤122 — HAPPY $52K TO DOSE WHO CELEBRATE https://t.co/DZQTs4VNFl https://t.co/tZruKBm31r — https://x.com/inversebrah/status/2128464031749128604
+- 12-03 12:29 UTC · репост · ❤0 — RT @goodalexander: This is hall of fame tweet for value destruction I think I’m sure the NSA briefing was like, “so guys the way to handl… — https://x.com/inversebrah/status/2128466770499666359
+- 12-03 12:39 UTC · репост · ❤0 — RT @velo_xyz: This is one of the biggest liquidation events in bitcoin's history. https://t.co/C9eH2cGCIW — https://x.com/inversebrah/status/2128469221051175259
+- 12-03 12:55 UTC · цитата · ❤66 — quotes and replies https://t.co/a63833f7W8 — https://x.com/inversebrah/status/2128473072252678484
+- 12-03 16:32 UTC · репост · ❤0 — RT @durov: At Telegram, we never stop evolving. https://t.co/OkrA5w7WQH — https://x.com/inversebrah/status/2128527813863248198
+- 12-03 16:32 UTC · репост · ❤0 — RT @stogolp: Elon: Ur btc is safe (for now) 😂 CZ (Founder of the biggest crypto exchange): 😂4️⃣😂🤣4️⃣😂4️⃣😂4️⃣😂4️⃣🤣4️⃣🤣😂🤣4️⃣😂🤣4️⃣😂🤣😂😂4️⃣4️⃣😂… — https://x.com/inversebrah/status/2128527925876306101
+- 12-03 16:37 UTC · пост · ❤447 — a ratio, smolchained https://t.co/9NLnfYZ1Lx — https://x.com/inversebrah/status/2128529047970066702
+- 12-03 16:38 UTC · пост · ❤78 — . https://t.co/8tQwI0H9uK — https://x.com/inversebrah/status/2128529192627347934
+- 12-03 16:41 UTC · цитата · ❤52 — dere https://t.co/Z90lBKLZbi https://t.co/3vwdXpBWgK — https://x.com/inversebrah/status/2128530108667539594
+- 12-03 16:44 UTC · ответ · ❤45 — @eastdakota pipl LOVE u in dem comments watafak ^-^ — https://x.com/inversebrah/status/2128530711980433862
+- 12-03 16:46 UTC · цитата · ❤33 — pipl loving dis lil stunt dey gon remember dis for quite some tiem iwo https://t.co/v7TahezquM https://t.co/YW7nSsNDXK — https://x.com/inversebrah/status/2128531268535300315
+- 12-03 17:06 UTC · цитата · ❤27 — in other news https://t.co/Rl6tnYNQrp — https://x.com/inversebrah/status/2128536254291788049
+- 12-03 17:07 UTC · репост · ❤0 — RT @awawat: orderflow guys will be like someone big was selling today 🤫 — https://x.com/inversebrah/status/2128536515307556872
+- 12-03 17:07 UTC · репост · ❤0 — RT @goodalexander: doom posting / causing panic is beneficial to share prices so I suspect it will continue https://t.co/xpGUcWTi6q — https://x.com/inversebrah/status/2128536601550815273
+- 12-03 17:08 UTC · репост · ❤0 — RT @inversebrah: hoe unc q4 2026 https://t.co/KYzbrgDzuA — https://x.com/inversebrah/status/2128536890764935296
+- 12-03 17:10 UTC · пост · ❤313 — dere https://t.co/jV5OZEHiBm — https://x.com/inversebrah/status/2128537389194965212
+- 12-03 17:16 UTC · цитата · ❤42 — its business https://t.co/KF5JRS5j2r — https://x.com/inversebrah/status/2128538778692391189
+- 12-03 17:19 UTC · репост · ❤0 — RT @0xOliverX: Theo von reacted to an Ai video with Threadguy, Never Goon and Ansem in it 😭😭😭 https://t.co/ciuGj7htZ2 — https://x.com/inversebrah/status/2128539554995220711
+- 12-03 20:59 UTC · пост · ❤71 — in other news https://t.co/L5dWgckZl8 — https://x.com/inversebrah/status/2128594897393570135
+- 12-03 20:59 UTC · ответ · ❤70 — @DonAlt roll it onto smolting — https://x.com/inversebrah/status/2128595032664076518
+- 12-03 21:30 UTC · цитата · ❤24 — todays snapshot cornvengers https://t.co/aHJbsTZoAM https://t.co/ShOUD99at9 — https://x.com/inversebrah/status/2128602880362033274
+- 12-03 21:31 UTC · цитата · ❤52 — makeitaquote https://t.co/vO9IWo6uwG — https://x.com/inversebrah/status/2128603155227382103
+- 12-03 21:33 UTC · пост · ❤20 — its business https://t.co/8jlI0A7Bo5 — https://x.com/inversebrah/status/2128603580110422410
+- 12-03 21:35 UTC · цитата · ❤16 — TFW smolting would outlive 💪 https://t.co/MbRsU1iBs7 — https://x.com/inversebrah/status/2128603970348437746
+- 12-03 21:43 UTC · пост · ❤26 — a movement initiated https://t.co/K79k9RQpYa — https://x.com/inversebrah/status/2128605972730122568
+- 12-03 21:48 UTC · ответ · ❤4 — @0xSammy its an expectation dat demonrats gon win over le burgeristan in 28 and den only other typa crimes will be legit, digital ones less so iwo — https://x.com/inversebrah/status/2128607365528514897
+- 12-03 22:00 UTC · цитата · ❤40 — a statement https://t.co/IglUthv4XW — https://x.com/inversebrah/status/2128610238102389149
+- 12-03 22:11 UTC · цитата · ❤202 — found a new one ^-^ weekly SMA360 yw uWu https://t.co/zn3Cigxz5p https://t.co/sEslZoTmuT — https://x.com/inversebrah/status/2128613022893760870
+- 12-03 22:19 UTC · пост · ❤360 — mayne https://t.co/j6oWSXDnmE — https://x.com/inversebrah/status/2128615018216448023
+- 12-03 22:27 UTC · репост · ❤0 — RT @CryptOrca: Today goes into the history books me thinks. https://t.co/wxS7qspywp — https://x.com/inversebrah/status/2128617249955274823
+- 12-03 22:29 UTC · репост · ❤0 — RT @GollumKhan: @inversebrah https://t.co/oqPYOAjq4N https://t.co/mkhocBUroW — https://x.com/inversebrah/status/2128617684514578821
+- 12-03 22:30 UTC · репост · ❤0 — RT @GORMTHEOLD25: Trump in the Backrooms (A.I. Video) https://t.co/YSbKERKoyc — https://x.com/inversebrah/status/2128617975196660015
+- 12-03 23:11 UTC · репост · ❤0 — RT @inversebrah: mans got dedicated fans now https://t.co/5Y6bnq6QkB — https://x.com/inversebrah/status/2128628158488576315
+- 12-03 23:14 UTC · цитата · ❤79 — update rt https://t.co/kbSjEF2o3i https://t.co/RgDsUI1gE1 — https://x.com/inversebrah/status/2128629065699774737
+- 12-03 23:16 UTC · репост · ❤0 — RT @rektadult: @inversebrah what happens to a mf when added to the smolchain https://t.co/pMXsE455RG — https://x.com/inversebrah/status/2128629567409865086
+- 12-03 23:17 UTC · пост · ❤78 — in other news pipl been discussing https://t.co/iSVtDhC79I — https://x.com/inversebrah/status/2128629796641087947
+- 12-03 23:23 UTC · репост · ❤0 — RT @inversebrah: discuss — https://x.com/inversebrah/status/2128631182837588356
+- 12-03 23:24 UTC · цитата · ❤64 — HAPPY $52K TO DOSE WHO CELEBRATE https://t.co/qFStmLVXDn https://t.co/RPPtfPbTNT — https://x.com/inversebrah/status/2128631495174840680
+- 12-03 23:24 UTC · репост · ❤0 — RT @inversebrah: dere https://t.co/jV5OZEHiBm — https://x.com/inversebrah/status/2128631556369731886
+- 12-03 23:27 UTC · цитата · ❤84 — HAPPY $53K TO DOSE WHO CELEBRATE https://t.co/PzvFHgPOq3 https://t.co/XvsOsin0DO — https://x.com/inversebrah/status/2128632230251724880
+- 12-03 23:28 UTC · цитата · ❤23 — https://t.co/O8FKaUFLzC https://t.co/xiBodqFpKT — https://x.com/inversebrah/status/2128632498162942157
+- 12-03 23:38 UTC · цитата · ❤41 — discuss https://t.co/hBEFcU86Kg — https://x.com/inversebrah/status/2128634921313005829
+- 12-03 23:40 UTC · репост · ❤0 — RT @0xlogy: @inversebrah he deleted it which is an inversebrah in itself — https://x.com/inversebrah/status/2128635587003629987
+- 12-03 23:52 UTC · ответ · ❤3 — @decentricity yes iwo :&gt; — https://x.com/inversebrah/status/2128638636661039464
+- 12-03 23:53 UTC · пост · ❤29 — todays snippet https://t.co/3BZuBpzAM9 — https://x.com/inversebrah/status/2128638907533382089
+- 12-03 23:55 UTC · репост · ❤0 — RT @MattFinnFNC: Immigration sources tell me this man is a Canadian who's illegally in the country on an overstay &amp; is in federal custody i… — https://x.com/inversebrah/status/2128639288917229587
+- 12-04 00:02 UTC · цитата · ❤53 — . https://t.co/kMN58xwK02 https://t.co/xiBodqFpKT — https://x.com/inversebrah/status/2128640986222055625
+- 12-04 00:05 UTC · пост · ❤99 — the daily closed fenk u for ur attention to dis matter https://t.co/EintA0yNUn — https://x.com/inversebrah/status/2128641888496587235
+- 12-04 00:06 UTC · репост · ❤0 — RT @imperooterxbt: This mindset got him deported and banned from the USA. https://t.co/grNaupSPN8 — https://x.com/inversebrah/status/2128642089042977091
+- 12-04 00:15 UTC · цитата · ❤38 — https://t.co/bFydrlCYJV https://t.co/SyGczqrVUB — https://x.com/inversebrah/status/2128644212141007280
+- 12-04 00:22 UTC · цитата · ❤203 — thoughts on hillhouse? https://t.co/P2YJFbA6ej — https://x.com/inversebrah/status/2128646104925544594
+- 12-04 00:23 UTC · репост · ❤0 — RT @MJTruthUltra: Serious question… How long has Bernie Sanders been 80 Years old? lol https://t.co/I8VEEeKw69 — https://x.com/inversebrah/status/2128646277655388476
+- 12-04 01:26 UTC · цитата · ❤56 — ratio noted, smolchained https://t.co/ENzEJ7xMVw https://t.co/juLP6XHzj7 — https://x.com/inversebrah/status/2128662152668164217
+- 12-04 01:29 UTC · пост · ❤117 — dis is just 🤌 https://t.co/9PmWyyE3GG — https://x.com/inversebrah/status/2128662833890205878
+- 12-04 01:29 UTC · цитата · ❤23 — also two new names acquired fyi ngw ^-^ https://t.co/89xA2Xsh9k — https://x.com/inversebrah/status/2128662978207912278
+- 12-04 01:30 UTC · репост · ❤0 — RT @roobzey: @inversebrah update? https://t.co/Obeuq6yHFy — https://x.com/inversebrah/status/2128663120273100854
+- 12-04 01:31 UTC · пост · ❤100 — gigabanger, smolchained https://t.co/eekKlEfemr — https://x.com/inversebrah/status/2128663343594615188
+- 12-04 01:31 UTC · репост · ❤0 — RT @LSDinmycoffee: @inversebrah remember how they hacked fridges/freezers last month imagine getting cooked in your sleep by your bed — https://x.com/inversebrah/status/2128663428759978373
+- 12-04 01:32 UTC · репост · ❤0 — RT @Nostradumbass23: I swear plumbers will be like what dump rn and I can relate to it after going through Covid FTX and every other shit s… — https://x.com/inversebrah/status/2128663753256546478
+- 12-04 01:33 UTC · репост · ❤0 — RT @BurtRetard: @inversebrah How it feels to get smolchained https://t.co/YpDT2FtP60 — https://x.com/inversebrah/status/2128663872525783539
+- 12-04 01:39 UTC · пост · ❤44 — adding nuance 💀 https://t.co/7kpfBvDHzg — https://x.com/inversebrah/status/2128665339240349773
+- 12-04 02:00 UTC · цитата · ❤35 — makeitaquote https://t.co/YbpB4KhuqD — https://x.com/inversebrah/status/2128670623954071695
+- 12-04 02:35 UTC · репост · ❤0 — RT @Lighter_xyz: https://t.co/uaU2WmWw3V — https://x.com/inversebrah/status/2128679500657697264
+- 12-04 03:05 UTC · репост · ❤0 — RT @GSO_Police: Night crew here. So where's your favorite place to sell drugs? — https://x.com/inversebrah/status/2128687201349468637
+- 12-04 03:06 UTC · репост · ❤0 — RT @roobzey: you'll be able to tell if they break cryptography and hack bitcoin because they will steal smolting's 2 sats first https://t.c… — https://x.com/inversebrah/status/2128687438419878210
+- 12-04 03:19 UTC · пост · ❤191 — for dose who come https://t.co/JmQ2Dc60qW — https://x.com/inversebrah/status/2128690642545160416
+- 12-04 03:21 UTC · пост · ❤57 — tl be liek https://t.co/U5yMyqgVOA — https://x.com/inversebrah/status/2128691096951910889
+- 12-04 03:22 UTC · репост · ❤0 — RT @notgrubles: Former NSA cybersecurity director Rob Joyce is throwing cold water on the FUD. &gt;There is no break of RSA &gt;Elliptic curve… — https://x.com/inversebrah/status/2128691502104924555
+- 12-04 03:25 UTC · репост · ❤0 — RT @dolyak0: @ClipOverdose This clip is art. Two worlds collide in conflict: simpleton Italian boomer "let's take it outside" vs autistic… — https://x.com/inversebrah/status/2128692223088972045
+- 12-04 03:26 UTC · пост · ❤18 — ._. https://t.co/oQx5tIZKzi — https://x.com/inversebrah/status/2128692273529684085
+- 12-04 03:34 UTC · репост · ❤0 — RT @tradfi: *METAPLANET DISCONTINUES PUBLIC WALLET ADDRESS DISCLOSURE *METAPLANET MAKES PARTIAL REVISION OF CAPITAL ALLOCATION POLICY *ME… — https://x.com/inversebrah/status/2128694284891369557
+- 12-04 04:06 UTC · пост · ❤48 — dat (nance spot) volume bar tho https://t.co/B6vb6Rq6tN — https://x.com/inversebrah/status/2128702373740818697
+- 12-04 04:10 UTC · пост · ❤52 — opinions expressed https://t.co/zgV5vWmKJj — https://x.com/inversebrah/status/2128703431657586931
+- 12-04 04:10 UTC · ответ · ❤8 — @lBattleRhino https://t.co/AShGWRHUhw — https://x.com/inversebrah/status/2128703522174857537
+- 12-04 04:11 UTC · ответ · ❤4 — @Nostradumbass23 https://t.co/H8BTKBOZs6 — https://x.com/inversebrah/status/2128703700424437978
+- 12-04 04:17 UTC · репост · ❤0 — RT @callebtc: aliens would be great now — https://x.com/inversebrah/status/2128705215700607431
+- 12-04 04:29 UTC · репост · ❤0 — RT @toly: @nic_carter OP_CAT is all you need — https://x.com/inversebrah/status/2128708153382756729
+- 12-04 04:32 UTC · пост · ❤32 — read le second tweet as if it was acted out performatively in a theatre, pleading, positing, doubting, questioning and lamenting its perfection https://t.co/nxW3U9T6ju — https://x.com/inversebrah/status/2128708900153417772
+- 12-04 04:33 UTC · репост · ❤0 — RT @EorOdinson: Watching Hitler put a mining helmet on my big booty doppelganger in the "Nigga It's Over" music video, but shaking my head… — https://x.com/inversebrah/status/2128709303657955336
+- 12-04 04:35 UTC · репост · ❤0 — RT @unalloyed_mb: Peter Thiel learning to imitate a new human behavior https://t.co/9Uhue18aUZ — https://x.com/inversebrah/status/2128709632675963227
+- 12-04 05:25 UTC · репост · ❤0 — RT @inversebrah: a ratio, smolchained https://t.co/9NLnfYZ1Lx — https://x.com/inversebrah/status/2128722330914566157
+- 12-04 05:25 UTC · репост · ❤0 — RT @inversebrah: pls share 'round 💚 — https://x.com/inversebrah/status/2128722396509290515
+- 12-04 05:26 UTC · репост · ❤0 — RT @Nairobi00000: $9,430 away 🥹 — https://x.com/inversebrah/status/2128722564101083183
+- 12-04 05:33 UTC · репост · ❤0 — RT @AgentChud: "Pee is stored in the balls" — https://x.com/inversebrah/status/2128724323376791745
+- 12-04 05:33 UTC · репост · ❤0 — RT @inversebrah: . https://t.co/kMN58xwK02 — https://x.com/inversebrah/status/2128724425348632834
+- 12-04 06:10 UTC · репост · ❤0 — RT @onchainsorcerer: checked my friend tech to see if i had any keys left to sell today — https://x.com/inversebrah/status/2128733668978139583
+- 12-04 06:43 UTC · репост · ❤0 — RT @grok: @heavilyarmedc @Snowden Yes. The documents Snowden leaked detailed the NSA's Bullrun program, which deliberately weakened encrypt… — https://x.com/inversebrah/status/2128741847740919887
+
+### @CryptoWendyO — 51
+- 12-03 13:00 UTC · пост · ❤167 — JUST NOW: Bitcoin ($BTC) slips below $51,000, hitting its lowest level since August 2024 https://t.co/50ZucQ0KAN — https://x.com/CryptoWendyO/status/2128474349514502510
+- 12-03 14:49 UTC · цитата · ❤196 — $30,000 Bitcoin incoming. https://t.co/P5UUI4Fhju — https://x.com/CryptoWendyO/status/2128501885036544462
+- 12-03 14:56 UTC · ответ · ❤51 — @eastdakota How is your bitcoin short doing? — https://x.com/CryptoWendyO/status/2128503619213562184
+- 12-03 15:00 UTC · цитата · ❤180 — This is market manipulation Millions and billions wiped from crypto Where is Warren we need an investigation immediately https://t.co/VHTtcrSaUI https://t.co/35TMkNifSx — https://x.com/CryptoWendyO/status/2128504623208292406
+- 12-03 15:35 UTC · ответ · ❤1 — @brockpierson because they are americas preferred food item — https://x.com/CryptoWendyO/status/2128513343715770556
+- 12-03 15:35 UTC · ответ · ❤3 — @Arm_strong0x I do and this is her favorite meme — https://x.com/CryptoWendyO/status/2128513510464471181
+- 12-03 15:36 UTC · ответ · ❤15 — @BTtaylormade She is sitting next to me and we are laughing — https://x.com/CryptoWendyO/status/2128513690999935054
+- 12-03 15:37 UTC · ответ · ❤0 — @BlockChainAK lol you are all so funny — https://x.com/CryptoWendyO/status/2128513882620838318
+- 12-03 15:51 UTC · ответ · ❤9 — @NEARProtocol Thank you for doing this — https://x.com/CryptoWendyO/status/2128517466334937512
+- 12-03 15:51 UTC · цитата · ❤139 — Learn the truth about post quantum security today!! Ignore the fud https://t.co/4vogmpYFCt — https://x.com/CryptoWendyO/status/2128517610455367832
+- 12-03 15:52 UTC · ответ · ❤0 — @ChrisTodd420 Amen — https://x.com/CryptoWendyO/status/2128517715736596893
+- 12-03 16:47 UTC · ответ · ❤3 — @MariaAndersenM I don't think we hit it unless something really really really insane happens but who really knows! — https://x.com/CryptoWendyO/status/2128531488513863880
+- 12-03 16:48 UTC · ответ · ❤11 — @cameron @eastdakota ANT did the same thing .... shocking — https://x.com/CryptoWendyO/status/2128531830987174176
+- 12-03 16:56 UTC · ответ · ❤4 — @wave_of_innov hahah iconic! — https://x.com/CryptoWendyO/status/2128533734370775509
+- 12-03 17:00 UTC · пост · ❤72 — Crypto things you might have missed: - $BTC $ETH drop after quantum warning -Bet on every market @getonmoon -Musk: Bitcoin safe for now - $NEAR ready with quantum signatures -Ripple shifts focus to re — https://x.com/CryptoWendyO/status/2128534743184490683
+- 12-03 17:16 UTC · ответ · ❤2 — @eastdakota Thank you for knocking me out of my long — https://x.com/CryptoWendyO/status/2128538788196741466
+- 12-03 17:24 UTC · ответ · ❤12 — @nikitabier @Starknet Congrats but we miss you at X — https://x.com/CryptoWendyO/status/2128540853157450202
+- 12-03 17:41 UTC · пост · ❤273 — Everyone with a verified X account gets 20 free spins on @MetaWin today No deposit or wagering after your free spins (turn) is required Use code LEGEND20 and they’ll credit you 20 free spins on Legend — https://x.com/CryptoWendyO/status/2128545119267885419
+- 12-03 18:41 UTC · пост · ❤40 — DO NOT IGNORE THIS! IS BITCOIN REALLY SAFE? Cloudflare Issues TERRIFYING AI Security Warning as Crypto Collapses!✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/i15AC7wZGk — https://x.com/CryptoWendyO/status/2128560350555427124
+- 12-03 19:34 UTC · ответ · ❤0 — @BlueBadger2600 I'm a bit jealous — https://x.com/CryptoWendyO/status/2128573531428638879
+- 12-03 19:36 UTC · ответ · ❤19 — @Acyn I hope he runs for president — https://x.com/CryptoWendyO/status/2128574177947050470
+- 12-03 19:53 UTC · цитата · ❤125 — CODE RED is not really a code red Communication and social skills matter in times of mass hysteria TLDR Bitcoin and crypto is fine today and household names in crypto are actively taking the necessary — https://x.com/CryptoWendyO/status/2128578325627252835
+- 12-03 20:09 UTC · ответ · ❤1 — @cryptojourneyrs I appreciate all the work they are doing to keep customers safe and work supporting retail during Clarity but this is wild! You know 90% of retail will now read more than the first li — https://x.com/CryptoWendyO/status/2128582297482101229
+- 12-03 20:16 UTC · ответ · ❤5 — @getonmoon Shout out to @getonmoon for being a channel partner! https://t.co/M2dBvxXLg9 — https://x.com/CryptoWendyO/status/2128584291139609082
+- 12-03 20:25 UTC · ответ · ❤0 — @Icebergy I can’t take this anymore — https://x.com/CryptoWendyO/status/2128586337049788577
+- 12-03 20:25 UTC · ответ · ❤3 — @netflix Amen I love brisket! — https://x.com/CryptoWendyO/status/2128586524833013878
+- 12-03 20:46 UTC · ответ · ❤2 — @AlertLosAngeles I didnt feel it! — https://x.com/CryptoWendyO/status/2128591808242544781
+- 12-03 20:47 UTC · цитата · ❤168 — BREAKING RSA-2048 HAS NOT BEEN COMPROMISED WE HAVE ONE MORE CRYPTO CYCLE LEFT! HIGHER https://t.co/tj47QPU41B — https://x.com/CryptoWendyO/status/2128591964945985805
+- 12-03 21:36 UTC · ответ · ❤1 — @HolderOfLight zero for you — https://x.com/CryptoWendyO/status/2128604288868098403
+- 12-03 21:43 UTC · ответ · ❤2 — @jeffthedunker L O L she is too busy with protecting us from Jensen — https://x.com/CryptoWendyO/status/2128605951871840415
+- 12-03 21:43 UTC · ответ · ❤0 — @Web3Maxx @NolchaShows @StJude This is so cool for the babes! — https://x.com/CryptoWendyO/status/2128606157514441133
+- 12-03 22:00 UTC · пост · ❤103 — They’re coming for crypto first. AI itself isn’t the threat. Bad actors using it are. Crypto has no FDIC, no privacy, and everything is live on-chain. Banks are protected. We’re not. They’ll exploit u — https://x.com/CryptoWendyO/status/2128610242770661427
+- 12-03 22:15 UTC · ответ · ❤6 — @valueandtime Can't you marry him to give him citizenship? — https://x.com/CryptoWendyO/status/2128614047016947998
+- 12-03 22:15 UTC · ответ · ❤3 — @CaleCrypto Those are my fav! Send me your recipe and I'll send you mine! — https://x.com/CryptoWendyO/status/2128614156207276043
+- 12-03 22:30 UTC · ответ · ❤1 — @CaleCrypto I use marshmallow root, vanilla extract, honey, beef gelatin and water — https://x.com/CryptoWendyO/status/2128617962143969771
+- 12-04 00:19 UTC · ответ · ❤2 — @CaleCrypto I haven’t tried your recipe. I just know that the original version of marshmallows came from marshmallow root because of the elasticity or stickiness I like it. — https://x.com/CryptoWendyO/status/2128645429755867162
+- 12-04 00:23 UTC · ответ · ❤3 — @MINHxDYNASTY We are not — https://x.com/CryptoWendyO/status/2128646382135427469
+- 12-04 00:24 UTC · ответ · ❤2 — @RealJamieGold @WSOP @GGPoker @HRHPuntaCana @CodigoPoker @PokerNews @PokerNoticias Congrats Jamie and well deserved — https://x.com/CryptoWendyO/status/2128646618841067613
+- 12-04 00:25 UTC · цитата · ❤310 — Thank you Brad for making $XRP safe. https://t.co/r2kUlce21X — https://x.com/CryptoWendyO/status/2128646782867611849
+- 12-04 00:53 UTC · ответ · ❤1 — @RealJamieGold @WSOP @GGPoker @HRHPuntaCana @CodigoPoker @PokerNews @PokerNoticias For sure! — https://x.com/CryptoWendyO/status/2128653929840021605
+- 12-04 00:54 UTC · ответ · ❤172 — @IOHK_Charles Charles please I can’t today I’ve had enough — https://x.com/CryptoWendyO/status/2128654118734753874
+- 12-04 01:13 UTC · ответ · ❤30 — @IOHK_Charles That is not nice of them 😭 — https://x.com/CryptoWendyO/status/2128658861058097332
+- 12-04 01:48 UTC · ответ · ❤1 — @rustincavel They are asking for likeness, brand, ability to edit and own… — https://x.com/CryptoWendyO/status/2128667827066560818
+- 12-04 02:05 UTC · ответ · ❤6 — @Deviled_meggs_ It’s going around. You are loved and appreciated. — https://x.com/CryptoWendyO/status/2128671978097975603
+- 12-04 02:29 UTC · ответ · ❤0 — @fxnction Thank you for sharing I’ve had enough of this week — https://x.com/CryptoWendyO/status/2128678140927242519
+- 12-04 03:15 UTC · ответ · ❤1 — @theTweetinBitch Tysm! It’s crazy bc we have @grok at the top of each post to verify the info and this is coming from ME — https://x.com/CryptoWendyO/status/2128689676186009939
+- 12-04 03:16 UTC · ответ · ❤0 — @DecryptinCrypt0 Yeah I went off on him but kinda not bc did Coin pump? — https://x.com/CryptoWendyO/status/2128689801180451305
+- 12-04 03:23 UTC · ответ · ❤1 — @BitPaine Good on you for doing what is right for you and your family. Just as long as you are all good that’s all that matter! — https://x.com/CryptoWendyO/status/2128691756732661825
+- 12-04 03:42 UTC · ответ · ❤4 — @legitbrittFLA Exactly like AI will do. — https://x.com/CryptoWendyO/status/2128696395884544454
+- 12-04 04:16 UTC · ответ · ❤1 — @elong_tusks I hope not sounds scary! — https://x.com/CryptoWendyO/status/2128705095936377061
+- 12-04 04:17 UTC · пост · ❤332 — 50 years old, one awesome kid, life savings in crypto, happily in love. name anyone having a better christmas than me Goodnight https://t.co/ze7ZBdhHgl — https://x.com/CryptoWendyO/status/2128705101187707213
+
+### @playmatejaylene — 94
+- 12-03 07:39 UTC · ответ · ❤1 — @allodev all the fun stuff is dead 😭 — https://x.com/playmatejaylene/status/2128393710107045916
+- 12-03 07:40 UTC · ответ · ❤2 — @selectivesnail i’m so tempted to get another one 🥹 although this one is trouble enough! so many “presents” in the house — https://x.com/playmatejaylene/status/2128393972783759557
+- 12-03 07:41 UTC · ответ · ❤2 — @marccolcer WOULD (mint) — https://x.com/playmatejaylene/status/2128394200433754601
+- 12-03 07:43 UTC · ответ · ❤1 — @pokornstar gorgeous! — https://x.com/playmatejaylene/status/2128394623995568586
+- 12-03 07:43 UTC · ответ · ❤6 — @valerioshi ordinals 🤝 — https://x.com/playmatejaylene/status/2128394666525786156
+- 12-03 07:44 UTC · ответ · ❤2 — @bunjil https://t.co/U4dCZxh2N7 — https://x.com/playmatejaylene/status/2128394938476011886
+- 12-03 07:56 UTC · ответ · ❤2 — @cafe_suusiiee @phantom DM’d — https://x.com/playmatejaylene/status/2128397954969190765
+- 12-03 07:56 UTC · ответ · ❤1 — @sue_xbt Babe 😭😍 — https://x.com/playmatejaylene/status/2128398000355684545
+- 12-03 07:57 UTC · ответ · ❤1 — @cryptoleon Oushhh 🔥🔥 — https://x.com/playmatejaylene/status/2128398137182281950
+- 12-03 08:06 UTC · ответ · ❤1 — @galileowilson @mauritsneo 2 of the greats 🤝 — https://x.com/playmatejaylene/status/2128400467676045391
+- 12-03 08:07 UTC · ответ · ❤0 — @kirbyongeo @phantom i like this 🤌 — https://x.com/playmatejaylene/status/2128400626099028402
+- 12-03 08:08 UTC · ответ · ❤0 — @MINHxDYNASTY bone broth — https://x.com/playmatejaylene/status/2128401064785576043
+- 12-03 08:09 UTC · ответ · ❤1 — @itsthatgigi that’s surprising actually — https://x.com/playmatejaylene/status/2128401344453337428
+- 12-03 08:19 UTC · ответ · ❤5 — @CryptoWendyO sounds undefeated 🤌 — https://x.com/playmatejaylene/status/2128403666709499988
+- 12-03 08:20 UTC · ответ · ❤2 — @LemonCooks fckkk me uppp 🤤 — https://x.com/playmatejaylene/status/2128403995475800384
+- 12-03 08:23 UTC · ответ · ❤16 — @van00sa this old https://t.co/k7WtD2PtTG — https://x.com/playmatejaylene/status/2128404791101665358
+- 12-03 08:39 UTC · ответ · ❤2 — @blazingavocado4 🥹🖤 — https://x.com/playmatejaylene/status/2128408774398656564
+- 12-03 08:39 UTC · ответ · ❤2 — @cryptomanran Probably best to go back to sleep Ran — https://x.com/playmatejaylene/status/2128408877578526972
+- 12-03 08:42 UTC · ответ · ❤7 — @cz_binance Wtf is going on cz — https://x.com/playmatejaylene/status/2128409544271483199
+- 12-03 12:55 UTC · пост · ❤264 — everyone freaking out because crypto is crashing, bros just chill and buy more. your future self thanks you. — https://x.com/playmatejaylene/status/2128473183795998958
+- 12-03 19:20 UTC · пост · ❤262 — Good morning from New Zealand 🌱 https://t.co/inbYK5ckBA — https://x.com/playmatejaylene/status/2128570014865535070
+- 12-03 19:22 UTC · ответ · ❤2 — @sam_crasy never better my friend, how are you!? — https://x.com/playmatejaylene/status/2128570655184732295
+- 12-03 19:24 UTC · ответ · ❤1 — @BigDave58975 hey big D! 👋😁 — https://x.com/playmatejaylene/status/2128571174829592989
+- 12-03 19:25 UTC · ответ · ❤3 — @AntoChi90 i live in a constant state of it 😂 — https://x.com/playmatejaylene/status/2128571312759316494
+- 12-03 19:25 UTC · ответ · ❤2 — @Lolamhi gmgm dami — https://x.com/playmatejaylene/status/2128571346099872241
+- 12-03 19:31 UTC · ответ · ❤3 — @agtx007 lemon and honey water 🥹 (all fresh) — https://x.com/playmatejaylene/status/2128572854748979338
+- 12-03 19:31 UTC · ответ · ❤1 — @SultanM45488238 i haven’t made it there yet but one day!! — https://x.com/playmatejaylene/status/2128572942821003440
+- 12-03 19:31 UTC · ответ · ❤0 — @TheBaseDoctor gm doc! — https://x.com/playmatejaylene/status/2128572970314649724
+- 12-03 19:36 UTC · ответ · ❤3 — @Lorrentz she is!! gods i’ve missed her so much, my little farm hand — https://x.com/playmatejaylene/status/2128574128991142119
+- 12-03 20:18 UTC · ответ · ❤4 — @solincinerator what’s this then? — https://x.com/playmatejaylene/status/2128584788965790187
+- 12-03 21:20 UTC · ответ · ❤2 — @yo_itsmatt @world_xyz @phantom @solana @StableRonaldo @FaZeAdapt @Tradermayne @alexandrabotez @itsandreabotez @LacyHimself @SilkySzn 😮‍💨🤌 — https://x.com/playmatejaylene/status/2128600259794452574
+- 12-03 21:21 UTC · ответ · ❤1 — @BraveTom gm tommy! — https://x.com/playmatejaylene/status/2128600570441461867
+- 12-03 21:22 UTC · ответ · ❤1 — @thanksy_ i enjoy the polarity of both! but home is definitely where the heart is 🥹 — https://x.com/playmatejaylene/status/2128600711449776611
+- 12-03 21:22 UTC · ответ · ❤1 — @DEFI_Futures gm darlin — https://x.com/playmatejaylene/status/2128600787853222205
+- 12-03 21:23 UTC · ответ · ❤5 — @wave_of_innov wait… what!??? 🫪 — https://x.com/playmatejaylene/status/2128601143416860794
+- 12-03 21:25 UTC · ответ · ❤1 — @buuvva_ @wave_of_innov demand a redo — https://x.com/playmatejaylene/status/2128601466592223520
+- 12-03 21:27 UTC · пост · ❤71 — XRP.. 2027!? 🤔 https://t.co/fDAKIQFrJg — https://x.com/playmatejaylene/status/2128602061856280931
+- 12-03 21:28 UTC · ответ · ❤0 — @Fluxio_eth HAHAHAHAHAH 😂🤣🤣 — https://x.com/playmatejaylene/status/2128602410692288568
+- 12-03 21:42 UTC · ответ · ❤2 — @seyong @fomo Let’s run it up se 🫡 — https://x.com/playmatejaylene/status/2128605760720634002
+- 12-03 21:42 UTC · ответ · ❤3 — @mikadontlouz i asked mine the same thing! it said i had to have money to spend it. fair. — https://x.com/playmatejaylene/status/2128605883307585803
+- 12-03 21:43 UTC · ответ · ❤0 — @frontrunpro I’m worth it 👸💅 — https://x.com/playmatejaylene/status/2128606135213277261
+- 12-03 22:16 UTC · ответ · ❤0 — @Cryptoking bro are you in bahamas? — https://x.com/playmatejaylene/status/2128614360310497571
+- 12-03 22:24 UTC · ответ · ❤1 — @The_Infamous_T8 best start to the day! — https://x.com/playmatejaylene/status/2128616399077871749
+- 12-03 22:24 UTC · ответ · ❤1 — @____J_R____ moooore — https://x.com/playmatejaylene/status/2128616493135073458
+- 12-03 22:26 UTC · ответ · ❤0 — @broisquant wym 😭 — https://x.com/playmatejaylene/status/2128616849713832147
+- 12-03 22:34 UTC · ответ · ❤2 — @nabu_lines @world_xyz @phantom @solana @StableRonaldo @FaZeAdapt @Tradermayne @alexandrabotez @itsandreabotez @LacyHimself @SilkySzn levels to the losses — https://x.com/playmatejaylene/status/2128618817098330167
+- 12-03 23:22 UTC · пост · ❤129 — i have one last adventure in me before the year ends… — https://x.com/playmatejaylene/status/2128631004818764107
+- 12-03 23:23 UTC · ответ · ❤2 — @traderhuey RIP — https://x.com/playmatejaylene/status/2128631334973403351
+- 12-03 23:25 UTC · ответ · ❤0 — @DanielleOnChain looks perfect to me! — https://x.com/playmatejaylene/status/2128631786813178038
+- 12-03 23:39 UTC · ответ · ❤1 — @NFTsAreNice you might thank her later — https://x.com/playmatejaylene/status/2128635377196072981
+- 12-03 23:40 UTC · ответ · ❤0 — @____J_R____ i’m actually looking at putting a fireplace in 🥹 — https://x.com/playmatejaylene/status/2128635484704481666
+- 12-03 23:40 UTC · ответ · ❤2 — @HODLsolana pretty darn BIG!! — https://x.com/playmatejaylene/status/2128635514874126650
+- 12-03 23:40 UTC · ответ · ❤3 — @tserof i love nashville!! i was there this time last year 🥹 — https://x.com/playmatejaylene/status/2128635593886454255
+- 12-03 23:41 UTC · ответ · ❤1 — @platis_e lessgoooo — https://x.com/playmatejaylene/status/2128635788577624229
+- 12-03 23:54 UTC · ответ · ❤3 — @cafe_suusiiee @phantom @solana @world_xyz looks good 😮‍💨 — https://x.com/playmatejaylene/status/2128639080623919452
+- 12-04 02:06 UTC · ответ · ❤1 — @Beercan1212 she’s going to get so spoiled 🥹 — https://x.com/playmatejaylene/status/2128672180657664096
+- 12-04 02:34 UTC · ответ · ❤34 — @asparagoid @blknoiz06 are you a house pet? — https://x.com/playmatejaylene/status/2128679240011043204
+- 12-04 02:45 UTC · ответ · ❤0 — @PackripEwing why you do that 🥲 — https://x.com/playmatejaylene/status/2128682189131026575
+- 12-04 02:46 UTC · ответ · ❤0 — @DiggerOCO @wizardofsoho 😂 — https://x.com/playmatejaylene/status/2128682445289779573
+- 12-04 03:00 UTC · ответ · ❤2 — @coopernicus01 that’s the spirit! — https://x.com/playmatejaylene/status/2128685732969734614
+- 12-04 03:01 UTC · ответ · ❤2 — @itsthatgigi are we trading prison cards like pokémon cards? how much for diddys? — https://x.com/playmatejaylene/status/2128686018840989943
+- 12-04 03:02 UTC · ответ · ❤1 — @platis_e do you ever take a break!? 🫪 — https://x.com/playmatejaylene/status/2128686317425086601
+- 12-04 03:02 UTC · ответ · ❤2 — @toriribolla girl what 😭 — https://x.com/playmatejaylene/status/2128686350211965269
+- 12-04 03:03 UTC · ответ · ❤1 — @HYNSAEWOOO @fomo this the dream — https://x.com/playmatejaylene/status/2128686477920120851
+- 12-04 04:44 UTC · ответ · ❤1 — @HYNSAEWOOO @ZeroSumEnjoyer @rasmr_eth @fomo comeback going to be insane tho — https://x.com/playmatejaylene/status/2128712088491261997
+- 12-04 04:45 UTC · ответ · ❤1 — @Xeer numbers — https://x.com/playmatejaylene/status/2128712202119180640
+- 12-04 04:45 UTC · ответ · ❤4 — @g3rmxyz but i identify — https://x.com/playmatejaylene/status/2128712312228098537
+- 12-04 04:48 UTC · ответ · ❤2 — @world_xyz PHANTOM SZN 💜 — https://x.com/playmatejaylene/status/2128713142457004387
+- 12-04 05:25 UTC · ответ · ❤1 — @Landon_C_4545 it really is the greatest 🥹 — https://x.com/playmatejaylene/status/2128722228082848011
+- 12-04 05:25 UTC · ответ · ❤2 — @g3rmxyz ummm… https://t.co/fmuvBfTChO — https://x.com/playmatejaylene/status/2128722403006271985
+- 12-04 05:25 UTC · ответ · ❤1 — @Xeer retarded? — https://x.com/playmatejaylene/status/2128722440390107542
+- 12-04 05:29 UTC · ответ · ❤4 — @Xeer japan elite in every way — https://x.com/playmatejaylene/status/2128723391448523234
+- 12-04 05:29 UTC · ответ · ❤0 — @ZeroSumEnjoyer can i come? — https://x.com/playmatejaylene/status/2128723467063451824
+- 12-04 05:30 UTC · ответ · ❤1 — @degenghosty nailed life tbh 👏 — https://x.com/playmatejaylene/status/2128723541638197717
+- 12-04 05:30 UTC · ответ · ❤1 — @degenghosty you forgot to mention hot af — https://x.com/playmatejaylene/status/2128723627864666595
+- 12-04 05:31 UTC · ответ · ❤1 — @wizardofsoho can i come? — https://x.com/playmatejaylene/status/2128723756332027955
+- 12-04 05:42 UTC · ответ · ❤5 — @Evknows i have zero fomo this year 😌 — https://x.com/playmatejaylene/status/2128726573813772466
+- 12-04 05:43 UTC · ответ · ❤2 — @degentalks looking forward to it 🥹 — https://x.com/playmatejaylene/status/2128726846414213547
+- 12-04 05:50 UTC · ответ · ❤2 — @billyrestey btc frogs run it back — https://x.com/playmatejaylene/status/2128728753937559998
+- 12-04 05:51 UTC · ответ · ❤0 — @Xeer https://t.co/6j6OAK3VIf — https://x.com/playmatejaylene/status/2128729006803759550
+- 12-04 05:52 UTC · ответ · ❤2 — @juliadziesinska it’s elite — https://x.com/playmatejaylene/status/2128729203025797352
+- 12-04 05:52 UTC · ответ · ❤0 — @degentalks you’re so hot — https://x.com/playmatejaylene/status/2128729235259080914
+- 12-04 05:53 UTC · репост · ❤0 — RT @SolanaSensei: The only reason why the market is trash right now is because nfts are dead. Bring back nfts and see what happens. — https://x.com/playmatejaylene/status/2128729325772165170
+- 12-04 05:53 UTC · ответ · ❤0 — @cryptoaladeen you’ll kill it homie, have the best time — https://x.com/playmatejaylene/status/2128729484170080332
+- 12-04 06:35 UTC · ответ · ❤0 — @____J_R____ @Xeer remind me of your talents again — https://x.com/playmatejaylene/status/2128739885163127187
+- 12-04 06:35 UTC · ответ · ❤1 — @MoonriseBill @Landon_C_4545 hahahaahah 😂🤣 — https://x.com/playmatejaylene/status/2128739956390781312
+- 12-04 06:42 UTC · ответ · ❤2 — @coinfessions pussy — https://x.com/playmatejaylene/status/2128741801117069744
+- 12-04 06:51 UTC · пост · ❤65 — i need a conspiracy theorist to tell me what's going on in the world right now. — https://x.com/playmatejaylene/status/2128744063440687615
+- 12-04 07:19 UTC · ответ · ❤1 — @genwealthXD i don’t drink so i guess im safe 😃 — https://x.com/playmatejaylene/status/2128751046818443416
+- 12-04 07:20 UTC · ответ · ❤0 — @aklo360 oh, is that it? — https://x.com/playmatejaylene/status/2128751171808759996
+- 12-04 07:25 UTC · ответ · ❤1 — @cryptoaladeen thought they were dog bikkies — https://x.com/playmatejaylene/status/2128752536794566905
+- 12-04 07:27 UTC · ответ · ❤0 — @itstoz i know her — https://x.com/playmatejaylene/status/2128753003440292204
+- 12-04 07:28 UTC · ответ · ❤1 — @weaponzgrade @itstoz “in waiting” 😭 — https://x.com/playmatejaylene/status/2128753372836810810
+- 12-04 07:30 UTC · ответ · ❤0 — @DWorc for you? always — https://x.com/playmatejaylene/status/2128753860072325414
+
+### @bon_g — 12
+- 12-03 09:59 UTC · ответ · ❤1 — @stephenjohnii congrats! — https://x.com/bon_g/status/2128428910291685490
+- 12-03 11:21 UTC · пост · ❤67 — Tottenham win today They’ve won their last 3 home games and they’re keeping that winning streak alive https://t.co/cjG88wqkJF — https://x.com/bon_g/status/2128449567360221610
+- 12-03 13:15 UTC · пост · ❤2131 — My money was losing 7% per year due to inflation so I decided to invest into crypto Now I’m losing 13% every day https://t.co/qXQowimolR — https://x.com/bon_g/status/2128478315400835172
+- 12-03 13:21 UTC · ответ · ❤4 — @durov free marketing — https://x.com/bon_g/status/2128479690562109742
+- 12-03 13:33 UTC · ответ · ❤48 — @roshekidd https://t.co/mBlHltqHVF — https://x.com/bon_g/status/2128482858717040854
+- 12-03 15:15 UTC · ответ · ❤1 — @CapitalistOG https://t.co/Vifyx3UkOH — https://x.com/bon_g/status/2128508423629070706
+- 12-03 17:50 UTC · ответ · ❤2 — @Pumpfun @Starknet https://t.co/EUESQdbuYn — https://x.com/bon_g/status/2128547414847967703
+- 12-03 17:53 UTC · репост · ❤0 — RT @bon_g: Excited to announce that I’m officially partnering with the @Pumpfun app Starting today, I’ll be doing all my trading and calls… — https://x.com/bon_g/status/2128548257412555015
+- 12-03 18:39 UTC · ответ · ❤2 — @WatcherGuru zero — https://x.com/bon_g/status/2128559659074085170
+- 12-03 19:07 UTC · ответ · ❤7 — @solanaplays lol — https://x.com/bon_g/status/2128566885528559846
+- 12-04 00:53 UTC · цитата · ❤52 — https://t.co/9a6dTmrnyG https://t.co/hJNHWmItQf — https://x.com/bon_g/status/2128653844372746596
+- 12-04 00:58 UTC · ответ · ❤0 — @GlitchyMagic_ https://t.co/HXDJI1ZHg3 — https://x.com/bon_g/status/2128655077275578770

@@ -1,39 +1,42 @@
-# @NotChaseColeman — посты за 2026-12-03
+# @NotChaseColeman — посты за 2026-12-04
 
 Всего: 5
 
-## 2026-12-02 11:07 UTC · ответ
+## 2026-12-03 13:19 UTC · репост
 
-@connortrenches @floordotsupply
+RT @crypto_bitlord7: We forgive you Sam.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 205  
-https://x.com/NotChaseColeman/status/2128083626826793413
+Please come back and re-start FTX
 
-## 2026-12-02 19:41 UTC · ответ
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 551  
+https://x.com/NotChaseColeman/status/2128479235274883234
 
-@XBTwave https://t.co/yPj9aQ7HH2
+## 2026-12-03 13:21 UTC · цитата
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 256  
-https://x.com/NotChaseColeman/status/2128213006970409376
+Ey man https://t.co/Liucd6hj1W
 
-## 2026-12-02 19:45 UTC · ответ
+❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1401  
+https://x.com/NotChaseColeman/status/2128479782333731024
 
-@AlamedaTrabucco Tabascoooooo
+## 2026-12-03 21:42 UTC · репост
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 371  
-https://x.com/NotChaseColeman/status/2128213928891035739
+RT @TreeNewsFeed: [🎄] *BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS
 
-## 2026-12-02 22:26 UTC · репост
+❤ 0 · 🔁 323 · 💬 0 · цитат 0 · просмотров 500  
+https://x.com/NotChaseColeman/status/2128605864286421215
 
-RT @rsalame7926: https://t.co/ePx7um7qkN
+## 2026-12-03 21:52 UTC · репост
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 625  
-https://x.com/NotChaseColeman/status/2128254435721626052
+RT @floordotsupply: The best products are built during the worst market conditions.
 
-## 2026-12-03 06:20 UTC · репост
+During poor on-chain conditions like today, we're prio…
 
-RT @elonmusk: Very important to upgrade your cryptography. Older protocols are no longer secure.
-https://t.co/diITyjXDnF
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 602  
+https://x.com/NotChaseColeman/status/2128608215902339517
 
-❤ 0 · 🔁 3690 · 💬 0 · цитат 0 · просмотров 169  
-https://x.com/NotChaseColeman/status/2128373690266263785
+## 2026-12-04 06:29 UTC · репост
+
+RT @floordotsupply: What if we just made the game better than it ever was?
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 377  
+https://x.com/NotChaseColeman/status/2128738498132013284

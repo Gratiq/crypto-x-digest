@@ -1,42 +1,72 @@
 [
  {
-  "id": "2128112874644017184",
+  "id": "2128467634685419674",
   "username": "santiagoroel",
   "username_canon": "santiagoroel",
-  "type": "retweet",
-  "created_at": "2026-12-02T13:03:42.000Z",
-  "text": "RT @firesidealpha: Warren Buffett, asked by a young shareholder what he'd do with one more day with Charlie Munger: \"Don't bother with the…",
-  "url": "https://x.com/santiagoroel/status/2128112874644017184",
-  "likes": 0,
-  "retweets": 69,
-  "replies": 0,
+  "type": "original",
+  "created_at": "2026-12-03T12:33:23.000Z",
+  "text": "I struggled to understand why Buffett and Munger avoided tech (except Apple, mainly for its brand). It felt like a huge miss\n\nNow I get it. Tech businesses are more easily disrupted by new tech, and AI will accelerate this. What gets disrupted more easily: your CRM, or sugar water and premium chocolate?",
+  "url": "https://x.com/santiagoroel/status/2128467634685419674",
+  "likes": 763,
+  "retweets": 22,
+  "replies": 62,
+  "quotes": 14,
+  "impressions": 189767,
+  "bookmarks": 112
+ },
+ {
+  "id": "2128532748113695118",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "original",
+  "created_at": "2026-12-03T16:52:08.000Z",
+  "text": "we're in an AI arms race and the demand for compute will not - cannot - slow down at risk of letting adversaries have more compute and defeat our systems",
+  "url": "https://x.com/santiagoroel/status/2128532748113695118",
+  "likes": 29,
+  "retweets": 2,
+  "replies": 6,
   "quotes": 0,
-  "impressions": 1353,
-  "bookmarks": 0,
+  "impressions": 3691,
+  "bookmarks": 3
+ },
+ {
+  "id": "2128550367415713987",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "reply",
+  "created_at": "2026-12-03T18:02:08.000Z",
+  "text": "@NataliaCrypto1 See’s Candies",
+  "url": "https://x.com/santiagoroel/status/2128550367415713987",
+  "likes": 56,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 23371,
+  "bookmarks": 1,
   "referenced": {
-   "type": "retweeted",
-   "id": "2127929646465593678",
-   "text": "Warren Buffett, asked by a young shareholder what he'd do with one more day with Charlie Munger: \"Don't bother with the others.\"\n\nYoung shareholder: \"I'm wondering if you had one more day with Charlie, what would you do with him?\"\n\nBuffett: \"We always lived in a way where we were https://t.co/fFTtcrUyn7"
+   "type": "replied_to",
+   "id": "2128492829047714116",
+   "text": "@santiagoroel What’s the premium chocolate one"
   }
  },
  {
-  "id": "2128202136173351151",
+  "id": "2128600432637284825",
   "username": "santiagoroel",
   "username_canon": "santiagoroel",
   "type": "retweet",
-  "created_at": "2026-12-02T18:58:24.000Z",
-  "text": "RT @Schwarzenegger: Warren Buffett was a legend. An icon. A giant.\n\nHe was also my friend and mentor and hero.\n\nThere was no one like him.…",
-  "url": "https://x.com/santiagoroel/status/2128202136173351151",
+  "created_at": "2026-12-03T21:21:05.000Z",
+  "text": "RT @benafisch: I’m a computer science professor at Yale and co-founder of Espresso Systems. With all the concern about quantum computers an…",
+  "url": "https://x.com/santiagoroel/status/2128600432637284825",
   "likes": 0,
-  "retweets": 3047,
+  "retweets": 173,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1242,
+  "impressions": 1165,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128143974997045677",
-   "text": "Warren Buffett was a legend. An icon. A giant.\n\nHe was also my friend and mentor and hero.\n\nThere was no one like him. Yes, he was the greatest business mind of a generation. Yes, he was a great philanthropist who always gave back. Yes, he had a fantastic sense of humor that came https://t.co/fIlAdRQWfk"
+   "id": "2128536796908703766",
+   "text": "I’m a computer science professor at Yale and co-founder of Espresso Systems. With all the concern about quantum computers and AI-driven advances in cryptanalysis, I wanted to clarify something important regarding the discussion about Bitcoin, Ethereum and other digital assets https://t.co/ucnwYde6hD"
   }
  }
 ]

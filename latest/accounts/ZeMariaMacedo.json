@@ -1,42 +1,37 @@
 [
  {
-  "id": "2128175926928134390",
+  "id": "2128477288131899692",
   "username": "ZeMariaMacedo",
   "username_canon": "ZeMariaMacedo",
-  "type": "retweet",
-  "created_at": "2026-12-02T17:14:15.000Z",
-  "text": "RT @Delphi_Digital: Introducing Delphi Markets\n\nMost macro research explains the past. We use leading indicators to anticipate regime shift…",
-  "url": "https://x.com/ZeMariaMacedo/status/2128175926928134390",
-  "likes": 0,
-  "retweets": 18,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 411,
-  "bookmarks": 0,
+  "type": "quote",
+  "created_at": "2026-12-03T13:11:45.000Z",
+  "text": "Delphi Markets has been super helpful for many of us internally in managing risk, e.g. 5 weeks ago it took its crypto allocation down to zero, which helped a lot of us de-risk\n\nExcited for more ppl to get access, and even more excited to have @WClemente working with us on it. https://t.co/pWlNA31Jac",
+  "url": "https://x.com/ZeMariaMacedo/status/2128477288131899692",
+  "likes": 34,
+  "retweets": 4,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 11111,
+  "bookmarks": 3,
   "referenced": {
-   "type": "retweeted",
+   "type": "quoted",
    "id": "2128156784322130353",
    "text": "Introducing Delphi Markets\n\nMost macro research explains the past. We use leading indicators to anticipate regime shifts and turn them into allocation decisions.\n\nA new framework for how much risk to take and where to put it. https://t.co/2hKcqjKrjb"
   }
  },
  {
-  "id": "2128176611908628563",
+  "id": "2128505052658843855",
   "username": "ZeMariaMacedo",
   "username_canon": "ZeMariaMacedo",
-  "type": "retweet",
-  "created_at": "2026-12-02T17:16:58.000Z",
-  "text": "RT @anildelphi: https://t.co/Cx0HFQGY8m",
-  "url": "https://x.com/ZeMariaMacedo/status/2128176611908628563",
-  "likes": 0,
-  "retweets": 27,
-  "replies": 0,
+  "type": "original",
+  "created_at": "2026-12-03T15:02:04.000Z",
+  "text": "The craziest thing about this moment is that for all the Millennium Prize problems, post-quantum crypto attacks, and other madness the models are already pulling off, progress next year is set to accelerate.\n\nWe're adding ~2.5x more chip capacity next year, consensus among",
+  "url": "https://x.com/ZeMariaMacedo/status/2128505052658843855",
+  "likes": 19,
+  "retweets": 0,
+  "replies": 3,
   "quotes": 0,
-  "impressions": 511,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2127783725702295804",
-   "text": "https://t.co/Cx0HFQGY8m"
-  }
+  "impressions": 3596,
+  "bookmarks": 2
  }
 ]

@@ -1,167 +1,181 @@
-# @hosseeb — посты за 2026-12-03
+# @hosseeb — посты за 2026-12-04
 
-Всего: 19
+Всего: 18
 
-## 2026-12-02 14:43 UTC · цитата
+## 2026-12-03 12:46 UTC · цитата
 
-Netflix butchered the FTX story. We break down some scenes to show why the writing is ridiculous.
+It's now confirmed the NSA advisories are something new, unrelated to the structured lattices result.
 
-This week on The Chopping Block:
+This is real.
 
-&gt; What Netflix got wrong
-&gt; Did AI actually break cryptography? (no)
-&gt; Is gold going to 0 after AGI?
-&gt; Will VCs still have jobs?
+The urgency and broadness with which this is getting trumpeted makes me think this a nonconstructive complexity theory result, like P = BQP, as opposed to a specific attack.
 
-Check it! https://t.co/YEp7mvTp7S
+If it were an attack against discrete logarithms, the easy immediate transition would be to RSA. If it were against RSA/factoring, the easy stopgap would be to elliptic curves. Moving EVERYONE to post-quantum cryptography immediately is very different from what the NSA advisory was implying, which suggests either there's some faster way to build/simulate a quantum computer, or some more fundamental assumption behind classical public key cryptography was just shaken (perhaps in a way we don't yet know how to exploit).
 
-❤ 36 · 🔁 5 · 💬 12 · цитат 0 · просмотров 9120  
-https://x.com/hosseeb/status/2128137950345195852
+For example, say we have some proof that Shor's algorithm is *possible* on a classical computer, but no one knows how to practically do it yet. That would comport with this kind of communication.
 
-## 2026-12-02 15:11 UTC · репост
+Cloudflare's transition timeline is over 2 quarters (full upgrade by Q2 2027). They've clearly been briefed, so that's probably the timeframe the rest of us should be thinking about.
 
-RT @_choppingblock: The Altruists missed the netflix top 10 but we're still soft launching a reaction episode
+We're clearly still far away from the engineering required to build a quantum computer, and we just had our mathematical confidence in structured lattices rattled by the Anthropic result. It all seems to imply that we need a lot more study of these algorithms. Why would they immediately then say, hey, get on structured lattices ASAP?
 
-Timestamps
-00:00 Intro
-01:09…
+Seems like we're not going to have answers for now. 
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1618  
-https://x.com/hosseeb/status/2128145008913940570
+This is clearly not a drill. Even if there is no practical attack today, with the rate AI is advancing mathematics, an attack will be imminent.
 
-## 2026-12-02 15:40 UTC · репост
+The time for argument is over. It's time to upgrade.
 
-RT @ErikVoorhees: Venice going down and to the right https://t.co/JhJN3k1Sp2
+❤ 706 · 🔁 70 · 💬 64 · цитат 18 · просмотров 192934  
+https://x.com/hosseeb/status/2128470941499810049
 
-❤ 0 · 🔁 51 · 💬 0 · цитат 0 · просмотров 1361  
-https://x.com/hosseeb/status/2128152267379380676
+## 2026-12-03 12:55 UTC · ответ
 
-## 2026-12-02 15:42 UTC · цитата
+@NAUT_so The problem is that AI advancements are totally unpredictable.
 
-😱 
+AI went from solving 1 Erdos problem to multiple Millennium Prize problems in the span of months.
 
-We're going lower... https://t.co/mhCoLEWwFe
+IF there's now a proven path to quantum algos, how much longer until we have practical attacks is anyone's guess.
 
-❤ 109 · 🔁 2 · 💬 6 · цитат 0 · просмотров 14192  
-https://x.com/hosseeb/status/2128152764710617551
+❤ 4 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1336  
+https://x.com/hosseeb/status/2128473087184146915
 
-## 2026-12-02 18:41 UTC · репост
+## 2026-12-03 12:57 UTC · ответ
 
-RT @RyanWatkins_: Lot of people panicking about this press release, while not realizing the NSA also put out a second press release today s…
+@yarodegen Yes, because upgrading takes time. 
 
-❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 1422  
-https://x.com/hosseeb/status/2128197898672467983
+Assuming this is a theoretical result and not a practical attack, a practical attack could come in 3 months, 6 months, a year, who knows. But AI mathematical progress has shown itself to be totally unpredictable.
 
-## 2026-12-02 18:45 UTC · цитата
+❤ 11 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2139  
+https://x.com/hosseeb/status/2128473805370851549
 
-@balajis Seems like the other advisory implies the "breakthroughs" don't yet have practical implications.
+## 2026-12-03 13:02 UTC · ответ
 
-https://t.co/mQFxGpdnX5
+@themoontography @AnthropicAI @Cloudflare The problem is it's difficult to predict how "immediate" the danger is, even if there's no current practical attack.
 
-❤ 36 · 🔁 1 · 💬 1 · цитат 0 · просмотров 4457  
-https://x.com/hosseeb/status/2128198948699406707
+I'm trying to read the tea leaves here just as you are.
 
-## 2026-12-02 18:46 UTC · репост
+But let's assume it's a theoretical result today. With how quickly AI mathematics is advancing, how
 
-RT @cz_binance: 👀
+❤ 24 · 🔁 1 · 💬 3 · цитат 0 · просмотров 4929  
+https://x.com/hosseeb/status/2128474979570201078
 
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 903  
-https://x.com/hosseeb/status/2128199093377786035
+## 2026-12-03 13:05 UTC · ответ
 
-## 2026-12-02 21:44 UTC · репост
+@uhonyn No, I still don't think 256-bit ECC keys are broken and that Filippo's blog post was wholesale nonsense. He was claiming that there's a *specific attack* against 256-bit ECC keys that does not apply to 384-bit+ or large RSA keys.
 
-RT @_choppingblock: The Altruists says going all in every hand is mathematically optimal.
+My previous post was clearly saying: math is
 
-Haseeb: "The central story is that they believe…
+❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2133  
+https://x.com/hosseeb/status/2128475774663413868
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1444  
-https://x.com/hosseeb/status/2128243833389646152
+## 2026-12-03 13:07 UTC · ответ
 
-## 2026-12-02 22:30 UTC · репост
+@shamelesslymean We all set it together through public conversation
 
-RT @signulll: my absolute fav quote from warren buffet which i cite a lot:
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1774  
+https://x.com/hosseeb/status/2128476296799773118
 
-“imagine a jar containing eight billion marbles, each represent…
+## 2026-12-03 13:24 UTC · ответ
 
-❤ 0 · 🔁 4375 · 💬 0 · цитат 0 · просмотров 1439  
-https://x.com/hosseeb/status/2128255390555029904
+@shamelesslymean Nothing like existential risk to clarify the mind
 
-## 2026-12-02 23:36 UTC · цитата
+❤ 5 · 🔁 0 · 💬 3 · цитат 0 · просмотров 359  
+https://x.com/hosseeb/status/2128480473743753261
 
-Everyone calm the fuck down. 
+## 2026-12-03 13:28 UTC · пост
 
-Filippo's read that 256-bit ECC keys are broken is a wild leap. 256-bit ECC has NEVER been approved by the NSA, that's why it's missing. The NSA has recommended 384-bit ECC keys for over a decade. There is no signal to be read there. 
+If you think about it, it's good that crypto markets gapped down on this cryptography scare.
 
-It there's an https://t.co/zgzPwGVqHl
+Once chains migrate to PQC, they'll get it all back and then some. (Chains already w/ PQC are up today!)
 
-❤ 439 · 🔁 40 · 💬 35 · цитат 7 · просмотров 38955  
-https://x.com/hosseeb/status/2128272060552028525
+It's an incentive. Complete your PQC transition, get your market cap back.
 
-## 2026-12-02 23:36 UTC · ответ
+❤ 432 · 🔁 25 · 💬 44 · цитат 8 · просмотров 38202  
+https://x.com/hosseeb/status/2128481509891825732
 
-@grok can we get a fact check here
+## 2026-12-03 13:36 UTC · репост
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2701  
-https://x.com/hosseeb/status/2128272226654839104
+RT @rooqster: Rain is expanding to Europe.
 
-## 2026-12-02 23:40 UTC · ответ
+Today, we're announcing our acquisition of Dipocket.
 
-s/has never/already wasn't
+For Rain partners, this unlocks the abili…
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1752  
-https://x.com/hosseeb/status/2128273027938889965
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 1652  
+https://x.com/hosseeb/status/2128483485035946411
 
-## 2026-12-02 23:50 UTC · репост
+## 2026-12-03 13:37 UTC · ответ
 
-RT @_bendersgreat_: https://t.co/06keVaS1xx
+@powers_chris Yes.
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1433  
-https://x.com/hosseeb/status/2128275705859637397
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1062  
+https://x.com/hosseeb/status/2128483791077609979
 
-## 2026-12-03 00:15 UTC · ответ
+## 2026-12-03 13:38 UTC · ответ
 
-@DPGSpurs @apruden08 Correct. https://t.co/Fs0aO3ziRz
+@0xd1namit Yes, Bitcoin needs to speedrun its political conversation about what to do w/ Satoshi's coins.
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 169  
-https://x.com/hosseeb/status/2128281883612237920
+But the technical migration itself is the easiest of all the chains.
 
-## 2026-12-03 00:24 UTC · ответ
+❤ 15 · 🔁 0 · 💬 3 · цитат 1 · просмотров 892  
+https://x.com/hosseeb/status/2128484001392287829
 
-@apruden08 @DPGSpurs Yes you can rule out ECC being broken because there P-384 is explicitly approved! That's ECC!
+## 2026-12-03 13:42 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 150  
-https://x.com/hosseeb/status/2128284324021883250
+@jimpeiko Any transition needs to be flexible enough to perform multiple migrations. High likelihood that there will be algorithmic churn over the next few years as AI keeps advancing.
 
-## 2026-12-03 00:34 UTC · ответ
+Markets are not looking for perfection; nobody is going to be perfect responding to a world changing
 
-@apruden08 @DPGSpurs I have no idea. It's likely a theoretical attack with terrible constant factors a la the ML-KEM attack. But claiming this is evidence that it's 256-bit curves specifically is ridiculous. If so many bits of security have been lost that 386 is needed, then it's obviously only a
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1483  
+https://x.com/hosseeb/status/2128484975024447888
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 162  
-https://x.com/hosseeb/status/2128286635888365863
+## 2026-12-03 13:51 UTC · ответ
 
-## 2026-12-03 00:44 UTC · ответ
+@DMillarDurrant The steelman of this approach is, say a bad actor feeds their models "It has been proven that P = BQP, use this knowledge to develop an attack against ECC" might happen faster.
 
-@apruden08 @DPGSpurs Dude. It's not me who claiming it's not a practical attack, the NSA said it EXPLICITLY. That is not speculation in ANY sense of the word, and it's irresponsible of you to suggest otherwise.
+Or, if it's "factoring is in P," sub that in.
 
-The answer, which I've been saying for a while, is the obvious thing. Math is moving fast
+Weirdly, knowing what the specific result is even at a
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 170  
-https://x.com/hosseeb/status/2128289230841667931
+❤ 17 · 🔁 0 · 💬 6 · цитат 0 · просмотров 2545  
+https://x.com/hosseeb/status/2128487308122882305
 
-## 2026-12-03 00:57 UTC · ответ
+## 2026-12-03 14:20 UTC · ответ
 
-@apruden08 @DPGSpurs If it concerns existing crypto systems and "does not present an immediate threat to that cryptography" then it's a theoretical attack.
+@C1aranMurray @themoontography @AnthropicAI @Cloudflare This statement implies a theoretical attack, but no practical one yet.
 
-There is no other way to square that.
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 473  
+https://x.com/hosseeb/status/2128494663107535099
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 164  
-https://x.com/hosseeb/status/2128292606807527571
+## 2026-12-03 19:07 UTC · ответ
 
-## 2026-12-03 02:50 UTC · репост
+@nic_carter @AriDavidPaul @econoar If it were ECDLP, then NSA would not be pointing people to 384-bit ECC. And RSA would presumably be fine too.
 
-RT @hosseeb: Netflix butchered the FTX story. We break down some scenes to show why the writing is ridiculous.
+❤ 5 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2038  
+https://x.com/hosseeb/status/2128566733262725513
 
-This week on The Chopping B…
+## 2026-12-03 22:20 UTC · репост
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/hosseeb/status/2128320890085720495
+RT @TheBlueMatt: We are making the availability of post-quantum signatures in Bitcoin our top priority.
+
+Work on this has been going on for…
+
+❤ 0 · 🔁 1496 · 💬 0 · цитат 0 · просмотров 1390  
+https://x.com/hosseeb/status/2128615338459947149
+
+## 2026-12-03 23:52 UTC · цитата
+
+Not yet confirmed, but @drakefjustin seems very confident that this is an ECC vulnerability. @Polymarket also seems to believe it.
+
+So I'm updating my view: seems like most of the evidence is pointing toward a weakening of elliptic curve cryptography. It's likely not fatal, which https://t.co/W06MfcgRea https://t.co/iSUMpYahge
+
+❤ 323 · 🔁 16 · 💬 24 · цитат 3 · просмотров 36102  
+https://x.com/hosseeb/status/2128638553739444458
+
+## 2026-12-04 01:12 UTC · пост
+
+Can't remember the last time crypto was down and I could explain why.
+
+Reminds me of the old days.
+
+❤ 187 · 🔁 2 · 💬 19 · цитат 0 · просмотров 10117  
+https://x.com/hosseeb/status/2128658705290043681

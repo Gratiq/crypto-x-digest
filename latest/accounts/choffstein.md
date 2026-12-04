@@ -1,50 +1,74 @@
-# @choffstein — посты за 2026-12-03
+# @choffstein — посты за 2026-12-04
 
-Всего: 5
+Всего: 8
 
-## 2026-12-02 18:49 UTC · цитата
+## 2026-12-03 14:13 UTC · ответ
 
-https://t.co/G04sm3jb1B https://t.co/GAL0qPqEwv
+@lvgtoft Not sure what's worse: what she thinks it is about or what she'll think of you when she realizes what it's actually about.
 
-❤ 16 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4179  
-https://x.com/choffstein/status/2128199822280622327
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 36  
+https://x.com/choffstein/status/2128492862161707369
 
-## 2026-12-02 21:31 UTC · пост
+## 2026-12-03 15:16 UTC · пост
 
-If you drive for 2 hours at 70mph, you spend ~9.5 miles with your eyes closed due to blinking.  
+By giving you terminal certainty, bond maturity choice often comes down to "volatility along the path" versus "volatility at the destination."
 
-Or, put another way, ~8 minutes completely blind.
+Feels like the last several years have scared a lot of people away from accepting volatility along the path.
 
-❤ 38 · 🔁 0 · 💬 12 · цитат 0 · просмотров 6420  
-https://x.com/choffstein/status/2128240726622523408
+I wonder how many realize they're accepting volatility in their destination.
 
-## 2026-12-02 21:31 UTC · ответ
+❤ 191 · 🔁 9 · 💬 20 · цитат 1 · просмотров 12998  
+https://x.com/choffstein/status/2128508593276076040
 
-Here's the math.
+## 2026-12-03 16:26 UTC · ответ
 
-~20.3 blinks per minute while driving.
+@KrisAbdelmessih Well, rather than zero, it's probably more like, "a known, up-front risk premium for bearing inflation risk."
 
-Time of vision lost to a blink is ~200ms.
+But measured in real terms, you definitely get volatility in the destination.
 
-20.3 blinks / min  x 60 min / hour x 2 hours = 2436 blinks
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 775  
+https://x.com/choffstein/status/2128526292643659783
 
-2436 blinks x 0.2 s = 487.2 sec = 8.12 min
+## 2026-12-03 17:14 UTC · ответ
 
-70 miles / hour x 8.12 min x 1 hour / 60 min = 9.47 miles
+@MichaelENewton1 Yes, in nominal terms. 
 
-❤ 6 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1812  
-https://x.com/choffstein/status/2128240728950329467
+Your sqrt(t) is going to very much depend upon how you model inflation and the correlation between inflation and rates.
 
-## 2026-12-02 22:14 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 198  
+https://x.com/choffstein/status/2128538452949905413
 
-@fakegingerbitch @priceactionlab https://t.co/XteU17zPy0
+## 2026-12-03 17:30 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/choffstein/status/2128251397774922182
+@MichaelENewton1 fwiw https://t.co/GeDW9Ohpou
 
-## 2026-12-02 22:19 UTC · ответ
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 74  
+https://x.com/choffstein/status/2128542308480283107
 
-@clarkjames7000 I personally just keep my eyes closed for the first 8 minutes of the drive
+## 2026-12-03 19:56 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
-https://x.com/choffstein/status/2128252771841319212
+@volatrader @MichaelENewton1 Historically, it's given largely the same downside risk at the destination but a lower potential upside.  Which makes sense, as you'd expect to be compensated with an inflation-risk premium in the longer-dated bonds.
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
+https://x.com/choffstein/status/2128579168757862854
+
+## 2026-12-04 03:07 UTC · ответ
+
+I mean, finance text books are pretty clear on this.
+
+A nominal 10-year yield is roughly the expected path of real short rates, plus expected inflation, plus a term premium.
+
+So, in an inverted yield curve, one of two things are true:
+
+1. Short rates are expected to fall.
+2. The term premium is negative (usually because investors are valuing the longer-dated bonds as a hedge or there is some sort of structural demand for duration like LDI).
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 73  
+https://x.com/choffstein/status/2128687720624976363
+
+## 2026-12-04 03:24 UTC · пост
+
+spotify wrapped but for claude https://t.co/KfJH54gB08
+
+❤ 22 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2346  
+https://x.com/choffstein/status/2128691805851894129

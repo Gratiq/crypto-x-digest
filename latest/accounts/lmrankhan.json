@@ -1,37 +1,62 @@
 [
  {
-  "id": "2128145110533615683",
+  "id": "2128522661462478920",
   "username": "lmrankhan",
   "username_canon": "lmrankhan",
   "type": "retweet",
-  "created_at": "2026-12-02T15:11:48.000Z",
-  "text": "RT @alliance: You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that ca…",
-  "url": "https://x.com/lmrankhan/status/2128145110533615683",
+  "created_at": "2026-12-03T16:12:03.000Z",
+  "text": "RT @alliance: More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain…",
+  "url": "https://x.com/lmrankhan/status/2128522661462478920",
   "likes": 0,
-  "retweets": 6,
+  "retweets": 5,
   "replies": 0,
   "quotes": 0,
-  "impressions": 604,
+  "impressions": 587,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128143548797087774",
-   "text": "You can raise millions for an AI startup and still get turned down for GPUs. Large providers want multiyear contracts that can outlast your runway.\n\nIntroducing @teracomputecorp (ALL18). With Tera, you can rent a single server with eight NVIDIA B300 GPUs for as little as three https://t.co/0nGZlSh1Vx"
+   "id": "2128509645622845883",
+   "text": "More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain, existing tokenisation platforms have to whitelist, restrict or geoblock investors and liquidity providers.\n\nIntroducing @Tok_edge (ALL18). It lets funds https://t.co/HW0lRqzG2m"
   }
  },
  {
-  "id": "2128202273448714639",
+  "id": "2128601350892036390",
   "username": "lmrankhan",
   "username_canon": "lmrankhan",
-  "type": "original",
-  "created_at": "2026-12-02T18:58:56.000Z",
-  "text": "What I learned most from Buffett had very little to do with investing and more to do with internal happiness and how to look at life.\n\nHe looked at life from a very rational standpoint. Beyond a certain IQ he argued that being smarter than someone else wasn't necessarily going to",
-  "url": "https://x.com/lmrankhan/status/2128202273448714639",
-  "likes": 83,
-  "retweets": 3,
-  "replies": 9,
-  "quotes": 1,
-  "impressions": 4709,
-  "bookmarks": 25
+  "type": "retweet",
+  "created_at": "2026-12-03T21:24:44.000Z",
+  "text": "RT @solidintel_x: INTEL: BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS",
+  "url": "https://x.com/lmrankhan/status/2128601350892036390",
+  "likes": 0,
+  "retweets": 61,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 553,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128600165288432022",
+   "text": "INTEL: BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS"
+  }
+ },
+ {
+  "id": "2128602934007206275",
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "retweet",
+  "created_at": "2026-12-03T21:31:01.000Z",
+  "text": "RT @TheBlueMatt: We are making the availability of post-quantum signatures in Bitcoin our top priority.\n\nWork on this has been going on for…",
+  "url": "https://x.com/lmrankhan/status/2128602934007206275",
+  "likes": 0,
+  "retweets": 1496,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 599,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128598941738709310",
+   "text": "We are making the availability of post-quantum signatures in Bitcoin our top priority.\n\nWork on this has been going on for some time: there are draft BIPs for post-quantum signatures, and upgrade paths have been discussed extensively, giving us a solid foundation from which to"
+  }
  }
 ]

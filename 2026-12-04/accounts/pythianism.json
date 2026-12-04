@@ -1,0 +1,37 @@
+[
+ {
+  "id": "2128542552165081187",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "original",
+  "created_at": "2026-12-03T17:31:05.000Z",
+  "text": "You got shook out by this guy? https://t.co/rOzQxTBSUF",
+  "url": "https://x.com/pythianism/status/2128542552165081187",
+  "likes": 249,
+  "retweets": 9,
+  "replies": 18,
+  "quotes": 0,
+  "impressions": 6926,
+  "bookmarks": 1
+ },
+ {
+  "id": "2128594200048648457",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "reply",
+  "created_at": "2026-12-03T20:56:19.000Z",
+  "text": "@eastdakota @dwjorgeb Jail",
+  "url": "https://x.com/pythianism/status/2128594200048648457",
+  "likes": 17,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 331,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128333858798186982",
+   "text": "@dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography."
+  }
+ }
+]

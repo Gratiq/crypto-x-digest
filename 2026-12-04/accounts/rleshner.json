@@ -1,0 +1,157 @@
+[
+ {
+  "id": "2128538159738691897",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "retweet",
+  "created_at": "2026-12-03T17:13:38.000Z",
+  "text": "RT @SuperstateInc: 1/ Today, Superstate launches APRIME, the first onchain fund dedicated to AMAPS (Apollo Multi-Asset Prime Securities), l…",
+  "url": "https://x.com/rleshner/status/2128538159738691897",
+  "likes": 0,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 570,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128505137132122533",
+   "text": "1/ Today, Superstate launches APRIME, the first onchain fund dedicated to AMAPS (Apollo Multi-Asset Prime Securities), live on @tempo, @solana and @ethereum.\n\nAMAPS is the ~$35B multi-asset structured credit program from @apolloglobal ($1T AUM).\n\nhttps://t.co/jVlUU4Z50q https://t.co/ZyhDZUPh1f"
+  }
+ },
+ {
+  "id": "2128582582967136309",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "retweet",
+  "created_at": "2026-12-03T20:10:09.000Z",
+  "text": "RT @SuperstateInc: Superstate is live on @tempo.\n\nTempo was built to move money. Superstate is bringing securities.\n\nAPRIME is the first fu…",
+  "url": "https://x.com/rleshner/status/2128582582967136309",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 580,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128534849225200024",
+   "text": "Superstate is live on @tempo.\n\nTempo was built to move money. Superstate is bringing securities.\n\nAPRIME is the first fund. More tokenized securities are coming. https://t.co/g3ZnqEcwdy"
+  }
+ },
+ {
+  "id": "2128639882000052258",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "original",
+  "created_at": "2026-12-03T23:57:50.000Z",
+  "text": "I just proved Erdős Problem #561 in a ghastly quantity of Lean. This was incredibly fun to work on and an educational journey.\n\nThank you Google Neon.\n\nhttps://t.co/z4Z0sj8E5f",
+  "url": "https://x.com/rleshner/status/2128639882000052258",
+  "likes": 164,
+  "retweets": 6,
+  "replies": 18,
+  "quotes": 1,
+  "impressions": 12511,
+  "bookmarks": 24
+ },
+ {
+  "id": "2128670402419601518",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-04T01:59:07.000Z",
+  "text": "@max_otc That was a different problem but also cool",
+  "url": "https://x.com/rleshner/status/2128670402419601518",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 332,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128667124335890851",
+   "text": "@rleshner since 7 Nov: Peilin Liu proved it"
+  }
+ },
+ {
+  "id": "2128674553949831673",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-04T02:15:37.000Z",
+  "text": "@introsp3ctor I picked one and just focused intensely on it",
+  "url": "https://x.com/rleshner/status/2128674553949831673",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 207,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128669110976356637",
+   "text": "@rleshner i have stopped downloading erdos problems for the reason that i end up deleting tons of them to clean up my drive. is there any way to compress them?"
+  }
+ },
+ {
+  "id": "2128676490103726497",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-04T02:23:18.000Z",
+  "text": "@RedditHelp01 Oh ok what do you think of the solution, did you compile it in Lean? Do you think there are simplifications and reductions we can make to the proof?",
+  "url": "https://x.com/rleshner/status/2128676490103726497",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 243,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128653887309558111",
+   "text": "@rleshner Hi! I enjoy the content you're putting out.\n\nI work with creators to improve their online visibility through Reddit, identifying relevant communities where their content can reach people who are genuinely interested.\n\nI'd love to discuss a possible collaboration."
+  }
+ },
+ {
+  "id": "2128676887425659163",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "quote",
+  "created_at": "2026-12-04T02:24:53.000Z",
+  "text": "@LigengZhu And #561 https://t.co/CW0FfHApvY",
+  "url": "https://x.com/rleshner/status/2128676887425659163",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 842,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128639882000052258",
+   "text": "I just proved Erdős Problem #561 in a ghastly quantity of Lean. This was incredibly fun to work on and an educational journey.\n\nThank you Google Neon.\n\nhttps://t.co/z4Z0sj8E5f"
+  }
+ },
+ {
+  "id": "2128701639108276284",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-04T04:03:14.000Z",
+  "text": "@DavidTurturean Uhggggggg I totally just wasted five days on this my query to look for prior art did not pick this up 🤢",
+  "url": "https://x.com/rleshner/status/2128701639108276284",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 230,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128693593149722688",
+   "text": "@rleshner Looks like the same Erdős #561 to me solved at this link... https://t.co/mDktYNCljl Jiang et al. had a proof Oct 14 (https://t.co/TjC5rG0jFj), Liu had another Nov 2 (https://t.co/X2MUxi9Msy), and shuaoo-create had it in Lean Nov 7. The two Lean statements match once you expand"
+  }
+ }
+]

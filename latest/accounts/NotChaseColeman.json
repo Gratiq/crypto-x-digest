@@ -1,102 +1,102 @@
 [
  {
-  "id": "2128083626826793413",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-02T11:07:29.000Z",
-  "text": "@connortrenches @floordotsupply",
-  "url": "https://x.com/NotChaseColeman/status/2128083626826793413",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 205,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2127959668056010838",
-   "text": "https://t.co/TYxZMtFkYx trading volume is down 97% from its peak.\n\nOn its best day (Jan 23, 2025), volume was $7.54B.\n\nToday it's about $233M a day.\n\nMaybe the trenches are just waiting for a new launchpad that will save the ecosystem 🤔 https://t.co/1wyZYBCADr"
-  }
- },
- {
-  "id": "2128213006970409376",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-02T19:41:35.000Z",
-  "text": "@XBTwave https://t.co/yPj9aQ7HH2",
-  "url": "https://x.com/NotChaseColeman/status/2128213006970409376",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 256,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128155323659690248",
-   "text": "Devs need a better way of showing commitment to their projects\n\nWe used to seed our own LP’s\n\nNow we can only pay dex, burn tokens, and put $ into marketing\n\nIf there was a way to see how much $ or commitment a team had to their projects, trenchers could easily see who’s serious"
-  }
- },
- {
-  "id": "2128213928891035739",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-02T19:45:15.000Z",
-  "text": "@AlamedaTrabucco Tabascoooooo",
-  "url": "https://x.com/NotChaseColeman/status/2128213928891035739",
-  "likes": 3,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 371,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128191497656832167",
-   "text": "Where's Trabucco???\n\nMaking board games, apparently. Pre-order my first one now!\n\nhttps://t.co/DR6YBPKFYB"
-  }
- },
- {
-  "id": "2128254435721626052",
+  "id": "2128479235274883234",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "retweet",
-  "created_at": "2026-12-02T22:26:13.000Z",
-  "text": "RT @rsalame7926: https://t.co/ePx7um7qkN",
-  "url": "https://x.com/NotChaseColeman/status/2128254435721626052",
+  "created_at": "2026-12-03T13:19:29.000Z",
+  "text": "RT @crypto_bitlord7: We forgive you Sam.\n\nPlease come back and re-start FTX",
+  "url": "https://x.com/NotChaseColeman/status/2128479235274883234",
   "likes": 0,
-  "retweets": 9,
+  "retweets": 35,
   "replies": 0,
   "quotes": 0,
-  "impressions": 625,
+  "impressions": 551,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128221770981294526",
-   "text": "https://t.co/ePx7um7qkN https://t.co/jZ8BP7zhKF"
+   "id": "2128476992022647020",
+   "text": "We forgive you Sam.\n\nPlease come back and re-start FTX"
   }
  },
  {
-  "id": "2128373690266263785",
+  "id": "2128479782333731024",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-12-03T13:21:40.000Z",
+  "text": "Ey man https://t.co/Liucd6hj1W",
+  "url": "https://x.com/NotChaseColeman/status/2128479782333731024",
+  "likes": 12,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1401,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2127564127300399121",
+   "text": "The entire crypto space will crash next Saturday, and 99% of cryptocurrencies will be wiped out."
+  }
+ },
+ {
+  "id": "2128605864286421215",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "retweet",
-  "created_at": "2026-12-03T06:20:05.000Z",
-  "text": "RT @elonmusk: Very important to upgrade your cryptography. Older protocols are no longer secure.\nhttps://t.co/diITyjXDnF",
-  "url": "https://x.com/NotChaseColeman/status/2128373690266263785",
+  "created_at": "2026-12-03T21:42:40.000Z",
+  "text": "RT @TreeNewsFeed: [🎄] *BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS",
+  "url": "https://x.com/NotChaseColeman/status/2128605864286421215",
   "likes": 0,
-  "retweets": 3690,
+  "retweets": 323,
   "replies": 0,
   "quotes": 0,
-  "impressions": 169,
+  "impressions": 500,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128358091607642482",
-   "text": "Very important to upgrade your cryptography. Older protocols are no longer secure.\nhttps://t.co/diITyjXDnF"
+   "id": "2128599993187545204",
+   "text": "[🎄] *BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS"
+  }
+ },
+ {
+  "id": "2128608215902339517",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-03T21:52:00.000Z",
+  "text": "RT @floordotsupply: The best products are built during the worst market conditions.\n\nDuring poor on-chain conditions like today, we're prio…",
+  "url": "https://x.com/NotChaseColeman/status/2128608215902339517",
+  "likes": 0,
+  "retweets": 14,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 602,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128607580666700199",
+   "text": "The best products are built during the worst market conditions.\n\nDuring poor on-chain conditions like today, we're prioritizing onboarding early Floor adopters (deployers and traders), educating them about why Floor will re-wire the trenches to a better environment than the past,"
+  }
+ },
+ {
+  "id": "2128738498132013284",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-04T06:29:42.000Z",
+  "text": "RT @floordotsupply: What if we just made the game better than it ever was?",
+  "url": "https://x.com/NotChaseColeman/status/2128738498132013284",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 377,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128737656968220843",
+   "text": "What if we just made the game better than it ever was? https://t.co/Vtvl9O1v3v"
   }
  }
 ]

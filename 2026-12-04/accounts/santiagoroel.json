@@ -1,0 +1,72 @@
+[
+ {
+  "id": "2128467634685419674",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "original",
+  "created_at": "2026-12-03T12:33:23.000Z",
+  "text": "I struggled to understand why Buffett and Munger avoided tech (except Apple, mainly for its brand). It felt like a huge miss\n\nNow I get it. Tech businesses are more easily disrupted by new tech, and AI will accelerate this. What gets disrupted more easily: your CRM, or sugar water and premium chocolate?",
+  "url": "https://x.com/santiagoroel/status/2128467634685419674",
+  "likes": 763,
+  "retweets": 22,
+  "replies": 62,
+  "quotes": 14,
+  "impressions": 189767,
+  "bookmarks": 112
+ },
+ {
+  "id": "2128532748113695118",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "original",
+  "created_at": "2026-12-03T16:52:08.000Z",
+  "text": "we're in an AI arms race and the demand for compute will not - cannot - slow down at risk of letting adversaries have more compute and defeat our systems",
+  "url": "https://x.com/santiagoroel/status/2128532748113695118",
+  "likes": 29,
+  "retweets": 2,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 3691,
+  "bookmarks": 3
+ },
+ {
+  "id": "2128550367415713987",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "reply",
+  "created_at": "2026-12-03T18:02:08.000Z",
+  "text": "@NataliaCrypto1 See’s Candies",
+  "url": "https://x.com/santiagoroel/status/2128550367415713987",
+  "likes": 56,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 23371,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128492829047714116",
+   "text": "@santiagoroel What’s the premium chocolate one"
+  }
+ },
+ {
+  "id": "2128600432637284825",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "retweet",
+  "created_at": "2026-12-03T21:21:05.000Z",
+  "text": "RT @benafisch: I’m a computer science professor at Yale and co-founder of Espresso Systems. With all the concern about quantum computers an…",
+  "url": "https://x.com/santiagoroel/status/2128600432637284825",
+  "likes": 0,
+  "retweets": 173,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1165,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128536796908703766",
+   "text": "I’m a computer science professor at Yale and co-founder of Espresso Systems. With all the concern about quantum computers and AI-driven advances in cryptanalysis, I wanted to clarify something important regarding the discussion about Bitcoin, Ethereum and other digital assets https://t.co/ucnwYde6hD"
+  }
+ }
+]
