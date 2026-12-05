@@ -1,37 +1,32 @@
 [
  {
-  "id": "2128542552165081187",
+  "id": "2128887777249133015",
   "username": "pythianism",
   "username_canon": "pythianism",
   "type": "original",
-  "created_at": "2026-12-03T17:31:05.000Z",
-  "text": "You got shook out by this guy? https://t.co/rOzQxTBSUF",
-  "url": "https://x.com/pythianism/status/2128542552165081187",
-  "likes": 249,
-  "retweets": 9,
-  "replies": 18,
+  "created_at": "2026-12-04T16:22:53.000Z",
+  "text": "Guy who is selling shovels wants you to keep digging",
+  "url": "https://x.com/pythianism/status/2128887777249133015",
+  "likes": 135,
+  "retweets": 2,
+  "replies": 5,
   "quotes": 0,
-  "impressions": 6926,
-  "bookmarks": 1
+  "impressions": 7457,
+  "bookmarks": 3
  },
  {
-  "id": "2128594200048648457",
+  "id": "2128925147721826745",
   "username": "pythianism",
   "username_canon": "pythianism",
-  "type": "reply",
-  "created_at": "2026-12-03T20:56:19.000Z",
-  "text": "@eastdakota @dwjorgeb Jail",
-  "url": "https://x.com/pythianism/status/2128594200048648457",
-  "likes": 17,
-  "retweets": 0,
-  "replies": 0,
+  "type": "original",
+  "created_at": "2026-12-04T18:51:23.000Z",
+  "text": "If the crypt break is as suspected, breaking a single key on a curve that is similar to BTC would be economically infeasible\n\nIt would take hundreds of years for a large (100 megawatt) cluster of GPUs, and $100B+ dollars",
+  "url": "https://x.com/pythianism/status/2128925147721826745",
+  "likes": 158,
+  "retweets": 7,
+  "replies": 5,
   "quotes": 0,
-  "impressions": 331,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128333858798186982",
-   "text": "@dwjorgeb Assume anything that uses RSA or Elliptic Curve cryptography."
-  }
+  "impressions": 18068,
+  "bookmarks": 9
  }
 ]

@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2128992833554243598",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:20:20.000Z",
+  "text": "RT @willdepue: UPDATE: Sources inside OpenAI tell me this isn't true and they don't have a proof of BPQ=P. Information is direct from senio…",
+  "url": "https://x.com/tarunchitra/status/2128992833554243598",
+  "likes": 0,
+  "retweets": 239,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 313,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128985750041670117",
+   "text": "UPDATE: Sources inside OpenAI tell me this isn't true and they don't have a proof of BPQ=P. Information is direct from senior people there.\nLet's wait for more infromation, this a super large claim and needs real verification before people freak out!! https://t.co/PIHCfc4sJz"
+  }
+ },
+ {
+  "id": "2129002074096447511",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:57:04.000Z",
+  "text": "RT @danintheory: Can confirm we do not have this result.",
+  "url": "https://x.com/tarunchitra/status/2129002074096447511",
+  "likes": 0,
+  "retweets": 1356,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 368,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128996152158904401",
+   "text": "Can confirm we do not have this result. https://t.co/TfW8eKMfde"
+  }
+ },
+ {
+  "id": "2129021776399388717",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-05T01:15:21.000Z",
+  "text": "Oh damn, I sort of recall AdS4/CFT3 has some big issues if the smooth 4d Poincaré conjecture is disproved (if my cursory 2m skim is right, the Fefferman-Graham expansion can be singular and not removable, like exp(1/z))\n\nAnother thing I’m happy I didn’t do a PhD in 😅 https://t.co/0qTiZPF7e5",
+  "url": "https://x.com/tarunchitra/status/2129021776399388717",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3985,
+  "bookmarks": 5,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129019545725829150",
+   "text": "We made an exotic update to our math repo.\n\nhttps://t.co/f2c7Nme5Ui"
+  }
+ },
+ {
+  "id": "2129024113780093102",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-05T01:24:38.000Z",
+  "text": "RT @kobigurk: A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to field and then multiply by…",
+  "url": "https://x.com/tarunchitra/status/2129024113780093102",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 353,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128863778322161712",
+   "text": "A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to field and then multiply by the generator\n\nBreaks security completely\n\nPQ cryptography will have versions of this, so we need to start teaching early, especially since there’s a rush https://t.co/kY7OMvmbwt"
+  }
+ }
+]

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2128921366074163657",
+  "username": "tomhschmidt",
+  "username_canon": "tomhschmidt",
+  "type": "quote",
+  "created_at": "2026-12-04T18:36:21.000Z",
+  "text": "@andy8052 fwiw, but yes, leaves room to be improved https://t.co/yBtRErDaBL",
+  "url": "https://x.com/tomhschmidt/status/2128921366074163657",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 444,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128866952898924820",
+   "text": "GOOGLE IS CHANGING HOW AI AGENTS GET INTO YOUR GMAIL.\n\nStarting Feb 1, 2027, AI agents that use Gmail, Calendar, Drive, Docs or Sheets have to come in through one of Google's two new official doors.\n\nThe good part: set it up once and every agent you run can use it.\n\n▸ Door 1 is https://t.co/eWrHkS5KHX"
+  }
+ },
+ {
+  "id": "2128950109329092976",
+  "username": "tomhschmidt",
+  "username_canon": "tomhschmidt",
+  "type": "reply",
+  "created_at": "2026-12-04T20:30:34.000Z",
+  "text": "@donnie subscribing",
+  "url": "https://x.com/tomhschmidt/status/2128950109329092976",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 263,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128928969802309864",
+   "text": "Has anyone built a grokbot-level client for hermes? I want that level of polish and ux, but with any model"
+  }
+ }
+]

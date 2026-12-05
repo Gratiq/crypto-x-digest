@@ -1,568 +1,393 @@
-# @toly — посты за 2026-12-04
+# @toly — посты за 2026-12-05
 
-Всего: 77
+Всего: 52
 
-## 2026-12-03 12:45 UTC · репост
+## 2026-12-04 14:06 UTC · репост
 
-RT @solana: NEW: Solana protocol developers will bring post-quantum asset security to Solana mainnet by March 31, 2027.
+RT @elonmusk: Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or…
 
-Simply put: Assets…
+❤ 0 · 🔁 6325 · 💬 0 · цитат 0 · просмотров 5100  
+https://x.com/toly/status/2128853486607745483
 
-❤ 0 · 🔁 1680 · 💬 0 · цитат 0 · просмотров 8772  
-https://x.com/toly/status/2128470797358625022
+## 2026-12-04 14:35 UTC · ответ
 
-## 2026-12-03 12:48 UTC · репост
+@marcryptonio @adam3us @calilyliu We just need to get them to ship.  If trolling is what it takes, it’s totally fine.
 
-RT @CoinDesk: LATEST: @Solana targets March 2027 for post-quantum security, letting users register backup keys protected by quantum-resista…
+❤ 45 · 🔁 2 · 💬 0 · цитат 0 · просмотров 2999  
+https://x.com/toly/status/2128860867139981382
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 13063  
-https://x.com/toly/status/2128471550374625291
+## 2026-12-04 14:36 UTC · репост
 
-## 2026-12-03 13:13 UTC · цитата
+RT @SimkinStepan: quantum is a beautiful name for a boy
 
-It’s time to push all the pqc the upgrades. https://t.co/znzuRvFjay
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 14516  
+https://x.com/toly/status/2128861024556401091
 
-❤ 164 · 🔁 7 · 💬 0 · цитат 6 · просмотров 29839  
-https://x.com/toly/status/2128477685202432222
+## 2026-12-04 14:42 UTC · ответ
 
-## 2026-12-03 13:13 UTC · цитата
+@ercwl Waiting until nist says something is the boring routine upgrade timeline.
 
-It’s time to push all the pqc the upgrades. https://t.co/SRzXXIx8dU
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2239  
+https://x.com/toly/status/2128862414129221983
 
-❤ 581 · 🔁 46 · 💬 4 · цитат 18 · просмотров 51558  
-https://x.com/toly/status/2128477794992865722
+## 2026-12-04 14:46 UTC · цитата
 
-## 2026-12-03 13:28 UTC · цитата
+First fire without pager duty going off https://t.co/qK4kx2jwJH
 
-The folks at anza have been working on this for quite a while. https://t.co/5W6S0fTbSn
+❤ 75 · 🔁 4 · 💬 0 · цитат 1 · просмотров 22400  
+https://x.com/toly/status/2128863622206279969
 
-❤ 217 · 🔁 22 · 💬 5 · цитат 6 · просмотров 26241  
-https://x.com/toly/status/2128481543131939122
+## 2026-12-04 14:50 UTC · цитата
 
-## 2026-12-03 13:31 UTC · репост
+👑👑👑
 
-RT @alessandrod: I have now made 3 Solana clients faster just this week
+And there is more!
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 13296  
-https://x.com/toly/status/2128482276808012152
+You can ask your clanker to analyze that the lsol bridge is the same stake pool contract used by everyone else, and to verify the proofs against the lean validator, and to write your own proofs about the safety or liveness guarantees you care about! https://t.co/0P7Hs3vXbz
 
-## 2026-12-03 13:31 UTC · ответ
+❤ 120 · 🔁 19 · 💬 0 · цитат 7 · просмотров 24122  
+https://x.com/toly/status/2128864613676855332
 
-@alessandrod We are all looking for someone to tell us how to prompt better
+## 2026-12-04 14:51 UTC · ответ
 
-❤ 12 · 🔁 1 · 💬 4 · цитат 1 · просмотров 2741  
-https://x.com/toly/status/2128482331367456989
+@ercwl Happy to troll them into action if that helps
 
-## 2026-12-03 13:44 UTC · цитата
+❤ 4 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2083  
+https://x.com/toly/status/2128864725006250249
 
-Fundamentally crypto is fighting the fed.  Any bad news makes the risk free rate look attractive.  If it wasn’t pqc it would have been something else.  
+## 2026-12-04 14:55 UTC · ответ
 
-This is a fantastic opportunity to push all the pqc changes because everyone is paying attention, and we need all the operators like exchanges and custodians and issuers and hardware wallets to update their key custody solutions to pqc.  
+@tushar_jain Turning off secp with a timely notice isn’t seizure.  You can fork your own network that still has them.  
 
-This is the long pole in my opinion, and why it’s important for anza to ship all the pqc changes asap.  Since they need to give all the downstream operators time to migrate.  
+I think the underrated move is to just let pqc attackers take satoshis coins because they will end up moving them to a pqc wallet, and it’s a one time pain.
 
-Crypto runs on startups, so what should they do in a bear market?
+❤ 33 · 🔁 1 · 💬 5 · цитат 1 · просмотров 5472  
+https://x.com/toly/status/2128865669718683814
 
-Be extremely careful with runway, hyper focus on product.  Every user you get now is worth 10 in the bull cycle.
+## 2026-12-04 15:01 UTC · ответ
 
-❤ 459 · 🔁 49 · 💬 1 · цитат 8 · просмотров 46818  
-https://x.com/toly/status/2128485558385324353
+@ercwl Yes.  Thats the boring routine timeline.  Eventually every cryptographic scheme will get a statement.
 
-## 2026-12-03 14:49 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1934  
+https://x.com/toly/status/2128867405896270048
 
-@wedtm Every individual dev is entitled to their own opinion
+## 2026-12-04 15:03 UTC · ответ
 
-❤ 11 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2607  
-https://x.com/toly/status/2128501923657793563
+@LaLiLuLeL0x Do you know what a PDA is?
 
-## 2026-12-03 14:50 UTC · репост
+No, do you?
 
-RT @alessandrod: Life is fucking electric bro. Don’t fall for the doomer shit. That’s for losers and normies scared of their own shadows. W…
+No https://t.co/afuxh35CzW
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 12715  
-https://x.com/toly/status/2128502141627363370
+❤ 17 · 🔁 0 · 💬 2 · цитат 1 · просмотров 3071  
+https://x.com/toly/status/2128867775468990818
 
-## 2026-12-03 14:59 UTC · ответ
+## 2026-12-04 15:04 UTC · ответ
 
-@dankrad Everyone is gonna finally move on it.
+@ercwl https://t.co/9RQK94jcgX
 
-❤ 21 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2602  
-https://x.com/toly/status/2128504413010771995
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1991  
+https://x.com/toly/status/2128867956633522664
 
-## 2026-12-03 15:06 UTC · ответ
+## 2026-12-04 15:14 UTC · ответ
 
-@joaomendoncaaaa I don’t think there is a break, but you’d be an absolute midwit to not do anything about it even if you thought there is no break.
+@LaLiLuLeL0x A program can check a pqc scheme to trigger the pda.  @blueshift already built falcon and winternitz.  @multisig has a product poc already.
 
-❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2723  
-https://x.com/toly/status/2128506236090106328
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1978  
+https://x.com/toly/status/2128870582863511945
 
-## 2026-12-03 15:08 UTC · цитата
+## 2026-12-04 15:15 UTC · цитата
 
-🚂🚂🚂 https://t.co/TC3Qz62RnN
+@tushar_jain 🇺🇸🇺🇸🇺🇸 https://t.co/QT8qbfAgbD
 
-❤ 112 · 🔁 18 · 💬 0 · цитат 2 · просмотров 23362  
-https://x.com/toly/status/2128506752689934551
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2113  
+https://x.com/toly/status/2128870692720632095
 
-## 2026-12-03 15:13 UTC · ответ
+## 2026-12-04 15:15 UTC · цитата
 
-@LeanClient One of the self optimization loop goals you can give is “make the proofs pristine complete and succinct and easy for a user to audit all the things they care about, funds and network safety and liveness”
+🇺🇸🇺🇸🇺🇸 https://t.co/gQ1GKBYTNL
 
-❤ 18 · 🔁 1 · 💬 2 · цитат 0 · просмотров 3986  
-https://x.com/toly/status/2128507818173206736
+❤ 25 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17239  
+https://x.com/toly/status/2128870880709374444
 
-## 2026-12-03 15:13 UTC · ответ
+## 2026-12-04 15:16 UTC · ответ
 
-@LeanClient Loop until no major issues
+@bitbanter Welcome brother!  Can we call this the After-Party
 
-❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3846  
-https://x.com/toly/status/2128507909470671083
+❤ 8 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2517  
+https://x.com/toly/status/2128871053242069036
 
-## 2026-12-03 15:17 UTC · репост
+## 2026-12-04 15:18 UTC · цитата
 
-RT @moo9000: Carpe diem
+With authority given to me entirely by my own individual agency, I hereby call the Optimistic Racer Decentralized gang the After Party, cheers🍸🍸🍸 https://t.co/orI09xYCa7
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 12434  
-https://x.com/toly/status/2128508853084164236
+❤ 26 · 🔁 1 · 💬 1 · цитат 0 · просмотров 19542  
+https://x.com/toly/status/2128871649563074747
 
-## 2026-12-03 15:18 UTC · ответ
+## 2026-12-04 15:31 UTC · ответ
 
-@wedtm He tells the same thing to all the devs.  We are fighting the people who don’t argue, not the ones we disagree with.
+@LaLiLuLeL0x @blueshift @multisig Yon can even build that with PDAs if that’s what you want.
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1712  
-https://x.com/toly/status/2128509115945423294
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4209  
+https://x.com/toly/status/2128874798134820992
 
-## 2026-12-03 15:19 UTC · ответ
+## 2026-12-04 15:35 UTC · ответ
 
-@joaomendoncaaaa Cloudflare has seen some shit
+@LaLiLuLeL0x @blueshift @multisig My guess is where all the normal chains will land is ECC keys will sunset and you’ll be able to do a one time move if you prove you have the key with a pqc proof.
 
-❤ 6 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1805  
-https://x.com/toly/status/2128509343293399229
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4265  
+https://x.com/toly/status/2128875870022738414
 
-## 2026-12-03 15:22 UTC · ответ
+## 2026-12-04 15:41 UTC · ответ
 
-@mert I can lift the bytes into lean and prove it for a few mil tokens
+@ercwl Troll him into raising to build a qc to take possession of satoshi’s stash
 
-❤ 18 · 🔁 0 · 💬 1 · цитат 2 · просмотров 3886  
-https://x.com/toly/status/2128510274974208472
+❤ 85 · 🔁 13 · 💬 43 · цитат 8 · просмотров 9648  
+https://x.com/toly/status/2128877454228111417
 
-## 2026-12-03 15:37 UTC · ответ
+## 2026-12-04 15:43 UTC · цитата
 
-@alessandrod @0xla771ce Bro, it’s x86-64 self compiled from lean
+This is the hardest part of the migration.  Which is why, imho, you should be relying on a @multisig with 3 different pqc schemes for cold storage.  Rotate each one as they harden. https://t.co/alKDbESDYD
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2233  
-https://x.com/toly/status/2128513964372091202
+❤ 93 · 🔁 9 · 💬 24 · цитат 2 · просмотров 27749  
+https://x.com/toly/status/2128877776384201071
 
-## 2026-12-03 15:39 UTC · репост
+## 2026-12-04 15:45 UTC · ответ
 
-RT @deanmlittle: if you’re reading this, i’ve been fighting with all of the knowledge, skills and resources at my disposal to protect you a…
+@ercwl Even it’s just to the shareholders it would be bullish
 
-❤ 0 · 🔁 79 · 💬 0 · цитат 0 · просмотров 13057  
-https://x.com/toly/status/2128514353997705287
+❤ 3 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2417  
+https://x.com/toly/status/2128878464161955914
 
-## 2026-12-03 16:24 UTC · репост
+## 2026-12-04 15:48 UTC · ответ
 
-RT @Ashwinningg: we ride at dawn https://t.co/FNWUEkUL9o
+@bitbanter 💀💀💀
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 12442  
-https://x.com/toly/status/2128525866166837302
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2313  
+https://x.com/toly/status/2128879001833996541
 
-## 2026-12-03 16:25 UTC · пост
+## 2026-12-04 16:06 UTC · репост
 
-Pls yell at bitcoin to migrate
+RT @Thomasbahamas: Huge stream today with my quantum https://t.co/n77jM4Jx90
 
-❤ 578 · 🔁 25 · 💬 14 · цитат 14 · просмотров 66081  
-https://x.com/toly/status/2128526038640767028
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 14113  
+https://x.com/toly/status/2128883565043834883
 
-## 2026-12-03 16:27 UTC · цитата
+## 2026-12-04 16:43 UTC · пост
 
-ABC’s https://t.co/Y9QMJcbJJ7
+OSS models will leak revenue to the truly next level private model, since you will need it to manage the oss models.  So I think ironically, jevons paradox will just improve Ant margins
 
-❤ 99 · 🔁 1 · 💬 0 · цитат 0 · просмотров 31079  
-https://x.com/toly/status/2128526509355024668
+❤ 59 · 🔁 2 · 💬 1 · цитат 0 · просмотров 33824  
+https://x.com/toly/status/2128892961064943619
 
-## 2026-12-03 16:33 UTC · репост
+## 2026-12-04 16:56 UTC · ответ
 
-RT @solana: Superstate launches APRIME on Solana, the first fund dedicated to Apollo’s $35B AMAPS structured credit program
+@IScirlet @tushar_jain The cryptography weakness isn’t invented, it’s discovered.  You have to assume attacker already had this capability
 
-Shares in a fu…
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1878  
+https://x.com/toly/status/2128896292931998131
 
-❤ 0 · 🔁 38 · 💬 0 · цитат 0 · просмотров 8252  
-https://x.com/toly/status/2128527970746912984
+## 2026-12-04 17:06 UTC · цитата
 
-## 2026-12-03 16:34 UTC · репост
+🚂🚂🚂 https://t.co/NGAMiVTewI
 
-RT @solana: Quantum Solana
+❤ 91 · 🔁 8 · 💬 0 · цитат 1 · просмотров 28581  
+https://x.com/toly/status/2128898687439192247
 
-❤ 0 · 🔁 882 · 💬 0 · цитат 0 · просмотров 8395  
-https://x.com/toly/status/2128528377221099583
+## 2026-12-04 17:06 UTC · ответ
 
-## 2026-12-03 16:34 UTC · ответ
+@blockgraze Even if attacker got it first it would clear at some price and move to a pqc wallet.  It’s a one time event.
 
-@solana sqlana
+❤ 38 · 🔁 0 · 💬 7 · цитат 0 · просмотров 10115  
+https://x.com/toly/status/2128898870889656388
 
-❤ 297 · 🔁 24 · 💬 82 · цитат 26 · просмотров 27562  
-https://x.com/toly/status/2128528418170089793
+## 2026-12-04 17:10 UTC · ответ
 
-## 2026-12-03 18:21 UTC · цитата
+@blockgraze Nothing actually.  It’s a midwit fud take. People who are bearish will always find some fud. 
 
-👑👑👑 https://t.co/XEkdN5D7KX
+It’s a well known event that everyone is aware of, so the worst case is priced in, and anyone bullish is effectively getting a discount on post event btc.
 
-❤ 94 · 🔁 10 · 💬 2 · цитат 2 · просмотров 20283  
-https://x.com/toly/status/2128555341952733562
+❤ 34 · 🔁 2 · 💬 4 · цитат 0 · просмотров 5228  
+https://x.com/toly/status/2128899750762303841
 
-## 2026-12-03 18:26 UTC · репост
+## 2026-12-04 17:11 UTC · ответ
 
-RT @dankrad: MIGRATE BITCOIN
+@blockgraze Unknowns are bad.  If there is no pqc solution the attack is infinite
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 11592  
-https://x.com/toly/status/2128556387861193008
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4460  
+https://x.com/toly/status/2128900010800796150
 
-## 2026-12-03 18:26 UTC · цитата
+## 2026-12-04 19:31 UTC · ответ
 
-Huge! https://t.co/JMHCKghNzj
+@nic_carter @grok does nics math check out?
 
-❤ 78 · 🔁 2 · 💬 1 · цитат 0 · просмотров 20013  
-https://x.com/toly/status/2128556459399291237
+❤ 6 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3210  
+https://x.com/toly/status/2128935208879800613
 
-## 2026-12-03 18:26 UTC · репост
+## 2026-12-04 19:34 UTC · репост
 
-RT @RossAngeles: Just one more hard quarter
+RT @nic_carter: I did a back of the envelope on what it would actually cost to break a P256 curve with brute force if there is a cube root…
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 11419  
-https://x.com/toly/status/2128556513640042887
+❤ 0 · 🔁 157 · 💬 0 · цитат 0 · просмотров 12470  
+https://x.com/toly/status/2128936073913073683
 
-## 2026-12-03 19:35 UTC · ответ
+## 2026-12-04 20:59 UTC · пост
 
-@alessandrod @0xla771ce Tag @MidTermDev; pretty sure that’s what it says, no clue if that’s what it does
+How did uptober turn into fudtember
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2274  
-https://x.com/toly/status/2128573910421778721
+❤ 637 · 🔁 29 · 💬 10 · цитат 25 · просмотров 50812  
+https://x.com/toly/status/2128957382063743344
 
-## 2026-12-03 19:38 UTC · ответ
+## 2026-12-04 21:03 UTC · ответ
 
-@alessandrod @0xla771ce @MidTermDev Get with the times old man
+@GoldmanStash They can charge 10x more on those
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1842  
-https://x.com/toly/status/2128574567748956255
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1770  
+https://x.com/toly/status/2128958270245339536
 
-## 2026-12-03 19:47 UTC · цитата
+## 2026-12-04 21:46 UTC · репост
 
-🧠🧠🧠 https://t.co/PDJr6Gj3KG
+RT @benediktbuenz: @toly Not necessary. We just showed that you can do post-quantum transactions on Bitcoin today: https://t.co/iuUi5D5358…
 
-❤ 59 · 🔁 6 · 💬 1 · цитат 0 · просмотров 19789  
-https://x.com/toly/status/2128576912297734279
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 12128  
+https://x.com/toly/status/2128969098365374658
 
-## 2026-12-03 19:56 UTC · пост
+## 2026-12-04 21:57 UTC · репост
 
-.@bw_solana rn https://t.co/VfY5hjhY1l
+RT @bensig: GrindCore Mobile - this is a prototype for being able to generate a quantum-proofed  “Practical Quantum Safe Bitcoin” or PQSB c…
 
-❤ 145 · 🔁 8 · 💬 6 · цитат 6 · просмотров 19846  
-https://x.com/toly/status/2128579140622401869
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 11529  
+https://x.com/toly/status/2128971905965424776
 
-## 2026-12-03 20:05 UTC · цитата
+## 2026-12-04 22:01 UTC · ответ
 
-🤵‍♂️🤵‍♂️🤵‍♂️ https://t.co/O7IKi1HQwJ
+@basche42 Bqp != np seems as expected as p!=np
 
-❤ 36 · 🔁 2 · 💬 2 · цитат 0 · просмотров 18083  
-https://x.com/toly/status/2128581529744093302
+p &lt; bqp &lt; np
 
-## 2026-12-03 20:15 UTC · репост
+❤ 17 · 🔁 0 · 💬 9 · цитат 6 · просмотров 6813  
+https://x.com/toly/status/2128973005284114896
 
-RT @mert: Fyi this is the former head of NSA cybersecurity and the head of its hacking unit
+## 2026-12-04 22:11 UTC · пост
 
-so about as credible as it gets https://t.co/n…
+She is a 10 but for complexity classes
 
-❤ 0 · 🔁 1303 · 💬 0 · цитат 0 · просмотров 9518  
-https://x.com/toly/status/2128583995063759142
+P = BPQ, but the turning machine tape drive has to move faster than the speed of light
 
-## 2026-12-03 20:17 UTC · цитата
+❤ 213 · 🔁 18 · 💬 41 · цитат 5 · просмотров 40903  
+https://x.com/toly/status/2128975482184233395
 
-💀💀💀 https://t.co/VsSkmITzOB
+## 2026-12-04 22:18 UTC · ответ
 
-❤ 61 · 🔁 4 · 💬 1 · цитат 1 · просмотров 27015  
-https://x.com/toly/status/2128584405421903975
+@MikeIppolito_ A temporary 5% discount sale to the loyal customers who want immutable property rights
 
-## 2026-12-03 20:32 UTC · ответ
+❤ 11 · 🔁 1 · 💬 3 · цитат 0 · просмотров 3312  
+https://x.com/toly/status/2128977238473548216
 
-@gizmothegizzer 22 was the date we started the standard work, not the target ship date 🤦‍♂️
+## 2026-12-04 22:22 UTC · репост
 
-There wasn’t a fire at the time since most of the features could work via the freeze authority in Metaplex
+RT @benediktbuenz: You can do practical post-quantum, post-ai transactions in Bitcoin: TODAY. We came up with a way to make PQAI transactio…
 
-❤ 19 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3474  
-https://x.com/toly/status/2128588259060260874
+❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 12318  
+https://x.com/toly/status/2128978309073768719
 
-## 2026-12-03 20:50 UTC · ответ
+## 2026-12-04 22:50 UTC · репост
 
-@gizmothegizzer If labs/anza didn’t change the network fd would have shipped on time.  But we needed to change to keep up with the time. 
+RT @blockiosaurus: Wait so you're telling me Solana already has a PQ token program? Powered by @metaplex.
 
-Pqc was already in the works for a year.  It’s the time to ship it because there is a fire.
+Shout out to @blueshift for the…
 
-❤ 9 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1982  
-https://x.com/toly/status/2128592672462094683
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 11400  
+https://x.com/toly/status/2128985374328537229
 
-## 2026-12-03 20:59 UTC · цитата
+## 2026-12-04 23:33 UTC · цитата
 
-🤯🤯🤯 https://t.co/XFTkJpBMRZ
+👑👑👑 https://t.co/AUPfZ2hJLf
 
-❤ 53 · 🔁 7 · 💬 0 · цитат 2 · просмотров 21307  
-https://x.com/toly/status/2128594965270045078
+❤ 43 · 🔁 3 · 💬 0 · цитат 1 · просмотров 18759  
+https://x.com/toly/status/2128996182840250535
 
-## 2026-12-03 21:06 UTC · цитата
+## 2026-12-04 23:34 UTC · репост
 
-It’s your time @udiWertheimer 
+RT @gakonst: 85 bits is still a lot guys, can you all please chill :) systems will be patched in time. slow down, take a breath, get prepar…
 
-OP_CAT: one additional opcode, is sufficient for WOTS https://t.co/gk0ea1SBtF
+❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 10312  
+https://x.com/toly/status/2128996271117738437
 
-❤ 81 · 🔁 5 · 💬 4 · цитат 5 · просмотров 40143  
-https://x.com/toly/status/2128596870805250071
+## 2026-12-04 23:53 UTC · репост
 
-## 2026-12-03 21:07 UTC · ответ
+RT @dj_d_sol: Announcing Bald: the world’s fastest linker
 
-@johnrobertreed @nic_carter lol
+Linking binaries is too damn slow! But now it will be much faster https://t.co/3…
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1635  
-https://x.com/toly/status/2128596904074481811
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 10500  
+https://x.com/toly/status/2129001071452541079
 
-## 2026-12-03 21:08 UTC · пост
+## 2026-12-04 23:53 UTC · ответ
 
-Save bitcoin, enable OP_CAT
+@dj_d_sol Is the linker script Turing complete though.
 
-❤ 365 · 🔁 43 · 💬 5 · цитат 28 · просмотров 51513  
-https://x.com/toly/status/2128597303581909141
+❤ 3 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1989  
+https://x.com/toly/status/2129001136405565475
 
-## 2026-12-03 21:12 UTC · цитата
+## 2026-12-05 00:00 UTC · пост
 
-OP_CAT is all you need.  If an attack actually becomes possible the attacker will move the funds to a wots address and all the btc will eventually be pqc.
+If ECC actually ends up weaker than expected, you can still use your seed phase to prove you uniquely own the ed25519 address.  
 
-You dont need to monkey with anything else or burn addresses or anything. https://t.co/x5eYSpDnyB
+https://t.co/Q456G5deP2
 
-❤ 201 · 🔁 19 · 💬 36 · цитат 17 · просмотров 37383  
-https://x.com/toly/status/2128598268263461092
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 11431  
+https://x.com/toly/status/2129003049251488200
 
-## 2026-12-03 21:14 UTC · ответ
+## 2026-12-05 00:01 UTC · пост
 
-@nic_carter OP_CAT is all you need
+If ECC actually ends up weaker than expected, you can still use your seed phrase to prove you uniquely own the ed25519 address.  
 
-❤ 34 · 🔁 3 · 💬 3 · цитат 1 · просмотров 7805  
-https://x.com/toly/status/2128598869391114671
+https://t.co/Q456G5deP2
 
-## 2026-12-03 21:15 UTC · ответ
+❤ 124 · 🔁 10 · 💬 1 · цитат 2 · просмотров 28506  
+https://x.com/toly/status/2129003118570738089
 
-@nic_carter @kale_abe OP_CAT is all you need
+## 2026-12-05 00:28 UTC · репост
 
-❤ 8 · 🔁 0 · 💬 3 · цитат 2 · просмотров 1211  
-https://x.com/toly/status/2128599012689486137
+RT @danintheory: Can confirm we do not have this result.
 
-## 2026-12-03 21:17 UTC · ответ
+❤ 0 · 🔁 1356 · 💬 0 · цитат 0 · просмотров 10635  
+https://x.com/toly/status/2129010012756533521
 
-@trentdotsol Boden 2028, he will forgive all our tech debt.
+## 2026-12-05 00:42 UTC · репост
 
-❤ 20 · 🔁 1 · 💬 6 · цитат 1 · просмотров 2956  
-https://x.com/toly/status/2128599564374638700
+RT @eddylazzarin: So we’re 0/3 on “cryptography is broken” rumors. But everyone got the memo and is upgrading.
 
-## 2026-12-03 21:21 UTC · ответ
+Basically one of the best p…
 
-One additional op code that was there originally.  Come on sheeple
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 10526  
+https://x.com/toly/status/2129013403947819110
 
-❤ 12 · 🔁 0 · 💬 1 · цитат 2 · просмотров 4309  
-https://x.com/toly/status/2128600603798675705
+## 2026-12-05 01:02 UTC · ответ
 
-## 2026-12-03 21:33 UTC · ответ
+@danrobinson Markets are future looking. Nothing has happened yet, people are expecting something to happen in the future.  But once a decade a once in a decade event happens.  RSA-512 transition was technically way rougher.
 
-@mert https://t.co/Kao6ePuVc9
+❤ 37 · 🔁 2 · 💬 6 · цитат 0 · просмотров 4721  
+https://x.com/toly/status/2129018510588449105
 
-❤ 13 · 🔁 0 · 💬 3 · цитат 1 · просмотров 4078  
-https://x.com/toly/status/2128603574724903180
+## 2026-12-05 06:06 UTC · ответ
 
-## 2026-12-03 21:34 UTC · цитата
+@AdityaPlusp Expensive for what? Just need to use it once to move to whatever the pqc scheme works
 
-🚂🚂🚂 https://t.co/hhMDJ4mzHF
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1136  
+https://x.com/toly/status/2129095157496861005
 
-❤ 58 · 🔁 2 · 💬 0 · цитат 0 · просмотров 18415  
-https://x.com/toly/status/2128603736587350069
+## 2026-12-05 06:14 UTC · репост
 
-## 2026-12-03 21:38 UTC · цитата
+RT @solana: How Solana is going post-quantum https://t.co/vNh0lR85Za
 
-🐐🐐🐐 https://t.co/dfyPFIe9WF
+❤ 0 · 🔁 252 · 💬 0 · цитат 0 · просмотров 5256  
+https://x.com/toly/status/2129097080509702604
 
-❤ 97 · 🔁 9 · 💬 0 · цитат 0 · просмотров 23767  
-https://x.com/toly/status/2128604697502364058
+## 2026-12-05 06:15 UTC · ответ
 
-## 2026-12-03 21:41 UTC · ответ
+@BobMcElrath Every two years that margin drops by 2x, that’s why as soon as it’s within physical reach it’s time to upgrade.  It’s not time to panic, it’s just time to do the routine upgrades.
 
-@udiWertheimer Who is blocking it?
-
-❤ 23 · 🔁 0 · 💬 10 · цитат 3 · просмотров 6128  
-https://x.com/toly/status/2128605632785940875
-
-## 2026-12-03 22:17 UTC · цитата
-
-That’s the encryption on my suit case! https://t.co/LZX8P8sojR
-
-❤ 30 · 🔁 0 · 💬 3 · цитат 1 · просмотров 22764  
-https://x.com/toly/status/2128614705841528995
-
-## 2026-12-03 22:20 UTC · репост
-
-RT @udiWertheimer: for the first time in 10 years, since the 2017 blocksize wars, all eyes are on the bitcoin development community
-
-hardwo…
-
-❤ 0 · 🔁 59 · 💬 0 · цитат 0 · просмотров 11288  
-https://x.com/toly/status/2128615268175995129
-
-## 2026-12-03 22:23 UTC · ответ
-
-@AriDavidPaul No, its more like we went from 10 billion years at bitcoin hash power to break ECC to 10,000 years.  Maybe 5000 for bls. And technology will shrink that margin by 2x every 2 years at least.
-
-❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4212  
-https://x.com/toly/status/2128616123302371456
-
-## 2026-12-03 22:41 UTC · ответ
-
-@udiWertheimer Delayers are traitors to the revolution https://t.co/0l5FOa9EAb
-
-❤ 11 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2449  
-https://x.com/toly/status/2128620766971441300
-
-## 2026-12-03 22:43 UTC · ответ
-
-@cremieuxrecueil In practice no, but in practice yes
-
-❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2185  
-https://x.com/toly/status/2128621199500714304
-
-## 2026-12-03 22:45 UTC · ответ
-
-@K_Lykov @gizmothegizzer Pls no.  Maybe for the 4th client.  The whole point is fault tolerance to human bugs
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1595  
-https://x.com/toly/status/2128621681614975113
-
-## 2026-12-03 22:49 UTC · ответ
-
-@SashaBaksht @AriDavidPaul Everything
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1727  
-https://x.com/toly/status/2128622690626134214
-
-## 2026-12-03 23:25 UTC · ответ
-
-@davidrhodus @AriDavidPaul I don’t think ECC classic speed up helps there.
-
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1710  
-https://x.com/toly/status/2128631851858481241
-
-## 2026-12-03 23:36 UTC · пост
-
-If you are a defi dev, you don’t have anything to do with PQC or ECC.  
-
-Focus on breaking https://t.co/dQa9JbDUUM bounty instead https://t.co/07YodK5G0M
-
-❤ 96 · 🔁 6 · 💬 26 · цитат 3 · просмотров 22539  
-https://x.com/toly/status/2128634468454060311
-
-## 2026-12-03 23:48 UTC · цитата
-
-🧠🧠🧠 https://t.co/ihK89HkfCx
-
-❤ 44 · 🔁 3 · 💬 15 · цитат 2 · просмотров 20364  
-https://x.com/toly/status/2128637547727462579
-
-## 2026-12-04 02:03 UTC · ответ
-
-@deanmlittle @udiWertheimer Why is it doa?  Largest would pay the highest fee to move during congestion. The remaining accounts are small, and the cost of the attack is larger then the value of the non pqc accounts
-
-❤ 1 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1559  
-https://x.com/toly/status/2128671539738669114
-
-## 2026-12-04 02:09 UTC · ответ
-
-@deanmlittle @udiWertheimer Anyone who steals satoshis coins would put them in a pqc wallet
-
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1601  
-https://x.com/toly/status/2128673118080426096
-
-## 2026-12-04 02:19 UTC · репост
-
-RT @eddylazzarin: If there has ever been a Mandate from Heaven to finally upgrade bitcoin it is now, no more sandbagging — just do it
-
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 9713  
-https://x.com/toly/status/2128675646989914287
-
-## 2026-12-04 02:27 UTC · цитата
-
-🐐👑 https://t.co/QyvlXNV966
-
-❤ 30 · 🔁 1 · 💬 1 · цитат 0 · просмотров 15822  
-https://x.com/toly/status/2128677516969910619
-
-## 2026-12-04 02:55 UTC · цитата
-
-What’s really cool about this is that basically anyone can now build their own validator and verify the chain and assert their own guarantees about the state. https://t.co/QTgUqQvRmU
-
-❤ 89 · 🔁 6 · 💬 23 · цитат 2 · просмотров 17180  
-https://x.com/toly/status/2128684589870936330
-
-## 2026-12-04 02:57 UTC · цитата
-
-To survive the post singularity you have to actually produce 100% ai-like content by hand. https://t.co/iPseR8FrvS
-
-❤ 32 · 🔁 2 · 💬 11 · цитат 0 · просмотров 14816  
-https://x.com/toly/status/2128685102058328141
-
-## 2026-12-04 02:59 UTC · цитата
-
-It’s like the entire system is kabuki for the 2 times a decade they get together and do something actually meaningful. https://t.co/UIn8lr1BVe
-
-❤ 60 · 🔁 0 · 💬 14 · цитат 0 · просмотров 19686  
-https://x.com/toly/status/2128685593236537457
-
-## 2026-12-04 03:01 UTC · ответ
-
-@newmichwill Whoever steals satoshi’s coins would move them to a pqc address
-
-❤ 46 · 🔁 5 · 💬 10 · цитат 0 · просмотров 5877  
-https://x.com/toly/status/2128686030622752926
-
-## 2026-12-04 04:51 UTC · ответ
-
-@JaEsf Yes
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1166  
-https://x.com/toly/status/2128713731047923743
-
-## 2026-12-04 04:58 UTC · цитата
-
-The inability to say that we’ll do this boring routine upgrade within a reasonable time is the only thing that’s undermining bitcoin. https://t.co/A2CZIekFlJ
-
-❤ 66 · 🔁 2 · 💬 2 · цитат 1 · просмотров 20819  
-https://x.com/toly/status/2128715644216729937
-
-## 2026-12-04 05:10 UTC · ответ
-
-@basche42 Proof denies faith, and without faith there can be no God. QED
-
-❤ 17 · 🔁 0 · 💬 7 · цитат 1 · просмотров 2348  
-https://x.com/toly/status/2128718631261634793
-
-## 2026-12-04 05:12 UTC · цитата
-
-🐐🐐🐐 https://t.co/QMz6VY2c0V
-
-❤ 33 · 🔁 2 · 💬 0 · цитат 0 · просмотров 13060  
-https://x.com/toly/status/2128719175715819996
-
-## 2026-12-04 05:15 UTC · ответ
-
-@kyle The worst case is that they clear at some price and now are owned by someone who would put them into a pqc wallet.  It’s a one time thing.
-
-❤ 12 · 🔁 0 · 💬 8 · цитат 0 · просмотров 2493  
-https://x.com/toly/status/2128719735005315337
-
-## 2026-12-04 05:47 UTC · цитата
-
-👑👑👑 https://t.co/h3FhF1FKVN
-
-❤ 35 · 🔁 0 · 💬 0 · цитат 0 · просмотров 16282  
-https://x.com/toly/status/2128727836320272879
+❤ 13 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2058  
+https://x.com/toly/status/2129097434764894299

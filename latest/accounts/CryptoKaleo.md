@@ -1,218 +1,235 @@
-# @CryptoKaleo — посты за 2026-12-04
+# @CryptoKaleo — посты за 2026-12-05
 
-Всего: 22
+Всего: 28
 
-## 2026-12-03 14:39 UTC · цитата
+## 2026-12-04 14:52 UTC · цитата
 
-Elon was the first major figure last night to step in and stop the FUD from the Cloudflare CEO.
+W Elon https://t.co/J8ElrrtLPk
 
-Don’t see how it gets much worse than what everyone feared before he did.
+❤ 95 · 🔁 5 · 💬 12 · цитат 0 · просмотров 20244  
+https://x.com/CryptoKaleo/status/2128865027352346820
 
-Everyone in the Bitcoin community has known for the last few years the Quantum timeline needs to accelerate.
+## 2026-12-04 17:52 UTC · пост
 
-It was by far the biggest known catalyst for crypto selling off at the top.
+The future of cryptography is the most important conversation on the internet today.
 
-This forces a decision NOW vs dragging it out with uncertainty looming over the industry’s head for YEARS.
+Sui leadership just announced their plans to move post-quantum within days.
 
-There is no imminent threat as long as the community comes together to act on these difficult imminent decisions.
+TODAY at 2:30 PM EST live on X, I'm interviewing @EmanAbio & @aniketpkate to discuss what that means, and how they're going to do it.
 
-Clarity = confidence.
+❤ 80 · 🔁 14 · 💬 12 · цитат 0 · просмотров 18751  
+https://x.com/CryptoKaleo/status/2128910302754279896
 
-❤ 185 · 🔁 3 · 💬 15 · цитат 1 · просмотров 41613  
-https://x.com/CryptoKaleo/status/2128499439178252320
+## 2026-12-04 18:02 UTC · цитата
 
-## 2026-12-03 14:57 UTC · пост
+There are a ton of incomplete and inaccurate narratives circling around right now with worst-case scenario Bitcoin and quantum FUD.
 
-GOODDD MORNING TO EVERYONE EXCEPT THIS GUY https://t.co/wvGFKbqu1m
+Here’s something more realistic: https://t.co/ELD0aEixt6
 
-❤ 501 · 🔁 10 · 💬 42 · цитат 0 · просмотров 19293  
-https://x.com/CryptoKaleo/status/2128503986391011725
+❤ 168 · 🔁 11 · 💬 16 · цитат 0 · просмотров 35654  
+https://x.com/CryptoKaleo/status/2128912810717626441
 
-## 2026-12-03 15:02 UTC · ответ
+## 2026-12-04 19:43 UTC · пост
 
-@TheDazzleNovak Agreed
+SUI’s Post-Quantum Future w/ Adeniyi &amp; Aniket Kate https://t.co/b3AB8OuXxf
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 542  
-https://x.com/CryptoKaleo/status/2128505042575691915
+❤ 106 · 🔁 25 · 💬 11 · цитат 8 · просмотров 34326  
+https://x.com/CryptoKaleo/status/2128938296352846075
 
-## 2026-12-03 15:02 UTC · ответ
+## 2026-12-04 19:44 UTC · ответ
 
-@makinuke He just likes to troll 
+LIVE NOW GET IN  HERE
 
-Don’t think he would have put it in if it were more serious today
+❤ 10 · 🔁 1 · 💬 1 · цитат 0 · просмотров 3613  
+https://x.com/CryptoKaleo/status/2128938462241755154
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 492  
-https://x.com/CryptoKaleo/status/2128505214143746363
+## 2026-12-04 19:59 UTC · цитата
 
-## 2026-12-03 15:03 UTC · пост
+LIVE NOW
 
-BULLIEVE https://t.co/e5Mn4OsQ3R
+talking quantum, crypto, Bitcoin, Sui and more https://t.co/WITiJ89cip
 
-❤ 288 · 🔁 12 · 💬 16 · цитат 1 · просмотров 22811  
-https://x.com/CryptoKaleo/status/2128505491995369642
+❤ 20 · 🔁 1 · 💬 4 · цитат 0 · просмотров 15202  
+https://x.com/CryptoKaleo/status/2128942383517876363
 
-## 2026-12-03 15:22 UTC · цитата
+## 2026-12-04 20:30 UTC · репост
 
-So bullish for $SUI https://t.co/aD1muWGdII
+RT @CryptoKaleo: SUI’s Post-Quantum Future w/ Adeniyi &amp; Aniket Kate https://t.co/b3AB8OuXxf
 
-❤ 132 · 🔁 11 · 💬 9 · цитат 0 · просмотров 17209  
-https://x.com/CryptoKaleo/status/2128510070313169327
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoKaleo/status/2128950054329466967
 
-## 2026-12-03 15:24 UTC · пост
+## 2026-12-04 21:49 UTC · цитата
 
-The algo is working. https://t.co/cAZpKiJVbM
+Never thought I’d be around long enough to see a sitting US President get liquidated. https://t.co/7uKr3JGd8f https://t.co/IOcdh5EJP5
 
-❤ 53 · 🔁 0 · 💬 5 · цитат 0 · просмотров 20010  
-https://x.com/CryptoKaleo/status/2128510669611757865
+❤ 2390 · 🔁 137 · 💬 66 · цитат 16 · просмотров 241628  
+https://x.com/CryptoKaleo/status/2128969876257841518
 
-## 2026-12-03 15:28 UTC · ответ
+## 2026-12-04 22:03 UTC · ответ
 
-robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f 
+@johnetsuname Was obviously wrong my man
 
-THE CAT STAYS THINKING
+Won’t lie when I say I didn’t see quantum FUD being this accelerated
 
-STILL FREE https://t.co/nVYr6rpfH1
+❤ 39 · 🔁 1 · 💬 2 · цитат 0 · просмотров 3232  
+https://x.com/CryptoKaleo/status/2128973543576629581
 
-❤ 17 · 🔁 4 · 💬 5 · цитат 1 · просмотров 3001  
-https://x.com/CryptoKaleo/status/2128511811666563083
+## 2026-12-04 22:04 UTC · репост
 
-## 2026-12-03 15:55 UTC · ответ
+RT @superalesha: The biggest result in 30 years of computer science (P=BQP, which kills quantum advantage and solves P=BPP in one blow) did…
 
-@dave_papers mhmm
+❤ 0 · 🔁 212 · 💬 0 · цитат 0 · просмотров 9155  
+https://x.com/CryptoKaleo/status/2128973836762640803
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 466  
-https://x.com/CryptoKaleo/status/2128518567687541193
+## 2026-12-04 22:36 UTC · цитата
 
-## 2026-12-03 16:02 UTC · пост
+send him back to jail https://t.co/NRsyGPd60p
 
-RUN IT BACK TURBO
+❤ 433 · 🔁 15 · 💬 14 · цитат 0 · просмотров 28711  
+https://x.com/CryptoKaleo/status/2128981810096808265
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 10191  
-https://x.com/CryptoKaleo/status/2128520222999011716
+## 2026-12-04 22:42 UTC · репост
 
-## 2026-12-03 16:02 UTC · пост
+RT @elonmusk: Good assessment
 
-RUN IT BACK TURBO (please)
+❤ 0 · 🔁 836 · 💬 0 · цитат 0 · просмотров 4698  
+https://x.com/CryptoKaleo/status/2128983240392544349
 
-❤ 391 · 🔁 10 · 💬 38 · цитат 1 · просмотров 16992  
-https://x.com/CryptoKaleo/status/2128520354973016399
+## 2026-12-04 23:12 UTC · пост
 
-## 2026-12-03 16:04 UTC · цитата
+Wow.
 
-Cloudflare studied the Anthropic playbook and realized how well fear sells.
+Haven't seen this type of a liquidation cascade since March of 2020 during peak Covid fear. https://t.co/38H5qgdGuV
 
-They wanted a piece of the pie.
+❤ 987 · 🔁 35 · 💬 63 · цитат 5 · просмотров 50628  
+https://x.com/CryptoKaleo/status/2128990883441934714
 
-Should be criminal. https://t.co/gfo9i4hR3z https://t.co/uQlrcIWVr5
+## 2026-12-04 23:14 UTC · ответ
 
-❤ 360 · 🔁 19 · 💬 13 · цитат 0 · просмотров 29214  
-https://x.com/CryptoKaleo/status/2128520804434592062
+@traderb89 HIGHER
 
-## 2026-12-03 16:14 UTC · цитата
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1902  
+https://x.com/CryptoKaleo/status/2128991399844692096
 
-Less than two months ago, $STANDARD was being sold as the onchain central bank of Robinhood Chain.
+## 2026-12-04 23:15 UTC · ответ
 
-If you didn't have your own charter, you weren't gonna make it.
+@drag0nm4n 10/10 was terrible for alts
 
-Today they just announced development is already coming to a close. https://t.co/Ll1Z6w0h2w
+wasn't nearly this bad for Bitcoin
 
-❤ 74 · 🔁 2 · 💬 24 · цитат 2 · просмотров 20180  
-https://x.com/CryptoKaleo/status/2128523246303592641
+❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1770  
+https://x.com/CryptoKaleo/status/2128991618334339293
 
-## 2026-12-03 16:29 UTC · ответ
+## 2026-12-04 23:24 UTC · пост
 
-@Litcigz Amen sir 
+I believe in Bitcoin.
 
-Literally the most rock solid chart in the trenches the last couple of months
+❤ 691 · 🔁 28 · 💬 48 · цитат 5 · просмотров 24763  
+https://x.com/CryptoKaleo/status/2128993993027428415
 
-❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1451  
-https://x.com/CryptoKaleo/status/2128527044241928233
+## 2026-12-04 23:32 UTC · цитата
 
-## 2026-12-03 16:29 UTC · репост
+$ANT 
 
-RT @SuiNetwork: In line with NSA guidance, we’re accelerating the roadmap to a quantum/AI-safe Sui.
+Anthropic is literally the only green play in the port and it's on my Kalshi challenge account.
 
-User accounts changes coming soon:
-• A…
+Wish I would have actually sized in outside of it, but a win is a win. Goal is to still find a way to 10x this for fun. Gonna hold this open for a bit and look for a swing to full port BTC soon.
 
-❤ 0 · 🔁 78 · 💬 0 · цитат 0 · просмотров 9170  
-https://x.com/CryptoKaleo/status/2128527089422733492
+Buy the dip with me here ➡️ https://t.co/LoIS5uJfrB
 
-## 2026-12-03 16:30 UTC · ответ
+❤ 31 · 🔁 1 · 💬 11 · цитат 0 · просмотров 19805  
+https://x.com/CryptoKaleo/status/2128995986840105127
 
-@SuiNetwork Impressive work y’all
+## 2026-12-04 23:48 UTC · цитата
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 868  
-https://x.com/CryptoKaleo/status/2128527180699414665
+This post would have gone so hard in 2020. https://t.co/ATsBFYEzhY
 
-## 2026-12-03 22:35 UTC · пост
+❤ 318 · 🔁 11 · 💬 8 · цитат 0 · просмотров 25357  
+https://x.com/CryptoKaleo/status/2128999942190510200
 
-The odds of P vs NP being resolved before 2029 are still sitting more than 10x higher than they were just two weeks ago.
+## 2026-12-05 01:36 UTC · пост
 
-Kalshi has it at nearly a coin flip before 2028 and 60% before 2029.
+COMFY https://t.co/9mpNkYFb14
 
-Odds are still more than twice as likely P ≠ NP than P = NP if it’s resolved. https://t.co/cKI84Jk67R
+❤ 41 · 🔁 2 · 💬 5 · цитат 1 · просмотров 21965  
+https://x.com/CryptoKaleo/status/2129027205552324799
 
-❤ 16 · 🔁 0 · 💬 6 · цитат 1 · просмотров 14427  
-https://x.com/CryptoKaleo/status/2128619080429306317
+## 2026-12-05 01:42 UTC · цитата
 
-## 2026-12-03 22:38 UTC · цитата
+Down 55% on the day.
 
-WITHIN DAYS!???? https://t.co/RwlYE8zQJR
+Thesis hasn’t changed.
 
-❤ 118 · 🔁 11 · 💬 4 · цитат 0 · просмотров 21417  
-https://x.com/CryptoKaleo/status/2128619950109552810
+Have ridden $HMM through multiple swings way lower. Will continue to chill and stack.
 
-## 2026-12-03 22:40 UTC · ответ
+I still believe in Robinhood Chain, and I believe the max fear environment we’re in right now will pass.
 
-@AngeloBTC hmm
+Would have been down way more than this https://t.co/iXaWEN6C7I https://t.co/RIcK1EKvoN
 
-welcome back my man
+❤ 85 · 🔁 5 · 💬 34 · цитат 2 · просмотров 20255  
+https://x.com/CryptoKaleo/status/2129028692466667999
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 895  
-https://x.com/CryptoKaleo/status/2128620540269412747
+## 2026-12-05 01:44 UTC · ответ
 
-## 2026-12-03 22:41 UTC · ответ
+If you’re posting about shit when it’s up, you shouldn’t be afraid to post about it when it’s down.
 
-@EvanWeb3 @SuiNetwork insane
+❤ 21 · 🔁 1 · 💬 3 · цитат 0 · просмотров 3679  
+https://x.com/CryptoKaleo/status/2129029154171441222
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 948  
-https://x.com/CryptoKaleo/status/2128620713519235507
+## 2026-12-05 02:00 UTC · пост
 
-## 2026-12-04 00:27 UTC · пост
+Stack and chill.
 
-Current snapshot of the top 22 on Robinhood Chain.
+This too shall pass. https://t.co/8Z34KLlYWp
 
-Rough day in the trenches alongside the selloff in the broader crypto market.
+❤ 356 · 🔁 9 · 💬 31 · цитат 3 · просмотров 24875  
+https://x.com/CryptoKaleo/status/2129033047484039509
 
-Biggest mover of the day was $STANDARD plummeting lower on news of the team winding down development on the project, which helped bump $MEME back https://t.co/LanH0UMQbk
+## 2026-12-05 03:01 UTC · пост
 
-❤ 60 · 🔁 6 · 💬 37 · цитат 1 · просмотров 16564  
-https://x.com/CryptoKaleo/status/2128647330832290198
+The closest comparison to what’s happening now in crypto is what happened in 2020 with COVID.
 
-## 2026-12-04 02:18 UTC · цитата
+What started as rumors one month, led to fear the next, led to mass hysteria and the world shutting down the next.
 
-Y’all don’t realize how bullish all of this is.
+Everyone was afraid if they took a step outside, they’d die. That’s
 
-Quantum has been perceived as THE biggest existential threat to Bitcoin and the crypto space as a whole for the last several years.
+❤ 325 · 🔁 22 · 💬 50 · цитат 2 · просмотров 36722  
+https://x.com/CryptoKaleo/status/2129048403229151546
 
-Up until the last 24 hours, Bitcoin’s timeline for post quantum was still years away.
+## 2026-12-05 03:17 UTC · ответ
 
-That’s years of uncertainty looming over the largest asset in the space.
+@Cryptilt Covid was sold as threatening life itself.
 
-Years of arguing and bickering back and forth between two camps.
+This is Covid for tech.
 
-This call to arms ends that wait.
+❤ 12 · 🔁 0 · 💬 1 · цитат 0 · просмотров 661  
+https://x.com/CryptoKaleo/status/2129052627375989123
 
-It forces decisions NOW, and it inspires unity amongst competing ideologies in only the way that war can.
+## 2026-12-05 03:20 UTC · ответ
 
-Bitcoin has overcome countless calls for its death over the last 17 years.
+@damskotrades Lmfao so true
 
-It’ll overcome this too.
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1181  
+https://x.com/CryptoKaleo/status/2129053247134699895
 
-The entire crypto sector will make it to the other side of this stronger and more resilient than ever before.
+## 2026-12-05 04:30 UTC · репост
 
-Bullieve in something.
+RT @star_okx: In my more than 15 years in the crypto industry, I have witnessed countless waves of fear, uncertainty, and doubt that have d…
 
-❤ 632 · 🔁 37 · 💬 41 · цитат 2 · просмотров 43121  
-https://x.com/CryptoKaleo/status/2128675307800469569
+❤ 0 · 🔁 1018 · 💬 0 · цитат 0 · просмотров 6304  
+https://x.com/CryptoKaleo/status/2129070895880618073
+
+## 2026-12-05 04:30 UTC · репост
+
+RT @elonmusk: @tyler 💯
+
+❤ 0 · 🔁 2095 · 💬 0 · цитат 0 · просмотров 3624  
+https://x.com/CryptoKaleo/status/2129070972749672833
+
+## 2026-12-05 05:02 UTC · ответ
+
+@im_goomba 🚀🚀🚀
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 687  
+https://x.com/CryptoKaleo/status/2129079022084616455

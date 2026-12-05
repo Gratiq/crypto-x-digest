@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2128828978190225758",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-04T12:29:14.000Z",
+  "text": "@dioscuri Amazing stuff Henry! LFG",
+  "url": "https://x.com/rleshner/status/2128828978190225758",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 518,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128794666392801608",
+   "text": "Age 42 and just benched my bodyweight for the first time. 82.5kg × 6.\n\nNext goal: two plates a side. LFG."
+  }
+ },
+ {
+  "id": "2128905969010921730",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-04T17:35:10.000Z",
+  "text": "@Arrington_Cap It was our fitness challenge with Arrington that did it",
+  "url": "https://x.com/rleshner/status/2128905969010921730",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 212,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128899361048342967",
+   "text": "Looking good, @rleshner https://t.co/oAws7UdSIC"
+  }
+ }
+]

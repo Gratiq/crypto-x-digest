@@ -1,119 +1,114 @@
-# @a1lon9 — посты за 2026-12-04
+# @a1lon9 — посты за 2026-12-05
 
-Всего: 14
+Всего: 12
 
-## 2026-12-03 14:24 UTC · ответ
+## 2026-12-04 13:16 UTC · репост
 
-@blockgraze Callout Rewards are post-quantum.
+RT @winallday_: actually speechless
 
-❤ 258 · 🔁 14 · 💬 118 · цитат 19 · просмотров 100515  
-https://x.com/a1lon9/status/2128495603386843531
+two days ago, i announced that i was fully dedicating myself to this space again
 
-## 2026-12-03 17:52 UTC · ответ
+in that time alone i…
 
-@EliBenSasson insane
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 21075  
+https://x.com/a1lon9/status/2128840820690227316
 
-❤ 80 · 🔁 1 · 💬 48 · цитат 3 · просмотров 6362  
-https://x.com/a1lon9/status/2128547820080599303
+## 2026-12-04 15:33 UTC · репост
 
-## 2026-12-03 17:53 UTC · репост
+RT @Tyler_Did_It: The Pump app set smashing new ATHs in daily perps volume, perps trades and perps traders yesterday https://t.co/fCPPjR8xhR
 
-RT @json1444: the only social trading app that supports Starknet!
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 19892  
+https://x.com/a1lon9/status/2128875410964504935
 
-/nikita_mode
+## 2026-12-04 16:05 UTC · репост
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 17598  
-https://x.com/a1lon9/status/2128548194095075357
+RT @0xVohn: I made roughly $7k on @Pumpfun callout rewards yesterday, with 25 trader followers 
 
-## 2026-12-03 17:53 UTC · репост
+For anyone asking how
 
-RT @Pumpfun: Starknet is live on the Pumpfun app!
+Trailing volume 
 
-Buy and sell Starknet coins in the same app you trade everything else. One USDC balance,…
+H…
 
-❤ 0 · 🔁 42 · 💬 0 · цитат 0 · просмотров 11549  
-https://x.com/a1lon9/status/2128548208980971725
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 19867  
+https://x.com/a1lon9/status/2128883413230993836
 
-## 2026-12-03 18:01 UTC · ответ
+## 2026-12-04 16:05 UTC · ответ
 
-@Pumpfun @Starknet post quantum memeography https://t.co/jCAHD2AW1L
+@0xVohn @Pumpfun gg
 
-❤ 194 · 🔁 14 · 💬 77 · цитат 20 · просмотров 13031  
-https://x.com/a1lon9/status/2128550188960879082
+❤ 59 · 🔁 4 · 💬 28 · цитат 1 · просмотров 4433  
+https://x.com/a1lon9/status/2128883436261953682
 
-## 2026-12-03 18:48 UTC · репост
+## 2026-12-04 18:02 UTC · репост
 
-RT @initwithcarl: Pump Bridge is experiencing a huge amount of traffic from Starknet. We’re pushing optimizations by the minute, thanks for…
+RT @Pumpfun: We're DOUBLING Callout Rewards for the next 8 days.
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 18727  
-https://x.com/a1lon9/status/2128561951055733173
+$1,000,000 per day goes to callers on Pumpfun. Place a trade, post a call…
 
-## 2026-12-03 19:41 UTC · репост
+❤ 0 · 🔁 127 · 💬 0 · цитат 0 · просмотров 10860  
+https://x.com/a1lon9/status/2128912832120988023
 
-RT @Starknet: @Pumpfun 🤝
+## 2026-12-04 18:02 UTC · цитата
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 18356  
-https://x.com/a1lon9/status/2128575429103800534
+You don't have to kiss the wall!
 
-## 2026-12-03 22:19 UTC · репост
+Callout Rewards are available to EVERYONE, not just Pumpfun partners. And no, partners don’t get a secret “boost” on their rewards. Never have, never will.
 
-RT @TradingTerminal: No more ALT-tabbing to post Callouts
+But you don’t need to take my word for it. Just check the rewards leaderboard and you’ll https://t.co/p1UYu3pfUh
 
-Auto-open the Callout panel whenever you place a trade on your connected Pumpfun…
+❤ 708 · 🔁 48 · 💬 359 · цитат 35 · просмотров 82529  
+https://x.com/a1lon9/status/2128912881492058591
 
-❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 16581  
-https://x.com/a1lon9/status/2128615086462025804
+## 2026-12-04 18:02 UTC · ответ
 
-## 2026-12-03 22:37 UTC · репост
+@Pumpfun https://t.co/tG0a2U4bl7
 
-RT @Pumpfun: Perps liquidation levels are live on the Pumpfun app &amp; web
+❤ 479 · 🔁 66 · 💬 142 · цитат 27 · просмотров 22722  
+https://x.com/a1lon9/status/2128912952023818311
 
-See liquidation levels on perps charts &amp; tap liquidation bars to s…
+## 2026-12-04 18:04 UTC · ответ
 
-❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 10078  
-https://x.com/a1lon9/status/2128619547351535866
+*Hanukkah 😭
 
-## 2026-12-03 22:37 UTC · ответ
+❤ 122 · 🔁 3 · 💬 50 · цитат 7 · просмотров 9938  
+https://x.com/a1lon9/status/2128913368618570128
 
-@Pumpfun iterating all day every day
+## 2026-12-04 18:27 UTC · репост
 
-❤ 53 · 🔁 0 · 💬 30 · цитат 0 · просмотров 4320  
-https://x.com/a1lon9/status/2128619566570115343
+RT @Flowslikeosmo: Another ATH for @Pumpfun perps.
 
-## 2026-12-03 22:40 UTC · пост
+Well on its way to its first $1B in weekly trading volume. https://t.co/xXQ99WB459
 
-We’re rolling out the block0 fee tomorrow. The goal is to curb bundling behavior and improve transparency, all in the interest of a healthier ecosystem.
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 18957  
+https://x.com/a1lon9/status/2128919019847578110
 
-Here’s what to expect, and what it means for you as a trader:
+## 2026-12-04 21:12 UTC · ответ
 
-Firstly, this is unchartered territory for us all. Therefore,
+@Pumpfun it's going to be a long process to get this right, but we will get there.
 
-❤ 940 · 🔁 72 · 💬 294 · цитат 53 · просмотров 96300  
-https://x.com/a1lon9/status/2128620293908295932
+❤ 88 · 🔁 2 · 💬 59 · цитат 1 · просмотров 6701  
+https://x.com/a1lon9/status/2128960681076781323
 
-## 2026-12-03 22:40 UTC · ответ
+## 2026-12-04 21:13 UTC · цитата
 
-The goal is to significantly reduce block0 sniping and bundling while minimizing any potential negative impact on people launching and trading lowcaps in a healthy manner.
+The block0 fee is now live, starting at 1%. To repeat what I said yesterday: this is a data-first rollout. The first rate is set so low that its impact will be negligible, and I fully expect many people to find it underwhelming.
 
-A gradual rollout gives us room to measure the effects of each change and adjust the approach throughout.
+Every couple of days the fee ramps up until we can see a real impact on block0 sniping and bundling.
 
-❤ 105 · 🔁 3 · 💬 21 · цитат 3 · просмотров 8679  
-https://x.com/a1lon9/status/2128620298358685758
+The final fee may end up being 50% or may even encroach onto the following blocks - no one knows what the most effective structure will be, so we’re rolling this out with that in mind. I understand that it may feel slow or anticlimactic at first.
 
-## 2026-12-03 22:40 UTC · ответ
+The goal is to significantly reduce block0 sniping and bundling long-term while doing as little harm as possible to people launching and trading tokens in a healthy way. A gradual rollout is what helps us achieve this.
 
-Every couple of days after the initial rollout, the fee will incrementally ramp up until an impact on bundling behavior can be observed.
+This will take time and I expect there to be disappointment from those who misunderstand the rollout strategy. I highly encourage you to learn more about the rollout below 👇
 
-I should make it abundantly clear that we see your feedback and calls for 50% fees, 100% fees and even fees in the blocks that follow.
+❤ 302 · 🔁 23 · 💬 147 · цитат 32 · просмотров 51883  
+https://x.com/a1lon9/status/2128960934479622400
 
-We are
+## 2026-12-04 21:13 UTC · цитата
 
-❤ 126 · 🔁 2 · 💬 21 · цитат 1 · просмотров 9903  
-https://x.com/a1lon9/status/2128620295875674309
+Learn more:
+https://t.co/Qhur4yMVhf
 
-## 2026-12-03 23:00 UTC · ответ
-
-@Dominus_____ then that will become the next thing to analyze
-
-❤ 44 · 🔁 1 · 💬 24 · цитат 4 · просмотров 6718  
-https://x.com/a1lon9/status/2128625570753937474
+❤ 11 · 🔁 0 · 💬 12 · цитат 0 · просмотров 3747  
+https://x.com/a1lon9/status/2128960936627089478

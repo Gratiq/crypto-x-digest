@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2128975207255957541",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "retweet",
+  "created_at": "2026-12-04T22:10:18.000Z",
+  "text": "RT @trevor_flipper: it's relatively easy to grow oi during a bull market and tokens are going up and retail is blindly trading tokens. it i…",
+  "url": "https://x.com/dcfgod/status/2128975207255957541",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1306,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128974412972208249",
+   "text": "it's relatively easy to grow oi during a bull market and tokens are going up and retail is blindly trading tokens. it is very difficult in a bear market https://t.co/IeXHNRfE0b https://t.co/TPUyfaNLEw"
+  }
+ },
+ {
+  "id": "2129046354664333776",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "retweet",
+  "created_at": "2026-12-05T02:53:01.000Z",
+  "text": "RT @elonmusk: @tyler 💯",
+  "url": "https://x.com/dcfgod/status/2129046354664333776",
+  "likes": 0,
+  "retweets": 2095,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 716,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129035369157210433",
+   "text": "@tyler 💯"
+  }
+ }
+]

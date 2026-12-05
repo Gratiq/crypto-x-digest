@@ -1,122 +1,82 @@
 [
  {
-  "id": "2128524347165835492",
+  "id": "2128992833554243598",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
-  "type": "reply",
-  "created_at": "2026-12-03T16:18:45.000Z",
-  "text": "@theemozilla @RBehiel AGI is when the number 1/137 isn’t a random constant but comes from some deep geometric truth about spin-2 particles 😛",
-  "url": "https://x.com/tarunchitra/status/2128524347165835492",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:20:20.000Z",
+  "text": "RT @willdepue: UPDATE: Sources inside OpenAI tell me this isn't true and they don't have a proof of BPQ=P. Information is direct from senio…",
+  "url": "https://x.com/tarunchitra/status/2128992833554243598",
   "likes": 0,
+  "retweets": 239,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 313,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128985750041670117",
+   "text": "UPDATE: Sources inside OpenAI tell me this isn't true and they don't have a proof of BPQ=P. Information is direct from senior people there.\nLet's wait for more infromation, this a super large claim and needs real verification before people freak out!! https://t.co/PIHCfc4sJz"
+  }
+ },
+ {
+  "id": "2129002074096447511",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:57:04.000Z",
+  "text": "RT @danintheory: Can confirm we do not have this result.",
+  "url": "https://x.com/tarunchitra/status/2129002074096447511",
+  "likes": 0,
+  "retweets": 1356,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 368,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128996152158904401",
+   "text": "Can confirm we do not have this result. https://t.co/TfW8eKMfde"
+  }
+ },
+ {
+  "id": "2129021776399388717",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-05T01:15:21.000Z",
+  "text": "Oh damn, I sort of recall AdS4/CFT3 has some big issues if the smooth 4d Poincaré conjecture is disproved (if my cursory 2m skim is right, the Fefferman-Graham expansion can be singular and not removable, like exp(1/z))\n\nAnother thing I’m happy I didn’t do a PhD in 😅 https://t.co/0qTiZPF7e5",
+  "url": "https://x.com/tarunchitra/status/2129021776399388717",
+  "likes": 14,
   "retweets": 0,
-  "replies": 0,
+  "replies": 1,
   "quotes": 0,
-  "impressions": 139,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128523336313393229",
-   "text": "@RBehiel Derive a rigorous theory for the fine structure constant. Make no mistakes and don't tear a hole in the fabric of spacetime"
-  }
- },
- {
-  "id": "2128530277756711052",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "quote",
-  "created_at": "2026-12-03T16:42:19.000Z",
-  "text": "First we had dining philosophers, then we had: https://t.co/Bi4xxNP1aT",
-  "url": "https://x.com/tarunchitra/status/2128530277756711052",
-  "likes": 30,
-  "retweets": 1,
-  "replies": 5,
-  "quotes": 0,
-  "impressions": 2460,
-  "bookmarks": 2,
+  "impressions": 3985,
+  "bookmarks": 5,
   "referenced": {
    "type": "quoted",
-   "id": "2128332888991023490",
-   "text": "It turns out the hardest problem in cryptography is getting 8 cryptographers to keep a secret."
+   "id": "2129019545725829150",
+   "text": "We made an exotic update to our math repo.\n\nhttps://t.co/f2c7Nme5Ui"
   }
  },
  {
-  "id": "2128560408684269978",
+  "id": "2129024113780093102",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
   "type": "retweet",
-  "created_at": "2026-12-03T18:42:02.000Z",
-  "text": "RT @TimothyDuignan: Congratulations to D. E. Shaw Research on a milestone result: the first unbiased simulation of a miniprotein folding us…",
-  "url": "https://x.com/tarunchitra/status/2128560408684269978",
+  "created_at": "2026-12-05T01:24:38.000Z",
+  "text": "RT @kobigurk: A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to field and then multiply by…",
+  "url": "https://x.com/tarunchitra/status/2129024113780093102",
   "likes": 0,
-  "retweets": 163,
+  "retweets": 5,
   "replies": 0,
   "quotes": 0,
-  "impressions": 403,
+  "impressions": 353,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128453709407596575",
-   "text": "Congratulations to D. E. Shaw Research on a milestone result: the first unbiased simulation of a miniprotein folding using a MLIP trained on nothing but quantum mechanics.\n\nThis is just the latest in a series of remarkable capability improvements in computational chemistry. Many"
-  }
- },
- {
-  "id": "2128563680228864416",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "quote",
-  "created_at": "2026-12-03T18:55:02.000Z",
-  "text": "AI people learning in 2026 about the @hashbreaker v. USA Supreme Court case (1996) https://t.co/UwIVjGUZnC",
-  "url": "https://x.com/tarunchitra/status/2128563680228864416",
-  "likes": 32,
-  "retweets": 1,
-  "replies": 5,
-  "quotes": 0,
-  "impressions": 2756,
-  "bookmarks": 1,
-  "referenced": {
-   "type": "quoted",
-   "id": "2128512881151127607",
-   "text": "you can’t ban math"
-  }
- },
- {
-  "id": "2128577823766139365",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "retweet",
-  "created_at": "2026-12-03T19:51:14.000Z",
-  "text": "RT @gauntlet_xyz: We've been following this week's news on discoveries that affect some cryptographic systems, and the NSA's call to accele…",
-  "url": "https://x.com/tarunchitra/status/2128577823766139365",
-  "likes": 0,
-  "retweets": 4,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 329,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128577388602912776",
-   "text": "We've been following this week's news on discoveries that affect some cryptographic systems, and the NSA's call to accelerate the move to post-quantum cryptography.\n\nA joint ONCD, NSA and CISA statement said these do not present an immediate and widespread threat. Nothing here"
-  }
- },
- {
-  "id": "2128618638781632979",
-  "username": "tarunchitra",
-  "username_canon": "tarunchitra",
-  "type": "retweet",
-  "created_at": "2026-12-03T22:33:25.000Z",
-  "text": "RT @DEShawResearch: Our article “PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale” is now on arXiv.\n\nhttps://t.co/qrl9u7QS…",
-  "url": "https://x.com/tarunchitra/status/2128618638781632979",
-  "likes": 0,
-  "retweets": 61,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 351,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128490669752934788",
-   "text": "Our article “PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale” is now on arXiv.\n\nhttps://t.co/qrl9u7QSJd https://t.co/lKAcvrCLsF"
+   "id": "2128863778322161712",
+   "text": "A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to field and then multiply by the generator\n\nBreaks security completely\n\nPQ cryptography will have versions of this, so we need to start teaching early, especially since there’s a rush https://t.co/kY7OMvmbwt"
   }
  }
 ]

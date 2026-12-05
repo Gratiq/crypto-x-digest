@@ -1,26 +1,17 @@
-# @CryptoInsightsX — посты за 2026-12-04
+# @CryptoInsightsX — посты за 2026-12-05
 
-Всего: 3
+Всего: 1
 
-## 2026-12-03 12:52 UTC · пост
+## 2026-12-04 13:41 UTC · цитата
 
-Please stop !!!
+Daily Market Overview: EXTREME FEAR
+Dec 04, 2026
 
-bitcoin:native https://t.co/L4aIPiSoxm
+ #BTC price trades around $52K 
+ 
+In the past 24 hours, 181,343 traders(50.1% Long) liquidated. Total liquidations were $1.08B.
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 173  
-https://x.com/CryptoInsightsX/status/2128472421800067177
+#CryptoNews #Crypto bitcoin:native https://t.co/LTRUHt7huk https://t.co/bhPxgRbNXk
 
-## 2026-12-03 13:01 UTC · репост
-
-RT @naiivememe: https://t.co/6TvxGygE3u
-
-❤ 0 · 🔁 69 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoInsightsX/status/2128474590284591455
-
-## 2026-12-03 13:18 UTC · репост
-
-RT @durov: At Telegram, we never stop evolving. https://t.co/OkrA5w7WQH
-
-❤ 0 · 🔁 3283 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoInsightsX/status/2128479092219818155
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 218  
+https://x.com/CryptoInsightsX/status/2128847164130603445

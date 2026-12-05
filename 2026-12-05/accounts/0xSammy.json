@@ -1,0 +1,202 @@
+[
+ {
+  "id": "2128760419263435070",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-04T07:56:49.000Z",
+  "text": "RT @0xSammy: Cloudflare’s CEO saying they’ve been briefed but can’t share the details is completely reckless vagueposting\n\nWhatever sits be…",
+  "url": "https://x.com/0xSammy/status/2128760419263435070",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128527560296612308",
+   "text": "Cloudflare’s CEO saying they’ve been briefed but can’t share the details is completely reckless vagueposting\n\nWhatever sits behind the warning, it puts the infra protecting our digital lives firmly in the spotlight\n\nEspecially as we hand AI more of our work, conversations and https://t.co/D9TNtTg3kL https://t.co/Cu4ZkACcuJ"
+  }
+ },
+ {
+  "id": "2128762235527053632",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-04T08:04:02.000Z",
+  "text": "RT @KhalaResearch: Cloudflare’s CEO is vagueposting about an encryption threat while urging everyone to upgrade\n\nQuite the way to remind pe…",
+  "url": "https://x.com/0xSammy/status/2128762235527053632",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3139,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128526375891996780",
+   "text": "Cloudflare’s CEO is vagueposting about an encryption threat while urging everyone to upgrade\n\nQuite the way to remind people how much of the internet depends on cryptography\n\nOur messages, payments, passwords and sensitive business data all rely on protections most of us take for https://t.co/dDqopsrRB9"
+  }
+ },
+ {
+  "id": "2128833323514593760",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-04T12:46:30.000Z",
+  "text": "RT @elonmusk: Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or…",
+  "url": "https://x.com/0xSammy/status/2128833323514593760",
+  "likes": 0,
+  "retweets": 6325,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1943,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128796425622552680",
+   "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB"
+  }
+ },
+ {
+  "id": "2128870695895761124",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-04T15:15:01.000Z",
+  "text": "@RuneCrypto_ 74k? What is this the Rupee?",
+  "url": "https://x.com/0xSammy/status/2128870695895761124",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1543,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128813063809982797",
+   "text": "this could happen https://t.co/vitJ1eUBOO"
+  }
+ },
+ {
+  "id": "2128896165689360870",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-04T16:56:13.000Z",
+  "text": "@clavicular This is embarrassing \n\nCmon broski slap the paid partner disclosure on",
+  "url": "https://x.com/0xSammy/status/2128896165689360870",
+  "likes": 18,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2444,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128877054695182362",
+   "text": "I don't want to see any more larp about breaking cryptography\n\nIf you really broke cryptography, you can play on Duel right now and drain millions in crypto by knowing future game results. Bet results come from a fixed seed for which you are given the SHA-256 hash. Just crack https://t.co/oBq3bC2Ipv"
+  }
+ },
+ {
+  "id": "2128961855221842330",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-04T21:17:15.000Z",
+  "text": "@MartinShkreli On a 1-10 scale of cancer treatments being made freely available to the public what is this?",
+  "url": "https://x.com/0xSammy/status/2128961855221842330",
+  "likes": 12,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3769,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128941103760220336",
+   "text": "posted on Godel Terminal 5 min ago:\n\n**OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES\n\n**OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES\n\n**MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT “WEATHER THE STORM”, SOURCES"
+  }
+ },
+ {
+  "id": "2128962032733233410",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-04T21:17:57.000Z",
+  "text": "@osf_rekt What flavour was the lolipop?",
+  "url": "https://x.com/0xSammy/status/2128962032733233410",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 266,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128953690434498579",
+   "text": "i’d trust this guy as much as i’d trust that man with a handlebar moustache who approached me when i was 4yo and offered me a lollipop https://t.co/H0GY7aUOkd"
+  }
+ },
+ {
+  "id": "2128962121220424072",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-04T21:18:18.000Z",
+  "text": "RT @Deebs_DeFi: How to file an @SECGov tip on Cloudflare CEO Matthew Prince\n\nIn &lt; 5 minutes\n\nGo to their Website→ Submit a Tip → I Accept.…",
+  "url": "https://x.com/0xSammy/status/2128962121220424072",
+  "likes": 0,
+  "retweets": 469,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2527,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128875333310943674",
+   "text": "How to file an @SECGov tip on Cloudflare CEO Matthew Prince\n\nIn &lt; 5 minutes\n\nGo to their Website→ Submit a Tip → I Accept.\n\nStep 1: What is your complaint about?\n\n• Manipulation of a security → Other\n• Supplemental to a previous complaint? No\n• Description: reference my https://t.co/NOMbqoXRK9"
+  }
+ },
+ {
+  "id": "2128972342978281878",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-04T21:58:55.000Z",
+  "text": "@Cointelegraph Ggwp Trump dog\n\nOnto the next",
+  "url": "https://x.com/0xSammy/status/2128972342978281878",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1233,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128836999234584735",
+   "text": "🚨 NEW: Trump Media borrowed $450M against its Bitcoin holdings to repay $883.5M in debt.\n\nNow its $200M loan faces collateral liquidation between $49,200 and $51,500, per CNBC. https://t.co/klWMUmhvS5"
+  }
+ },
+ {
+  "id": "2128972904025235769",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-04T22:01:09.000Z",
+  "text": "@onchainmo Pls make the bias true",
+  "url": "https://x.com/0xSammy/status/2128972904025235769",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 310,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128821633552875665",
+   "text": "GCR drops a comment and everyone celebrates because it confirms their personal bias.\n\nmeanwhile one of his latest calls is $ETH to $10,000 by 2030, and it's the most hated coin on x.\n\nthe moment he confirms your bias, he's the greatest trader of all time and you should pay https://t.co/gR1Rwfi29Y https://t.co/YAxLm43jb8"
+  }
+ }
+]

@@ -1,93 +1,74 @@
-# @bon_g — посты за 2026-12-04
+# @bon_g — посты за 2026-12-05
 
-Всего: 12
+Всего: 9
 
-## 2026-12-03 09:59 UTC · ответ
+## 2026-12-04 17:59 UTC · ответ
 
-@stephenjohnii congrats!
+@CapitalistOG gl bro
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
-https://x.com/bon_g/status/2128428910291685490
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 88  
+https://x.com/bon_g/status/2128912049027559813
 
-## 2026-12-03 11:21 UTC · пост
+## 2026-12-04 18:04 UTC · ответ
 
-Tottenham win today
+@Pumpfun HUGE
 
-They’ve won their last 3 home games and they’re keeping that winning streak alive https://t.co/cjG88wqkJF
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 220  
+https://x.com/bon_g/status/2128913423346159713
 
-❤ 67 · 🔁 6 · 💬 36 · цитат 0 · просмотров 6946  
-https://x.com/bon_g/status/2128449567360221610
+## 2026-12-04 19:47 UTC · репост
 
-## 2026-12-03 13:15 UTC · пост
+RT @Pumpfun: We're DOUBLING Callout Rewards for the next 8 days.
 
-My money was losing 7% per year due to inflation so I decided to invest into crypto 
+$1,000,000 per day goes to callers on Pumpfun. Place a trade, post a call…
 
-Now I’m losing 13% every day https://t.co/qXQowimolR
+❤ 0 · 🔁 127 · 💬 0 · цитат 0 · просмотров 327  
+https://x.com/bon_g/status/2128939310871453760
 
-❤ 2131 · 🔁 106 · 💬 70 · цитат 8 · просмотров 34987  
-https://x.com/bon_g/status/2128478315400835172
+## 2026-12-04 22:08 UTC · цитата
 
-## 2026-12-03 13:21 UTC · ответ
+this is literally a massive rewards event
 
-@durov free marketing
+pumpfun is doubling your rewards for the next 8 days just for doing what you do best
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1138  
-https://x.com/bon_g/status/2128479690562109742
+if this isn't a reason to lock the fuck in for 8 days, idk what is https://t.co/qMs5RFVONC
 
-## 2026-12-03 13:33 UTC · ответ
+❤ 53 · 🔁 8 · 💬 22 · цитат 0 · просмотров 3637  
+https://x.com/bon_g/status/2128974833673523591
 
-@roshekidd https://t.co/mBlHltqHVF
+## 2026-12-04 23:18 UTC · цитата
 
-❤ 48 · 🔁 2 · 💬 4 · цитат 0 · просмотров 925  
-https://x.com/bon_g/status/2128482858717040854
+https://t.co/4RJaCnDzwE https://t.co/otrVx6Ch12
 
-## 2026-12-03 15:15 UTC · ответ
+❤ 72 · 🔁 8 · 💬 21 · цитат 0 · просмотров 4192  
+https://x.com/bon_g/status/2128992330652799428
 
-@CapitalistOG https://t.co/Vifyx3UkOH
+## 2026-12-05 00:00 UTC · пост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
-https://x.com/bon_g/status/2128508423629070706
+$3.63 billion liquidated in the last 24 hours
 
-## 2026-12-03 17:50 UTC · ответ
+holy fucking shit https://t.co/JjMdEw9GjG
 
-@Pumpfun @Starknet https://t.co/EUESQdbuYn
+❤ 69 · 🔁 5 · 💬 23 · цитат 2 · просмотров 2164  
+https://x.com/bon_g/status/2129002887174926371
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 507  
-https://x.com/bon_g/status/2128547414847967703
+## 2026-12-05 00:03 UTC · цитата
 
-## 2026-12-03 17:53 UTC · репост
+@NokiTheTrader thank you tom https://t.co/otrVx6COQA
 
-RT @bon_g: Excited to announce that I’m officially partnering with the @Pumpfun app
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 108  
+https://x.com/bon_g/status/2129003762207654265
 
-Starting today, I’ll be doing all my trading and calls…
+## 2026-12-05 00:06 UTC · цитата
 
-❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/bon_g/status/2128548257412555015
+@WatcherGuru yes https://t.co/Qy0snF2FBp
 
-## 2026-12-03 18:39 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 528  
+https://x.com/bon_g/status/2129004349527581018
 
-@WatcherGuru zero
+## 2026-12-05 00:09 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 343  
-https://x.com/bon_g/status/2128559659074085170
+@saintniko zero
 
-## 2026-12-03 19:07 UTC · ответ
-
-@solanaplays lol
-
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 361  
-https://x.com/bon_g/status/2128566885528559846
-
-## 2026-12-04 00:53 UTC · цитата
-
-https://t.co/9a6dTmrnyG https://t.co/hJNHWmItQf
-
-❤ 52 · 🔁 8 · 💬 21 · цитат 0 · просмотров 1213  
-https://x.com/bon_g/status/2128653844372746596
-
-## 2026-12-04 00:58 UTC · ответ
-
-@GlitchyMagic_ https://t.co/HXDJI1ZHg3
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
-https://x.com/bon_g/status/2128655077275578770
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 84  
+https://x.com/bon_g/status/2129005325638660426

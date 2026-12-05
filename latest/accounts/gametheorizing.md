@@ -1,12 +1,10 @@
-# @gametheorizing — посты за 2026-12-04
+# @gametheorizing — посты за 2026-12-05
 
 Всего: 1
 
-## 2026-12-03 20:04 UTC · репост
+## 2026-12-04 15:57 UTC · ответ
 
-RT @kai_xbt: Jordi Alexander on whether AI kills discretionary trading over the next decade
+@Alexis03317643 @notthreadguy im glad hes taking some leadership on the fork now
 
-"I think it's gonna make it harder for people…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 3152  
-https://x.com/gametheorizing/status/2128581043536138252
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 331  
+https://x.com/gametheorizing/status/2128881297577930827

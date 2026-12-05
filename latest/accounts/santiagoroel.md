@@ -1,33 +1,12 @@
-# @santiagoroel — посты за 2026-12-04
+# @santiagoroel — посты за 2026-12-05
 
-Всего: 4
+Всего: 1
 
-## 2026-12-03 12:33 UTC · пост
+## 2026-12-04 21:07 UTC · репост
 
-I struggled to understand why Buffett and Munger avoided tech (except Apple, mainly for its brand). It felt like a huge miss
+RT @danrobinson: The most important update you can make right now is to lower your prior on "nothing ever happens."
 
-Now I get it. Tech businesses are more easily disrupted by new tech, and AI will accelerate this. What gets disrupted more easily: your CRM, or sugar water and premium chocolate?
+This was a great heuri…
 
-❤ 763 · 🔁 22 · 💬 62 · цитат 14 · просмотров 189767  
-https://x.com/santiagoroel/status/2128467634685419674
-
-## 2026-12-03 16:52 UTC · пост
-
-we're in an AI arms race and the demand for compute will not - cannot - slow down at risk of letting adversaries have more compute and defeat our systems
-
-❤ 29 · 🔁 2 · 💬 6 · цитат 0 · просмотров 3691  
-https://x.com/santiagoroel/status/2128532748113695118
-
-## 2026-12-03 18:02 UTC · ответ
-
-@NataliaCrypto1 See’s Candies
-
-❤ 56 · 🔁 0 · 💬 1 · цитат 0 · просмотров 23371  
-https://x.com/santiagoroel/status/2128550367415713987
-
-## 2026-12-03 21:21 UTC · репост
-
-RT @benafisch: I’m a computer science professor at Yale and co-founder of Espresso Systems. With all the concern about quantum computers an…
-
-❤ 0 · 🔁 173 · 💬 0 · цитат 0 · просмотров 1165  
-https://x.com/santiagoroel/status/2128600432637284825
+❤ 0 · 🔁 150 · 💬 0 · цитат 0 · просмотров 1087  
+https://x.com/santiagoroel/status/2128959438354878623

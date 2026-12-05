@@ -1,462 +1,611 @@
-# @blknoiz06 — посты за 2026-12-04
+# @blknoiz06 — посты за 2026-12-05
 
-Всего: 59
+Всего: 78
 
-## 2026-12-03 19:41 UTC · репост
+## 2026-12-04 08:06 UTC · репост
 
-RT @VentureCoinist: A conversation with @blknoiz06 on what really happened with the hack, his biggest regret, the market crash, market outl…
+RT @ericonomic: HYPE is gonna keep printing highs vs btc, nice https://t.co/c6E6u74DI2
 
-❤ 0 · 🔁 42 · 💬 0 · цитат 0 · просмотров 37868  
-https://x.com/blknoiz06/status/2128575343212536098
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 41371  
+https://x.com/blknoiz06/status/2128762894443831632
 
-## 2026-12-03 20:11 UTC · пост
+## 2026-12-04 10:09 UTC · пост
 
-https://t.co/QR9G1PbiEm
+i still believe $ANSEM can be one of the first creator coins to work long-term
 
-❤ 1438 · 🔁 140 · 💬 588 · цитат 69 · просмотров 245146  
-https://x.com/blknoiz06/status/2128582937620906355
+as the creator economy continues to grow, there's a real opportunity to build a sustainable business around trading education, community and content https://t.co/8atMTKryc5
 
-## 2026-12-03 20:12 UTC · репост
+❤ 706 · 🔁 111 · 💬 456 · цитат 52 · просмотров 116139  
+https://x.com/blknoiz06/status/2128793780195340732
 
-RT @VentureCoinist: @blknoiz06 Watch on youtube: https://t.co/LmnBxTsOAg
-Apple: https://t.co/ddaafJ2y36
-Spotify: https://t.co/OiCjqHPqTE ht…
+## 2026-12-04 11:33 UTC · пост
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 34801  
-https://x.com/blknoiz06/status/2128583216659571040
+a combination of macro headwinds and technical weakness is what made me bearish on crypto
 
-## 2026-12-03 20:14 UTC · пост
+equities were showing signs of a failed breakout, inflation was becoming a bigger concern, tensions with Iran were escalating and momentum in the AI trade was fading
 
-art basel is like the super bowl for the unemployed
+with BTC, ETH and SOL https://t.co/fyg2NW790X
 
-❤ 487 · 🔁 28 · 💬 16 · цитат 19 · просмотров 75177  
-https://x.com/blknoiz06/status/2128583633594102023
+❤ 278 · 🔁 24 · 💬 135 · цитат 6 · просмотров 73424  
+https://x.com/blknoiz06/status/2128814871294972001
 
-## 2026-12-03 20:17 UTC · ответ
+## 2026-12-04 13:30 UTC · пост
 
-@frankdegods @wolfofshelby think this is old way of thinking honestly, dont think druckenmiller considered btc at all when he bought hype + invested in https://t.co/kr3PFUAevQ, alts live on their own with their own protocol success atp
+the biggest lessons from the hack were taking wallet security more seriously and not spreading myself too thin
 
-❤ 38 · 🔁 4 · 💬 17 · цитат 0 · просмотров 7105  
-https://x.com/blknoiz06/status/2128584379500839312
+everything should have been secured in a multisig from the beginning, trying to do too many things at once led to overlooking something that should've been a priority https://t.co/NLSp7uhxM2
 
-## 2026-12-03 20:40 UTC · ответ
+❤ 419 · 🔁 39 · 💬 277 · цитат 19 · просмотров 135213  
+https://x.com/blknoiz06/status/2128844450860568577
 
-@Sp1cytrenches the sol wallet priv key was imported to bullpen, and my bullpen account was hacked, the evm pump wallets werent compromised
+## 2026-12-04 14:27 UTC · ответ
 
-❤ 153 · 🔁 8 · 💬 95 · цитат 7 · просмотров 25800  
-https://x.com/blknoiz06/status/2128590129803526594
+@morgotwins @cryptojourneyrs i dont want to be main character lol
 
-## 2026-12-03 20:42 UTC · пост
+❤ 46 · 🔁 4 · 💬 45 · цитат 2 · просмотров 7243  
+https://x.com/blknoiz06/status/2128858779932414431
 
-about what happened to my Solana wallet last week https://t.co/3jlmD0jdAB
+## 2026-12-04 14:28 UTC · ответ
 
-❤ 638 · 🔁 57 · 💬 359 · цитат 26 · просмотров 101972  
-https://x.com/blknoiz06/status/2128590685020606589
+@Cin_City_Trades havent paid anyone but full post mortem out soon
 
-## 2026-12-03 20:46 UTC · репост
+❤ 61 · 🔁 7 · 💬 17 · цитат 1 · просмотров 8235  
+https://x.com/blknoiz06/status/2128859011386593692
 
-RT @cryptojourneyrs: TL;DR 
+## 2026-12-04 14:30 UTC · ответ
 
-• Apologizes for Bullpen hack last week ~8-9% of Ansem token dumped, other wallets drained
+@LyannieV we move 🙏🏾
 
-• Owns the mistake…
+❤ 32 · 🔁 2 · 💬 17 · цитат 1 · просмотров 5753  
+https://x.com/blknoiz06/status/2128859518352134399
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 35861  
-https://x.com/blknoiz06/status/2128591757784895792
+## 2026-12-04 14:32 UTC · репост
 
-## 2026-12-03 20:51 UTC · репост
+RT @Saint10Fourteen: @sumfattytuna how is this a bad thing? the casino is still open. but no one should be relying on kols to pump their ba…
 
-RT @Kaiz_294: Ansem reveals how a security flaw in Bullpen's legacy infrastructure led to his $2.57M wallet hack despite having 2FA enabled…
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 41361  
+https://x.com/blknoiz06/status/2128859998663098510
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 36608  
-https://x.com/blknoiz06/status/2128593010518819188
+## 2026-12-04 14:36 UTC · ответ
 
-## 2026-12-03 21:04 UTC · цитата
+@sumfattytuna long way to go!
 
-believe nsa + the ginyu force of cryptography experts' quantum warnings accelerated the downside here
+❤ 213 · 🔁 26 · 💬 73 · цитат 6 · просмотров 11300  
+https://x.com/blknoiz06/status/2128861101236379936
 
-likely low-mid 40ks for bottom if we close weekly &lt; 56k
+## 2026-12-04 15:52 UTC · цитата
 
-$ZEC +20% while $BTC -10% is one of clearest cross-asset signals ive seen in awhile, zecbtc to .1 over next ~12 months https://t.co/8DXf5sRbQh https://t.co/maFYzdjJjV
+hyperliquid https://t.co/fIyQYEDBYt
 
-❤ 604 · 🔁 37 · 💬 181 · цитат 9 · просмотров 107085  
-https://x.com/blknoiz06/status/2128596341496647741
+❤ 458 · 🔁 19 · 💬 119 · цитат 4 · просмотров 71559  
+https://x.com/blknoiz06/status/2128880164058914874
 
-## 2026-12-03 21:05 UTC · репост
+## 2026-12-04 16:05 UTC · репост
 
-RT @AnthropicAI: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-qua…
+RT @charcoded: If you’re stockpiling guns, ammo, water, food
 
-❤ 0 · 🔁 16233 · 💬 0 · цитат 0 · просмотров 34679  
-https://x.com/blknoiz06/status/2128596513446039879
+Might as well keep a few cartons of Marlboros around too 
 
-## 2026-12-03 21:09 UTC · ответ
+Very useful unit o…
 
-@mvnd06 we move
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 38969  
+https://x.com/blknoiz06/status/2128883281257283936
 
-❤ 74 · 🔁 6 · 💬 20 · цитат 1 · просмотров 11103  
-https://x.com/blknoiz06/status/2128597544435613697
+## 2026-12-04 16:06 UTC · ответ
 
-## 2026-12-03 21:12 UTC · ответ
+@Sp1cytrenches wdym buybacks stop?
 
-@knlae_ hey knlae
+❤ 6 · 🔁 1 · 💬 11 · цитат 0 · просмотров 5564  
+https://x.com/blknoiz06/status/2128883638905471022
 
-❤ 13 · 🔁 0 · 💬 7 · цитат 0 · просмотров 5921  
-https://x.com/blknoiz06/status/2128598260101320827
+## 2026-12-04 16:07 UTC · ответ
 
-## 2026-12-03 21:15 UTC · репост
+@renononx i wish i had that power i truly do
 
-RT @VentureCoinist: @crypeii @blknoiz06 everyone is free to form their own opinion. I don't agree with some stuff Ansem has done but i also…
+❤ 87 · 🔁 2 · 💬 42 · цитат 1 · просмотров 9931  
+https://x.com/blknoiz06/status/2128883828718526492
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 35025  
-https://x.com/blknoiz06/status/2128598972902043716
+## 2026-12-04 16:10 UTC · ответ
 
-## 2026-12-03 21:17 UTC · пост
+@gaminguuu23369 i dont know how many times i have to explain this but
 
-https://t.co/soTthw461L
+• my sol wallet was the only one imported to bullpen, bullpen account was compromised, other evm pump wallets were not compromised
 
-❤ 27 · 🔁 1 · 💬 0 · цитат 0 · просмотров 36279  
-https://x.com/blknoiz06/status/2128599647023161451
+• people have been sending me tokens &amp; making it look like buys, i have not bought any
 
-## 2026-12-03 21:18 UTC · пост
+❤ 31 · 🔁 1 · 💬 17 · цитат 0 · просмотров 5880  
+https://x.com/blknoiz06/status/2128884626928152780
 
-i think trading education is still one of the most underexplored areas in crypto
+## 2026-12-04 16:22 UTC · пост
 
-i'm building an app where traders can share ideas, learn from each other and improve their skills over time
+how many of you were around for the bitcoin cash hard fork
 
-the long-term vision for $ANSEM is to build a sustainable community around social trading and education, with meaningful experiences both online and IRL, starting in nyc
+❤ 215 · 🔁 11 · 💬 174 · цитат 5 · просмотров 80070  
+https://x.com/blknoiz06/status/2128887802867622162
 
-❤ 414 · 🔁 59 · 💬 181 · цитат 20 · просмотров 68561  
-https://x.com/blknoiz06/status/2128599694087733251
+## 2026-12-04 16:29 UTC · ответ
 
-## 2026-12-03 21:18 UTC · пост
+@cryptoklotz double bottom ibit lows imo
 
-2026 https://t.co/29P4MBCf8S
+❤ 99 · 🔁 4 · 💬 26 · цитат 0 · просмотров 24625  
+https://x.com/blknoiz06/status/2128889393700016145
 
-❤ 465 · 🔁 32 · 💬 17 · цитат 27 · просмотров 35562  
-https://x.com/blknoiz06/status/2128599732549308780
+## 2026-12-04 16:30 UTC · ответ
 
-## 2026-12-03 21:33 UTC · пост
+@cryptoklotz https://t.co/DT8KHaLLoY
 
-It's much worse than you think w/ @banks - Presented by @Polymarket https://t.co/6pKLSQclyt
+❤ 46 · 🔁 4 · 💬 15 · цитат 1 · просмотров 12849  
+https://x.com/blknoiz06/status/2128889697187594674
 
-❤ 270 · 🔁 28 · 💬 135 · цитат 6 · просмотров 65065  
-https://x.com/blknoiz06/status/2128603626633388181
+## 2026-12-04 16:30 UTC · репост
 
-## 2026-12-03 21:46 UTC · пост
+RT @brian_armstrong: If something on Coinbase frustrated you recently, reply and tell me. My agents and I are reading all feedback and work…
 
-memecoins will continue to exist and people will continue to trade them regardless of whether i talk about them or not
+❤ 0 · 🔁 116 · 💬 0 · цитат 0 · просмотров 33178  
+https://x.com/blknoiz06/status/2128889772844450006
 
-at this point, the reputational risk of discussing low-cap is entirely -EV for me
+## 2026-12-04 16:31 UTC · репост
 
-i built my following by sharing market analysis, journaling trades and making calls on major market turning points
+RT @strangestloop: Yeah bro I know I could google it. I asked you because I wanted to add another cobblestone onto the winding path of our…
 
-going forward, i'd rather focus on equities, majors and broader market trends, where my calls can be judged on the quality of my analysis
+❤ 0 · 🔁 5327 · 💬 0 · цитат 0 · просмотров 38416  
+https://x.com/blknoiz06/status/2128889830285430854
 
-❤ 671 · 🔁 47 · 💬 388 · цитат 39 · просмотров 108058  
-https://x.com/blknoiz06/status/2128606907590185160
+## 2026-12-04 16:36 UTC · пост
 
-## 2026-12-03 22:12 UTC · репост
+want to get back to the roots of what built my audience in 2020 and 2021
 
-RT @Kaiz_294: Ansem confirms he's cooperating with the FBI following the wallet breach and suspects the hacker deliberately tried to frame…
+sharing my trades, the reasoning behind them and how i manage risk
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 33550  
-https://x.com/blknoiz06/status/2128613248085958681
+as my audience grows, i think it's even more important to stay focused on what originally brought value to people https://t.co/zG6lueuaPU
 
-## 2026-12-03 23:01 UTC · ответ
+❤ 406 · 🔁 24 · 💬 275 · цитат 16 · просмотров 103491  
+https://x.com/blknoiz06/status/2128891076954005872
 
-@_imagyn 🙏🏾
+## 2026-12-04 16:41 UTC · ответ
 
-❤ 56 · 🔁 1 · 💬 22 · цитат 1 · просмотров 7781  
-https://x.com/blknoiz06/status/2128625765356810717
+@ZacharyDash yea lol
 
-## 2026-12-03 23:06 UTC · пост
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 6041  
+https://x.com/blknoiz06/status/2128892482398113955
 
-my biggest regret in crypto is putting my reputation on the line for low-cap https://t.co/P7V1kKkRjV
+## 2026-12-04 16:42 UTC · ответ
 
-❤ 1361 · 🔁 66 · 💬 731 · цитат 89 · просмотров 203494  
-https://x.com/blknoiz06/status/2128626835546394727
+@nelsphere 🙏🏾🙏🏾
 
-## 2026-12-03 23:14 UTC · цитата
+❤ 17 · 🔁 0 · 💬 9 · цитат 0 · просмотров 7335  
+https://x.com/blknoiz06/status/2128892700774576160
 
-go birds https://t.co/NaVNJ59XbU
+## 2026-12-04 16:52 UTC · репост
 
-❤ 168 · 🔁 19 · 💬 15 · цитат 21 · просмотров 53934  
-https://x.com/blknoiz06/status/2128629008191586416
+RT @nic_carter: https://t.co/kHso7nFwfe
 
-## 2026-12-03 23:22 UTC · ответ
+❤ 0 · 🔁 47 · 💬 0 · цитат 0 · просмотров 38734  
+https://x.com/blknoiz06/status/2128895240022978965
 
-@CastilloTrading lmao
+## 2026-12-04 16:57 UTC · репост
 
-❤ 39 · 🔁 1 · 💬 29 · цитат 0 · просмотров 6244  
-https://x.com/blknoiz06/status/2128631059646472608
+RT @Kaiz_294: moving forward - the entire $ANSEM treasury, as well as its token operational flows, will be fully secured by @BitGo’s multi-…
 
-## 2026-12-03 23:31 UTC · ответ
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 39049  
+https://x.com/blknoiz06/status/2128896425064804412
 
-@MissionGains @rvttrades 16 hours to go. https://t.co/IMhr4mTugg
+## 2026-12-04 17:03 UTC · ответ
 
-❤ 109 · 🔁 6 · 💬 60 · цитат 1 · просмотров 13446  
-https://x.com/blknoiz06/status/2128633287220609310
+@MissionGains 😂
 
-## 2026-12-03 23:35 UTC · ответ
+❤ 23 · 🔁 0 · 💬 13 · цитат 0 · просмотров 6735  
+https://x.com/blknoiz06/status/2128898088849092763
 
-@JakeBonchain @MissionGains @rvttrades evm wallets werent compromised
+## 2026-12-04 17:08 UTC · ответ
 
-❤ 15 · 🔁 2 · 💬 25 · цитат 0 · просмотров 4804  
-https://x.com/blknoiz06/status/2128634207270551775
+@PeterSchiff gold took 9 years to make a new all time high after topping in 2011
 
-## 2026-12-03 23:45 UTC · пост
+we will be ok
 
-https://t.co/3YnZ3E9iTD
+❤ 403 · 🔁 7 · 💬 41 · цитат 1 · просмотров 28644  
+https://x.com/blknoiz06/status/2128899323996115294
 
-❤ 90 · 🔁 4 · 💬 6 · цитат 0 · просмотров 45890  
-https://x.com/blknoiz06/status/2128636876693094456
+## 2026-12-04 17:24 UTC · пост
 
-## 2026-12-03 23:48 UTC · ответ
+i think one of the biggest buying opportunities in 2027 could come when everyone starts calling the "AI bubble" dead
 
-@_imagyn @notthreadguy for sure
+if sentiment collapses while AI capabilities continue improving and the Fed becomes more accommodative, that's when i'd be looking to get aggressively bullish https://t.co/rEbXxKcbKh
 
-❤ 44 · 🔁 0 · 💬 19 · цитат 0 · просмотров 7072  
-https://x.com/blknoiz06/status/2128637495395143848
+❤ 448 · 🔁 33 · 💬 153 · цитат 9 · просмотров 72365  
+https://x.com/blknoiz06/status/2128903246869860485
 
-## 2026-12-03 23:53 UTC · репост
+## 2026-12-04 17:25 UTC · репост
 
-RT @BLESSEDJINGTAO: If my lasting legacy is the funny fat guy who changed a bunch of lives by accident I'll take it
+RT @Kaiz_294: Ansem compares crypto to the early internet and still calls it overwhelmingly transformative despite the scams
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 31552  
-https://x.com/blknoiz06/status/2128638876088664381
+“It happened…
 
-## 2026-12-04 00:10 UTC · пост
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 35188  
+https://x.com/blknoiz06/status/2128903425673007557
 
-over the next six months, i want to focus more on trading education and consistent content
+## 2026-12-04 17:25 UTC · репост
 
-helping people develop their own trading process is far more valuable than having them blindly follow my market calls https://t.co/XeMz7CG5uQ
+RT @Kaiz_294: Ansem taught himself to trade on crypto Twitter while working as a full stack software engineer after Georgia Tech
 
-❤ 461 · 🔁 36 · 💬 325 · цитат 17 · просмотров 73833  
-https://x.com/blknoiz06/status/2128642941618999784
+“I gradua…
 
-## 2026-12-04 00:12 UTC · ответ
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 39406  
+https://x.com/blknoiz06/status/2128903444186669498
 
-@charcoded we'll do it live!
+## 2026-12-04 18:36 UTC · пост
 
-❤ 17 · 🔁 0 · 💬 9 · цитат 0 · просмотров 6852  
-https://x.com/blknoiz06/status/2128643451088748656
+the biggest lesson i learned from the hack was to never compromise on wallet security
 
-## 2026-12-04 00:16 UTC · репост
+everything should have been secured in a multi-sig from day one, regardless of how much i trusted the platform https://t.co/YK1YYKzL9S
 
-RT @Saint10Fourteen: if nothing changes, nothing changes.
+❤ 258 · 🔁 24 · 💬 230 · цитат 17 · просмотров 71549  
+https://x.com/blknoiz06/status/2128921335334326381
 
-i’m actually relieved by the pivot ansem’s making. it’s badly needed. we’ve been…
+## 2026-12-04 18:39 UTC · репост
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 27622  
-https://x.com/blknoiz06/status/2128644583806623904
+RT @Kaiz_294: Ansem expects crypto to win by running under the hood of existing businesses
 
-## 2026-12-04 00:16 UTC · репост
+“I mean, it's all incentives.”
 
-RT @0x_Leo_: what a historic past 30 days in the markets
+“I don't think…
 
-never been a better time to be a trader 
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 33549  
+https://x.com/blknoiz06/status/2128922273600147843
 
-bullish on mercenary capital
+## 2026-12-04 18:40 UTC · репост
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 29186  
-https://x.com/blknoiz06/status/2128644696805187858
+RT @Kaiz_294: Ansem argues the AI trade beat 99% of crypto altcoins in 2024 and 2025 and doesn't see that changing soon
 
-## 2026-12-04 00:24 UTC · ответ
+“we're getting the…
 
-@zeroxkyle market just needs a new mini game
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 34069  
+https://x.com/blknoiz06/status/2128922282202702281
 
-❤ 165 · 🔁 10 · 💬 113 · цитат 7 · просмотров 16010  
-https://x.com/blknoiz06/status/2128646671836041600
+## 2026-12-04 18:40 UTC · репост
 
-## 2026-12-04 00:31 UTC · репост
+RT @Kaiz_294: Ansem considers Warren Buffett the GOAT and proof that great traders can stay celebrities for decades
 
-RT @cmsholdings: I mean this kind of justifies all the bullying these ai people got when they were younger
+“I would consider Warr…
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 29163  
-https://x.com/blknoiz06/status/2128648312098009166
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 36471  
+https://x.com/blknoiz06/status/2128922290306138400
 
-## 2026-12-04 00:36 UTC · пост
+## 2026-12-04 19:53 UTC · цитата
 
-https://t.co/VS1ee0xoZq
+Moving forward - The entire $ANSEM treasury, as well as its token operational flows, will be fully secured by @BitGo’s multi-sig cold storage custody solution 
 
-❤ 73 · 🔁 3 · 💬 5 · цитат 5 · просмотров 42823  
-https://x.com/blknoiz06/status/2128649592681935330
+BitGo holds $100B+ in assets under custody and is one of the most trusted long standing institutions in crypto https://t.co/BMJM13xTln
 
-## 2026-12-04 00:39 UTC · репост
+❤ 403 · 🔁 50 · 💬 201 · цитат 14 · просмотров 78061  
+https://x.com/blknoiz06/status/2128940679720292427
 
-RT @stephenjohnii: This is real guys.
+## 2026-12-04 20:27 UTC · репост
 
-Not a stunt. 
+RT @GwartyGwart: People will say this is normal bear market fud and the fud they are referring to is that we don’t know if math is real
 
-If anyone has a good immigration lawyer they can recommend, please reach out. 
+❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 35853  
+https://x.com/blknoiz06/status/2128949301053382673
 
-DMs a…
+## 2026-12-04 20:27 UTC · ответ
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 29284  
-https://x.com/blknoiz06/status/2128650288643067943
+@GwartyGwart lol
 
-## 2026-12-04 01:03 UTC · репост
+❤ 95 · 🔁 40 · 💬 64 · цитат 0 · просмотров 10124  
+https://x.com/blknoiz06/status/2128949320196251680
 
-RT @udiWertheimer: for the first time in 10 years, since the 2017 blocksize wars, all eyes are on the bitcoin development community
+## 2026-12-04 20:30 UTC · репост
 
-hardwo…
+RT @josbjohnson: be outrageously generous in your estimation of what you could become and ruthlessly serious about becoming it
 
-❤ 0 · 🔁 59 · 💬 0 · цитат 0 · просмотров 26606  
-https://x.com/blknoiz06/status/2128656430890889332
+❤ 0 · 🔁 278 · 💬 0 · цитат 0 · просмотров 36134  
+https://x.com/blknoiz06/status/2128950004681167236
 
-## 2026-12-04 01:04 UTC · репост
+## 2026-12-04 21:19 UTC · репост
 
-RT @udiWertheimer: if bitcoin had OP_CAT (and P2MR), anyone could independently quantum-proof their coins today, without any further action…
+RT @anildelphi: Really feels that way. Uncertainty at ATHs across literally everything. And I truly believe no one has any clue what's goin…
 
-❤ 0 · 🔁 38 · 💬 0 · цитат 0 · просмотров 25271  
-https://x.com/blknoiz06/status/2128656626642989386
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 34068  
+https://x.com/blknoiz06/status/2128962405506166946
 
-## 2026-12-04 01:04 UTC · репост
+## 2026-12-04 21:19 UTC · цитата
 
-RT @udiWertheimer: @toly any upgrade would require overwhelming support across the ecosystem
+nothing ever happens -&gt; everything happens suddenly, all at once https://t.co/gh2PTVBxh4
 
-a contention i heard in the past from protoco…
+❤ 375 · 🔁 19 · 💬 123 · цитат 1 · просмотров 69603  
+https://x.com/blknoiz06/status/2128962470668554269
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 25071  
-https://x.com/blknoiz06/status/2128656644284514746
+## 2026-12-04 21:26 UTC · репост
 
-## 2026-12-04 01:04 UTC · репост
+RT @EthBushwick: ITS TIME TO GET JOLLY 🎄
 
-RT @udiWertheimer: if you’re in bitcoin/crypto, your coins are not disappearing out of your wallet anytime soon. you’ll be fine too
+ETH BUSHWICK HOLIDAY CIG DRIVE 🚬🎅
 
-but we…
+DECEMBER 13TH. LINK BELOW. https://t.co/ADMvXPEOXA
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 25059  
-https://x.com/blknoiz06/status/2128656725360198015
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 34981  
+https://x.com/blknoiz06/status/2128964296516530641
 
-## 2026-12-04 01:04 UTC · репост
+## 2026-12-04 21:34 UTC · ответ
 
-RT @udiWertheimer: none of my nothingburger indicators that applied to the cryptographer drama over the weekend apply to the new issue disc…
+@TrustlessState @near_intents crazy
 
-❤ 0 · 🔁 66 · 💬 0 · цитат 0 · просмотров 27531  
-https://x.com/blknoiz06/status/2128656771174859241
+❤ 24 · 🔁 0 · 💬 22 · цитат 0 · просмотров 5886  
+https://x.com/blknoiz06/status/2128966088826237040
 
-## 2026-12-04 01:06 UTC · ответ
+## 2026-12-04 21:34 UTC · репост
 
-@knlae_ we fucking suck dude
+RT @defidave: hearing rumors that you are loved, cared for and admired
 
-❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4576  
-https://x.com/blknoiz06/status/2128657094354309312
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 33685  
+https://x.com/blknoiz06/status/2128966131419365480
 
-## 2026-12-04 01:21 UTC · репост
+## 2026-12-04 21:35 UTC · ответ
 
-RT @joshyote: solana was already pushing hard on post-quantum readiness this last year, but the amount of coordination and mobilization tha…
+@0xUmbreon he saved me so much bread
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 27597  
-https://x.com/blknoiz06/status/2128660810574549250
+❤ 96 · 🔁 0 · 💬 35 · цитат 0 · просмотров 12023  
+https://x.com/blknoiz06/status/2128966331479285768
 
-## 2026-12-04 01:30 UTC · репост
+## 2026-12-04 21:36 UTC · репост
 
-RT @minordissent: Everyone is looking at where the puck is and no one is looking at where the puck is going. So let me help you:
+RT @anildelphi: I'm optimistic on Bitcoin eventually making it out stronger and that being bullish. Just the path to that seems very chaoti…
 
-Quantum,…
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 35517  
+https://x.com/blknoiz06/status/2128966770929381444
 
-❤ 0 · 🔁 197 · 💬 0 · цитат 0 · просмотров 28104  
-https://x.com/blknoiz06/status/2128663162945945811
+## 2026-12-04 21:46 UTC · ответ
 
-## 2026-12-04 01:35 UTC · ответ
+@rodeo_crypro @notthreadguy @nic_carter or @udiWertheimer maybe if they're down
 
-@cozypront @LBank_Exchange yo @LBank_Exchange
+❤ 13 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6782  
+https://x.com/blknoiz06/status/2128969284470853679
 
-❤ 13 · 🔁 0 · 💬 11 · цитат 0 · просмотров 4655  
-https://x.com/blknoiz06/status/2128664447669465227
+## 2026-12-04 21:57 UTC · репост
 
-## 2026-12-04 02:03 UTC · ответ
+RT @gr3gor14n: https://t.co/2erJ9iiZr8
 
-@Trader_CSK will take the other side of this re: will see it happen
+❤ 0 · 🔁 60 · 💬 0 · цитат 0 · просмотров 34431  
+https://x.com/blknoiz06/status/2128971948734484573
 
-❤ 22 · 🔁 0 · 💬 13 · цитат 0 · просмотров 5963  
-https://x.com/blknoiz06/status/2128671619535053257
+## 2026-12-04 22:23 UTC · пост
 
-## 2026-12-04 02:25 UTC · пост
+so when does the ai supergod start doing cool shit like curing cancer instead of breaking the entirety of the internet
 
-somebody tell goodalex to stop deleting his tweets
+❤ 1759 · 🔁 92 · 💬 169 · цитат 17 · просмотров 133475  
+https://x.com/blknoiz06/status/2128978651492589625
 
-❤ 179 · 🔁 6 · 💬 4 · цитат 5 · просмотров 46752  
-https://x.com/blknoiz06/status/2128677163897401844
+## 2026-12-04 22:24 UTC · пост
 
-## 2026-12-04 02:27 UTC · пост
+is that just the following chapter in the saga or
 
-https://t.co/nlFyBmUHaE
+❤ 262 · 🔁 11 · 💬 117 · цитат 2 · просмотров 67089  
+https://x.com/blknoiz06/status/2128978724687401251
 
-❤ 106 · 🔁 9 · 💬 73 · цитат 2 · просмотров 41563  
-https://x.com/blknoiz06/status/2128677619688480956
+## 2026-12-04 22:27 UTC · ответ
 
-## 2026-12-04 02:33 UTC · репост
+@wirelyss @Skynetonsol hey wirelyss
 
-RT @asparagoid: sometimes when my boyfriend leaves the apartment i follow him to the door and say goodbye. then when he's gone i will just…
+❤ 21 · 🔁 0 · 💬 12 · цитат 1 · просмотров 8065  
+https://x.com/blknoiz06/status/2128979539015430219
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 23001  
-https://x.com/blknoiz06/status/2128679084670812601
+## 2026-12-04 22:27 UTC · ответ
 
-## 2026-12-04 02:33 UTC · репост
+@tentaclepapi @notthreadguy i mean it cant be all bad right?
 
-RT @socrypt: The whitest mf you know in Williamsburg is faded off the kombucha
+❤ 6 · 🔁 0 · 💬 5 · цитат 0 · просмотров 6477  
+https://x.com/blknoiz06/status/2128979575887589504
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 27098  
-https://x.com/blknoiz06/status/2128679106254635124
+## 2026-12-04 22:27 UTC · ответ
 
-## 2026-12-04 02:35 UTC · ответ
+@NowMiri bro said joy mongering
 
-@maybe_cmeister what if agi is the antichrist
+❤ 30 · 🔁 1 · 💬 11 · цитат 0 · просмотров 7156  
+https://x.com/blknoiz06/status/2128979616450875846
 
-❤ 48 · 🔁 3 · 💬 30 · цитат 1 · просмотров 7278  
-https://x.com/blknoiz06/status/2128679476108136801
+## 2026-12-04 22:28 UTC · ответ
 
-## 2026-12-04 02:59 UTC · ответ
+@347memeX and then bio?
 
-@jack @saranormous when are you gonna move the coins bro
+❤ 15 · 🔁 0 · 💬 12 · цитат 0 · просмотров 7340  
+https://x.com/blknoiz06/status/2128979698881630245
 
-❤ 72 · 🔁 0 · 💬 43 · цитат 2 · просмотров 8230  
-https://x.com/blknoiz06/status/2128685525011722414
+## 2026-12-04 22:34 UTC · ответ
 
-## 2026-12-04 03:12 UTC · репост
+@justcallmeema @347memeX it was kinda peaceful honestly ive just been watching a lot of charts instead lol
 
-RT @uncledoomer: satan, literally satan, is making you think this horrible cynical way about the absolute sublime beautiful miracle of life…
+❤ 18 · 🔁 1 · 💬 9 · цитат 0 · просмотров 4923  
+https://x.com/blknoiz06/status/2128981193043407098
 
-❤ 0 · 🔁 283 · 💬 0 · цитат 0 · просмотров 26369  
-https://x.com/blknoiz06/status/2128688987892306308
+## 2026-12-04 22:35 UTC · ответ
 
-## 2026-12-04 04:12 UTC · пост
+@_OH_71 @grok whats $AVAV &amp; $LASR
 
-https://t.co/xflmLOy2Zz
+❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5089  
+https://x.com/blknoiz06/status/2128981661152952677
 
-❤ 133 · 🔁 10 · 💬 66 · цитат 3 · просмотров 34526  
-https://x.com/blknoiz06/status/2128703853822693463
+## 2026-12-04 22:42 UTC · ответ
 
-## 2026-12-04 04:19 UTC · репост
+@grok @_OH_71 do they work with the government?
 
-RT @0xUmbreon: What’s the best perps group to join to start learning or to surround myself with aligned individuals?
+❤ 10 · 🔁 0 · 💬 6 · цитат 0 · просмотров 5390  
+https://x.com/blknoiz06/status/2128983396538008057
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 20574  
-https://x.com/blknoiz06/status/2128705831986221484
+## 2026-12-04 23:05 UTC · ответ
 
-## 2026-12-04 04:20 UTC · репост
+@Kevancex https://t.co/je06PUOtIa
 
-RT @tomkysar: 'btc broken' debate is an IQ test of principal understanding it literally cannot ever break it cannot ever die forking is the…
+❤ 69 · 🔁 5 · 💬 23 · цитат 0 · просмотров 10760  
+https://x.com/blknoiz06/status/2128989138493882712
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 23850  
-https://x.com/blknoiz06/status/2128705885560095191
+## 2026-12-05 00:06 UTC · ответ
 
-## 2026-12-04 04:40 UTC · пост
+@palis legends will be made next year
 
-i'm hoping we see a market bottom in the first half of 2027
+❤ 166 · 🔁 6 · 💬 62 · цитат 2 · просмотров 11774  
+https://x.com/blknoiz06/status/2129004559901016215
 
-from a risk-reward perspective, being as heavily exposed to crypto as in previous cycles no longer makes sense to me
+## 2026-12-05 01:17 UTC · репост
 
-i'd rather be selective, focusing on projects like Venice, Hyperliquid, Zcash https://t.co/FbqjxFtuYU
+RT @ercwl: This is a certified Bitcoin crash, a traumatic experience. If you made it this far, congratulations! You’re one of us now.
 
-❤ 357 · 🔁 22 · 💬 213 · цитат 9 · просмотров 51254  
-https://x.com/blknoiz06/status/2128711124388651139
+❤ 0 · 🔁 79 · 💬 0 · цитат 0 · просмотров 28495  
+https://x.com/blknoiz06/status/2129022425564172411
 
-## 2026-12-04 05:16 UTC · репост
+## 2026-12-05 02:34 UTC · репост
 
-RT @onchainsorcerer: i dont believe for a second that crypto is over
+RT @gucciprayers: there’s something beautiful about the president of the united states marking the top by launching shitters and then marki…
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 24644  
-https://x.com/blknoiz06/status/2128720055135244502
+❤ 0 · 🔁 73 · 💬 0 · цитат 0 · просмотров 24337  
+https://x.com/blknoiz06/status/2129041804481769491
+
+## 2026-12-05 02:35 UTC · ответ
+
+@gucciprayers @knveth investing at 105 likes
+
+❤ 125 · 🔁 12 · 💬 52 · цитат 2 · просмотров 7181  
+https://x.com/blknoiz06/status/2129041845615247401
+
+## 2026-12-05 02:35 UTC · репост
+
+RT @danrobinson: The most important update you can make right now is to lower your prior on "nothing ever happens."
+
+This was a great heuri…
+
+❤ 0 · 🔁 150 · 💬 0 · цитат 0 · просмотров 23132  
+https://x.com/blknoiz06/status/2129042050163019829
+
+## 2026-12-05 02:36 UTC · репост
+
+RT @danrobinson: More speculatively, this does update my view on the vulnerable world hypothesis.
+
+Mathematicians were wrong about how hard…
+
+❤ 0 · 🔁 31 · 💬 0 · цитат 0 · просмотров 23051  
+https://x.com/blknoiz06/status/2129042096640123087
+
+## 2026-12-05 02:36 UTC · репост
+
+RT @danrobinson: The whitepill is that science being easier than expected does not necessarily mean that offensive science gets more of an…
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 22900  
+https://x.com/blknoiz06/status/2129042168459436508
+
+## 2026-12-05 02:36 UTC · репост
+
+RT @danrobinson: Unfortunately it seems like “offensive” crypto is developing faster than defensive (no new interesting cryptosystems yet)…
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 23524  
+https://x.com/blknoiz06/status/2129042179297263969
+
+## 2026-12-05 02:38 UTC · ответ
+
+@OxSimpleFarmer we are entering a period of incessant turbulence before a period of sustained abundance, survive
+
+❤ 41 · 🔁 2 · 💬 15 · цитат 3 · просмотров 4828  
+https://x.com/blknoiz06/status/2129042616389955893
+
+## 2026-12-05 02:38 UTC · репост
+
+RT @dnapway: Based16z says crypto going down is actually making it cooler
+
+"Not to be super doomer, but if the price went real low and then…
+
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 25939  
+https://x.com/blknoiz06/status/2129042781440024991
+
+## 2026-12-05 02:48 UTC · ответ
+
+@0xVizier @blknoitz06 https://t.co/MIG77nGEjo
+
+❤ 36 · 🔁 3 · 💬 24 · цитат 0 · просмотров 4025  
+https://x.com/blknoiz06/status/2129045101280202919
+
+## 2026-12-05 02:58 UTC · репост
+
+RT @izebel_eth: itll all be ok in the end
+
+and if its not ok, its not the end https://t.co/Jo6tbIO9ry
+
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 24286  
+https://x.com/blknoiz06/status/2129047611923665078
+
+## 2026-12-05 03:30 UTC · репост
+
+RT @sailaunderscore: I've just seen some leaked information I cannot share publicly.
+
+You need to be getting FESTIVE and JOLLY right fuckin…
+
+❤ 0 · 🔁 318 · 💬 0 · цитат 0 · просмотров 25348  
+https://x.com/blknoiz06/status/2129055804900941869
+
+## 2026-12-05 04:08 UTC · репост
+
+RT @star_okx: In my more than 15 years in the crypto industry, I have witnessed countless waves of fear, uncertainty, and doubt that have d…
+
+❤ 0 · 🔁 1015 · 💬 0 · цитат 0 · просмотров 23127  
+https://x.com/blknoiz06/status/2129065388763730369
+
+## 2026-12-05 04:08 UTC · ответ
+
+@star_okx 🚀
+
+❤ 59 · 🔁 1 · 💬 15 · цитат 0 · просмотров 11877  
+https://x.com/blknoiz06/status/2129065429008064585
+
+## 2026-12-05 04:12 UTC · репост
+
+RT @SoskaKyle: There is something really romantic about having our own Manhattan project. We are going to be telling stories about this mom…
+
+❤ 0 · 🔁 38 · 💬 0 · цитат 0 · просмотров 24467  
+https://x.com/blknoiz06/status/2129066463449198696
+
+## 2026-12-05 04:24 UTC · ответ
+
+@zariat https://t.co/e9YnrLbg1D
+
+❤ 96 · 🔁 5 · 💬 41 · цитат 3 · просмотров 8237  
+https://x.com/blknoiz06/status/2129069250245714018
+
+## 2026-12-05 04:44 UTC · ответ
+
+@koolkrypto223 fairs
+
+❤ 42 · 🔁 1 · 💬 21 · цитат 4 · просмотров 7987  
+https://x.com/blknoiz06/status/2129074352679522421
+
+## 2026-12-05 05:08 UTC · пост
+
+$ZEC and $HYPE are two of the assets i'm most interested in heading into 2027
+
+for $ZEC, the $650-$750 weekly support zone is key, and losing the recent lows would invalidate my bullish outlook in the near term
+
+for $HYPE, i'm watching the low $50 and $45 as key levels, with https://t.co/ofOWkNxoiN
+
+❤ 305 · 🔁 27 · 💬 102 · цитат 6 · просмотров 51519  
+https://x.com/blknoiz06/status/2129080464434753827
+
+## 2026-12-05 06:28 UTC · пост
+
+i remain bearish on BTC unless we reclaim the $62k-$65k area on the monthly timeframe
+
+i don't feel the need to rush into buying the bottom as there will likely be plenty of time to position
+
+HYPE and ZEC are two assets i'm particularly optimistic about, with ZEC/BTC potentially https://t.co/DRnhVLOorG
+
+❤ 218 · 🔁 19 · 💬 121 · цитат 10 · просмотров 40982  
+https://x.com/blknoiz06/status/2129100456337297860
+
+## 2026-12-05 07:15 UTC · ответ
+
+@usr_bin_roygbiv whats the exit scam
+
+❤ 18 · 🔁 2 · 💬 33 · цитат 6 · просмотров 3867  
+https://x.com/blknoiz06/status/2129112379363664361
+
+## 2026-12-05 07:26 UTC · ответ
+
+@KyleShitposting yall a little too excited about this
+
+❤ 6 · 🔁 0 · 💬 7 · цитат 0 · просмотров 1446  
+https://x.com/blknoiz06/status/2129115120760410342

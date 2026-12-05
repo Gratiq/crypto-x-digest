@@ -1,80 +1,55 @@
-# @QwQiao — посты за 2026-12-04
+# @QwQiao — посты за 2026-12-05
 
-Всего: 9
+Всего: 6
 
-## 2026-12-03 11:42 UTC · пост
+## 2026-12-04 13:14 UTC · пост
 
-given everything i've seen so far, especially the nsa statement, i highly doubt the cryptography underlying bitcoin is cracked today/imminently.
+no sugarcoating, but the upcoming bitcoin consensus war which will last at least couple years will be 10x messier than the 2017 civil war, because 
 
-i also think more likely than not the bitcoin community will ultimately migrate successfully.
+- what’s at stake ($ amount stored in the network) is 10x higher,
+- with 10x more parameters to debate over (what to do with satoshi coins is a big one but far from the only one)
+- against a threat that’s 10x more existential than gox. 
 
-but this probably does mean btc price will be suppressed for years to come as it may now be a career risk for institutions to hold btc.
+but when all is said and done, i believe bitcoin will come on top.
 
-but this also probably means the much smaller crypto-agile protocols like zcash will shine as they don't have this institutional overhang that bitcoin does.
+(before the final final boss ofc which is the security budget issue.)
 
-now, in the unlikely scenario that bitcoin is cracked imminently, all other coins go to zero as the very idea of a digitally native store of value is shattered for years if not decades.
+❤ 429 · 🔁 24 · 💬 38 · цитат 15 · просмотров 52762  
+https://x.com/QwQiao/status/2128840401213698277
 
-❤ 471 · 🔁 32 · 💬 32 · цитат 5 · просмотров 44557  
-https://x.com/QwQiao/status/2128454889151902059
+## 2026-12-04 13:18 UTC · ответ
 
-## 2026-12-03 11:55 UTC · ответ
+@ceterispar1bus or even simpler, turn satoshi coins into mining rewards
 
-@0xStrider zec is small enough that it doesnt require “outside institutional money” to do well imo
+❤ 32 · 🔁 2 · 💬 1 · цитат 2 · просмотров 3284  
+https://x.com/QwQiao/status/2128841489509699962
 
-❤ 7 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1816  
-https://x.com/QwQiao/status/2128458222851821818
+## 2026-12-04 13:25 UTC · ответ
 
-## 2026-12-03 12:00 UTC · ответ
+@Boombastico_ eth got to 80% of btc at some point so we dream bigger
 
-@Dragan__V the lion is dead (and bidding zcash)
+❤ 19 · 🔁 0 · 💬 1 · цитат 1 · просмотров 1598  
+https://x.com/QwQiao/status/2128843057281769515
 
-❤ 18 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1816  
-https://x.com/QwQiao/status/2128459451145322896
+## 2026-12-04 19:04 UTC · ответ
 
-## 2026-12-03 14:28 UTC · пост
+@nic_carter I was doing the same math with my ai then i saw ur tweet which has a pretty big gap from mine so i pasted ur tweet to ai and its response: https://t.co/sUaI7HZJ1k
 
-the market is its hand https://t.co/v4N2OYeqKZ
+❤ 20 · 🔁 2 · 💬 2 · цитат 0 · просмотров 6767  
+https://x.com/QwQiao/status/2128928324105719985
 
-❤ 9 · 🔁 3 · 💬 2 · цитат 0 · просмотров 3134  
-https://x.com/QwQiao/status/2128496646472217017
+## 2026-12-04 19:07 UTC · ответ
 
-## 2026-12-03 14:30 UTC · пост
+@nic_carter my ai’s math btw (which is not comforting) https://t.co/pd9rwUwzMZ
 
-the market is showing its hand https://t.co/kl7GFjc1rg
+❤ 27 · 🔁 1 · 💬 7 · цитат 1 · просмотров 10666  
+https://x.com/QwQiao/status/2128929089289437276
 
-❤ 127 · 🔁 7 · 💬 14 · цитат 5 · просмотров 13077  
-https://x.com/QwQiao/status/2128497065554489739
+## 2026-12-04 19:18 UTC · ответ
 
-## 2026-12-03 14:35 UTC · репост
+@vinthebeast24 @nic_carter it’s not worrisome in the sense that my keys won’t be stolen today. but the margin of safety is extremely thin now 
 
-RT @alliance: Stablecoin cards, now issued locally in euros and pounds.
+the most unpredictable part is any algo improvement. if the exponent goes from 1/3 to 0.29 basically the attack becomes feasible by a well funded private org. https://t.co/DlqVKxyhgm
 
-Congrats @raincards on acquiring Dipocket and taking Rain to Europ…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1813  
-https://x.com/QwQiao/status/2128498279445102686
-
-## 2026-12-03 15:30 UTC · репост
-
-RT @alliance: More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1746  
-https://x.com/QwQiao/status/2128512323220382193
-
-## 2026-12-03 20:17 UTC · пост
-
-if we truly live in a simulation, this is the moment satoshi rises from the ashes, logs into bitcointalk dot org, and drops the quantum migration plan. btc insta-pumps 30%, jensen-returns-to-nvidia style.
-
-❤ 824 · 🔁 29 · 💬 71 · цитат 7 · просмотров 51689  
-https://x.com/QwQiao/status/2128584361310044650
-
-## 2026-12-03 23:11 UTC · пост
-
-zecbtc is up 40% on the day holy wow
-
-as far as i can remember the last time an alt ran this hard against a falling btc was 2017, when eth emerged as the first genuinely interesting project since btc, while btc was headed to the climax of the block size war
-
-almost the same setup
-
-❤ 418 · 🔁 21 · 💬 20 · цитат 2 · просмотров 22725  
-https://x.com/QwQiao/status/2128628175483658257
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 480  
+https://x.com/QwQiao/status/2128932064674119899

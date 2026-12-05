@@ -1,17 +1,17 @@
-# @tomhschmidt — посты за 2026-12-04
+# @tomhschmidt — посты за 2026-12-05
 
 Всего: 2
 
-## 2026-12-03 12:52 UTC · цитата
+## 2026-12-04 18:36 UTC · цитата
 
-is this responsible disclosure? https://t.co/SZ6FZXSY3w https://t.co/TSfOFCgnkE
+@andy8052 fwiw, but yes, leaves room to be improved https://t.co/yBtRErDaBL
 
-❤ 98 · 🔁 3 · 💬 6 · цитат 0 · просмотров 5064  
-https://x.com/tomhschmidt/status/2128472566738170321
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 444  
+https://x.com/tomhschmidt/status/2128921366074163657
 
-## 2026-12-03 15:54 UTC · репост
+## 2026-12-04 20:30 UTC · ответ
 
-RT @_choppingblock: weird morning ... @hosseeb just left me this video message and said he's logging off forever? https://t.co/DkIJ5o0N3Y
+@donnie subscribing
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 192  
-https://x.com/tomhschmidt/status/2128518142439600167
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 263  
+https://x.com/tomhschmidt/status/2128950109329092976

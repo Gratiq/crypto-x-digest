@@ -1,47 +1,33 @@
-# @tarunchitra — посты за 2026-12-04
+# @tarunchitra — посты за 2026-12-05
 
-Всего: 6
+Всего: 4
 
-## 2026-12-03 16:18 UTC · ответ
+## 2026-12-04 23:20 UTC · репост
 
-@theemozilla @RBehiel AGI is when the number 1/137 isn’t a random constant but comes from some deep geometric truth about spin-2 particles 😛
+RT @willdepue: UPDATE: Sources inside OpenAI tell me this isn't true and they don't have a proof of BPQ=P. Information is direct from senio…
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 139  
-https://x.com/tarunchitra/status/2128524347165835492
+❤ 0 · 🔁 239 · 💬 0 · цитат 0 · просмотров 313  
+https://x.com/tarunchitra/status/2128992833554243598
 
-## 2026-12-03 16:42 UTC · цитата
+## 2026-12-04 23:57 UTC · репост
 
-First we had dining philosophers, then we had: https://t.co/Bi4xxNP1aT
+RT @danintheory: Can confirm we do not have this result.
 
-❤ 30 · 🔁 1 · 💬 5 · цитат 0 · просмотров 2460  
-https://x.com/tarunchitra/status/2128530277756711052
+❤ 0 · 🔁 1356 · 💬 0 · цитат 0 · просмотров 368  
+https://x.com/tarunchitra/status/2129002074096447511
 
-## 2026-12-03 18:42 UTC · репост
+## 2026-12-05 01:15 UTC · цитата
 
-RT @TimothyDuignan: Congratulations to D. E. Shaw Research on a milestone result: the first unbiased simulation of a miniprotein folding us…
+Oh damn, I sort of recall AdS4/CFT3 has some big issues if the smooth 4d Poincaré conjecture is disproved (if my cursory 2m skim is right, the Fefferman-Graham expansion can be singular and not removable, like exp(1/z))
 
-❤ 0 · 🔁 163 · 💬 0 · цитат 0 · просмотров 403  
-https://x.com/tarunchitra/status/2128560408684269978
+Another thing I’m happy I didn’t do a PhD in 😅 https://t.co/0qTiZPF7e5
 
-## 2026-12-03 18:55 UTC · цитата
+❤ 14 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3985  
+https://x.com/tarunchitra/status/2129021776399388717
 
-AI people learning in 2026 about the @hashbreaker v. USA Supreme Court case (1996) https://t.co/UwIVjGUZnC
+## 2026-12-05 01:24 UTC · репост
 
-❤ 32 · 🔁 1 · 💬 5 · цитат 0 · просмотров 2756  
-https://x.com/tarunchitra/status/2128563680228864416
+RT @kobigurk: A few years ago: a common BLS bug for beginners, instead of hashing to a curve, you would hash to field and then multiply by…
 
-## 2026-12-03 19:51 UTC · репост
-
-RT @gauntlet_xyz: We've been following this week's news on discoveries that affect some cryptographic systems, and the NSA's call to accele…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 329  
-https://x.com/tarunchitra/status/2128577823766139365
-
-## 2026-12-03 22:33 UTC · репост
-
-RT @DEShawResearch: Our article “PENNe: Enabling Quantum-Mechanical Accuracy at Biomolecular Scale” is now on arXiv.
-
-https://t.co/qrl9u7QS…
-
-❤ 0 · 🔁 61 · 💬 0 · цитат 0 · просмотров 351  
-https://x.com/tarunchitra/status/2128618638781632979
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 353  
+https://x.com/tarunchitra/status/2129024113780093102

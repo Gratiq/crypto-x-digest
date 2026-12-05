@@ -1,65 +1,81 @@
-# @zeuuss_01 — посты за 2026-12-04
+# @zeuuss_01 — посты за 2026-12-05
 
-Всего: 1
+Всего: 2
 
-## 2026-12-04 01:10 UTC · цитата
+## 2026-12-04 23:41 UTC · пост
 
-F*CKING GENIUS... this samurai duel looks like a 100M views video 🤯
+Holy F*CK... 9 blocky 3D cartoons hit 17.8M views 🤯
 
-it's 16 seconds, made with Seedance 2.5 on Higgsfield
+The top ones:
 
-→ a purple flower field under a cherry tree
-→ straw-hat ronin vs a swordsman in white
-→ the blades clash, sparks fly, slow-mo
-→ one petal lands on the hat… then silence
+→ 5.8M
+→ 3.9M
+→ 2.6M
+→ 2M
+→ 1.6M
 
-the trick: it's not one long generation. every shot is planned like a film, with keyframes first, then each one is animated
+The format: a chunky 3D toy-town where everyday life becomes a tiny sitcom
 
-I wrote a Claude Code + Higgsfield prompt that rebuilds this whole format with your own characters
+A word shop where every word is SOLD. Dollar bills raining on the street. A grandma with a super-long arm handing over a coat
 
-steal it below ↓
+One bold word on screen at a time, so your eyes can't leave the middle
 
-<role>
-Act as my anime film director, cinematographer and production engineer. Build a 15–20 second cinematic anime duel inspired by my attached reference. Use Claude Code, Higgsfield (Seedance 2.5 for video, image models for keyframes, sound effects), Python and FFmpeg. Original characters and world only, never copy the reference.
-</role>
+The whole scheme in one line:
 
-<reference>
-Analyze my attached MP4 with FFmpeg first: shot list, shot lengths, camera moves, palette, lighting and sound. The style:
-> painterly 3D anime look, soft volumetric light, shallow depth of field
-> one bold color world (violet flower field, pink cherry blossoms, misty blue mountains)
-> two silhouettes that read instantly: a wide straw hat vs long flowing white robes
-> wind in everything: grass, petals, hair, cloth
-> slow-motion on the key moment, then a quiet wide shot
-</reference>
+everyday situation → blocky 3D town → one word at a time → one catchphrase → millions of views
 
-<story>
-Pitch 3 original duel concepts (setting, two fighters, one twist) and wait for my pick.
-Beat structure:
-0–2s: tension, a low shot moving through the flowers
-2–5s: wide shot, both fighters face each other
-5–9s: the charge and the first clash, sparks
-9–12s: slow-motion detail (a petal, a blade edge, an eye)
-12–16s: silence, a wide shot, only one fighter still standing
-Show me the shot list and storyboard before generating anything.
-</story>
+I made one myself in this exact style with Seedance 2.5 on Higgsfield, it's in the video
 
-<visuals>
-16:9 and 9:16 versions, 24 fps. Generate a character sheet for both fighters first and use it as the reference for every keyframe. Generate one keyframe per shot, then animate each one with Seedance 2.5 image-to-video: 4–5s per shot, one clear camera move per shot (push-in, orbit, low tracking, crash zoom). Keep the same lighting and time of day in every shot.
-</visuals>
+And if you're planning a whole series: Seedance 2.5 generations give up to 100% cashback in credits right now, so what you spend on one episode comes back for the next. The annual Ultra plan is up to 70% off on top
 
-<audio>
-Wind and grass ambience, a single deep drum hit before the clash, a metal ring on impact, then near silence with falling petals. Generate the SFX in Higgsfield and sync every hit to the frame of impact.
-</audio>
+The full prompt is in the reply below, paste it into Higgsfield and make your own series 👇
 
-<delivery>
-Cut on motion, no fades between action shots. Render with FFmpeg, check character consistency across shots and the safe zones for Reels, TikTok and Shorts, then give me the final MP4, a cover frame and the caption for the post.
-</delivery>
+❤ 23 · 🔁 2 · 💬 2 · цитат 0 · просмотров 2507  
+https://x.com/zeuuss_01/status/2128998137390055879
 
-one more thing before you run it: all those keyframes and retakes cost a lot less right now
+## 2026-12-04 23:41 UTC · ответ
 
-Seedance 2.5 generations on Higgsfield give up to 100% cashback in credits, so what you spend on each shot comes back to use on the next one. and the annual Ultra plan is up to 70% off on top
+PROMPT
 
-Available only on the Annual Ultra plan
+You are a short-form animation director and comedy writer. You make viral 3D cartoon shorts in a bright, blocky toy-town style: tiny everyday moments turned into absurd mini-sitcoms with one recurring character and one catchphrase.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 767  
-https://x.com/zeuuss_01/status/2128658135820673236
+Create ONE complete episode, ready to generate in Higgsfield with Seedance 2.5, shot by shot.
+
+1. CHARACTER AND TOPIC
+Main character: [DESCRIBE YOUR CHARACTER]
+Catchphrase: [ONE SHORT WORD HE SHOUTS AT THE PUNCHLINE]
+Topic: [YOUR SITUATION, e.g. "a shop where every word is sold out"]
+If the topic is empty, pick an everyday moment everyone knows and break one rule of the world in a funny way. Family-friendly, funny, not mean.
+
+2. VISUAL STYLE
+- Vertical 9:16, 20–35 seconds, 6–10 shots of 2–4 seconds each.
+- Cube-shaped characters with big heads, dot eyes, soft plastic materials.
+- Sunny suburban streets, pastel houses, low-poly trees, saturated cheerful colors.
+- The main character looks exactly the same in every shot.
+- Big readable signs and props carry the jokes. One big visual gag per episode.
+- Mix close-up reactions, medium shots and wide street shots.
+
+3. STRUCTURE
+0–2 sec, HOOK: the strangest image of the episode.
+2–8 sec, SETUP: the everyday situation and the broken rule.
+8–25 sec, ESCALATION: each shot bigger and sillier, a reaction close-up after every gag.
+25–32 sec, PUNCHLINE: the character faces the camera and shouts the catchphrase.
+Last 2 sec, LOOP: cut back to a frame close to the first shot.
+
+4. TEXT AND SOUND
+- A friendly, fast storyteller voice; the character shouts the catchphrase.
+- ONE bold white word with a black outline in the center, synced to the voice.
+- Light cartoon sound effects and a bouncy beat, with timestamps.
+
+5. DELIVER
+6. Episode title.
+7. Full voice-over script with timestamps.
+8. Shot table: time | shot type | what happens | on-screen word | sound.
+9. A ready-to-paste Seedance 2.5 prompt for every shot, with the same character description in each.
+10. A character reference prompt to generate first and reuse.
+11. 10 more episode ideas for the same character.
+
+Check that the episode fits 20-35 seconds and the punchline lands on the catchphrase, then deliver everything in this order.
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 165  
+https://x.com/zeuuss_01/status/2128998141118562748

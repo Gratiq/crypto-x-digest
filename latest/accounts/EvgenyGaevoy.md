@@ -1,88 +1,61 @@
-# @EvgenyGaevoy — посты за 2026-12-04
+# @EvgenyGaevoy — посты за 2026-12-05
 
-Всего: 11
+Всего: 6
 
-## 2026-12-03 08:42 UTC · репост
+## 2026-12-04 13:28 UTC · цитата
 
-RT @VitalikButerin: I really think the last week of cryptography announcements would have gone much better if instead of the vagueposting w…
+idk if I am fully convinced, and I certainly did not expect trabs to be doing nothing for not 1 year but more like 2 before it all crashed down (which also means he lied on twitter about his involvement), but sure there can be a universe where trabucco was just an incompetent fun gay non-ea twitter CEO mascot, which I guess just shows you how much of not serious shit show alameda was (people simping for this, like cmon??)
 
-❤ 0 · 🔁 4508 · 💬 0 · цитат 0 · просмотров 839  
-https://x.com/EvgenyGaevoy/status/2128409476596170905
+but also there is still a universe where he was the first one to fold, do the deal with the feds, and was very much in the know about all the bad stuff or at least big chunk of it (what you expect from not even a ceo of prop trading firm, but like a senior trader even). 
 
-## 2026-12-03 09:30 UTC · цитата
+and the shit thing about this is - we will likely never know and the person who knows the most about it is maintaining his "innocence" hoping for a pardon that will hopefully never come (and my personal view on this is he should get reduced sentence but only once he accepts what actually transpired and tells the whole story as it was)
 
-https://t.co/BsnYLfMOew https://t.co/LD8L7MpQrG
+❤ 70 · 🔁 2 · 💬 6 · цитат 0 · просмотров 17344  
+https://x.com/EvgenyGaevoy/status/2128843787237564677
 
-❤ 114 · 🔁 2 · 💬 4 · цитат 1 · просмотров 17503  
-https://x.com/EvgenyGaevoy/status/2128421555222835451
+## 2026-12-04 14:30 UTC · цитата
 
-## 2026-12-03 10:09 UTC · репост
+i'd also add to this that economically trying to sell Satoshi's coins, even if you get them, is... rather hard
 
-RT @dcsandbrook: Today on @TheRestHistory, a special episode on the greed and cruelty of history's worst people, the DUTCH.
+Transferring to binance/coinbase would get them frozen next to instantly
 
-We investigate…
+Transferring them to some fourth tier exchange that doesnt freeze them taints ALL bitcoin sitting on that exchange for eternity
 
-❤ 0 · 🔁 71 · 💬 0 · цитат 0 · просмотров 1355  
-https://x.com/EvgenyGaevoy/status/2128431515457687585
+Like you dont even need to burn them, they are as good as burned as far as modern kyc/aml apparatus is concerned whether you like it or not
 
-## 2026-12-03 10:10 UTC · ответ
+so the only real risk with satoshi's coins being hacked is if a nation state that is part of modern kyc/aml apparatus steals them (and it forms the strategic bitcoin reserve🙃)
 
-@dcsandbrook @TheRestHistory @inversebrah
+❤ 622 · 🔁 52 · 💬 61 · цитат 17 · просмотров 76607  
+https://x.com/EvgenyGaevoy/status/2128859375322223056
 
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1241  
-https://x.com/EvgenyGaevoy/status/2128431555626598883
+## 2026-12-04 15:35 UTC · репост
 
-## 2026-12-03 11:26 UTC · цитата
+RT @austincampbell: Embrace doomerism about politics.
 
-wanted to post something about this, but this sums it quite well🙃
+These people just want power. They are not going to help you. They are not the answe…
 
-for those who need a reminder, trabucco 99.9% knew about customer funds being used (the remaining 0.1% is him being an absolute incompetent [redacted]) https://t.co/B8U9QoFPBu
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 1311  
+https://x.com/EvgenyGaevoy/status/2128875837868949920
 
-❤ 354 · 🔁 7 · 💬 12 · цитат 2 · просмотров 23446  
-https://x.com/EvgenyGaevoy/status/2128450699767758934
+## 2026-12-04 16:33 UTC · репост
 
-## 2026-12-03 11:37 UTC · ответ
+RT @paoloardoino: Satoahi wallet is our canary in the mine.
+It's the prize of the quantum hackathon. 
+No freeze.
 
-@Nib_bio me seeing nibbio on timeline🤗 https://t.co/WfNIyM3Az0
+❤ 0 · 🔁 432 · 💬 0 · цитат 0 · просмотров 1086  
+https://x.com/EvgenyGaevoy/status/2128890380024480241
 
-❤ 27 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2498  
-https://x.com/EvgenyGaevoy/status/2128453575231824164
+## 2026-12-04 23:23 UTC · пост
 
-## 2026-12-03 12:39 UTC · репост
+Probably wasn’t the greatest timing for Wintermute end of year party https://t.co/fY5pZ6UYhe
 
-RT @LindellYehuda: We have all seen the announcements by the NSA, CISA, and some major public companies.
+❤ 700 · 🔁 7 · 💬 50 · цитат 1 · просмотров 26889  
+https://x.com/EvgenyGaevoy/status/2128993609940680792
 
-Right now, given the wording in t…
+## 2026-12-04 23:47 UTC · ответ
 
-❤ 0 · 🔁 989 · 💬 0 · цитат 0 · просмотров 1387  
-https://x.com/EvgenyGaevoy/status/2128469112820994259
+@MartinShkreli Well fuck you dickhead🙃
 
-## 2026-12-03 13:32 UTC · ответ
-
-@AndyCroghan how is it remotely possible to be a co-ceo (or COO for that reason!) and have zero clue about where your capital is coming from?
-
-❤ 45 · 🔁 1 · 💬 2 · цитат 0 · просмотров 3876  
-https://x.com/EvgenyGaevoy/status/2128482452243103942
-
-## 2026-12-03 15:20 UTC · репост
-
-RT @AlpacaHQ: Wintermute, a global algorithmic trading firm and OTC desk with more than $3.5 trillion in annual trading volume, is live as…
-
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 1173  
-https://x.com/EvgenyGaevoy/status/2128509702720073902
-
-## 2026-12-03 18:20 UTC · репост
-
-RT @bebop_dex: Options built for Builders.
-
-One API, the best quote from competing market makers and a premium paid straight to your users.…
-
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 1184  
-https://x.com/EvgenyGaevoy/status/2128554968831361377
-
-## 2026-12-03 20:31 UTC · ответ
-
-@ConstanceWaing you really believe trabucco had no clue about customer funds (while being co-CEO of trading business)?
-
-❤ 45 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4473  
-https://x.com/EvgenyGaevoy/status/2128587866527908080
+❤ 454 · 🔁 11 · 💬 15 · цитат 7 · просмотров 52064  
+https://x.com/EvgenyGaevoy/status/2128999636417577280

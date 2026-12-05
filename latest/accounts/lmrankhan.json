@@ -1,62 +1,22 @@
 [
  {
-  "id": "2128522661462478920",
+  "id": "2128940409191592060",
   "username": "lmrankhan",
   "username_canon": "lmrankhan",
   "type": "retweet",
-  "created_at": "2026-12-03T16:12:03.000Z",
-  "text": "RT @alliance: More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain…",
-  "url": "https://x.com/lmrankhan/status/2128522661462478920",
+  "created_at": "2026-12-04T19:52:02.000Z",
+  "text": "RT @elonmusk: Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or…",
+  "url": "https://x.com/lmrankhan/status/2128940409191592060",
   "likes": 0,
-  "retweets": 5,
+  "retweets": 6325,
   "replies": 0,
   "quotes": 0,
-  "impressions": 587,
+  "impressions": 396,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128509645622845883",
-   "text": "More than $30B in funds and real-world assets have been tokenised, but their tokens barely trade. Even on a public blockchain, existing tokenisation platforms have to whitelist, restrict or geoblock investors and liquidity providers.\n\nIntroducing @Tok_edge (ALL18). It lets funds https://t.co/HW0lRqzG2m"
-  }
- },
- {
-  "id": "2128601350892036390",
-  "username": "lmrankhan",
-  "username_canon": "lmrankhan",
-  "type": "retweet",
-  "created_at": "2026-12-03T21:24:44.000Z",
-  "text": "RT @solidintel_x: INTEL: BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS",
-  "url": "https://x.com/lmrankhan/status/2128601350892036390",
-  "likes": 0,
-  "retweets": 61,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 553,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128600165288432022",
-   "text": "INTEL: BITCOIN DEVELOPERS TARGET JANUARY 2027 FOR POST-QUANTUM SIGNATURE PROPOSALS"
-  }
- },
- {
-  "id": "2128602934007206275",
-  "username": "lmrankhan",
-  "username_canon": "lmrankhan",
-  "type": "retweet",
-  "created_at": "2026-12-03T21:31:01.000Z",
-  "text": "RT @TheBlueMatt: We are making the availability of post-quantum signatures in Bitcoin our top priority.\n\nWork on this has been going on for…",
-  "url": "https://x.com/lmrankhan/status/2128602934007206275",
-  "likes": 0,
-  "retweets": 1496,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 599,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128598941738709310",
-   "text": "We are making the availability of post-quantum signatures in Bitcoin our top priority.\n\nWork on this has been going on for some time: there are draft BIPs for post-quantum signatures, and upgrade paths have been discussed extensively, giving us a solid foundation from which to"
+   "id": "2128796425622552680",
+   "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB"
   }
  }
 ]

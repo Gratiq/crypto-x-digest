@@ -1,109 +1,231 @@
-# @Fiskantes — посты за 2026-12-04
+# @Fiskantes — посты за 2026-12-05
 
-Всего: 14
+Всего: 26
 
-## 2026-12-03 08:35 UTC · пост
+## 2026-12-04 10:14 UTC · репост
 
-https://t.co/3yuPwnaASs
+RT @HyperliquidX: Hyperliquid is transitioning to post-quantum cryptography. This is a top priority.
 
-❤ 21 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2137  
-https://x.com/Fiskantes/status/2128407825281864037
+The Hyperliquid L1 has always been de…
 
-## 2026-12-03 08:38 UTC · репост
+❤ 0 · 🔁 1242 · 💬 0 · цитат 0 · просмотров 608  
+https://x.com/Fiskantes/status/2128794957456499151
 
-RT @Fiskantes: I expect  Bitcoin quantum fud/threat to capture lot more headlines and become a major timeline topic / flamewar in next 1-3…
+## 2026-12-04 10:33 UTC · цитата
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/Fiskantes/status/2128408583939424652
+I still remember when they called Zuckerberg after the Facebook data leaks
 
-## 2026-12-03 08:42 UTC · репост
+These old farts just want to scold, yell, and shake fists, there is nothing constructive about it, it's just public show https://t.co/cMwG62b0d2
 
-RT @Fiskantes: Please note I specifically said Bitcoin quantum fud/threat will capture HEADLINES and not that it will actually materialise…
+❤ 26 · 🔁 0 · 💬 7 · цитат 0 · просмотров 3210  
+https://x.com/Fiskantes/status/2128799753211175167
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/Fiskantes/status/2128409508552531974
+## 2026-12-04 10:56 UTC · ответ
 
-## 2026-12-03 09:55 UTC · репост
+@coronaarboris 1. I am not living in US
+2. standard Democratic procedure + just fist shaking for public show - both can be true 
+3. I have seen maybe 70% of it
 
-RT @cryptoquick: Hey, maybe don't take the word of a sad, pathetic, disgraced, failure, homosexual cat owner furry as to whether you should…
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 84  
+https://x.com/Fiskantes/status/2128805522132636113
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 664  
-https://x.com/Fiskantes/status/2128427968682926416
+## 2026-12-04 11:39 UTC · ответ
 
-## 2026-12-03 11:28 UTC · пост
+I guess thats fair PoV to have. Turning politics into an entertaining reality show is something US is uniquely good at and maybe thats the advantage?
 
-"Never let a good crisis go to waste"
+I am just too cynical about it all to be able to celebrate something like this. I think the best thing a politician can do is nothing...
 
-Some entities sure as hell abide by this motto
+Also its clear from the past events around Nvidia that the real power is decided in the background and what comes to the front is precisely just the theatrics to entertain the masses and show them "we are doing something".
 
-❤ 14 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2338  
-https://x.com/Fiskantes/status/2128451238371152335
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
+https://x.com/Fiskantes/status/2128816439486267528
 
-## 2026-12-03 12:10 UTC · ответ
+## 2026-12-04 15:46 UTC · ответ
 
-@mattigags Fun to see you becoming AI power user at last
+@KyleSamani Flows from BTC to ZEC or vice versa, if you buy the thesis that ZEC is acting as a viable alternative to BTC
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 194  
-https://x.com/Fiskantes/status/2128461803860492777
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1109  
+https://x.com/Fiskantes/status/2128878636648251668
 
-## 2026-12-03 12:19 UTC · репост
+## 2026-12-04 19:34 UTC · репост
 
-RT @goodalexander: This is hall of fame tweet for value destruction I think 
+RT @nic_carter: The adults are those running blockchains that saw this coming and made plans - ETH, SOL, ZEC to name a few 
 
-I’m sure the NSA briefing was like, “so guys the way to handl…
+Adam’s denial,…
 
-❤ 0 · 🔁 117 · 💬 0 · цитат 0 · просмотров 464  
-https://x.com/Fiskantes/status/2128464157993517151
+❤ 0 · 🔁 75 · 💬 0 · цитат 0 · просмотров 506  
+https://x.com/Fiskantes/status/2128936107807048065
 
-## 2026-12-03 12:20 UTC · цитата
+## 2026-12-04 20:41 UTC · пост
 
-I am afraid there is only enough of it for a little spoon maybe https://t.co/aug2JGBc9l
+Can some AI solve biology and crack longevity instead of all this quantum nonsense?
 
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2414  
-https://x.com/Fiskantes/status/2128464269628830036
+❤ 22 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2861  
+https://x.com/Fiskantes/status/2128952899103510787
 
-## 2026-12-03 19:29 UTC · репост
+## 2026-12-04 20:49 UTC · ответ
 
-RT @airballdan: @Acyn “You see Senator, the thing is…I get bitches on the regular. So my antennas don’t go up when a baddie wants The Huang…
+@0xsmac I said longevity = living longer sir
 
-❤ 0 · 🔁 484 · 💬 0 · цитат 0 · просмотров 572  
-https://x.com/Fiskantes/status/2128572291965710344
+(also for the ai agents in the back who may read this)
 
-## 2026-12-03 19:30 UTC · пост
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 211  
+https://x.com/Fiskantes/status/2128954889334075870
 
-So the biggest bounty for breaking crypto is 1M satoshi's coins, currently worth 50B USD
+## 2026-12-04 20:55 UTC · пост
 
-One practical way for BTC immune system to protect itself is to decrease the bounty size for the attack to be less economic
+Great crypto migration o 2027:
 
-The easiest way to decrease the bounty size is to drop price of
+One by one, protocols migrate to PQC and announce, and one by one they will pump, putting under pressure those who didn't migrate yet
 
-❤ 31 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4162  
-https://x.com/Fiskantes/status/2128572564305768949
+Lot of volatility, lot of drama, lot of opportunities
 
-## 2026-12-03 19:57 UTC · пост
+❤ 44 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3528  
+https://x.com/Fiskantes/status/2128956340261294520
 
-TIL there are many crypto(graphy) OGs who have no idea what a responsible disclosure should look like
+## 2026-12-04 21:21 UTC · пост
 
-❤ 20 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2621  
-https://x.com/Fiskantes/status/2128579501320003856
+its kinda poetic really 
 
-## 2026-12-03 21:06 UTC · пост
+we almost forgot what "crypto" in "cryptocurrency" stands for
 
-2026, the year when social coordination layer became valuable
+It became synonym for some dumb memecoin casino
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 1 · просмотров 2402  
-https://x.com/Fiskantes/status/2128596679389491508
+now it finally means something serious again
 
-## 2026-12-03 22:15 UTC · ответ
+❤ 88 · 🔁 4 · 💬 6 · цитат 0 · просмотров 4111  
+https://x.com/Fiskantes/status/2128962878455845362
 
-@TheBlueMatt Is there any work done on solving the vulnerability of satoshi's bitcoins?
+## 2026-12-04 23:11 UTC · репост
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1178  
-https://x.com/Fiskantes/status/2128614208652873962
+RT @nic_carter: Guys - there is no world in which Satoshi’s coins are recovered either quantumly or classically by an unknown attacker in a…
 
-## 2026-12-03 22:17 UTC · репост
+❤ 0 · 🔁 107 · 💬 0 · цитат 0 · просмотров 427  
+https://x.com/Fiskantes/status/2128990508882043330
 
-RT @nic_carter: Saylor is the same guy that wrote in July "bitcoin evolves by not changing". And now he is saying Bitcoin will "keep pace w…
+## 2026-12-04 23:14 UTC · репост
 
-❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 460  
-https://x.com/Fiskantes/status/2128614665165103160
+RT @blockiosaurus: Wait so you're telling me Solana already has a PQ token program? Powered by @metaplex.
+
+Shout out to @blueshift for the…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 476  
+https://x.com/Fiskantes/status/2128991393410666746
+
+## 2026-12-04 23:23 UTC · репост
+
+RT @goodalexander: I love how AI labs are like, we have 2 products
+
+One, to unsafely use your computer without your permission
+
+The second,…
+
+❤ 0 · 🔁 37 · 💬 0 · цитат 0 · просмотров 364  
+https://x.com/Fiskantes/status/2128993575505694814
+
+## 2026-12-04 23:29 UTC · цитата
+
+Nightmare mode difficulty mainnet launch lmao https://t.co/KYhNKBRY1e
+
+❤ 11 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3670  
+https://x.com/Fiskantes/status/2128995089511075894
+
+## 2026-12-04 23:46 UTC · репост
+
+RT @PrimordialAA: Zero and ATLAS will be PQ by February 5th. 
+
+Snowman -&gt; Gingerbread hardfork scheduled for December 18th https://t.co/3Oq…
+
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 382  
+https://x.com/Fiskantes/status/2128999433702678594
+
+## 2026-12-04 23:53 UTC · репост
+
+RT @Fiskantes: So the biggest bounty for breaking crypto is 1M satoshi's coins, currently worth 50B USD
+
+One practical way for BTC immune s…
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/Fiskantes/status/2129001171142521224
+
+## 2026-12-04 23:53 UTC · цитата
+
+Bitcoin is successfully decreasing its attack surface 🫡 https://t.co/QH0cEk4ZuJ
+
+❤ 18 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3314  
+https://x.com/Fiskantes/status/2129001168512991713
+
+## 2026-12-04 23:58 UTC · цитата
+
+TWAP from Being Totally Complacent coin to Zealously Efficient Cryptographers coin accelerates https://t.co/04z9RYQj7R
+
+❤ 13 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1911  
+https://x.com/Fiskantes/status/2129002495871447062
+
+## 2026-12-05 00:02 UTC · репост
+
+RT @cypherpunk: Zcash is going post-quantum ASAP. https://t.co/yQIql7cdPG
+
+❤ 0 · 🔁 64 · 💬 0 · цитат 0 · просмотров 501  
+https://x.com/Fiskantes/status/2129003511052476655
+
+## 2026-12-05 00:03 UTC · цитата
+
+FYI:
+
+BTC now stands for Being Totally Complacent https://t.co/ul11nC2Pi3
+
+❤ 17 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2687  
+https://x.com/Fiskantes/status/2129003789700981006
+
+## 2026-12-05 00:06 UTC · пост
+
+This is just a routine rotation right? https://t.co/dNfgJn1Ijy
+
+❤ 13 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3659  
+https://x.com/Fiskantes/status/2129004482189009225
+
+## 2026-12-05 00:22 UTC · цитата
+
+Sick villain arc tbh https://t.co/Z5brrZIYev
+
+❤ 16 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2395  
+https://x.com/Fiskantes/status/2129008530728603944
+
+## 2026-12-05 00:35 UTC · ответ
+
+@ilblackdragon Now do "How to solve satoshi coins vulnerability"
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1373  
+https://x.com/Fiskantes/status/2129011681351127512
+
+## 2026-12-05 00:38 UTC · цитата
+
+p(zoo) is surprisingly charming term https://t.co/1ilUBxrnbv
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1784  
+https://x.com/Fiskantes/status/2129012468873826405
+
+## 2026-12-05 00:44 UTC · репост
+
+RT @damskotrades: linkedin: just got promotion
+
+instagram: christmas shopping
+
+tiktok: 5 things that make life better
+
+twitter: P=BQP OPENA…
+
+❤ 0 · 🔁 816 · 💬 0 · цитат 0 · просмотров 456  
+https://x.com/Fiskantes/status/2129014124436681159
+
+## 2026-12-05 00:44 UTC · репост
+
+RT @inversebrah: todays snapshot 
+
+GIGABANGERS
+
+EVERYWHERE https://t.co/Etbf3rLbDy
+
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 419  
+https://x.com/Fiskantes/status/2129014131927974176

@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2128959438354878623",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "retweet",
+  "created_at": "2026-12-04T21:07:38.000Z",
+  "text": "RT @danrobinson: The most important update you can make right now is to lower your prior on \"nothing ever happens.\"\n\nThis was a great heuri…",
+  "url": "https://x.com/santiagoroel/status/2128959438354878623",
+  "likes": 0,
+  "retweets": 150,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1087,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128945650838696287",
+   "text": "The most important update you can make right now is to lower your prior on \"nothing ever happens.\"\n\nThis was a great heuristic because things used to happen almost none of the time, but recently they started happening sometimes, and they will probably happen increasingly often."
+  }
+ }
+]

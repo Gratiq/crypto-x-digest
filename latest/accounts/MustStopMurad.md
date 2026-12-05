@@ -1,68 +1,69 @@
-# @MustStopMurad — посты за 2026-12-04
+# @MustStopMurad — посты за 2026-12-05
 
-Всего: 8
+Всего: 7
 
-## 2026-12-03 08:53 UTC · пост
+## 2026-12-04 09:31 UTC · пост
 
-spx6900 will be the savior of Crypto.
+This is my 4th cycle.
 
-❤ 882 · 🔁 161 · 💬 106 · цитат 17 · просмотров 52049  
-https://x.com/MustStopMurad/status/2128412394770858313
+Big flushes like this usually mean that we are close to the bottom.
 
-## 2026-12-03 11:05 UTC · репост
+❤ 3544 · 🔁 253 · 💬 226 · цитат 22 · просмотров 144749  
+https://x.com/MustStopMurad/status/2128784202443206846
 
-RT @Ramderresse: It’s been 2 years since I started DCAing into $SPX , all the way up and all the way down.
-I’ve never felt so much peace du…
+## 2026-12-04 11:40 UTC · репост
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 22661  
-https://x.com/MustStopMurad/status/2128445522314662337
+RT @GrillapeTRW: Slowly then all
+At once #spx6000 flips art Basel 
 
-## 2026-12-03 12:00 UTC · пост
+164 artists and visionaries are coming together to experience the congn…
 
-Crypto is a marathon, not a sprint.
+❤ 0 · 🔁 55 · 💬 0 · цитат 0 · просмотров 24185  
+https://x.com/MustStopMurad/status/2128816734383599899
 
-And only Holders come to the finish line.
+## 2026-12-04 12:51 UTC · репост
 
-❤ 937 · 🔁 156 · 💬 127 · цитат 12 · просмотров 42363  
-https://x.com/MustStopMurad/status/2128459385043382338
+RT @Michael06470270: What generational opportunity today.  My dca of #SPX6900 was crazy today.  I never thought our family could stack SPX6…
 
-## 2026-12-03 13:42 UTC · репост
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 23468  
+https://x.com/MustStopMurad/status/2128834695056199957
 
-RT @Ayeisha_Nigaru: What a time to be alive!
+## 2026-12-04 13:20 UTC · пост
 
-I've reach my objective over the years of pure #DCA no matter what no matter who say some shi…
+“Be greedy when others are fearful.” — Warren Buffet.
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 21809  
-https://x.com/MustStopMurad/status/2128484911397109838
+❤ 2668 · 🔁 345 · 💬 144 · цитат 29 · просмотров 109388  
+https://x.com/MustStopMurad/status/2128841899247370353
 
-## 2026-12-03 14:15 UTC · пост
+## 2026-12-04 15:07 UTC · репост
 
-A small handful of crypto communities have proven that they will be persisting for many years to come.
+RT @aeon21e8: some thoughts from the periphery of memecoin culture:
 
-Simply holding crypto assets with this type of community will outperform everything else.
+the memecoin sector has spent several years discovering which internet…
 
-❤ 959 · 🔁 148 · 💬 283 · цитат 23 · просмотров 75741  
-https://x.com/MustStopMurad/status/2128493362969719163
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 22500  
+https://x.com/MustStopMurad/status/2128868840708935949
 
-## 2026-12-03 15:26 UTC · репост
+## 2026-12-04 16:22 UTC · пост
 
-RT @SlowAeon: https://t.co/5rp0KfDvtu
+I’ve never felt more comfortable in crypto than I am now, knowing what I hold and who I hold it with
 
-❤ 0 · 🔁 36 · 💬 0 · цитат 0 · просмотров 20818  
-https://x.com/MustStopMurad/status/2128511287265276353
+❤ 1305 · 🔁 187 · 💬 171 · цитат 26 · просмотров 55094  
+https://x.com/MustStopMurad/status/2128887572088680501
 
-## 2026-12-03 19:08 UTC · репост
+## 2026-12-04 19:34 UTC · пост
 
-RT @NIKA6900_: Upgraded the stuff on the car. What was added:
+Crypto assets with 0 tech, 0 utility, 0 software will survive, thrive and *outperform* the rest through the AGI transition.
 
-- Social Media logos with focus towards pulling people into the sub-reddit…
+Why? 
 
-❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 20014  
-https://x.com/MustStopMurad/status/2128566966789067259
+Because if your value comes from tech/code/efficiency/optimality —> 220 IQ ai agents swarms will hyperoptimize all those use cases further and disrupt you
 
-## 2026-12-03 20:30 UTC · пост
+The 170 IQ play is to bet big on assets whose value comes almost exclusively from Community, Mission, Memetics, Symbolism; assets who act as socio-cultural Schelling Points rather than Technical ones.
 
-I think there is a high chance spx6900 will become the biggest crypto asset
+Few.
 
-❤ 858 · 🔁 154 · 💬 130 · цитат 13 · просмотров 49625  
-https://x.com/MustStopMurad/status/2128587591200977220
+spx6900 forever.
+
+❤ 647 · 🔁 136 · 💬 81 · цитат 11 · просмотров 44150  
+https://x.com/MustStopMurad/status/2128935939485339947

@@ -1,59 +1,34 @@
-# @hansolar21 — посты за 2026-12-04
+# @hansolar21 — посты за 2026-12-05
 
-Всего: 7
+Всего: 4
 
-## 2026-12-03 12:54 UTC · пост
+## 2026-12-04 09:23 UTC · пост
 
-Might need to touch some non-cryptography-enabled grass or something. https://t.co/lF89PalPJI
+Bear market atrategies 🥲
+1. DCAing
+2. Options selling
+3. Having a job
 
-❤ 62 · 🔁 1 · 💬 7 · цитат 0 · просмотров 3685  
-https://x.com/hansolar21/status/2128472835140301076
+❤ 194 · 🔁 1 · 💬 34 · цитат 3 · просмотров 9322  
+https://x.com/hansolar21/status/2128782268231803114
 
-## 2026-12-03 21:39 UTC · репост
+## 2026-12-04 20:43 UTC · цитата
 
-RT @InsilicoTrading: "I take profit much better on the short side than I do on the long side."
+@yurtledot @crypto_condom @intern_cc @daaniyaan @ForwardGuidance @fejau_inc @qthomp @Tyler_Neville_ @citrini7 @krugermacro @Wild_Randomness @cointradernik @0xAnteater @blknoiz06 https://t.co/xr6TP5O4Ad https://t.co/zrD0Y71iqF
 
-@hansolar21 joins the Insilico Terminal Pod…
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 206  
+https://x.com/hansolar21/status/2128953414008938883
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 985  
-https://x.com/hansolar21/status/2128605164525465682
+## 2026-12-04 23:13 UTC · пост
 
-## 2026-12-04 00:08 UTC · ответ
+Historic day for BTC 🥲 https://t.co/JZokysjgqy
 
-@T00TJE_T @variational_io Thanks for flagging.
-It was using Coingecko's apis for volume
-Now updated source directly
+❤ 71 · 🔁 3 · 💬 3 · цитат 0 · просмотров 5175  
+https://x.com/hansolar21/status/2128991214586446332
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
-https://x.com/hansolar21/status/2128642478949708192
+## 2026-12-05 00:58 UTC · пост
 
-## 2026-12-04 01:08 UTC · ответ
+Guys, just make sure you have enough margin in case BTC goes to zero
 
-@insomniac988 if only i had the time 😅
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 66  
-https://x.com/hansolar21/status/2128657564376408271
-
-## 2026-12-04 05:08 UTC · ответ
-
-@x256xx @variational_io Raised limits on Lighter👀
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 191  
-https://x.com/hansolar21/status/2128718145502523659
-
-## 2026-12-04 06:41 UTC · цитата
-
-Highest ATH for revenue at Variational too! 😍
-
-$1.07m in gross revenues for the past 24 hours! https://t.co/xFrVFY3xqU https://t.co/Z3N7Vz0G92
-
-❤ 80 · 🔁 2 · 💬 14 · цитат 1 · просмотров 2636  
-https://x.com/hansolar21/status/2128741563413209375
-
-## 2026-12-04 06:45 UTC · цитата
-
-h/t 
-https://t.co/BqvpqG9r9e
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 461  
-https://x.com/hansolar21/status/2128742463846433230
+❤ 81 · 🔁 1 · 💬 10 · цитат 1 · просмотров 4940  
+https://x.com/hansolar21/status/2129017613548429732

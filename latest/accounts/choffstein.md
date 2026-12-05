@@ -1,74 +1,53 @@
-# @choffstein — посты за 2026-12-04
+# @choffstein — посты за 2026-12-05
 
-Всего: 8
+Всего: 6
 
-## 2026-12-03 14:13 UTC · ответ
+## 2026-12-04 12:37 UTC · ответ
 
-@lvgtoft Not sure what's worse: what she thinks it is about or what she'll think of you when she realizes what it's actually about.
+The framework is a statement about expectations, not outcomes. A yield tells you what was priced on the day. It can't be refuted by what the Fed did afterward, and it can't be confirmed by it either.
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 36  
-https://x.com/choffstein/status/2128492862161707369
+ACM on 9/17/24: 5Y at 3.43% = 3.99% expected avg short rate + a −0.56% term premium. Not +1. The curve was inverted because the term premium was negative, not because anyone expected R* of 0.5.
 
-## 2026-12-03 15:16 UTC · пост
+So the textbook investing answer is ex ante: buying duration that day meant accepting ~55bps less than expected cash, in exchange for the hedge. Whether it paid depends on the path vs. what was priced, and we're 2 years into a 5-year expectation.
 
-By giving you terminal certainty, bond maturity choice often comes down to "volatility along the path" versus "volatility at the destination."
+For what it's worth, fed funds has averaged ~4% since.
 
-Feels like the last several years have scared a lot of people away from accepting volatility along the path.
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 57  
+https://x.com/choffstein/status/2128830969142538288
 
-I wonder how many realize they're accepting volatility in their destination.
+## 2026-12-04 16:49 UTC · цитата
 
-❤ 191 · 🔁 9 · 💬 20 · цитат 1 · просмотров 12998  
-https://x.com/choffstein/status/2128508593276076040
+@Tengdin Hard to do with a simulation, but here's historical at least https://t.co/FmSwSibCIn
 
-## 2026-12-03 16:26 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 41  
+https://x.com/choffstein/status/2128894461006774536
 
-@KrisAbdelmessih Well, rather than zero, it's probably more like, "a known, up-front risk premium for bearing inflation risk."
+## 2026-12-04 19:57 UTC · ответ
 
-But measured in real terms, you definitely get volatility in the destination.
+@sweinand This is just resulting.  The curve reflects an expectation.  It's not a crystal ball.
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 775  
-https://x.com/choffstein/status/2128526292643659783
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 40  
+https://x.com/choffstein/status/2128941847099683191
 
-## 2026-12-03 17:14 UTC · ответ
+## 2026-12-04 21:01 UTC · ответ
 
-@MichaelENewton1 Yes, in nominal terms. 
+@sweinand Because you're explicitly taking on reinvestment risk.  It's not a riskless tradeoff and people have different utility in that lock-in versus rolling.  That whole idea pretty much explains the behavior of the back end of the curve (called "habitat theory").
 
-Your sqrt(t) is going to very much depend upon how you model inflation and the correlation between inflation and rates.
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 38  
+https://x.com/choffstein/status/2128957949699817558
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 198  
-https://x.com/choffstein/status/2128538452949905413
+## 2026-12-05 00:19 UTC · ответ
 
-## 2026-12-03 17:30 UTC · ответ
+@sweinand No disagreement from me on locking in the low yields back in 2020/2021.
 
-@MichaelENewton1 fwiw https://t.co/GeDW9Ohpou
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
+https://x.com/choffstein/status/2129007752219406506
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 74  
-https://x.com/choffstein/status/2128542308480283107
+## 2026-12-05 03:17 UTC · цитата
 
-## 2026-12-03 19:56 UTC · ответ
+@RyanPKirlin @EricBalchunas Pretty sure it was named that long before I got there! 
 
-@volatrader @MichaelENewton1 Historically, it's given largely the same downside risk at the destination but a lower potential upside.  Which makes sense, as you'd expect to be compensated with an inflation-risk premium in the longer-dated bonds.
+But for anyone who wants the tale... https://t.co/zGIl8EwBya
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
-https://x.com/choffstein/status/2128579168757862854
-
-## 2026-12-04 03:07 UTC · ответ
-
-I mean, finance text books are pretty clear on this.
-
-A nominal 10-year yield is roughly the expected path of real short rates, plus expected inflation, plus a term premium.
-
-So, in an inverted yield curve, one of two things are true:
-
-1. Short rates are expected to fall.
-2. The term premium is negative (usually because investors are valuing the longer-dated bonds as a hedge or there is some sort of structural demand for duration like LDI).
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 73  
-https://x.com/choffstein/status/2128687720624976363
-
-## 2026-12-04 03:24 UTC · пост
-
-spotify wrapped but for claude https://t.co/KfJH54gB08
-
-❤ 22 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2346  
-https://x.com/choffstein/status/2128691805851894129
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 478  
+https://x.com/choffstein/status/2129052477903212576

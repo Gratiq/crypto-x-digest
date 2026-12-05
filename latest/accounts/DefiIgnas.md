@@ -1,171 +1,287 @@
-# @DefiIgnas — посты за 2026-12-04
+# @DefiIgnas — посты за 2026-12-05
 
-Всего: 20
+Всего: 30
 
-## 2026-12-03 07:33 UTC · ответ
+## 2026-12-04 12:53 UTC · цитата
 
-@Pledditor ‘ @grok is Luke still part of bitcoin core devs?
+@jadoodoo I'm sorry for the loss, truly.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 563  
-https://x.com/DefiIgnas/status/2128392133908594958
+But there were so many red flags it's hard to know where to start
 
-## 2026-12-03 07:51 UTC · ответ
+They scammed not just retail but all of their partners. 
 
-@grok @Pledditor good news
+https://t.co/7PGqJCgYfP
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 269  
-https://x.com/DefiIgnas/status/2128396740982374825
+❤ 24 · 🔁 1 · 💬 1 · цитат 0 · просмотров 4931  
+https://x.com/DefiIgnas/status/2128835130047226332
 
-## 2026-12-03 08:10 UTC · ответ
+## 2026-12-04 13:15 UTC · пост
 
-@mzeller lost access to gmail too?
+Ngl, I'm really disgusted by the crypto industry's treatment of the WLFI scam.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 718  
-https://x.com/DefiIgnas/status/2128401358596321706
+The red flags were ALL OVER THE PLACE.
 
-## 2026-12-03 08:17 UTC · ответ
+But too many CEXs and big names were too busy kissing Trump's ass to say anything publicly.
 
-@intocryptoast @mzeller just cancelled my subscription
+$TRUMP launched with 80% allocated to insiders. Coinbase, Kraken, Binance and OKX all listed for crypto natives to be exit liquidity.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 189  
-https://x.com/DefiIgnas/status/2128403113753137347
+WLFI is still most despicable because their original website listed Trump & his insider cartel as team members. now removed:
 
-## 2026-12-03 08:21 UTC · пост
+Hint, invest and maybe we get you some favors.
 
-Crypto investors becoming the first to join the permanent underclass due to AI
+WLFI smartly announced partnerships with Aave, Ethena and Ondo just for marketing clout but NONE of them happened.
 
-❤ 178 · 🔁 5 · 💬 31 · цитат 0 · просмотров 9976  
-https://x.com/DefiIgnas/status/2128404299604529315
+Worse, Trump cartel dumped LINK, AAVE, ENA, MOVE and ONDO which they received as 1) contributions for "strategic token reserve" (remember it?) and 2) sale for WLFI tokens
 
-## 2026-12-03 09:10 UTC · цитата
+AFAIK, none of these projects publicly commented on it.
 
-Algorand $ALGO is up 15% today because it transitioned to the post-quantum world. https://t.co/fhs88NPcO9 https://t.co/rseeFK48H5
+Bribing, I mean lobbying really helped us, but still sucking up to Trump while his family profits from our crypto natives is messed up.
 
-❤ 94 · 🔁 5 · 💬 19 · цитат 2 · просмотров 11222  
-https://x.com/DefiIgnas/status/2128416674290475495
+GENIUS passed, at least.
 
-## 2026-12-03 09:37 UTC · цитата
+But his crypto conflicts still became the main reason CLARITY failed.
 
-Maybe the guy just hates crypto idk https://t.co/0NfDD8JzPU
+Aren't you guys tired of being exit liquidity already?
 
-❤ 193 · 🔁 7 · 💬 13 · цитат 1 · просмотров 12470  
-https://x.com/DefiIgnas/status/2128423264221598154
+❤ 244 · 🔁 19 · 💬 30 · цитат 4 · просмотров 17685  
+https://x.com/DefiIgnas/status/2128840614263582787
 
-## 2026-12-03 09:37 UTC · ответ
+## 2026-12-04 13:16 UTC · цитата
 
-@JoestarCrypto But risk off sentiment affects all onchain assets
+Red flags were all over the place but the trade was "maybe they even scam up the token as well"?
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 146  
-https://x.com/DefiIgnas/status/2128423385130840427
+Nah, we are just exit liquidity https://t.co/eTdCliHZqE
 
-## 2026-12-03 09:47 UTC · цитата
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1317  
+https://x.com/DefiIgnas/status/2128840993407639944
 
-I've met quite a few perp traders and all of them are addicted to it. 
+## 2026-12-04 13:24 UTC · ответ
 
-They can't help themselves. Once they had a great trade and that sense of winning stuck to them.
+@TheDeFinvestor yep. we would pump 50% immediately if they found a creative solution to migrate them too
 
-But now as they get liquidated they sell whatever assets they have to try make it all back.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 354  
+https://x.com/DefiIgnas/status/2128842850347708474
 
-And get rekt again.
+## 2026-12-04 13:29 UTC · ответ
 
-$1B longs liquidated because you'd better risk it all instead of buying spot and waiting this out.
+@QwQiao that's why bitcoin is exciting again.
 
-❤ 51 · 🔁 1 · 💬 17 · цитат 0 · просмотров 7641  
-https://x.com/DefiIgnas/status/2128425839117107482
+The momentum is to upgrade to quantum but with it to finally future proof it.
 
-## 2026-12-03 09:57 UTC · ответ
+Another upgrade might happen a decade latter regarding 21m coins as mining gets expensive while fees cannot cover it.
 
-@lex_node we are at the "who shorted the market?" fud part. but he might have actually done it
+but one FUD at the time
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 396  
-https://x.com/DefiIgnas/status/2128428428886241674
+❤ 28 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2042  
+https://x.com/DefiIgnas/status/2128844039713669233
 
-## 2026-12-03 10:08 UTC · ответ
+## 2026-12-04 14:38 UTC · ответ
 
-@0xNairolf because btc has hardest path to migration
+@EvgenyGaevoy Thorchain will take those coins for sure to swap into ETH etc. will take years but continuous dump
 
-❤ 46 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3219  
-https://x.com/DefiIgnas/status/2128431251896107301
+❤ 30 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3411  
+https://x.com/DefiIgnas/status/2128861530297102795
 
-## 2026-12-03 10:09 UTC · ответ
+## 2026-12-04 15:04 UTC · ответ
 
-@0xNairolf old btc wallets selling
+@DeFi_Dad It's the price we paid for removing gensler (who woudl;ve been removed anyway), and having GENIUS act passed.
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 849  
-https://x.com/DefiIgnas/status/2128431402513531307
+was it worth it? i'd say probably not
 
-## 2026-12-03 10:59 UTC · ответ
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 399  
+https://x.com/DefiIgnas/status/2128867959477096904
 
-@seanlippel but it is a new sov
+## 2026-12-04 15:16 UTC · ответ
 
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 675  
-https://x.com/DefiIgnas/status/2128444072977170873
+@_jhunsaker WHO COULD'VE KNOWN? a president a scammer. fun world to live in
 
-## 2026-12-03 11:08 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 290  
+https://x.com/DefiIgnas/status/2128871059269034471
 
-@Pickle_cRypto thx i feel even more poor now
+## 2026-12-04 15:35 UTC · пост
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 293  
-https://x.com/DefiIgnas/status/2128446254174671183
+If not for airdrops, I'd be flat this cycle.
 
-## 2026-12-03 13:39 UTC · ответ
+Now airdrops are disappearing and easy money era is gone. 
 
-@SalsaTekila I hope 40k holds
+I need to step up my game but my first rule is being flat is a new up:
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 246  
-https://x.com/DefiIgnas/status/2128484311154499877
+preserve capital and deploy selectively in asymmetric potential assets:
 
-## 2026-12-03 14:55 UTC · ответ
+True (for prediction
 
-Repeat: no leverage https://t.co/kgyBHKxfJp
+❤ 91 · 🔁 2 · 💬 26 · цитат 0 · просмотров 11286  
+https://x.com/DefiIgnas/status/2128875895469244775
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 824  
-https://x.com/DefiIgnas/status/2128503469661204907
+## 2026-12-04 15:39 UTC · ответ
 
-## 2026-12-03 15:20 UTC · пост
+@PinkBrains_io @BNBCHAIN sexy one!
 
-Got a feeling we will close daily candle in green. 
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 240  
+https://x.com/DefiIgnas/status/2128876821626445860
 
-Alts leading BTC already. 
+## 2026-12-04 16:37 UTC · ответ
 
-Few headlines can match this FUD and bitcoiners got the message now: 
+@bjnpck example?
 
-they take Q- day seriously and the fud energizes them to ship. 
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 233  
+https://x.com/DefiIgnas/status/2128891398502113471
 
-Incentives are aligned to go back to building. 
+## 2026-12-04 17:12 UTC · пост
 
-And for KOLs like me to less fudding
+Pro vs Against freezing Satoshi coins camps:
 
-❤ 78 · 🔁 1 · 💬 18 · цитат 0 · просмотров 7918  
-https://x.com/DefiIgnas/status/2128509623124537618
+Pro freeze:
 
-## 2026-12-03 22:36 UTC · цитата
+- @saylor, Upgrade Bitcoin's security and keep lost coins permanently out of circulation. Reinforces scarcity.
 
-As a BTC holder, it’s exactly the communication I want to see. 
+- @lopp, Casa co-founder and BIP-361 co-author: Prefers freezing unmigrated coins to letting quantum
 
-See the urgency-&gt; gather forces &amp; ideas -&gt; execute. 
+❤ 318 · 🔁 22 · 💬 52 · цитат 16 · просмотров 45733  
+https://x.com/DefiIgnas/status/2128900174965579907
 
-Crypto will be ready for post-quantum future before tradfi. https://t.co/py1bopikF9
+## 2026-12-04 19:03 UTC · ответ
 
-❤ 100 · 🔁 3 · 💬 14 · цитат 0 · просмотров 6693  
-https://x.com/DefiIgnas/status/2128619356812689766
+@0xG00gly What price target?
 
-## 2026-12-03 23:23 UTC · пост
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 562  
+https://x.com/DefiIgnas/status/2128928182611104020
 
-Ai/quantum FUD is finally giving crypto something to look forward to:
+## 2026-12-04 19:29 UTC · ответ
 
-As we had ran out of narratives for majors…
+@andrewfenton @saylor @lopp satoshi is just one of possibly 'alive' coins
 
-But now every big bitcoin dev announcement might move the btc price. 
+imagine waking up from coma and then realizing your SoV btc is lost forever
 
-We’ve got more narratives to trade on.
+❤ 4 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1243  
+https://x.com/DefiIgnas/status/2128934764849533292
 
-❤ 75 · 🔁 2 · 💬 19 · цитат 1 · просмотров 7057  
-https://x.com/DefiIgnas/status/2128631193692487757
+## 2026-12-04 19:31 UTC · ответ
 
-## 2026-12-04 00:53 UTC · цитата
+@alphawifhat we dont bounce coz degens leverage long instead of buying spot.
 
-The hopium for btc: https://t.co/viJZRFr5eO
+they long with 10x leverage and get rekt when it dumps, taking btc price down together.
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1088  
-https://x.com/DefiIgnas/status/2128653822948266339
+❤ 15 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2209  
+https://x.com/DefiIgnas/status/2128935306938474641
+
+## 2026-12-04 19:33 UTC · ответ
+
+@adam3us gonna enter into the history, this one
+
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 547  
+https://x.com/DefiIgnas/status/2128935828516655492
+
+## 2026-12-04 19:37 UTC · ответ
+
+@etheraider we've seen like 69 bottoms signals already
+
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 503  
+https://x.com/DefiIgnas/status/2128936626890162405
+
+## 2026-12-04 19:39 UTC · ответ
+
+@andrewfenton @saylor @lopp Freezing someone's else BTC is theft
+
+❤ 42 · 🔁 3 · 💬 3 · цитат 1 · просмотров 3526  
+https://x.com/DefiIgnas/status/2128937301074120928
+
+## 2026-12-04 19:39 UTC · репост
+
+RT @DefiIgnas: @andrewfenton @saylor @lopp Freezing someone's else BTC is theft
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/DefiIgnas/status/2128937318614466867
+
+## 2026-12-04 20:04 UTC · ответ
+
+@0xG00gly Would be nice lol
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 168  
+https://x.com/DefiIgnas/status/2128943525043613941
+
+## 2026-12-04 21:07 UTC · пост
+
+3
+
+Lowest fear &amp; greed index score ever.
+
+Talking to frens in DMs and my personal feeling confirms it. 
+
+Never BTC future felt more uncertain than now. https://t.co/jtzkeNxBc8
+
+❤ 127 · 🔁 4 · 💬 17 · цитат 2 · просмотров 10131  
+https://x.com/DefiIgnas/status/2128959458935988607
+
+## 2026-12-04 21:11 UTC · ответ
+
+@SimonDixonTwitt Imagine if BTC was a DAO:
+
+Major token holders would decide to freeze or not Satoshi coins.
+
+Blackrock, Saylor, Coinbase, Binance etc., likely would vote to freeze it.
+
+Satoshi was smart not to have onchain governance
+
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1293  
+https://x.com/DefiIgnas/status/2128960343280156859
+
+## 2026-12-04 21:11 UTC · ответ
+
+@RuffRuffBitcoin welcome back!
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 340  
+https://x.com/DefiIgnas/status/2128960377497268368
+
+## 2026-12-04 21:25 UTC · ответ
+
+@DeFi_Dad tail emissions for bitcoin security is what would get you burnt on a stake in middle ages
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 366  
+https://x.com/DefiIgnas/status/2128963894408298972
+
+## 2026-12-04 22:41 UTC · ответ
+
+@TheEwansEffect tempting
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 235  
+https://x.com/DefiIgnas/status/2128983114454028306
+
+## 2026-12-04 22:49 UTC · пост
+
+It's not fun anymore.
+
+❤ 111 · 🔁 0 · 💬 16 · цитат 0 · просмотров 8606  
+https://x.com/DefiIgnas/status/2128985035290411121
+
+## 2026-12-04 22:57 UTC · ответ
+
+wait i thought eth and sol were going to be quantum resistant. https://t.co/gszXOh8lzB
+
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2122  
+https://x.com/DefiIgnas/status/2128987190969397538
+
+## 2026-12-04 23:09 UTC · ответ
+
+@donatasg_ insane
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 238  
+https://x.com/DefiIgnas/status/2128990223115694481
+
+## 2026-12-04 23:24 UTC · ответ
+
+@EvgenyGaevoy but perfect timing for End of Crypto funeral
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1020  
+https://x.com/DefiIgnas/status/2128993985071092217
+
+## 2026-12-05 01:20 UTC · репост
+
+RT @DefiIgnas: Ngl, I'm really disgusted by the crypto industry's treatment of the WLFI scam.
+
+The red flags were ALL OVER THE PLACE.
+
+But…
+
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/DefiIgnas/status/2129023145025909091

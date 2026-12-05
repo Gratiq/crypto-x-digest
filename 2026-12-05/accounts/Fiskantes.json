@@ -1,0 +1,502 @@
+[
+ {
+  "id": "2128794957456499151",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T10:14:03.000Z",
+  "text": "RT @HyperliquidX: Hyperliquid is transitioning to post-quantum cryptography. This is a top priority.\n\nThe Hyperliquid L1 has always been de…",
+  "url": "https://x.com/Fiskantes/status/2128794957456499151",
+  "likes": 0,
+  "retweets": 1242,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 608,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128757622732197970",
+   "text": "Hyperliquid is transitioning to post-quantum cryptography. This is a top priority.\n\nThe Hyperliquid L1 has always been designed with minimal cryptographic dependencies. This both reduces the surface area for attack and makes migration simpler. In particular, the Hyperliquid L1"
+  }
+ },
+ {
+  "id": "2128799753211175167",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-04T10:33:07.000Z",
+  "text": "I still remember when they called Zuckerberg after the Facebook data leaks\n\nThese old farts just want to scold, yell, and shake fists, there is nothing constructive about it, it's just public show https://t.co/cMwG62b0d2",
+  "url": "https://x.com/Fiskantes/status/2128799753211175167",
+  "likes": 26,
+  "retweets": 0,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 3210,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128555902256984205",
+   "text": "In America, top industrialist attend ritual where they sit in silence while low-paid actors take turns perform soliloquy, monologue, spoken word, slam poetry, dive bar stand-up comedy routine, pantomime, in order show reverence for mighty power of divinities of amateur theater. https://t.co/w22VNOk8Al"
+  }
+ },
+ {
+  "id": "2128805522132636113",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-04T10:56:02.000Z",
+  "text": "@coronaarboris 1. I am not living in US\n2. standard Democratic procedure + just fist shaking for public show - both can be true \n3. I have seen maybe 70% of it",
+  "url": "https://x.com/Fiskantes/status/2128805522132636113",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 84,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128802272461152649",
+   "text": "@Fiskantes I like Jensen, but I really can't see why you are whining about standard Democratic procedures. You should be happy that you live in country, where even succesfull enterpreneurs could be confronted (definitely not standard in most of the world). Have you seen the whole hearing or"
+  }
+ },
+ {
+  "id": "2128816439486267528",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-04T11:39:25.000Z",
+  "text": "I guess thats fair PoV to have. Turning politics into an entertaining reality show is something US is uniquely good at and maybe thats the advantage?\n\nI am just too cynical about it all to be able to celebrate something like this. I think the best thing a politician can do is nothing...\n\nAlso its clear from the past events around Nvidia that the real power is decided in the background and what comes to the front is precisely just the theatrics to entertain the masses and show them \"we are doing something\".",
+  "url": "https://x.com/Fiskantes/status/2128816439486267528",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 79,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128809327569899613",
+   "text": "@Fiskantes Then if you're from central europe, you should appreciate this hearing twice as much - the powerful rarely had to publicly answer for their decisions and explain themselves - here at least it happens live and on camera. And calling it “just a public show” is a bit superficial"
+  }
+ },
+ {
+  "id": "2128878636648251668",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-04T15:46:34.000Z",
+  "text": "@KyleSamani Flows from BTC to ZEC or vice versa, if you buy the thesis that ZEC is acting as a viable alternative to BTC",
+  "url": "https://x.com/Fiskantes/status/2128878636648251668",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1109,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128870490672390242",
+   "text": "In the last 12 months, % of ZEC that is shielded is flat-to-down\n\nwhat are the other data points that you can use to validate/invalidate the ZEC thesis? https://t.co/p5nUg5mVAg"
+  }
+ },
+ {
+  "id": "2128936107807048065",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T19:34:56.000Z",
+  "text": "RT @nic_carter: The adults are those running blockchains that saw this coming and made plans - ETH, SOL, ZEC to name a few \n\nAdam’s denial,…",
+  "url": "https://x.com/Fiskantes/status/2128936107807048065",
+  "likes": 0,
+  "retweets": 75,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 506,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128890808833134922",
+   "text": "The adults are those running blockchains that saw this coming and made plans - ETH, SOL, ZEC to name a few \n\nAdam’s denial, delay, and obfuscation is precisely why bitcoin is in this pickle. There is no one more responsible for bitcoin’s impotence and tardiness than Adam Back https://t.co/JbiMJ2aqxe"
+  }
+ },
+ {
+  "id": "2128952899103510787",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-04T20:41:39.000Z",
+  "text": "Can some AI solve biology and crack longevity instead of all this quantum nonsense?",
+  "url": "https://x.com/Fiskantes/status/2128952899103510787",
+  "likes": 22,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2861,
+  "bookmarks": 1
+ },
+ {
+  "id": "2128954889334075870",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-04T20:49:34.000Z",
+  "text": "@0xsmac I said longevity = living longer sir\n\n(also for the ai agents in the back who may read this)",
+  "url": "https://x.com/Fiskantes/status/2128954889334075870",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 211,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128954602657825125",
+   "text": "@Fiskantes fear mongering about new unconstrained bio weapon creation comes next 🫵"
+  }
+ },
+ {
+  "id": "2128956340261294520",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-04T20:55:20.000Z",
+  "text": "Great crypto migration o 2027:\n\nOne by one, protocols migrate to PQC and announce, and one by one they will pump, putting under pressure those who didn't migrate yet\n\nLot of volatility, lot of drama, lot of opportunities",
+  "url": "https://x.com/Fiskantes/status/2128956340261294520",
+  "likes": 44,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 3528,
+  "bookmarks": 7
+ },
+ {
+  "id": "2128962878455845362",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-04T21:21:19.000Z",
+  "text": "its kinda poetic really \n\nwe almost forgot what \"crypto\" in \"cryptocurrency\" stands for\n\nIt became synonym for some dumb memecoin casino\n\nnow it finally means something serious again",
+  "url": "https://x.com/Fiskantes/status/2128962878455845362",
+  "likes": 88,
+  "retweets": 4,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 4111,
+  "bookmarks": 2
+ },
+ {
+  "id": "2128990508882043330",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:11:06.000Z",
+  "text": "RT @nic_carter: Guys - there is no world in which Satoshi’s coins are recovered either quantumly or classically by an unknown attacker in a…",
+  "url": "https://x.com/Fiskantes/status/2128990508882043330",
+  "likes": 0,
+  "retweets": 107,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 427,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128989863412113609",
+   "text": "Guys - there is no world in which Satoshi’s coins are recovered either quantumly or classically by an unknown attacker in an uncontrolled manner. I can assure you, it will not happen. \n\nWhy? \n\nBecause the asset known as “Bitcoin” (ticker BTC) simply cannot tolerate that"
+  }
+ },
+ {
+  "id": "2128991393410666746",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:14:37.000Z",
+  "text": "RT @blockiosaurus: Wait so you're telling me Solana already has a PQ token program? Powered by @metaplex.\n\nShout out to @blueshift for the…",
+  "url": "https://x.com/Fiskantes/status/2128991393410666746",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 476,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128864580537352576",
+   "text": "Wait so you're telling me Solana already has a PQ token program? Powered by @metaplex.\n\nShout out to @blueshift for the utility site. https://t.co/SVOB8G5BKh"
+  }
+ },
+ {
+  "id": "2128993575505694814",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:23:17.000Z",
+  "text": "RT @goodalexander: I love how AI labs are like, we have 2 products\n\nOne, to unsafely use your computer without your permission\n\nThe second,…",
+  "url": "https://x.com/Fiskantes/status/2128993575505694814",
+  "likes": 0,
+  "retweets": 37,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 364,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128993494945374354",
+   "text": "I love how AI labs are like, we have 2 products\n\nOne, to unsafely use your computer without your permission\n\nThe second, to break all modern cryptography primitives and bring society back to the telegraph era"
+  }
+ },
+ {
+  "id": "2128995089511075894",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-04T23:29:18.000Z",
+  "text": "Nightmare mode difficulty mainnet launch lmao https://t.co/KYhNKBRY1e",
+  "url": "https://x.com/Fiskantes/status/2128995089511075894",
+  "likes": 11,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 3670,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128993872944767040",
+   "text": "Day 2 stats:\n\n68,304,641 requests for the day\nbusiest 5-minutes 1.45M orders\n\nVolume +164%\nOI +184%\nFees +136%\n\nLatency absolutely rock solid with p99 ~&lt;5ms\n\nDepth and tightness still improving across the board despite an absolutely insane day. \n\nWhat a market to launch into 😅 https://t.co/bGKhlHfwZt"
+  }
+ },
+ {
+  "id": "2128999433702678594",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:46:34.000Z",
+  "text": "RT @PrimordialAA: Zero and ATLAS will be PQ by February 5th. \n\nSnowman -&gt; Gingerbread hardfork scheduled for December 18th https://t.co/3Oq…",
+  "url": "https://x.com/Fiskantes/status/2128999433702678594",
+  "likes": 0,
+  "retweets": 25,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 382,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128998233129263198",
+   "text": "Zero and ATLAS will be PQ by February 5th. \n\nSnowman -&gt; Gingerbread hardfork scheduled for December 18th https://t.co/3OqF0fw2OS"
+  }
+ },
+ {
+  "id": "2129001171142521224",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-04T23:53:28.000Z",
+  "text": "RT @Fiskantes: So the biggest bounty for breaking crypto is 1M satoshi's coins, currently worth 50B USD\n\nOne practical way for BTC immune s…",
+  "url": "https://x.com/Fiskantes/status/2129001171142521224",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128572564305768949",
+   "text": "So the biggest bounty for breaking crypto is 1M satoshi's coins, currently worth 50B USD\n\nOne practical way for BTC immune system to protect itself is to decrease the bounty size for the attack to be less economic\n\nThe easiest way to decrease the bounty size is to drop price of"
+  }
+ },
+ {
+  "id": "2129001168512991713",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-04T23:53:28.000Z",
+  "text": "Bitcoin is successfully decreasing its attack surface 🫡 https://t.co/QH0cEk4ZuJ",
+  "url": "https://x.com/Fiskantes/status/2129001168512991713",
+  "likes": 18,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 3314,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128572564305768949",
+   "text": "So the biggest bounty for breaking crypto is 1M satoshi's coins, currently worth 50B USD\n\nOne practical way for BTC immune system to protect itself is to decrease the bounty size for the attack to be less economic\n\nThe easiest way to decrease the bounty size is to drop price of"
+  }
+ },
+ {
+  "id": "2129002495871447062",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-04T23:58:44.000Z",
+  "text": "TWAP from Being Totally Complacent coin to Zealously Efficient Cryptographers coin accelerates https://t.co/04z9RYQj7R",
+  "url": "https://x.com/Fiskantes/status/2129002495871447062",
+  "likes": 13,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1911,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128995799228964905",
+   "text": "Zcash barely moving \n\nwild https://t.co/obHyPHsQ33"
+  }
+ },
+ {
+  "id": "2129003511052476655",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-05T00:02:46.000Z",
+  "text": "RT @cypherpunk: Zcash is going post-quantum ASAP. https://t.co/yQIql7cdPG",
+  "url": "https://x.com/Fiskantes/status/2129003511052476655",
+  "likes": 0,
+  "retweets": 64,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 501,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128999865094971469",
+   "text": "Zcash is going post-quantum ASAP. https://t.co/yQIql7cdPG"
+  }
+ },
+ {
+  "id": "2129003789700981006",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-05T00:03:53.000Z",
+  "text": "FYI:\n\nBTC now stands for Being Totally Complacent https://t.co/ul11nC2Pi3",
+  "url": "https://x.com/Fiskantes/status/2129003789700981006",
+  "likes": 17,
+  "retweets": 1,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 2687,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128875330345521376",
+   "text": "There is no world where we, the users of Bitcoin, allow coins to be frozen.\n\nIt ain't happening."
+  }
+ },
+ {
+  "id": "2129004482189009225",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-05T00:06:38.000Z",
+  "text": "This is just a routine rotation right? https://t.co/dNfgJn1Ijy",
+  "url": "https://x.com/Fiskantes/status/2129004482189009225",
+  "likes": 13,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 3659,
+  "bookmarks": 4
+ },
+ {
+  "id": "2129008530728603944",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-05T00:22:43.000Z",
+  "text": "Sick villain arc tbh https://t.co/Z5brrZIYev",
+  "url": "https://x.com/Fiskantes/status/2129008530728603944",
+  "likes": 16,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2395,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129002853167431866",
+   "text": "Shkreli scam liquidated Trump guy and lost the world's most dangerous ppl billions. next run in prison will be sick I bet"
+  }
+ },
+ {
+  "id": "2129011681351127512",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-05T00:35:14.000Z",
+  "text": "@ilblackdragon Now do \"How to solve satoshi coins vulnerability\"",
+  "url": "https://x.com/Fiskantes/status/2129011681351127512",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1373,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129010346291875852",
+   "text": "How to make Bitcoin quantum ready now in 3 simple steps:\n - Fork bitcoin core repo\n - Add ML-DSA in SegWit, new soft-fork requires both Elliptic+PQC\n - Get exchanges &amp; custodians to adopt to protect their users\n\nThen lobby miners to switch to this fork."
+  }
+ },
+ {
+  "id": "2129012468873826405",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-05T00:38:22.000Z",
+  "text": "p(zoo) is surprisingly charming term https://t.co/1ilUBxrnbv",
+  "url": "https://x.com/Fiskantes/status/2129012468873826405",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1784,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128999039001915859",
+   "text": "I've resigned from my position as a researcher at OpenAI. My plan is to pursue Coevolution full-time. It pains me to say this, but I suspect we are on track for permanent human disempowerment, and I started to get the feeling that my work was no longer helping to make this less https://t.co/ncCtyXXHm1"
+  }
+ },
+ {
+  "id": "2129014124436681159",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-05T00:44:57.000Z",
+  "text": "RT @damskotrades: linkedin: just got promotion\n\ninstagram: christmas shopping\n\ntiktok: 5 things that make life better\n\ntwitter: P=BQP OPENA…",
+  "url": "https://x.com/Fiskantes/status/2129014124436681159",
+  "likes": 0,
+  "retweets": 816,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 456,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128975419034734936",
+   "text": "linkedin: just got promotion\n\ninstagram: christmas shopping\n\ntiktok: 5 things that make life better\n\ntwitter: P=BQP OPENAI QUANTUM SIMULATION BANKS DEAD BTC ZERO FREEZE SATOSHI’S COINS Q-DAY BROKEN ECC P-256 YOUR ENTIRE BLOODLINE IS FUCKED"
+  }
+ },
+ {
+  "id": "2129014131927974176",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-05T00:44:58.000Z",
+  "text": "RT @inversebrah: todays snapshot \n\nGIGABANGERS\n\nEVERYWHERE https://t.co/Etbf3rLbDy",
+  "url": "https://x.com/Fiskantes/status/2129014131927974176",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 419,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128993381678563549",
+   "text": "todays snapshot \n\nGIGABANGERS\n\nEVERYWHERE https://t.co/Etbf3rLbDy https://t.co/WUfLrtXQd6"
+  }
+ }
+]

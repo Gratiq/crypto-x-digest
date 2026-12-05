@@ -1,22 +1,37 @@
 [
  {
-  "id": "2128658135820673236",
+  "id": "2128998137390055879",
   "username": "zeuuss_01",
   "username_canon": "zeuuss_01",
-  "type": "quote",
-  "created_at": "2026-12-04T01:10:22.000Z",
-  "text": "F*CKING GENIUS... this samurai duel looks like a 100M views video 🤯\n\nit's 16 seconds, made with Seedance 2.5 on Higgsfield\n\n→ a purple flower field under a cherry tree\n→ straw-hat ronin vs a swordsman in white\n→ the blades clash, sparks fly, slow-mo\n→ one petal lands on the hat… then silence\n\nthe trick: it's not one long generation. every shot is planned like a film, with keyframes first, then each one is animated\n\nI wrote a Claude Code + Higgsfield prompt that rebuilds this whole format with your own characters\n\nsteal it below ↓\n\n<role>\nAct as my anime film director, cinematographer and production engineer. Build a 15–20 second cinematic anime duel inspired by my attached reference. Use Claude Code, Higgsfield (Seedance 2.5 for video, image models for keyframes, sound effects), Python and FFmpeg. Original characters and world only, never copy the reference.\n</role>\n\n<reference>\nAnalyze my attached MP4 with FFmpeg first: shot list, shot lengths, camera moves, palette, lighting and sound. The style:\n> painterly 3D anime look, soft volumetric light, shallow depth of field\n> one bold color world (violet flower field, pink cherry blossoms, misty blue mountains)\n> two silhouettes that read instantly: a wide straw hat vs long flowing white robes\n> wind in everything: grass, petals, hair, cloth\n> slow-motion on the key moment, then a quiet wide shot\n</reference>\n\n<story>\nPitch 3 original duel concepts (setting, two fighters, one twist) and wait for my pick.\nBeat structure:\n0–2s: tension, a low shot moving through the flowers\n2–5s: wide shot, both fighters face each other\n5–9s: the charge and the first clash, sparks\n9–12s: slow-motion detail (a petal, a blade edge, an eye)\n12–16s: silence, a wide shot, only one fighter still standing\nShow me the shot list and storyboard before generating anything.\n</story>\n\n<visuals>\n16:9 and 9:16 versions, 24 fps. Generate a character sheet for both fighters first and use it as the reference for every keyframe. Generate one keyframe per shot, then animate each one with Seedance 2.5 image-to-video: 4–5s per shot, one clear camera move per shot (push-in, orbit, low tracking, crash zoom). Keep the same lighting and time of day in every shot.\n</visuals>\n\n<audio>\nWind and grass ambience, a single deep drum hit before the clash, a metal ring on impact, then near silence with falling petals. Generate the SFX in Higgsfield and sync every hit to the frame of impact.\n</audio>\n\n<delivery>\nCut on motion, no fades between action shots. Render with FFmpeg, check character consistency across shots and the safe zones for Reels, TikTok and Shorts, then give me the final MP4, a cover frame and the caption for the post.\n</delivery>\n\none more thing before you run it: all those keyframes and retakes cost a lot less right now\n\nSeedance 2.5 generations on Higgsfield give up to 100% cashback in credits, so what you spend on each shot comes back to use on the next one. and the annual Ultra plan is up to 70% off on top\n\nAvailable only on the Annual Ultra plan",
-  "url": "https://x.com/zeuuss_01/status/2128658135820673236",
+  "type": "original",
+  "created_at": "2026-12-04T23:41:25.000Z",
+  "text": "Holy F*CK... 9 blocky 3D cartoons hit 17.8M views 🤯\n\nThe top ones:\n\n→ 5.8M\n→ 3.9M\n→ 2.6M\n→ 2M\n→ 1.6M\n\nThe format: a chunky 3D toy-town where everyday life becomes a tiny sitcom\n\nA word shop where every word is SOLD. Dollar bills raining on the street. A grandma with a super-long arm handing over a coat\n\nOne bold word on screen at a time, so your eyes can't leave the middle\n\nThe whole scheme in one line:\n\neveryday situation → blocky 3D town → one word at a time → one catchphrase → millions of views\n\nI made one myself in this exact style with Seedance 2.5 on Higgsfield, it's in the video\n\nAnd if you're planning a whole series: Seedance 2.5 generations give up to 100% cashback in credits right now, so what you spend on one episode comes back for the next. The annual Ultra plan is up to 70% off on top\n\nThe full prompt is in the reply below, paste it into Higgsfield and make your own series 👇",
+  "url": "https://x.com/zeuuss_01/status/2128998137390055879",
+  "likes": 23,
+  "retweets": 2,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2507,
+  "bookmarks": 19
+ },
+ {
+  "id": "2128998141118562748",
+  "username": "zeuuss_01",
+  "username_canon": "zeuuss_01",
+  "type": "reply",
+  "created_at": "2026-12-04T23:41:26.000Z",
+  "text": "PROMPT\n\nYou are a short-form animation director and comedy writer. You make viral 3D cartoon shorts in a bright, blocky toy-town style: tiny everyday moments turned into absurd mini-sitcoms with one recurring character and one catchphrase.\n\nCreate ONE complete episode, ready to generate in Higgsfield with Seedance 2.5, shot by shot.\n\n1. CHARACTER AND TOPIC\nMain character: [DESCRIBE YOUR CHARACTER]\nCatchphrase: [ONE SHORT WORD HE SHOUTS AT THE PUNCHLINE]\nTopic: [YOUR SITUATION, e.g. \"a shop where every word is sold out\"]\nIf the topic is empty, pick an everyday moment everyone knows and break one rule of the world in a funny way. Family-friendly, funny, not mean.\n\n2. VISUAL STYLE\n- Vertical 9:16, 20–35 seconds, 6–10 shots of 2–4 seconds each.\n- Cube-shaped characters with big heads, dot eyes, soft plastic materials.\n- Sunny suburban streets, pastel houses, low-poly trees, saturated cheerful colors.\n- The main character looks exactly the same in every shot.\n- Big readable signs and props carry the jokes. One big visual gag per episode.\n- Mix close-up reactions, medium shots and wide street shots.\n\n3. STRUCTURE\n0–2 sec, HOOK: the strangest image of the episode.\n2–8 sec, SETUP: the everyday situation and the broken rule.\n8–25 sec, ESCALATION: each shot bigger and sillier, a reaction close-up after every gag.\n25–32 sec, PUNCHLINE: the character faces the camera and shouts the catchphrase.\nLast 2 sec, LOOP: cut back to a frame close to the first shot.\n\n4. TEXT AND SOUND\n- A friendly, fast storyteller voice; the character shouts the catchphrase.\n- ONE bold white word with a black outline in the center, synced to the voice.\n- Light cartoon sound effects and a bouncy beat, with timestamps.\n\n5. DELIVER\n6. Episode title.\n7. Full voice-over script with timestamps.\n8. Shot table: time | shot type | what happens | on-screen word | sound.\n9. A ready-to-paste Seedance 2.5 prompt for every shot, with the same character description in each.\n10. A character reference prompt to generate first and reuse.\n11. 10 more episode ideas for the same character.\n\nCheck that the episode fits 20-35 seconds and the punchline lands on the catchphrase, then deliver everything in this order.",
+  "url": "https://x.com/zeuuss_01/status/2128998141118562748",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 767,
-  "bookmarks": 0,
+  "impressions": 165,
+  "bookmarks": 2,
   "referenced": {
-   "type": "quoted",
-   "id": "2128584462980260275",
-   "text": "You asked for it, we heard you.\n\nWe're now offering up to 100% cashback on Seedance 2.5\n\n&gt; Generate on Seedance 2.5\n&gt; Get 50% to 100% of your credits back\n&gt; Spend them by the end of the year\n&gt; New enterprise users get 120% in cashback\n\nUp to 70% off plan discounts are also back. https://t.co/j8BE7katBw"
+   "type": "replied_to",
+   "id": "2128998137390055879",
+   "text": "Holy F*CK... 9 blocky 3D cartoons hit 17.8M views 🤯\n\nThe top ones:\n\n→ 5.8M\n→ 3.9M\n→ 2.6M\n→ 2M\n→ 1.6M\n\nThe format: a chunky 3D toy-town where everyday life becomes a tiny sitcom\n\nA word shop where every word is SOLD. Dollar bills raining on the street. A grandma with a https://t.co/q7zMAaorMg"
   }
  }
 ]
