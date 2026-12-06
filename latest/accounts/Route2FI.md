@@ -1,59 +1,104 @@
-# @Route2FI — посты за 2026-12-05
+# @Route2FI — посты за 2026-12-06
 
-Всего: 7
+Всего: 13
 
-## 2026-12-04 15:02 UTC · пост
+## 2026-12-05 11:12 UTC · пост
 
-Since Oct 30:
--$7.7B net out of the Bitcoin ETFs
--BTC down 31%, from $77.2k to $52.9k
--Biggest outflow day was yesterday, Dec 3, at -$716M, right as the quantum fear hit
+A really rough few days for this industry.
 
-And it's not just because of one thing, tbh. Since $87k, we've had the Anthropic IPO pulling money into AI, https://t.co/QvV2yBisIs
+I hope all my friends are okay.
 
-❤ 360 · 🔁 1 · 💬 8 · цитат 0 · просмотров 17858  
-https://x.com/Route2FI/status/2128867489094185060
+❤ 99 · 🔁 0 · 💬 16 · цитат 0 · просмотров 10718  
+https://x.com/Route2FI/status/2129172065169072626
 
-## 2026-12-04 18:05 UTC · пост
+## 2026-12-05 12:14 UTC · пост
 
-$BTC $49,000 https://t.co/uDI1JeK3FU
+Good news: our portfolios are now quantum-resistant, because there's nothing left to steal
 
-❤ 70 · 🔁 1 · 💬 8 · цитат 1 · просмотров 8259  
-https://x.com/Route2FI/status/2128913620058648836
+❤ 487 · 🔁 36 · 💬 34 · цитат 2 · просмотров 20228  
+https://x.com/Route2FI/status/2129187629446918422
 
-## 2026-12-04 18:06 UTC · ответ
+## 2026-12-05 13:09 UTC · пост
 
-@alphawifhat do you look to buy on any level down there?
+I was in stocks during the COVID crash of 2020.
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4829  
-https://x.com/Route2FI/status/2128913911676334101
+So, to the people who lived through the crypto crash down to 4k back then. What felt worse? 
 
-## 2026-12-04 20:32 UTC · пост
+2020 or what we're seeing right now in 2026?
 
-Wow. This is capitulation.
+❤ 225 · 🔁 0 · 💬 124 · цитат 3 · просмотров 56246  
+https://x.com/Route2FI/status/2129201498462515273
 
-❤ 220 · 🔁 2 · 💬 23 · цитат 0 · просмотров 15772  
-https://x.com/Route2FI/status/2128950472069529884
+## 2026-12-05 13:15 UTC · пост
 
-## 2026-12-04 21:05 UTC · ответ
+The only thing that could be worse right now is if Hyperliquid got hacked and/or USDC/USDT depegs.
 
-@REIgillian You holding, G?
+❤ 186 · 🔁 1 · 💬 44 · цитат 1 · просмотров 21616  
+https://x.com/Route2FI/status/2129203126632620260
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 568  
-https://x.com/Route2FI/status/2128959021587804378
+## 2026-12-05 13:19 UTC · ответ
 
-## 2026-12-05 00:05 UTC · пост
+@boligbaronen yeah, real :(
 
-Wait, did we really hit $42k there? WTF
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 958  
+https://x.com/Route2FI/status/2129204004748226856
 
-❤ 140 · 🔁 0 · 💬 11 · цитат 1 · просмотров 13562  
-https://x.com/Route2FI/status/2129004172234088591
+## 2026-12-05 13:26 UTC · ответ
 
-## 2026-12-05 03:59 UTC · пост
+@DavideFi thanks for the input here
 
-Has it ever been lower? 
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4125  
+https://x.com/Route2FI/status/2129205769577116137
 
-We’re living through history here. https://t.co/iYCLq6UPV0
+## 2026-12-05 13:47 UTC · пост
 
-❤ 150 · 🔁 4 · 💬 12 · цитат 4 · просмотров 8516  
-https://x.com/Route2FI/status/2129063103111344525
+Think back to 2022 about how long time it took to create a bottom. Do we really need to rush here.
+
+❤ 86 · 🔁 1 · 💬 19 · цитат 0 · просмотров 13418  
+https://x.com/Route2FI/status/2129211184322666705
+
+## 2026-12-05 16:41 UTC · ответ
+
+@Cryptoski True that
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 990  
+https://x.com/Route2FI/status/2129254755964789199
+
+## 2026-12-05 17:11 UTC · пост
+
+How come Clavicular suddenly knows CT? https://t.co/srD6DMBp8w
+
+❤ 417 · 🔁 5 · 💬 51 · цитат 5 · просмотров 34028  
+https://x.com/Route2FI/status/2129262495949001044
+
+## 2026-12-05 18:21 UTC · ответ
+
+@web3_alina 😭
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 192  
+https://x.com/Route2FI/status/2129279910988726631
+
+## 2026-12-05 18:22 UTC · ответ
+
+@RenzoFinance 💪
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 270  
+https://x.com/Route2FI/status/2129280188320039422
+
+## 2026-12-05 18:50 UTC · ответ
+
+@serpinxbt Actually didn’t know that 💪
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1221  
+https://x.com/Route2FI/status/2129287331362353501
+
+## 2026-12-05 21:31 UTC · цитата
+
+Most chains are still at the planning stage on post-quantum rn. 
+
+NaoX is the other way around. Every transaction on their private mainnet has been signed with ML-DSA-87 since block one. That's NIST Level 5, the highest grade in the standard. 
+
+They’re upfront that finality still https://t.co/ojCLnxvgJX
+
+❤ 339 · 🔁 2 · 💬 4 · цитат 0 · просмотров 17181  
+https://x.com/Route2FI/status/2129327854076756401

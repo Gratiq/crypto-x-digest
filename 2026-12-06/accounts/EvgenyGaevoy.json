@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2129159084582817802",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-05T10:20:58.000Z",
+  "text": "RT @0xWenMoon: If P=BQP is true and P=NP is true,\n\nthen NP=BQNP is also true https://t.co/uRqAcnQTGL",
+  "url": "https://x.com/EvgenyGaevoy/status/2129159084582817802",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1448,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128954434608894437",
+   "text": "If P=BQP is true and P=NP is true,\n\nthen NP=BQNP is also true https://t.co/uRqAcnQTGL"
+  }
+ },
+ {
+  "id": "2129170965154201608",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-05T11:08:10.000Z",
+  "text": "RT @lawmaster: @TreeNewsFeed FYI after looking at it in depth, i’m very certain it’s mislabel and possibly the same miner that’s been movin…",
+  "url": "https://x.com/EvgenyGaevoy/status/2129170965154201608",
+  "likes": 0,
+  "retweets": 15,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1281,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129166961397633129",
+   "text": "@TreeNewsFeed FYI after looking at it in depth, i’m very certain it’s mislabel and possibly the same miner that’s been moving 50 BTC increments last few days https://t.co/Zs1HppLoud"
+  }
+ },
+ {
+  "id": "2129286325589152130",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-05T18:46:34.000Z",
+  "text": "RT @ivailoj: Given this is the official statement, why on earth would anyone call @MartinShkreli to tell him that they have made a fundamen…",
+  "url": "https://x.com/EvgenyGaevoy/status/2129286325589152130",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1325,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129279037822390381",
+   "text": "Given this is the official statement, why on earth would anyone call @MartinShkreli to tell him that they have made a fundamental discovery - this kind of stuff would usually be disclosed government or whatever is their process. \n\nSo if you think some random dude on the internet https://t.co/fKyUe2oPtp"
+  }
+ }
+]

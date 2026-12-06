@@ -1,85 +1,215 @@
-# @0xSammy — посты за 2026-12-05
+# @0xSammy — посты за 2026-12-06
 
-Всего: 10
+Всего: 26
 
-## 2026-12-04 07:56 UTC · репост
+## 2026-12-05 07:52 UTC · репост
 
-RT @0xSammy: Cloudflare’s CEO saying they’ve been briefed but can’t share the details is completely reckless vagueposting
+RT @cobie: https://t.co/BSW5hKtbBc
 
-Whatever sits be…
+❤ 0 · 🔁 1097 · 💬 0 · цитат 0 · просмотров 2232  
+https://x.com/0xSammy/status/2129121721848377349
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2128760419263435070
+## 2026-12-05 07:55 UTC · ответ
 
-## 2026-12-04 08:04 UTC · репост
+@OwariETH Yes but you need to add to fixed asset register and depreciate over its useful economic life
 
-RT @KhalaResearch: Cloudflare’s CEO is vagueposting about an encryption threat while urging everyone to upgrade
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 259  
+https://x.com/0xSammy/status/2129122390122606802
 
-Quite the way to remind pe…
+## 2026-12-05 08:21 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 3139  
-https://x.com/0xSammy/status/2128762235527053632
+@MartinShkreli You shilled your terminal in the opening line of the post
 
-## 2026-12-04 12:46 UTC · репост
+Why?
 
-RT @elonmusk: Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or…
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 554  
+https://x.com/0xSammy/status/2129129124430299518
 
-❤ 0 · 🔁 6325 · 💬 0 · цитат 0 · просмотров 1943  
-https://x.com/0xSammy/status/2128833323514593760
+## 2026-12-05 08:26 UTC · ответ
 
-## 2026-12-04 15:15 UTC · ответ
+If it’s a job where I’d learn invaluable skills then defo B
 
-@RuneCrypto_ 74k? What is this the Rupee?
+So much to learn from in person interactions, how to conduct yourself + the skills and knowledge compounded over 5 years at 55 hours a week would be invaluable 
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1543  
-https://x.com/0xSammy/status/2128870695895761124
+Same question at 35 after you’ve gained a lot of knowledge would be v different
 
-## 2026-12-04 16:56 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 297  
+https://x.com/0xSammy/status/2129130182069932499
 
-@clavicular This is embarrassing 
+## 2026-12-05 10:38 UTC · цитата
 
-Cmon broski slap the paid partner disclosure on
+Imagine if Arkham mislabelled this as Satoshi’s wallet 
 
-❤ 18 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2444  
-https://x.com/0xSammy/status/2128896165689360870
+bitcoin:native tanking off this as we speak https://t.co/mhGkYO24if
 
-## 2026-12-04 21:17 UTC · ответ
+❤ 55 · 🔁 1 · 💬 21 · цитат 0 · просмотров 9893  
+https://x.com/0xSammy/status/2129163542238581079
 
-@MartinShkreli On a 1-10 scale of cancer treatments being made freely available to the public what is this?
+## 2026-12-05 10:44 UTC · ответ
 
-❤ 12 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3769  
-https://x.com/0xSammy/status/2128961855221842330
+@decryptyX This is just nuts lmao
 
-## 2026-12-04 21:17 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 237  
+https://x.com/0xSammy/status/2129164972261585136
 
-@osf_rekt What flavour was the lolipop?
+## 2026-12-05 10:45 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 266  
-https://x.com/0xSammy/status/2128962032733233410
+And full reversal wtf? 
 
-## 2026-12-04 21:18 UTC · репост
+Was this fake news?
 
-RT @Deebs_DeFi: How to file an @SECGov tip on Cloudflare CEO Matthew Prince
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1150  
+https://x.com/0xSammy/status/2129165183293759610
 
-In &lt; 5 minutes
+## 2026-12-05 10:45 UTC · ответ
 
-Go to their Website→ Submit a Tip → I Accept.…
+@GrindingPoet Classic
 
-❤ 0 · 🔁 469 · 💬 0 · цитат 0 · просмотров 2527  
-https://x.com/0xSammy/status/2128962121220424072
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 231  
+https://x.com/0xSammy/status/2129165295071748607
 
-## 2026-12-04 21:58 UTC · ответ
+## 2026-12-05 10:46 UTC · ответ
 
-@Cointelegraph Ggwp Trump dog
+@OnlyZen_PK 😂😂
 
-Onto the next
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
+https://x.com/0xSammy/status/2129165423769981344
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1233  
-https://x.com/0xSammy/status/2128972342978281878
+## 2026-12-05 10:47 UTC · цитата
 
-## 2026-12-04 22:01 UTC · ответ
+Narrator: it was in fact a mislabel 
 
-@onchainmo Pls make the bias true
+ggwp https://t.co/UH4rdnr9Mm https://t.co/4zcWZO2k7o
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 310  
-https://x.com/0xSammy/status/2128972904025235769
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1310  
+https://x.com/0xSammy/status/2129165763516715153
+
+## 2026-12-05 10:47 UTC · ответ
+
+@Oxxyy13 Yeah lmao just saw this too
+
+Wild West out here
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 163  
+https://x.com/0xSammy/status/2129165863643201570
+
+## 2026-12-05 10:52 UTC · ответ
+
+@malewiczz Ayeee
+
+News dropped just now apparently 
+
+Classic dump and reversal
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 225  
+https://x.com/0xSammy/status/2129166920347680951
+
+## 2026-12-05 10:55 UTC · ответ
+
+@inversebrah Nuggets and fries and zero mention of the iconic Big Mac 
+
+Disgraceful, put some respec on the name
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 527  
+https://x.com/0xSammy/status/2129167658696290480
+
+## 2026-12-05 10:55 UTC · ответ
+
+@malewiczz “Hackers” getting creative
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 172  
+https://x.com/0xSammy/status/2129167867069284741
+
+## 2026-12-05 11:19 UTC · цитата
+
+… and the explanation; they were hacked to have a false label added?? https://t.co/0kQuXXSf7a
+
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 952  
+https://x.com/0xSammy/status/2129173853171544570
+
+## 2026-12-05 11:28 UTC · цитата
+
+Ok not mislabelled, but supposedly patoshi not satoshi… https://t.co/QkR3gN1h78
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 1 · просмотров 887  
+https://x.com/0xSammy/status/2129176128443023693
+
+## 2026-12-05 11:41 UTC · цитата
+
+@Deebs_DeFi Yeah noted, it was patoshi not satoshi
+
+Not mislabelled apparently https://t.co/60vR5YbGp0
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 219  
+https://x.com/0xSammy/status/2129179457885774099
+
+## 2026-12-05 14:20 UTC · ответ
+
+@clavicular @mert you forgot to remove:
+
+"I would respond with this:" from the top
+
+❤ 15 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1122  
+https://x.com/0xSammy/status/2129219258878185751
+
+## 2026-12-05 15:02 UTC · ответ
+
+@MustStopMurad @seedphrase Hmm?
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 476  
+https://x.com/0xSammy/status/2129230049442238890
+
+## 2026-12-05 15:37 UTC · ответ
+
+@dario_nakamoto cmon bro... open giga short with everything you have then move the coins &gt; simply get the 50 BTC in the first wallet
+
+❤ 15 · 🔁 0 · 💬 2 · цитат 0 · просмотров 8733  
+https://x.com/0xSammy/status/2129238646356320719
+
+## 2026-12-05 15:46 UTC · репост
+
+RT @tetsuoai: Cryptographers just sent a quantum-safe bitcoin transaction on mainnet.
+
+Ben Fisch of Yale and Benedikt Bünz of NYU executed…
+
+❤ 0 · 🔁 250 · 💬 0 · цитат 0 · просмотров 3067  
+https://x.com/0xSammy/status/2129240934596669607
+
+## 2026-12-05 17:03 UTC · ответ
+
+@Elpoormarto @dario_nakamoto One of many optionsx to do simultaneously
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 307  
+https://x.com/0xSammy/status/2129260322703999329
+
+## 2026-12-05 17:55 UTC · цитата
+
+So it was all a nothing burger?
+
+No doubt we're talking millions of years to hack standard encryption systems (down from billions) https://t.co/QmaKXYNEN5
+
+❤ 89 · 🔁 2 · 💬 17 · цитат 0 · просмотров 10379  
+https://x.com/0xSammy/status/2129273355887161796
+
+## 2026-12-05 18:34 UTC · ответ
+
+@office0x it owuld be more lucragive for them to hack exchanges, no?
+
+the moment that first 50 BTC from 1/2000 sastoshi wallets are hacked it'll send cascades making the cost to hack insane for the reward
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 403  
+https://x.com/0xSammy/status/2129283389073338447
+
+## 2026-12-05 21:32 UTC · ответ
+
+@ligmaballs_rn It is, but also not the overreactions made by many AI people seemed extreme
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 209  
+https://x.com/0xSammy/status/2129328055466311979
+
+## 2026-12-06 05:29 UTC · ответ
+
+@lokithebird 😭
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 122  
+https://x.com/0xSammy/status/2129448056256950592

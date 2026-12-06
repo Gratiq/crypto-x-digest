@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2129155202486071410",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "retweet",
+  "created_at": "2026-12-05T10:05:32.000Z",
+  "text": "RT @theempirepod: NEW ROUNDUP on crypto's quantum scare\n\nWe cover:\n– Big Tech &amp; NSA sound quantum alarm\n– Is Cloudflare the post-quantum wi…",
+  "url": "https://x.com/santiagoroel/status/2129155202486071410",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1416,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2128861884636069968",
+   "text": "NEW ROUNDUP on crypto's quantum scare\n\nWe cover:\n– Big Tech &amp; NSA sound quantum alarm\n– Is Cloudflare the post-quantum winner?\n– Will institutions still buy crypto?\n– Rune dumps his Sky tokens\n– Should $BTC fork &amp; more!\n\nTIMESTAMPS:\n00:00 Is Crypto Cooked?\n02:12 Big Tech Sounds https://t.co/mzDyvnLln2"
+  }
+ },
+ {
+  "id": "2129276108101353703",
+  "username": "santiagoroel",
+  "username_canon": "santiagoroel",
+  "type": "retweet",
+  "created_at": "2026-12-05T18:05:58.000Z",
+  "text": "RT @matthuang: Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...\n\nHere's…",
+  "url": "https://x.com/santiagoroel/status/2129276108101353703",
+  "likes": 0,
+  "retweets": 290,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1110,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129274509308088643",
+   "text": "Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...\n\nHere's my understanding based on what I know and have been briefed on:\n\n- Elliptic curve cryptography has new theoretical attacks that make it weaker than https://t.co/4l7bulIVMf"
+  }
+ }
+]

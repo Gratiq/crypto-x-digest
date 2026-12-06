@@ -1,204 +1,275 @@
-# @frankdegods — посты за 2026-12-05
+# @frankdegods — посты за 2026-12-06
 
-Всего: 24
+Всего: 36
 
-## 2026-12-04 15:48 UTC · репост
+## 2026-12-05 12:59 UTC · цитата
 
-RT @nic_carter: people say this stuff but Chaincode estimated that upgrading Bitcoin to PQC on a "short term contingency"  basis would take…
+“relative strength” but its just a one day pnd https://t.co/TPF4CLQynD
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 11678  
-https://x.com/frankdegods/status/2128879091784806448
+❤ 98 · 🔁 2 · 💬 15 · цитат 0 · просмотров 21278  
+https://x.com/frankdegods/status/2129199080513413184
 
-## 2026-12-04 15:57 UTC · пост
+## 2026-12-05 13:01 UTC · пост
 
-one of my favorite videos on crypto history
+all these guys like elon saying btc is fine but none of them buying lol
 
-recommend watching
+❤ 928 · 🔁 30 · 💬 151 · цитат 2 · просмотров 52674  
+https://x.com/frankdegods/status/2129199522890842450
 
-https://t.co/V4gGJQhTaX
+## 2026-12-05 13:15 UTC · пост
 
-❤ 313 · 🔁 17 · 💬 30 · цитат 1 · просмотров 44034  
-https://x.com/frankdegods/status/2128881396877853157
+ppl dont even care what the price of these coins are anymore
 
-## 2026-12-04 16:02 UTC · пост
+like if zec goes to $5 itll be fine cuz u could long it on 10x lev and if it goes to $7 ur rich
 
-its so over (-10%)
-were so back (+5%)
-its so over (-15%)
-were so back (+2%)
+❤ 1010 · 🔁 33 · 💬 76 · цитат 13 · просмотров 115226  
+https://x.com/frankdegods/status/2129203110958571669
 
-❤ 990 · 🔁 79 · 💬 158 · цитат 3 · просмотров 38515  
-https://x.com/frankdegods/status/2128882700115144795
+## 2026-12-05 13:40 UTC · ответ
 
-## 2026-12-04 16:02 UTC · ответ
+@0GAntD clav cooking icl
 
-@rasmr_eth its actually peak
+❤ 10 · 🔁 0 · 💬 7 · цитат 0 · просмотров 4347  
+https://x.com/frankdegods/status/2129209289176727941
 
-❤ 77 · 🔁 43 · 💬 58 · цитат 0 · просмотров 2857  
-https://x.com/frankdegods/status/2128882739889975591
+## 2026-12-05 13:42 UTC · репост
 
-## 2026-12-04 17:53 UTC · ответ
+RT @KumaCapxbt: This, retired OGs with hundreds of millions in the bank making people all in btc here when those OGs are probably bidding w…
 
-@Evan_ss6 generational set up, 2045 gonna be a movie 🔥
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 11688  
+https://x.com/frankdegods/status/2129209921023738241
 
-❤ 111 · 🔁 37 · 💬 46 · цитат 1 · просмотров 6569  
-https://x.com/frankdegods/status/2128910646091657434
+## 2026-12-05 13:43 UTC · ответ
 
-## 2026-12-04 18:11 UTC · пост
+@KumaCapxbt well said
 
-what price does BTC need to go to where motivated players can buy a lot for really cheap and bagwork it back to the highs?
+❤ 14 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2185  
+https://x.com/frankdegods/status/2129209949200752982
 
-❤ 745 · 🔁 20 · 💬 282 · цитат 12 · просмотров 97361  
-https://x.com/frankdegods/status/2128915133485531275
+## 2026-12-05 14:02 UTC · ответ
 
-## 2026-12-04 18:15 UTC · ответ
+@jackduval the single biggest problem in every form of trading will always be oversizing
 
-@stogolp yeah if saylor can buy a couple % why can't we?
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1157  
+https://x.com/frankdegods/status/2129214796793049448
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1231  
-https://x.com/frankdegods/status/2128916239972012329
+## 2026-12-05 14:05 UTC · репост
 
-## 2026-12-04 18:24 UTC · ответ
+RT @plur_daddy: This is exactly what ended up happening unfortunately. A slow drip of datapoints around existential risks accumulated and e…
 
-@rektmando both sides have valid points unfortunately
+❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 11576  
+https://x.com/frankdegods/status/2129215663105597827
 
-❤ 31 · 🔁 0 · 💬 4 · цитат 0 · просмотров 7864  
-https://x.com/frankdegods/status/2128918428421701743
+## 2026-12-05 16:05 UTC · ответ
 
-## 2026-12-04 19:39 UTC · ответ
+@tulipking it’s the altcoins that need to go really low but yeah btc leads the way i guess
 
-@kyle @fomo @kv4rl oh this feature is fire
+❤ 41 · 🔁 0 · 💬 11 · цитат 0 · просмотров 6106  
+https://x.com/frankdegods/status/2129245777398522305
 
-❤ 11 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1679  
-https://x.com/frankdegods/status/2128937260666249648
+## 2026-12-05 16:27 UTC · ответ
 
-## 2026-12-04 20:43 UTC · пост
+@udiWertheimer not true
 
-p=p https://t.co/6dWib0oHiy
+❤ 11 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2496  
+https://x.com/frankdegods/status/2129251249891500504
 
-❤ 507 · 🔁 5 · 💬 77 · цитат 2 · просмотров 43690  
-https://x.com/frankdegods/status/2128953351291191614
+## 2026-12-05 16:39 UTC · пост
 
-## 2026-12-04 20:47 UTC · ответ
+once you see that the only bull case in all markets is that price is down it’s impossible to unsee it
 
-@cozypront i have some nice ones but always wanted a rolex
+❤ 485 · 🔁 18 · 💬 91 · цитат 1 · просмотров 40184  
+https://x.com/frankdegods/status/2129254453618647504
 
-this one is cool, titanium rlx 42 2026
+## 2026-12-05 17:02 UTC · пост
 
-❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2440  
-https://x.com/frankdegods/status/2128954281571000376
+when price goes up it creates complacency
 
-## 2026-12-04 20:48 UTC · ответ
+only thing that accelerates consensus over inaction is panic. fight or flight.
 
-not really a crazy flex just wanted an excuse to post the caption
+so yes, it’s panic selling right now, but it’s funny how timelines only got accelerated after panic?
 
-❤ 24 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3397  
-https://x.com/frankdegods/status/2128954618562453933
+if price rebounds here do you think the satoshi coin
 
-## 2026-12-04 20:50 UTC · ответ
+❤ 489 · 🔁 23 · 💬 57 · цитат 8 · просмотров 50468  
+https://x.com/frankdegods/status/2129260242080821368
 
-@Ironwept45 2 buttons
+## 2026-12-05 17:05 UTC · ответ
 
-long or short
+@thokani i was making the case for quantum upgrades to become #1 priority in april/may
 
-just gotta click the right one
+it seemed to get some traction while price was bad
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1759  
-https://x.com/frankdegods/status/2128955066576969842
+then price pumped in the summer and everyone stopped caring until now
 
-## 2026-12-04 20:53 UTC · цитата
+❤ 14 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2322  
+https://x.com/frankdegods/status/2129260993155039680
 
-good habit that took me too long to learn
+## 2026-12-05 17:08 UTC · ответ
 
-1. close big trade
-2. buy some cool shit IRL
-3. start again with what you have left
+@dbdegn you say that now but if we go back above 50-60k now, people will just say it was fud, make fun of everyone that sold, look for alts to long, declare the bottom is in and everyone will be distracted once again, until the real problems arise at which point… too late
 
-much better than re-rolling profit into next trades and oversizing https://t.co/YZtTeTfmNl
+❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1714  
+https://x.com/frankdegods/status/2129261554411471196
 
-❤ 860 · 🔁 39 · 💬 61 · цитат 6 · просмотров 49521  
-https://x.com/frankdegods/status/2128955774898700422
+## 2026-12-05 17:11 UTC · пост
 
-## 2026-12-04 20:59 UTC · ответ
+the real risk to longing charts like these is getting liquidated and not being able to buy spot because the actual bottom won’t be a v-shape and none of us can survive the chop long time frame on leverage
 
-@davidonchainx a couple things: 
+❤ 464 · 🔁 20 · 💬 57 · цитат 5 · просмотров 36260  
+https://x.com/frankdegods/status/2129262285612802315
 
-a) redeposit &amp; try again
-b) find the people and products you love, figure out what skills you can build to get a job there
-c) build your own business
+## 2026-12-05 17:13 UTC · ответ
 
-❤ 16 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1525  
-https://x.com/frankdegods/status/2128957273339036056
+@newmoneypusher yeah the latter
 
-## 2026-12-04 20:59 UTC · ответ
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1518  
+https://x.com/frankdegods/status/2129262990201369048
 
-@Nullxnothing me too for way too long
+## 2026-12-05 17:15 UTC · ответ
 
-round trip &amp; blow up a couple times and you’re not skipping it
+@judethad good luck soldier 🫡
 
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1570  
-https://x.com/frankdegods/status/2128957488418754639
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2072  
+https://x.com/frankdegods/status/2129263400429781193
 
-## 2026-12-04 21:05 UTC · ответ
+## 2026-12-05 17:18 UTC · пост
 
-@Quantless_ bunch of shorts all over the place.
+i don’t hate saylor that much compared to what i see on this app
 
-just closed most recent one though, biggest in a while on BTC.
+but i think his lackadaisical approach to quantum is his biggest mistake
 
-trying to cope &amp; adjust to the fact i didn’t hold my 83k short by just shorting every bounce.
+not strc, not the ai slop posts, simply not capitalizing on his clear leadership role in btc to create consensus on solutions earlier on
 
-chopped too much trying to flip long everytime lol
+❤ 305 · 🔁 10 · 💬 48 · цитат 1 · просмотров 37036  
+https://x.com/frankdegods/status/2129264192637067515
 
-❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1258  
-https://x.com/frankdegods/status/2128958771942793535
+## 2026-12-05 17:27 UTC · ответ
 
-## 2026-12-04 21:06 UTC · ответ
+@udiWertheimer i like him more than i dislike him but its just this one key thing 
 
-@js4drew always pay taxes
+he failed to realize that he is the bully pulpit for btc and could have helped create a solution during a time of peace
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1525  
-https://x.com/frankdegods/status/2128959023881802131
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2462  
+https://x.com/frankdegods/status/2129266459469615459
 
-## 2026-12-04 22:51 UTC · пост
+## 2026-12-05 20:10 UTC · репост
 
-yeah wow
+RT @cornd0gman: my favorite frank tweet https://t.co/mJfR6XeySU
 
-❤ 337 · 🔁 8 · 💬 39 · цитат 1 · просмотров 27578  
-https://x.com/frankdegods/status/2128985539105722436
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 11071  
+https://x.com/frankdegods/status/2129307391418302505
 
-## 2026-12-04 23:07 UTC · пост
+## 2026-12-05 22:45 UTC · пост
 
-n
+more posts about how TL is dooming than actual doomposts
 
-❤ 321 · 🔁 11 · 💬 100 · цитат 3 · просмотров 34194  
-https://x.com/frankdegods/status/2128989648902873334
+❤ 141 · 🔁 3 · 💬 59 · цитат 0 · просмотров 17580  
+https://x.com/frankdegods/status/2129346414358745403
 
-## 2026-12-04 23:33 UTC · ответ
+## 2026-12-05 22:47 UTC · ответ
 
-@MartinShkreli why don't you buy then?
+@0xRenaissance isn't the biggest narrative for BTC that one day there will be hyperinflation?
 
-❤ 67 · 🔁 0 · 💬 9 · цитат 0 · просмотров 18004  
-https://x.com/frankdegods/status/2128996259012723106
+❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2734  
+https://x.com/frankdegods/status/2129346972591296622
 
-## 2026-12-05 00:10 UTC · пост
+## 2026-12-05 23:16 UTC · ответ
 
-bull cases
+@boxbox_32 thank you
 
--it's down a lot
+❤ 7 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1335  
+https://x.com/frankdegods/status/2129354240581669227
 
-❤ 658 · 🔁 28 · 💬 103 · цитат 5 · просмотров 36505  
-https://x.com/frankdegods/status/2129005465140900314
+## 2026-12-05 23:20 UTC · репост
 
-## 2026-12-05 00:25 UTC · ответ
+RT @frankdegods: wish they'd just hack satoshi's wallet already just get it over with
 
-@VladimirKovacs i mean buying 3btc for 100k... hard to pass that up right
+❤ 0 · 🔁 88 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/frankdegods/status/2129355329469042927
 
-❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1151  
-https://x.com/frankdegods/status/2129009330976637256
+## 2026-12-05 23:22 UTC · цитата
 
-## 2026-12-05 03:40 UTC · ответ
+replies are an interesting time capsule https://t.co/7eCRiXq5yI https://t.co/dBtKwPAXYi
 
-@KrutzkyTrades @fomo @kv4rl W
+❤ 107 · 🔁 0 · 💬 19 · цитат 1 · просмотров 22179  
+https://x.com/frankdegods/status/2129355769631949209
 
-❤ 13 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1683  
-https://x.com/frankdegods/status/2129058228440870962
+## 2026-12-05 23:28 UTC · репост
+
+RT @frankdegods: crypto bear market is basically when the dip keeps dipping until you run out of money then they nuke your last dollars ano…
+
+❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/frankdegods/status/2129357267346526645
+
+## 2026-12-05 23:33 UTC · цитата
+
+... https://t.co/Q1xjiJsXyW
+
+❤ 496 · 🔁 12 · 💬 34 · цитат 1 · просмотров 52433  
+https://x.com/frankdegods/status/2129358469681541421
+
+## 2026-12-05 23:56 UTC · ответ
+
+@imperooterxbt yeah stuff like that
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1097  
+https://x.com/frankdegods/status/2129364282638757933
+
+## 2026-12-06 00:11 UTC · репост
+
+RT @tofikyeah: https://t.co/sEln76G8RG
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 9152  
+https://x.com/frankdegods/status/2129368060129612173
+
+## 2026-12-06 00:11 UTC · ответ
+
+@tofikyeah lmao banger
+
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1193  
+https://x.com/frankdegods/status/2129368087380041811
+
+## 2026-12-06 06:27 UTC · цитата
+
+still feel good about this take here https://t.co/jjFgNxjTu1
+
+❤ 103 · 🔁 6 · 💬 32 · цитат 1 · просмотров 11958  
+https://x.com/frankdegods/status/2129462595572695300
+
+## 2026-12-06 06:32 UTC · репост
+
+RT @frankdegods: @Trade_IV it’s naive to think these things happen automatically 
+
+bitcoin is driven by social consensus and i hope it does…
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2  
+https://x.com/frankdegods/status/2129463865645674596
+
+## 2026-12-06 06:32 UTC · ответ
+
+@NeetOlympics checking in
+
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 646  
+https://x.com/frankdegods/status/2129464022520987876
+
+## 2026-12-06 06:34 UTC · ответ
+
+@piovincenzo_ 😁
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 529  
+https://x.com/frankdegods/status/2129464502727139814
+
+## 2026-12-06 06:40 UTC · ответ
+
+@0xRenaissance im saying these things trade based on terminal future outcomes
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 621  
+https://x.com/frankdegods/status/2129465864869044428
+
+## 2026-12-06 07:10 UTC · ответ
+
+@rasmr_eth he’s been bullposting
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 657  
+https://x.com/frankdegods/status/2129473595692785754

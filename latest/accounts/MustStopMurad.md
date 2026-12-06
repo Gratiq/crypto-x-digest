@@ -1,69 +1,77 @@
-# @MustStopMurad — посты за 2026-12-05
+# @MustStopMurad — посты за 2026-12-06
 
-Всего: 7
+Всего: 8
 
-## 2026-12-04 09:31 UTC · пост
+## 2026-12-05 09:26 UTC · репост
 
-This is my 4th cycle.
+RT @MarketMayhdxc7: Just hit a huge milestone of 75,000 $SPX tokens 
 
-Big flushes like this usually mean that we are close to the bottom.
+DCA is the way https://t.co/ubmE91FAMw
 
-❤ 3544 · 🔁 253 · 💬 226 · цитат 22 · просмотров 144749  
-https://x.com/MustStopMurad/status/2128784202443206846
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 24181  
+https://x.com/MustStopMurad/status/2129145485659459706
 
-## 2026-12-04 11:40 UTC · репост
+## 2026-12-05 10:40 UTC · репост
 
-RT @GrillapeTRW: Slowly then all
-At once #spx6000 flips art Basel 
+RT @aeontrux: i’m personally dcaing spx6900 like my life depends on it. 
 
-164 artists and visionaries are coming together to experience the congn…
+have never sold a single token. never stopped dcaing. and im taki…
 
-❤ 0 · 🔁 55 · 💬 0 · цитат 0 · просмотров 24185  
-https://x.com/MustStopMurad/status/2128816734383599899
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 23734  
+https://x.com/MustStopMurad/status/2129164098768117917
 
-## 2026-12-04 12:51 UTC · репост
+## 2026-12-05 11:32 UTC · ответ
 
-RT @Michael06470270: What generational opportunity today.  My dca of #SPX6900 was crazy today.  I never thought our family could stack SPX6…
+@seedphrase look into spx6900
 
-❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 23468  
-https://x.com/MustStopMurad/status/2128834695056199957
+❤ 400 · 🔁 27 · 💬 39 · цитат 2 · просмотров 27360  
+https://x.com/MustStopMurad/status/2129177107745968318
 
-## 2026-12-04 13:20 UTC · пост
+## 2026-12-05 11:44 UTC · репост
 
-“Be greedy when others are fearful.” — Warren Buffet.
+RT @Gon92Joseph: As of today, I have acquired 20 500 SPX6900 coins.
 
-❤ 2668 · 🔁 345 · 💬 144 · цитат 29 · просмотров 109388  
-https://x.com/MustStopMurad/status/2128841899247370353
+This is my 1st cycle in crypto &amp; I know you have to be Greedy when oth…
 
-## 2026-12-04 15:07 UTC · репост
+❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 23321  
+https://x.com/MustStopMurad/status/2129180064973525501
 
-RT @aeon21e8: some thoughts from the periphery of memecoin culture:
+## 2026-12-05 12:45 UTC · пост
 
-the memecoin sector has spent several years discovering which internet…
+This is a historic opportunity to buy Crypto.
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 22500  
-https://x.com/MustStopMurad/status/2128868840708935949
+❤ 2572 · 🔁 312 · 💬 272 · цитат 43 · просмотров 82669  
+https://x.com/MustStopMurad/status/2129195331850244515
 
-## 2026-12-04 16:22 UTC · пост
+## 2026-12-05 15:16 UTC · пост
 
-I’ve never felt more comfortable in crypto than I am now, knowing what I hold and who I hold it with
+" a computer that doesn't exist yet will kill bitcoin"
 
-❤ 1305 · 🔁 187 · 💬 171 · цитат 26 · просмотров 55094  
-https://x.com/MustStopMurad/status/2128887572088680501
+stupidest narrative of all time
 
-## 2026-12-04 19:34 UTC · пост
+Buy
 
-Crypto assets with 0 tech, 0 utility, 0 software will survive, thrive and *outperform* the rest through the AGI transition.
+❤ 6470 · 🔁 655 · 💬 300 · цитат 63 · просмотров 158838  
+https://x.com/MustStopMurad/status/2129233365278589371
 
-Why? 
+## 2026-12-05 18:24 UTC · пост
 
-Because if your value comes from tech/code/efficiency/optimality —> 220 IQ ai agents swarms will hyperoptimize all those use cases further and disrupt you
+spx6900 is the single best investment you can make in all of Crypto right now.
 
-The 170 IQ play is to bet big on assets whose value comes almost exclusively from Community, Mission, Memetics, Symbolism; assets who act as socio-cultural Schelling Points rather than Technical ones.
+Mark my words, bookmark and revisit this tweet in 3 years.
 
-Few.
+❤ 861 · 🔁 153 · 💬 134 · цитат 11 · просмотров 47347  
+https://x.com/MustStopMurad/status/2129280786562167142
 
-spx6900 forever.
+## 2026-12-05 23:08 UTC · пост
 
-❤ 647 · 🔁 136 · 💬 81 · цитат 11 · просмотров 44150  
-https://x.com/MustStopMurad/status/2128935939485339947
+Best Crypto Assets in the Post-AI, Post-Quantum World
+
+Join our Spaces Tomorrow Sunday (Dec 6) 2pm EST / 7pm UTC
+
+Set your reminder below👇
+
+ https://t.co/e8KkHF00C1
+
+❤ 230 · 🔁 75 · 💬 28 · цитат 0 · просмотров 26872  
+https://x.com/MustStopMurad/status/2129352240603316638

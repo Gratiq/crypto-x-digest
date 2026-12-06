@@ -1,22 +1,87 @@
 [
  {
-  "id": "2128847164130603445",
+  "id": "2129163383215903009",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "original",
+  "created_at": "2026-12-05T10:38:03.000Z",
+  "text": "I know today has been a terrible day for your HODL portfolio, but try to zoom out and look at the bigger picture.\n\nbitcoin:native https://t.co/gMY0Ch9o0z",
+  "url": "https://x.com/CryptoInsightsX/status/2129163383215903009",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 359,
+  "bookmarks": 0
+ },
+ {
+  "id": "2129171106338931001",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "original",
+  "created_at": "2026-12-05T11:08:44.000Z",
+  "text": "BREAKING: Over $4 BILLION in crypto positions have been liquidated in the past 24 hours, making it the 5th-largest liquidation event in crypto history.\n\nAbsolute carnage across the market!\n\nbitcoin:native https://t.co/hXf9ty8gfi",
+  "url": "https://x.com/CryptoInsightsX/status/2129171106338931001",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 180,
+  "bookmarks": 0
+ },
+ {
+  "id": "2129171400682602872",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "retweet",
+  "created_at": "2026-12-05T11:09:54.000Z",
+  "text": "RT @AutismCapital: We've broken the rainbow lines and are now in the trans lines. https://t.co/EELNU5l2tg",
+  "url": "https://x.com/CryptoInsightsX/status/2129171400682602872",
+  "likes": 0,
+  "retweets": 1153,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129002003422687628",
+   "text": "We've broken the rainbow lines and are now in the trans lines. https://t.co/EELNU5l2tg"
+  }
+ },
+ {
+  "id": "2129201327683309969",
   "username": "CryptoInsightsX",
   "username_canon": "CryptoInsightsX",
   "type": "quote",
-  "created_at": "2026-12-04T13:41:30.000Z",
-  "text": "Daily Market Overview: EXTREME FEAR\nDec 04, 2026\n\n #BTC price trades around $52K \n \nIn the past 24 hours, 181,343 traders(50.1% Long) liquidated. Total liquidations were $1.08B.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/LTRUHt7huk https://t.co/bhPxgRbNXk",
-  "url": "https://x.com/CryptoInsightsX/status/2128847164130603445",
-  "likes": 3,
+  "created_at": "2026-12-05T13:08:49.000Z",
+  "text": "Daily Market Overview: EXTREME FEAR\nDec 05, 2026\n\n #BTC price trades around $41K \n \nIn the past 24 hours, 579,371 traders(85.3% Long) liquidated. Total liquidations were $4.26B.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/x9x3pPZG6A https://t.co/mIkTPfjtaC",
+  "url": "https://x.com/CryptoInsightsX/status/2129201327683309969",
+  "likes": 1,
   "retweets": 0,
-  "replies": 1,
+  "replies": 0,
   "quotes": 0,
-  "impressions": 218,
+  "impressions": 195,
   "bookmarks": 0,
   "referenced": {
    "type": "quoted",
-   "id": "2128364510084051213",
-   "text": "Daily Market Overview: EXTREME FEAR\nDec 03, 2026\n\n #BTC price trades around $57K \n \nIn the past 24 hours, 101,934 traders(76.5% Long) liquidated. Total liquidations were $474.91M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/Gf1bZYlz0V https://t.co/qknP0PTxE2"
+   "id": "2128847164130603445",
+   "text": "Daily Market Overview: EXTREME FEAR\nDec 04, 2026\n\n #BTC price trades around $52K \n \nIn the past 24 hours, 181,343 traders(50.1% Long) liquidated. Total liquidations were $1.08B.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/LTRUHt7huk https://t.co/bhPxgRbNXk"
   }
+ },
+ {
+  "id": "2129201842987164067",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "original",
+  "created_at": "2026-12-05T13:10:52.000Z",
+  "text": "Bitcoin will come back stronger and more aggressive than ever.\n\nMark my words. 🔥\n\nbitcoin:native  https://t.co/NW2hj0wNol",
+  "url": "https://x.com/CryptoInsightsX/status/2129201842987164067",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 935,
+  "bookmarks": 1
  }
 ]

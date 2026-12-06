@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2129137675651145914",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "retweet",
+  "created_at": "2026-12-05T08:55:53.000Z",
+  "text": "RT @cobie: https://t.co/BSW5hKtbBc",
+  "url": "https://x.com/CryptoKaleo/status/2129137675651145914",
+  "likes": 0,
+  "retweets": 1097,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9075,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129105004879568918",
+   "text": "https://t.co/BSW5hKtbBc"
+  }
+ },
+ {
+  "id": "2129234089173819725",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "retweet",
+  "created_at": "2026-12-05T15:19:00.000Z",
+  "text": "RT @bitschmidty: In the interest of clarity\n\nBitcoin Core developers are working on proposals for a soft fork protocol change to add hash b…",
+  "url": "https://x.com/CryptoKaleo/status/2129234089173819725",
+  "likes": 0,
+  "retweets": 412,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10873,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129209742333779982",
+   "text": "In the interest of clarity\n\nBitcoin Core developers are working on proposals for a soft fork protocol change to add hash based signatures in Bitcoin.\n\nNone of this work includes plans to freeze unmigrated coins."
+  }
+ },
+ {
+  "id": "2129299866618573151",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "quote",
+  "created_at": "2026-12-05T19:40:23.000Z",
+  "text": "#Bitcoin / $BTC \n\nThey've tried to kill Bitcoin since the day it was launched.\n\nThey've claimed they have hundreds of times already.\n\nDespite all that, it's still here, and the industry has only gotten stronger.\n\nOnce again they're claiming Bitcoin is dead, and once again they'll https://t.co/53vdJCwwvq https://t.co/B8QgEXaU6H",
+  "url": "https://x.com/CryptoKaleo/status/2129299866618573151",
+  "likes": 356,
+  "retweets": 24,
+  "replies": 48,
+  "quotes": 1,
+  "impressions": 36490,
+  "bookmarks": 18,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129252017617191381",
+   "text": "BREAKING: Our traders forecast Bitcoin will crash to $35,000 this year https://t.co/GAE3kAoh09"
+  }
+ },
+ {
+  "id": "2129443155053355309",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-06T05:09:45.000Z",
+  "text": "@ThinkingUSD Do it @elonmusk",
+  "url": "https://x.com/CryptoKaleo/status/2129443155053355309",
+  "likes": 40,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2414,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129346830085312522",
+   "text": "Elon has a very interesting trade. SpaceX trades at a very high multiple. SpaceX already has plans to merge with Tesla so it’s a larger weighting in passive index flows.\n\nWhy doesn’t he buy $MSTR? It’s public company with fiduciary duty to it’s shareholders. It’s trading under"
+  }
+ }
+]

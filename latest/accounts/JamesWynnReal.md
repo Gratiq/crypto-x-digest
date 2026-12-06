@@ -1,183 +1,265 @@
-# @JamesWynnReal — посты за 2026-12-05
+# @JamesWynnReal — посты за 2026-12-06
 
-Всего: 20
+Всего: 30
 
-## 2026-12-04 07:52 UTC · пост
+## 2026-12-05 07:42 UTC · цитата
 
-Are we ready to go again?
+Why do crypto / x / humans always love to pull and glorify people’s downfalls?
  
-https://t.co/eouRxyxe97
-
-❤ 17 · 🔁 1 · 💬 8 · цитат 0 · просмотров 29950  
-https://x.com/JamesWynnReal/status/2128759298134364355
-
-## 2026-12-04 07:55 UTC · пост
-
-Paradigm shift 
+He’s a top class trader. Makes one mistake and you all go and jump on him.
  
-AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump
+NO trader is correct 100% of the time, its mathematically impossible.
  
-$SBTC
-
-❤ 8 · 🔁 0 · 💬 4 · цитат 2 · просмотров 29734  
-https://x.com/JamesWynnReal/status/2128760116673749466
-
-## 2026-12-04 07:56 UTC · цитата
-
-Shut your mouth you slimy cunt. https://t.co/OpGkh0kW1A
-
-❤ 375 · 🔁 12 · 💬 60 · цитат 0 · просмотров 114314  
-https://x.com/JamesWynnReal/status/2128760237511594281
-
-## 2026-12-04 09:35 UTC · пост
-
-https://t.co/eouRxyxe97
+I didn’t agree with his longs at 60, but i dont ride the hate wave for views, he’s top 100 in this space and has made huge trades while going against the heard.
  
-still ultra early
+🫡
 
-❤ 12 · 🔁 1 · 💬 6 · цитат 0 · просмотров 29831  
-https://x.com/JamesWynnReal/status/2128785180357988556
+❤ 374 · 🔁 8 · 💬 121 · цитат 1 · просмотров 76060  
+https://x.com/JamesWynnReal/status/2129119217056170434
 
-## 2026-12-04 09:36 UTC · пост
+## 2026-12-05 07:44 UTC · ответ
 
-AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump
+@crypto_bitlord7 timing is everything
 
-❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 31477  
-https://x.com/JamesWynnReal/status/2128785398482743395
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1566  
+https://x.com/JamesWynnReal/status/2129119800341443034
 
-## 2026-12-04 09:43 UTC · пост
+## 2026-12-05 07:45 UTC · ответ
 
-I think its slowly becoming apparent in the meme sector just how good this is.
+@k0k1eth ❤️ u
+
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2553  
+https://x.com/JamesWynnReal/status/2129119945732853926
+
+## 2026-12-05 08:16 UTC · пост
+
+https://t.co/z18KzmT6w4
+
+❤ 12 · 🔁 2 · 💬 5 · цитат 0 · просмотров 20945  
+https://x.com/JamesWynnReal/status/2129127756764242316
+
+## 2026-12-05 09:53 UTC · пост
+
+https://t.co/z18KzmT6w4
  
-https://t.co/eouRxyxe97
+Huge play. Pegged to $BTC as well. Definitely the meta right now that could do big numbers
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 32125  
-https://x.com/JamesWynnReal/status/2128787387086159964
+❤ 9 · 🔁 3 · 💬 5 · цитат 0 · просмотров 18039  
+https://x.com/JamesWynnReal/status/2129152222567297121
 
-## 2026-12-04 09:44 UTC · цитата
+## 2026-12-05 09:53 UTC · репост
 
-You would say this… https://t.co/c675wIecAj
+RT @Jeremybtc: Crypto was so much more fun when james wynn was the main character
 
-❤ 30 · 🔁 1 · 💬 6 · цитат 0 · просмотров 39783  
-https://x.com/JamesWynnReal/status/2128787449291956382
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 14033  
+https://x.com/JamesWynnReal/status/2129152272542363908
 
-## 2026-12-04 09:45 UTC · пост
+## 2026-12-05 09:54 UTC · ответ
 
-Bitcoin is old tech, XMR and $SBTC is newly developed 
- 
-AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump
- 
-https://t.co/eouRxyxe97
+@Jeremybtc Mashallah
 
-❤ 12 · 🔁 0 · 💬 5 · цитат 1 · просмотров 42720  
-https://x.com/JamesWynnReal/status/2128787827827876143
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1527  
+https://x.com/JamesWynnReal/status/2129152312799375699
 
-## 2026-12-04 09:50 UTC · пост
+## 2026-12-05 10:03 UTC · пост
 
-Not if but when Satoshi’s wallets are compromised, how low will BTC go?
- 
-I love Bitcoin but times have changed. Don’t stay stuck in the mud.
- 
-AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump
-
-❤ 94 · 🔁 3 · 💬 26 · цитат 1 · просмотров 62047  
-https://x.com/JamesWynnReal/status/2128788999640596930
-
-## 2026-12-04 09:51 UTC · цитата
-
-I said 48-50k at 126. Everyone laughed.
- 
-Saylor will be liquidated whether it is deliberate or not.
- 
-ALL MONEY WILL FLOW TO ETH. https://t.co/Jlj5zLP6I9
-
-❤ 906 · 🔁 34 · 💬 111 · цитат 6 · просмотров 159058  
-https://x.com/JamesWynnReal/status/2128789304675881176
-
-## 2026-12-04 10:01 UTC · пост
-
-I was right, don’t take that away from me https://t.co/XnpefliDAY
-
-❤ 308 · 🔁 7 · 💬 44 · цитат 5 · просмотров 91347  
-https://x.com/JamesWynnReal/status/2128791675413909853
-
-## 2026-12-04 10:12 UTC · пост
-
-i want to keep $sbtc running
- 
-AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump
-
-❤ 42 · 🔁 0 · 💬 17 · цитат 2 · просмотров 67353  
-https://x.com/JamesWynnReal/status/2128794522574610744
-
-## 2026-12-04 10:15 UTC · пост
-
-https://t.co/eouRxyxe97
-
-❤ 25 · 🔁 0 · 💬 4 · цитат 0 · просмотров 70039  
-https://x.com/JamesWynnReal/status/2128795215066812577
-
-## 2026-12-04 10:15 UTC · репост
-
-RT @MMCrypto: BITCOIN 15min DESCENDING TRIANGLE BREAK WITHIN 6 HOURS 👇 https://t.co/nl56AEMO6p
-
-❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 12776  
-https://x.com/JamesWynnReal/status/2128795258163257347
-
-## 2026-12-04 12:53 UTC · пост
-
-Unleash the the bulls.
-
-https://t.co/eouRxyxe97
-
-❤ 32 · 🔁 0 · 💬 7 · цитат 0 · просмотров 74422  
-https://x.com/JamesWynnReal/status/2128834976104038603
-
-## 2026-12-04 12:55 UTC · пост
-
-$SBTC 
-
-AMVYqQ9Yp74i3DcENBXS6B1Wwauk2dToUayEKZkYpump
-
-❤ 66 · 🔁 2 · 💬 63 · цитат 4 · просмотров 166735  
-https://x.com/JamesWynnReal/status/2128835480078909827
-
-## 2026-12-05 05:06 UTC · пост
-
-SafeMoon huge potential with the current meta right now around BTC / AI / Cryptography
+I don’t really trade meme coins. It’s shit or bust. Moon or dust. Valhalla or back to the trenches.
  
 https://t.co/z18KzmT6w4
 
-❤ 17 · 🔁 0 · 💬 10 · цитат 0 · просмотров 16654  
-https://x.com/JamesWynnReal/status/2129079896760832005
+❤ 21 · 🔁 0 · 💬 13 · цитат 0 · просмотров 18695  
+https://x.com/JamesWynnReal/status/2129154617976242255
 
-## 2026-12-05 05:59 UTC · пост
+## 2026-12-05 10:03 UTC · цитата
 
-Safemoon: GENERATIONAL PLAY?
+Bring back James Wynn as main character https://t.co/UkdzNbvU2S
+
+❤ 81 · 🔁 4 · 💬 14 · цитат 4 · просмотров 27430  
+https://x.com/JamesWynnReal/status/2129154787132498112
+
+## 2026-12-05 10:11 UTC · цитата
+
+And James Wynn is the main character again.
+ 
+Praise be to Allah! https://t.co/PVzzUAECQE
+
+❤ 102 · 🔁 3 · 💬 24 · цитат 1 · просмотров 27712  
+https://x.com/JamesWynnReal/status/2129156654512128254
+
+## 2026-12-05 10:11 UTC · репост
+
+RT @CryptoReviewing: James Wynn turned $8,524 into $84 MILLION.
+
+Today his account is worth $0.00.
+
+And that's not even the worst part.
+
+Ap…
+
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 13746  
+https://x.com/JamesWynnReal/status/2129156826176626776
+
+## 2026-12-05 10:13 UTC · цитата
+
+I think the main character is coming back
+ 
+Lmao. Thanks guys https://t.co/dNieKbG1Bz
+
+❤ 84 · 🔁 5 · 💬 11 · цитат 1 · просмотров 33236  
+https://x.com/JamesWynnReal/status/2129157245053391312
+
+## 2026-12-05 10:15 UTC · цитата
+
+One of the most smartest and obvious posts I’ve ever seen. Of course I did! https://t.co/f06hDwlP8n
+
+❤ 112 · 🔁 4 · 💬 38 · цитат 1 · просмотров 55443  
+https://x.com/JamesWynnReal/status/2129157638466556399
+
+## 2026-12-05 10:22 UTC · цитата
+
+On top of this I make $30-100k a month from affiliate income
+ 
+Excluding RWA like real estate, gold, bonds, shareholder dividends.
+ 
+- Wynn https://t.co/f06hDwlP8n
+
+❤ 118 · 🔁 1 · 💬 61 · цитат 2 · просмотров 47818  
+https://x.com/JamesWynnReal/status/2129159531532018066
+
+## 2026-12-05 10:54 UTC · пост
+
+If Michael Saylor goes bust, he goes jail for life. Do you understand?
+
+❤ 441 · 🔁 9 · 💬 78 · цитат 3 · просмотров 70912  
+https://x.com/JamesWynnReal/status/2129167489208811706
+
+## 2026-12-05 11:17 UTC · пост
+
+https://t.co/z18KzmSyGw
+
+❤ 10 · 🔁 2 · 💬 5 · цитат 0 · просмотров 19899  
+https://x.com/JamesWynnReal/status/2129173323699347680
+
+## 2026-12-05 11:37 UTC · пост
+
+https://t.co/fYK9BQytVM https://t.co/wRgJgqWYt0
+
+❤ 19 · 🔁 4 · 💬 6 · цитат 0 · просмотров 22442  
+https://x.com/JamesWynnReal/status/2129178415764996322
+
+## 2026-12-05 11:46 UTC · репост
+
+RT @JamesWynnReal: https://t.co/fYK9BQytVM https://t.co/wRgJgqWYt0
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2129180734166569072
+
+## 2026-12-05 12:02 UTC · ответ
+
+You are correct. But I have been thru 3x bull runs, and Bitcoin has never been thru AI, WW3, Cold War, Wallets being hacked, banks being hacked etc.
+ 
+I’m pro btc, this is a great time to buy even if btc went to 5 or 10k. becuse we don’t know.
+ 
+it’ll upgrade and those that stood strong will be the winners, btc will upgrde. but there is no disputing the fact dead wallets can/will be hacked, unless bitcoin goes against what it was built for.
+
+❤ 27 · 🔁 1 · 💬 1 · цитат 0 · просмотров 19180  
+https://x.com/JamesWynnReal/status/2129184652418281819
+
+## 2026-12-05 12:11 UTC · цитата
+
+When I sat round with Tate we argued if btc would keep up with AI / Cryptography.
+ 
+I said publicly at 126, we will visit 45. And props to tate, he said 26k. he was right. and tbh its v likely going lower at this point.
+ 
+AI’s speed is un comprehend able. Either way we both won.  Weeks before his arrest we was laughing at @saylor a public degenerate who has lost the American TradFi retail.. BILLIONS..
+
+❤ 165 · 🔁 16 · 💬 35 · цитат 0 · просмотров 73982  
+https://x.com/JamesWynnReal/status/2129186934987837621
+
+## 2026-12-05 12:17 UTC · ответ
+
+@MMCrypto Correct!
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2170  
+https://x.com/JamesWynnReal/status/2129188350867410952
+
+## 2026-12-05 12:18 UTC · цитата
+
+Correct and @grok is wrong so much its a joke, @elonmusk sort it because grok is flowing with majority vs . truth https://t.co/DefxzlLz0B
+
+❤ 37 · 🔁 1 · 💬 2 · цитат 0 · просмотров 29248  
+https://x.com/JamesWynnReal/status/2129188716816294321
+
+## 2026-12-05 12:20 UTC · пост
+
+but thru this link:
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13886  
+https://x.com/JamesWynnReal/status/2129189142370386145
+
+## 2026-12-05 12:20 UTC · пост
+
+but thru this link:
+ 
+https://t.co/fYK9BQytVM
+
+❤ 12 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12635  
+https://x.com/JamesWynnReal/status/2129189195432579081
+
+## 2026-12-05 12:39 UTC · пост
+
+3L11FtVGQ5Wtn6iZnnuwLTToPbNZ2Fnmutwd8X62pump
+
+❤ 24 · 🔁 4 · 💬 24 · цитат 1 · просмотров 25236  
+https://x.com/JamesWynnReal/status/2129193954084266474
+
+## 2026-12-05 12:59 UTC · репост
+
+RT @JamesWynnReal: Safemoon: GENERATIONAL PLAY?
  
 $60k market cap. My prediction $250m - $1 Bn
  
 $60k - $6m = 100x
 $60k - $60m = 1000x
-$60k - $600m = 10,000x
+$60k…
+
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2129198909197340875
+
+## 2026-12-05 13:02 UTC · пост
+
+you know when bitcoin is fucked when its going down to levels no one expected.
  
-Could be a generational play considering the meta right, it’s also paired with $BTC and with everything going on right now with BTC price, https://t.co/Z1Asxq4z5j
-
-❤ 30 · 🔁 3 · 💬 29 · цитат 0 · просмотров 20231  
-https://x.com/JamesWynnReal/status/2129093235012497907
-
-## 2026-12-05 06:23 UTC · ответ
-
-@CrashiusClay69 Lmao so true 😭😂😂
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1030  
-https://x.com/JamesWynnReal/status/2129099401025196514
-
-## 2026-12-05 06:39 UTC · пост
-
-A bag of sand (grand) is now a lot. Good gut feeling on this one 🙏
+$safemoon is the main meta/narra pegged to btc.
  
-https://t.co/z18KzmT6w4 https://t.co/WgQsrt0j0O
+E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump
+ 
+it has the irony and meme factor. This isn’t a neccessity not a gamble. I hope the devs come thru
 
-❤ 15 · 🔁 1 · 💬 14 · цитат 2 · просмотров 11902  
-https://x.com/JamesWynnReal/status/2129103376495661101
+❤ 47 · 🔁 10 · 💬 25 · цитат 1 · просмотров 29502  
+https://x.com/JamesWynnReal/status/2129199683121623065
+
+## 2026-12-05 14:08 UTC · репост
+
+RT @MMCrypto: Woops Bitcoin just printed another $3’000 candle on the 15min.
+
+What’s going on there!? 🤣
+
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 12143  
+https://x.com/JamesWynnReal/status/2129216262685270092
+
+## 2026-12-05 14:14 UTC · репост
+
+RT @Cobratate: BITCOIN IS GOING TO $27,000 https://t.co/wnEyXtuPcG
+
+❤ 0 · 🔁 1109 · 💬 0 · цитат 0 · просмотров 11740  
+https://x.com/JamesWynnReal/status/2129217845204533712
+
+## 2026-12-05 14:40 UTC · пост
+
+https://t.co/z18KzmT6w4
+ 
+E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump
+
+❤ 16 · 🔁 3 · 💬 8 · цитат 0 · просмотров 20042  
+https://x.com/JamesWynnReal/status/2129224512797589697

@@ -1,74 +1,154 @@
-# @bon_g — посты за 2026-12-05
+# @bon_g — посты за 2026-12-06
 
-Всего: 9
+Всего: 18
 
-## 2026-12-04 17:59 UTC · ответ
+## 2026-12-05 10:40 UTC · пост
 
-@CapitalistOG gl bro
+satoshi was the first memecoin dev
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 88  
-https://x.com/bon_g/status/2128912049027559813
+❤ 168 · 🔁 13 · 💬 41 · цитат 0 · просмотров 5129  
+https://x.com/bon_g/status/2129164055218688342
 
-## 2026-12-04 18:04 UTC · ответ
+## 2026-12-05 10:41 UTC · ответ
 
-@Pumpfun HUGE
+@Sol_dium heavy bundled
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 220  
-https://x.com/bon_g/status/2128913423346159713
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 324  
+https://x.com/bon_g/status/2129164369795666134
 
-## 2026-12-04 19:47 UTC · репост
+## 2026-12-05 11:34 UTC · ответ
 
-RT @Pumpfun: We're DOUBLING Callout Rewards for the next 8 days.
+@kimkaiju lmao
 
-$1,000,000 per day goes to callers on Pumpfun. Place a trade, post a call…
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 201  
+https://x.com/bon_g/status/2129177553625620812
 
-❤ 0 · 🔁 127 · 💬 0 · цитат 0 · просмотров 327  
-https://x.com/bon_g/status/2128939310871453760
+## 2026-12-05 12:36 UTC · ответ
 
-## 2026-12-04 22:08 UTC · цитата
+@cz_binance a crisis an opportunity https://t.co/DBJn3fDzye
 
-this is literally a massive rewards event
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 299  
+https://x.com/bon_g/status/2129193165265539203
 
-pumpfun is doubling your rewards for the next 8 days just for doing what you do best
+## 2026-12-05 15:45 UTC · пост
 
-if this isn't a reason to lock the fuck in for 8 days, idk what is https://t.co/qMs5RFVONC
+$4.39 billion liquidated in the last 24 hours
 
-❤ 53 · 🔁 8 · 💬 22 · цитат 0 · просмотров 3637  
-https://x.com/bon_g/status/2128974833673523591
+$3.68B longs
+$715M shorts
 
-## 2026-12-04 23:18 UTC · цитата
+holy fucking shit 🤯 https://t.co/Q0HzFWwJ3X
 
-https://t.co/4RJaCnDzwE https://t.co/otrVx6Ch12
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 523  
+https://x.com/bon_g/status/2129240811238011317
 
-❤ 72 · 🔁 8 · 💬 21 · цитат 0 · просмотров 4192  
-https://x.com/bon_g/status/2128992330652799428
+## 2026-12-05 15:46 UTC · пост
 
-## 2026-12-05 00:00 UTC · пост
+$4.39 billion liquidated in crypto in the last 24 hours
 
-$3.63 billion liquidated in the last 24 hours
+$3.68B longs
+$715M shorts
 
-holy fucking shit https://t.co/JjMdEw9GjG
+holy fucking shit 🤯 https://t.co/I81mtRUPFZ
 
-❤ 69 · 🔁 5 · 💬 23 · цитат 2 · просмотров 2164  
-https://x.com/bon_g/status/2129002887174926371
+❤ 60 · 🔁 14 · 💬 28 · цитат 0 · просмотров 1569  
+https://x.com/bon_g/status/2129241100367864173
 
-## 2026-12-05 00:03 UTC · цитата
+## 2026-12-05 16:21 UTC · ответ
 
-@NokiTheTrader thank you tom https://t.co/otrVx6COQA
+@cz_binance a crisis an opportunity? https://t.co/rFlJbyNeFE
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 108  
-https://x.com/bon_g/status/2129003762207654265
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2191  
+https://x.com/bon_g/status/2129249702914728410
 
-## 2026-12-05 00:06 UTC · цитата
+## 2026-12-05 16:46 UTC · ответ
 
-@WatcherGuru yes https://t.co/Qy0snF2FBp
+@rockifiedspirit i have no answer anymore lol
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 528  
-https://x.com/bon_g/status/2129004349527581018
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
+https://x.com/bon_g/status/2129255995419291817
 
-## 2026-12-05 00:09 UTC · ответ
+## 2026-12-05 17:03 UTC · цитата
 
-@saintniko zero
+pumpfun was early on Starknet. no other trading app or bot supports these coins yet
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 84  
-https://x.com/bon_g/status/2129005325638660426
+$STRK up 56% in 24h. mini szn loading?
+
+forget those painfully slow bridges, one USDC balance to ape
+
+already picked up a few memes there, you can check them out on my profile
+
+use code : bon_g https://t.co/RTE9XTRdpA
+
+❤ 120 · 🔁 13 · 💬 53 · цитат 3 · просмотров 10693  
+https://x.com/bon_g/status/2129260314462138399
+
+## 2026-12-05 17:03 UTC · ответ
+
+https://t.co/DZKopJop7L
+
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 417  
+https://x.com/bon_g/status/2129260318891356350
+
+## 2026-12-05 17:28 UTC · ответ
+
+@HOKORI_QUANTUM @Starknet Starknet brother
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 74  
+https://x.com/bon_g/status/2129266605309764092
+
+## 2026-12-05 20:41 UTC · ответ
+
+@EliBenSasson Starknet brother
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 544  
+https://x.com/bon_g/status/2129315368665567726
+
+## 2026-12-05 20:59 UTC · ответ
+
+@Lyskey 👀
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
+https://x.com/bon_g/status/2129319894042738939
+
+## 2026-12-05 21:27 UTC · ответ
+
+@StarknetEco 👀
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
+https://x.com/bon_g/status/2129326930482671802
+
+## 2026-12-05 23:59 UTC · пост
+
+Real Madrid have no choice but to win this game
+
+They need all 3 points to stay in the title race
+
+Easy win @ 1.54 https://t.co/MWfKCIEYAn
+
+❤ 47 · 🔁 3 · 💬 19 · цитат 0 · просмотров 3423  
+https://x.com/bon_g/status/2129365028377866580
+
+## 2026-12-06 01:31 UTC · ответ
+
+@blknoiz06 starknet memes
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 194  
+https://x.com/bon_g/status/2129388261399511170
+
+## 2026-12-06 01:38 UTC · пост
+
+Starknet Brother https://t.co/sh1n544oit
+
+❤ 72 · 🔁 0 · 💬 23 · цитат 0 · просмотров 1842  
+https://x.com/bon_g/status/2129389925875450022
+
+## 2026-12-06 02:24 UTC · ответ
+
+@Phyo12954Aung brother
+scat
+jarvis
+swolf
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 124  
+https://x.com/bon_g/status/2129401522379202992

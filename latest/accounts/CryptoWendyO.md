@@ -1,676 +1,536 @@
-# @CryptoWendyO — посты за 2026-12-05
+# @CryptoWendyO — посты за 2026-12-06
 
-Всего: 89
+Всего: 70
 
-## 2026-12-04 13:18 UTC · цитата
+## 2026-12-05 14:09 UTC · репост
 
-Who was advising all of the DATs to accumulate crypto and bitcoin at the top? 
-
-Seems sus. https://t.co/BatG0Uq4vI
-
-❤ 66 · 🔁 7 · 💬 13 · цитат 0 · просмотров 11082  
-https://x.com/CryptoWendyO/status/2128841248513692143
-
-## 2026-12-04 14:16 UTC · цитата
-
-AI can pose a threat to banks, data bases, crypto and everything in between but as of TODAY we are FINE! 
-
-Focus on companies and projects that are working towards becoming quantum compute safe and then make generational wealth https://t.co/4OpU3lIfr6
-
-❤ 43 · 🔁 4 · 💬 11 · цитат 1 · просмотров 6747  
-https://x.com/CryptoWendyO/status/2128855875834302969
-
-## 2026-12-04 14:16 UTC · ответ
-
-@KevinTheFatKid I don’t think it is either right now
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 164  
-https://x.com/CryptoWendyO/status/2128855949960208394
-
-## 2026-12-04 14:16 UTC · ответ
-
-@AIWayfinder It was most def not me I’ve told clients NO
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 178  
-https://x.com/CryptoWendyO/status/2128856054901670250
-
-## 2026-12-04 14:21 UTC · ответ
-
-@MediaGiraffes There has been top of them pushing through something like this, which is absolutely insane considering how diverse LA county is and how many different cultures enjoy barbecuing besides, it’s an American past time 
-
-😂
-
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 582  
-https://x.com/CryptoWendyO/status/2128857173291847896
-
-## 2026-12-04 14:56 UTC · ответ
-
-@injective Thank you!!!!! Added you to the list to share with my audience!
-
-❤ 11 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1119  
-https://x.com/CryptoWendyO/status/2128865996282937771
-
-## 2026-12-04 15:00 UTC · ответ
-
-@MediaGiraffes yeah we have a lot of crazy policies here that make no sense but great weather and community
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 144  
-https://x.com/CryptoWendyO/status/2128866959072899248
-
-## 2026-12-04 16:07 UTC · ответ
-
-@mikebelshe it's one of the main reasons why I switched to Bitgo.
-
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 444  
-https://x.com/CryptoWendyO/status/2128883864529703064
-
-## 2026-12-04 16:09 UTC · пост
-
-The US Stock market just lost $1T 
-
-Imagine the smell if that happened to the entire crypto market cap 
-
-Crypto has the opportunity to lead in quantum-resistant resolutions, and if we can pull it off, all the headache will be worth it! https://t.co/ICHEfygBYv
-
-❤ 135 · 🔁 9 · 💬 31 · цитат 0 · просмотров 9873  
-https://x.com/CryptoWendyO/status/2128884309214081191
-
-## 2026-12-04 17:00 UTC · пост
-
-Crypto things you might have missed:
-
--NSA asks AI labs to pause cryptography research
--Saylor: Bitcoin can upgrade for quantum
-- $XRP drops below $0.80
--Learn the basics of crypto via @Bitbase_Global 
-- $ANT stock joins Nasdaq 100
--Liz Warren: Huang sold tech to China military
-
-❤ 55 · 🔁 7 · 💬 28 · цитат 2 · просмотров 18906  
-https://x.com/CryptoWendyO/status/2128897132233170967
-
-## 2026-12-04 17:07 UTC · ответ
-
-@advisor_int @Bitbase_Global Did I yikes!
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 357  
-https://x.com/CryptoWendyO/status/2128898978947461274
-
-## 2026-12-04 17:13 UTC · ответ
-
-@TiffanyFong @FlexSuperApp @zaidrmn Do they have hotdogs?
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 400  
-https://x.com/CryptoWendyO/status/2128900409754554782
-
-## 2026-12-04 17:16 UTC · ответ
-
-@cousincrypt0 I’m happy for them I’m also very happy that I still hold bitcoin and am mentally ill
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 934  
-https://x.com/CryptoWendyO/status/2128901348385325201
-
-## 2026-12-04 18:02 UTC · цитата
-
-$49,000 Bitcoin get that dry powder ready lads. https://t.co/krvKRX0oG3
-
-❤ 197 · 🔁 4 · 💬 49 · цитат 1 · просмотров 14441  
-https://x.com/CryptoWendyO/status/2128912922223263754
-
-## 2026-12-04 18:38 UTC · пост
-
-HUGE CRYPTO SECURITY CRISIS INCOMING! BITCOIN AND XRP PREPARE FOR 2027!!✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/sWijKIQHf0
-
-❤ 53 · 🔁 5 · 💬 11 · цитат 1 · просмотров 7643  
-https://x.com/CryptoWendyO/status/2128921973656850436
-
-## 2026-12-04 19:37 UTC · ответ
-
-@Algorand @ethereum Hi I told my audience about this!
-
-❤ 56 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2201  
-https://x.com/CryptoWendyO/status/2128936667889500241
-
-## 2026-12-04 19:39 UTC · ответ
-
-@CryptoParadyme he is so hot
-
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 479  
-https://x.com/CryptoWendyO/status/2128937358401904814
-
-## 2026-12-04 19:46 UTC · ответ
-
-@Arm_strong0x Not saying hwat they are saying isnt real but we are suppose to verify first andf not blindly trust
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 150  
-https://x.com/CryptoWendyO/status/2128939081770135758
-
-## 2026-12-04 19:47 UTC · ответ
-
-@fragosti @phantom Thank you!
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 438  
-https://x.com/CryptoWendyO/status/2128939260975923430
-
-## 2026-12-04 20:08 UTC · ответ
-
-@adriangrenier Looking forward to it!
-
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 830  
-https://x.com/CryptoWendyO/status/2128944444401672681
-
-## 2026-12-04 20:08 UTC · ответ
-
-@MartinShkreli What is actually happening?
-
-❤ 26 · 🔁 1 · 💬 5 · цитат 0 · просмотров 6378  
-https://x.com/CryptoWendyO/status/2128944576430039085
-
-## 2026-12-04 20:13 UTC · пост
-
-WHO LIQUIDATED PRESIDENT TRUMP?
-
-$WLFI trades below $0.01 and down over 90%? https://t.co/iXVVzEcZ25
-
-❤ 244 · 🔁 16 · 💬 51 · цитат 0 · просмотров 16235  
-https://x.com/CryptoWendyO/status/2128945738726125900
-
-## 2026-12-04 21:11 UTC · ответ
-
-@Bitbase_Global COUNTER TRADE ME ON @Bitbase_Global 
-
-USE CODE WENDYO
-
-https://t.co/RqlPkcMsqP
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1493  
-https://x.com/CryptoWendyO/status/2128960499958296931
-
-## 2026-12-04 22:00 UTC · пост
-
-The US government says quantum is coming for Bitcoin.
-
-Cool.
-
-Where’s the same energy for the banks they bail out? 
-
-(with your tax money) https://t.co/Jj0iiVZ9nJ
-
-❤ 132 · 🔁 16 · 💬 21 · цитат 0 · просмотров 9037  
-https://x.com/CryptoWendyO/status/2128972619072594270
-
-## 2026-12-04 22:10 UTC · ответ
-
-@mikebelshe @GavinNewsom Heck yeah Mike! https://t.co/iHvr49a1q1
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 272  
-https://x.com/CryptoWendyO/status/2128975194543034664
-
-## 2026-12-04 22:27 UTC · ответ
-
-@AI83055785 I disagree
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 173  
-https://x.com/CryptoWendyO/status/2128979445688267192
-
-## 2026-12-04 23:19 UTC · ответ
-
-@nealmohan @YouTube Can you make it to where we can batch when likeness is detected? It’s taking me about 30 minutes every day sometimes an hour to report every single video and I could link AI to do it, but I would prefer not to.
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 797  
-https://x.com/CryptoWendyO/status/2128992618340290895
-
-## 2026-12-04 23:29 UTC · ответ
-
-@thecryptocasso All good here my average buy in was sub $1k
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 464  
-https://x.com/CryptoWendyO/status/2128995150580113876
-
-## 2026-12-04 23:35 UTC · ответ
-
-@metacinderella No babe just here
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 235  
-https://x.com/CryptoWendyO/status/2128996612991267207
-
-## 2026-12-04 23:37 UTC · ответ
-
-@RealCryptoFace I want to vomit
-
-❤ 15 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1245  
-https://x.com/CryptoWendyO/status/2128997138499785085
-
-## 2026-12-04 23:38 UTC · ответ
-
-@Icebergy Commenting so I see more of these old-school crypto Twitter takes thank you so much. That was the only thing that got us through years ago.
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 650  
-https://x.com/CryptoWendyO/status/2128997276320493670
-
-## 2026-12-04 23:46 UTC · ответ
-
-@danintheory @AgentChud So we are safe Mr Robert’s??
-
-❤ 11 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3582  
-https://x.com/CryptoWendyO/status/2128999345072857342
-
-## 2026-12-04 23:47 UTC · репост
-
-RT @danintheory: Can confirm we do not have this result.
-
-❤ 0 · 🔁 1356 · 💬 0 · цитат 0 · просмотров 2552  
-https://x.com/CryptoWendyO/status/2128999625051001024
-
-## 2026-12-04 23:48 UTC · ответ
-
-@IfindRetards Hell yeah RF!
-
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 295  
-https://x.com/CryptoWendyO/status/2128999890865078601
-
-## 2026-12-04 23:49 UTC · пост
-
-@jackmallers Sir.
-
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 734  
-https://x.com/CryptoWendyO/status/2129000072373473333
-
-## 2026-12-04 23:49 UTC · ответ
-
-@kearneyy Can you pay in Taco Bell?
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 387  
-https://x.com/CryptoWendyO/status/2129000206918418858
-
-## 2026-12-04 23:51 UTC · ответ
-
-@Atitty @youfadedwealth During the most viltle of crypto all year 
-
-I love that for them
-
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 707  
-https://x.com/CryptoWendyO/status/2129000703708533068
-
-## 2026-12-04 23:55 UTC · ответ
-
-@iceyyy_gaming Oh we did care and it was a war zone on this app
-
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 336  
-https://x.com/CryptoWendyO/status/2129001693958574364
-
-## 2026-12-05 00:00 UTC · пост
-
-EVERYTHING IS GOING TO ZERO NOW? 
+RT @CryptoWendyO: EVERYTHING IS GOING TO ZERO NOW? 
 
 NO, NOW IS YOUR CHANCE 
 
 BE SAFE AND LOG OFF FOR THE WEEKEND https://t.co/5V2hjFKQ1R
 
-❤ 541 · 🔁 33 · 💬 69 · цитат 1 · просмотров 29437  
-https://x.com/CryptoWendyO/status/2129002814504353955
+❤ 0 · 🔁 55 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoWendyO/status/2129216566604820764
 
-## 2026-12-05 00:04 UTC · ответ
+## 2026-12-05 14:16 UTC · пост
 
-@SarcasticTexan_ Dude same
+Good morning, 
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 497  
-https://x.com/CryptoWendyO/status/2129004041762177098
+The internet is not always real.
 
-## 2026-12-05 00:05 UTC · ответ
+A lot of misleading information the last week and I know it’s challenging. 
 
-@getmorecoin Love ya friend
+How are we holding up today?
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 139  
-https://x.com/CryptoWendyO/status/2129004082396590265
+❤ 202 · 🔁 7 · 💬 83 · цитат 0 · просмотров 11542  
+https://x.com/CryptoWendyO/status/2129218303931629769
 
-## 2026-12-05 00:05 UTC · ответ
+## 2026-12-05 14:28 UTC · ответ
 
-@carelessculture Hey I’m a bit nautious but we got this
+@MatRabbit What a little cuties
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 391  
-https://x.com/CryptoWendyO/status/2129004214487802034
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 219  
+https://x.com/CryptoWendyO/status/2129221432571998309
 
-## 2026-12-05 00:12 UTC · ответ
+## 2026-12-05 14:29 UTC · ответ
 
-@HalSidereal Heck yeah
+@GeorgeAdair12 It sure is but nothing we can do and we have control over how we manage our emotions
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 420  
-https://x.com/CryptoWendyO/status/2129006019946979571
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 188  
+https://x.com/CryptoWendyO/status/2129221530391646302
 
-## 2026-12-05 00:17 UTC · цитата
+## 2026-12-05 14:29 UTC · ответ
 
-@CryptoParadyme It’s a bitcoin maxi pad https://t.co/ZyC5rBtCwn
+@SarcasticTexan_ Yep, 2026 has been rough
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1349  
-https://x.com/CryptoWendyO/status/2129007308411928684
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 206  
+https://x.com/CryptoWendyO/status/2129221577489445358
 
-## 2026-12-05 00:58 UTC · ответ
+## 2026-12-05 14:29 UTC · ответ
 
-@JesseyB18335 @RealCryptoFace It will be ok
+@xSid007 A win is a win
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 109  
-https://x.com/CryptoWendyO/status/2129017654749098484
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 205  
+https://x.com/CryptoWendyO/status/2129221624553705494
 
-## 2026-12-05 01:21 UTC · ответ
+## 2026-12-05 14:32 UTC · ответ
 
-@0ctoberReignz Send it
+@IvanOnTech Hi Ivan
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 239  
-https://x.com/CryptoWendyO/status/2129023276928438447
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 424  
+https://x.com/CryptoWendyO/status/2129222276491149316
 
-## 2026-12-05 01:21 UTC · ответ
+## 2026-12-05 14:47 UTC · ответ
 
-@Raynman099 Whatever works for you
+@BTC_Milyunair Would you like an uncrustable
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 282  
-https://x.com/CryptoWendyO/status/2129023322507956715
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 173  
+https://x.com/CryptoWendyO/status/2129226074769043814
 
-## 2026-12-05 01:21 UTC · ответ
+## 2026-12-05 14:47 UTC · ответ
 
-@operation36052 lol what?
+@Arm_strong0x I love red light therapy
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 416  
-https://x.com/CryptoWendyO/status/2129023391500038366
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 166  
+https://x.com/CryptoWendyO/status/2129226107870388589
 
-## 2026-12-05 01:22 UTC · ответ
+## 2026-12-05 14:47 UTC · ответ
 
-@btc2pkr Who
+@Lorrentz ofc the Chad did
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 230  
-https://x.com/CryptoWendyO/status/2129023608580419677
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 166  
+https://x.com/CryptoWendyO/status/2129226144406987095
 
-## 2026-12-05 02:00 UTC · пост
+## 2026-12-05 14:47 UTC · ответ
 
-Application submitted https://t.co/4YI8uuYpOb
+@ThomRose2503 Morning Thomas!
 
-❤ 65 · 🔁 2 · 💬 6 · цитат 0 · просмотров 5067  
-https://x.com/CryptoWendyO/status/2129033012981719363
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 151  
+https://x.com/CryptoWendyO/status/2129226188690514284
 
-## 2026-12-05 02:07 UTC · ответ
+## 2026-12-05 14:47 UTC · ответ
 
-@JesseyB18335 @RealCryptoFace Hahahaha
+@kwinkys Why thank you
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 105  
-https://x.com/CryptoWendyO/status/2129034957305905249
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
+https://x.com/CryptoWendyO/status/2129226212371521697
 
-## 2026-12-05 02:08 UTC · ответ
+## 2026-12-05 14:47 UTC · ответ
 
-@pupilotv @Atitty @youfadedwealth Or the DATs? Poor advisors
+@Offisher5 Hey Active
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
-https://x.com/CryptoWendyO/status/2129035045918892122
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 169  
+https://x.com/CryptoWendyO/status/2129226249327583461
 
-## 2026-12-05 02:08 UTC · ответ
+## 2026-12-05 14:48 UTC · ответ
 
-@AgentChud @SenWarren Chud… https://t.co/RaoUEQFgso
+@meetmusty I didnt sleep great either
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 755  
-https://x.com/CryptoWendyO/status/2129035200156078335
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 156  
+https://x.com/CryptoWendyO/status/2129226285805363359
 
-## 2026-12-05 02:09 UTC · ответ
+## 2026-12-05 14:54 UTC · ответ
 
-@IOHK_Charles Ok Charles I’m here. https://t.co/87hv6cHDFv
+@ScottiePippen Scotty please not at least until after Christmas
 
-❤ 52 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3667  
-https://x.com/CryptoWendyO/status/2129035354649051182
+❤ 27 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3403  
+https://x.com/CryptoWendyO/status/2129227948406530255
 
-## 2026-12-05 02:10 UTC · ответ
+## 2026-12-05 15:06 UTC · ответ
 
-@ZK_shark @craigscoinpurse Bless up man
+@Sandstone450 Hello
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3069  
-https://x.com/CryptoWendyO/status/2129035629862473771
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 176  
+https://x.com/CryptoWendyO/status/2129230985443315884
 
-## 2026-12-05 02:11 UTC · ответ
+## 2026-12-05 15:26 UTC · ответ
 
-@PacificParadox Let them pry from legal hands
+@mert @IOV_OWL @clavicular I just woke up Mert. 
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 238  
-https://x.com/CryptoWendyO/status/2129035838596211041
+Get em.
 
-## 2026-12-05 02:35 UTC · ответ
+❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 876  
+https://x.com/CryptoWendyO/status/2129236097041600680
 
-@Satansbootyh0le It sure it! 
+## 2026-12-05 15:31 UTC · ответ
 
-LO and I did a mukbang and when she was a baby she used to say “momma can we watch PROVALONE” 😂
+@baddo345xyz Feel better
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 104  
-https://x.com/CryptoWendyO/status/2129041939328807067
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 158  
+https://x.com/CryptoWendyO/status/2129237161023267117
 
-## 2026-12-05 02:37 UTC · ответ
+## 2026-12-05 15:31 UTC · ответ
 
-@JohnEDeaton1 @SECGov You are one of the last attorneys I want to see mad and I’ve worked with many.
+@0xjimit Hi
 
-❤ 13 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1034  
-https://x.com/CryptoWendyO/status/2129042341512306769
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 161  
+https://x.com/CryptoWendyO/status/2129237214811066815
 
-## 2026-12-05 02:37 UTC · ответ
+## 2026-12-05 15:31 UTC · ответ
 
-@eastdakota @zerohedge @basche42 Congrats how is your bitcoin short doing?
+@_Deejayxx Gm
 
-❤ 15 · 🔁 0 · 💬 1 · цитат 0 · просмотров 576  
-https://x.com/CryptoWendyO/status/2129042478296940962
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 156  
+https://x.com/CryptoWendyO/status/2129237243261050928
 
-## 2026-12-05 03:11 UTC · ответ
+## 2026-12-05 15:44 UTC · ответ
 
-@BillyM2k Pizza and marshmallows
+@rustincavel Happy birthday!
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 277  
-https://x.com/CryptoWendyO/status/2129051104717787608
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 214  
+https://x.com/CryptoWendyO/status/2129240511303344161
 
-## 2026-12-05 03:23 UTC · пост
+## 2026-12-05 16:48 UTC · пост
 
-Goodnight to everyone who is depressed and doing their best everyday. 
+I initially came to crypto to make money 
 
-I’m proud of you https://t.co/8AvZZd43Fn
+Once I learned about bitcoins ethos I decided I would never leave regardless 
 
-❤ 347 · 🔁 9 · 💬 66 · цитат 0 · просмотров 7484  
-https://x.com/CryptoWendyO/status/2129053899613262037
+There is too much at stake for the underdogs with the rise of malicious AI and centralization 
 
-## 2026-12-05 03:35 UTC · ответ
+Bitcoin fixes this and will continue to be a beacon of hope.
 
-@chillinq_sol It will be ok
+❤ 358 · 🔁 19 · 💬 66 · цитат 5 · просмотров 17946  
+https://x.com/CryptoWendyO/status/2129256603862151453
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 115  
-https://x.com/CryptoWendyO/status/2129057053322948739
+## 2026-12-05 16:54 UTC · ответ
 
-## 2026-12-05 03:35 UTC · ответ
+@nic_carter If this was 2018 this would have been a bottom vibe however AI makes the biggest individuals of mentally diminished capacity seems like geniuses 
 
-@midedotsol Gn
+We are close
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 104  
-https://x.com/CryptoWendyO/status/2129057066220470370
+❤ 12 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1078  
+https://x.com/CryptoWendyO/status/2129258130156732429
 
-## 2026-12-05 03:35 UTC · ответ
+## 2026-12-05 16:55 UTC · ответ
 
-@Sidzysol Gn gn
+@VKyslik I'm not a dev I'm not tech savvy and I never claimed to be
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/CryptoWendyO/status/2129057088701874522
+My job is spreading bitcoin and cryptos message to the other underdogs and enouraging them to do their due dilligence
 
-## 2026-12-05 03:35 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 150  
+https://x.com/CryptoWendyO/status/2129258444612100401
 
-@muktixbt Gm
+## 2026-12-05 16:57 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/CryptoWendyO/status/2129057104422129825
+@notsofast Seems the industry is shifting back to what it used to be to an extent
 
-## 2026-12-05 03:35 UTC · ответ
+I just hope the OG devs will give it their best 
 
-@MoonWaddle Nope o have my finances in order
+They were and are alwsy the ones who kept this space going
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 135  
-https://x.com/CryptoWendyO/status/2129057149733195856
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 224  
+https://x.com/CryptoWendyO/status/2129259000080507363
 
-## 2026-12-05 03:36 UTC · ответ
+## 2026-12-05 17:03 UTC · ответ
 
-@ShortBusHall2B You
-Too Michael
+@notsofast I finally understand why I was hazed so badly and in a masochistic way grateful for it
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 121  
-https://x.com/CryptoWendyO/status/2129057182318747917
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 182  
+https://x.com/CryptoWendyO/status/2129260456678412485
 
-## 2026-12-05 03:37 UTC · ответ
+## 2026-12-05 17:06 UTC · ответ
 
-@AgentChud They young guns don’t know how degen the Uncs get during these times 
+@notsofast Thank you
 
-Classic memes
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
+https://x.com/CryptoWendyO/status/2129261252811919637
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 400  
-https://x.com/CryptoWendyO/status/2129057443963695114
+## 2026-12-05 17:11 UTC · ответ
 
-## 2026-12-05 03:52 UTC · ответ
+@RampCapitalLLC 9+ years and yes
 
-@Randymathias Heck yeah! Very scary and exciting times!
+❤ 13 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1019  
+https://x.com/CryptoWendyO/status/2129262371634032752
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 106  
-https://x.com/CryptoWendyO/status/2129061206363427327
+## 2026-12-05 17:12 UTC · ответ
 
-## 2026-12-05 03:52 UTC · ответ
+@clavicular I respect the hustle but jfc this is unsufferable
 
-@MoonWaddle I have one $ZEC in a wallet I can’t access lol
+❤ 125 · 🔁 0 · 💬 5 · цитат 0 · просмотров 14151  
+https://x.com/CryptoWendyO/status/2129262681245057370
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 105  
-https://x.com/CryptoWendyO/status/2129061299539857558
+## 2026-12-05 17:49 UTC · цитата
 
-## 2026-12-05 03:52 UTC · ответ
+Another announcement of announcement of nothing that poses an immediate threat https://t.co/c9390LSMMW
 
-@Mattya4011 Awe thank you I always will be bc I have LO
+❤ 162 · 🔁 10 · 💬 14 · цитат 0 · просмотров 11390  
+https://x.com/CryptoWendyO/status/2129271911167463593
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 120  
-https://x.com/CryptoWendyO/status/2129061359761715453
+## 2026-12-05 18:03 UTC · ответ
 
-## 2026-12-05 03:52 UTC · ответ
+@Lizmej12 Girl bye lol
 
-@kwinkys See you soon
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 428  
+https://x.com/CryptoWendyO/status/2129275385091416316
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 124  
-https://x.com/CryptoWendyO/status/2129061396956828042
+## 2026-12-05 18:03 UTC · ответ
 
-## 2026-12-05 04:16 UTC · ответ
+@Nessiepi It is
 
-@jami_g_XRP @RealCryptoFace You got this!
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 246  
+https://x.com/CryptoWendyO/status/2129275417458823188
 
-❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 108  
-https://x.com/CryptoWendyO/status/2129067302985638144
+## 2026-12-05 18:08 UTC · пост
 
-## 2026-12-05 04:16 UTC · ответ
+WORST BEAR MARKET IN BITCOIN HISTORY WHY AI WILL NOT DESTROY CRYPTO✨ JOIN THE LIVE CONVERSATION ON YOUTUBE! https://t.co/4klWHIMnSz
 
-@CMcferdy See you on the stream tomorrow
+❤ 101 · 🔁 9 · 💬 21 · цитат 0 · просмотров 8033  
+https://x.com/CryptoWendyO/status/2129276628161135041
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 122  
-https://x.com/CryptoWendyO/status/2129067485274231284
+## 2026-12-05 19:27 UTC · ответ
 
-## 2026-12-05 04:17 UTC · ответ
+@clavicular @rekt_tekashi @blknoiz06 @mert Anyone else? https://t.co/jFKVIAI4cK
 
-@snelson_brian We got this it’s rough, but it’ll be OK. You’re in the right place.
+❤ 22 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1020  
+https://x.com/CryptoWendyO/status/2129296610765201531
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/CryptoWendyO/status/2129067526659461595
+## 2026-12-05 19:35 UTC · цитата
 
-## 2026-12-05 04:34 UTC · ответ
+This app is free.
 
-@coinmamba Oldie but a goodie 
+We are all going to hell. https://t.co/JubAQEsDCl
 
-We all go down together and rise
+❤ 62 · 🔁 3 · 💬 16 · цитат 0 · просмотров 15642  
+https://x.com/CryptoWendyO/status/2129298721620017499
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 226  
-https://x.com/CryptoWendyO/status/2129071974463013104
+## 2026-12-05 19:40 UTC · ответ
 
-## 2026-12-05 04:35 UTC · ответ
+@coinmamba They announced they were
 
-@skel Sir… this is a Wendy’s
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1606  
+https://x.com/CryptoWendyO/status/2129299964102860882
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 300  
-https://x.com/CryptoWendyO/status/2129072023393755341
+## 2026-12-05 20:54 UTC · ответ
 
-## 2026-12-05 04:35 UTC · ответ
+@thedabatola Just as long as I’m not tha main character
 
-@VanHoVibes Ok but chicken tendies is a win!
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 215  
+https://x.com/CryptoWendyO/status/2129318544575991876
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 141  
-https://x.com/CryptoWendyO/status/2129072146756612158
+## 2026-12-05 20:54 UTC · ответ
 
-## 2026-12-05 04:35 UTC · ответ
+@ZXVFinance Delete your account
 
-@benjamincowen Ben no more math please tysm
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 252  
+https://x.com/CryptoWendyO/status/2129318609562517776
 
-❤ 67 · 🔁 0 · 💬 4 · цитат 0 · просмотров 8747  
-https://x.com/CryptoWendyO/status/2129072226553213235
+## 2026-12-05 22:00 UTC · пост
 
-## 2026-12-05 04:45 UTC · ответ
+This is how Liz Warren acted at the hearing with $NVDA CEO Jensen Huang yesterday.
 
-@benjamincowen And we appreciate you for it! 
+I’m just saying what everyone was thinking. https://t.co/yJQaTgkfFN
 
-Take the title name of Wendy Bear
+❤ 83 · 🔁 8 · 💬 16 · цитат 0 · просмотров 8587  
+https://x.com/CryptoWendyO/status/2129335014873518339
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1946  
-https://x.com/CryptoWendyO/status/2129074606015480124
+## 2026-12-05 22:19 UTC · ответ
 
-## 2026-12-05 04:46 UTC · ответ
+@IncomeSharks I love it. I see so much good coming out of this unfortunate mess.
 
-@hannahhughes Ok iconic
+❤ 29 · 🔁 0 · 💬 7 · цитат 0 · просмотров 7143  
+https://x.com/CryptoWendyO/status/2129339794748797108
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
-https://x.com/CryptoWendyO/status/2129074890074673311
+## 2026-12-05 22:19 UTC · ответ
 
-## 2026-12-05 05:22 UTC · ответ
+@hfangca I don’t think they know the difference between corporate, capitalism, and capitalism that definitely matters
 
-@valueandtime It’s just as bad as 2018 
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 393  
+https://x.com/CryptoWendyO/status/2129339906627690707
 
-We got this
+## 2026-12-05 22:26 UTC · ответ
 
-❤ 11 · 🔁 0 · 💬 2 · цитат 0 · просмотров 351  
-https://x.com/CryptoWendyO/status/2129083883526455406
+@clavicular Good on you
 
-## 2026-12-05 05:22 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 375  
+https://x.com/CryptoWendyO/status/2129341731376369691
 
-@brucefenton I haven’t been here long enough to comment on that, but I do know that Bitcoin will be OK. My conviction has always been with Bitcoin.
+## 2026-12-05 22:27 UTC · ответ
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 661  
-https://x.com/CryptoWendyO/status/2129084022496342227
+@mert Loved to see it
 
-## 2026-12-05 05:23 UTC · ответ
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 522  
+https://x.com/CryptoWendyO/status/2129342006313054314
 
-@kokid951 I’m good here and I hope my community is good because we got this and we can’t wait to see a fight!
+## 2026-12-05 22:51 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 177  
-https://x.com/CryptoWendyO/status/2129084313128058924
+@JesseyB18335 @mert Mert did awesome!
 
-## 2026-12-05 05:24 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
+https://x.com/CryptoWendyO/status/2129347907149304024
 
-@clavicular STFU  stick to your looks maxing or whatever the hell you guys do
+## 2026-12-05 23:06 UTC · ответ
 
-❤ 98 · 🔁 0 · 💬 9 · цитат 0 · просмотров 2137  
-https://x.com/CryptoWendyO/status/2129084429285077427
+@313gamba @IncomeSharks Can look at my socials  posted many things
 
-## 2026-12-05 05:25 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 263  
+https://x.com/CryptoWendyO/status/2129351693557219758
 
-@carlabitcoin I just devoured some caviar chips while they were seasoned caviar chips and you’re welcome to enjoy them. They’re delicious. We got this.
+## 2026-12-06 00:07 UTC · пост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
-https://x.com/CryptoWendyO/status/2129084610785267889
+Bitcoin Bear markets are never fun. 
 
-## 2026-12-05 05:25 UTC · цитата
+I don’t know what the future holds but I do know that Bitcoin is resilient and so is the crypto community 
 
-Listen to the guys that have been around long enough to know bitcoin will be OK and a few other alts. 
+If the ship goes down I’m going down with it but I don’t think that is the case 
 
-You have endless amounts of education at your fingertips use it https://t.co/xjSiqPcGLt
+I think we see the real devs do what they do best https://t.co/iYbxHuQ66q
 
-❤ 67 · 🔁 5 · 💬 22 · цитат 0 · просмотров 7045  
-https://x.com/CryptoWendyO/status/2129084791010238690
+❤ 303 · 🔁 24 · 💬 80 · цитат 1 · просмотров 14626  
+https://x.com/CryptoWendyO/status/2129366962568647167
 
-## 2026-12-05 05:32 UTC · ответ
+## 2026-12-06 00:11 UTC · ответ
 
-@BigFootMau5 Probs talking about scalps like a normal trader?
+@showmeyourseed Nope
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
-https://x.com/CryptoWendyO/status/2129086408711401731
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 151  
+https://x.com/CryptoWendyO/status/2129368021349343662
 
-## 2026-12-05 05:32 UTC · репост
+## 2026-12-06 00:19 UTC · ответ
 
-RT @MarkYusko: Cryptography used by Bitcoin is so good that Governments, Agencies, Technology Companies or Financial Institutions have no w…
+@bitbitcrypto Poor BB
 
-❤ 0 · 🔁 44 · 💬 0 · цитат 0 · просмотров 2393  
-https://x.com/CryptoWendyO/status/2129086572389962006
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 431  
+https://x.com/CryptoWendyO/status/2129370141465219579
+
+## 2026-12-06 00:20 UTC · ответ
+
+@orangie College is part of the problem 
+
+The Uncs knew
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 653  
+https://x.com/CryptoWendyO/status/2129370317831500161
+
+## 2026-12-06 00:21 UTC · ответ
+
+@snelson_brian I’m all good I plan for these things every cycle
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 187  
+https://x.com/CryptoWendyO/status/2129370571112948082
+
+## 2026-12-06 00:21 UTC · ответ
+
+@Gaffney_Thomas5 I can make money in a bear too
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 231  
+https://x.com/CryptoWendyO/status/2129370632186167523
+
+## 2026-12-06 00:21 UTC · ответ
+
+@Mc556667 I know I dropped off of Google search
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 198  
+https://x.com/CryptoWendyO/status/2129370715224973823
+
+## 2026-12-06 02:13 UTC · ответ
+
+@theRealKiyosaki What about Bitcoin
+
+❤ 103 · 🔁 0 · 💬 5 · цитат 0 · просмотров 11485  
+https://x.com/CryptoWendyO/status/2129398727140053150
+
+## 2026-12-06 02:13 UTC · ответ
+
+@CryptoEmpressX Girl I made sure my house was in order and I’m happy to be in poverty again 😂
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 214  
+https://x.com/CryptoWendyO/status/2129398870442651952
+
+## 2026-12-06 03:26 UTC · ответ
+
+@axx_axxxx @theRealKiyosaki Means I need to do better at content and bitcoin education
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 215  
+https://x.com/CryptoWendyO/status/2129417169540919401
+
+## 2026-12-06 03:27 UTC · пост
+
+You will regret selling bitcoin now.
+
+❤ 549 · 🔁 37 · 💬 135 · цитат 3 · просмотров 13760  
+https://x.com/CryptoWendyO/status/2129417372532695320
+
+## 2026-12-06 03:27 UTC · ответ
+
+@harleyfoote_ Yep!
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 118  
+https://x.com/CryptoWendyO/status/2129417471371497621
+
+## 2026-12-06 03:27 UTC · ответ
+
+@rancidcrypto Me either
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
+https://x.com/CryptoWendyO/status/2129417500517609710
+
+## 2026-12-06 03:40 UTC · ответ
+
+@ShortsShortsMan Love @litecoin
+
+❤ 3 · 🔁 1 · 💬 0 · цитат 0 · просмотров 393  
+https://x.com/CryptoWendyO/status/2129420659327680821
+
+## 2026-12-06 03:52 UTC · ответ
+
+@IanCalderon They don’t and glad you get it!
+
+Thank you
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 350  
+https://x.com/CryptoWendyO/status/2129423773799788721
+
+## 2026-12-06 03:52 UTC · ответ
+
+@HodlBrewCoffee Sure will
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 291  
+https://x.com/CryptoWendyO/status/2129423833597952348
+
+## 2026-12-06 03:53 UTC · ответ
+
+@JTreal111 Smart!
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 391  
+https://x.com/CryptoWendyO/status/2129423876853764207
+
+## 2026-12-06 03:53 UTC · ответ
+
+@TimZajicek I’m being fat today
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 211  
+https://x.com/CryptoWendyO/status/2129423962551816383
+
+## 2026-12-06 03:53 UTC · ответ
+
+@daguyoverthere Yes
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 255  
+https://x.com/CryptoWendyO/status/2129424004993995196
+
+## 2026-12-06 03:54 UTC · ответ
+
+@CryptoParadyme Don’t make me say it
+
+❤ 7 · 🔁 0 · 💬 3 · цитат 0 · просмотров 427  
+https://x.com/CryptoWendyO/status/2129424176285192463
+
+## 2026-12-06 03:55 UTC · ответ
+
+@Bullrun_Gravano When has he? 
+Toxic to young me he is
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 273  
+https://x.com/CryptoWendyO/status/2129424358192079155
+
+## 2026-12-06 04:00 UTC · ответ
+
+@BitcoinCensus It’s hilarious. Blackrock is owns bitcoin you think they’re worried.
+
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 244  
+https://x.com/CryptoWendyO/status/2129425803767407064
+
+## 2026-12-06 04:08 UTC · ответ
+
+@simyk88 @theRealKiyosaki Always bullish long term
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 144  
+https://x.com/CryptoWendyO/status/2129427830211764463
+
+## 2026-12-06 04:27 UTC · ответ
+
+@KTLA This is an American institution primarily a Los Angeles institution absolutely tragic
+
+❤ 11 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2124  
+https://x.com/CryptoWendyO/status/2129432597138936303
+
+## 2026-12-06 04:53 UTC · пост
+
+Goodnight 
+
+You will be ok. https://t.co/9KPjnsazk3
+
+❤ 233 · 🔁 3 · 💬 52 · цитат 0 · просмотров 5792  
+https://x.com/CryptoWendyO/status/2129439041947128100

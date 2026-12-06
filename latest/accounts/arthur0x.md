@@ -1,70 +1,95 @@
-# @arthur0x — посты за 2026-12-05
+# @arthur0x — посты за 2026-12-06
 
-Всего: 9
+Всего: 12
 
-## 2026-12-04 08:04 UTC · ответ
+## 2026-12-05 11:04 UTC · ответ
 
-@wassielawyer Yes
+@Galois_Capital Asians are too conformist
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 980  
-https://x.com/arthur0x/status/2128762361272226053
+❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1347  
+https://x.com/arthur0x/status/2129170134233452619
 
-## 2026-12-04 11:29 UTC · репост
+## 2026-12-05 12:57 UTC · репост
 
-RT @LT3000Lyall: An uninitiated observer of Jensen Huang's Senate enquiry grilling could be forgiven for thinking that it was the US govern…
+RT @lawmaster: @TreeNewsFeed FYI after looking at it in depth, i’m very certain it’s mislabel and possibly the same miner that’s been movin…
 
-❤ 0 · 🔁 119 · 💬 0 · цитат 0 · просмотров 2128  
-https://x.com/arthur0x/status/2128814029217075490
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 1879  
+https://x.com/arthur0x/status/2129198456287973880
 
-## 2026-12-04 12:16 UTC · цитата
+## 2026-12-05 13:09 UTC · ответ
 
-Accelerating fundamentals for NEAR https://t.co/kfvFTbZNn6
+@calvinelcheng Crypto native are not the one panicking here
 
-❤ 84 · 🔁 9 · 💬 5 · цитат 0 · просмотров 6133  
-https://x.com/arthur0x/status/2128825846861627678
+❤ 17 · 🔁 0 · 💬 1 · цитат 0 · просмотров 911  
+https://x.com/arthur0x/status/2129201613810364684
 
-## 2026-12-04 13:01 UTC · ответ
+## 2026-12-05 13:33 UTC · репост
 
-@hoeflator Given the big dick energy Jensen exhibit I honestly don't think it's modest size at all.
+RT @cobie: https://t.co/BSW5hKtbBc
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 709  
-https://x.com/arthur0x/status/2128837166541537465
+❤ 0 · 🔁 1097 · 💬 0 · цитат 0 · просмотров 1052  
+https://x.com/arthur0x/status/2129207572746129559
 
-## 2026-12-04 16:29 UTC · ответ
+## 2026-12-05 14:10 UTC · пост
 
-@fejau_inc @Blockworks @JasonYanowitz @MikeIppolito_ @DWBenefield Excited for your next career path!
+Flow state trading now, this is peak fear for BTC and crypto and it's hard to get worse than here from sentiment perspective.
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 644  
-https://x.com/arthur0x/status/2128889435630846090
+❤ 104 · 🔁 2 · 💬 12 · цитат 2 · просмотров 9449  
+https://x.com/arthur0x/status/2129216871711084832
 
-## 2026-12-04 20:52 UTC · цитата
+## 2026-12-05 14:11 UTC · ответ
 
-We closer to the bottom than you think. https://t.co/TQbycLdOCG
+@cmsholdings How down bad Messari is? -90% from last round?
 
-❤ 121 · 🔁 6 · 💬 8 · цитат 0 · просмотров 8106  
-https://x.com/arthur0x/status/2128955510200336647
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2194  
+https://x.com/arthur0x/status/2129216990778945987
 
-## 2026-12-04 20:59 UTC · репост
+## 2026-12-05 15:10 UTC · пост
 
-RT @comfyleverage: $ANT currently has 1.44B shares that were unlocked as of the IPO
+If you haven't been through the March 2020 Covid-19 induced crash of market, this is how it feels like except more prolonged and no exchange have to shut down due to this.
 
-- 172M shares passive bid from indices, another 100-15…
+❤ 132 · 🔁 1 · 💬 12 · цитат 0 · просмотров 9410  
+https://x.com/arthur0x/status/2129232008031395888
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 1678  
-https://x.com/arthur0x/status/2128957287033442638
+## 2026-12-05 16:17 UTC · ответ
 
-## 2026-12-05 04:07 UTC · репост
+@cmsholdings Should rehire Ryan Selkis back
 
-RT @lightcrypto: we reached prices on the back of liquidations just now that feel like value to me on btc and eth.
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 732  
+https://x.com/arthur0x/status/2129248694239424546
 
-the levels of panic and…
+## 2026-12-05 16:50 UTC · пост
 
-❤ 0 · 🔁 232 · 💬 0 · цитат 0 · просмотров 978  
-https://x.com/arthur0x/status/2129065050766000612
+Buying any bottom will always give you a sick to stomash feeling, done it before in Dec 2018, March 2020, May 2021, Dec 2022.
 
-## 2026-12-05 05:47 UTC · пост
+If you don't feel like puking holding the position it's probably not the bottom.
 
-$BTC likely at local bottom, buying more here.
+❤ 24 · 🔁 2 · 💬 2 · цитат 0 · просмотров 3410  
+https://x.com/arthur0x/status/2129257199956602947
 
-❤ 73 · 🔁 4 · 💬 10 · цитат 0 · просмотров 5263  
-https://x.com/arthur0x/status/2129090328049430851
+## 2026-12-05 16:58 UTC · пост
+
+Buying any bottom will always give you a very sick to stomach feeling, done it before in Dec 2018, March 2020, May 2021, Dec 2022 it doesn't get easier.
+
+If you don't feel like puking holding the position it's probably not the bottom.
+
+❤ 10 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2468  
+https://x.com/arthur0x/status/2129259182528598308
+
+## 2026-12-05 17:01 UTC · пост
+
+Buying any bottom will always give you a very sick to stomach feeling, I have done it before in Dec 2018, March 2020, May 2021, Dec 2022 and it doesn't get easier.
+
+If you don't feel like puking holding the position it's probably not the bottom yet.
+
+Market bottom on peak pessimism and top on peak optimism.
+
+❤ 285 · 🔁 13 · 💬 20 · цитат 5 · просмотров 28326  
+https://x.com/arthur0x/status/2129259809065287906
+
+## 2026-12-05 18:09 UTC · репост
+
+RT @zerohedge: Anthropic and OpenAI release joint statement on "recent advances in cryptography", saying that while they have "separately f…
+
+❤ 0 · 🔁 147 · 💬 0 · цитат 0 · просмотров 1562  
+https://x.com/arthur0x/status/2129276990528373154

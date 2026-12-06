@@ -1,202 +1,522 @@
 [
  {
-  "id": "2128760419263435070",
+  "id": "2129121721848377349",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "retweet",
-  "created_at": "2026-12-04T07:56:49.000Z",
-  "text": "RT @0xSammy: Cloudflare’s CEO saying they’ve been briefed but can’t share the details is completely reckless vagueposting\n\nWhatever sits be…",
-  "url": "https://x.com/0xSammy/status/2128760419263435070",
+  "created_at": "2026-12-05T07:52:30.000Z",
+  "text": "RT @cobie: https://t.co/BSW5hKtbBc",
+  "url": "https://x.com/0xSammy/status/2129121721848377349",
   "likes": 0,
-  "retweets": 5,
+  "retweets": 1097,
   "replies": 0,
   "quotes": 0,
-  "impressions": 0,
+  "impressions": 2232,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128527560296612308",
-   "text": "Cloudflare’s CEO saying they’ve been briefed but can’t share the details is completely reckless vagueposting\n\nWhatever sits behind the warning, it puts the infra protecting our digital lives firmly in the spotlight\n\nEspecially as we hand AI more of our work, conversations and https://t.co/D9TNtTg3kL https://t.co/Cu4ZkACcuJ"
+   "id": "2129105004879568918",
+   "text": "https://t.co/BSW5hKtbBc"
   }
  },
  {
-  "id": "2128762235527053632",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-04T08:04:02.000Z",
-  "text": "RT @KhalaResearch: Cloudflare’s CEO is vagueposting about an encryption threat while urging everyone to upgrade\n\nQuite the way to remind pe…",
-  "url": "https://x.com/0xSammy/status/2128762235527053632",
-  "likes": 0,
-  "retweets": 4,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 3139,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128526375891996780",
-   "text": "Cloudflare’s CEO is vagueposting about an encryption threat while urging everyone to upgrade\n\nQuite the way to remind people how much of the internet depends on cryptography\n\nOur messages, payments, passwords and sensitive business data all rely on protections most of us take for https://t.co/dDqopsrRB9"
-  }
- },
- {
-  "id": "2128833323514593760",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-04T12:46:30.000Z",
-  "text": "RT @elonmusk: Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or…",
-  "url": "https://x.com/0xSammy/status/2128833323514593760",
-  "likes": 0,
-  "retweets": 6325,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1943,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128796425622552680",
-   "text": "Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or cryptocurrency https://t.co/iVfL4bqWMB"
-  }
- },
- {
-  "id": "2128870695895761124",
+  "id": "2129122390122606802",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-12-04T15:15:01.000Z",
-  "text": "@RuneCrypto_ 74k? What is this the Rupee?",
-  "url": "https://x.com/0xSammy/status/2128870695895761124",
-  "likes": 7,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1543,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128813063809982797",
-   "text": "this could happen https://t.co/vitJ1eUBOO"
-  }
- },
- {
-  "id": "2128896165689360870",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-04T16:56:13.000Z",
-  "text": "@clavicular This is embarrassing \n\nCmon broski slap the paid partner disclosure on",
-  "url": "https://x.com/0xSammy/status/2128896165689360870",
-  "likes": 18,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2444,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128877054695182362",
-   "text": "I don't want to see any more larp about breaking cryptography\n\nIf you really broke cryptography, you can play on Duel right now and drain millions in crypto by knowing future game results. Bet results come from a fixed seed for which you are given the SHA-256 hash. Just crack https://t.co/oBq3bC2Ipv"
-  }
- },
- {
-  "id": "2128961855221842330",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-04T21:17:15.000Z",
-  "text": "@MartinShkreli On a 1-10 scale of cancer treatments being made freely available to the public what is this?",
-  "url": "https://x.com/0xSammy/status/2128961855221842330",
-  "likes": 12,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 3769,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2128941103760220336",
-   "text": "posted on Godel Terminal 5 min ago:\n\n**OPENAI DISCLOSES P=BQP TO INTELLIGENCE COMMUNITY, SOURCES\n\n**OPENAI ALGORITHM FOR P=BQP IS PRESENTLY GALACTIC, BUT NOT EXPECTED TO STAY, SOURCES\n\n**MOST CRYPTOGRAPHY WILL BE AFFECTED, CURRENT SYSTEMS WILL NOT “WEATHER THE STORM”, SOURCES"
-  }
- },
- {
-  "id": "2128962032733233410",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-04T21:17:57.000Z",
-  "text": "@osf_rekt What flavour was the lolipop?",
-  "url": "https://x.com/0xSammy/status/2128962032733233410",
+  "created_at": "2026-12-05T07:55:09.000Z",
+  "text": "@OwariETH Yes but you need to add to fixed asset register and depreciate over its useful economic life",
+  "url": "https://x.com/0xSammy/status/2129122390122606802",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 266,
+  "impressions": 259,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2128953690434498579",
-   "text": "i’d trust this guy as much as i’d trust that man with a handlebar moustache who approached me when i was 4yo and offered me a lollipop https://t.co/H0GY7aUOkd"
+   "id": "2128696496388534683",
+   "text": "just curious do you guys count house appliances in ur networth? Like $1k fridge/ $2k tv / $300 microwave etc"
   }
  },
  {
-  "id": "2128962121220424072",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-04T21:18:18.000Z",
-  "text": "RT @Deebs_DeFi: How to file an @SECGov tip on Cloudflare CEO Matthew Prince\n\nIn &lt; 5 minutes\n\nGo to their Website→ Submit a Tip → I Accept.…",
-  "url": "https://x.com/0xSammy/status/2128962121220424072",
-  "likes": 0,
-  "retweets": 469,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2527,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2128875333310943674",
-   "text": "How to file an @SECGov tip on Cloudflare CEO Matthew Prince\n\nIn &lt; 5 minutes\n\nGo to their Website→ Submit a Tip → I Accept.\n\nStep 1: What is your complaint about?\n\n• Manipulation of a security → Other\n• Supplemental to a previous complaint? No\n• Description: reference my https://t.co/NOMbqoXRK9"
-  }
- },
- {
-  "id": "2128972342978281878",
+  "id": "2129129124430299518",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-12-04T21:58:55.000Z",
-  "text": "@Cointelegraph Ggwp Trump dog\n\nOnto the next",
-  "url": "https://x.com/0xSammy/status/2128972342978281878",
+  "created_at": "2026-12-05T08:21:55.000Z",
+  "text": "@MartinShkreli You shilled your terminal in the opening line of the post\n\nWhy?",
+  "url": "https://x.com/0xSammy/status/2129129124430299518",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 554,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129119717730472411",
+   "text": "hey, asshole. i don't even know what these letters or 'complexity classes' mean. i woke up, got a phone call, and reported what i heard.\n\nis your position i just decided to invent a complexity class equivalence for fun?\n\nread the room: google is saying stop using p-256. bruce https://t.co/hVc6jqGpyh"
+  }
+ },
+ {
+  "id": "2129130182069932499",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T08:26:07.000Z",
+  "text": "If it’s a job where I’d learn invaluable skills then defo B\n\nSo much to learn from in person interactions, how to conduct yourself + the skills and knowledge compounded over 5 years at 55 hours a week would be invaluable \n\nSame question at 35 after you’ve gained a lot of knowledge would be v different",
+  "url": "https://x.com/0xSammy/status/2129130182069932499",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 297,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128859369236316459",
+   "text": "You're 25. Two job offers:\n\nOption A: £45k, 4-day week, fully remote\nOption B: £70k, 5 days in the office, 55-hour weeks\n\nYou must stay 5 years. Which one, and what would you do with the difference?"
+  }
+ },
+ {
+  "id": "2129163542238581079",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-05T10:38:41.000Z",
+  "text": "Imagine if Arkham mislabelled this as Satoshi’s wallet \n\nbitcoin:native tanking off this as we speak https://t.co/mhGkYO24if",
+  "url": "https://x.com/0xSammy/status/2129163542238581079",
+  "likes": 55,
+  "retweets": 1,
+  "replies": 21,
+  "quotes": 0,
+  "impressions": 9893,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129162121078280426",
+   "text": "[🎄] ARKHAM-LABELLED POTENTIAL SATOSHI WALLETS MOVE 50BTC, DORMANT SINCE DEC 27, 2009"
+  }
+ },
+ {
+  "id": "2129164972261585136",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:44:22.000Z",
+  "text": "@decryptyX This is just nuts lmao",
+  "url": "https://x.com/0xSammy/status/2129164972261585136",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 237,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129164601686192153",
+   "text": "@0xSammy V reversed...becoming a joke"
+  }
+ },
+ {
+  "id": "2129165183293759610",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:45:12.000Z",
+  "text": "And full reversal wtf? \n\nWas this fake news?",
+  "url": "https://x.com/0xSammy/status/2129165183293759610",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1150,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129163542238581079",
+   "text": "Imagine if Arkham mislabelled this as Satoshi’s wallet \n\nbitcoin:native tanking off this as we speak https://t.co/mhGkYO24if"
+  }
+ },
+ {
+  "id": "2129165295071748607",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:45:38.000Z",
+  "text": "@GrindingPoet Classic",
+  "url": "https://x.com/0xSammy/status/2129165295071748607",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 231,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129165014204567754",
+   "text": "@0xSammy it is a mislabel and the mossad platform is doing it intentionally"
+  }
+ },
+ {
+  "id": "2129165423769981344",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:46:09.000Z",
+  "text": "@OnlyZen_PK 😂😂",
+  "url": "https://x.com/0xSammy/status/2129165423769981344",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 180,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129163830823678034",
+   "text": "@0xSammy they gave patoshi name so most likely they invented another brother of satoshi"
+  }
+ },
+ {
+  "id": "2129165763516715153",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-05T10:47:30.000Z",
+  "text": "Narrator: it was in fact a mislabel \n\nggwp https://t.co/UH4rdnr9Mm https://t.co/4zcWZO2k7o",
+  "url": "https://x.com/0xSammy/status/2129165763516715153",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1310,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129164652923830563",
+   "text": "apparently fake news ffs https://t.co/V2jZyeOyZh"
+  }
+ },
+ {
+  "id": "2129165863643201570",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:47:54.000Z",
+  "text": "@Oxxyy13 Yeah lmao just saw this too\n\nWild West out here",
+  "url": "https://x.com/0xSammy/status/2129165863643201570",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 163,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129165367004008840",
+   "text": "@0xSammy https://t.co/m0QxEMAOmI"
+  }
+ },
+ {
+  "id": "2129166920347680951",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:52:06.000Z",
+  "text": "@malewiczz Ayeee\n\nNews dropped just now apparently \n\nClassic dump and reversal",
+  "url": "https://x.com/0xSammy/status/2129166920347680951",
   "likes": 2,
   "retweets": 0,
-  "replies": 0,
+  "replies": 1,
   "quotes": 0,
-  "impressions": 1233,
+  "impressions": 225,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2128836999234584735",
-   "text": "🚨 NEW: Trump Media borrowed $450M against its Bitcoin holdings to repay $883.5M in debt.\n\nNow its $200M loan faces collateral liquidation between $49,200 and $51,500, per CNBC. https://t.co/klWMUmhvS5"
+   "id": "2129166052663673296",
+   "text": "@0xSammy fake brotha"
   }
  },
  {
-  "id": "2128972904025235769",
+  "id": "2129167658696290480",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "reply",
-  "created_at": "2026-12-04T22:01:09.000Z",
-  "text": "@onchainmo Pls make the bias true",
-  "url": "https://x.com/0xSammy/status/2128972904025235769",
+  "created_at": "2026-12-05T10:55:02.000Z",
+  "text": "@inversebrah Nuggets and fries and zero mention of the iconic Big Mac \n\nDisgraceful, put some respec on the name",
+  "url": "https://x.com/0xSammy/status/2129167658696290480",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 310,
+  "impressions": 527,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2128821633552875665",
-   "text": "GCR drops a comment and everyone celebrates because it confirms their personal bias.\n\nmeanwhile one of his latest calls is $ETH to $10,000 by 2030, and it's the most hated coin on x.\n\nthe moment he confirms your bias, he's the greatest trader of all time and you should pay https://t.co/gR1Rwfi29Y https://t.co/YAxLm43jb8"
+   "id": "2129164400888271139",
+   "text": "https://t.co/yhFZIYjLGs"
+  }
+ },
+ {
+  "id": "2129167867069284741",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T10:55:52.000Z",
+  "text": "@malewiczz “Hackers” getting creative",
+  "url": "https://x.com/0xSammy/status/2129167867069284741",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 172,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129167219880018083",
+   "text": "@0xSammy there's going to be a whole lot of nonsense coming up, so don't believe a word of it\n\njust short btc"
+  }
+ },
+ {
+  "id": "2129173853171544570",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-05T11:19:39.000Z",
+  "text": "… and the explanation; they were hacked to have a false label added?? https://t.co/0kQuXXSf7a",
+  "url": "https://x.com/0xSammy/status/2129173853171544570",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 952,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129165990982238548",
+   "text": "INTEL: Arkham says its system was hacked to add fake Satoshi Nakamoto labels"
+  }
+ },
+ {
+  "id": "2129176128443023693",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-05T11:28:41.000Z",
+  "text": "Ok not mislabelled, but supposedly patoshi not satoshi… https://t.co/QkR3gN1h78",
+  "url": "https://x.com/0xSammy/status/2129176128443023693",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 887,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129174152028307731",
+   "text": "This morning, an early Bitcoin address (16pLdM4yWFkW4XSGJv5RT9HzL7J8bUapjM) exhibiting characteristics consistent with the “Patoshi” pattern broadcast a transaction moving 50 BTC.\n\nSince December 3, 130 other block rewards of 50 BTC dating back to 2009–2010 have been moved, 124 https://t.co/eAxBg2BpGH"
+  }
+ },
+ {
+  "id": "2129179457885774099",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-05T11:41:55.000Z",
+  "text": "@Deebs_DeFi Yeah noted, it was patoshi not satoshi\n\nNot mislabelled apparently https://t.co/60vR5YbGp0",
+  "url": "https://x.com/0xSammy/status/2129179457885774099",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 219,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129176128443023693",
+   "text": "Ok not mislabelled, but supposedly patoshi not satoshi… https://t.co/QkR3gN1h78"
+  }
+ },
+ {
+  "id": "2129219258878185751",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T14:20:04.000Z",
+  "text": "@clavicular @mert you forgot to remove:\n\n\"I would respond with this:\" from the top",
+  "url": "https://x.com/0xSammy/status/2129219258878185751",
+  "likes": 15,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1122,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129168853317898435",
+   "text": "@mert Tattooed \"crypto CEOs\" tend to be larps, so let me educate you.\n\nECC was widely to be considered safe and cryptographically guaranteed, and attacks were theoretical. AI is changing all of that. The rapid and exponential rate of AI progress means there are new breakthroughs on new"
+  }
+ },
+ {
+  "id": "2129230049442238890",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T15:02:57.000Z",
+  "text": "@MustStopMurad @seedphrase Hmm?",
+  "url": "https://x.com/0xSammy/status/2129230049442238890",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 476,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129177107745968318",
+   "text": "@seedphrase look into spx6900"
+  }
+ },
+ {
+  "id": "2129238646356320719",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T15:37:07.000Z",
+  "text": "@dario_nakamoto cmon bro... open giga short with everything you have then move the coins &gt; simply get the 50 BTC in the first wallet",
+  "url": "https://x.com/0xSammy/status/2129238646356320719",
+  "likes": 15,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 8733,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2128830798987993449",
+   "text": "One last anti-FUD post before I go dark again until we have more info.\n\nA lot of people seem to think that the day a quantum computer breaks secp256k1, someone clicks a button, drains Satoshi's entire stash, and dumps it all on the market in five minutes. that's not how any of"
+  }
+ },
+ {
+  "id": "2129240934596669607",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-05T15:46:12.000Z",
+  "text": "RT @tetsuoai: Cryptographers just sent a quantum-safe bitcoin transaction on mainnet.\n\nBen Fisch of Yale and Benedikt Bünz of NYU executed…",
+  "url": "https://x.com/0xSammy/status/2129240934596669607",
+  "likes": 0,
+  "retweets": 250,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3067,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129218588427088289",
+   "text": "Cryptographers just sent a quantum-safe bitcoin transaction on mainnet.\n\nBen Fisch of Yale and Benedikt Bünz of NYU executed real mainnet Bitcoin spends using their PQSB method with hash-based one-time signatures. No soft fork required. The faster variant signs in ~17 seconds on"
+  }
+ },
+ {
+  "id": "2129260322703999329",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T17:03:15.000Z",
+  "text": "@Elpoormarto @dario_nakamoto One of many optionsx to do simultaneously",
+  "url": "https://x.com/0xSammy/status/2129260322703999329",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 307,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129252602093162725",
+   "text": "@0xSammy @dario_nakamoto why would you do that? your wealth is limited, what if you knock on binance or bybit or any cexes and prove you can move those coins and ask for billions? much more reasonable, they will give anything asked and nobody would ever notice"
+  }
+ },
+ {
+  "id": "2129273355887161796",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-05T17:55:02.000Z",
+  "text": "So it was all a nothing burger?\n\nNo doubt we're talking millions of years to hack standard encryption systems (down from billions) https://t.co/QmaKXYNEN5",
+  "url": "https://x.com/0xSammy/status/2129273355887161796",
+  "likes": 89,
+  "retweets": 2,
+  "replies": 17,
+  "quotes": 0,
+  "impressions": 10379,
+  "bookmarks": 6,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129266993433846216",
+   "text": "OPENAI AND ANTHROPIC CONFIRM AI DISCOVERED WEAKNESSES IN INTERNET ENCRYPTION\n\nOpenAI and Anthropic jointly confirmed that unreleased AI models independently identified mathematical weaknesses in cryptography used to protect the internet.\n\nBoth companies emphasized that there is"
+  }
+ },
+ {
+  "id": "2129283389073338447",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T18:34:54.000Z",
+  "text": "@office0x it owuld be more lucragive for them to hack exchanges, no?\n\nthe moment that first 50 BTC from 1/2000 sastoshi wallets are hacked it'll send cascades making the cost to hack insane for the reward",
+  "url": "https://x.com/0xSammy/status/2129283389073338447",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 403,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129281829244981431",
+   "text": "@0xSammy This is not a nothing burger specifically for Bitcoin. You can switch to post-quantum protection, but 4 million bitcoins (lost + satoshis) will never make this transition and will hang in plain sight for hackers."
+  }
+ },
+ {
+  "id": "2129328055466311979",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-05T21:32:24.000Z",
+  "text": "@ligmaballs_rn It is, but also not the overreactions made by many AI people seemed extreme",
+  "url": "https://x.com/0xSammy/status/2129328055466311979",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 209,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129308514313253350",
+   "text": "@0xSammy No this is still very serious."
+  }
+ },
+ {
+  "id": "2129448056256950592",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-06T05:29:14.000Z",
+  "text": "@lokithebird 😭",
+  "url": "https://x.com/0xSammy/status/2129448056256950592",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 122,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129430016022974624",
+   "text": "@0xSammy The biggest manipulation ever"
   }
  }
 ]

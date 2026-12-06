@@ -1,42 +1,97 @@
 [
  {
-  "id": "2128828978190225758",
+  "id": "2129362520527782133",
   "username": "rleshner",
   "username_canon": "rleshner",
   "type": "reply",
-  "created_at": "2026-12-04T12:29:14.000Z",
-  "text": "@dioscuri Amazing stuff Henry! LFG",
-  "url": "https://x.com/rleshner/status/2128828978190225758",
-  "likes": 2,
+  "created_at": "2026-12-05T23:49:21.000Z",
+  "text": "@jbrukh LFG",
+  "url": "https://x.com/rleshner/status/2129362520527782133",
+  "likes": 1,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 518,
+  "impressions": 490,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2128794666392801608",
-   "text": "Age 42 and just benched my bodyweight for the first time. 82.5kg × 6.\n\nNext goal: two plates a side. LFG."
+   "id": "2129361321993056686",
+   "text": "Just got another very significant result on an unsolved conjecture in graph theory. More soon."
   }
  },
  {
-  "id": "2128905969010921730",
+  "id": "2129402435450093677",
   "username": "rleshner",
   "username_canon": "rleshner",
   "type": "reply",
-  "created_at": "2026-12-04T17:35:10.000Z",
-  "text": "@Arrington_Cap It was our fitness challenge with Arrington that did it",
-  "url": "https://x.com/rleshner/status/2128905969010921730",
-  "likes": 2,
+  "created_at": "2026-12-06T02:27:57.000Z",
+  "text": "@jbrukh Which one?!",
+  "url": "https://x.com/rleshner/status/2129402435450093677",
+  "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 212,
+  "impressions": 318,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2128899361048342967",
-   "text": "Looking good, @rleshner https://t.co/oAws7UdSIC"
+   "id": "2129391963564654627",
+   "text": "I think I have a full on resolution of the entire conjecture. https://t.co/Qj5teBHT9z https://t.co/j6KD7NynmN"
+  }
+ },
+ {
+  "id": "2129414141136052375",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "original",
+  "created_at": "2026-12-06T03:14:28.000Z",
+  "text": "It’s Saturday night and I’m optimizing a workspace to run CaDiCal and CEGAR to solve some math problems, I have hit dork ATH",
+  "url": "https://x.com/rleshner/status/2129414141136052375",
+  "likes": 24,
+  "retweets": 0,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 8672,
+  "bookmarks": 1
+ },
+ {
+  "id": "2129427885203374181",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-06T04:09:05.000Z",
+  "text": "@tmcinerney4 Autism…??????",
+  "url": "https://x.com/rleshner/status/2129427885203374181",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 73,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129423867722526796",
+   "text": "@rleshner At least you are socializing your autism"
+  }
+ },
+ {
+  "id": "2129429754776613218",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-06T04:16:31.000Z",
+  "text": "@tmcinerney4 I have something but it’s not that",
+  "url": "https://x.com/rleshner/status/2129429754776613218",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 37,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129429501218001381",
+   "text": "@rleshner The math and science version of Artism"
   }
  }
 ]

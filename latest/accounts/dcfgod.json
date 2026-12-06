@@ -1,42 +1,142 @@
 [
  {
-  "id": "2128975207255957541",
+  "id": "2129196098753298700",
   "username": "dcfgod",
   "username_canon": "dcfgod",
   "type": "retweet",
-  "created_at": "2026-12-04T22:10:18.000Z",
-  "text": "RT @trevor_flipper: it's relatively easy to grow oi during a bull market and tokens are going up and retail is blindly trading tokens. it i…",
-  "url": "https://x.com/dcfgod/status/2128975207255957541",
+  "created_at": "2026-12-05T12:48:03.000Z",
+  "text": "RT @lightcrypto: last - at the most simplistic level, ETH likely continues to outperform BTC in the coming months given how much better pos…",
+  "url": "https://x.com/dcfgod/status/2129196098753298700",
   "likes": 0,
-  "retweets": 4,
+  "retweets": 89,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1306,
+  "impressions": 1079,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128974412972208249",
-   "text": "it's relatively easy to grow oi during a bull market and tokens are going up and retail is blindly trading tokens. it is very difficult in a bear market https://t.co/IeXHNRfE0b https://t.co/TPUyfaNLEw"
+   "id": "2129074446506049732",
+   "text": "last - at the most simplistic level, ETH likely continues to outperform BTC in the coming months given how much better positioned it is to face the cryptography overhang: well-laid plans, decisive action, strong social consensus, and no existential Satoshi question to answer."
   }
  },
  {
-  "id": "2129046354664333776",
+  "id": "2129232043091595476",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "reply",
+  "created_at": "2026-12-05T15:10:52.000Z",
+  "text": "@laurashin The best solution is ethereum",
+  "url": "https://x.com/dcfgod/status/2129232043091595476",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 976,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129221381279682966",
+   "text": "The upcoming debates over how to upgrade Bitcoin will make the 2017 block size wars look like child’s play\n\nAt that time, the questions seemed existential, but looking back they were mostly ideological grandstanding\n\nBitcoiners have been idealists through and through from the"
+  }
+ },
+ {
+  "id": "2129306395086573954",
   "username": "dcfgod",
   "username_canon": "dcfgod",
   "type": "retweet",
-  "created_at": "2026-12-05T02:53:01.000Z",
-  "text": "RT @elonmusk: @tyler 💯",
-  "url": "https://x.com/dcfgod/status/2129046354664333776",
+  "created_at": "2026-12-05T20:06:19.000Z",
+  "text": "RT @decentrek: The most important part of this statement is that Anthropic and OpenAI themselves are targeting “the first half of 2027” for…",
+  "url": "https://x.com/dcfgod/status/2129306395086573954",
   "likes": 0,
-  "retweets": 2095,
+  "retweets": 33,
   "replies": 0,
   "quotes": 0,
-  "impressions": 716,
+  "impressions": 1366,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129035369157210433",
-   "text": "@tyler 💯"
+   "id": "2129296728918786222",
+   "text": "The most important part of this statement is that Anthropic and OpenAI themselves are targeting “the first half of 2027” for completing the PQAI migration of their internal systems.  Knowing what they know, they probably picked this timeline for good reasons.\n\nIMO Ethereum and https://t.co/xPneZME85p"
+  }
+ },
+ {
+  "id": "2129313549633609870",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "quote",
+  "created_at": "2026-12-05T20:34:45.000Z",
+  "text": "Eth is post quantum in “weeks” 👌 https://t.co/zeNY4D2NXp",
+  "url": "https://x.com/dcfgod/status/2129313549633609870",
+  "likes": 381,
+  "retweets": 28,
+  "replies": 11,
+  "quotes": 2,
+  "impressions": 23120,
+  "bookmarks": 24,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129271479279780183",
+   "text": "message for the casual Ethereum users and ETH holders who aren't following recent events closely, from discussions inside and outside @ethlabs_org \n\n- To be clear: Ethereum is safe today, and no evidence (from either public or private information) points to any immediate breaks."
+  }
+ },
+ {
+  "id": "2129314677553574234",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "quote",
+  "created_at": "2026-12-05T20:39:14.000Z",
+  "text": "They’re launching 3 dev nets literally on Tuesday \n\nThese guys are locked in and motivated \n\nForget price for a second, humanity needs censorship resistant money and for the 10,000th time ethereum will prove its ethereum:native https://t.co/3evzKENh7b",
+  "url": "https://x.com/dcfgod/status/2129314677553574234",
+  "likes": 403,
+  "retweets": 28,
+  "replies": 8,
+  "quotes": 4,
+  "impressions": 19911,
+  "bookmarks": 13,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128671297710469226",
+   "text": "We're moving to be fully PQ safe by 2027. I have no doubt we'll pull this off at the core protocol level on Ethereum. \n\nThis is far from the full work ahead. Contracts will need to be upgraded, wallets will need to be created, tooling developed, etc. For most users this can be"
+  }
+ },
+ {
+  "id": "2129332758623257037",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "retweet",
+  "created_at": "2026-12-05T21:51:05.000Z",
+  "text": "RT @bigironchris: I personally know multiple cryptographers who have been developing post-quantum cryptography for Ethereum for years.\n\nOn…",
+  "url": "https://x.com/dcfgod/status/2129332758623257037",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1368,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129058145259401655",
+   "text": "I personally know multiple cryptographers who have been developing post-quantum cryptography for Ethereum for years.\n\nOn the cryptography risk: BTC / ETH are fine for now. And they can both upgrade their protocols to be PQAI. The terrible irony is that other cryptographic systems"
+  }
+ },
+ {
+  "id": "2129337771135258863",
+  "username": "dcfgod",
+  "username_canon": "dcfgod",
+  "type": "quote",
+  "created_at": "2026-12-05T22:11:00.000Z",
+  "text": "Maybe you thought this was a one off thing? \n\nThey beat it again yesterday \n\nBack to back all time high fee days, the weekly fees are going to look great \n\nNote: dcf cap holds ethereum:0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be https://t.co/s5hvBWM4Vs https://t.co/PVhoqCLXju",
+  "url": "https://x.com/dcfgod/status/2129337771135258863",
+  "likes": 85,
+  "retweets": 3,
+  "replies": 6,
+  "quotes": 1,
+  "impressions": 5865,
+  "bookmarks": 11,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128608418097242184",
+   "text": "Once again the tokens went to 0 but @DeriveXYZ had such a high fee day it made the rest of the chart seem irrelevant \n\nAll time high fees in the depths of the bear \n\nNote: dcf cap holds ethereum:0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be https://t.co/msbsnSaWEI"
   }
  }
 ]

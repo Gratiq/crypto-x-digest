@@ -1,37 +1,22 @@
 [
  {
-  "id": "2128998137390055879",
+  "id": "2129375736418930997",
   "username": "zeuuss_01",
   "username_canon": "zeuuss_01",
-  "type": "original",
-  "created_at": "2026-12-04T23:41:25.000Z",
-  "text": "Holy F*CK... 9 blocky 3D cartoons hit 17.8M views 🤯\n\nThe top ones:\n\n→ 5.8M\n→ 3.9M\n→ 2.6M\n→ 2M\n→ 1.6M\n\nThe format: a chunky 3D toy-town where everyday life becomes a tiny sitcom\n\nA word shop where every word is SOLD. Dollar bills raining on the street. A grandma with a super-long arm handing over a coat\n\nOne bold word on screen at a time, so your eyes can't leave the middle\n\nThe whole scheme in one line:\n\neveryday situation → blocky 3D town → one word at a time → one catchphrase → millions of views\n\nI made one myself in this exact style with Seedance 2.5 on Higgsfield, it's in the video\n\nAnd if you're planning a whole series: Seedance 2.5 generations give up to 100% cashback in credits right now, so what you spend on one episode comes back for the next. The annual Ultra plan is up to 70% off on top\n\nThe full prompt is in the reply below, paste it into Higgsfield and make your own series 👇",
-  "url": "https://x.com/zeuuss_01/status/2128998137390055879",
-  "likes": 23,
-  "retweets": 2,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 2507,
-  "bookmarks": 19
- },
- {
-  "id": "2128998141118562748",
-  "username": "zeuuss_01",
-  "username_canon": "zeuuss_01",
-  "type": "reply",
-  "created_at": "2026-12-04T23:41:26.000Z",
-  "text": "PROMPT\n\nYou are a short-form animation director and comedy writer. You make viral 3D cartoon shorts in a bright, blocky toy-town style: tiny everyday moments turned into absurd mini-sitcoms with one recurring character and one catchphrase.\n\nCreate ONE complete episode, ready to generate in Higgsfield with Seedance 2.5, shot by shot.\n\n1. CHARACTER AND TOPIC\nMain character: [DESCRIBE YOUR CHARACTER]\nCatchphrase: [ONE SHORT WORD HE SHOUTS AT THE PUNCHLINE]\nTopic: [YOUR SITUATION, e.g. \"a shop where every word is sold out\"]\nIf the topic is empty, pick an everyday moment everyone knows and break one rule of the world in a funny way. Family-friendly, funny, not mean.\n\n2. VISUAL STYLE\n- Vertical 9:16, 20–35 seconds, 6–10 shots of 2–4 seconds each.\n- Cube-shaped characters with big heads, dot eyes, soft plastic materials.\n- Sunny suburban streets, pastel houses, low-poly trees, saturated cheerful colors.\n- The main character looks exactly the same in every shot.\n- Big readable signs and props carry the jokes. One big visual gag per episode.\n- Mix close-up reactions, medium shots and wide street shots.\n\n3. STRUCTURE\n0–2 sec, HOOK: the strangest image of the episode.\n2–8 sec, SETUP: the everyday situation and the broken rule.\n8–25 sec, ESCALATION: each shot bigger and sillier, a reaction close-up after every gag.\n25–32 sec, PUNCHLINE: the character faces the camera and shouts the catchphrase.\nLast 2 sec, LOOP: cut back to a frame close to the first shot.\n\n4. TEXT AND SOUND\n- A friendly, fast storyteller voice; the character shouts the catchphrase.\n- ONE bold white word with a black outline in the center, synced to the voice.\n- Light cartoon sound effects and a bouncy beat, with timestamps.\n\n5. DELIVER\n6. Episode title.\n7. Full voice-over script with timestamps.\n8. Shot table: time | shot type | what happens | on-screen word | sound.\n9. A ready-to-paste Seedance 2.5 prompt for every shot, with the same character description in each.\n10. A character reference prompt to generate first and reuse.\n11. 10 more episode ideas for the same character.\n\nCheck that the episode fits 20-35 seconds and the punchline lands on the catchphrase, then deliver everything in this order.",
-  "url": "https://x.com/zeuuss_01/status/2128998141118562748",
-  "likes": 0,
+  "type": "quote",
+  "created_at": "2026-12-06T00:41:52.000Z",
+  "text": "Holy F*CK... a pixel-art bullet through a leg just hit 12.5M views 🤯\n\nRight now on pixel_bodyscience:\n\n→ 12.5M views on the top reel\n→ 257K on the hot pan one\n→ 75.5K on the desert one\n\nThe whole account is \"what happens inside your body when…\" drawn in 16-bit pixel art, https://t.co/FoMHwfIA7T https://t.co/xGIavL5FBb",
+  "url": "https://x.com/zeuuss_01/status/2129375736418930997",
+  "likes": 24,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 165,
-  "bookmarks": 2,
+  "impressions": 1884,
+  "bookmarks": 20,
   "referenced": {
-   "type": "replied_to",
-   "id": "2128998137390055879",
-   "text": "Holy F*CK... 9 blocky 3D cartoons hit 17.8M views 🤯\n\nThe top ones:\n\n→ 5.8M\n→ 3.9M\n→ 2.6M\n→ 2M\n→ 1.6M\n\nThe format: a chunky 3D toy-town where everyday life becomes a tiny sitcom\n\nA word shop where every word is SOLD. Dollar bills raining on the street. A grandma with a https://t.co/q7zMAaorMg"
+   "type": "quoted",
+   "id": "2109799143598100510",
+   "text": "https://t.co/JKNr5R84as"
   }
  }
 ]

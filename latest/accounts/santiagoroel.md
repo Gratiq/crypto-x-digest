@@ -1,12 +1,23 @@
-# @santiagoroel — посты за 2026-12-05
+# @santiagoroel — посты за 2026-12-06
 
-Всего: 1
+Всего: 2
 
-## 2026-12-04 21:07 UTC · репост
+## 2026-12-05 10:05 UTC · репост
 
-RT @danrobinson: The most important update you can make right now is to lower your prior on "nothing ever happens."
+RT @theempirepod: NEW ROUNDUP on crypto's quantum scare
 
-This was a great heuri…
+We cover:
+– Big Tech &amp; NSA sound quantum alarm
+– Is Cloudflare the post-quantum wi…
 
-❤ 0 · 🔁 150 · 💬 0 · цитат 0 · просмотров 1087  
-https://x.com/santiagoroel/status/2128959438354878623
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1416  
+https://x.com/santiagoroel/status/2129155202486071410
+
+## 2026-12-05 18:05 UTC · репост
+
+RT @matthuang: Joint statements from Anthropic and OpenAI are now more consequential and as cryptic as Federal Reserve speeches...
+
+Here's…
+
+❤ 0 · 🔁 290 · 💬 0 · цитат 0 · просмотров 1110  
+https://x.com/santiagoroel/status/2129276108101353703

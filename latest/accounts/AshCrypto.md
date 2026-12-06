@@ -1,269 +1,219 @@
-# @AshCrypto — посты за 2026-12-05
+# @AshCrypto — посты за 2026-12-06
 
-Всего: 27
+Всего: 18
 
-## 2026-12-04 07:39 UTC · пост
+## 2026-12-05 08:09 UTC · пост
 
-Bitcoin's monthly RSI has dropped to its most oversold level in history.
+Exactly 2 years ago, we were celebrating Bitcoin at $100,000.
 
-Remember, the biggest opportunities often come when everyone else is fearful. https://t.co/Bst20qceuF
+Today we're back near $40K.
 
-❤ 1481 · 🔁 200 · 💬 131 · цитат 16 · просмотров 92550  
-https://x.com/AshCrypto/status/2128755984575427064
+This market is not for the weak. https://t.co/nEC7YXghVL
 
-## 2026-12-04 08:08 UTC · пост
+❤ 3217 · 🔁 239 · 💬 228 · цитат 20 · просмотров 127666  
+https://x.com/AshCrypto/status/2129126094490255775
 
-🚨 Massive Crash in Gold and Silver.
+## 2026-12-05 09:31 UTC · пост
 
-$1 Trillion wiped out in the last 7 hours. https://t.co/8EKyQ4X3Ed
+BREAKING: Binance launches a $10 Million fund to support quantum-resistant crypto development. https://t.co/vX5FYn3JuQ
 
-❤ 1376 · 🔁 140 · 💬 126 · цитат 14 · просмотров 103135  
-https://x.com/AshCrypto/status/2128763348527591667
+❤ 6514 · 🔁 521 · 💬 262 · цитат 48 · просмотров 211381  
+https://x.com/AshCrypto/status/2129146683116404847
 
-## 2026-12-04 09:21 UTC · пост
+## 2026-12-05 10:57 UTC · пост
 
-Bitcoin since Q3: https://t.co/1JBKFkeMGM
+Someone is trying to crash Bitcoin. 
 
-❤ 656 · 🔁 57 · 💬 56 · цитат 6 · просмотров 111807  
-https://x.com/AshCrypto/status/2128781721378357317
+First, news broke that Arkham labeled the “Satoshi Nakamoto: patoshi mining wallet” which moved 50 $BTC for the first time since December 2009. 
 
-## 2026-12-04 10:17 UTC · пост
+Then news came that Arkham systems were hacked to add a fake Satoshi Nakamoto wallet label, creating the panic. 
 
-BREAKING: Ethereum is preparing to test quantum-resistant security on December 8. https://t.co/Cw6HFqCOUS
+What the fuck is going on?
 
-❤ 4917 · 🔁 427 · 💬 181 · цитат 45 · просмотров 178617  
-https://x.com/AshCrypto/status/2128795778793816430
+❤ 2769 · 🔁 259 · 💬 310 · цитат 43 · просмотров 401660  
+https://x.com/AshCrypto/status/2129168390044488086
 
-## 2026-12-04 10:34 UTC · пост
+## 2026-12-05 11:19 UTC · цитата
 
-Elon Musk just said "There is no immediate risk to Cryptocurrency" 
+BREAKING: Arkham just removed the Satoshi Nakamoto label from the wallet and corrected it with “MINER”. https://t.co/ibGGMMdLt5 https://t.co/mKJE5Gc66y
 
-Can we go back up now pls https://t.co/5d80NHaHy1
+❤ 1337 · 🔁 114 · 💬 139 · цитат 16 · просмотров 208304  
+https://x.com/AshCrypto/status/2129173915117420902
 
-❤ 2556 · 🔁 216 · 💬 157 · цитат 15 · просмотров 105551  
-https://x.com/AshCrypto/status/2128799975882825841
+## 2026-12-05 12:06 UTC · пост
 
-## 2026-12-04 12:30 UTC · пост
+Everyone wants to know the identity of Satoshi Nakamoto. Then bro moves 50 Bitcoin and everyone starts shitting their pants.
 
-Surviving the 2026 bear market will be a generational flex.
+❤ 57 · 🔁 4 · 💬 12 · цитат 0 · просмотров 43616  
+https://x.com/AshCrypto/status/2129185710951563589
 
-❤ 3458 · 🔁 212 · 💬 169 · цитат 25 · просмотров 120748  
-https://x.com/AshCrypto/status/2128829184009228380
+## 2026-12-05 12:08 UTC · пост
 
-## 2026-12-04 13:30 UTC · пост
+Everyone wants to know who Satoshi Nakamoto is until a 2009 wallet moves 50 BTC and everyone starts shitting their pants.
 
-🚨BREAKING🚨
+❤ 1133 · 🔁 50 · 💬 83 · цитат 5 · просмотров 102123  
+https://x.com/AshCrypto/status/2129186256886300762
 
-🇺🇸 US unemployment came in at 4%
+## 2026-12-05 12:38 UTC · пост
 
-Expectations: 4.1%
+🚨Bitcoin just dropped below $42,000 for the first time since January 2024.
 
-Lowest level in nearly 2 years.
+This came after fake news spread that a Satoshi-linked wallet moved 50 BTC. https://t.co/ZzYvbnvV42
 
-❤ 1056 · 🔁 77 · 💬 61 · цитат 8 · просмотров 179749  
-https://x.com/AshCrypto/status/2128844466014519704
+❤ 1806 · 🔁 160 · 💬 214 · цитат 17 · просмотров 130614  
+https://x.com/AshCrypto/status/2129193710869205206
 
-## 2026-12-04 13:42 UTC · цитата
+## 2026-12-05 12:58 UTC · пост
 
-Today's job data is a big relief for the markets.
+$ETH just hit a 4-year low. 
 
-The US unemployment rate came in at 4%, the lowest level since Jan 2025.
+Wasted best years of my life for this shit. https://t.co/SoOcUCUq9V
 
-But the number of jobs added was negative.
+❤ 2421 · 🔁 158 · 💬 213 · цитат 22 · просмотров 143200  
+https://x.com/AshCrypto/status/2129198707006722344
 
-The US economy lost 6,000 jobs vs. the 92K expected to be added.
+## 2026-12-05 14:18 UTC · пост
 
-This is the first negative print since July https://t.co/8NoIJOZm0f https://t.co/OjpwMM8JVb
+Before you panic sell your Bitcoin over quantum fears, read this.
 
-❤ 872 · 🔁 86 · 💬 69 · цитат 7 · просмотров 107656  
-https://x.com/AshCrypto/status/2128847532696711531
+The mainstream media keeps talking about how quantum computers could break Bitcoin's cryptography (ECDSA), but rarely talks about the threat to RSA-2048.
 
-## 2026-12-04 14:37 UTC · пост
+RSA-2048 is widely used to secure:
 
-BREAKING: 🇺🇸 Fed 25 bps rate hike odds have jumped to 96% after unemployment came in at a 2-year low.
+- Banking systems
+- Government websites 
+- Stock market infrastructure
+- VPNs and encrypted emails
 
-Data suggests FED will pause after this. https://t.co/cAYkxOum7s
+If quantum computers become powerful enough to break today's cryptography, the entire global financial system will be at risk, not just Bitcoin.
 
-❤ 1079 · 🔁 77 · 💬 59 · цитат 2 · просмотров 101609  
-https://x.com/AshCrypto/status/2128861318144999640
+And just like banks, Bitcoin can also upgrade its security.
 
-## 2026-12-04 14:59 UTC · пост
+Man, this FUD needs to stop.
 
-🚨 INSANE CRASH:
+❤ 1147 · 🔁 230 · 💬 122 · цитат 16 · просмотров 97784  
+https://x.com/AshCrypto/status/2129218880115794070
 
-$720 Billion wiped out from the US market at open as AI stocks selloff resumes. https://t.co/BAi1pwpCtD
+## 2026-12-05 14:36 UTC · пост
 
-❤ 867 · 🔁 71 · 💬 105 · цитат 9 · просмотров 75699  
-https://x.com/AshCrypto/status/2128866748925640927
+BREAKING: Bitcoin Core developers are working on upgrades to protect Bitcoin from future quantum attacks, says Mike Schmidt.
 
-## 2026-12-04 15:33 UTC · пост
+He confirms there are no plans to freeze unmigrated BTC as of now.
 
-BREAKING: Michael Saylor says Bitcoin's quantum upgrade will keep lost coins out of circulation forever.
+❤ 1459 · 🔁 113 · 💬 97 · цитат 7 · просмотров 97307  
+https://x.com/AshCrypto/status/2129223499030118587
 
-This would be bullish for BTC in the long run. https://t.co/yT4GUDrea5
+## 2026-12-05 15:53 UTC · пост
 
-❤ 1706 · 🔁 101 · 💬 115 · цитат 6 · просмотров 99197  
-https://x.com/AshCrypto/status/2128875253199986803
+Bitcoin faced the same Quantum FUD when it was trading at just $100.
 
-## 2026-12-04 16:45 UTC · пост
+Today, it's around $42,000, up 420x since then.
 
-Bitcoin's volatility index has hit its highest level since the 2022 FTX collapse.
+BTC has survived this before, it will do it again. https://t.co/0eGjXjrlem
 
-Last time, this level marked the bottom. https://t.co/L2fq3TxOSs
+❤ 1111 · 🔁 128 · 💬 127 · цитат 6 · просмотров 87755  
+https://x.com/AshCrypto/status/2129242684275773788
 
-❤ 614 · 🔁 59 · 💬 101 · цитат 9 · просмотров 70093  
-https://x.com/AshCrypto/status/2128893485420052907
+## 2026-12-05 17:21 UTC · пост
 
-## 2026-12-04 17:56 UTC · пост
+Fuck Bitcoin
 
-The First pro-crypto president in American history is about to get liquidated.
+Fuck Ethereum
 
-​Trump Media faces liquidation risk on its $200 million Bitcoin-backed loan if Bitcoin drops below $50,000. 
+Fuck Quantum
 
-2026 is the worst year for crypto. https://t.co/0gTDrvJNgx
+Fuck AI companies
 
-❤ 4654 · 🔁 385 · 💬 446 · цитат 87 · просмотров 374437  
-https://x.com/AshCrypto/status/2128911283319959965
+Just send everything to zero 
+and be done with this shit it.
 
-## 2026-12-04 18:03 UTC · пост
+❤ 1342 · 🔁 65 · 💬 290 · цитат 17 · просмотров 117317  
+https://x.com/AshCrypto/status/2129264869946065224
 
-🚨BREAKING: Bitcoin just crashed below $50,000 for the first time since August 2024.
+## 2026-12-05 17:45 UTC · пост
 
-It's now down -27% in the last 20 days.
+BREAKING: Anthropic and OpenAI just confirmed that there is no immediate threat to Bitcoin and Its cryptography is not broken and remains safe as used today. https://t.co/8DsarKqnow
 
-The worst bear market in history. https://t.co/tcLhcbihyz
+❤ 4617 · 🔁 715 · 💬 255 · цитат 56 · просмотров 160520  
+https://x.com/AshCrypto/status/2129270865200398738
 
-❤ 2010 · 🔁 184 · 💬 258 · цитат 24 · просмотров 206056  
-https://x.com/AshCrypto/status/2128912989415969256
+## 2026-12-05 17:48 UTC · ответ
 
-## 2026-12-04 18:41 UTC · цитата
+@BullTheoryio Send it back up pls
 
-Saylor unrealized loss: -$22,393,000,000 
+❤ 66 · 🔁 2 · 💬 7 · цитат 0 · просмотров 9387  
+https://x.com/AshCrypto/status/2129271589095240163
 
-Tom Lee unrealized loss: -$10,800,000,000 
+## 2026-12-05 18:17 UTC · пост
 
-They went from "who owns more" to "who's down more." https://t.co/T13VqCAlis https://t.co/MsIXxZoPkA
+This is Insane level of manipulation. 
 
-❤ 1769 · 🔁 206 · 💬 142 · цитат 33 · просмотров 139158  
-https://x.com/AshCrypto/status/2128922581302755452
+Bitcoin has crashed -31% in the last 3 days and the timing of everything looks extremely suspicious.
 
-## 2026-12-04 19:20 UTC · пост
+On November 30, news broke that Anthropic had made a major breakthrough in cryptography.
 
-TRUMP BECOMES THE FIRST PRO-CRYPTO PRESIDENT TO GET LIQUIDATED.
+BTC dropped -4.6% intraday, while Anthropic's stock pumped 16%. And when the actual research came out, there was no immediate threat to Bitcoin.
 
-❤ 8064 · 🔁 511 · 💬 392 · цитат 88 · просмотров 308783  
-https://x.com/AshCrypto/status/2128932546050482223
+Then, on December 3, Cloudflare's CEO raised concerns about encryption security but didn't share the full details. 
 
-## 2026-12-04 20:17 UTC · пост
+Bitcoin crashed nearly -15% that day. Shortly after, Cloudflare announced its plans to go fully post-quantum by 2027, and its stock pumped 12%.
 
-ETH/BTC just pumped to a 2-month high. 
+Then came the rumors of OpenAI cracking cryptography.
 
-In the last 3 days: 
+OpenAI has reportedly been struggling to raise money, missing revenue targets and lowering its valuation expectations.
 
-Bitcoin is down -20% 
-ETH is down -11% https://t.co/W1sHQ23wO6
+Now imagine what news of a historic breakthrough could do for a company trying to justify its massive valuation.
 
-❤ 790 · 🔁 51 · 💬 80 · цитат 9 · просмотров 86814  
-https://x.com/AshCrypto/status/2128946837881282599
+Bitcoin crashed below $42K, and later, OpenAI's own researchers denied the claims.
 
-## 2026-12-04 20:42 UTC · пост
+And this morning, the entire crypto market started panicking again over an alleged Satoshi wallet moving 50 BTC.
 
-$1.3 Billion liquidated from crypto in 24hrs. https://t.co/dyYo1H7veU
+Arkham later clarified that the BTC most likely belonged to another early miner, not Satoshi, and that there was no hack.
 
-❤ 1458 · 🔁 104 · 💬 139 · цитат 21 · просмотров 88999  
-https://x.com/AshCrypto/status/2128952994901434693
+And now Anthropic and OpenAI have confirmed there is no immediate threat to cryptography.
 
-## 2026-12-04 21:45 UTC · пост
+So, what have we seen in the last few days?
 
-BREAKING: Bitcoin dominance just dropped below 55.50% for the first time in 2 years. https://t.co/6u5s2zoWNa
+AI companies have received massive publicity, cybersecurity stocks have rallied, and crypto investors have lost billions of dollars.
 
-❤ 973 · 🔁 75 · 💬 101 · цитат 6 · просмотров 80858  
-https://x.com/AshCrypto/status/2128968952613425553
+And we still haven't seen a single Bitcoin wallet publicly proven to have been cracked by AI.
 
-## 2026-12-04 22:49 UTC · пост
+Please like and repost this so it can reach more people and they can stop panic selling.
 
-WHAT THE FUCK IS HAPPENING ?? https://t.co/E6hWDorNvr
+❤ 4306 · 🔁 998 · 💬 339 · цитат 59 · просмотров 214636  
+https://x.com/AshCrypto/status/2129278960861356150
 
-❤ 2734 · 🔁 141 · 💬 462 · цитат 38 · просмотров 211798  
-https://x.com/AshCrypto/status/2128984984216048095
+## 2026-12-05 20:30 UTC · пост
 
-## 2026-12-04 22:53 UTC · пост
+CRYPTO INDUSTRY IS ALREADY PREPARING FOR POST-QUANTUM ERA.
 
-🚨 $1.3 BILLION LONGS LIQUIDATED IN JUST 15 MINUTES.
+1. Strategy, BlackRock, Fidelity and Coinbase are working together to strengthen Bitcoin's security.
 
-ABSOLUTE CARNAGE. https://t.co/9tFBrXMN5J
+2. Binance launches a $10 Million fund to support quantum-resistant crypto development.
 
-❤ 1249 · 🔁 114 · 💬 150 · цитат 22 · просмотров 103902  
-https://x.com/AshCrypto/status/2128986194772144492
+3. Solana targets March 2027 https://t.co/8J9PIP9j0z
 
-## 2026-12-05 00:24 UTC · пост
+❤ 1962 · 🔁 343 · 💬 196 · цитат 25 · просмотров 115014  
+https://x.com/AshCrypto/status/2129312562693210316
 
-Bitcoin has crashed -51% in the last 62 days from $87,000 to $42,000. 
+## 2026-12-06 03:44 UTC · пост
 
-This is the final Bitcoin capitulation and
-Worst is almost over. I’m buying here with all the money I have left as bottom is practically here.
+BREAKING: 🇺🇸 BlackRock and other ETFs sold $1.8 Billion worth of Bitcoin this week.
 
-In 2 years, when $BTC is trading at $100k+, nobody is going to care if you bought at $40k or $45k.
+Largest weekly outflow since February 2025. https://t.co/NxRWDojd8V
 
-❤ 2069 · 🔁 159 · 💬 244 · цитат 9 · просмотров 160335  
-https://x.com/AshCrypto/status/2129008873969508843
+❤ 525 · 🔁 52 · 💬 100 · цитат 10 · просмотров 55239  
+https://x.com/AshCrypto/status/2129421792754454998
 
-## 2026-12-05 00:44 UTC · пост
+## 2026-12-06 07:30 UTC · пост
 
-BREAKING: The Crypto Fear &amp; Greed Index just dropped to 2. 
+We are officially back.
 
-The lowest reading in recorded history. 
+Yale and NYU researchers have “successfully sent a quantum-proof Bitcoin transaction”.
 
-Below the FTX collapse, COVID crash, and 2022 bear market bottom. https://t.co/muzl43JGYE
+A new breakthrough shows BTC transactions can use quantum-resistant signatures in under 20 seconds without changing Bitcoin's existing network.
 
-❤ 3555 · 🔁 435 · 💬 201 · цитат 71 · просмотров 151060  
-https://x.com/AshCrypto/status/2129013978970165317
+Send everything higher.
 
-## 2026-12-05 00:56 UTC · цитата
-
-Crypto prices since Trump took office:
-
-$BTC: -55.8%
-$ETH: -56.9%
-$SOL: -76.5%
-$XRP: -76.5%
-$TRUMP: -98.1%
-$MELANIA: -99.5%
-$DOGE: -87.0%
-$LINK: -70.1%
-$AVAX: -85.0%
-$TON: -86.4%
-$UNI: -72.5%
-$ONDO: -82.6%
-$APT: -96.3%
-$SEI: -91.9%
-
-Thank you, Mr. President. 🇺🇸 https://t.co/ygt3vmxShd
-
-❤ 868 · 🔁 70 · 💬 99 · цитат 15 · просмотров 88229  
-https://x.com/AshCrypto/status/2129017004061573513
-
-## 2026-12-05 04:08 UTC · пост
-
-BREAKING: Binance founder CZ says "Bitcoin will stay."
-
-When Bitcoin hits its next ATH, people will call early investors lucky. 
-
-But the real difference is who held through the difficult times.🚀 https://t.co/CJ5aQDMwrD
-
-❤ 1108 · 🔁 88 · 💬 123 · цитат 10 · просмотров 60775  
-https://x.com/AshCrypto/status/2129065268643303728
-
-## 2026-12-05 05:05 UTC · пост
-
-BREAKING: 🇺🇸 BlackRock has sold $528.4 Million worth of Bitcoin yesterday. https://t.co/8u2GPa5oQG
-
-❤ 1176 · 🔁 90 · 💬 119 · цитат 13 · просмотров 67749  
-https://x.com/AshCrypto/status/2129079815999484267
-
-## 2026-12-05 07:01 UTC · пост
-
-BREAKING: Elon Musk is confident that Bitcoin will "bounce back quickly" once it proves it can become quantum-resistant. https://t.co/O6LLRhyzAv
-
-❤ 518 · 🔁 35 · 💬 58 · цитат 5 · просмотров 35777  
-https://x.com/AshCrypto/status/2129108859549790260
+❤ 219 · 🔁 56 · 💬 34 · цитат 1 · просмотров 23579  
+https://x.com/AshCrypto/status/2129478559643340804

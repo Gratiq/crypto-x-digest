@@ -1,221 +1,130 @@
-# @Theunipcs — посты за 2026-12-05
+# @Theunipcs — посты за 2026-12-06
 
-Всего: 26
+Всего: 13
 
-## 2026-12-04 08:15 UTC · репост
+## 2026-12-05 12:21 UTC · репост
 
-RT @cz_binance: Just realized that many people may be confused by the naming of our industry (crypto) here. And the name may have made peop…
+RT @Johannis26: feel like full porting $useless and logging out for a year
 
-❤ 0 · 🔁 1232 · 💬 0 · цитат 0 · просмотров 12062  
-https://x.com/theunipcs/status/2128765178674295236
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 20802  
+https://x.com/theunipcs/status/2129189481786048685
 
-## 2026-12-04 08:24 UTC · репост
+## 2026-12-05 12:53 UTC · пост
 
-RT @SunFlowSolana: After Super Inu’s rapid ascent whale and market-maker bids are still dominant 
+i've witnessed many crypto cycles and i've never seen sentiment this bad
 
-Retail wallets are yet to fully re-enter…
+not during COVID
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 21464  
-https://x.com/theunipcs/status/2128767499269485046
+not during FTX
 
-## 2026-12-04 08:43 UTC · ответ
+not during 10/10
 
-@itz__travis ZERO  
+but here's what history has taught me:
 
-i have never been paid to shill a coin or ecosystem, ever  
+we've weathered some of the darkest periods imaginable
 
-(outside of referral links which i have always disclosed)  
+even when the overwhelming majority thought crypto was
 
-when the time comes that i'm being compensated to talk about a token or ecosystem, i'm going to disclose it
+❤ 2176 · 🔁 307 · 💬 277 · цитат 45 · просмотров 168755  
+https://x.com/theunipcs/status/2129197522509848683
 
-it's also funny that the total size i had
+## 2026-12-05 12:55 UTC · ответ
 
-❤ 248 · 🔁 18 · 💬 49 · цитат 7 · просмотров 15068  
-https://x.com/theunipcs/status/2128772217592779004
+also:  
 
-## 2026-12-04 09:15 UTC · репост
+this is NOT the 'last cycle'
 
-RT @LaunchOnSF: https://t.co/xBdlzHqcfp
+❤ 175 · 🔁 13 · 💬 19 · цитат 6 · просмотров 12484  
+https://x.com/theunipcs/status/2129198041005511134
 
-❤ 0 · 🔁 101 · 💬 0 · цитат 0 · просмотров 19479  
-https://x.com/theunipcs/status/2128780139811246545
+## 2026-12-05 13:32 UTC · репост
 
-## 2026-12-04 09:16 UTC · репост
+RT @coinfessions: I lost my life savings investing in the Useless cryptocurrency coin. Years of hard work and saving lost in just one week.…
 
-RT @CryptoSrm: When $BTC goes to $100K, a lot of our 'quality' altcoins are going to easily cross $1B MC.
+❤ 0 · 🔁 57 · 💬 0 · цитат 0 · просмотров 20747  
+https://x.com/theunipcs/status/2129207307753988513
 
-Inevitable.
+## 2026-12-05 13:42 UTC · пост
 
-Also, solana:Dz9mQ9…
+everyone is talking about solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk in a lot of the trenches chats i'm in right now when discussing what's happening to crypto
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 20839  
-https://x.com/theunipcs/status/2128780360473592279
+think about that for a second
 
-## 2026-12-04 09:17 UTC · репост
+with literally everything going to hades, solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk has somehow maintained peak mindshare
 
-RT @skmakeit: The amount of bull confluence flashing on $STONK is ridiculous:
+that's not normal
 
-• Massive whale buy pressure
-• Massive retail momentum
-• Pro…
+and it's exactly the kind of relative strength and attention that tends to precede something much bigger
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 20322  
-https://x.com/theunipcs/status/2128780769057272123
+interesting... 👀
 
-## 2026-12-04 09:18 UTC · репост
+❤ 589 · 🔁 82 · 💬 166 · цитат 25 · просмотров 82742  
+https://x.com/theunipcs/status/2129209819445739555
 
-RT @Drallio: what i like about $SI is that it survived all the vamps and attacks and still ended up as one of the top coins on STONK. from…
+## 2026-12-05 14:00 UTC · ответ
 
-❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 19571  
-https://x.com/theunipcs/status/2128780873017504181
+also:
 
-## 2026-12-04 09:18 UTC · ответ
+solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk relative strength is absolutely notable when both $BTC and $ETH are down ~20% on the day
 
-@Drallio free
+the kind of resilience you want to see when the broader market is getting absolutely obliterated 👀 https://t.co/ncCew2nCHl
 
-❤ 75 · 🔁 6 · 💬 28 · цитат 3 · просмотров 4732  
-https://x.com/theunipcs/status/2128780889605955759
+❤ 110 · 🔁 13 · 💬 21 · цитат 1 · просмотров 14661  
+https://x.com/theunipcs/status/2129214208546095447
 
-## 2026-12-04 09:18 UTC · репост
+## 2026-12-05 14:02 UTC · ответ
 
-RT @FesCrypto: $USELESS can do the funniest thing ever here tbh. 
+@CryptoPoseidonn i do not hold Bitcoin out of principle
 
-Counting on it regardless whatever happens once $BTC starts chilling $US…
+but if i actually did, i would do the inverse here
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 20559  
-https://x.com/theunipcs/status/2128780924871434557
+❤ 33 · 🔁 2 · 💬 6 · цитат 1 · просмотров 5185  
+https://x.com/theunipcs/status/2129214752299901206
 
-## 2026-12-04 09:19 UTC · репост
+## 2026-12-05 14:09 UTC · ответ
 
-RT @Adam_Tehc: stonk is making a comeback and has jumped from $3.3m to $48m daily volume in the last 4 days
+@inversebrah yeh
 
-back as the #2 launchpad behin…
+❤ 45 · 🔁 4 · 💬 12 · цитат 2 · просмотров 4991  
+https://x.com/theunipcs/status/2129216635927928935
 
-❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 21424  
-https://x.com/theunipcs/status/2128781117637775368
+## 2026-12-05 18:49 UTC · репост
 
-## 2026-12-04 10:31 UTC · репост
+RT @sadcrissy: did someone already notice the relative strength on USELESS coin tho…
 
-RT @elonmusk: Regarding the increased cryptography security vulnerability due to AI/SI, there is no immediate risk to your bank account or…
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 19339  
+https://x.com/theunipcs/status/2129286997705634068
 
-❤ 0 · 🔁 6325 · 💬 0 · цитат 0 · просмотров 12178  
-https://x.com/theunipcs/status/2128799440488304865
+## 2026-12-05 18:49 UTC · ответ
 
-## 2026-12-04 10:32 UTC · ответ
+@sadcrissy 👀👀
 
-@LaunchOnSF the Inu is SUPER
+❤ 41 · 🔁 1 · 💬 19 · цитат 0 · просмотров 3680  
+https://x.com/theunipcs/status/2129287040881795275
 
-$SI!
+## 2026-12-05 18:54 UTC · репост
 
-❤ 77 · 🔁 13 · 💬 8 · цитат 1 · просмотров 4045  
-https://x.com/theunipcs/status/2128799518196183072
+RT @theunipcs: i've witnessed many crypto cycles and i've never seen sentiment this bad
 
-## 2026-12-04 10:32 UTC · ответ
+not during COVID
 
-@navic01gabino chad
+not during FTX
 
-❤ 13 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2607  
-https://x.com/theunipcs/status/2128799550248816742
+not during 10/10…
 
-## 2026-12-04 10:32 UTC · ответ
+❤ 0 · 🔁 307 · 💬 0 · цитат 0 · просмотров 5  
+https://x.com/theunipcs/status/2129288334208037091
 
-@elonmusk the hero we need but not the one we deserve 🫡
+## 2026-12-05 20:24 UTC · ответ
 
-❤ 305 · 🔁 10 · 💬 30 · цитат 3 · просмотров 20491  
-https://x.com/theunipcs/status/2128799668159074444
+https://t.co/hMnPJjxbsq
 
-## 2026-12-04 12:09 UTC · ответ
+❤ 186 · 🔁 19 · 💬 28 · цитат 1 · просмотров 11713  
+https://x.com/theunipcs/status/2129311043897704649
 
-@0xspunky_eth @itz__travis 😭😭😭
+## 2026-12-05 20:24 UTC · репост
 
-❤ 9 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2689  
-https://x.com/theunipcs/status/2128824053385355432
+RT @theunipcs: https://t.co/hMnPJjxbsq
 
-## 2026-12-04 12:12 UTC · ответ
-
-@astekz 😂😅
-
-❤ 145 · 🔁 38 · 💬 61 · цитат 2 · просмотров 6179  
-https://x.com/theunipcs/status/2128824772092145990
-
-## 2026-12-04 12:50 UTC · ответ
-
-@tontheneko ❤️‍🔥❤️‍🔥❤️‍🔥 https://t.co/uZmyycg1L6
-
-❤ 89 · 🔁 48 · 💬 59 · цитат 1 · просмотров 3378  
-https://x.com/theunipcs/status/2128834431045566798
-
-## 2026-12-04 14:32 UTC · репост
-
-RT @smol_intern: kinda funny how bonk guy infested all our brains with useless coin cause it’s legit one of the only coins that comes to my…
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 21094  
-https://x.com/theunipcs/status/2128859878496325817
-
-## 2026-12-04 14:36 UTC · ответ
-
-@smol_intern https://t.co/hZcK2DMNU4
-
-❤ 91 · 🔁 2 · 💬 23 · цитат 1 · просмотров 5060  
-https://x.com/theunipcs/status/2128861113726951763
-
-## 2026-12-04 16:24 UTC · ответ
-
-@SunFlowSolana got stopped on $STONK
-
-market has been brutal
-
-will probably find a better entry later!
-
-❤ 32 · 🔁 2 · 💬 12 · цитат 1 · просмотров 5825  
-https://x.com/theunipcs/status/2128888130292088877
-
-## 2026-12-04 18:31 UTC · репост
-
-RT @c4pt1v: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk 1D Strength where bitcoin:native had none.
-
-Pay attention to what refuses t…
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 91  
-https://x.com/theunipcs/status/2128920169473036369
-
-## 2026-12-04 18:31 UTC · ответ
-
-@c4pt1v good stuff
-
-fading is solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk!
-
-❤ 90 · 🔁 9 · 💬 22 · цитат 5 · просмотров 5132  
-https://x.com/theunipcs/status/2128920199503995379
-
-## 2026-12-04 20:17 UTC · пост
-
-$BTC bottoming at 44,444 would be comical
-
-what are the odds?
-
-❤ 1015 · 🔁 38 · 💬 251 · цитат 7 · просмотров 88722  
-https://x.com/theunipcs/status/2128946866884841598
-
-## 2026-12-04 20:22 UTC · репост
-
-RT @LegacyOnBNB: Next up on my buy the dip list is $USELESS.
-
-Been holding it for a long time and buying every dip because i believe it wil…
-
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 19470  
-https://x.com/theunipcs/status/2128948018653143417
-
-## 2026-12-04 20:22 UTC · ответ
-
-@LegacyOnBNB @binance fading is USELESS
-
-❤ 119 · 🔁 4 · 💬 20 · цитат 3 · просмотров 4691  
-https://x.com/theunipcs/status/2128948041575256256
-
-## 2026-12-05 07:21 UTC · ответ
-
-@SOLBigBrain we're all going to make it
-
-❤ 24 · 🔁 1 · 💬 12 · цитат 3 · просмотров 1020  
-https://x.com/theunipcs/status/2129113998071132286
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2129311059043291302

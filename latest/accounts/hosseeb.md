@@ -1,99 +1,77 @@
-# @hosseeb — посты за 2026-12-05
+# @hosseeb — посты за 2026-12-06
 
-Всего: 12
+Всего: 6
 
-## 2026-12-04 12:39 UTC · репост
+## 2026-12-05 17:16 UTC · репост
 
-RT @scottmelker: Bitcoin tagged $50,000 overnight and Glassnode says Thursday was the largest capitulation day on record. All over an AI an…
+RT @hosseeb: If you think about it, it's good that crypto markets gapped down on this cryptography scare.
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1587  
-https://x.com/hosseeb/status/2128831444097056870
+Once chains migrate to PQC, they…
 
-## 2026-12-04 14:53 UTC · репост
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/hosseeb/status/2129263595330625644
 
-RT @scottmelker: Haseeb says $BTC is paying the price for its devs ignoring quantum threats while $ZEC and $NEAR are pulling ahead
+## 2026-12-05 18:13 UTC · цитата
 
-"This d…
+"These findings [...] aren’t an immediate threat to the public."
 
-❤ 0 · 🔁 34 · 💬 0 · цитат 0 · просмотров 1529  
-https://x.com/hosseeb/status/2128865376268161438
+Seems consistent with the speculation: this is probably a non-fatal weakening of elliptic curve cryptography. Important to respond, but not cause for panic.
 
-## 2026-12-04 17:31 UTC · цитата
+OAI and Anthropic both independently discovered vulnerabilities (but ambiguous whether they are different vulns).
 
-🙋‍♂️ Doing my patriotic duty to help the spread of this rumor. https://t.co/vlosUrmPA8
+They reiterate the Q2 2027 migration timeline for themselves.
 
-❤ 112 · 🔁 2 · 💬 7 · цитат 0 · просмотров 33796  
-https://x.com/hosseeb/status/2128905121387934010
+Good. No news is good news.
 
-## 2026-12-04 17:32 UTC · репост
+It's migration time. Once everything is migrated, this will be fully behind us.
 
-RT @scottmelker: Haseeb argues decades of human failure to crack cryptography no longer prove it's secure in the age of AI
+❤ 169 · 🔁 14 · 💬 30 · цитат 2 · просмотров 13962  
+https://x.com/hosseeb/status/2129277970799796574
 
-"Most cryptogra…
+## 2026-12-05 18:18 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1494  
-https://x.com/hosseeb/status/2128905242888601827
+@0xDew_ 100% and 0%.
 
-## 2026-12-04 22:45 UTC · цитата
+No serious cryptographer anywhere is doubting this.
 
-posted on Haseeb's feed 1 min ago:
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 269  
+https://x.com/hosseeb/status/2129279220085928381
 
-**ANTHROPIC PROVES PI=22/7, SOURCE: SOURCES https://t.co/ROA9V92PJU
+## 2026-12-05 18:20 UTC · ответ
 
-❤ 69 · 🔁 2 · 💬 12 · цитат 1 · просмотров 13972  
-https://x.com/hosseeb/status/2128984157254500534
+@weston_union This is real. Every single blockchain is responding accordingly now.
 
-## 2026-12-04 23:41 UTC · цитата
+There's no more time for argument. It's time to migrate.
 
-Amplifying 👍
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 255  
+https://x.com/hosseeb/status/2129279758441558288
 
-Currently the only source for P=BQP is a self-sourced anonymous rumor, that contradicts what _everyone else has said_, both publicly and privately. https://t.co/1QVZe2VzoK
+## 2026-12-05 18:25 UTC · ответ
 
-❤ 214 · 🔁 21 · 💬 13 · цитат 0 · просмотров 20030  
-https://x.com/hosseeb/status/2128998112760861168
+Cryptography always changes. Always. Originally we used MD2, then MD4, then MD5, then SHA-1, then SHA-2, then SHA-3, and so on.
 
-## 2026-12-04 23:42 UTC · цитата
+Those migrations historically happened over 5-10 years.
 
-Confirmed.
+AI is compressing everything, so it's plausible that those migrations will start to happen every couple of years going forward. That's why it's important that any post-quantum migration be sufficiently flexible to migrate again.
 
-https://t.co/EqJhSj4Eoz
+That's just going to be the new normal. It only imposes a risk if you are unable or unwilling to tolerate multiple migrations.
 
-❤ 24 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2322  
-https://x.com/hosseeb/status/2128998372119879792
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 359  
+https://x.com/hosseeb/status/2129280981072744603
 
-## 2026-12-05 01:01 UTC · репост
+## 2026-12-05 18:41 UTC · ответ
 
-RT @IIICapital: Martin Shkreli’s wife, Chelsea Voss, worked at OpenAI. She just said on their livestream that she doesn’t believe the OpenA…
+SPHINCS, a hash-based PQC algorithm (which Ethereum is going to base their PQC on) was invented in 2015. It has had over a decade of study, and only relies on the security of hash functions, which quantum computers do not help with.
 
-❤ 0 · 🔁 43 · 💬 0 · цитат 0 · просмотров 1390  
-https://x.com/hosseeb/status/2129018331323933024
+(If hash functions are broken, then all of cryptocurrencies are dead, since they cannot operate at all without hash functions.)
 
-## 2026-12-05 02:02 UTC · ответ
+Also, our existing public key cryptography algorithms have not existed for centuries. RSA was invented in 1977, and ECC in the late 90s.
 
-@ercwl can I be something else for a little while
+You are right that it's likely that AI models will likely weaken some of the algorithms we migrate to. But this is normal. Cryptography evolves over time. We started using MD2 in the 90s, then MD4, then MD5, then SHA-1, then SHA-2, now SHA-3, and so on.
 
-❤ 37 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2561  
-https://x.com/hosseeb/status/2129033584669270469
+Those transitions traditionally took 5-10 years. They may now take 1-2 years. So any transition that we do now, we should be prepared for multiple transitions.
 
-## 2026-12-05 02:04 UTC · ответ
+That's just going to be the new normal for everything. This is what living in the singularity looks like. No one gets to pretend it's not happening.
 
-@ercwl fuck
-
-I'll take it
-
-❤ 32 · 🔁 0 · 💬 4 · цитат 0 · просмотров 720  
-https://x.com/hosseeb/status/2129034233666552110
-
-## 2026-12-05 04:27 UTC · пост
-
-when you realize the flippening is now USDT / BTC
-
-❤ 85 · 🔁 0 · 💬 9 · цитат 3 · просмотров 8260  
-https://x.com/hosseeb/status/2129070091518226792
-
-## 2026-12-05 04:30 UTC · ответ
-
-(joke)
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1313  
-https://x.com/hosseeb/status/2129070992370569440
+❤ 5 · 🔁 2 · 💬 2 · цитат 1 · просмотров 339  
+https://x.com/hosseeb/status/2129285044770341116
