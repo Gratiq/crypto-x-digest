@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2129573372816396535",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "retweet",
+  "created_at": "2026-12-06T13:47:12.000Z",
+  "text": "RT @jbrukh: I've had a really interesting weekend which has culminated in the resolution of a ~20 year old open math conjecture in graph th…",
+  "url": "https://x.com/rleshner/status/2129573372816396535",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 697,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129447208583864740",
+   "text": "I've had a really interesting weekend which has culminated in the resolution of a ~20 year old open math conjecture in graph theory with the help of GPT-6.2 Astra.\n\nThomassé's path conjecture states that every finite oriented graph of minimum outdegree d ≥ 1 has a directed path https://t.co/vJWbHkxq1h"
+  }
+ }
+]

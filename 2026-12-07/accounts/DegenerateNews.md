@@ -1,0 +1,119 @@
+# @DegenerateNews — посты за 2026-12-07
+
+Всего: 14
+
+## 2026-12-06 11:35 UTC · пост
+
+🛡️ NEW: @EspressoSys CEO @benafisch SAYS ITS PQSB PROTOCOL COULD MOVE "99.6% OF ALL BTC VALUE" TO QUANTUM-SAFE ADDRESSES IN "APPROXIMATELY 64 DAYS" - USING "ONLY 25% OF BITCOIN'S BLOCK SPACE" https://t.co/DdOYfMVmfW
+
+❤ 245 · 🔁 28 · 💬 21 · цитат 6 · просмотров 27789  
+https://x.com/DegenerateNews/status/2129540248359371081
+
+## 2026-12-06 13:06 UTC · пост
+
+📈 NEW: TOTAL CRYPTO MARKET CAP IS UP 9.85% IN 24 HOURS TO $1.71T - $XMR +19.04%, $GRAM +16.46%, $NEAR +15.65%, $SOL +14.19%, $BTC +11.61% AND $BNB +10.65%
+
+$BTC IS AT $46,480.05 - 63.17% BELOW ITS $126,198.07 ALL-TIME HIGH FROM OCT 6, 2025 https://t.co/kVL8cs4hFV
+
+❤ 146 · 🔁 6 · 💬 29 · цитат 3 · просмотров 22101  
+https://x.com/DegenerateNews/status/2129563246093086974
+
+## 2026-12-06 14:50 UTC · пост
+
+🛡️ NEW: @ethereumfndn SAYS BN254 CURVE USED BY PRIVACY APPS @TornadoCash AND @RAILGUN_Project "SHOULD NOW BE TREATED AS INSECURE, INCLUDING AGAINST CLASSICAL, NON-QUANTUM ATTACKERS" - "ETHEREUM L1 IS NOT AT RISK"
+
+BN254 WAS THE ONLY EVM PAIRING CURVE UNTIL PECTRA https://t.co/BmwKFAdZm5
+
+❤ 94 · 🔁 6 · 💬 18 · цитат 3 · просмотров 21793  
+https://x.com/DegenerateNews/status/2129589301050847373
+
+## 2026-12-06 15:07 UTC · пост
+
+🛡️ NEW: @ethereumfndn INTERIM CO-EXECUTIVE DIRECTOR @aerugoettinea SAYS WORK ON A "QUANTUM-SECURE AND AI-SECURE ETHEREUM" NOW TAKES PRIORITY OVER "OTHER ROADMAPS"
+
+ON DEC 2 HE SAID "THE URGENCY OF PQ HAS BEEN OUR POSITION SINCE @drakefjustin'S PAPER IN MARCH" https://t.co/Epgw2whvSa
+
+❤ 67 · 🔁 5 · 💬 13 · цитат 0 · просмотров 19463  
+https://x.com/DegenerateNews/status/2129593469043937541
+
+## 2026-12-06 15:47 UTC · пост
+
+📈 NEW: @xStocksFi TOKENIZED $NVDA IS UP 5.66% IN 24H TO $140.12 ON @solana WITH US MARKETS CLOSED
+
+@Backpack TOKENIZED $NVDA IS UP 6.12% TO $140.11
+
+@OndoFinance TOKENIZED $NVDA IS UP 5.73% TO $139.69 https://t.co/3HofL1ecGy
+
+❤ 53 · 🔁 6 · 💬 12 · цитат 1 · просмотров 19939  
+https://x.com/DegenerateNews/status/2129603558605832377
+
+## 2026-12-06 15:56 UTC · пост
+
+🔥 NEW: LOOKSMAXXER @clavicular SAYS "I AM THE NEW MOVER OF MARKETS" AND "GCR IS WASHED" - "BITCOIN TO $1M, INSHALLAH" https://t.co/iY661WTsVR
+
+❤ 548 · 🔁 22 · 💬 83 · цитат 17 · просмотров 79448  
+https://x.com/DegenerateNews/status/2129606020075024784
+
+## 2026-12-06 16:39 UTC · пост
+
+📈 NEW: $SOL IS UP 16.02% IN 24 HOURS TO $62.76 - $ETH IS UP 13.60% TO $1,457.59 - $ALGO IS UP 10.50% TO $0.1355 https://t.co/644FXyeqEQ
+
+❤ 175 · 🔁 6 · 💬 22 · цитат 3 · просмотров 19938  
+https://x.com/DegenerateNews/status/2129616731547357246
+
+## 2026-12-06 16:53 UTC · пост
+
+NEW: SECURITY EXPERT @iphelix SAYS "THREAT ACTORS" WHO HID STOLEN FUNDS WITH @TornadoCash ARE "IN FOR A RUDE AWAKENING" - EXPECTS "MASS DOXXING AND A SERIES OF ARRESTS AROUND 2030"
+
+@ethereumfndn TOLD TORNADO CASH USERS TO WITHDRAW AFTER CALLING BN254 INSECURE https://t.co/gdLtJJZhnK
+
+❤ 215 · 🔁 16 · 💬 22 · цитат 5 · просмотров 34245  
+https://x.com/DegenerateNews/status/2129620297213165719
+
+## 2026-12-06 17:44 UTC · пост
+
+NEW: ZCASH ENTHUSIAST @mert SAYS "MONERO IS EXTREMELY VULNERABLE" AND "ALL ACTIVITY WILL BE TRACEABLE" - AFTER URGING $ZEC HOLDERS IN SAPLING OR ORCHARD TO MOVE TO THE IRONWOOD POOL
+
+SAPLING AND ORCHARD STILL HOLD ABOUT 568K $ZEC - IRONWOOD HOLDS 4.35M https://t.co/eXnTCDPORQ
+
+❤ 190 · 🔁 14 · 💬 47 · цитат 10 · просмотров 41526  
+https://x.com/DegenerateNews/status/2129632998727590324
+
+## 2026-12-06 17:53 UTC · пост
+
+NEW: LOOKSMAXXER @clavicular ANNOUNCES "I WILL NEVER LAUNCH A COIN. EVER" - "THERE IS ONLY ONE TRUE CRYPTO: BITCOIN $BTC" https://t.co/Hhtwcr0uFn
+
+❤ 162 · 🔁 12 · 💬 40 · цитат 6 · просмотров 26200  
+https://x.com/DegenerateNews/status/2129635354668085287
+
+## 2026-12-06 18:48 UTC · пост
+
+NEW: @StarkWareLtd CEO @EliBenSasson SAYS "I'M HAPPY WE RESISTED THE PUSH FROM ETHEREUM" TO USE THE "SNARK SUBSIDY BAKED INTO ETHEREUM" 
+
+IT COMES AFTER @ethereumfndn WARNED TODAY THAT THE CURVE ETHEREUM USES FOR SNARKS IS NOW INSECURE https://t.co/HPqvbfwtW9
+
+❤ 126 · 🔁 8 · 💬 16 · цитат 2 · просмотров 23219  
+https://x.com/DegenerateNews/status/2129649293602721884
+
+## 2026-12-06 21:40 UTC · пост
+
+🚨 BREAKING: @HyperliquidX OPEN INTEREST NOW STREAMS LIVE ON BLOOMBERG TERMINAL https://t.co/K3aGnye2hw
+
+❤ 535 · 🔁 48 · 💬 28 · цитат 8 · просмотров 36228  
+https://x.com/DegenerateNews/status/2129692520527642960
+
+## 2026-12-06 22:35 UTC · пост
+
+SALE: ETHERROCK #20 SOLD FOR 27.7 $ETH ($39,805)
+
+ETHERROCK #72 SOLD FOR $42,000 $USDC (29.09 $ETH) A FEW HOURS AGO https://t.co/I1FPyZWx6S
+
+❤ 155 · 🔁 9 · 💬 22 · цитат 5 · просмотров 25504  
+https://x.com/DegenerateNews/status/2129706204670595089
+
+## 2026-12-07 00:21 UTC · пост
+
+🔥NEW: CARDANO FOUNDER @IOHK_Charles ON FREEZING SATOSHI COINS PROPOSAL SAYS BITCOIN “SOUNDS LIKE A SHITCOIN” https://t.co/v24wnwCnp4
+
+❤ 102 · 🔁 7 · 💬 33 · цитат 4 · просмотров 25753  
+https://x.com/DegenerateNews/status/2129733108874219640

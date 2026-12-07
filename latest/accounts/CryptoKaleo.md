@@ -1,41 +1,54 @@
-# @CryptoKaleo — посты за 2026-12-06
+# @CryptoKaleo — посты за 2026-12-07
 
-Всего: 4
+Всего: 7
 
-## 2026-12-05 08:55 UTC · репост
+## 2026-12-06 13:35 UTC · цитата
 
-RT @cobie: https://t.co/BSW5hKtbBc
+BE MORE BULLISH https://t.co/5DeWuSQ72T
 
-❤ 0 · 🔁 1097 · 💬 0 · цитат 0 · просмотров 9075  
-https://x.com/CryptoKaleo/status/2129137675651145914
+❤ 693 · 🔁 26 · 💬 37 · цитат 2 · просмотров 27369  
+https://x.com/CryptoKaleo/status/2129570482286625256
 
-## 2026-12-05 15:19 UTC · репост
+## 2026-12-06 13:35 UTC · цитата
 
-RT @bitschmidty: In the interest of clarity
+True https://t.co/YeXuXfE43l
 
-Bitcoin Core developers are working on proposals for a soft fork protocol change to add hash b…
+❤ 327 · 🔁 16 · 💬 22 · цитат 16 · просмотров 25849  
+https://x.com/CryptoKaleo/status/2129570512041042109
 
-❤ 0 · 🔁 412 · 💬 0 · цитат 0 · просмотров 10873  
-https://x.com/CryptoKaleo/status/2129234089173819725
+## 2026-12-06 19:28 UTC · цитата
 
-## 2026-12-05 19:40 UTC · цитата
+JAIL https://t.co/3g7PO6ylHU https://t.co/GrLeUatjMY
 
-#Bitcoin / $BTC 
+❤ 1395 · 🔁 74 · 💬 53 · цитат 5 · просмотров 53408  
+https://x.com/CryptoKaleo/status/2129659273798107317
 
-They've tried to kill Bitcoin since the day it was launched.
+## 2026-12-06 19:47 UTC · пост
 
-They've claimed they have hundreds of times already.
+HMM… THINKING WE’RE ON THE VERGE OF A V SHAPED RECOVERY FOR THE ENTIRE CRYPTO ECOSYSTEM BACK TO HIGHER HIGHS
 
-Despite all that, it's still here, and the industry has only gotten stronger.
+BULLIEVE IN SOMETHING https://t.co/r8giSlrYYi
 
-Once again they're claiming Bitcoin is dead, and once again they'll https://t.co/53vdJCwwvq https://t.co/B8QgEXaU6H
+❤ 259 · 🔁 18 · 💬 61 · цитат 3 · просмотров 20400  
+https://x.com/CryptoKaleo/status/2129664009083191628
 
-❤ 356 · 🔁 24 · 💬 48 · цитат 1 · просмотров 36490  
-https://x.com/CryptoKaleo/status/2129299866618573151
+## 2026-12-06 21:43 UTC · ответ
 
-## 2026-12-06 05:09 UTC · ответ
+@TheDazzleNovak Happy birthday my man
 
-@ThinkingUSD Do it @elonmusk
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 541  
+https://x.com/CryptoKaleo/status/2129693354682175800
 
-❤ 40 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2414  
-https://x.com/CryptoKaleo/status/2129443155053355309
+## 2026-12-07 00:36 UTC · цитата
+
+Discuss https://t.co/k4otAJa10Q
+
+❤ 28 · 🔁 2 · 💬 20 · цитат 0 · просмотров 20245  
+https://x.com/CryptoKaleo/status/2129736776055210203
+
+## 2026-12-07 05:49 UTC · ответ
+
+@playmatejaylene Praying right now!!!
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 372  
+https://x.com/CryptoKaleo/status/2129815442302935322

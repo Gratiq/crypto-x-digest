@@ -1,55 +1,50 @@
-# @CryptoInsightsX — посты за 2026-12-06
+# @CryptoInsightsX — посты за 2026-12-07
 
 Всего: 5
 
-## 2026-12-05 10:38 UTC · пост
+## 2026-12-06 09:13 UTC · репост
 
-I know today has been a terrible day for your HODL portfolio, but try to zoom out and look at the bigger picture.
+RT @elonmusk: True
 
-bitcoin:native https://t.co/gMY0Ch9o0z
+❤ 0 · 🔁 11385 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoInsightsX/status/2129504500117557336
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 359  
-https://x.com/CryptoInsightsX/status/2129163383215903009
+## 2026-12-06 09:14 UTC · ответ
 
-## 2026-12-05 11:08 UTC · пост
+@elonmusk @Abrlien Save us, Elon
 
-BREAKING: Over $4 BILLION in crypto positions have been liquidated in the past 24 hours, making it the 5th-largest liquidation event in crypto history.
+Please buy more BTC🙏🏻
 
-Absolute carnage across the market!
+❤ 19 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1001  
+https://x.com/CryptoInsightsX/status/2129504671341695263
 
-bitcoin:native https://t.co/hXf9ty8gfi
+## 2026-12-06 09:15 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
-https://x.com/CryptoInsightsX/status/2129171106338931001
+RT @tetsuoai: Bitcoin is EXTREMELY safe.  
 
-## 2026-12-05 11:09 UTC · репост
+Bitcoin's keyspace is about 10^77.
+Every miner on Earth combined does roughly 10^21 hashes a se…
 
-RT @AutismCapital: We've broken the rainbow lines and are now in the trans lines. https://t.co/EELNU5l2tg
+❤ 0 · 🔁 4369 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoInsightsX/status/2129504996496699771
 
-❤ 0 · 🔁 1153 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoInsightsX/status/2129171400682602872
+## 2026-12-06 11:14 UTC · репост
 
-## 2026-12-05 13:08 UTC · цитата
+RT @DocumentingBTC: This is the WORST case scenario for Bitcoin https://t.co/Rv5QJXZilG
+
+❤ 0 · 🔁 3102 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoInsightsX/status/2129534859505000958
+
+## 2026-12-06 13:24 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Dec 05, 2026
+Dec 06, 2026
 
- #BTC price trades around $41K 
+ #BTC price trades around $46K 
  
-In the past 24 hours, 579,371 traders(85.3% Long) liquidated. Total liquidations were $4.26B.
+In the past 24 hours, 135,850 traders(69.7% Short) liquidated. Total liquidations were $706.90M.
 
-#CryptoNews #Crypto bitcoin:native https://t.co/x9x3pPZG6A https://t.co/mIkTPfjtaC
+#CryptoNews #Crypto bitcoin:native https://t.co/6YuJj5gczU https://t.co/YROfrQbj9Z
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 195  
-https://x.com/CryptoInsightsX/status/2129201327683309969
-
-## 2026-12-05 13:10 UTC · пост
-
-Bitcoin will come back stronger and more aggressive than ever.
-
-Mark my words. 🔥
-
-bitcoin:native  https://t.co/NW2hj0wNol
-
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 935  
-https://x.com/CryptoInsightsX/status/2129201842987164067
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 258  
+https://x.com/CryptoInsightsX/status/2129567710988374353

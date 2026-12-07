@@ -1,0 +1,77 @@
+[
+ {
+  "id": "2129576631035662429",
+  "username": "hansolar21",
+  "username_canon": "hansolar21",
+  "type": "quote",
+  "created_at": "2026-12-06T14:00:09.000Z",
+  "text": "A more grounded take on the pa of BTC https://t.co/SPEiw0pGP8",
+  "url": "https://x.com/hansolar21/status/2129576631035662429",
+  "likes": 41,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 6325,
+  "bookmarks": 13,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129532782544027688",
+   "text": "What I find interesting about this recent period is that relative to the Bessent Buyback Bounce, Gold has actually given back MORE than btc.\n\nBTC: bounced 52%, then gave back ~1.6x that move\nGold: bounced 19%, then gave back ~1.7x that move\n\nWas gold at risk of cryptography https://t.co/892DQIgx0N"
+  }
+ },
+ {
+  "id": "2129702380891746429",
+  "username": "hansolar21",
+  "username_canon": "hansolar21",
+  "type": "quote",
+  "created_at": "2026-12-06T22:19:50.000Z",
+  "text": "Knowledge is now gated and permissioned, courtesy of the US government. https://t.co/lRP7IeIaBk",
+  "url": "https://x.com/hansolar21/status/2129702380891746429",
+  "likes": 30,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 3687,
+  "bookmarks": 4,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129694722918900210",
+   "text": "New reporting from Reuters:\n\n- Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November.\n\n- The NSA is considering new regulations requiring U.S. government-issued security clearances https://t.co/cHt1YlvcHe https://t.co/bZTvLdqRUW"
+  }
+ },
+ {
+  "id": "2129704666959327257",
+  "username": "hansolar21",
+  "username_canon": "hansolar21",
+  "type": "original",
+  "created_at": "2026-12-06T22:28:55.000Z",
+  "text": "Existential crises have always been fertile grounds for generational investment theses.",
+  "url": "https://x.com/hansolar21/status/2129704666959327257",
+  "likes": 73,
+  "retweets": 3,
+  "replies": 6,
+  "quotes": 2,
+  "impressions": 4262,
+  "bookmarks": 1
+ },
+ {
+  "id": "2129731359208099952",
+  "username": "hansolar21",
+  "username_canon": "hansolar21",
+  "type": "reply",
+  "created_at": "2026-12-07T00:14:59.000Z",
+  "text": "@koolkrypto223 @FreemanCoiner @variational_io The all-in cost for RWAs is orders of magnitude lower on Variational https://t.co/9NLrpE91QR",
+  "url": "https://x.com/hansolar21/status/2129731359208099952",
+  "likes": 58,
+  "retweets": 7,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 2218,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129670465308459169",
+   "text": "@FreemanCoiner @variational_io I'm neutral to bullish on $VAR, but I'm confused why people make a distinction between fees vs spreads like spreads are \"no fee\". \n\nBy this logic Coinbase is lower fee than Hyperliquid even though they make you sell $BTC at $45.5k and buy at $46.5k 🤡\n\nAll in landed price is all"
+  }
+ }
+]

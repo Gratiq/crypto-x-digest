@@ -1,0 +1,77 @@
+[
+ {
+  "id": "2129556859690578020",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "original",
+  "created_at": "2026-12-06T12:41:35.000Z",
+  "text": "bitcoin:native breaking out from the low 40k range",
+  "url": "https://x.com/arthur0x/status/2129556859690578020",
+  "likes": 104,
+  "retweets": 1,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 8529,
+  "bookmarks": 1
+ },
+ {
+  "id": "2129814387167047724",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "reply",
+  "created_at": "2026-12-07T05:44:54.000Z",
+  "text": "@0xlaiyuen Need to quote way wider with explosion of vol",
+  "url": "https://x.com/arthur0x/status/2129814387167047724",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 448,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129786485843141112",
+   "text": "did a huge market maker for BTC get taken out over the weekend lol https://t.co/ZKkOIAsYnr"
+  }
+ },
+ {
+  "id": "2129831840404124055",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "reply",
+  "created_at": "2026-12-07T06:54:15.000Z",
+  "text": "@abigbluebird Weather is better",
+  "url": "https://x.com/arthur0x/status/2129831840404124055",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 347,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129819829058289899",
+   "text": "\"But Singapore is soulless and lacks culture like NYC.\"\n\nSimi culture? Cb say until like you visit MoMA or Met every weekend. Live in NYC also wake up, take subway, siam siaolang and go to work. Pang kang, eat burger or pizza then go home. Culture your lanjiao la. \n\nAngmoh https://t.co/AaP9Sm6rYK"
+  }
+ },
+ {
+  "id": "2129834715754766743",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-07T07:05:41.000Z",
+  "text": "RT @kidponga: highest week of revenue for Hyperliquid, ever https://t.co/lfjDf2E0HM",
+  "url": "https://x.com/arthur0x/status/2129834715754766743",
+  "likes": 0,
+  "retweets": 38,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 899,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129487486791602661",
+   "text": "highest week of revenue for Hyperliquid, ever https://t.co/lfjDf2E0HM"
+  }
+ }
+]

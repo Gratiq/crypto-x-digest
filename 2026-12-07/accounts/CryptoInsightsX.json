@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2129504500117557336",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "retweet",
+  "created_at": "2026-12-06T09:13:31.000Z",
+  "text": "RT @elonmusk: True",
+  "url": "https://x.com/CryptoInsightsX/status/2129504500117557336",
+  "likes": 0,
+  "retweets": 11385,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129481901467488282",
+   "text": "True https://t.co/LXYGzolynD"
+  }
+ },
+ {
+  "id": "2129504671341695263",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "reply",
+  "created_at": "2026-12-06T09:14:12.000Z",
+  "text": "@elonmusk @Abrlien Save us, Elon\n\nPlease buy more BTC🙏🏻",
+  "url": "https://x.com/CryptoInsightsX/status/2129504671341695263",
+  "likes": 19,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1001,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129481901467488282",
+   "text": "True https://t.co/LXYGzolynD"
+  }
+ },
+ {
+  "id": "2129504996496699771",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "retweet",
+  "created_at": "2026-12-06T09:15:30.000Z",
+  "text": "RT @tetsuoai: Bitcoin is EXTREMELY safe.  \n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a se…",
+  "url": "https://x.com/CryptoInsightsX/status/2129504996496699771",
+  "likes": 0,
+  "retweets": 4369,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129182671544947039",
+   "text": "Bitcoin is EXTREMELY safe.  \n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a second. Aim all of it at one key and you wait 10^48 years. The universe is 10^10 years old.\n\nThe best known shortcut still costs 2^128 operations meaning it"
+  }
+ },
+ {
+  "id": "2129534859505000958",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "retweet",
+  "created_at": "2026-12-06T11:14:10.000Z",
+  "text": "RT @DocumentingBTC: This is the WORST case scenario for Bitcoin https://t.co/Rv5QJXZilG",
+  "url": "https://x.com/CryptoInsightsX/status/2129534859505000958",
+  "likes": 0,
+  "retweets": 3102,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129224736848916648",
+   "text": "This is the WORST case scenario for Bitcoin https://t.co/Rv5QJXZilG"
+  }
+ },
+ {
+  "id": "2129567710988374353",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "quote",
+  "created_at": "2026-12-06T13:24:42.000Z",
+  "text": "Daily Market Overview: EXTREME FEAR\nDec 06, 2026\n\n #BTC price trades around $46K \n \nIn the past 24 hours, 135,850 traders(69.7% Short) liquidated. Total liquidations were $706.90M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/6YuJj5gczU https://t.co/YROfrQbj9Z",
+  "url": "https://x.com/CryptoInsightsX/status/2129567710988374353",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 258,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129201327683309969",
+   "text": "Daily Market Overview: EXTREME FEAR\nDec 05, 2026\n\n #BTC price trades around $41K \n \nIn the past 24 hours, 579,371 traders(85.3% Long) liquidated. Total liquidations were $4.26B.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/x9x3pPZG6A https://t.co/mIkTPfjtaC"
+  }
+ }
+]

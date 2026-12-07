@@ -1,22 +1,217 @@
 [
  {
-  "id": "2129246143830020262",
+  "id": "2129732868398026904",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-07T00:20:59.000Z",
+  "text": "The voice of the cathedral has spoken 👀 https://t.co/YzoOIQUzFq",
+  "url": "https://x.com/tarunchitra/status/2129732868398026904",
+  "likes": 203,
+  "retweets": 10,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 22316,
+  "bookmarks": 36,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129681978777600207",
+   "text": "@seanonolennon The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind. \n\nCredentials, since you almost certainly don't know who I am. I'm one of the few people who is famous for being a programmer - co-founder of the open source"
+  }
+ },
+ {
+  "id": "2129760882678997229",
   "username": "tarunchitra",
   "username_canon": "tarunchitra",
   "type": "reply",
-  "created_at": "2026-12-05T16:06:54.000Z",
-  "text": "@GwartyGwart @Cents2Sats Alas",
-  "url": "https://x.com/tarunchitra/status/2129246143830020262",
-  "likes": 2,
+  "created_at": "2026-12-07T02:12:18.000Z",
+  "text": "@0xcyp Haha indeed; was mainly focusing on the fact that he came up with that dichotomy (and he’s sort of describing that split even more here)",
+  "url": "https://x.com/tarunchitra/status/2129760882678997229",
+  "likes": 3,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 156,
-  "bookmarks": 0,
+  "impressions": 235,
+  "bookmarks": 1,
   "referenced": {
    "type": "replied_to",
-   "id": "2129195307506528521",
-   "text": "@Cents2Sats Hahaha this is good \n\nget fuckt @tarunchitra"
+   "id": "2129749412108816524",
+   "text": "@tarunchitra more of the bazaar no?"
+  }
+ },
+ {
+  "id": "2129769648208097558",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-07T02:47:07.000Z",
+  "text": "I, for one, am enjoying the arrival of the Satoshi-like, anon lean proving mathematicians who don't directly take credit or act like assholes to the giants whose shoulders their proofs stand on https://t.co/O6lyIqU212",
+  "url": "https://x.com/tarunchitra/status/2129769648208097558",
+  "likes": 64,
+  "retweets": 5,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 4964,
+  "bookmarks": 10,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129745533476712454",
+   "text": "Resolution of Singularities in Char p is being claimed?\n\nhttps://t.co/ozg0zlC0s0"
+  }
+ },
+ {
+  "id": "2129789818456490014",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-07T04:07:16.000Z",
+  "text": "Go hang out with @ani_pai this week! Sad I am not there (but will be there later) — excited to cohost w/ @NousResearch + @MeckaAI https://t.co/IrzgW5zoqW",
+  "url": "https://x.com/tarunchitra/status/2129789818456490014",
+  "likes": 14,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1654,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129789027780001898",
+   "text": "If you’re in Sydney for NeurIPS this week, meet us, @NousResearch, and @MeckaAI for a lovely evening bringing together some of the brightest minds in open-source AI and robotics.\n\nWe’re also hosting this aboard a decommissioned naval destroyer 🚢\n\nJoin us:"
+  }
+ },
+ {
+  "id": "2129795532864323813",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T04:29:59.000Z",
+  "text": "@lindaxie There's weirdly a world where QFT is sometimes more intuitive than operator land. I think, sometimes, philosophers have a better description of this; my undergrad advisor told me to read this and it helped a lot https://t.co/z7VtOFg7rK",
+  "url": "https://x.com/tarunchitra/status/2129795532864323813",
+  "likes": 20,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 981,
+  "bookmarks": 17,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129788306296619480",
+   "text": "I really want to like quantum mechanics more but it's not resonating with me nearly as much as other physics topics like E&amp;M and classical mechanics. Can't tell if it's still a lack of intuition on my part, the way I approached it (Griffiths textbook), or just not my thing"
+  }
+ },
+ {
+  "id": "2129796899716706337",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T04:35:25.000Z",
+  "text": "@lindaxie There's a weird sense in which the classical \"Heisenberg picture\" (operator) and \"Schrödinger picture\" (PDE) views are \"different\" in non-relativistic (e.g. non-EM + strong + weak) worlds but they are forced to be consistent with one another in QFT. This makes it feel like you're",
+  "url": "https://x.com/tarunchitra/status/2129796899716706337",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 499,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129796265235951790",
+   "text": "@tarunchitra Interesting, I'll check it out thanks! I only heard QFT was insanely difficult so I haven't even approached anything related to it"
+  }
+ },
+ {
+  "id": "2129797241531421155",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T04:36:46.000Z",
+  "text": "@lindaxie I also think philosophers learning math do a better job of unifying things than physicists learning philosophy (just look at the final results of the Copenhagen convention..)",
+  "url": "https://x.com/tarunchitra/status/2129797241531421155",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 438,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129796899716706337",
+   "text": "@lindaxie There's a weird sense in which the classical \"Heisenberg picture\" (operator) and \"Schrödinger picture\" (PDE) views are \"different\" in non-relativistic (e.g. non-EM + strong + weak) worlds but they are forced to be consistent with one another in QFT. This makes it feel like you're"
+  }
+ },
+ {
+  "id": "2129797513498841171",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-07T04:37:51.000Z",
+  "text": "RT @martin_casado: ESR on Doomers … “In case it is not obvious, these people are nutters. Very intelligent sophisticated nutters, and some…",
+  "url": "https://x.com/tarunchitra/status/2129797513498841171",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 288,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129785515184677109",
+   "text": "ESR on Doomers … “In case it is not obvious, these people are nutters. Very intelligent sophisticated nutters, and some of them have been personal friends of mine, but collectively loony-tunes nevertheless.” https://t.co/NWShOWb4tA"
+  }
+ },
+ {
+  "id": "2129810228825018607",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-07T05:28:23.000Z",
+  "text": "RT @VitalikButerin: My hopeful long-term prediction for cryptography: https://t.co/igoPWQ0jaB",
+  "url": "https://x.com/tarunchitra/status/2129810228825018607",
+  "likes": 0,
+  "retweets": 29,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 104,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129805714311053609",
+   "text": "My hopeful long-term prediction for cryptography: https://t.co/igoPWQ0jaB"
+  }
+ },
+ {
+  "id": "2129810513987301736",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "original",
+  "created_at": "2026-12-07T05:29:31.000Z",
+  "text": "OH (crypto person who went to $ANT): “AI killing memecoins in crypto is ironically the only thing making me consider coming back someday”",
+  "url": "https://x.com/tarunchitra/status/2129810513987301736",
+  "likes": 11,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 2033,
+  "bookmarks": 0
+ },
+ {
+  "id": "2129810790341369964",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-07T05:30:37.000Z",
+  "text": "RT @VitalikButerin: Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter a…",
+  "url": "https://x.com/tarunchitra/status/2129810790341369964",
+  "likes": 0,
+  "retweets": 255,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 121,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129807379802018193",
+   "text": "Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter and smarter AIs that keep breaking everything - rather, I expect it will be a one-time event from which we will settle into a new normal. https://t.co/hb9enIUWEC"
   }
  }
 ]

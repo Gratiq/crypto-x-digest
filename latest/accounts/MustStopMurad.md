@@ -1,77 +1,97 @@
-# @MustStopMurad — посты за 2026-12-06
+# @MustStopMurad — посты за 2026-12-07
 
-Всего: 8
+Всего: 11
 
-## 2026-12-05 09:26 UTC · репост
+## 2026-12-06 09:34 UTC · репост
 
-RT @MarketMayhdxc7: Just hit a huge milestone of 75,000 $SPX tokens 
+RT @CountryBitcoin: Good times! https://t.co/CI1nu9aCNe
 
-DCA is the way https://t.co/ubmE91FAMw
+❤ 0 · 🔁 69 · 💬 0 · цитат 0 · просмотров 23456  
+https://x.com/MustStopMurad/status/2129509727856157070
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 24181  
-https://x.com/MustStopMurad/status/2129145485659459706
+## 2026-12-06 10:46 UTC · репост
 
-## 2026-12-05 10:40 UTC · репост
+RT @MogSupporter: SPX6900 will flip the stock market https://t.co/fjDTFiGgQg
 
-RT @aeontrux: i’m personally dcaing spx6900 like my life depends on it. 
+❤ 0 · 🔁 70 · 💬 0 · цитат 0 · просмотров 23805  
+https://x.com/MustStopMurad/status/2129527782900199606
 
-have never sold a single token. never stopped dcaing. and im taki…
+## 2026-12-06 11:25 UTC · пост
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 23734  
-https://x.com/MustStopMurad/status/2129164098768117917
+what if I told you the 2029 &amp; 2033 crypto cycles will be even crazier than 2017 &amp; 2021?
 
-## 2026-12-05 11:32 UTC · ответ
+❤ 1256 · 🔁 150 · 💬 209 · цитат 12 · просмотров 83033  
+https://x.com/MustStopMurad/status/2129537676886036783
 
-@seedphrase look into spx6900
+## 2026-12-06 12:52 UTC · репост
 
-❤ 400 · 🔁 27 · 💬 39 · цитат 2 · просмотров 27360  
-https://x.com/MustStopMurad/status/2129177107745968318
+RT @DreamW0lf: Being an #SPX6900 maximalist is both the best strategy for financial gain and the best strategy for soul fulfilment
 
-## 2026-12-05 11:44 UTC · репост
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 22766  
+https://x.com/MustStopMurad/status/2129559629835509898
 
-RT @Gon92Joseph: As of today, I have acquired 20 500 SPX6900 coins.
+## 2026-12-06 14:07 UTC · пост
 
-This is my 1st cycle in crypto &amp; I know you have to be Greedy when oth…
+A guide on how to make money:
 
-❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 23321  
-https://x.com/MustStopMurad/status/2129180064973525501
+Figure out which Memecoin you think is most likely to still be here, popular in 2033.
 
-## 2026-12-05 12:45 UTC · пост
+Buy it, and just chill.
 
-This is a historic opportunity to buy Crypto.
+If you choose right, you will likely outperform both on a 3-year and 7-year basis.
 
-❤ 2572 · 🔁 312 · 💬 272 · цитат 43 · просмотров 82669  
-https://x.com/MustStopMurad/status/2129195331850244515
+You know what I am betting on.
 
-## 2026-12-05 15:16 UTC · пост
+❤ 914 · 🔁 143 · 💬 189 · цитат 34 · просмотров 58245  
+https://x.com/MustStopMurad/status/2129578447844548983
 
-" a computer that doesn't exist yet will kill bitcoin"
+## 2026-12-06 15:46 UTC · репост
 
-stupidest narrative of all time
+RT @leongaban: Stay calm &amp; DCA, BraveMoney holds and adds https://t.co/Fyxp7HS9TQ
 
-Buy
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 23129  
+https://x.com/MustStopMurad/status/2129603376619164143
 
-❤ 6470 · 🔁 655 · 💬 300 · цитат 63 · просмотров 158838  
-https://x.com/MustStopMurad/status/2129233365278589371
+## 2026-12-06 16:23 UTC · репост
 
-## 2026-12-05 18:24 UTC · пост
+RT @andrewi8899: Easy decision to keep plucking more #spx6900 at these prices.
+Let's stay here for a bit, I see a lot of deserving Aeons ad…
 
-spx6900 is the single best investment you can make in all of Crypto right now.
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 22474  
+https://x.com/MustStopMurad/status/2129612614590160913
 
-Mark my words, bookmark and revisit this tweet in 3 years.
+## 2026-12-06 17:16 UTC · пост
 
-❤ 861 · 🔁 153 · 💬 134 · цитат 11 · просмотров 47347  
-https://x.com/MustStopMurad/status/2129280786562167142
+Anyone selling here is selling at THE END of the bear market.
 
-## 2026-12-05 23:08 UTC · пост
+Doesn’t make any sense.
 
-Best Crypto Assets in the Post-AI, Post-Quantum World
+❤ 1532 · 🔁 182 · 💬 142 · цитат 11 · просмотров 54277  
+https://x.com/MustStopMurad/status/2129626148195709338
 
-Join our Spaces Tomorrow Sunday (Dec 6) 2pm EST / 7pm UTC
+## 2026-12-06 19:01 UTC · пост
 
-Set your reminder below👇
+https://t.co/e8KkHF0yrz
 
- https://t.co/e8KkHF00C1
+❤ 210 · 🔁 74 · 💬 43 · цитат 10 · просмотров 32181  
+https://x.com/MustStopMurad/status/2129652522457637208
 
-❤ 230 · 🔁 75 · 💬 28 · цитат 0 · просмотров 26872  
-https://x.com/MustStopMurad/status/2129352240603316638
+## 2026-12-06 20:54 UTC · ответ
+
+@1d34h4z4rd Wtf? I’ve been telling like 6 other Aeons to watch this exact movie for the past year. Wild! 
+
+It’s one of my favorite movies of all time, and super spx coded as well
+
+The Cognispheric frequencies are syncing
+
+❤ 196 · 🔁 19 · 💬 5 · цитат 1 · просмотров 4803  
+https://x.com/MustStopMurad/status/2129680907191959695
+
+## 2026-12-06 21:37 UTC · пост
+
+this market drop is irrational.
+
+this is a rare buying opportunity.
+
+❤ 1036 · 🔁 119 · 💬 79 · цитат 13 · просмотров 40719  
+https://x.com/MustStopMurad/status/2129691765347364993

@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2129642068624748665",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-06T18:20:10.000Z",
+  "text": "@EmiFish @themidaswhale @dallastesla aight my bad 😅❤️",
+  "url": "https://x.com/orangie/status/2129642068624748665",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 908,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129638968182644988",
+   "text": "@themidaswhale @orangie @dallastesla Clanker my ass. Ur both so sure I'm a robot cuz I can spell a sentence. Next Cybercab ride I'll do the baby voice myself on video, then u can both shut the hell up"
+  }
+ },
+ {
+  "id": "2129746562222100513",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-07T01:15:23.000Z",
+  "text": "@ebbecooks what's it do?",
+  "url": "https://x.com/orangie/status/2129746562222100513",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 2165,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129735828276748566",
+   "text": "brilliant app https://t.co/Yb3799lGk9"
+  }
+ },
+ {
+  "id": "2129748462539522075",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-07T01:22:56.000Z",
+  "text": "@ebbecooks buy a @sandbar will change ur life",
+  "url": "https://x.com/orangie/status/2129748462539522075",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 766,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129747064724840955",
+   "text": "@orangie Just convenient app for journaling and browsing through thoughts/ideas"
+  }
+ }
+]

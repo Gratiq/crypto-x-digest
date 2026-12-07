@@ -1,140 +1,105 @@
-# @lookonchain — посты за 2026-12-06
+# @lookonchain — посты за 2026-12-07
 
-Всего: 12
+Всего: 9
 
-## 2026-12-05 11:08 UTC · пост
+## 2026-12-06 11:37 UTC · пост
 
-A wallet labeled as Satoshi Nakamoto by @arkham woke up after nearly 17 years of dormancy.
+2 Bitcoin OG wallets, possibly belonging to the same whale, moved all 3,955 $BTC ($175.85M) after over 9 years of dormancy.
 
-Onchain data shows that the wallet mined 50 $BTC in block #30178, but there is no evidence linking it to Satoshi.
+They received the 3,955 $BTC ($16.47M) over 9 years ago at $4,165. 
 
-According to market reports, hackers breached Arkham's system and added fake wallet labels.
+That's a $159.4M profit and a 10x return.
 
-Arkham has since removed the Satoshi Nakamoto label from the wallet.
+https://t.co/9Zp7Lr1Nqe
+https://t.co/W88ka8OdsA
 
-https://t.co/BQnk58rtV7
-https://t.co/VQyvMuEVYX
+❤ 299 · 🔁 28 · 💬 67 · цитат 9 · просмотров 64723  
+https://x.com/lookonchain/status/2129540832697172323
 
-❤ 659 · 🔁 76 · 💬 108 · цитат 34 · просмотров 120197  
-https://x.com/lookonchain/status/2129170964240064563
+## 2026-12-06 12:44 UTC · цитата
 
-## 2026-12-05 11:18 UTC · репост
+Trader 0x4b6b always sells low and buys high!
 
-RT @arkham: This morning, an early Bitcoin address (16pLdM4yWFkW4XSGJv5RT9HzL7J8bUapjM) exhibiting characteristics consistent with the “Pat…
+Nov 25: Sold 17,183 $ETH ($28.68M) at $1,669.
 
-❤ 0 · 🔁 48 · 💬 0 · цитат 0 · просмотров 30694  
-https://x.com/lookonchain/status/2129173569368404084
+Nov 26: Bought 16,984 $ETH ($28.71M) at $1,691.
 
-## 2026-12-05 13:03 UTC · пост
+Just now: Sold another 16,904 $ETH ($23.78M) at $1,407.
+https://t.co/zq0TCRDJKx https://t.co/Hjw96b431N
 
-7 dormant wallets transferred 456,452 $ETH($638M) to new wallets 1 hour ago.
+❤ 175 · 🔁 16 · 💬 45 · цитат 3 · просмотров 56602  
+https://x.com/lookonchain/status/2129557617479716982
 
-All 7 wallets received their $ETH from #Bitfinex 4–5 years ago and may belong to the same entity.
+## 2026-12-06 12:49 UTC · цитата
 
-0x4A34fEdF244Fc3b38Ec51cB18a1672dFd46B96CE
-0x818D106086958246Cf57A6063EAA624481267d8E https://t.co/dDsJQxR5a9
+This newly created wallet (0x5d28) perfectly timed its $BTC long and is already up over $6M in less than 24 hours!
+https://t.co/PPbptRyXsV https://t.co/JRqidNkXDv
 
-❤ 230 · 🔁 15 · 💬 59 · цитат 14 · просмотров 74346  
-https://x.com/lookonchain/status/2129199985153679443
+❤ 350 · 🔁 14 · 💬 43 · цитат 4 · просмотров 65868  
+https://x.com/lookonchain/status/2129558828492665293
 
-## 2026-12-05 14:10 UTC · цитата
+## 2026-12-07 01:09 UTC · пост
 
-pension-usdt.eth is back!
+Chun (@satofishi) and 58bro.eth (@0x58bro) are both buying the $ETH dip!
 
-He previously lost $23.9M after getting liquidated on 50,000 $ETH ($106M).
+Chun withdrew 2,492 $ETH ($3.59M) from #Binance 6 hours ago.
 
-Now he has opened a 3x long on 218.42 $BTC ($9.34M) at an entry price of $41,872.3 and may add more to his position.
+58bro.eth withdrew 2,000 $ETH ($2.89M) from #OKX 3 hours ago.
 
-https://t.co/GBZAwIUaRb
-https://t.co/EfLJnvnR9b https://t.co/Y6MC1ta3Lv
+https://t.co/gUirS51lPB
+https://t.co/QFdtT2rPe2 https://t.co/eJBO63nCAK
 
-❤ 268 · 🔁 12 · 💬 45 · цитат 3 · просмотров 69758  
-https://x.com/lookonchain/status/2129216822495100949
+❤ 144 · 🔁 12 · 💬 25 · цитат 4 · просмотров 43479  
+https://x.com/lookonchain/status/2129745111924056558
 
-## 2026-12-05 15:20 UTC · пост
+## 2026-12-07 01:25 UTC · пост
 
-Trader greater-fools has made $592.9K on Polymarket by correctly betting on $BTC price declines, with a 100% win rate.
+Hackers are buying $ETH!
 
-https://t.co/qBq5s1BqHo https://t.co/FftSXOrz2S
+The hacker who stole $300M from #Coinbase users bought 16,270 $ETH ($23.5M) at $1,445 just 4 hours ago.
 
-❤ 151 · 🔁 5 · 💬 23 · цитат 2 · просмотров 57514  
-https://x.com/lookonchain/status/2129234433895268537
+https://t.co/NZZ8A6Zjtb
+https://t.co/9cfHioievA https://t.co/1wPGgkZfWb
 
-## 2026-12-05 15:30 UTC · пост
+❤ 207 · 🔁 13 · 💬 50 · цитат 7 · просмотров 43430  
+https://x.com/lookonchain/status/2129749111452971473
 
-A newly created wallet, 0x8435, withdrew 21,960 $ETH ($28.69M) from #Binance in the past hour.
+## 2026-12-07 02:15 UTC · пост
 
-https://t.co/z6zGlwOqex https://t.co/mSFOqBXx6r
+Forward Industries Chairman and early Solana investor Kyle Samani(@KyleSamani) appears to be keep dumping $SOL!
 
-❤ 282 · 🔁 11 · 💬 33 · цитат 4 · просмотров 60071  
-https://x.com/lookonchain/status/2129236975907737913
+Over the past 10 days, 2 wallets linked to him, dogeftw.sol and kylesamani.sol, transferred a total of 811,719 $SOL($53.1M) to #FalconX and #Wintermute. https://t.co/SkbLr30NbZ
 
-## 2026-12-05 15:39 UTC · пост
+❤ 194 · 🔁 14 · 💬 58 · цитат 9 · просмотров 55930  
+https://x.com/lookonchain/status/2129761631244836870
 
-Someone created a new wallet (0x5d28), deposited 14.5M $USDC into #Hyperliquid, and opened a 20x long on 1,246 $BTC($52.87M).
+## 2026-12-07 02:57 UTC · пост
 
-Liquidation price: $31,633.27
+Trader "notprofitabl" bet $1.17M that Bitcoin would not drop to $45,000 by Dec 31, 2026, when the odds were 76.5%.
 
-https://t.co/H4AggDCiKt https://t.co/EBahYriZ8v
+He lost the bet and his entire $1.17M.
 
-❤ 521 · 🔁 21 · 💬 63 · цитат 7 · просмотров 78187  
-https://x.com/lookonchain/status/2129239165997072596
+https://t.co/dLKppZQvdf https://t.co/6qAN6nztkz
 
-## 2026-12-06 01:30 UTC · пост
+❤ 179 · 🔁 6 · 💬 56 · цитат 3 · просмотров 42855  
+https://x.com/lookonchain/status/2129772133417202117
 
-It looks like whales are buying the dip — 3,500 $BTC ($152.5M)!
+## 2026-12-07 03:46 UTC · пост
 
-3 wallets withdrew a total of 3,500 $BTC ($152.5M) from #BitGo 2 hours ago.
+Trader 0x9236 opened a 4x long on 13.04M $jellyjelly ($563K) on @Aster_DEX yesterday.
 
-https://t.co/rIdS0xyHuv
-https://t.co/AXELv0DpQ8
-https://t.co/ZOLZBQIQxj https://t.co/VujbY9hXaZ
+He's up $103.6K in just 1 day, a 73.67% return.
 
-❤ 296 · 🔁 24 · 💬 43 · цитат 5 · просмотров 42795  
-https://x.com/lookonchain/status/2129387869953544224
+https://t.co/tDPtdUdaSB https://t.co/OtxTiBRq6m
 
-## 2026-12-06 02:10 UTC · пост
+❤ 106 · 🔁 2 · 💬 19 · цитат 1 · просмотров 36744  
+https://x.com/lookonchain/status/2129784646338826703
 
-Hut 8 Mining Corp appears to be selling $BTC!
+## 2026-12-07 06:49 UTC · пост
 
-It transferred out 4,837 $BTC ($214M) over the past 2 days, including 1,099 $BTC ($49M) deposited into #FalconX.
+DEX volume on #TRON surged 79.24% to $786.63M last week.
 
-Hut 8 previously sold 3,102 $BTC ($250M) at an average price of $80,658 between July and October 2026.
+https://t.co/7RDku5m9PN https://t.co/oobSzUOso1
 
-https://t.co/5nHsY6CXmf
-
-❤ 149 · 🔁 15 · 💬 30 · цитат 8 · просмотров 44992  
-https://x.com/lookonchain/status/2129397999097061840
-
-## 2026-12-06 02:28 UTC · пост
-
-LATEST: 
-
-Over the past 3 days, 216 #Bitcoin miner wallets holding a total of 10,800 $BTC ($471M) have woken up after nearly 17 years of dormancy!
-
-https://t.co/eIwRRZxLZs https://t.co/Hy3W5TYYPK
-
-❤ 255 · 🔁 29 · 💬 54 · цитат 11 · просмотров 56108  
-https://x.com/lookonchain/status/2129402637686919257
-
-## 2026-12-06 03:10 UTC · пост
-
-Whale 0xC374 deposited 650,000 $UNI ($2.35M) into #Binance 11 hours ago to cut his losses.
-
-The whale accumulated 1.32M $UNI ($11.05M) at an average price of $8.35 between Sept 24 and Nov 6 and is now down over $6M!
-
-https://t.co/3B2T9sFKef https://t.co/RREbs5IIHJ
-
-❤ 93 · 🔁 5 · 💬 21 · цитат 1 · просмотров 37565  
-https://x.com/lookonchain/status/2129413119885860905
-
-## 2026-12-06 04:31 UTC · пост
-
-The #UXLINK hacker appears to have lost $17.6M+ on $ETH longs in the past 3 days!
-
-4 wallets share the same funding source, and one is linked to the #UXLINK hacker.
-
-These wallets opened 86,000 $ETH ($120M) in longs on Hyperliquid 2–3 days ago. They closed 18,000 $ETH ($25.26M) https://t.co/VsGo28uugD
-
-❤ 66 · 🔁 6 · 💬 39 · цитат 2 · просмотров 34119  
-https://x.com/lookonchain/status/2129433648109879464
+❤ 37 · 🔁 3 · 💬 15 · цитат 1 · просмотров 24324  
+https://x.com/lookonchain/status/2129830641860759864

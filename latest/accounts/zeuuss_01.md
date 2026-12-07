@@ -1,18 +1,23 @@
-# @zeuuss_01 — посты за 2026-12-06
+# @zeuuss_01 — посты за 2026-12-07
 
 Всего: 1
 
-## 2026-12-06 00:41 UTC · цитата
+## 2026-12-07 03:09 UTC · цитата
 
-Holy F*CK... a pixel-art bullet through a leg just hit 12.5M views 🤯
+F*cking genius... 104M views with just 27 reels 🤯
 
-Right now on pixel_bodyscience:
+Right now on toonderly:
 
-→ 12.5M views on the top reel
-→ 257K on the hot pan one
-→ 75.5K on the desert one
+→ 104M views on the top reel
+→ 67.6M and 45.9M on the next two
+→ 154K followers
+→ only 27 posts
 
-The whole account is "what happens inside your body when…" drawn in 16-bit pixel art, https://t.co/FoMHwfIA7T https://t.co/xGIavL5FBb
+The bio says 200M views in 7 days. 
 
-❤ 24 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1884  
-https://x.com/zeuuss_01/status/2129375736418930997
+And it's all Pixar-style 3D family chaos made with AI
+
+The 104M https://t.co/yJuxowMYy8 https://t.co/xGIavL5FBb
+
+❤ 11 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1825  
+https://x.com/zeuuss_01/status/2129775260945768682

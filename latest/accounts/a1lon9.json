@@ -1,517 +1,417 @@
 [
  {
-  "id": "2129145046297407862",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-05T09:25:11.000Z",
-  "text": "@based16z who’s building this",
-  "url": "https://x.com/a1lon9/status/2129145046297407862",
-  "likes": 170,
-  "retweets": 8,
-  "replies": 54,
-  "quotes": 7,
-  "impressions": 16514,
-  "bookmarks": 3,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129132400839979161",
-   "text": "I support the fork where all satoshi coins go to the pump fun team"
-  }
- },
- {
-  "id": "2129303265716195452",
+  "id": "2129586740365292021",
   "username": "a1lon9",
   "username_canon": "a1lon9",
   "type": "retweet",
-  "created_at": "2026-12-05T19:53:53.000Z",
-  "text": "RT @Pumpfun: New chart tools for perps on Pumpfun\n\n- Hold the chart, drag to your price to set a scale in or trailing stop order\n- Turn on…",
-  "url": "https://x.com/a1lon9/status/2129303265716195452",
+  "created_at": "2026-12-06T14:40:19.000Z",
+  "text": "RT @lbexplorer: New ATH for daily perp traders on Pump app\n\nMore and more traders are moving to social trading apps. No surprise when good…",
+  "url": "https://x.com/a1lon9/status/2129586740365292021",
   "likes": 0,
-  "retweets": 25,
+  "retweets": 6,
   "replies": 0,
   "quotes": 0,
-  "impressions": 11226,
+  "impressions": 20112,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129272967414853664",
-   "text": "New chart tools for perps on Pumpfun\n\n- Hold the chart, drag to your price to set a scale in or trailing stop order\n- Turn on Popular levels to see other Pumpfun traders' entries, TPs, SLs and liq prices\n- Bubbles mark trades from you, people you follow and callouts https://t.co/bdpsFK92YA"
+   "id": "2129545527314288794",
+   "text": "New ATH for daily perp traders on Pump app\n\nMore and more traders are moving to social trading apps. No surprise when good trades are getting paid $10k+ on a good callout. \n\nThese numbers are going to increase over the coming months as Pump continue to invest heavily in rewarding https://t.co/r9owPHAjmo"
   }
  },
  {
-  "id": "2129310011897897200",
+  "id": "2129587901906207178",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-12-06T14:44:56.000Z",
+  "text": "Many new perps traders are joining the Pumpfun app to take advantage of the Callout Rewards boost that runs for the next week.\n\nCompetition for the $1M daily rewards pool is still low since the number of traders, while growing fast, is still small in the grand scheme of things. https://t.co/XWOBvx2aaS",
+  "url": "https://x.com/a1lon9/status/2129587901906207178",
+  "likes": 330,
+  "retweets": 18,
+  "replies": 178,
+  "quotes": 13,
+  "impressions": 40059,
+  "bookmarks": 5,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129545527314288794",
+   "text": "New ATH for daily perp traders on Pump app\n\nMore and more traders are moving to social trading apps. No surprise when good trades are getting paid $10k+ on a good callout. \n\nThese numbers are going to increase over the coming months as Pump continue to invest heavily in rewarding https://t.co/r9owPHAjmo"
+  }
+ },
+ {
+  "id": "2129612368317669624",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T16:22:09.000Z",
+  "text": "@harrypauldavies neets love this one simple trick",
+  "url": "https://x.com/a1lon9/status/2129612368317669624",
+  "likes": 150,
+  "retweets": 10,
+  "replies": 55,
+  "quotes": 8,
+  "impressions": 11210,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129444338048663729",
+   "text": "one of my friends got pump recently started using it yesterday \n\nZERO crypto experience has a day job\n\ngot his first callout payment today \n\nplease look at the below callouts i am dying\n😭 https://t.co/pdbarLQLAG"
+  }
+ },
+ {
+  "id": "2129627067805499744",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-06T17:20:34.000Z",
+  "text": "RT @Pumpfun: Pumpfun is one of the fastest growing Hyperliquid builder codes, currently sitting at #3 for 7D volume https://t.co/335DZhzdtD",
+  "url": "https://x.com/a1lon9/status/2129627067805499744",
+  "likes": 0,
+  "retweets": 33,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11997,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129621497094500633",
+   "text": "Pumpfun is one of the fastest growing Hyperliquid builder codes, currently sitting at #3 for 7D volume https://t.co/335DZhzdtD"
+  }
+ },
+ {
+  "id": "2129631672069128664",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-12-06T17:38:51.000Z",
+  "text": "It took just 9 days to go from $1B in volume to $2B\n\nGood milestones while we focus on building the best and most rewarding perps experience for web &amp; mobile! https://t.co/pembXp71aG",
+  "url": "https://x.com/a1lon9/status/2129631672069128664",
+  "likes": 399,
+  "retweets": 32,
+  "replies": 160,
+  "quotes": 7,
+  "impressions": 38465,
+  "bookmarks": 13,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129621497094500633",
+   "text": "Pumpfun is one of the fastest growing Hyperliquid builder codes, currently sitting at #3 for 7D volume https://t.co/335DZhzdtD"
+  }
+ },
+ {
+  "id": "2129697619324633504",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-06T22:00:54.000Z",
+  "text": "RT @hdegroott: Daily callout rewards are in. \n\nPretty sick you can trade memes, stocks, perps, prediction markets etc all in one app and ge…",
+  "url": "https://x.com/a1lon9/status/2129697619324633504",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16593,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129695115513933905",
+   "text": "Daily callout rewards are in. \n\nPretty sick you can trade memes, stocks, perps, prediction markets etc all in one app and get paid for it! \n \nThank you @Pumpfun https://t.co/CKjXp6spFp"
+  }
+ },
+ {
+  "id": "2129698134775513464",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-06T22:02:57.000Z",
+  "text": "RT @thatweb3gee: My first four figure Win from callouts on @Pumpfun ~ +2.4k \n\nI was literally crashing out earlier today but God did. Thank…",
+  "url": "https://x.com/a1lon9/status/2129698134775513464",
+  "likes": 0,
+  "retweets": 14,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16778,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129693560387899670",
+   "text": "My first four figure Win from callouts on @Pumpfun ~ +2.4k \n\nI was literally crashing out earlier today but God did. Thank you @a1lon9 \n\nhttps://t.co/yIsxkktbRc https://t.co/FawKIClt2Q"
+  }
+ },
+ {
+  "id": "2129698150944592331",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T22:03:01.000Z",
+  "text": "@thatweb3gee @Pumpfun congrats!",
+  "url": "https://x.com/a1lon9/status/2129698150944592331",
+  "likes": 68,
+  "retweets": 0,
+  "replies": 28,
+  "quotes": 1,
+  "impressions": 4076,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129693560387899670",
+   "text": "My first four figure Win from callouts on @Pumpfun ~ +2.4k \n\nI was literally crashing out earlier today but God did. Thank you @a1lon9 \n\nhttps://t.co/yIsxkktbRc https://t.co/FawKIClt2Q"
+  }
+ },
+ {
+  "id": "2129698853385310558",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-06T22:05:49.000Z",
+  "text": "RT @Connoreo: SHEEEEESH https://t.co/BuE9qRppqP",
+  "url": "https://x.com/a1lon9/status/2129698853385310558",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16764,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129689342914543702",
+   "text": "SHEEEEESH https://t.co/BuE9qRppqP"
+  }
+ },
+ {
+  "id": "2129699406030987704",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-06T22:08:00.000Z",
+  "text": "RT @OLedsed: even if you aren't getting that many callout rewards you are underestimating the amount of money that normally would not get c…",
+  "url": "https://x.com/a1lon9/status/2129699406030987704",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17179,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129686873429733598",
+   "text": "even if you aren't getting that many callout rewards you are underestimating the amount of money that normally would not get cycled through the trenches. It is a liquidity boost all around hence why the trenches still have bonders and volume even in the midst of quantum fud. https://t.co/ISj6JlvADp"
+  }
+ },
+ {
+  "id": "2129701516105937258",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-06T22:16:24.000Z",
+  "text": "RT @SoloFNF: Got paid 4.5k today if you’re still not using @Pumpfun app until this day you really hate money.\n\nIts christmas everyday at @P…",
+  "url": "https://x.com/a1lon9/status/2129701516105937258",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17433,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129699500096970863",
+   "text": "Got paid 4.5k today if you’re still not using @Pumpfun app until this day you really hate money.\n\nIts christmas everyday at @PumpfunEco https://t.co/8jLrP9mJTv"
+  }
+ },
+ {
+  "id": "2129707416010756305",
   "username": "a1lon9",
   "username_canon": "a1lon9",
   "type": "original",
-  "created_at": "2026-12-05T20:20:42.000Z",
-  "text": "The $1,000,000 per day Callout Rewards pot has the most egalitarian distribution we’ve ever had, meaning smaller traders are going to eat more than ever from Callout Rewards.\n\nTop earners are capped at a certain amount to ensure that the boosted pot spreads more evenly across",
-  "url": "https://x.com/a1lon9/status/2129310011897897200",
-  "likes": 633,
-  "retweets": 43,
-  "replies": 311,
-  "quotes": 40,
-  "impressions": 103847,
-  "bookmarks": 31
+  "created_at": "2026-12-06T22:39:50.000Z",
+  "text": "Another $1,000,000 has just been paid out in Callout Rewards.\n\nToday, over 2,100 people who each have less than 250 trader followers averaged $85 each in earnings.\n\nOver 1,300 people with less than 100 trader followers averaged $95 each.\n\nOver 800 people with less than 50 trader",
+  "url": "https://x.com/a1lon9/status/2129707416010756305",
+  "likes": 534,
+  "retweets": 44,
+  "replies": 271,
+  "quotes": 17,
+  "impressions": 50454,
+  "bookmarks": 23
  },
  {
-  "id": "2129339410822963549",
+  "id": "2129707624761287150",
   "username": "a1lon9",
   "username_canon": "a1lon9",
   "type": "retweet",
-  "created_at": "2026-12-05T22:17:31.000Z",
-  "text": "RT @Schoen_xyz: genuinely made my day\n\nthank you @Pumpfun https://t.co/xudjvpTUZx",
-  "url": "https://x.com/a1lon9/status/2129339410822963549",
-  "likes": 0,
-  "retweets": 10,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 17106,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129312390785196191",
-   "text": "genuinely made my day\n\nthank you @Pumpfun https://t.co/xudjvpTUZx"
-  }
- },
- {
-  "id": "2129389556189253694",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "quote",
-  "created_at": "2026-12-06T01:36:46.000Z",
-  "text": "@Solanadegen https://t.co/yA72rLDTp0 https://t.co/0wxwNGoAHR",
-  "url": "https://x.com/a1lon9/status/2129389556189253694",
-  "likes": 20,
-  "retweets": 0,
-  "replies": 15,
-  "quotes": 0,
-  "impressions": 4582,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "quoted",
-   "id": "2129356513231638820",
-   "text": "@alphaXquant @citadelwolff @Pumpfun UI bug! fixed :)\n\nNote: Where 5x comes from: BTC fell from his $44,871 call price to a low of $40,926.05, an 8.8% move. On a 40x short that is +352% on margin, so 4.52x, will change to not round https://t.co/4ObYUF4CFL"
-  }
- },
- {
-  "id": "2129391163136229426",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T01:43:10.000Z",
-  "text": "@madeitallback *8 days",
-  "url": "https://x.com/a1lon9/status/2129391163136229426",
-  "likes": 96,
-  "retweets": 1,
-  "replies": 54,
-  "quotes": 1,
-  "impressions": 4214,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129329364106166661",
-   "text": "pumpfun is running double xp weekend and you’re worried about ai discoveries https://t.co/aLtDTNORgx"
-  }
- },
- {
-  "id": "2129391174964129903",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T01:43:12.000Z",
-  "text": "RT @madeitallback: pumpfun is running double xp weekend and you’re worried about ai discoveries https://t.co/aLtDTNORgx",
-  "url": "https://x.com/a1lon9/status/2129391174964129903",
-  "likes": 0,
-  "retweets": 6,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 13559,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129329364106166661",
-   "text": "pumpfun is running double xp weekend and you’re worried about ai discoveries https://t.co/aLtDTNORgx"
-  }
- },
- {
-  "id": "2129391847357161833",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T01:45:53.000Z",
-  "text": "RT @json1444: $1M per day with an emphasis on rewarding the little guy in one of the worst markets we've seen in years\n\nobjectively couldn'…",
-  "url": "https://x.com/a1lon9/status/2129391847357161833",
-  "likes": 0,
-  "retweets": 6,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12309,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129376071359582596",
-   "text": "$1M per day with an emphasis on rewarding the little guy in one of the worst markets we've seen in years\n\nobjectively couldn't have come at a better time! https://t.co/8WehFzGr2i"
-  }
- },
- {
-  "id": "2129391863023239357",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T01:45:56.000Z",
-  "text": "RT @Pumpfun: Small traders earned MASSIVE rewards on Day 1 of $1M Callout Rewards!\n\nThese traders each have less than 50 trader followers,…",
-  "url": "https://x.com/a1lon9/status/2129391863023239357",
-  "likes": 0,
-  "retweets": 24,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 7851,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129374933432287665",
-   "text": "Small traders earned MASSIVE rewards on Day 1 of $1M Callout Rewards!\n\nThese traders each have less than 50 trader followers, but they called out their trades and earned HUGE rewards 💰\n\nJust start calling. https://t.co/YsplG2gwDY"
-  }
- },
- {
-  "id": "2129394280389034242",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T01:55:33.000Z",
-  "text": "RT @PumpfunEco: JUST IN: 40 traders earned over $5,000 each from today’s Callout Rewards payout! https://t.co/Onx72d26eT",
-  "url": "https://x.com/a1lon9/status/2129394280389034242",
-  "likes": 0,
-  "retweets": 16,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 13025,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129349063682437443",
-   "text": "JUST IN: 40 traders earned over $5,000 each from today’s Callout Rewards payout! https://t.co/Onx72d26eT"
-  }
- },
- {
-  "id": "2129403101983674663",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T02:30:36.000Z",
-  "text": "@Solanadegen There’s usually a reasonable explanation for most of these. We need to put more work into clearly laying out how the algo works and make it intuitive for people to understand why they/someone else earned a certain amount from their callout",
-  "url": "https://x.com/a1lon9/status/2129403101983674663",
-  "likes": 5,
-  "retweets": 0,
-  "replies": 15,
-  "quotes": 1,
-  "impressions": 2547,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129390897510875241",
-   "text": "@a1lon9 so many bugs if these are truly bugs then thats okay but theres so many inconsistances  with the callout system i tried calling out tdy and got blessed but my  callout was not that insnae and iv seen people who done good callouts with good tail volume and all the metrics but"
-  }
- },
- {
-  "id": "2129408035151859853",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T02:50:12.000Z",
-  "text": "RT @TyrelleAB: My tailors made over 200k yesterday\n\n88x callout \n\nIn just two weeks, I am already a top 20 caller on pump\n\nFollow me for ba…",
-  "url": "https://x.com/a1lon9/status/2129408035151859853",
-  "likes": 0,
-  "retweets": 5,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12620,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129321214510522671",
-   "text": "My tailors made over 200k yesterday\n\n88x callout \n\nIn just two weeks, I am already a top 20 caller on pump\n\nFollow me for bangers: \nhttps://t.co/Xpx9jazkzl https://t.co/E9dZxcK8pE"
-  }
- },
- {
-  "id": "2129409556254224721",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "quote",
-  "created_at": "2026-12-06T02:56:15.000Z",
-  "text": "@nomorerivals https://t.co/yA72rLErey https://t.co/0wxwNGp8xp",
-  "url": "https://x.com/a1lon9/status/2129409556254224721",
-  "likes": 15,
-  "retweets": 0,
-  "replies": 8,
-  "quotes": 0,
-  "impressions": 3364,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "quoted",
-   "id": "2129356513231638820",
-   "text": "@alphaXquant @citadelwolff @Pumpfun UI bug! fixed :)\n\nNote: Where 5x comes from: BTC fell from his $44,871 call price to a low of $40,926.05, an 8.8% move. On a 40x short that is +352% on margin, so 4.52x, will change to not round https://t.co/4ObYUF4CFL"
-  }
- },
- {
-  "id": "2129409809078169765",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T02:57:15.000Z",
-  "text": "RT @DegenCapitalLLC: Pump fun has increased the rewards for callouts this month.\n\nI only made like 3 calls yesterday and made 1.8k\n\nMarkets…",
-  "url": "https://x.com/a1lon9/status/2129409809078169765",
-  "likes": 0,
-  "retweets": 2,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12553,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129404500037521554",
-   "text": "Pump fun has increased the rewards for callouts this month.\n\nI only made like 3 calls yesterday and made 1.8k\n\nMarkets trash but we should be glad to additional ways to stack dough at this moment and buy bottoms. https://t.co/pwr3rnaG2o"
-  }
- },
- {
-  "id": "2129410030357406205",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T02:58:08.000Z",
-  "text": "@DegenCapitalLLC sheesh",
-  "url": "https://x.com/a1lon9/status/2129410030357406205",
-  "likes": 55,
-  "retweets": 2,
-  "replies": 31,
-  "quotes": 1,
-  "impressions": 3535,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129404500037521554",
-   "text": "Pump fun has increased the rewards for callouts this month.\n\nI only made like 3 calls yesterday and made 1.8k\n\nMarkets trash but we should be glad to additional ways to stack dough at this moment and buy bottoms. https://t.co/pwr3rnaG2o"
-  }
- },
- {
-  "id": "2129411940502188268",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T03:05:43.000Z",
-  "text": "RT @MaisonGhost: the fact that some traders are making more from pumpfun callout rewards than most people make from their annual salary is…",
-  "url": "https://x.com/a1lon9/status/2129411940502188268",
-  "likes": 0,
-  "retweets": 6,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12932,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129378333234258235",
-   "text": "the fact that some traders are making more from pumpfun callout rewards than most people make from their annual salary is pretty insane.\n\nyou don’t even need a massive following, just an eye for good trades.\n\ni think we’re still early to realizing how big the callout economy https://t.co/uMIUTvjcy6"
-  }
- },
- {
-  "id": "2129415767011606689",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T03:20:56.000Z",
-  "text": "RT @DustNukes: people keep complaining about callout rewards so i’ll explain the basics:\n\n- you need tailers and tail volume\n\n- the multipl…",
-  "url": "https://x.com/a1lon9/status/2129415767011606689",
-  "likes": 0,
-  "retweets": 7,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12353,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129380326631997457",
-   "text": "people keep complaining about callout rewards so i’ll explain the basics:\n\n- you need tailers and tail volume\n\n- the multiplier doesn’t matter it’s when the people who tail you enter \n\n- if your tailers sell before the coin rips you won’t be paid \n\n- you don’t need many followers"
-  }
- },
- {
-  "id": "2129415861869949122",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T03:21:18.000Z",
-  "text": "good tips! one small thing to add: you don't necessarily need your tailers to hold and maximally profit to earn rewards. even if some of them lose money on your callout, as long as they don't lose much, you will earn rewards for surfacing a good trade opportunity for them. even the best traders do not have a 100% win rate",
-  "url": "https://x.com/a1lon9/status/2129415861869949122",
-  "likes": 60,
-  "retweets": 3,
-  "replies": 32,
-  "quotes": 3,
-  "impressions": 4827,
-  "bookmarks": 4,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129380326631997457",
-   "text": "people keep complaining about callout rewards so i’ll explain the basics:\n\n- you need tailers and tail volume\n\n- the multiplier doesn’t matter it’s when the people who tail you enter \n\n- if your tailers sell before the coin rips you won’t be paid \n\n- you don’t need many followers"
-  }
- },
- {
-  "id": "2129416889981903255",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T03:25:23.000Z",
-  "text": "while it is top heavy for obvious reasons, it's also the most egalitarian rewards program out there, so there's no excuse whether you're big or small, you're statistically going to earn if you make good callouts that other traders trust\n\nit's a fact that the little guy can earn an insane amount of money on Pumpfun, and it's also a fact that we're not going to reward any callout slop for the sake of doing so\n\nthis is all part of a much greater goal to reward those who provide alpha and make Pumpfun the strongest social experience app for traders. I don't expect everyone to get the vision just yet.",
-  "url": "https://x.com/a1lon9/status/2129416889981903255",
-  "likes": 105,
-  "retweets": 2,
-  "replies": 57,
-  "quotes": 9,
-  "impressions": 8462,
-  "bookmarks": 6,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129394108972331341",
-   "text": "i don’t get why people complain about callout rewards going to top callers \n\nthis is how it works in every program on the internet, the top guys who are the best get most of the share \n\ndo you expect the top callers who bring all the volume to be paid the same as somebody who"
-  }
- },
- {
-  "id": "2129418880741146823",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T03:33:18.000Z",
-  "text": "@zilxbt @Pumpfun it’s double XP weekend except it runs for the next week",
-  "url": "https://x.com/a1lon9/status/2129418880741146823",
-  "likes": 53,
-  "retweets": 2,
-  "replies": 34,
-  "quotes": 1,
-  "impressions": 3779,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129366499966238769",
-   "text": "today should have given everyone a reason to move over to @Pumpfun"
-  }
- },
- {
-  "id": "2129418893315997861",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T03:33:21.000Z",
-  "text": "RT @zilxbt: today should have given everyone a reason to move over to @Pumpfun",
-  "url": "https://x.com/a1lon9/status/2129418893315997861",
-  "likes": 0,
-  "retweets": 2,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12469,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129366499966238769",
-   "text": "today should have given everyone a reason to move over to @Pumpfun"
-  }
- },
- {
-  "id": "2129421274183294980",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T03:42:49.000Z",
-  "text": "RT @genwealthXD: Sebastian reveals traders like Cupsey are making up to half a million a month from pumpfun callouts, and how even small ac…",
-  "url": "https://x.com/a1lon9/status/2129421274183294980",
-  "likes": 0,
-  "retweets": 6,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 12470,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129119017764012105",
-   "text": "Sebastian reveals traders like Cupsey are making up to half a million a month from pumpfun callouts, and how even small accounts are pulling $500 to  $600 a day\n\n\"Pumpfun recently introduced this little thing called callout rewards. Today, Ansem made 33k as a callout reward for https://t.co/3WYJh0I33K https://t.co/5Hn7yqjC7I"
-  }
- },
- {
-  "id": "2129423301483139136",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "reply",
-  "created_at": "2026-12-06T03:50:52.000Z",
-  "text": "@veinvariance 👀",
-  "url": "https://x.com/a1lon9/status/2129423301483139136",
-  "likes": 53,
-  "retweets": 1,
-  "replies": 31,
-  "quotes": 0,
-  "impressions": 3689,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129329786124390511",
-   "text": "guys pls buy my calls im trying to make u free money https://t.co/6QJZASJneB"
-  }
- },
- {
-  "id": "2129423312304664641",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T03:50:55.000Z",
-  "text": "RT @veinvariance: guys pls buy my calls im trying to make u free money https://t.co/6QJZASJneB",
-  "url": "https://x.com/a1lon9/status/2129423312304664641",
-  "likes": 0,
-  "retweets": 6,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 11520,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129329786124390511",
-   "text": "guys pls buy my calls im trying to make u free money https://t.co/6QJZASJneB"
-  }
- },
- {
-  "id": "2129423504894238744",
-  "username": "a1lon9",
-  "username_canon": "a1lon9",
-  "type": "retweet",
-  "created_at": "2026-12-06T03:51:40.000Z",
-  "text": "RT @downsin: what the fuck? suddenly my view on a certain major world religion has changed...\n\nwho's coming to my bar mitzvah? https://t.co…",
-  "url": "https://x.com/a1lon9/status/2129423504894238744",
+  "created_at": "2026-12-06T22:40:40.000Z",
+  "text": "RT @PumpfunEco: JUST IN: 225 traders earned over $500 each from today’s Callout Rewards payout! https://t.co/DFBbNCTz68",
+  "url": "https://x.com/a1lon9/status/2129707624761287150",
   "likes": 0,
   "retweets": 9,
   "replies": 0,
   "quotes": 0,
-  "impressions": 11962,
+  "impressions": 15867,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129314830574063839",
-   "text": "what the fuck? suddenly my view on a certain major world religion has changed...\n\nwho's coming to my bar mitzvah? https://t.co/2u2CkUQqA7"
+   "id": "2129701644812063014",
+   "text": "JUST IN: 225 traders earned over $500 each from today’s Callout Rewards payout! https://t.co/DFBbNCTz68"
   }
  },
  {
-  "id": "2129424471929061491",
+  "id": "2129707646169002124",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-12-06T22:40:45.000Z",
+  "text": "@PumpfunEco https://t.co/mY0wGRFhp1",
+  "url": "https://x.com/a1lon9/status/2129707646169002124",
+  "likes": 31,
+  "retweets": 0,
+  "replies": 13,
+  "quotes": 0,
+  "impressions": 4565,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129707416010756305",
+   "text": "Another $1,000,000 has just been paid out in Callout Rewards.\n\nToday, over 2,100 people who each have less than 250 trader followers averaged $85 each in earnings.\n\nOver 1,300 people with less than 100 trader followers averaged $95 each.\n\nOver 800 people with less than 50 trader"
+  }
+ },
+ {
+  "id": "2129707667392532731",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-12-06T22:40:50.000Z",
+  "text": "https://t.co/MoDRRCqhUq",
+  "url": "https://x.com/a1lon9/status/2129707667392532731",
+  "likes": 38,
+  "retweets": 1,
+  "replies": 22,
+  "quotes": 0,
+  "impressions": 6524,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129701644812063014",
+   "text": "JUST IN: 225 traders earned over $500 each from today’s Callout Rewards payout! https://t.co/DFBbNCTz68"
+  }
+ },
+ {
+  "id": "2129708304251416869",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T22:43:22.000Z",
+  "text": "@rorkesol nice!",
+  "url": "https://x.com/a1lon9/status/2129708304251416869",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2690,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129707648627114219",
+   "text": "@a1lon9 80 trader followers, good tek https://t.co/LnEqilbMhS"
+  }
+ },
+ {
+  "id": "2129708331975786982",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T22:43:29.000Z",
+  "text": "@TrollFatherX gg",
+  "url": "https://x.com/a1lon9/status/2129708331975786982",
+  "likes": 10,
+  "retweets": 1,
+  "replies": 10,
+  "quotes": 1,
+  "impressions": 3351,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129707609142055092",
+   "text": "@a1lon9 Let’s gooo https://t.co/Yhg7jraTNV"
+  }
+ },
+ {
+  "id": "2129710990313042121",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T22:54:02.000Z",
+  "text": "@traderbepis most of the fees generated by the pumpfun app go towards funding callout rewards (with the rest of it going to referral rewards), so the bigger the pumpfun app grows, the bigger callout rewards will be",
+  "url": "https://x.com/a1lon9/status/2129710990313042121",
+  "likes": 11,
+  "retweets": 0,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 3097,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129707584026562845",
+   "text": "@a1lon9 will rewards be boosted insane like how they are rn in a full blown bull when pumps revenue is way way higher?"
+  }
+ },
+ {
+  "id": "2129711076304707584",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T22:54:23.000Z",
+  "text": "@Pattyice @PattyIceWife does he get you anything nice with these or?",
+  "url": "https://x.com/a1lon9/status/2129711076304707584",
+  "likes": 28,
+  "retweets": 0,
+  "replies": 16,
+  "quotes": 0,
+  "impressions": 4358,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129708911305667037",
+   "text": "@a1lon9 Fuck yes https://t.co/WSeiMJGW3v"
+  }
+ },
+ {
+  "id": "2129711181049040961",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-06T22:54:48.000Z",
+  "text": "@sadcrissy @Pumpfun https://t.co/lRH2mMYnxI",
+  "url": "https://x.com/a1lon9/status/2129711181049040961",
+  "likes": 24,
+  "retweets": 0,
+  "replies": 16,
+  "quotes": 0,
+  "impressions": 3697,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129709173826842959",
+   "text": "@a1lon9 @Pumpfun thanks papa https://t.co/BCveodZoKT"
+  }
+ },
+ {
+  "id": "2129714611083743677",
   "username": "a1lon9",
   "username_canon": "a1lon9",
   "type": "retweet",
-  "created_at": "2026-12-06T03:55:31.000Z",
-  "text": "RT @bon_g: pumpfun was early on Starknet. no other trading app or bot supports these coins yet\n\n$STRK up 56% in 24h. mini szn loading?\n\nfor…",
-  "url": "https://x.com/a1lon9/status/2129424471929061491",
+  "created_at": "2026-12-06T23:08:26.000Z",
+  "text": "RT @Pumpfun: “Make your followers money is the method” \n\nReal.",
+  "url": "https://x.com/a1lon9/status/2129714611083743677",
   "likes": 0,
-  "retweets": 13,
+  "retweets": 14,
   "replies": 0,
   "quotes": 0,
-  "impressions": 12775,
+  "impressions": 9749,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129260314462138399",
-   "text": "pumpfun was early on Starknet. no other trading app or bot supports these coins yet\n\n$STRK up 56% in 24h. mini szn loading?\n\nforget those painfully slow bridges, one USDC balance to ape\n\nalready picked up a few memes there, you can check them out on my profile\n\nuse code : bon_g https://t.co/RTE9XTRdpA"
+   "id": "2129713391250055385",
+   "text": "“Make your followers money is the method” \n\nReal. https://t.co/64fBv70NDO"
   }
  }
 ]

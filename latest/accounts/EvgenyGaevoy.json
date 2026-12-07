@@ -1,62 +1,62 @@
 [
  {
-  "id": "2129159084582817802",
+  "id": "2129582599446343804",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-12-05T10:20:58.000Z",
-  "text": "RT @0xWenMoon: If P=BQP is true and P=NP is true,\n\nthen NP=BQNP is also true https://t.co/uRqAcnQTGL",
-  "url": "https://x.com/EvgenyGaevoy/status/2129159084582817802",
+  "created_at": "2026-12-06T14:23:52.000Z",
+  "text": "RT @drakefjustin: Dear Ethereum community,\n\nThis is an important, time-sensitive message. It is a call to action, primarily for Tornado Cas…",
+  "url": "https://x.com/EvgenyGaevoy/status/2129582599446343804",
   "likes": 0,
-  "retweets": 2,
+  "retweets": 588,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1448,
+  "impressions": 1295,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2128954434608894437",
-   "text": "If P=BQP is true and P=NP is true,\n\nthen NP=BQNP is also true https://t.co/uRqAcnQTGL"
+   "id": "2129579814008893844",
+   "text": "Dear Ethereum community,\n\nThis is an important, time-sensitive message. It is a call to action, primarily for Tornado Cash users. More broadly, infrastructure using the BN254 curve (including several privacy pools and rollups) should pay close attention. Ethereum L1 is not at"
   }
  },
  {
-  "id": "2129170965154201608",
+  "id": "2129623065973706929",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-12-05T11:08:10.000Z",
-  "text": "RT @lawmaster: @TreeNewsFeed FYI after looking at it in depth, i’m very certain it’s mislabel and possibly the same miner that’s been movin…",
-  "url": "https://x.com/EvgenyGaevoy/status/2129170965154201608",
+  "created_at": "2026-12-06T17:04:40.000Z",
+  "text": "RT @saylor: Bitcoin’s existing cryptography remains secure. No protocol change is needed today. I support developing post-quantum options,…",
+  "url": "https://x.com/EvgenyGaevoy/status/2129623065973706929",
   "likes": 0,
-  "retweets": 15,
+  "retweets": 974,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1281,
+  "impressions": 990,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129166961397633129",
-   "text": "@TreeNewsFeed FYI after looking at it in depth, i’m very certain it’s mislabel and possibly the same miner that’s been moving 50 BTC increments last few days https://t.co/Zs1HppLoud"
+   "id": "2129621006478119216",
+   "text": "Bitcoin’s existing cryptography remains secure. No protocol change is needed today. I support developing post-quantum options, but endorse no BIP, soft fork, hard fork, or coin freeze. I’ll reserve judgment on proposals until the evidence is clear and community consensus emerges."
   }
  },
  {
-  "id": "2129286325589152130",
+  "id": "2129688766717493472",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-12-05T18:46:34.000Z",
-  "text": "RT @ivailoj: Given this is the official statement, why on earth would anyone call @MartinShkreli to tell him that they have made a fundamen…",
-  "url": "https://x.com/EvgenyGaevoy/status/2129286325589152130",
+  "created_at": "2026-12-06T21:25:44.000Z",
+  "text": "RT @DanRosiak: my god, i can't believe they did it https://t.co/n10F6rtaXt",
+  "url": "https://x.com/EvgenyGaevoy/status/2129688766717493472",
   "likes": 0,
-  "retweets": 1,
+  "retweets": 751,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1325,
+  "impressions": 1231,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129279037822390381",
-   "text": "Given this is the official statement, why on earth would anyone call @MartinShkreli to tell him that they have made a fundamental discovery - this kind of stuff would usually be disclosed government or whatever is their process. \n\nSo if you think some random dude on the internet https://t.co/fKyUe2oPtp"
+   "id": "2129654163659460698",
+   "text": "my god, i can't believe they did it https://t.co/n10F6rtaXt"
   }
  }
 ]

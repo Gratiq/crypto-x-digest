@@ -1,92 +1,50 @@
-# @DefiIgnas — посты за 2026-12-06
+# @DefiIgnas — посты за 2026-12-07
 
-Всего: 10
+Всего: 4
 
-## 2026-12-05 10:05 UTC · ответ
+## 2026-12-06 21:21 UTC · ответ
 
-@inversebrah the list will only grow
+@bebop_dex ohh so sorry for that.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 482  
-https://x.com/DefiIgnas/status/2129155193858146697
+amazing work to freeze almost all funds. quite impressive!
 
-## 2026-12-05 10:34 UTC · пост
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1307  
+https://x.com/DefiIgnas/status/2129687786470989914
 
-If Satoshi alive and really moved his BTC that would be bullish:
+## 2026-12-06 22:34 UTC · пост
 
-He can migrate his assets.
+I am still more worried that crypto CEXs &amp; DeFi protocols continue to get rekt as AI gets increasingly better instead of Bitcoin or ethereum as L1s getting 'cracked'
 
-And if he haven't sold for YEARS, he won't sell now.
+Nothing new here but crypto CEXs/protocols won't get bailout while tradfi institutions will.
 
-Buy the dip for me.
+Binance survived
 
-❤ 249 · 🔁 7 · 💬 38 · цитат 2 · просмотров 22412  
-https://x.com/DefiIgnas/status/2129162499044049050
+❤ 103 · 🔁 7 · 💬 27 · цитат 1 · просмотров 11050  
+https://x.com/DefiIgnas/status/2129705978115359096
 
-## 2026-12-05 10:39 UTC · ответ
+## 2026-12-06 22:35 UTC · ответ
 
-It's like Jesus being resurrected to save us from hell:
+Things keep me awake at night:
 
-not just migrate his assets but also imagine he actively joins bitcoin core to migrate to post quantum bitcoin.
+1) wrapped btc rekt
+2) Lido stETH rekt
+3) rabby wallet rekt
+4) ledger/trezor rekt
+...
+69) too much bubble tea
 
-❤ 29 · 🔁 1 · 💬 4 · цитат 0 · просмотров 4473  
-https://x.com/DefiIgnas/status/2129163699403554822
+❤ 18 · 🔁 2 · 💬 5 · цитат 0 · просмотров 3096  
+https://x.com/DefiIgnas/status/2129706320718664006
 
-## 2026-12-05 10:43 UTC · ответ
+## 2026-12-06 23:02 UTC · ответ
 
-1) Real satoshi? We are saved.
-2) Not satoshi? Nothing
-3) Hacked assets? We are doomed
-4) Mislabled address? Nothing
+Suppose BTC is hardened so no quantum computer or AI can crack it
 
-❤ 21 · 🔁 1 · 💬 3 · цитат 0 · просмотров 3764  
-https://x.com/DefiIgnas/status/2129164856481681584
+You safely store it onchain &amp; self custody and it's yours 4ever.
 
-## 2026-12-05 10:44 UTC · ответ
+But BTC as SoV requires liquidity. 
 
-@materkel literally this https://t.co/sl0ceky9aM
+Without liquidity, it's too volatile and institutions wouldn't touch if they can't enter/leave in size.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 325  
-https://x.com/DefiIgnas/status/2129164969883119945
-
-## 2026-12-05 10:45 UTC · ответ
-
-@0xJohannes_ for a moment i was excited :(
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 236  
-https://x.com/DefiIgnas/status/2129165280274214980
-
-## 2026-12-05 13:21 UTC · ответ
-
-@DeFi_Dad man we are all in this sinking ship together. remember i was so happy when you followed me as i was just starting writing on x
-
-the things really went to shit after lol
-
-❤ 17 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1302  
-https://x.com/DefiIgnas/status/2129204422592901164
-
-## 2026-12-05 13:57 UTC · пост
-
-Emotions so confused that I want to sell all but also deploy my remaining cash to go all in. 
-
-If only I was in my 20s again, I’d go all in. 
-
-But crypto natives grew up with crypto, built families and got children. 
-
-We can’t be 100% deployed to the industry that is so
-
-❤ 198 · 🔁 2 · 💬 34 · цитат 1 · просмотров 17974  
-https://x.com/DefiIgnas/status/2129213647452856363
-
-## 2026-12-05 17:31 UTC · ответ
-
-@Proof_of_Snark 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 305  
-https://x.com/DefiIgnas/status/2129267357667283059
-
-## 2026-12-05 20:48 UTC · ответ
-
-@punkquidity man your content rocks
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 393  
-https://x.com/DefiIgnas/status/2129316978389401817
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1759  
+https://x.com/DefiIgnas/status/2129713212451066216

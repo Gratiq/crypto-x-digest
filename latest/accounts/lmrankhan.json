@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2129792006796812616",
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "retweet",
+  "created_at": "2026-12-07T04:15:58.000Z",
+  "text": "RT @dnapway: Elon Musk says $BTC will be fine despite the encryption panic: “I'm not trying to be a Bitcoin advocate, but I'm just saying y…",
+  "url": "https://x.com/lmrankhan/status/2129792006796812616",
+  "likes": 0,
+  "retweets": 523,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 552,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129763637262962783",
+   "text": "Elon Musk says $BTC will be fine despite the encryption panic: “I'm not trying to be a Bitcoin advocate, but I'm just saying you don't need to worry about Bitcoin.”\n\nTim Pool: \"Bitcoin is crashing, people are like, they found vulnerabilities in the encryption?\"\n\nElon Musk: https://t.co/7a46InnpwN"
+  }
+ }
+]

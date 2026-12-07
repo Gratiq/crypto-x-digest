@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2129582599446343804",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-06T14:23:52.000Z",
+  "text": "RT @drakefjustin: Dear Ethereum community,\n\nThis is an important, time-sensitive message. It is a call to action, primarily for Tornado Cas…",
+  "url": "https://x.com/EvgenyGaevoy/status/2129582599446343804",
+  "likes": 0,
+  "retweets": 588,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1295,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129579814008893844",
+   "text": "Dear Ethereum community,\n\nThis is an important, time-sensitive message. It is a call to action, primarily for Tornado Cash users. More broadly, infrastructure using the BN254 curve (including several privacy pools and rollups) should pay close attention. Ethereum L1 is not at"
+  }
+ },
+ {
+  "id": "2129623065973706929",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-06T17:04:40.000Z",
+  "text": "RT @saylor: Bitcoin’s existing cryptography remains secure. No protocol change is needed today. I support developing post-quantum options,…",
+  "url": "https://x.com/EvgenyGaevoy/status/2129623065973706929",
+  "likes": 0,
+  "retweets": 974,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 990,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129621006478119216",
+   "text": "Bitcoin’s existing cryptography remains secure. No protocol change is needed today. I support developing post-quantum options, but endorse no BIP, soft fork, hard fork, or coin freeze. I’ll reserve judgment on proposals until the evidence is clear and community consensus emerges."
+  }
+ },
+ {
+  "id": "2129688766717493472",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-06T21:25:44.000Z",
+  "text": "RT @DanRosiak: my god, i can't believe they did it https://t.co/n10F6rtaXt",
+  "url": "https://x.com/EvgenyGaevoy/status/2129688766717493472",
+  "likes": 0,
+  "retweets": 751,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1231,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129654163659460698",
+   "text": "my god, i can't believe they did it https://t.co/n10F6rtaXt"
+  }
+ }
+]
