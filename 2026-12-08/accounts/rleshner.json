@@ -1,0 +1,82 @@
+[
+ {
+  "id": "2129999385568116743",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-07T18:00:01.000Z",
+  "text": "@argofowl This is not at all how Neon talks to me https://t.co/5hpF9w5iWo",
+  "url": "https://x.com/rleshner/status/2129999385568116743",
+  "likes": 37,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 2378,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955868267671599",
+   "text": "i'm sorry what?\n\ngemini 4 neon is WILDING bro https://t.co/wG5E1VKqMu"
+  }
+ },
+ {
+  "id": "2130044578338398236",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "retweet",
+  "created_at": "2026-12-07T20:59:36.000Z",
+  "text": "RT @SuperstateInc: Three years in, the Superstate Soirée is still one of our favorite nights of the year. Thank you to everyone who filled…",
+  "url": "https://x.com/rleshner/status/2130044578338398236",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 522,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130039576911917376",
+   "text": "Three years in, the Superstate Soirée is still one of our favorite nights of the year. Thank you to everyone who filled the room in New York last week. https://t.co/BEu5RVyvFG"
+  }
+ },
+ {
+  "id": "2130044867640541272",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-07T21:00:45.000Z",
+  "text": "@jbrukh @argofowl Yes!",
+  "url": "https://x.com/rleshner/status/2130044867640541272",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 191,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130021577383407842",
+   "text": "@rleshner @argofowl Rob, do you find that Neon is good for math?"
+  }
+ },
+ {
+  "id": "2130045620643663956",
+  "username": "rleshner",
+  "username_canon": "rleshner",
+  "type": "reply",
+  "created_at": "2026-12-07T21:03:44.000Z",
+  "text": "@WhatMathMeans You earned a follow",
+  "url": "https://x.com/rleshner/status/2130045620643663956",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2462,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130009879569981551",
+   "text": "So I'm about 99.9% sure I've reverse engineered the precise mechanism behind Levent's RH proof.\n\nAs a personal challenge, I'm trying to compress it into a single page that still passes the Lean cert.\n\nETA couple hours."
+  }
+ }
+]

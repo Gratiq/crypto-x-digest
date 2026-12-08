@@ -1,68 +1,101 @@
-# @NotChaseColeman — посты за 2026-12-07
+# @NotChaseColeman — посты за 2026-12-08
 
-Всего: 9
+Всего: 14
 
-## 2026-12-06 18:46 UTC · пост
+## 2026-12-07 17:48 UTC · репост
 
-Study 'Market Cap Milestone Payouts,' the bonding curve reversed, and what that means for charts as @floordotsupply rolls out. https://t.co/0xJlNcHC8X
+RT @ezrajsolo: https://t.co/IgmCpTP9sS
 
-❤ 16 · 🔁 4 · 💬 5 · цитат 0 · просмотров 1484  
-https://x.com/NotChaseColeman/status/2129648648686616670
+❤ 0 · 🔁 1512 · 💬 0 · цитат 0 · просмотров 657  
+https://x.com/NotChaseColeman/status/2129996372363645402
 
-## 2026-12-06 19:02 UTC · ответ
+## 2026-12-07 20:53 UTC · репост
 
-@Antmanonsol @floordotsupply New paradigm
+RT @floordotsupply: big week
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 107  
-https://x.com/NotChaseColeman/status/2129652644826259543
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 625  
+https://x.com/NotChaseColeman/status/2130043141881233831
 
-## 2026-12-06 19:44 UTC · репост
+## 2026-12-08 01:51 UTC · пост
 
-RT @saylor: https://t.co/zKcnU1w0sc
+The bonding curve and bundling are dead.
 
-❤ 0 · 🔁 1260 · 💬 0 · цитат 0 · просмотров 487  
-https://x.com/NotChaseColeman/status/2129663398921097579
+❤ 19 · 🔁 0 · 💬 8 · цитат 0 · просмотров 1721  
+https://x.com/NotChaseColeman/status/2130117931036184614
 
-## 2026-12-06 19:48 UTC · ответ
+## 2026-12-08 01:59 UTC · ответ
 
-@ganel88 @floordotsupply :)
+@yishanyugong big week
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
-https://x.com/NotChaseColeman/status/2129664328068423704
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 103  
+https://x.com/NotChaseColeman/status/2130119963143012591
 
-## 2026-12-06 19:50 UTC · репост
+## 2026-12-08 02:54 UTC · ответ
 
-RT @CryptoDOOM5: Hearing things
+@yishanyugong @iAmNihaoCat @mihaopfps Hold my beer
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 669  
-https://x.com/NotChaseColeman/status/2129664755883549146
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 55  
+https://x.com/NotChaseColeman/status/2130133920725508555
 
-## 2026-12-06 22:51 UTC · ответ
+## 2026-12-08 03:23 UTC · ответ
 
-@spicypsychox @floordotsupply Que linda
+@frankdegods 100% guaranteed that most of your followers dk who Adam Back is (im not one of them)
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
-https://x.com/NotChaseColeman/status/2129710430155309229
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 413  
+https://x.com/NotChaseColeman/status/2130141178746003740
 
-## 2026-12-07 03:33 UTC · репост
+## 2026-12-08 03:27 UTC · ответ
 
-RT @neox1305: My S tier list of coins and products I actually believe in. Quick breakdown of the products and why
+@GlitchyMagic_ Floor
 
-1/ GameGains. the first…
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 86  
+https://x.com/NotChaseColeman/status/2130142181188932061
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 533  
-https://x.com/NotChaseColeman/status/2129781260125970723
+## 2026-12-08 03:27 UTC · ответ
 
-## 2026-12-07 03:33 UTC · ответ
+@baggioblue802 It is
 
-@neox1305 New paradigm
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 70  
+https://x.com/NotChaseColeman/status/2130142266706600314
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
-https://x.com/NotChaseColeman/status/2129781367416275416
+## 2026-12-08 03:28 UTC · ответ
 
-## 2026-12-07 06:46 UTC · пост
+@GlitchyMagic_ @floordotsupply
 
-big week
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 84  
+https://x.com/NotChaseColeman/status/2130142550669271146
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 708  
-https://x.com/NotChaseColeman/status/2129829802102116826
+## 2026-12-08 03:33 UTC · ответ
+
+@GlitchyMagic_ @floordotsupply Youll see in time
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 88  
+https://x.com/NotChaseColeman/status/2130143721236676694
+
+## 2026-12-08 04:03 UTC · цитата
+
+I remember when a “higher cap” was $1B https://t.co/FKILeRGT6G
+
+❤ 14 · 🔁 1 · 💬 5 · цитат 0 · просмотров 1785  
+https://x.com/NotChaseColeman/status/2130151275564261636
+
+## 2026-12-08 04:34 UTC · пост
+
+What do you think happens to charts if you flipped the bonding curve?
+
+❤ 7 · 🔁 1 · 💬 5 · цитат 0 · просмотров 1271  
+https://x.com/NotChaseColeman/status/2130159152647336092
+
+## 2026-12-08 04:47 UTC · ответ
+
+@8055ZKH New paradigm
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
+https://x.com/NotChaseColeman/status/2130162285658492950
+
+## 2026-12-08 06:14 UTC · ответ
+
+@yishanyugong Higher market caps https://t.co/C7MDuvrYla
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 61  
+https://x.com/NotChaseColeman/status/2130184338570399918

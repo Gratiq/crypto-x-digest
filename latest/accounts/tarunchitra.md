@@ -1,80 +1,79 @@
-# @tarunchitra — посты за 2026-12-07
+# @tarunchitra — посты за 2026-12-08
 
-Всего: 11
+Всего: 10
 
-## 2026-12-07 00:20 UTC · цитата
+## 2026-12-07 13:05 UTC · ответ
 
-The voice of the cathedral has spoken 👀 https://t.co/YzoOIQUzFq
+@_onionesque The real RSI
 
-❤ 203 · 🔁 10 · 💬 7 · цитат 0 · просмотров 22316  
-https://x.com/tarunchitra/status/2129732868398026904
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 176  
+https://x.com/tarunchitra/status/2129925208387760215
 
-## 2026-12-07 02:12 UTC · ответ
+## 2026-12-07 13:09 UTC · ответ
 
-@0xcyp Haha indeed; was mainly focusing on the fact that he came up with that dichotomy (and he’s sort of describing that split even more here)
+It is more about how both views are introduced; in QM they are introduced as separate views that are magically linked together. In this book, however, the author does a good job of introducing everything concurrently in terms of paths. I’m not saying all QFT books are good at pedagogy (e.g. Peskin is trash)
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 235  
-https://x.com/tarunchitra/status/2129760882678997229
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 82  
+https://x.com/tarunchitra/status/2129926186813800735
 
-## 2026-12-07 02:47 UTC · цитата
+## 2026-12-07 15:29 UTC · репост
 
-I, for one, am enjoying the arrival of the Satoshi-like, anon lean proving mathematicians who don't directly take credit or act like assholes to the giants whose shoulders their proofs stand on https://t.co/O6lyIqU212
+RT @Tangem: Joint open letter from Tangem, @ADIChain_, @finerymarkets, @gauntlet_xyz, @utila_io, @StefanDGeorge from Gnosis on AI and the s…
 
-❤ 64 · 🔁 5 · 💬 5 · цитат 0 · просмотров 4964  
-https://x.com/tarunchitra/status/2129769648208097558
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 405  
+https://x.com/tarunchitra/status/2129961573783609762
 
-## 2026-12-07 04:07 UTC · цитата
+## 2026-12-07 16:21 UTC · ответ
 
-Go hang out with @ani_pai this week! Sad I am not there (but will be there later) — excited to cohost w/ @NousResearch + @MeckaAI https://t.co/IrzgW5zoqW
+@MaxResnick @nic_carter @malekanoms @MarcHochstein I think you can do better if you have a random permutation oracle (e.g. https://t.co/sEd1WgVALJ)
 
-❤ 14 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1654  
-https://x.com/tarunchitra/status/2129789818456490014
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 449  
+https://x.com/tarunchitra/status/2129974701313118420
 
-## 2026-12-07 04:29 UTC · ответ
+## 2026-12-07 16:26 UTC · ответ
 
-@lindaxie There's weirdly a world where QFT is sometimes more intuitive than operator land. I think, sometimes, philosophers have a better description of this; my undergrad advisor told me to read this and it helped a lot https://t.co/z7VtOFg7rK
+@MaxResnick @nic_carter @malekanoms @MarcHochstein But I think the simplest quadratic bound is the Dinur-Hasson thing https://t.co/FhnE9aqzjX
 
-❤ 20 · 🔁 1 · 💬 1 · цитат 0 · просмотров 981  
-https://x.com/tarunchitra/status/2129795532864323813
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 410  
+https://x.com/tarunchitra/status/2129975925391700095
 
-## 2026-12-07 04:35 UTC · ответ
+## 2026-12-07 18:47 UTC · репост
 
-@lindaxie There's a weird sense in which the classical "Heisenberg picture" (operator) and "Schrödinger picture" (PDE) views are "different" in non-relativistic (e.g. non-EM + strong + weak) worlds but they are forced to be consistent with one another in QFT. This makes it feel like you're
+RT @get_optimum: Optimum Signal: Limited Early Access for Traders
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 499  
-https://x.com/tarunchitra/status/2129796899716706337
+Faster data feeds for Hyperliquid and Robinhood Chain are now available.…
 
-## 2026-12-07 04:36 UTC · ответ
+❤ 0 · 🔁 69 · 💬 0 · цитат 0 · просмотров 388  
+https://x.com/tarunchitra/status/2130011265116590485
 
-@lindaxie I also think philosophers learning math do a better job of unifying things than physicists learning philosophy (just look at the final results of the Copenhagen convention..)
+## 2026-12-07 21:35 UTC · цитата
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 438  
-https://x.com/tarunchitra/status/2129797241531421155
+Contests for problem difficulty / optimization are going to be the prediction market oracles of the future
 
-## 2026-12-07 04:37 UTC · репост
+(How much was knowing that BN254 lost a ton of bits of security worth to you Friday? Today?) https://t.co/xdZrA7Ixq0
 
-RT @martin_casado: ESR on Doomers … “In case it is not obvious, these people are nutters. Very intelligent sophisticated nutters, and some…
+❤ 31 · 🔁 3 · 💬 7 · цитат 1 · просмотров 2397  
+https://x.com/tarunchitra/status/2130053651188080850
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 288  
-https://x.com/tarunchitra/status/2129797513498841171
+## 2026-12-08 01:54 UTC · репост
 
-## 2026-12-07 05:28 UTC · репост
+RT @tempo: We're excited to announce the Post-Quantum Readiness Group alongside founding partners.
 
-RT @VitalikButerin: My hopeful long-term prediction for cryptography: https://t.co/igoPWQ0jaB
+Stablecoin payments rely on many pieces…
 
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 104  
-https://x.com/tarunchitra/status/2129810228825018607
+❤ 0 · 🔁 44 · 💬 0 · цитат 0 · просмотров 313  
+https://x.com/tarunchitra/status/2130118683900932522
 
-## 2026-12-07 05:29 UTC · пост
+## 2026-12-08 05:40 UTC · цитата
 
-OH (crypto person who went to $ANT): “AI killing memecoins in crypto is ironically the only thing making me consider coming back someday”
+The beautiful dialectic of Vitalik being very reasonable, pragmatic, and most importantly, honest vs. certain others acting like they’re interviewing to work at Anthropic with their tweets is a somewhat funny feeling I have on a daily basis now https://t.co/Pa47vmuuMu
 
-❤ 11 · 🔁 1 · 💬 5 · цитат 0 · просмотров 2033  
-https://x.com/tarunchitra/status/2129810513987301736
+❤ 90 · 🔁 6 · 💬 9 · цитат 0 · просмотров 3970  
+https://x.com/tarunchitra/status/2130175549100208273
 
-## 2026-12-07 05:30 UTC · репост
+## 2026-12-08 06:50 UTC · репост
 
-RT @VitalikButerin: Part of why I believe that cryptography will survive, and the "AI cryptography apocalypse" will not look like smarter a…
+RT @cz_binance: Liang Jie Cai should have made it home safely; I’m donating in his memory to support his wife, 11-year-old son and 75-year-…
 
-❤ 0 · 🔁 255 · 💬 0 · цитат 0 · просмотров 121  
-https://x.com/tarunchitra/status/2129810790341369964
+❤ 0 · 🔁 778 · 💬 0 · цитат 0 · просмотров 137  
+https://x.com/tarunchitra/status/2130193333373067686

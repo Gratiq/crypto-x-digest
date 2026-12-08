@@ -1,22 +1,42 @@
 [
  {
-  "id": "2129792006796812616",
+  "id": "2129986394068332697",
   "username": "lmrankhan",
   "username_canon": "lmrankhan",
   "type": "retweet",
-  "created_at": "2026-12-07T04:15:58.000Z",
-  "text": "RT @dnapway: Elon Musk says $BTC will be fine despite the encryption panic: “I'm not trying to be a Bitcoin advocate, but I'm just saying y…",
-  "url": "https://x.com/lmrankhan/status/2129792006796812616",
+  "created_at": "2026-12-07T17:08:24.000Z",
+  "text": "RT @alliance: Wall Street lenders are asking if today’s GPUs will be worth anything in two years. Ai labs in San Francisco are worried thos…",
+  "url": "https://x.com/lmrankhan/status/2129986394068332697",
   "likes": 0,
-  "retweets": 523,
+  "retweets": 7,
   "replies": 0,
   "quotes": 0,
-  "impressions": 552,
+  "impressions": 580,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129763637262962783",
-   "text": "Elon Musk says $BTC will be fine despite the encryption panic: “I'm not trying to be a Bitcoin advocate, but I'm just saying you don't need to worry about Bitcoin.”\n\nTim Pool: \"Bitcoin is crashing, people are like, they found vulnerabilities in the encryption?\"\n\nElon Musk: https://t.co/7a46InnpwN"
+   "id": "2129979401123094930",
+   "text": "Wall Street lenders are asking if today’s GPUs will be worth anything in two years. Ai labs in San Francisco are worried those same chips could cost 10x as much next year. https://t.co/lTVl7PltEB"
+  }
+ },
+ {
+  "id": "2129996042439372882",
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "retweet",
+  "created_at": "2026-12-07T17:46:44.000Z",
+  "text": "RT @teddyfuse: Bitcoin rallying this morning on the realization that the tech stack of the entirety of Western and Eastern Civilization wil…",
+  "url": "https://x.com/lmrankhan/status/2129996042439372882",
+  "likes": 0,
+  "retweets": 75,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 723,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129826737379021271",
+   "text": "Bitcoin rallying this morning on the realization that the tech stack of the entirety of Western and Eastern Civilization will need  to upgrade to quantum-resistant encryption and that the crypto industry may be positioned to be a year or more ahead of rest of civilization. https://t.co/bHZI2RqsU1"
   }
  }
 ]

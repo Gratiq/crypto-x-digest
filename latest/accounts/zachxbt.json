@@ -1,22 +1,22 @@
 [
  {
-  "id": "2129818318773330233",
+  "id": "2129914963724829088",
   "username": "zachxbt",
   "username_canon": "zachxbt",
-  "type": "retweet",
-  "created_at": "2026-12-07T06:00:31.000Z",
-  "text": "RT @zachxbt: I’m pleased to share that Daytwo aka PawsOnHips (Christian Nieves) was finally arrested and indicted by US law enforcement yes…",
-  "url": "https://x.com/zachxbt/status/2129818318773330233",
-  "likes": 0,
-  "retweets": 294,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 0,
-  "bookmarks": 0,
+  "type": "reply",
+  "created_at": "2026-12-07T12:24:33.000Z",
+  "text": "Ledger should be the last company to talk about “cutting corners” and is the full embodiment of the Europoor meme. \n\nLedger users had $105M+ stolen via the recent Ledger official reseller implants incident and also have had multiple data breaches but provided zero compensation to any of its users impacted.\n\nWhile both CEXs have flaws, Bybit and Binance at least fully covered the hacks so users would not bare the loss.",
+  "url": "https://x.com/zachxbt/status/2129914963724829088",
+  "likes": 688,
+  "retweets": 35,
+  "replies": 35,
+  "quotes": 12,
+  "impressions": 32077,
+  "bookmarks": 7,
   "referenced": {
-   "type": "retweeted",
-   "id": "2128832171704213716",
-   "text": "I’m pleased to share that Daytwo aka PawsOnHips (Christian Nieves) was finally arrested and indicted by US law enforcement yesterday. \n\nIn June 2025 I published my investigation detailing how he stole at least $4M from 30+ victims and openly spent the funds on luxury cars, https://t.co/0pv75GnTcv"
+   "type": "replied_to",
+   "id": "2129864203020243169",
+   "text": "🎥  @Ledger VP Sébastien Badault told @itsciaranlyons Bybit and Binance \"cut corners\" on security, but both now take it \"a lot more seriously\" after their hacks.\n\n\"Unfortunately, people only start caring about security when they get hacked.\" https://t.co/27z2z9Nd4f"
   }
  }
 ]

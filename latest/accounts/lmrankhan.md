@@ -1,10 +1,17 @@
-# @lmrankhan — посты за 2026-12-07
+# @lmrankhan — посты за 2026-12-08
 
-Всего: 1
+Всего: 2
 
-## 2026-12-07 04:15 UTC · репост
+## 2026-12-07 17:08 UTC · репост
 
-RT @dnapway: Elon Musk says $BTC will be fine despite the encryption panic: “I'm not trying to be a Bitcoin advocate, but I'm just saying y…
+RT @alliance: Wall Street lenders are asking if today’s GPUs will be worth anything in two years. Ai labs in San Francisco are worried thos…
 
-❤ 0 · 🔁 523 · 💬 0 · цитат 0 · просмотров 552  
-https://x.com/lmrankhan/status/2129792006796812616
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 580  
+https://x.com/lmrankhan/status/2129986394068332697
+
+## 2026-12-07 17:46 UTC · репост
+
+RT @teddyfuse: Bitcoin rallying this morning on the realization that the tech stack of the entirety of Western and Eastern Civilization wil…
+
+❤ 0 · 🔁 75 · 💬 0 · цитат 0 · просмотров 723  
+https://x.com/lmrankhan/status/2129996042439372882

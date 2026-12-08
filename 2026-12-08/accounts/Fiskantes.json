@@ -1,0 +1,547 @@
+[
+ {
+  "id": "2129850435553153165",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-07T08:08:09.000Z",
+  "text": "RT @lilpump: Have to agree with Clav's take on Bitcoin and quantum upgradeability. My own research into the field has led to similar conclu…",
+  "url": "https://x.com/Fiskantes/status/2129850435553153165",
+  "likes": 0,
+  "retweets": 4885,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 725,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129701849154400422",
+   "text": "Have to agree with Clav's take on Bitcoin and quantum upgradeability. My own research into the field has led to similar conclusions. The potential PQ-Lattice and ECC breaks as well as theoretical RSA weaknesses means the time to act absolutely is now, and we have less of a runway for building the upgrade than we previously assumed.\n\nMy view on this topic is that we absolutely need real post-quantum signatures implemented on Bitcoin ASAP, which closes the 2021 Taproot exposure. Bitcoin should absolutely have the ability to do this natively, and the sped up timeline due to AI breakthroughs make this even more imperative because we need not only time to design and implement the upgrade but also a grace period window for holders of old coins to move to the new system before older signatures are rendered invalid by the network. We have to think of both here, and both periods may end up being equally long.\n\nI'm personally still undecided on the fate of the Satoshi coins. It's quite a big decision since the Patoshi pattern likely extends broader than we know, and since Satoshi was likely at least two people (with at least one probably being dead), it's difficult to rely on their generosity and restraint in the long run. In general I think salvaging is a good principle, but perhaps the Satoshi coins can be used as a reserve to resolve any future miner reward problems when block reward issuance drops in the ultra long run. That probably makes the most sense, killing two birds with one stone.\n\nEither way, we cannot let Bitcoin's rigidity be its downfall, and I'm in full support of treating this as an emergency and implementing native Bitcoin quantum signatures as fast as possible before RSI kicks in across the labs and the time between break and attack gets ridiculously compressed, without public knowledge being able to catch up (as we saw with Shkreli taking advantage of the fog of war). This is the best path for longevity of the crypto market, renewed confidence in Bitcoin as a long term asset class and store of value, and charting the path for BTC to $200,000 and beyond."
+  }
+ },
+ {
+  "id": "2129880131976019995",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-07T10:06:09.000Z",
+  "text": "RT @MrkvakEth: Honest technical founder and Wallstreet commercial founder in the same technical crisis: https://t.co/yQznqAHezQ",
+  "url": "https://x.com/Fiskantes/status/2129880131976019995",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 697,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129877299952566328",
+   "text": "Honest technical founder and Wallstreet commercial founder in the same technical crisis: https://t.co/yQznqAHezQ"
+  }
+ },
+ {
+  "id": "2129880247705211337",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T10:06:36.000Z",
+  "text": "@MrkvakEth Me trying to reason about P=NP https://t.co/aeT5K9JjDE",
+  "url": "https://x.com/Fiskantes/status/2129880247705211337",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 215,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129175092768948734",
+   "text": "Realistic calm take. We are not remotely close to P=NP or P=BQP.\n\nNSA statements and cryptographers’ analyses suggest an AI-assisted advance against specific cryptosystems, possibly elliptic curves. Its scope, speedup and cost remain unknown.\n\nIgnore the FUD, wait for evidence."
+  }
+ },
+ {
+  "id": "2129922621772849288",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-07T12:54:59.000Z",
+  "text": "RT @VitalikButerin: Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter a…",
+  "url": "https://x.com/Fiskantes/status/2129922621772849288",
+  "likes": 0,
+  "retweets": 633,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 410,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129807379802018193",
+   "text": "Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter and smarter AIs that keep breaking everything - rather, I expect it will be a one-time event from which we will settle into a new normal. https://t.co/hb9enIUWEC"
+  }
+ },
+ {
+  "id": "2129939186396582087",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T14:00:49.000Z",
+  "text": "@interr_x If you want an organised manager, hire someone with wife and kids\n\nIf you want a workoholic or a risk taker, hire someone who is single",
+  "url": "https://x.com/Fiskantes/status/2129939186396582087",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 393,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129456301327704283",
+   "text": "台积电魏哲家：我不会提拔没有结婚的人当经理。\n\n“我问我的员工：如果你想晋升为经理，你就得结婚。”\n\n“你知道如何管理好自己的家庭，那么你就会成为一名优秀的经理。”\n\n“我不是开玩笑。我告诉他们，如果你还没有结婚，我就不会提拔你当经理。” https://t.co/RxFcls90TL"
+  }
+ },
+ {
+  "id": "2129941527690699030",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-07T14:10:07.000Z",
+  "text": "RT @esrtweet: @seanonolennon The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was…",
+  "url": "https://x.com/Fiskantes/status/2129941527690699030",
+  "likes": 0,
+  "retweets": 5637,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 635,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129681978777600207",
+   "text": "@seanonolennon The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind. \n\nCredentials, since you almost certainly don't know who I am. I'm one of the few people who is famous for being a programmer - co-founder of the open source"
+  }
+ },
+ {
+  "id": "2129956143959097461",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-07T15:08:12.000Z",
+  "text": "Wrote this a year ago internally, now publishing it outside without any change. I wish we shorted BTC against our long book (HYPE, ZEC, LIT etc) but alas...maybe next time https://t.co/0tkuz809iB",
+  "url": "https://x.com/Fiskantes/status/2129956143959097461",
+  "likes": 72,
+  "retweets": 7,
+  "replies": 8,
+  "quotes": 0,
+  "impressions": 7230,
+  "bookmarks": 47
+ },
+ {
+  "id": "2129961650002268443",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T15:30:04.000Z",
+  "text": "@lolmcshizz 100k is min ticket size (qualified investor) but hopefully your NW is much larger if you want to participate",
+  "url": "https://x.com/Fiskantes/status/2129961650002268443",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 237,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129961413690925166",
+   "text": "@Fiskantes How wealthy do I have to be to invest into Sigil Core?"
+  }
+ },
+ {
+  "id": "2129966702360420682",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T15:50:09.000Z",
+  "text": "Note: in the original memo I wrote BTC is 25 years old, what I wanted to say is 15 years old (obviously)\n\nOnly caught it now",
+  "url": "https://x.com/Fiskantes/status/2129966702360420682",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 824,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129956143959097461",
+   "text": "Wrote this a year ago internally, now publishing it outside without any change. I wish we shorted BTC against our long book (HYPE, ZEC, LIT etc) but alas...maybe next time https://t.co/0tkuz809iB"
+  }
+ },
+ {
+  "id": "2129971160297132444",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T16:07:52.000Z",
+  "text": "@blockgraze \"the winning fork is whatever ibit points to\"\n\nProbably yes, and whats remaining of bitcoin's narrative after that?\n\nIt's digital gold but Fink decides who can own it and who gets forked out?",
+  "url": "https://x.com/Fiskantes/status/2129971160297132444",
+  "likes": 17,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 1301,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129962648246927808",
+   "text": "my hot take is I don't think the quantum debate will be particularly contentious\n\nI think fink/brian/the suits will decide on an upgrade that freezes satoshi's coins in some way (maybe miner rewards or whatever) and that'll be that\n\nthe winning fork is whatever ibit points to"
+  }
+ },
+ {
+  "id": "2129973383987126714",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-07T16:16:42.000Z",
+  "text": "Same, moderate bias towards one solution between the two, but don't even want to share which one\n\nAll I will say is that I was vocally on the Bitcoin Core side against Bitcoin Cash and in hindsight I believe I was on the wrong side even though that side won\n\nAnyway, I want BTC to succeed, but I want BTC.D to be much lower than it is now.\n\nCrypto's TAM is currently much larger and more interesting than just \"digital gold\" and the fact everything still correlates so hard with BTC is detrimental to it",
+  "url": "https://x.com/Fiskantes/status/2129973383987126714",
+  "likes": 40,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 4108,
+  "bookmarks": 7,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129968869884252392",
+   "text": "i have a moderate bias for what we should do with satoshi coins and moderate conviction on which side will win. but ill stay out of this debate because the single most important lesson from the 2017 scaling war is that prolonged infighting doesn’t help either side and getting consensus as quickly as possible matters more than which side wins. so i hope the losing side will disagree and commit, or just go launch a contentious fork asap and let the free market decide."
+  }
+ },
+ {
+  "id": "2130045374652154071",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:02:46.000Z",
+  "text": "@blockgraze Hard to compare, I do believe ETH is much less decentralized and immutable, partially because of the DAO hack history",
+  "url": "https://x.com/Fiskantes/status/2130045374652154071",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 147,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129978870358999197",
+   "text": "@Fiskantes did you have this problem with ETH after the DAO hack?"
+  }
+ },
+ {
+  "id": "2130045641950933358",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:03:50.000Z",
+  "text": "@DPGSpurs But it's not worth more than the whole stockmarket",
+  "url": "https://x.com/Fiskantes/status/2130045641950933358",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 58,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129986467652944183",
+   "text": "@Fiskantes This unfortunately does not seem to sink up with reality though. As long as Bitcoin is alive, it will be the dominant force in crypto. \n\nIt’s why gold, despite being in the tech age, is worth more than Amazon, Google and Apple COMBINED."
+  }
+ },
+ {
+  "id": "2130045818002661432",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:04:32.000Z",
+  "text": "@tx_analysor because it turns out that Bitcoin Core are bunch of anti-progress incompetent morons",
+  "url": "https://x.com/Fiskantes/status/2130045818002661432",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 52,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129988616583872549",
+   "text": "@Fiskantes Why do you think you were on the wrong side ?"
+  }
+ },
+ {
+  "id": "2130046891190542680",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:08:47.000Z",
+  "text": "@DPGSpurs I do think that combined marketcap of crypto assets will eventually much bigger than BTC, even though most of them fail\n\nI don't think most of crypto assets failing proves anything, after all they are more akin to startups in this sense, most simply fail\n\nGold and Bitcoin are",
+  "url": "https://x.com/Fiskantes/status/2130046891190542680",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 95,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129991736785240135",
+   "text": "@Fiskantes Interesting read. I guess I would ask you, since Bitcoin Dominance is still over 50% and we have seen over the last 4 years the percentage of coins going closer to zero vs Bitcoin is increasing, not decreasing: Where are you wrong summarized in your opinion?\n\nOf course BTC"
+  }
+ },
+ {
+  "id": "2130048791713566823",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:16:20.000Z",
+  "text": "@DPGSpurs 1.) Nvidia and Jensen - I addressed this in my post on the TSLA example. Yes stocks can trade like memes, doesn't change the fact they have bottom line cashflow\n\n2.) I don't think these details matter as much as the narrative it creates. If you load a huge pile of gold onto a",
+  "url": "https://x.com/Fiskantes/status/2130048791713566823",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 90,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129994244966191320",
+   "text": "@Fiskantes And a few specific things:\n\n1. Distribution matters - Bitcoin is more valuable the more people own it, value it and perceive it as a good asset to own. If I find a way to hack everyone’s bitcoin wallets and steal all of bitcoin, it will trend to zero very quickly. Compare it to a"
+  }
+ },
+ {
+  "id": "2130049870878711916",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-07T21:20:38.000Z",
+  "text": "RT @DegenerateNews: NEW: CASTLE ISLAND PARTNER @nic_carter SAYS CONSENSUS ON SATOSHI'S COINS SEEMS \"MOSTLY ON THE WE'RE NOT GOING TO FREEZE…",
+  "url": "https://x.com/Fiskantes/status/2130049870878711916",
+  "likes": 0,
+  "retweets": 9,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 513,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129993264317059133",
+   "text": "NEW: CASTLE ISLAND PARTNER @nic_carter SAYS CONSENSUS ON SATOSHI'S COINS SEEMS \"MOSTLY ON THE WE'RE NOT GOING TO FREEZE ANYTHING SIDE\" - SUGGESTS A 2M $BTC SELL WALL MAY CHANGE MINDS https://t.co/lvFB48ZDVQ"
+  }
+ },
+ {
+  "id": "2130050794728939963",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:24:18.000Z",
+  "text": "@DPGSpurs Gold doesn't give me pause, its been here for 10k years, its performing mid for a decade, then pumps on crisis/macro events and central bank flows, I may trade it but I don't want to store most of my NAV in yellow bricks, if you want to do so you do you\n\nReal estate is very",
+  "url": "https://x.com/Fiskantes/status/2130050794728939963",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 84,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130048069324689721",
+   "text": "@Fiskantes But gold persisting despite being in the tech age doesn’t give you pause at all in your thinking?\n\nOne would think we’d see it go backwards and companies really gain but hasn’t been the case \n\nReal estate and gold and main sov dwarfs global stock market etc"
+  }
+ },
+ {
+  "id": "2130051243233902788",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:26:05.000Z",
+  "text": "@DPGSpurs No worries, there are many people who keep being passionate about bitcoin being \"digital gold\", I am happy to trade it actively but no longer feel it gives me any edge or justifies being a singnificant allocation in a long term portfolio",
+  "url": "https://x.com/Fiskantes/status/2130051243233902788",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 77,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130000982796845230",
+   "text": "@Fiskantes Apologies for the long write up’s but you said you welcomed questions and criticisms!\n\nAppreciate you putting your thoughts out too / me not agreeing with it doesn’t mean it can’t also be interesting and appreciated"
+  }
+ },
+ {
+  "id": "2130052042626605499",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-07T21:29:16.000Z",
+  "text": "RT @fintechfrank: 18 crypto networks have set post-quantum dates. 11 are aiming for Q1 2027.\n\nIndustry is cooking \n\ncc: @Carlos_Guzman @sla…",
+  "url": "https://x.com/Fiskantes/status/2130052042626605499",
+  "likes": 0,
+  "retweets": 139,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 492,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130032908005937647",
+   "text": "18 crypto networks have set post-quantum dates. 11 are aiming for Q1 2027.\n\nIndustry is cooking \n\ncc: @Carlos_Guzman @slatersanter https://t.co/IemiUn6V9U"
+  }
+ },
+ {
+  "id": "2130052580781023656",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-07T21:31:24.000Z",
+  "text": "Some assets benefit from chaos https://t.co/vrQgkviSi3",
+  "url": "https://x.com/Fiskantes/status/2130052580781023656",
+  "likes": 30,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2418,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130005645835341837",
+   "text": "Hyperliquid just closed it's highest revenue week in history. https://t.co/PfFzWAaMYV"
+  }
+ },
+ {
+  "id": "2130058201441702397",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T21:53:44.000Z",
+  "text": "@thedefivillain about 15k a pop until 2029?",
+  "url": "https://x.com/Fiskantes/status/2130058201441702397",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 567,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130048460808196511",
+   "text": "How low does BTC have to go so that we can get rid of Saylor?\n\nDawg you don't want to know the answer to this question"
+  }
+ },
+ {
+  "id": "2130059619246764182",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-07T21:59:22.000Z",
+  "text": "What if...quantum crypto here and AI breaking math there doesn't really matter and its all just about interest rate hikes and Warsh being perma-hawk?",
+  "url": "https://x.com/Fiskantes/status/2130059619246764182",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 826,
+  "bookmarks": 0
+ },
+ {
+  "id": "2130060596745838764",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "original",
+  "created_at": "2026-12-07T22:03:15.000Z",
+  "text": "What if...quantum crypto breaking here and AI breaking math there doesn't really matter and its all just interest rate hikes and Warsh being perma-hawk?",
+  "url": "https://x.com/Fiskantes/status/2130060596745838764",
+  "likes": 22,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 2625,
+  "bookmarks": 6
+ },
+ {
+  "id": "2130060616127651892",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "quote",
+  "created_at": "2026-12-07T22:03:20.000Z",
+  "text": "https://t.co/FPabpJhYHn",
+  "url": "https://x.com/Fiskantes/status/2130060616127651892",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 781,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129977407272817119",
+   "text": "this is my thesis for the next 12 months:\n\nthe govt has removed its support for equities, Trump no longer jawbones it up with good Iran news etc. + Jensen news was curiously released right after midterms\n\nTrump doesn't mind it going down - every time we sell off he blames the sell-off on the market's lack of belief in the dems and he constantly reinforces this narrative\n\nhe has also bullied the fed into being hawkish\n\nhowever, the economy is also broken and lower prices fixes a lot quickly - resets inflation, resets rates; all while allowing orange man to blame it on the blue wave\n\nDXY pumps too as market sell assets into USD\n\nthis all lines up perfectly to allow the govt to be lender of last resort to select AI companies, take equity stakes and fed to announce QE\n\nthe market pumps into the election, giving republicans their best chance of winning\n\nTrump also secures his legacy as the man who made the markets go up\n\nfin."
+  }
+ },
+ {
+  "id": "2130060973704941977",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T22:04:45.000Z",
+  "text": "@0xjawor Im generally not great at these\n\nBut tldr think only 3 things that matter for crypto are\n\n1. Macro - interest rates\n2. AI trade\n3. Whether chains rollout satisfying PQC",
+  "url": "https://x.com/Fiskantes/status/2130060973704941977",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 87,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129974239461847269",
+   "text": "@Fiskantes I know you won't publish a forecast for next year, but perhaps you could share your general thoughts on the market in 2027? I realise it's probably wishful thinking, but I'm naturally curious to know your thoughts."
+  }
+ },
+ {
+  "id": "2130063042960294316",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T22:12:58.000Z",
+  "text": "@nftmufettisi slightly against seizing satoshi coins",
+  "url": "https://x.com/Fiskantes/status/2130063042960294316",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 439,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129975565541056653",
+   "text": "@Fiskantes curious which side you lean"
+  }
+ },
+ {
+  "id": "2130063227782656393",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-07T22:13:42.000Z",
+  "text": "@nftmufettisi seizing as in burning, \n\njust let the quantum bros try and steal them, if they can do it, they deserve it",
+  "url": "https://x.com/Fiskantes/status/2130063227782656393",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 443,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130063042960294316",
+   "text": "@nftmufettisi slightly against seizing satoshi coins"
+  }
+ }
+]

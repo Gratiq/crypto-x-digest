@@ -1,244 +1,174 @@
-# @toly — посты за 2026-12-07
+# @toly — посты за 2026-12-08
 
-Всего: 32
+Всего: 23
 
-## 2026-12-06 15:01 UTC · репост
+## 2026-12-07 13:40 UTC · пост
 
-RT @ohmartina: a POST-QUANTUM signature can be ~38x BIGGER than the one @solana uses today!
+Jevons paradox https://t.co/FnkZ7DE72Y
 
-ed25519 (what solana uses today): 64 bytes
-ML-…
+❤ 73 · 🔁 4 · 💬 33 · цитат 1 · просмотров 34862  
+https://x.com/toly/status/2129934023753601069
 
-❤ 0 · 🔁 44 · 💬 0 · цитат 0 · просмотров 14441  
-https://x.com/toly/status/2129591970519785743
+## 2026-12-07 13:42 UTC · ответ
 
-## 2026-12-06 15:04 UTC · репост
+@leandirectory +1
 
-RT @elonmusk: True
+❤ 12 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2758  
+https://x.com/toly/status/2129934463631319141
 
-❤ 0 · 🔁 11385 · 💬 0 · цитат 0 · просмотров 4918  
-https://x.com/toly/status/2129592827965481276
+## 2026-12-07 13:45 UTC · ответ
 
-## 2026-12-06 15:11 UTC · цитата
+@wedtm Neon does it for me.
 
-Our quantum https://t.co/nFDysBYCry
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2274  
+https://x.com/toly/status/2129935387456045074
 
-❤ 718 · 🔁 34 · 💬 4 · цитат 17 · просмотров 62496  
-https://x.com/toly/status/2129594492315639916
+## 2026-12-07 13:47 UTC · ответ
 
-## 2026-12-06 15:15 UTC · ответ
+@wedtm Pseudonymous: known to everyone, attributable only after revealed.
 
-@Shilllin Both decreased the price of something that consumers want and won market share by shipping faster and cheaper.  In this house, that’s true heroism https://t.co/yBERhSva8F
+❤ 34 · 🔁 3 · 💬 10 · цитат 4 · просмотров 8116  
+https://x.com/toly/status/2129935850528194865
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2181  
-https://x.com/toly/status/2129595539411059018
+## 2026-12-07 13:48 UTC · ответ
 
-## 2026-12-06 15:59 UTC · ответ
+@wedtm Yea. lol.  I had a gpu already.  I can’t saturate it because qwen can only handle the leaf work.
 
-@Shilllin &gt; undercut a program and stole their developers
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2072  
+https://x.com/toly/status/2129936166560694509
 
-So shipped something cheaper and faster?
+## 2026-12-07 14:06 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1904  
-https://x.com/toly/status/2129606589955080305
+@Rexa302 Yep
 
-## 2026-12-06 16:02 UTC · цитата
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2145  
+https://x.com/toly/status/2129940518394360213
 
-8kb tx SIMD is already in the works too, and vast majority of txs contain only one signature https://t.co/H9xNFJjQNd
+## 2026-12-07 14:26 UTC · цитата
 
-❤ 288 · 🔁 40 · 💬 1 · цитат 8 · просмотров 31898  
-https://x.com/toly/status/2129607314852512053
+👑👑👑 https://t.co/k4FZrndvv3
 
-## 2026-12-06 16:05 UTC · ответ
+❤ 46 · 🔁 6 · 💬 1 · цитат 3 · просмотров 23267  
+https://x.com/toly/status/2129945545515110553
 
-@Shilllin lol
+## 2026-12-07 15:45 UTC · цитата
 
-❤ 1 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2024  
-https://x.com/toly/status/2129608191793410094
+@TheStalwart Class war is anti-Liberal, it’s outside of the big liberal tent of individual rights and liberties https://t.co/MhQHDL7tsP
 
-## 2026-12-06 16:38 UTC · ответ
+❤ 14 · 🔁 1 · 💬 9 · цитат 0 · просмотров 3243  
+https://x.com/toly/status/2129965595672314099
 
-@cavemanloverboy @blueshift Vote txs https://t.co/XsjcK3QLL2
+## 2026-12-07 17:39 UTC · цитата
 
-❤ 28 · 🔁 1 · 💬 3 · цитат 1 · просмотров 3420  
-https://x.com/toly/status/2129616587640754404
+👑👑👑 https://t.co/vvLtfqSI3h
 
-## 2026-12-06 17:46 UTC · цитата
+❤ 91 · 🔁 13 · 💬 1 · цитат 1 · просмотров 24547  
+https://x.com/toly/status/2129994325299958218
 
-Neon managing local qwen agents is pretty 🔥 https://t.co/6msVV9xr6H
+## 2026-12-07 17:43 UTC · репост
 
-❤ 108 · 🔁 6 · 💬 33 · цитат 3 · просмотров 31658  
-https://x.com/toly/status/2129633613952221279
+RT @SimkinStepan: crypto has always been defense tech
 
-## 2026-12-06 19:10 UTC · цитата
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 12643  
+https://x.com/toly/status/2129995336429322733
 
-Based https://t.co/xlpJdxqSnl
+## 2026-12-07 19:45 UTC · цитата
 
-❤ 102 · 🔁 11 · 💬 0 · цитат 5 · просмотров 29470  
-https://x.com/toly/status/2129654845120634918
+🚂🚂🚂 https://t.co/TMbYGbY3g9
 
-## 2026-12-06 19:12 UTC · ответ
+❤ 82 · 🔁 5 · 💬 1 · цитат 1 · просмотров 26498  
+https://x.com/toly/status/2130025952013144509
 
-@garious14 @anza_xyz Bro
+## 2026-12-07 20:59 UTC · репост
 
-https://t.co/n8q9LlaK8t
+RT @vladtenev: Ownership is the best financial education there is.
 
-❤ 23 · 🔁 0 · 💬 7 · цитат 1 · просмотров 3283  
-https://x.com/toly/status/2129655125690175586
+Not a lecture. Not a simulator. A real stake in something you believe i…
 
-## 2026-12-06 19:14 UTC · цитата
+❤ 0 · 🔁 116 · 💬 0 · цитат 0 · просмотров 9669  
+https://x.com/toly/status/2130044594163450107
 
-Toly loves lean https://t.co/8ZKBrkfw7S
+## 2026-12-07 22:39 UTC · репост
 
-❤ 217 · 🔁 25 · 💬 4 · цитат 23 · просмотров 41360  
-https://x.com/toly/status/2129655747311243368
+RT @JeffreyHenryy: Been playing around with the lean client made by @MidTermDev and it is pretty good stuff. Keep it up!
 
-## 2026-12-06 19:15 UTC · ответ
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 10644  
+https://x.com/toly/status/2130069737384431645
 
-@gajesh Proofs https://t.co/n8q9LlaK8t
+## 2026-12-07 22:39 UTC · цитата
 
-❤ 6 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2098  
-https://x.com/toly/status/2129655953440243921
+🧠🧠🧠 https://t.co/tRczOctofL
 
-## 2026-12-06 19:28 UTC · ответ
+❤ 44 · 🔁 5 · 💬 1 · цитат 1 · просмотров 17658  
+https://x.com/toly/status/2130069799883718876
 
-@garious14 @anza_xyz https://t.co/FsEFwjrqVN
+## 2026-12-07 22:45 UTC · цитата
 
-It’s limited value since we can prove bpf won’t escape the boundary between programs and fuse on the fly. 
+It’s actually really challenging to prompt correctly in a way that a human can understand.  
 
-It still can’t beat the hand rolled jit anza shipped
+Find a practical user story: 
 
-❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1960  
-https://x.com/toly/status/2129659297307185646
+* Alice  is long at $30 and Bob is  short and $20, there is a gap in the proofs that both can exit with XYZ funds
 
-## 2026-12-06 19:42 UTC · ответ
+Submit it as an issue. It would massively help.
 
-@gajesh A mix.  I was at $400 per day in neon credits
+❤ 61 · 🔁 4 · 💬 2 · цитат 2 · просмотров 23561  
+https://x.com/toly/status/2130071204459638980
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1918  
-https://x.com/toly/status/2129662824523952519
+## 2026-12-07 22:49 UTC · ответ
 
-## 2026-12-06 19:44 UTC · репост
+Imagine a future where you can tell your trading clanker to only take on chain positions that provably have zero smart contract risk.
 
-RT @danrobinson: I think it’s clear everybody should move off 256-bit ECC as soon as possible
+❤ 14 · 🔁 1 · 💬 0 · цитат 2 · просмотров 3414  
+https://x.com/toly/status/2130072250737103310
 
-That said, I predict that in the next three…
+## 2026-12-07 23:20 UTC · цитата
 
-❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 13137  
-https://x.com/toly/status/2129663252993110037
+I think it’s going to end cheaper for banks to go pqai by just using crypto rails than to update legacy systems. https://t.co/uK8zCocMbD
 
-## 2026-12-06 19:49 UTC · ответ
+❤ 680 · 🔁 76 · 💬 12 · цитат 37 · просмотров 44784  
+https://x.com/toly/status/2130079928741921044
 
-@danrobinson What’s your eta on a qc that could break ECC-384 ?
+## 2026-12-07 23:20 UTC · репост
 
-❤ 19 · 🔁 0 · 💬 10 · цитат 0 · просмотров 4631  
-https://x.com/toly/status/2129664501788406068
+RT @udiWertheimer: this is strong proposal
 
-## 2026-12-06 19:51 UTC · репост
+well done, and well ahead of schedule
 
-RT @benafisch: I want to make this Espresso Systems @EspressoSys  discovery accessible to a broader audience, so I'm going to repeat some v…
+❤ 0 · 🔁 32 · 💬 0 · цитат 0 · просмотров 10693  
+https://x.com/toly/status/2130080081725067355
 
-❤ 0 · 🔁 86 · 💬 0 · цитат 0 · просмотров 13024  
-https://x.com/toly/status/2129665086172340565
+## 2026-12-07 23:23 UTC · цитата
 
-## 2026-12-06 23:53 UTC · цитата
+We’ll have falcon and ml-dsa and sphincs. https://t.co/jVmGkLSs8W
 
-👑👑👑 https://t.co/WjV2kbpDer
+❤ 76 · 🔁 9 · 💬 0 · цитат 4 · просмотров 19371  
+https://x.com/toly/status/2130080765363011655
 
-❤ 115 · 🔁 14 · 💬 1 · цитат 1 · просмотров 19772  
-https://x.com/toly/status/2129725841190109359
+## 2026-12-07 23:48 UTC · репост
 
-## 2026-12-07 00:24 UTC · цитата
+RT @adam3us: SHRINCS and P-521. simpler transition as EC P-521 has same behavior, with SHRINCS as a PQ/AI hardener. https://t.co/9XUVLN9SAm
 
-Based https://t.co/UkUJwwENcL
+❤ 0 · 🔁 200 · 💬 0 · цитат 0 · просмотров 10909  
+https://x.com/toly/status/2130087057624326197
 
-❤ 71 · 🔁 9 · 💬 1 · цитат 3 · просмотров 20767  
-https://x.com/toly/status/2129733649662943663
+## 2026-12-08 00:28 UTC · цитата
 
-## 2026-12-07 00:27 UTC · репост
+🧠🧠🧠 https://t.co/KXOvxtDOZE
 
-RT @RitchieTorres: I am dying of laughter at the moment.
+❤ 32 · 🔁 0 · 💬 0 · цитат 0 · просмотров 7869  
+https://x.com/toly/status/2130097040369877431
 
-❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 10889  
-https://x.com/toly/status/2129734538171728064
+## 2026-12-08 02:05 UTC · цитата
 
-## 2026-12-07 00:34 UTC · цитата
+Sigmoid conjecture is that they will soon run out of conjectures https://t.co/2k8X7Ts8NO
 
-🧠🧠🧠 https://t.co/0QYCyUbF6N
+❤ 40 · 🔁 1 · 💬 0 · цитат 1 · просмотров 18851  
+https://x.com/toly/status/2130121637022552232
 
-❤ 156 · 🔁 4 · 💬 2 · цитат 4 · просмотров 33581  
-https://x.com/toly/status/2129736177247039913
+## 2026-12-08 02:57 UTC · репост
 
-## 2026-12-07 01:53 UTC · репост
+RT @DegenerateNews: 🛡️ NEW: @solana DEVELOPER ACCOUNT @solana_devs SAYS ITS "CONSENSUS AND STANDARD TRANSACTION SIGNATURES DO NOT RELY ON B…
 
-RT @leandirectory: no C left anywhere in the build, and the validator binary still comes out byte for byte the same. serious work from @Lea…
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 10304  
-https://x.com/toly/status/2129756049758707842
-
-## 2026-12-07 02:08 UTC · пост
-
-Ask your clankers to find major issues in what is claimed vs what is proven.  
-
-I think I am close to the succinct fully proven onchain perp DEX.  
-
-https://t.co/n8q9LlaK8t
-
-❤ 96 · 🔁 7 · 💬 6 · цитат 10 · просмотров 20997  
-https://x.com/toly/status/2129759978324197778
-
-## 2026-12-07 02:30 UTC · репост
-
-RT @AdrianBrz_: We used to go to a special website, beg strangers for coding help, and get humiliated for free. https://t.co/IYNWHfNbdo
-
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 9773  
-https://x.com/toly/status/2129765357091205269
-
-## 2026-12-07 02:30 UTC · ответ
-
-@AdrianBrz_ Banger
-
-❤ 11 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1908  
-https://x.com/toly/status/2129765393183154379
-
-## 2026-12-07 03:31 UTC · цитата
-
-👑👑👑 https://t.co/xCe9AaAzVd
-
-❤ 55 · 🔁 5 · 💬 0 · цитат 2 · просмотров 17035  
-https://x.com/toly/status/2129780698114601128
-
-## 2026-12-07 03:34 UTC · цитата
-
-Bank services are going to be slower and more expensive while stables and crypto rails will become cheaper and faster. https://t.co/Pwbppr78Ea
-
-❤ 273 · 🔁 32 · 💬 2 · цитат 4 · просмотров 21148  
-https://x.com/toly/status/2129781614632984852
-
-## 2026-12-07 05:19 UTC · ответ
-
-@zmanian lol
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1385  
-https://x.com/toly/status/2129807870904668261
-
-## 2026-12-07 05:19 UTC · ответ
-
-@avichal Bro
-
-❤ 9 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1549  
-https://x.com/toly/status/2129808015864066419
-
-## 2026-12-07 05:20 UTC · цитата
-
-👑👑👑 https://t.co/Sqp86S3L5A
-
-❤ 76 · 🔁 1 · 💬 0 · цитат 3 · просмотров 13305  
-https://x.com/toly/status/2129808222391579094
-
-## 2026-12-07 05:22 UTC · цитата
-
-We are going to come out on the other side of this with much stronger algorithms and much stronger tools to bulletproof new cryptographic protocols.  Signatures will still increase once a decade or two because hardware will get stronger. https://t.co/Sqp86S3L5A
-
-❤ 254 · 🔁 18 · 💬 3 · цитат 5 · просмотров 18356  
-https://x.com/toly/status/2129808752941703301
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 8384  
+https://x.com/toly/status/2130134616778662269

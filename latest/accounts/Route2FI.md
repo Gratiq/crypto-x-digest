@@ -1,38 +1,57 @@
-# @Route2FI — посты за 2026-12-07
+# @Route2FI — посты за 2026-12-08
 
-Всего: 5
+Всего: 6
 
-## 2026-12-06 10:56 UTC · пост
+## 2026-12-07 10:50 UTC · пост
 
-CME opens in 12 hours, and it's going to gap down around 7-8% from Friday's $48.5k close. Then Wall Street finally gets to react to this whole weekend tomorrow. IMO, the first hour of the ETFs and MSTR tells us a lot about who's still scared and who's buying. Expecting lots of
+Many altcoins got smashed hard on the $BTC move from $60,000 to $41,000. 
 
-❤ 395 · 🔁 5 · 💬 19 · цитат 2 · просмотров 39044  
-https://x.com/Route2FI/status/2129530363567321090
+The drawback is that many of them won't reach their old heights, even though $BTC will eventually reclaim the $60k level.
 
-## 2026-12-06 11:27 UTC · пост
+A limited set of capital in the space (at least for now), but an increasing number of altcoins to spread that capital out on. 
 
-If your crypto portfolio froze for 1 year and you couldn't touch it, would you be ok with what you hold rn? Good conviction test, tbh.
+Stick to fundamentally good coins.
 
-❤ 271 · 🔁 1 · 💬 29 · цитат 2 · просмотров 27837  
-https://x.com/Route2FI/status/2129538266781110471
+❤ 293 · 🔁 7 · 💬 31 · цитат 2 · просмотров 29610  
+https://x.com/Route2FI/status/2129891413852627311
 
-## 2026-12-06 11:35 UTC · ответ
+## 2026-12-07 12:13 UTC · ответ
 
-@palrestad Good 🔥
+@blancxbt well done
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 314  
-https://x.com/Route2FI/status/2129540178117013953
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 510  
+https://x.com/Route2FI/status/2129912064122540512
 
-## 2026-12-06 12:15 UTC · ответ
+## 2026-12-07 14:59 UTC · цитата
 
-@TangTrades Good one. It is hard to think for 15 years though. This industry changes a lot on a monthly basis
+Stock Drop from Nansen is now open to everyone.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 644  
-https://x.com/Route2FI/status/2129550332640325842
+Basically how it works is that you trade in their mobile app and get paid in tokenized stocks based on the fees you pay. Like eg. receiving Nvidia, Antrophic, Tesla, Apple++
 
-## 2026-12-06 17:27 UTC · ответ
+I participated in week 1 and the first drop is tomorrow. https://t.co/m6ZRkyQPim https://t.co/1ZMBwyIouj
 
-@blancxbt @avgcryptoguy relax faggot cats
+❤ 273 · 🔁 3 · 💬 7 · цитат 0 · просмотров 23166  
+https://x.com/Route2FI/status/2129954043476795569
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 172  
-https://x.com/Route2FI/status/2129628701188825559
+## 2026-12-07 15:06 UTC · ответ
+
+@GianTheRios 💪🔥
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 132  
+https://x.com/Route2FI/status/2129955658053357723
+
+## 2026-12-07 21:19 UTC · пост
+
+The 3 horsemen $HYPE, $LIT and $ZEC are showing some weakness here. 
+
+Several reasons, but IMO it is because people have been hiding in these coins while $BTC has been downtrending. Now that $BTC is at the $40k level, many people have seen value and likely rotated parts into
+
+❤ 356 · 🔁 10 · 💬 21 · цитат 3 · просмотров 46861  
+https://x.com/Route2FI/status/2130049459404800478
+
+## 2026-12-07 21:36 UTC · ответ
+
+@Skylinee 👀
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 692  
+https://x.com/Route2FI/status/2130053813902159998

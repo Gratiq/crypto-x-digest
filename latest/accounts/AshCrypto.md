@@ -1,133 +1,135 @@
-# @AshCrypto — посты за 2026-12-07
+# @AshCrypto — посты за 2026-12-08
 
-Всего: 15
+Всего: 14
 
-## 2026-12-06 07:30 UTC · пост
+## 2026-12-07 07:56 UTC · пост
 
-We are officially back.
+Early Bitcoin investor and Gemini co-founder Winklevoss says the solution to Bitcoin's quantum threat already exists.
 
-Yale and NYU researchers have “successfully sent a quantum-proof Bitcoin transaction”.
+"Bitcoin is software, it can be upgraded at any time."
 
-A new breakthrough shows BTC transactions can use quantum-resistant signatures in under 20 seconds without changing Bitcoin's existing network.
+Another reason to stay bullish 🚀 https://t.co/joFDX9HX4s
 
-Send everything higher.
+❤ 1189 · 🔁 130 · 💬 116 · цитат 7 · просмотров 80544  
+https://x.com/AshCrypto/status/2129847559632171465
 
-❤ 8293 · 🔁 1389 · 💬 388 · цитат 137 · просмотров 465587  
-https://x.com/AshCrypto/status/2129478559643340804
+## 2026-12-07 08:59 UTC · пост
 
-## 2026-12-06 08:14 UTC · пост
+Tesla's earnings report is coming out on Jan 27, 2027.
 
-BREAKING: Elon Musk agrees that Bitcoin is “EXTREMELY SAFE.” https://t.co/ukzEMqaRip
+With the amount of Bitcoin bullposting Elon is doing right now, imagine if Tesla actually bought some.
 
-❤ 2320 · 🔁 246 · 💬 130 · цитат 10 · просмотров 99833  
-https://x.com/AshCrypto/status/2129489655024529625
+It would be absolute fireworks.
 
-## 2026-12-06 09:10 UTC · цитата
+❤ 694 · 🔁 40 · 💬 78 · цитат 7 · просмотров 75215  
+https://x.com/AshCrypto/status/2129863373445804453
 
-BREAKING: Quantum-safe Bitcoin transactions are now appearing live on-chain in blocks mined by major Bitcoin mining pools like AntPool, Foundry USA and F2Pool. 
+## 2026-12-07 10:00 UTC · пост
 
-Bitcoin is quietly upgrading for the quantum era. https://t.co/Wo8YgGYJIf https://t.co/Pfx8lbkDFi
+🔥THIS IS MASSIVE
 
-❤ 2412 · 🔁 375 · 💬 129 · цитат 33 · просмотров 133560  
-https://x.com/AshCrypto/status/2129503730085306786
+Large whales have bought $5.4 Billion worth of BTC in the first 5 days of December.
 
-## 2026-12-06 10:40 UTC · пост
+Big money is buying the fear. https://t.co/9Jxtjwsvz3
 
-Bitcoin is back above $45,000.
+❤ 2105 · 🔁 265 · 💬 177 · цитат 25 · просмотров 127809  
+https://x.com/AshCrypto/status/2129878829598679135
 
-It's now up +$4,000 (10.16%) from the yearly low of $40,851. https://t.co/QRy0ueJVPc
+## 2026-12-07 11:34 UTC · пост
 
-❤ 1913 · 🔁 200 · 💬 221 · цитат 32 · просмотров 118401  
-https://x.com/AshCrypto/status/2129526501511209393
+BREAKING: XRP Ledger has successfully tested quantum-resistant signatures on its test network without any downtime.  
 
-## 2026-12-06 12:21 UTC · цитата
+$XRP is getting quantum-ready. https://t.co/ToRJLOtYeM
 
-BREAKING: Ben Fisch, CEO of Espresso Systems, says 99.6% of Bitcoin’s value could be moved to quantum-safe addresses in just 64 days.
+❤ 3703 · 🔁 428 · 💬 137 · цитат 32 · просмотров 141120  
+https://x.com/AshCrypto/status/2129902308091900062
 
-And it would take up only 25% of Bitcoin’s daily transaction capacity.
+## 2026-12-07 12:56 UTC · пост
 
-The future looks good for BTC. https://t.co/Pfx8lbkDFi
+BREAKING: 🇺🇸 Michael Saylor's Strategy has bought $23.4 Million worth of Bitcoin.
 
-❤ 1707 · 🔁 242 · 💬 98 · цитат 18 · просмотров 103021  
-https://x.com/AshCrypto/status/2129551904749609147
+He is buying the quantum FUD. https://t.co/63ZCYaFuU6
 
-## 2026-12-06 12:36 UTC · пост
+❤ 2363 · 🔁 218 · 💬 156 · цитат 19 · просмотров 99836  
+https://x.com/AshCrypto/status/2129923033875816461
 
-BTC just broke $46,000 after news that 99.6% of Bitcoin value could move to quantum-safe addresses in 64 days. https://t.co/iLn4oxuD00
+## 2026-12-07 13:34 UTC · пост
 
-❤ 4424 · 🔁 475 · 💬 305 · цитат 54 · просмотров 212688  
-https://x.com/AshCrypto/status/2129555559305400381
+BREAKING: Tom Lee's BitMine bought $12.58 MILLION worth of $ETH, bringing its total holdings to $8.9 BILLION.
 
-## 2026-12-06 12:53 UTC · пост
+Ethereum's biggest bull continues to buy the dip. https://t.co/9Pgeadxd31
 
-Bitcoin reclaims $47,000 
-ETH moving towards $1,450 
+❤ 2388 · 🔁 218 · 💬 127 · цитат 20 · просмотров 114565  
+https://x.com/AshCrypto/status/2129932605915320460
 
-$100 million shorts liquidated in 15 minutes. https://t.co/NXoYyf84lV
+## 2026-12-07 14:32 UTC · пост
 
-❤ 1788 · 🔁 168 · 💬 175 · цитат 23 · просмотров 104215  
-https://x.com/AshCrypto/status/2129559824346259467
+BREAKING: $1.5 BILLION worth of Bitcoin has been moved out of quantum-vulnerable addresses over the past 30 days, the highest amount since 2013.
 
-## 2026-12-06 13:37 UTC · пост
+OGs are getting ready for a quantum-safe future. https://t.co/F3nc2MY7PF
 
-Saylor hints at buying more Bitcoin 🚀 https://t.co/M03xjAqNTn
+❤ 736 · 🔁 68 · 💬 61 · цитат 5 · просмотров 66260  
+https://x.com/AshCrypto/status/2129947224381800940
 
-❤ 1733 · 🔁 130 · 💬 146 · цитат 5 · просмотров 88578  
-https://x.com/AshCrypto/status/2129570958008541682
+## 2026-12-07 15:35 UTC · пост
 
-## 2026-12-06 15:21 UTC · пост
+BREAKING: 🇺🇸 BlackRock, Strategy, Coinbase and Fidelity are backing the upgrade that makes Bitcoin quantum-proof. https://t.co/XBIumHcmJa
 
-BREAKING: 🇺🇸 President Trump wants Fed to deliver a “massive” rate cut. https://t.co/97yRIZyfTc
+❤ 2745 · 🔁 366 · 💬 106 · цитат 13 · просмотров 99108  
+https://x.com/AshCrypto/status/2129962966716199341
 
-❤ 31 · 🔁 4 · 💬 2 · цитат 0 · просмотров 41084  
-https://x.com/AshCrypto/status/2129597004221403514
+## 2026-12-07 16:03 UTC · пост
 
-## 2026-12-06 15:22 UTC · пост
+Bitcoin Dominance recorded its lowest weekly close in nearly 2 years.  
 
-BREAKING: 🇺🇸 President Trump wants Fed to deliver a “GIANT” rate cut. https://t.co/WLDNJSuhFc
+Meanwhile, Altcoin Dominance closed at its highest level in 2 years.
 
-❤ 1683 · 🔁 184 · 💬 152 · цитат 16 · просмотров 92876  
-https://x.com/AshCrypto/status/2129597252263960626
+Good for Alts 🚀 https://t.co/yEyOgm7YAL
 
-## 2026-12-06 17:07 UTC · пост
+❤ 1109 · 🔁 139 · 💬 136 · цитат 9 · просмотров 79016  
+https://x.com/AshCrypto/status/2129970038392451246
 
-BREAKING: 🇺🇸 The US stock market will start trading 23 hours a day from tomorrow. https://t.co/2GgNLrpWTV
+## 2026-12-07 17:43 UTC · ответ
 
-❤ 3554 · 🔁 271 · 💬 154 · цитат 28 · просмотров 178544  
-https://x.com/AshCrypto/status/2129623816045535360
+@BullTheoryio What the fuck
 
-## 2026-12-06 18:21 UTC · пост
+❤ 34 · 🔁 1 · 💬 2 · цитат 0 · просмотров 6519  
+https://x.com/AshCrypto/status/2129995212789526799
 
-Bitcoin broke out of the downtrend that caused a 30% crash in 3 days.  
+## 2026-12-07 17:44 UTC · пост
 
-First sign of relief after so much pain. https://t.co/LkBSt22U38
+BREAKING: CZ says he has been buying Bitcoin almost daily over the past month and has now run out of stablecoins.
 
-❤ 2090 · 🔁 197 · 💬 222 · цитат 10 · просмотров 115563  
-https://x.com/AshCrypto/status/2129642317510537314
+He is all in 🚀 https://t.co/Jvbspt1YEA
 
-## 2026-12-07 04:59 UTC · пост
+❤ 2267 · 🔁 176 · 💬 166 · цитат 15 · просмотров 92506  
+https://x.com/AshCrypto/status/2129995354410283451
 
-Every dip from here will be a chance to position yourself before the market goes parabolic.
+## 2026-12-07 18:42 UTC · пост
 
-❤ 450 · 🔁 36 · 💬 91 · цитат 6 · просмотров 44600  
-https://x.com/AshCrypto/status/2129802886020575371
+BREAKING: 🇺🇸 Fed's 25 bps rate hike for this week is now confirmed. https://t.co/VErcVgpbxP
 
-## 2026-12-07 06:12 UTC · пост
+❤ 1584 · 🔁 137 · 💬 169 · цитат 14 · просмотров 146525  
+https://x.com/AshCrypto/status/2130010156780150961
 
-Bitcoin is back above $48,000
+## 2026-12-07 19:50 UTC · пост
 
-ETH is moving towards $1,500 https://t.co/gvvR8Ze16p
+Every 4 years, Bitcoin is declared dead.
 
-❤ 1033 · 🔁 87 · 💬 104 · цитат 13 · просмотров 49663  
-https://x.com/AshCrypto/status/2129821317549674613
+A major FUD appears, people panic sell, bears come out of their momma's basement, and the media starts calling for $0.
 
-## 2026-12-07 07:07 UTC · пост
+This has already happened 4 times, and now we are seeing it for the 5th time.
 
-Quantum FUD is officially dead.
+And every time this ends with Bitcoin hitting a new ATH, and I'm sure we'll see this again.
 
-Elon Musk says Bitcoin has plenty of time to upgrade its cryptography, there is no need to panic, and Bitcoin will be fine. 
+❤ 845 · 🔁 75 · 💬 104 · цитат 3 · просмотров 71846  
+https://x.com/AshCrypto/status/2130027286040817741
 
-This is absolutely massive. https://t.co/dgNu1U8Sbq
+## 2026-12-08 05:15 UTC · пост
 
-❤ 405 · 🔁 53 · 💬 53 · цитат 8 · просмотров 31968  
-https://x.com/AshCrypto/status/2129835096182239440
+🚨BREAKING: BlackRock and other ETFs have bought $214 million worth of Bitcoin.
+
+Institutions are buying the quantum FUD dip. https://t.co/2vsAapDGy8
+
+❤ 1125 · 🔁 111 · 💬 125 · цитат 21 · просмотров 58585  
+https://x.com/AshCrypto/status/2130169480487878734

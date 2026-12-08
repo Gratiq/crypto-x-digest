@@ -1,170 +1,236 @@
-# @a1lon9 — посты за 2026-12-07
+# @a1lon9 — посты за 2026-12-08
 
-Всего: 21
+Всего: 27
 
-## 2026-12-06 14:40 UTC · репост
+## 2026-12-07 11:05 UTC · репост
 
-RT @lbexplorer: New ATH for daily perp traders on Pump app
+RT @mickeymantled: Callout rewards are literally the craziest user reward feature I’ve ever seen in crypto 
 
-More and more traders are moving to social trading apps. No surprise when good…
+No other company is paying out…
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 20112  
-https://x.com/a1lon9/status/2129586740365292021
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 20499  
+https://x.com/a1lon9/status/2129895016269283563
 
-## 2026-12-06 14:44 UTC · цитата
+## 2026-12-07 11:07 UTC · репост
 
-Many new perps traders are joining the Pumpfun app to take advantage of the Callout Rewards boost that runs for the next week.
+RT @Dior100x: Nice.
 
-Competition for the $1M daily rewards pool is still low since the number of traders, while growing fast, is still small in the grand scheme of things. https://t.co/XWOBvx2aaS
+Now I Need to lock in for a max reward payout in this 1m double xp week https://t.co/59K8hYdFf4
 
-❤ 330 · 🔁 18 · 💬 178 · цитат 13 · просмотров 40059  
-https://x.com/a1lon9/status/2129587901906207178
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 17805  
+https://x.com/a1lon9/status/2129895607481328128
 
-## 2026-12-06 16:22 UTC · ответ
+## 2026-12-07 11:08 UTC · репост
 
-@harrypauldavies neets love this one simple trick
+RT @winallday_: wow 
 
-❤ 150 · 🔁 10 · 💬 55 · цитат 8 · просмотров 11210  
-https://x.com/a1lon9/status/2129612368317669624
+december has been a dream
 
-## 2026-12-06 17:20 UTC · репост
+less than a week since i locked fully back in the trenches. yes, i’m aware that im already…
 
-RT @Pumpfun: Pumpfun is one of the fastest growing Hyperliquid builder codes, currently sitting at #3 for 7D volume https://t.co/335DZhzdtD
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 19338  
+https://x.com/a1lon9/status/2129895739929108689
 
-❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 11997  
-https://x.com/a1lon9/status/2129627067805499744
+## 2026-12-07 11:08 UTC · репост
 
-## 2026-12-06 17:38 UTC · цитата
+RT @poe_real69: The daily stimmy just hit 🔥@Pumpfun https://t.co/ynPlQYj2zu
 
-It took just 9 days to go from $1B in volume to $2B
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 18738  
+https://x.com/a1lon9/status/2129895848213434573
 
-Good milestones while we focus on building the best and most rewarding perps experience for web &amp; mobile! https://t.co/pembXp71aG
+## 2026-12-07 11:12 UTC · репост
 
-❤ 399 · 🔁 32 · 💬 160 · цитат 7 · просмотров 38465  
-https://x.com/a1lon9/status/2129631672069128664
+RT @zilxbt: how can you dislike @pumpfun
 
-## 2026-12-06 22:00 UTC · репост
+there has never been a company giving this much back to traders https://t.co/2egHsZBkhU
 
-RT @hdegroott: Daily callout rewards are in. 
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 19335  
+https://x.com/a1lon9/status/2129896906390487300
 
-Pretty sick you can trade memes, stocks, perps, prediction markets etc all in one app and ge…
+## 2026-12-07 11:13 UTC · репост
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 16593  
-https://x.com/a1lon9/status/2129697619324633504
+RT @KayTheDoc: you can hate it all you want but Pumpfun injecting 40-50M dollars in the trenches at the bottom of the bear is a goated move…
 
-## 2026-12-06 22:02 UTC · репост
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 19511  
+https://x.com/a1lon9/status/2129897033293250864
 
-RT @thatweb3gee: My first four figure Win from callouts on @Pumpfun ~ +2.4k 
+## 2026-12-07 11:19 UTC · репост
 
-I was literally crashing out earlier today but God did. Thank…
+RT @Saint_pablo123: i think if it wasn't for pumpfun call out rewards alot of big traders woulda logged off by now since its painfull to tr…
 
-❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 16778  
-https://x.com/a1lon9/status/2129698134775513464
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 20773  
+https://x.com/a1lon9/status/2129898484648022038
 
-## 2026-12-06 22:03 UTC · ответ
+## 2026-12-07 14:56 UTC · репост
 
-@thatweb3gee @Pumpfun congrats!
+RT @Latuche95: Made 8.5k$ trading yesterday
 
-❤ 68 · 🔁 0 · 💬 28 · цитат 1 · просмотров 4076  
-https://x.com/a1lon9/status/2129698150944592331
+And an additional 1,761$ for calling one 40x.
 
-## 2026-12-06 22:05 UTC · репост
+Thank you @Pumpfun https://t.co/D7JsndAiNf
 
-RT @Connoreo: SHEEEEESH https://t.co/BuE9qRppqP
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 19562  
+https://x.com/a1lon9/status/2129953316708688129
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 16764  
-https://x.com/a1lon9/status/2129698853385310558
+## 2026-12-07 15:19 UTC · репост
 
-## 2026-12-06 22:08 UTC · репост
+RT @gumsays: Pump perps volume is exploding, showing once again people want access to everything
 
-RT @OLedsed: even if you aren't getting that many callout rewards you are underestimating the amount of money that normally would not get c…
+I don't trade on mobile on Hyperliquid bu…
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 17179  
-https://x.com/a1lon9/status/2129699406030987704
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 19394  
+https://x.com/a1lon9/status/2129958934605705552
 
-## 2026-12-06 22:16 UTC · репост
+## 2026-12-07 15:19 UTC · ответ
 
-RT @SoloFNF: Got paid 4.5k today if you’re still not using @Pumpfun app until this day you really hate money.
+@gumsays You can also trade perps via the pump fun website if you prefer that! It’s not just mobile
 
-Its christmas everyday at @P…
+❤ 79 · 🔁 2 · 💬 42 · цитат 0 · просмотров 5457  
+https://x.com/a1lon9/status/2129959033759220183
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 17433  
-https://x.com/a1lon9/status/2129701516105937258
+## 2026-12-07 15:25 UTC · репост
 
-## 2026-12-06 22:39 UTC · пост
+RT @PumpfunEco: Callers of Starknet tokens earned over $81,000 in Callout Rewards yesterday! https://t.co/AMrtqKB2mq
 
-Another $1,000,000 has just been paid out in Callout Rewards.
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 18540  
+https://x.com/a1lon9/status/2129960373457465672
 
-Today, over 2,100 people who each have less than 250 trader followers averaged $85 each in earnings.
+## 2026-12-07 16:31 UTC · репост
 
-Over 1,300 people with less than 100 trader followers averaged $95 each.
+RT @ieatjeets: name one other company in crypto that:
 
-Over 800 people with less than 50 trader
+• pays its users $1,000,000 A DAY in callout rewards
+• has bought back + burned $480…
 
-❤ 534 · 🔁 44 · 💬 271 · цитат 17 · просмотров 50454  
-https://x.com/a1lon9/status/2129707416010756305
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 19002  
+https://x.com/a1lon9/status/2129977143442452780
 
-## 2026-12-06 22:40 UTC · репост
+## 2026-12-07 17:50 UTC · ответ
 
-RT @PumpfunEco: JUST IN: 225 traders earned over $500 each from today’s Callout Rewards payout! https://t.co/DFBbNCTz68
+@degengamblah appreciate the honesty
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 15867  
-https://x.com/a1lon9/status/2129707624761287150
+we're doing a lot of work behind the scenes onboarding wise, but the road ahead is very long
 
-## 2026-12-06 22:40 UTC · цитата
+growing the pie will take time but I'm confident our team has what it takes to continue this ecosystem's generational run.
 
-@PumpfunEco https://t.co/mY0wGRFhp1
+❤ 129 · 🔁 9 · 💬 50 · цитат 0 · просмотров 9813  
+https://x.com/a1lon9/status/2129996933976526863
 
-❤ 31 · 🔁 0 · 💬 13 · цитат 0 · просмотров 4565  
-https://x.com/a1lon9/status/2129707646169002124
+## 2026-12-07 17:54 UTC · цитата
 
-## 2026-12-06 22:40 UTC · цитата
+Very impressed with the activity on Starknet over the past few days.
 
-https://t.co/MoDRRCqhUq
+Callers of Starknet tokens on the Pumpfun app earned over $80,000 in Callout Rewards yesterday, more than callers of tokens on BNB, Robinhood, Base, and Ethereum combined.
 
-❤ 38 · 🔁 1 · 💬 22 · цитат 0 · просмотров 6524  
-https://x.com/a1lon9/status/2129707667392532731
+It seems that people enjoy the https://t.co/CwJrSTinsX
 
-## 2026-12-06 22:43 UTC · ответ
+❤ 481 · 🔁 73 · 💬 182 · цитат 20 · просмотров 50746  
+https://x.com/a1lon9/status/2129998034373140877
 
-@rorkesol nice!
+## 2026-12-07 17:54 UTC · репост
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2690  
-https://x.com/a1lon9/status/2129708304251416869
+RT @Starknet: Starknet has landed on @Pumpfun.
 
-## 2026-12-06 22:43 UTC · ответ
+Starknet coins are now tradeable right inside the Pumpfun app, funded from your existing US…
 
-@TrollFatherX gg
+❤ 0 · 🔁 102 · 💬 0 · цитат 0 · просмотров 17404  
+https://x.com/a1lon9/status/2129998044464845306
 
-❤ 10 · 🔁 1 · 💬 10 · цитат 1 · просмотров 3351  
-https://x.com/a1lon9/status/2129708331975786982
+## 2026-12-07 17:56 UTC · ответ
 
-## 2026-12-06 22:54 UTC · ответ
+@Starknet @Pumpfun post quantum is the new triple platinum
 
-@traderbepis most of the fees generated by the pumpfun app go towards funding callout rewards (with the rest of it going to referral rewards), so the bigger the pumpfun app grows, the bigger callout rewards will be
+❤ 142 · 🔁 12 · 💬 56 · цитат 13 · просмотров 9714  
+https://x.com/a1lon9/status/2129998425726804185
 
-❤ 11 · 🔁 0 · 💬 9 · цитат 0 · просмотров 3097  
-https://x.com/a1lon9/status/2129710990313042121
+## 2026-12-07 18:10 UTC · ответ
 
-## 2026-12-06 22:54 UTC · ответ
+@EliBenSasson 👀
 
-@Pattyice @PattyIceWife does he get you anything nice with these or?
+❤ 36 · 🔁 0 · 💬 19 · цитат 0 · просмотров 3987  
+https://x.com/a1lon9/status/2130002019364536747
 
-❤ 28 · 🔁 0 · 💬 16 · цитат 0 · просмотров 4358  
-https://x.com/a1lon9/status/2129711076304707584
+## 2026-12-07 18:10 UTC · репост
 
-## 2026-12-06 22:54 UTC · ответ
+RT @EliBenSasson: @a1lon9 https://t.co/HxZN5NouH9
 
-@sadcrissy @Pumpfun https://t.co/lRH2mMYnxI
+❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 17804  
+https://x.com/a1lon9/status/2130002026289578409
 
-❤ 24 · 🔁 0 · 💬 16 · цитат 0 · просмотров 3697  
-https://x.com/a1lon9/status/2129711181049040961
+## 2026-12-07 18:46 UTC · репост
 
-## 2026-12-06 23:08 UTC · репост
+RT @Sterling_hl: Congrats to the Pump team!
 
-RT @Pumpfun: “Make your followers money is the method” 
+Hyperliquid
 
-Real.
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 18595  
+https://x.com/a1lon9/status/2130011069565555083
 
-❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 9749  
-https://x.com/a1lon9/status/2129714611083743677
+## 2026-12-07 19:30 UTC · репост
+
+RT @Bucciboss: Tyler pulled in $7K in Pumpfun call-out rewards after calling a memecoin that ran from $300k to $1.5m:
+
+"I really thought I…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 18053  
+https://x.com/a1lon9/status/2130022046558282208
+
+## 2026-12-07 19:30 UTC · ответ
+
+@Bucciboss nice!
+
+❤ 47 · 🔁 0 · 💬 19 · цитат 0 · просмотров 4016  
+https://x.com/a1lon9/status/2130022056632754567
+
+## 2026-12-07 20:19 UTC · репост
+
+RT @Flowslikeosmo: It took less than 1 month for @Pumpfun to 10x its perps trading volume ($100M to $1.2B)
+
+There is a strong case to be ma…
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 17834  
+https://x.com/a1lon9/status/2130034504521896222
+
+## 2026-12-07 22:24 UTC · репост
+
+RT @sapijiju: https://t.co/qbv2f3wpkr
+
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 15397  
+https://x.com/a1lon9/status/2130066036561170478
+
+## 2026-12-07 22:25 UTC · репост
+
+RT @Pumpfun: More NEW perps features on the Pumpfun app! 
+
+- Scale into a price range with up to 20 limit orders
+- Drag your take profit an…
+
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 10015  
+https://x.com/a1lon9/status/2130066203779715543
+
+## 2026-12-07 22:51 UTC · репост
+
+RT @OxxyBase: Most of yall love to complain and blame @pumpfun and the team but the truth is they’re doing way more to improve the space th…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 16067  
+https://x.com/a1lon9/status/2130072612147765593
+
+## 2026-12-07 22:53 UTC · репост
+
+RT @xbrazilzz: Happy to announce that I'll be moving my social trading @Pumpfun 
+
+After a long time trading on other platforms, decided to…
+
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 15820  
+https://x.com/a1lon9/status/2130073137924464848
+
+## 2026-12-07 22:56 UTC · цитата
+
+We've been working hard to give you the best possible experience for trading perps on mobile, and that's echoed in the tens of updates we've shipped recently
+
+Aside from making your perps experience better every day, we're paying out boosted rewards for all eligible perps callouts via Pumpfun every day.
+
+If you trade perps, you're doing yourself a disservice by not being on Pumpfun.
+
+❤ 303 · 🔁 25 · 💬 151 · цитат 5 · просмотров 32874  
+https://x.com/a1lon9/status/2130074040811344192

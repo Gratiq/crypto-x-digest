@@ -1,172 +1,272 @@
 [
  {
-  "id": "2129648648686616670",
+  "id": "2129996372363645402",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-07T17:48:03.000Z",
+  "text": "RT @ezrajsolo: https://t.co/IgmCpTP9sS",
+  "url": "https://x.com/NotChaseColeman/status/2129996372363645402",
+  "likes": 0,
+  "retweets": 1512,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 657,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129966149530173835",
+   "text": "https://t.co/IgmCpTP9sS https://t.co/LGza8en5lq"
+  }
+ },
+ {
+  "id": "2130043141881233831",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-07T20:53:53.000Z",
+  "text": "RT @floordotsupply: big week",
+  "url": "https://x.com/NotChaseColeman/status/2130043141881233831",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 625,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129956812342366395",
+   "text": "big week"
+  }
+ },
+ {
+  "id": "2130117931036184614",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "original",
-  "created_at": "2026-12-06T18:46:19.000Z",
-  "text": "Study 'Market Cap Milestone Payouts,' the bonding curve reversed, and what that means for charts as @floordotsupply rolls out. https://t.co/0xJlNcHC8X",
-  "url": "https://x.com/NotChaseColeman/status/2129648648686616670",
-  "likes": 16,
-  "retweets": 4,
-  "replies": 5,
-  "quotes": 0,
-  "impressions": 1484,
-  "bookmarks": 4
- },
- {
-  "id": "2129652644826259543",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-06T19:02:12.000Z",
-  "text": "@Antmanonsol @floordotsupply New paradigm",
-  "url": "https://x.com/NotChaseColeman/status/2129652644826259543",
-  "likes": 3,
+  "created_at": "2026-12-08T01:51:05.000Z",
+  "text": "The bonding curve and bundling are dead.",
+  "url": "https://x.com/NotChaseColeman/status/2130117931036184614",
+  "likes": 19,
   "retweets": 0,
-  "replies": 0,
+  "replies": 8,
   "quotes": 0,
-  "impressions": 107,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129652539683676379",
-   "text": "@NotChaseColeman @floordotsupply Game changer for projects with multi million or billion MC runners in mind"
-  }
+  "impressions": 1721,
+  "bookmarks": 2
  },
  {
-  "id": "2129663398921097579",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "retweet",
-  "created_at": "2026-12-06T19:44:56.000Z",
-  "text": "RT @saylor: https://t.co/zKcnU1w0sc",
-  "url": "https://x.com/NotChaseColeman/status/2129663398921097579",
-  "likes": 0,
-  "retweets": 1260,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 487,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129651315781316977",
-   "text": "https://t.co/zKcnU1w0sc"
-  }
- },
- {
-  "id": "2129664328068423704",
+  "id": "2130119963143012591",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "reply",
-  "created_at": "2026-12-06T19:48:37.000Z",
-  "text": "@ganel88 @floordotsupply :)",
-  "url": "https://x.com/NotChaseColeman/status/2129664328068423704",
+  "created_at": "2026-12-08T01:59:09.000Z",
+  "text": "@yishanyugong big week",
+  "url": "https://x.com/NotChaseColeman/status/2130119963143012591",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 98,
+  "impressions": 103,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2129664099063632275",
-   "text": "@NotChaseColeman @floordotsupply This is gonna be interesting"
+   "id": "2130118790574948384",
+   "text": "@NotChaseColeman big week"
   }
  },
  {
-  "id": "2129664755883549146",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "retweet",
-  "created_at": "2026-12-06T19:50:19.000Z",
-  "text": "RT @CryptoDOOM5: Hearing things",
-  "url": "https://x.com/NotChaseColeman/status/2129664755883549146",
-  "likes": 0,
-  "retweets": 1,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 669,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129664027358081291",
-   "text": "Hearing things https://t.co/evTv4BIFpm"
-  }
- },
- {
-  "id": "2129710430155309229",
+  "id": "2130133920725508555",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "reply",
-  "created_at": "2026-12-06T22:51:49.000Z",
-  "text": "@spicypsychox @floordotsupply Que linda",
-  "url": "https://x.com/NotChaseColeman/status/2129710430155309229",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 69,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129708780011372698",
-   "text": "@NotChaseColeman @floordotsupply Que lindo"
-  }
- },
- {
-  "id": "2129781260125970723",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "retweet",
-  "created_at": "2026-12-07T03:33:16.000Z",
-  "text": "RT @neox1305: My S tier list of coins and products I actually believe in. Quick breakdown of the products and why\n\n1/ GameGains. the first…",
-  "url": "https://x.com/NotChaseColeman/status/2129781260125970723",
-  "likes": 0,
-  "retweets": 3,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 533,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129780045354856605",
-   "text": "My S tier list of coins and products I actually believe in. Quick breakdown of the products and why\n\n1/ GameGains. the first in-game assets exchange. You can trade the price moves of CS2 skins, cases, the CS2 index and OSRS items, long or short, without buying or holding the https://t.co/OdEKFUcLT9"
-  }
- },
- {
-  "id": "2129781367416275416",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-07T03:33:42.000Z",
-  "text": "@neox1305 New paradigm",
-  "url": "https://x.com/NotChaseColeman/status/2129781367416275416",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 83,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129780045354856605",
-   "text": "My S tier list of coins and products I actually believe in. Quick breakdown of the products and why\n\n1/ GameGains. the first in-game assets exchange. You can trade the price moves of CS2 skins, cases, the CS2 index and OSRS items, long or short, without buying or holding the https://t.co/OdEKFUcLT9"
-  }
- },
- {
-  "id": "2129829802102116826",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "original",
-  "created_at": "2026-12-07T06:46:09.000Z",
-  "text": "big week",
-  "url": "https://x.com/NotChaseColeman/status/2129829802102116826",
-  "likes": 3,
+  "created_at": "2026-12-08T02:54:37.000Z",
+  "text": "@yishanyugong @iAmNihaoCat @mihaopfps Hold my beer",
+  "url": "https://x.com/NotChaseColeman/status/2130133920725508555",
+  "likes": 1,
   "retweets": 0,
   "replies": 1,
   "quotes": 0,
-  "impressions": 708,
+  "impressions": 55,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130132904772805111",
+   "text": ""
+  }
+ },
+ {
+  "id": "2130141178746003740",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T03:23:27.000Z",
+  "text": "@frankdegods 100% guaranteed that most of your followers dk who Adam Back is (im not one of them)",
+  "url": "https://x.com/NotChaseColeman/status/2130141178746003740",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 413,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130138500544725266",
+   "text": "damn bro is really old https://t.co/vhMtTBocgb"
+  }
+ },
+ {
+  "id": "2130142181188932061",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T03:27:26.000Z",
+  "text": "@GlitchyMagic_ Floor",
+  "url": "https://x.com/NotChaseColeman/status/2130142181188932061",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 86,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130141952528035969",
+   "text": "@NotChaseColeman What replaces it then ?"
+  }
+ },
+ {
+  "id": "2130142266706600314",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T03:27:47.000Z",
+  "text": "@baggioblue802 It is",
+  "url": "https://x.com/NotChaseColeman/status/2130142266706600314",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 70,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130133104186863721",
+   "text": "@NotChaseColeman thats good for crypto"
+  }
+ },
+ {
+  "id": "2130142550669271146",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T03:28:54.000Z",
+  "text": "@GlitchyMagic_ @floordotsupply",
+  "url": "https://x.com/NotChaseColeman/status/2130142550669271146",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 84,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130142371472179570",
+   "text": "@NotChaseColeman Floor price only then ?"
+  }
+ },
+ {
+  "id": "2130143721236676694",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T03:33:33.000Z",
+  "text": "@GlitchyMagic_ @floordotsupply Youll see in time",
+  "url": "https://x.com/NotChaseColeman/status/2130143721236676694",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 88,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130143411097288917",
+   "text": "@NotChaseColeman @floordotsupply Oh Floor was the project this whole time ?"
+  }
+ },
+ {
+  "id": "2130151275564261636",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "quote",
+  "created_at": "2026-12-08T04:03:35.000Z",
+  "text": "I remember when a “higher cap” was $1B https://t.co/FKILeRGT6G",
+  "url": "https://x.com/NotChaseColeman/status/2130151275564261636",
+  "likes": 14,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 1785,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129984242306478126",
+   "text": "Cupsey reveals how much of your $1,000 he’d put on-chain\n\n“If you have $1,000 and want to trade, I’d put it all on-chain. But obviously, don’t put the whole $1,000 into one coin.”\n\n“With a $1,000 wallet, I’d put around $50 into a coin. Maybe $100 if it’s a higher-cap coin I’m super confident in.”\n\n“And by ‘higher cap,’ I mean a few million in market cap.”"
+  }
+ },
+ {
+  "id": "2130159152647336092",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "original",
+  "created_at": "2026-12-08T04:34:53.000Z",
+  "text": "What do you think happens to charts if you flipped the bonding curve?",
+  "url": "https://x.com/NotChaseColeman/status/2130159152647336092",
+  "likes": 7,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 1271,
   "bookmarks": 0
+ },
+ {
+  "id": "2130162285658492950",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T04:47:20.000Z",
+  "text": "@8055ZKH New paradigm",
+  "url": "https://x.com/NotChaseColeman/status/2130162285658492950",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 67,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130161927213179327",
+   "text": "@NotChaseColeman The new paradigm"
+  }
+ },
+ {
+  "id": "2130184338570399918",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T06:14:57.000Z",
+  "text": "@yishanyugong Higher market caps https://t.co/C7MDuvrYla",
+  "url": "https://x.com/NotChaseColeman/status/2130184338570399918",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 61,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130182506238582876",
+   "text": "@NotChaseColeman higher floors"
+  }
  }
 ]

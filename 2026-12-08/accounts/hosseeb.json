@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2130107323532161480",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-08T01:08:56.000Z",
+  "text": "RT @Thomas_Woodside: Today, two bills were introduced in California that are likely to be the most significant pieces of proposed AI policy…",
+  "url": "https://x.com/hosseeb/status/2130107323532161480",
+  "likes": 0,
+  "retweets": 89,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1321,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130017808431853857",
+   "text": "Today, two bills were introduced in California that are likely to be the most significant pieces of proposed AI policy for at least the next few months (a lifetime in AI policy!). Secure AI Project is supporting both, and you should too.\n\nThe first bill is the ASSURE Act by Assemblymember Rebecca Bauer-Kahan. Under existing law, AI companies must be transparent about their safety policies, but there is no remedy if they write them to be weak, and there is no mechanism to assess whether their policies actually protect the public. Assemblymember Bauer-Kahan’s bill would be a large leap forward. It ensures that AI companies are held to baseline minimum requirements to protect the public from catastrophic risks, that they provide access to independent experts to alert authorities if dangers appear, and require substantially more transparency. And it empowers the government to take action in emergencies. The bill is co-authored by @CASpeakerRivas.\n\nThe second bill is the Keeping Human Control of AI Act by Senator Josh Becker. This bill is aimed at “pacing the frontier” and preventing runaway recursive self-improvement, where AI is used to build more advanced AI systems in a manner that could outrun human control. It does so in two ways: by limiting the fraction of compute that the largest AI companies (spending $1B on AI R&D per year) can use for AI R&D rather than serving their customers, and by imposing a waiting period before AI companies can use new models for internal AI R&D. The exact cap and number are currently left unspecified in the bill for feedback, but they will be filled in before the bill is passed.\n\nBoth bills implement the recommendations of the @GavinNewsom Administration’s recent report. They would be passed under the new @XavierBecerra administration. Although there is great uncertainty, it is possible that full recursive self-improvement could begin in 2027. That means we do not have much time to get these bills right. If you care about catastrophic AI risks, I think it is worth your time to take a look at these bills constructively, if needed suggest ways they can be improved, and ultimately support them.\n\nBoth bills are co-sponsored by us (Secure AI Project), @EncodeAction, and @AGRobBonta.\n\nBecause of California legislative quirks, the actual text of the bills won’t become public until 9pm. At that point, you can look them up here (will also update this thread): https://t.co/f87g9UTS0N.\n\nI’m so grateful to Assemblymember Bauer-Kahan and Senator Becker for authoring these highly consequential bills. They are both working incredibly hard on getting them right and passing them. Let’s get this done!"
+  }
+ },
+ {
+  "id": "2130117171556630898",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-08T01:48:04.000Z",
+  "text": "Every cycle, investors convince themselves that they can finally write BTC  off and stop paying attention.\n\nEvery single time they're wrong. It always comes back.\n\nNot because of hype or speculation. \n\nBut because civilization now has a Bitcoin-shaped hole in it. If Bitcoin were destroyed tomorrow, we'd have no choice but to reinvent it.",
+  "url": "https://x.com/hosseeb/status/2130117171556630898",
+  "likes": 197,
+  "retweets": 11,
+  "replies": 31,
+  "quotes": 1,
+  "impressions": 12133,
+  "bookmarks": 17,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129941811078590888",
+   "text": "Bitcoin is king of the comebacks which is why I don't pile on/grave dance. It's survived 7 drawdowns of 50% or more, which is insane. Tulips were one punch and done. Closest thing I could find w/ that record was Apple and Amazon. Am I missing anyone in this Rocky Balboa Club? https://t.co/xaRiwWcmp4"
+  }
+ },
+ {
+  "id": "2130177785050083594",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-08T05:48:55.000Z",
+  "text": "RT @TrustlessState: Near Intents consistently putting big numbers on the board \n\nIf @near_intents we're a CEX, it would rank about 10th-12t…",
+  "url": "https://x.com/hosseeb/status/2130177785050083594",
+  "likes": 0,
+  "retweets": 33,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 907,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129969234558276074",
+   "text": "Near Intents consistently putting big numbers on the board \n\nIf @near_intents we're a CEX, it would rank about 10th-12th in terms of trading volume. Was ranking in the 30s-40s a few months ago \n\nProbs top 10 soon https://t.co/oebVJglr0S"
+  }
+ }
+]

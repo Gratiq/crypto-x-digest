@@ -1,10 +1,14 @@
-# @zachxbt — посты за 2026-12-07
+# @zachxbt — посты за 2026-12-08
 
 Всего: 1
 
-## 2026-12-07 06:00 UTC · репост
+## 2026-12-07 12:24 UTC · ответ
 
-RT @zachxbt: I’m pleased to share that Daytwo aka PawsOnHips (Christian Nieves) was finally arrested and indicted by US law enforcement yes…
+Ledger should be the last company to talk about “cutting corners” and is the full embodiment of the Europoor meme. 
 
-❤ 0 · 🔁 294 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/zachxbt/status/2129818318773330233
+Ledger users had $105M+ stolen via the recent Ledger official reseller implants incident and also have had multiple data breaches but provided zero compensation to any of its users impacted.
+
+While both CEXs have flaws, Bybit and Binance at least fully covered the hacks so users would not bare the loss.
+
+❤ 688 · 🔁 35 · 💬 35 · цитат 12 · просмотров 32077  
+https://x.com/zachxbt/status/2129914963724829088

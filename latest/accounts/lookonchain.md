@@ -1,105 +1,105 @@
-# @lookonchain — посты за 2026-12-07
+# @lookonchain — посты за 2026-12-08
 
 Всего: 9
 
-## 2026-12-06 11:37 UTC · пост
+## 2026-12-07 12:41 UTC · пост
 
-2 Bitcoin OG wallets, possibly belonging to the same whale, moved all 3,955 $BTC ($175.85M) after over 9 years of dormancy.
+A wallet linked to Lido co-founder and early Ethereum investor @Lomashuk bought 29.8M $STRK ($1.76M).
 
-They received the 3,955 $BTC ($16.47M) over 9 years ago at $4,165. 
+https://t.co/rRZtkPkWV1 https://t.co/4WRcldnlnY
 
-That's a $159.4M profit and a 10x return.
+❤ 473 · 🔁 61 · 💬 52 · цитат 10 · просмотров 85562  
+https://x.com/lookonchain/status/2129919170729177124
 
-https://t.co/9Zp7Lr1Nqe
-https://t.co/W88ka8OdsA
+## 2026-12-07 14:10 UTC · пост
 
-❤ 299 · 🔁 28 · 💬 67 · цитат 9 · просмотров 64723  
-https://x.com/lookonchain/status/2129540832697172323
+BlackRock saw net outflows of 11,179 $BTC ($522M) and 42,341 $ETH ($62M).
 
-## 2026-12-06 12:44 UTC · цитата
+https://t.co/YfaFJXVOID https://t.co/qyrV2pByYx
 
-Trader 0x4b6b always sells low and buys high!
+❤ 416 · 🔁 26 · 💬 38 · цитат 4 · просмотров 60709  
+https://x.com/lookonchain/status/2129941663774818385
 
-Nov 25: Sold 17,183 $ETH ($28.68M) at $1,669.
+## 2026-12-07 14:14 UTC · пост
 
-Nov 26: Bought 16,984 $ETH ($28.71M) at $1,691.
+Dec 7 Update:
 
-Just now: Sold another 16,904 $ETH ($23.78M) at $1,407.
-https://t.co/zq0TCRDJKx https://t.co/Hjw96b431N
+#Bitcoin ETFs:
+1D NetFlow: -16,468 $BTC(-$767.51M)🔴
+7D NetFlow: -34,888 $BTC(-$1.63B)🔴
 
-❤ 175 · 🔁 16 · 💬 45 · цитат 3 · просмотров 56602  
-https://x.com/lookonchain/status/2129557617479716982
+#Ethereum ETFs:
+1D NetFlow: -53,770 $ETH(-$78.22M)🔴
+7D NetFlow: -212,905 $ETH(-$309.73M)🔴 https://t.co/30oy5f3kEr
 
-## 2026-12-06 12:49 UTC · цитата
+❤ 144 · 🔁 14 · 💬 44 · цитат 9 · просмотров 50570  
+https://x.com/lookonchain/status/2129942560009552334
 
-This newly created wallet (0x5d28) perfectly timed its $BTC long and is already up over $6M in less than 24 hours!
-https://t.co/PPbptRyXsV https://t.co/JRqidNkXDv
+## 2026-12-07 14:18 UTC · пост
 
-❤ 350 · 🔁 14 · 💬 43 · цитат 4 · просмотров 65868  
-https://x.com/lookonchain/status/2129558828492665293
+Nov 30–Dec 6, 2026 #LookonchainWeeklyReport
 
-## 2026-12-07 01:09 UTC · пост
+🟢 Overview
+Stablecoin supply fell by $1.83B last week, DEX spot volume rebounded and perp volume rebounded, while public companies shed 484.0 BTC.
 
-Chun (@satofishi) and 58bro.eth (@0x58bro) are both buying the $ETH dip!
+🟢 Stablecoin Market
+The total stablecoin market cap decreased by $1.83B.
 
-Chun withdrew 2,492 $ETH ($3.59M) from #Binance 6 hours ago.
+🟢 Spot &amp; https://t.co/F0iITbOTQ4
 
-58bro.eth withdrew 2,000 $ETH ($2.89M) from #OKX 3 hours ago.
+❤ 79 · 🔁 7 · 💬 25 · цитат 1 · просмотров 47751  
+https://x.com/lookonchain/status/2129943557633159666
 
-https://t.co/gUirS51lPB
-https://t.co/QFdtT2rPe2 https://t.co/eJBO63nCAK
+## 2026-12-08 01:58 UTC · пост
 
-❤ 144 · 🔁 12 · 💬 25 · цитат 4 · просмотров 43479  
-https://x.com/lookonchain/status/2129745111924056558
+Whales are buying the $BTC dip!
 
-## 2026-12-07 01:25 UTC · пост
+A newly created wallet (bc1qve) withdrew 2,000 $BTC ($93.6M) from #Binance.
 
-Hackers are buying $ETH!
+https://t.co/eXjCQYUloj https://t.co/Vms3IWz5EK
 
-The hacker who stole $300M from #Coinbase users bought 16,270 $ETH ($23.5M) at $1,445 just 4 hours ago.
+❤ 362 · 🔁 27 · 💬 45 · цитат 5 · просмотров 40599  
+https://x.com/lookonchain/status/2130119866401325087
 
-https://t.co/NZZ8A6Zjtb
-https://t.co/9cfHioievA https://t.co/1wPGgkZfWb
+## 2026-12-08 02:08 UTC · пост
 
-❤ 207 · 🔁 13 · 💬 50 · цитат 7 · просмотров 43430  
-https://x.com/lookonchain/status/2129749111452971473
+Twenty One Capital bought 194.56 $BTC ($10M) on Dec 3 and 4 at an average price of $51,397.
 
-## 2026-12-07 02:15 UTC · пост
+https://t.co/UtwH44ezGg
+https://t.co/46qm9wNkyz https://t.co/5JX2ZOmyRf
 
-Forward Industries Chairman and early Solana investor Kyle Samani(@KyleSamani) appears to be keep dumping $SOL!
+❤ 198 · 🔁 11 · 💬 38 · цитат 2 · просмотров 37211  
+https://x.com/lookonchain/status/2130122286913265842
 
-Over the past 10 days, 2 wallets linked to him, dogeftw.sol and kylesamani.sol, transferred a total of 811,719 $SOL($53.1M) to #FalconX and #Wintermute. https://t.co/SkbLr30NbZ
+## 2026-12-08 02:41 UTC · пост
 
-❤ 194 · 🔁 14 · 💬 58 · цитат 9 · просмотров 55930  
-https://x.com/lookonchain/status/2129761631244836870
+Is Forward Industries, the largest Solana treasury company with 8.73M $SOL ($524M), about to sell?
 
-## 2026-12-07 02:57 UTC · пост
+Forward Industries deposited 636,000 $SOL ($38.65M) into #FalconX 10 hours ago.
 
-Trader "notprofitabl" bet $1.17M that Bitcoin would not drop to $45,000 by Dec 31, 2026, when the odds were 76.5%.
+https://t.co/5YxW8BsRHj
+https://t.co/uzdffos96Q https://t.co/5A4cDhFmJt
 
-He lost the bet and his entire $1.17M.
+❤ 104 · 🔁 13 · 💬 34 · цитат 0 · просмотров 37069  
+https://x.com/lookonchain/status/2130130627689349165
 
-https://t.co/dLKppZQvdf https://t.co/6qAN6nztkz
+## 2026-12-08 02:51 UTC · пост
 
-❤ 179 · 🔁 6 · 💬 56 · цитат 3 · просмотров 42855  
-https://x.com/lookonchain/status/2129772133417202117
+Whale 3eihUh deposited a total of 958,968 $SOL ($58M) into #Kraken, #Bybit, #OKX, #Binance, and #Coinbase over the past 12 hours.
 
-## 2026-12-07 03:46 UTC · пост
+https://t.co/9d4eQLptPT https://t.co/9siyr8sBFx
 
-Trader 0x9236 opened a 4x long on 13.04M $jellyjelly ($563K) on @Aster_DEX yesterday.
+❤ 110 · 🔁 4 · 💬 29 · цитат 4 · просмотров 38492  
+https://x.com/lookonchain/status/2130133041096089759
 
-He's up $103.6K in just 1 day, a 73.67% return.
+## 2026-12-08 04:45 UTC · пост
 
-https://t.co/tDPtdUdaSB https://t.co/OtxTiBRq6m
+Trader 1K1MiJ sold 1,250 $BTC ($115M) at $91,967 over a year ago.
 
-❤ 106 · 🔁 2 · 💬 19 · цитат 1 · просмотров 36744  
-https://x.com/lookonchain/status/2129784646338826703
+He has been accumulating $BTC over the past 24 days, buying a total of 2,106 $BTC ($122.74M) at an average price of $58,272.
 
-## 2026-12-07 06:49 UTC · пост
+https://t.co/V7QFCUk0dt
+https://t.co/UdJMBfl9LN https://t.co/wIxJSr3LZx
 
-DEX volume on #TRON surged 79.24% to $786.63M last week.
-
-https://t.co/7RDku5m9PN https://t.co/oobSzUOso1
-
-❤ 37 · 🔁 3 · 💬 15 · цитат 1 · просмотров 24324  
-https://x.com/lookonchain/status/2129830641860759864
+❤ 181 · 🔁 14 · 💬 47 · цитат 0 · просмотров 37011  
+https://x.com/lookonchain/status/2130161702130118959

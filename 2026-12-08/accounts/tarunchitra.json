@@ -1,0 +1,202 @@
+[
+ {
+  "id": "2129925208387760215",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T13:05:16.000Z",
+  "text": "@_onionesque The real RSI",
+  "url": "https://x.com/tarunchitra/status/2129925208387760215",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 176,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129852215397613776",
+   "text": "@tarunchitra OH: OH: OH: OH: OH: OH: OH: OH:"
+  }
+ },
+ {
+  "id": "2129926186813800735",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T13:09:09.000Z",
+  "text": "It is more about how both views are introduced; in QM they are introduced as separate views that are magically linked together. In this book, however, the author does a good job of introducing everything concurrently in terms of paths. I’m not saying all QFT books are good at pedagogy (e.g. Peskin is trash)",
+  "url": "https://x.com/tarunchitra/status/2129926186813800735",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 82,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129837328814264324",
+   "text": "@tarunchitra @lindaxie I don't see the point here, both pov are equally consistent in qft and qm"
+  }
+ },
+ {
+  "id": "2129961573783609762",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-07T15:29:46.000Z",
+  "text": "RT @Tangem: Joint open letter from Tangem, @ADIChain_, @finerymarkets, @gauntlet_xyz, @utila_io, @StefanDGeorge from Gnosis on AI and the s…",
+  "url": "https://x.com/tarunchitra/status/2129961573783609762",
+  "likes": 0,
+  "retweets": 25,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 405,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129956192374206499",
+   "text": "Joint open letter from Tangem, @ADIChain_, @finerymarkets, @gauntlet_xyz, @utila_io, @StefanDGeorge from Gnosis on AI and the security of digital assets:\n\nNo one has publicly broken the cryptography that protects Bitcoin, Ethereum or any major blockchain. Even under the most pessimistic, unconfirmed theory, breaking a single wallet would take 1 million top GPUs about 63 years and $16B of electricity.\n\nWe call on AI labs and governments to share their findings with blockchain developers through responsible disclosure, on the same terms as other critical infrastructure.\n\nhttps://t.co/6ix14wGTfn"
+  }
+ },
+ {
+  "id": "2129974701313118420",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T16:21:56.000Z",
+  "text": "@MaxResnick @nic_carter @malekanoms @MarcHochstein I think you can do better if you have a random permutation oracle (e.g. https://t.co/sEd1WgVALJ)",
+  "url": "https://x.com/tarunchitra/status/2129974701313118420",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 449,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129966426907987980",
+   "text": "@nic_carter @malekanoms @MarcHochstein also these rely on one way functions existing."
+  }
+ },
+ {
+  "id": "2129975925391700095",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-07T16:26:48.000Z",
+  "text": "@MaxResnick @nic_carter @malekanoms @MarcHochstein But I think the simplest quadratic bound is the Dinur-Hasson thing https://t.co/FhnE9aqzjX",
+  "url": "https://x.com/tarunchitra/status/2129975925391700095",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 410,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129974701313118420",
+   "text": "@MaxResnick @nic_carter @malekanoms @MarcHochstein I think you can do better if you have a random permutation oracle (e.g. https://t.co/sEd1WgVALJ)"
+  }
+ },
+ {
+  "id": "2130011265116590485",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-07T18:47:13.000Z",
+  "text": "RT @get_optimum: Optimum Signal: Limited Early Access for Traders\n\nFaster data feeds for Hyperliquid and Robinhood Chain are now available.…",
+  "url": "https://x.com/tarunchitra/status/2130011265116590485",
+  "likes": 0,
+  "retweets": 69,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 388,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129976219026493495",
+   "text": "Optimum Signal: Limited Early Access for Traders\n\nFaster data feeds for Hyperliquid and Robinhood Chain are now available.\n\n@HyperliquidX feeds: See 99.86% of trades faster than the public feed, average lead 90ms in Tokyo &amp; 110ms in US.\n\n@RobinhoodCrypto feed: See 98.8% of trades https://t.co/oGpYJFiabF"
+  }
+ },
+ {
+  "id": "2130053651188080850",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-07T21:35:39.000Z",
+  "text": "Contests for problem difficulty / optimization are going to be the prediction market oracles of the future\n\n(How much was knowing that BN254 lost a ton of bits of security worth to you Friday? Today?) https://t.co/xdZrA7Ixq0",
+  "url": "https://x.com/tarunchitra/status/2130053651188080850",
+  "likes": 31,
+  "retweets": 3,
+  "replies": 7,
+  "quotes": 1,
+  "impressions": 2397,
+  "bookmarks": 6,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130042892815315429",
+   "text": "Cryptography is the bedrock of trust in the digital world. We reject security by obscurity and the premise that secure cryptography can happen only in the private confines of elite labs. \n\nWe are here to accelerate open secure cryptography. https://t.co/poIgyKRhFA"
+  }
+ },
+ {
+  "id": "2130118683900932522",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-08T01:54:04.000Z",
+  "text": "RT @tempo: We're excited to announce the Post-Quantum Readiness Group alongside founding partners.\n\nStablecoin payments rely on many pieces…",
+  "url": "https://x.com/tarunchitra/status/2130118683900932522",
+  "likes": 0,
+  "retweets": 44,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 313,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130102462300459192",
+   "text": "We're excited to announce the Post-Quantum Readiness Group alongside founding partners.\n\nStablecoin payments rely on many pieces of infrastructure on top of the chain. Members are aligning on standards and accelerating post-quantum migration on Tempo by Q1 2027. https://t.co/3ZHQcgsUAo"
+  }
+ },
+ {
+  "id": "2130175549100208273",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-08T05:40:02.000Z",
+  "text": "The beautiful dialectic of Vitalik being very reasonable, pragmatic, and most importantly, honest vs. certain others acting like they’re interviewing to work at Anthropic with their tweets is a somewhat funny feeling I have on a daily basis now https://t.co/Pa47vmuuMu",
+  "url": "https://x.com/tarunchitra/status/2130175549100208273",
+  "likes": 90,
+  "retweets": 6,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 3970,
+  "bookmarks": 9,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130159061694119978",
+   "text": "My current opinion is also that we should sprint an I* containing just EIP-8288 with leanPCS and maybe one or two other tiny things and get that on mainnet by June.\n\nA big part of the urgency for me is privacy protocols. The P in CROPS is super important! Given the state of bn254, today there's no good option for doing $100m-scale things privately.\n\nleanPCS allows onchain STARK verification, and so we can get back to having strong privacy protocols, and at the same time we get stronger properties:\n\n* No trusted setup\n* Significantly faster client-side proving\n* Shared cryptography and FV tool chain with the consensus layer\n\nMy understanding is that FV for most of the ingredients in aggregate leanPCS verification is already done. We basically need to put the pieces together, finalize details, make devnets, in parallel build user-facing wallets and protocols that use it, and get it out there.\n\nThe most bare-bones version of this would leave leanSPHINCS out of the aggregation at the beginning, so at first any cryptography risk would be bound to leanPCS users, and not basically everyone who needs to be quantum-safe and did not go the \"SPHINCS-written-in-EVM smart contract wallet\" route. Whether or not to do this depends on how mature the FV situation will be within a few months."
+  }
+ },
+ {
+  "id": "2130193333373067686",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-08T06:50:42.000Z",
+  "text": "RT @cz_binance: Liang Jie Cai should have made it home safely; I’m donating in his memory to support his wife, 11-year-old son and 75-year-…",
+  "url": "https://x.com/tarunchitra/status/2130193333373067686",
+  "likes": 0,
+  "retweets": 778,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 137,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130168915754156081",
+   "text": "Liang Jie Cai should have made it home safely; I’m donating in his memory to support his wife, 11-year-old son and 75-year-old mother, who depended on him, and I hope those responsible for his death are held fully accountable."
+  }
+ }
+]

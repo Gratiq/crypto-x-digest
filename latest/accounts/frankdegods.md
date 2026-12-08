@@ -1,144 +1,91 @@
-# @frankdegods — посты за 2026-12-07
+# @frankdegods — посты за 2026-12-08
 
-Всего: 19
+Всего: 12
 
-## 2026-12-06 15:19 UTC · ответ
+## 2026-12-07 13:44 UTC · ответ
 
-@alexxxx yes hopefully
+@Notshake Proverbs 11:26
 
-❤ 13 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1580  
-https://x.com/frankdegods/status/2129596639090532623
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1430  
+https://x.com/frankdegods/status/2129935140638048704
 
-## 2026-12-06 15:54 UTC · цитата
+## 2026-12-07 14:25 UTC · пост
 
-crazy week ahead https://t.co/09T7ljMkGs https://t.co/tJamLVudJp
+plumbers be like “these discussions remind me of the OG days” but does that mean we going back to the OG prices
 
-❤ 479 · 🔁 15 · 💬 79 · цитат 4 · просмотров 67848  
-https://x.com/frankdegods/status/2129605303557578904
+❤ 228 · 🔁 5 · 💬 61 · цитат 0 · просмотров 26486  
+https://x.com/frankdegods/status/2129945294762922069
 
-## 2026-12-06 16:23 UTC · ответ
+## 2026-12-08 02:11 UTC · ответ
 
-@supercontraa paste your wallets into an LLM or whatever agent you use and ask it how much you’re losing by overtrading
+@MINHxDYNASTY pretty obvious https://t.co/I66KaxEWEp
 
-❤ 91 · 🔁 0 · 💬 8 · цитат 1 · просмотров 6584  
-https://x.com/frankdegods/status/2129612604666470667
+❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2266  
+https://x.com/frankdegods/status/2130123000183697450
 
-## 2026-12-07 00:53 UTC · репост
+## 2026-12-08 02:11 UTC · ответ
 
-RT @seyong: raw sunday thoughts:
+@ianlapham you love that lil mfer bro 😭
 
-something i've been thinking about over and over again is the distinction between AWARDED something and R…
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1425  
+https://x.com/frankdegods/status/2130123158296363467
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 8379  
-https://x.com/frankdegods/status/2129741165713043770
+## 2026-12-08 02:14 UTC · ответ
 
-## 2026-12-07 02:05 UTC · ответ
+@MartinShkreli should i keep my shorts open or…
 
-@Tradermayne just booked a brocolli hair cut to prevent this
+❤ 34 · 🔁 3 · 💬 21 · цитат 1 · просмотров 5859  
+https://x.com/frankdegods/status/2130123749735231748
 
-❤ 21 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2362  
-https://x.com/frankdegods/status/2129759059918418102
+## 2026-12-08 02:19 UTC · пост
 
-## 2026-12-07 02:12 UTC · пост
+honest question
 
-new models always start out feeling better than they actually are but Neon is pretty great
+if semiconductors and memory stocks didn’t v-shape recover why would crypto?
 
-sucks that currently Gemini App is way behind Claude/GrokBot but the model is heat
+❤ 342 · 🔁 8 · 💬 106 · цитат 3 · просмотров 35753  
+https://x.com/frankdegods/status/2130125176348295675
 
-❤ 203 · 🔁 3 · 💬 68 · цитат 0 · просмотров 26200  
-https://x.com/frankdegods/status/2129760871094313270
+## 2026-12-08 03:12 UTC · цитата
 
-## 2026-12-07 02:16 UTC · ответ
+damn bro is really old https://t.co/vhMtTBocgb
 
-@taco_eth yeah but i just use the CLI
+❤ 109 · 🔁 3 · 💬 26 · цитат 0 · просмотров 25377  
+https://x.com/frankdegods/status/2130138500544725266
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1077  
-https://x.com/frankdegods/status/2129761926146060700
+## 2026-12-08 03:14 UTC · ответ
 
-## 2026-12-07 02:17 UTC · ответ
+@DontelolAlt probably not bro 😭
 
-@compoundigital @GoogleDeepMind @sundarpichai in the cli, its pretty peak rn icl
+❤ 12 · 🔁 1 · 💬 9 · цитат 0 · просмотров 1297  
+https://x.com/frankdegods/status/2130138985913823256
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1229  
-https://x.com/frankdegods/status/2129762245823303752
+## 2026-12-08 03:19 UTC · репост
 
-## 2026-12-07 02:19 UTC · ответ
+RT @itsjessyin: my bfs been obsessed with GTA so i made an app to send him on missions where he just runs my errands https://t.co/Keg2BYEQT9
 
-@_logjam definitely not longing anything long term until lower but trying to play bounces but not become a believer
+❤ 0 · 🔁 1427 · 💬 0 · цитат 0 · просмотров 7600  
+https://x.com/frankdegods/status/2130140130954625280
 
-warsh runs the economy now
+## 2026-12-08 03:19 UTC · ответ
 
-❤ 16 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1884  
-https://x.com/frankdegods/status/2129762601026420884
+@itsjessyin 😂😂😂
 
-## 2026-12-07 02:20 UTC · ответ
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1222  
+https://x.com/frankdegods/status/2130140154971189327
 
-@JumpmanJLow trading public markets + trying to become best version of myself
+## 2026-12-08 03:23 UTC · репост
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1052  
-https://x.com/frankdegods/status/2129762865598943367
+RT @mediumugly217: Scientifically over https://t.co/t9qV5nE1SP
 
-## 2026-12-07 02:24 UTC · цитата
+❤ 0 · 🔁 308 · 💬 0 · цитат 0 · просмотров 7913  
+https://x.com/frankdegods/status/2130141235302354951
 
-got dinner with someone tapped in w/ this stuff recently and he basically said same thing fwiw
+## 2026-12-08 04:16 UTC · ответ
 
-effective altruists started the take down campaign for jensen huang https://t.co/Y2oPglVC1w
+@VitalikButerin crypto bros fudding anthropic now 
 
-❤ 439 · 🔁 13 · 💬 35 · цитат 0 · просмотров 58182  
-https://x.com/frankdegods/status/2129763881123791103
+i fuck w the vision
 
-## 2026-12-07 02:30 UTC · ответ
-
-@whyarethis yeah i just use cli &amp; remote control in browser rn
-
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1072  
-https://x.com/frankdegods/status/2129765403760988635
-
-## 2026-12-07 02:54 UTC · ответ
-
-@citz_meatspace not conflating just pointing out the coincidence
-
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1684  
-https://x.com/frankdegods/status/2129771519425282139
-
-## 2026-12-07 03:54 UTC · пост
-
-first video when i opened tiktok https://t.co/c5Fmhze1qf
-
-❤ 235 · 🔁 13 · 💬 39 · цитат 4 · просмотров 22868  
-https://x.com/frankdegods/status/2129786494609149953
-
-## 2026-12-07 03:56 UTC · ответ
-
-@nikbeeneyy dawg…
-
-❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1042  
-https://x.com/frankdegods/status/2129787038392291474
-
-## 2026-12-07 03:57 UTC · ответ
-
-@nikbeeneyy ❤️❤️❤️
-
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 888  
-https://x.com/frankdegods/status/2129787281091260637
-
-## 2026-12-07 04:17 UTC · ответ
-
-@azebiri09 wise
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 974  
-https://x.com/frankdegods/status/2129792427049255021
-
-## 2026-12-07 06:32 UTC · ответ
-
-@ShaneStoffer @grok calculate the actual EV of this
-
-❤ 15 · 🔁 0 · 💬 8 · цитат 0 · просмотров 3409  
-https://x.com/frankdegods/status/2129826489294364740
-
-## 2026-12-07 06:48 UTC · пост
-
-sent to the wolves came back with a fur coat
-
-❤ 97 · 🔁 7 · 💬 42 · цитат 1 · просмотров 9792  
-https://x.com/frankdegods/status/2129830337136251233
+❤ 145 · 🔁 4 · 💬 9 · цитат 0 · просмотров 5423  
+https://x.com/frankdegods/status/2130154537939882130

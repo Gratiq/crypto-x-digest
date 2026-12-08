@@ -1,78 +1,88 @@
-# @0xSammy — посты за 2026-12-07
+# @0xSammy — посты за 2026-12-08
 
-Всего: 9
+Всего: 10
 
-## 2026-12-06 12:02 UTC · цитата
+## 2026-12-07 07:44 UTC · ответ
 
-This could be the single greatest trade of the next few years if structured/executed right
+@howdymary Fair play, Mary! Congrats on landing it
 
-I’m also sure there’s a way of scooping up an even larger discount on $MSTR than the current position
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 506  
+https://x.com/0xSammy/status/2129844588928201148
 
-$SPCX could become an even more formidable tech conglomerate if this acquisition took place
+## 2026-12-07 11:28 UTC · цитата
 
-❤ 71 · 🔁 3 · 💬 6 · цитат 0 · просмотров 13258  
-https://x.com/0xSammy/status/2129546947786641911
+Don’t let them persuade you to sell all your coins at the bottom
 
-## 2026-12-06 15:02 UTC · ответ
+Institutions are adopting established blockchains, pushing development forward irrespective of current market conditions 
 
-@JonahBlake Pls for the bitcorns
+Zoom out… Lloyds completed a live pilot with Visa to settle $750k of cross-border payment obligations in USDC back in September & now exploring tokenized Funds (assume like BUIDL)
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 248  
-https://x.com/0xSammy/status/2129592309436104967
+Pay attention to what they’re doing, not what’s being said in mainstream media
 
-## 2026-12-06 15:09 UTC · ответ
+❤ 40 · 🔁 3 · 💬 11 · цитат 0 · просмотров 6365  
+https://x.com/0xSammy/status/2129900732207767852
 
-@Picolas_Caged @agonaliu_ Picolas and the family gonna be getting pickles for Christmas! 
+## 2026-12-07 14:40 UTC · цитата
 
-Note: if you put out a donation address do SOL, not EVM
+Further details from the FCA on positioning: https://t.co/Y722rfstkx
 
-@inversebrah observe https://t.co/Tby9i1bQhe
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 569  
+https://x.com/0xSammy/status/2129949232631288296
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2801  
-https://x.com/0xSammy/status/2129594074449457238
+## 2026-12-07 17:38 UTC · репост
 
-## 2026-12-06 15:09 UTC · ответ
+RT @Carlitoswa_y: la sobremesa xvii
 
-@cyberxtremog 🙃
+- bitcoin's past and future
+- quantum and encryption
+- trading, exposure and emotions
+- geopolitics
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 204  
-https://x.com/0xSammy/status/2129594115793068337
+c…
 
-## 2026-12-06 15:30 UTC · репост
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 2629  
+https://x.com/0xSammy/status/2129994061172101408
 
-RT @mikebelshe: @bodhicitta777 I want to be very clear on this point: after several big tech companies and CEOs said they were briefed earl…
+## 2026-12-07 17:38 UTC · ответ
 
-❤ 0 · 🔁 496 · 💬 0 · цитат 0 · просмотров 3059  
-https://x.com/0xSammy/status/2129599250019541023
+@Carlitoswa_y @StarPlatinum_ @kaitodan Appreciate the inclusion chaps
 
-## 2026-12-06 18:08 UTC · ответ
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 181  
+https://x.com/0xSammy/status/2129994092406833662
 
-@Picolas_Caged 😭😅
+## 2026-12-07 17:39 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 268  
-https://x.com/0xSammy/status/2129639202337832975
+RT @mert: Sydney Sweeney's silence on the quantum threat to bitcoin is deafening
 
-## 2026-12-06 20:20 UTC · ответ
+❤ 0 · 🔁 1697 · 💬 0 · цитат 0 · просмотров 2322  
+https://x.com/0xSammy/status/2129994250091724978
 
-@punk9059 Possible, but the real discount is thinner than it looks once you net the debt and prefs
+## 2026-12-07 17:41 UTC · ответ
 
-A lot of holders still expect a premium for the levered BTC exposure, and Saylor’s voting control makes it increasingly difficult
+@lilpump Woah
 
-Slow open-market + OTC could pick up some size, but
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 654  
+https://x.com/0xSammy/status/2129994636752220393
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 254  
-https://x.com/0xSammy/status/2129672365533540713
+## 2026-12-07 17:41 UTC · репост
 
-## 2026-12-06 20:21 UTC · ответ
+RT @RichardPtardio: I'm rather embarrassed to admit I'd not encountered Mr Pump's research before. 
 
-@Picolas_Caged They’re after your crystal ball
+Is he independent or attached to one o…
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 380  
-https://x.com/0xSammy/status/2129672664583389410
+❤ 0 · 🔁 160 · 💬 0 · цитат 0 · просмотров 2845  
+https://x.com/0xSammy/status/2129994661402190304
 
-## 2026-12-06 20:22 UTC · ответ
+## 2026-12-07 17:45 UTC · ответ
 
-@noxioushalberd Ggwp
+@0xDith 365*12 has gotta be done
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 334  
-https://x.com/0xSammy/status/2129672732283720173
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 209  
+https://x.com/0xSammy/status/2129995841146376203
+
+## 2026-12-07 17:47 UTC · ответ
+
+@mikebelshe What’s the token AI will pick? Gotta get ahead of the curve
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 318  
+https://x.com/0xSammy/status/2129996261550178628

@@ -1,102 +1,152 @@
 [
  {
-  "id": "2129504500117557336",
-  "username": "CryptoInsightsX",
-  "username_canon": "CryptoInsightsX",
-  "type": "retweet",
-  "created_at": "2026-12-06T09:13:31.000Z",
-  "text": "RT @elonmusk: True",
-  "url": "https://x.com/CryptoInsightsX/status/2129504500117557336",
-  "likes": 0,
-  "retweets": 11385,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 0,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129481901467488282",
-   "text": "True https://t.co/LXYGzolynD"
-  }
- },
- {
-  "id": "2129504671341695263",
-  "username": "CryptoInsightsX",
-  "username_canon": "CryptoInsightsX",
-  "type": "reply",
-  "created_at": "2026-12-06T09:14:12.000Z",
-  "text": "@elonmusk @Abrlien Save us, Elon\n\nPlease buy more BTC🙏🏻",
-  "url": "https://x.com/CryptoInsightsX/status/2129504671341695263",
-  "likes": 19,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1001,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129481901467488282",
-   "text": "True https://t.co/LXYGzolynD"
-  }
- },
- {
-  "id": "2129504996496699771",
-  "username": "CryptoInsightsX",
-  "username_canon": "CryptoInsightsX",
-  "type": "retweet",
-  "created_at": "2026-12-06T09:15:30.000Z",
-  "text": "RT @tetsuoai: Bitcoin is EXTREMELY safe.  \n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a se…",
-  "url": "https://x.com/CryptoInsightsX/status/2129504996496699771",
-  "likes": 0,
-  "retweets": 4369,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 0,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129182671544947039",
-   "text": "Bitcoin is EXTREMELY safe.  \n\nBitcoin's keyspace is about 10^77.\nEvery miner on Earth combined does roughly 10^21 hashes a second. Aim all of it at one key and you wait 10^48 years. The universe is 10^10 years old.\n\nThe best known shortcut still costs 2^128 operations meaning it"
-  }
- },
- {
-  "id": "2129534859505000958",
-  "username": "CryptoInsightsX",
-  "username_canon": "CryptoInsightsX",
-  "type": "retweet",
-  "created_at": "2026-12-06T11:14:10.000Z",
-  "text": "RT @DocumentingBTC: This is the WORST case scenario for Bitcoin https://t.co/Rv5QJXZilG",
-  "url": "https://x.com/CryptoInsightsX/status/2129534859505000958",
-  "likes": 0,
-  "retweets": 3102,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 0,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129224736848916648",
-   "text": "This is the WORST case scenario for Bitcoin https://t.co/Rv5QJXZilG"
-  }
- },
- {
-  "id": "2129567710988374353",
+  "id": "2129893522782433534",
   "username": "CryptoInsightsX",
   "username_canon": "CryptoInsightsX",
   "type": "quote",
-  "created_at": "2026-12-06T13:24:42.000Z",
-  "text": "Daily Market Overview: EXTREME FEAR\nDec 06, 2026\n\n #BTC price trades around $46K \n \nIn the past 24 hours, 135,850 traders(69.7% Short) liquidated. Total liquidations were $706.90M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/6YuJj5gczU https://t.co/YROfrQbj9Z",
-  "url": "https://x.com/CryptoInsightsX/status/2129567710988374353",
-  "likes": 4,
+  "created_at": "2026-12-07T10:59:21.000Z",
+  "text": "Daily Market Overview: EXTREME FEAR\nDec 07, 2026\n\n #BTC price trades around $47K \n \nIn the past 24 hours, 116,209 traders(60.4% Short) liquidated. Total liquidations were $611.25M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/q1esAE1Jup https://t.co/rKV48dqO6S",
+  "url": "https://x.com/CryptoInsightsX/status/2129893522782433534",
+  "likes": 3,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 258,
+  "impressions": 343,
   "bookmarks": 0,
   "referenced": {
    "type": "quoted",
-   "id": "2129201327683309969",
-   "text": "Daily Market Overview: EXTREME FEAR\nDec 05, 2026\n\n #BTC price trades around $41K \n \nIn the past 24 hours, 579,371 traders(85.3% Long) liquidated. Total liquidations were $4.26B.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/x9x3pPZG6A https://t.co/mIkTPfjtaC"
+   "id": "2129567710988374353",
+   "text": "Daily Market Overview: EXTREME FEAR\nDec 06, 2026\n\n #BTC price trades around $46K \n \nIn the past 24 hours, 135,850 traders(69.7% Short) liquidated. Total liquidations were $706.90M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/6YuJj5gczU https://t.co/YROfrQbj9Z"
+  }
+ },
+ {
+  "id": "2129894947512070324",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "quote",
+  "created_at": "2026-12-07T11:05:01.000Z",
+  "text": "This was literally my first thought when I heard @theRealKiyosaki sold all his Bitcoin.\n\nHis Rich Dad must be so disappointed. 😂\n\nbitcoin:native https://t.co/j6lz6iixPV https://t.co/qrwZoRjcrT",
+  "url": "https://x.com/CryptoInsightsX/status/2129894947512070324",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 479,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129390152586002925",
+   "text": "FYI:  MY PERSONAL UPDATE\n\nI am 100% out of Crypto.\n\nStill made a lot because I was in early.\n\nSold when I  was informed that AI could hack into crypto.\n\nHolding on to my apartment houses,  commercial real estate, oil wells, real gold and silver, stored in secure vaults far away.\n\nNot financial advice.  Do what you think is best for you. \n\nMassive crash and possible depression I have been warning about are here.\n\nPlease take care. \n\nSpooky times."
+  }
+ },
+ {
+  "id": "2129919765649195116",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "reply",
+  "created_at": "2026-12-07T12:43:38.000Z",
+  "text": "@soonmource @theRealKiyosaki 🤣lol",
+  "url": "https://x.com/CryptoInsightsX/status/2129919765649195116",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 6,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129903589871255773",
+   "text": "@CryptoInsightsX @theRealKiyosaki Poor dad stays winning"
+  }
+ },
+ {
+  "id": "2129930029551538558",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "retweet",
+  "created_at": "2026-12-07T13:24:25.000Z",
+  "text": "RT @naiivememe: it's that time again https://t.co/XRT3fkJroA",
+  "url": "https://x.com/CryptoInsightsX/status/2129930029551538558",
+  "likes": 0,
+  "retweets": 242,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129788190433435753",
+   "text": "it's that time again https://t.co/XRT3fkJroA"
+  }
+ },
+ {
+  "id": "2129933695062859911",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "original",
+  "created_at": "2026-12-07T13:38:59.000Z",
+  "text": "📢JUST IN: @Strategy bought another 500 $BTC worth approximately $24M over the past week at an average price of $48,270 per BTC.\n\n Their Bitcoin holdings have now reached 853,000 BTC. https://t.co/vCHvJUcHRO",
+  "url": "https://x.com/CryptoInsightsX/status/2129933695062859911",
+  "likes": 2,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 216,
+  "bookmarks": 0
+ },
+ {
+  "id": "2129936339521130842",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "original",
+  "created_at": "2026-12-07T13:49:30.000Z",
+  "text": "Trending #Memecoins on 𝕏 last 24h🔥🔥\n\n$LAURA @LauraMemeSOL\n$SKYAI @SKYAIpro\nmubarak:native @mubarak_cto\n$AMC @amemecoinrh\n$M @MemeCore_M\n$CHEEMS @LordCheems_bsc\nbulla-3:native @BULLAMASCOT\n$ANSEMCAT @TheAnsemCat\nsolana:ukHH6c7mMyiWCf1b9pnWe25TSpkDDt3H5pQZgZ74J82 \n$SPX @spx6900\n$PONKE @ponkehq\n\n#memecoin #memecoin1000x",
+  "url": "https://x.com/CryptoInsightsX/status/2129936339521130842",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 402,
+  "bookmarks": 0
+ },
+ {
+  "id": "2130181842523615356",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "quote",
+  "created_at": "2026-12-08T06:05:02.000Z",
+  "text": "Daily Market Overview: EXTREME FEAR\nDec 08, 2026\n\n #BTC price trades around 47K \n \nIn the past 24 hours, 110,622 traders(59.0% Long) liquidated. Total liquidations were $444.46M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/PM83Yv77av https://t.co/EnbgvnjtX5",
+  "url": "https://x.com/CryptoInsightsX/status/2130181842523615356",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 65,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129893522782433534",
+   "text": "Daily Market Overview: EXTREME FEAR\nDec 07, 2026\n\n #BTC price trades around $47K \n \nIn the past 24 hours, 116,209 traders(60.4% Short) liquidated. Total liquidations were $611.25M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/q1esAE1Jup https://t.co/rKV48dqO6S"
+  }
+ },
+ {
+  "id": "2130187875102888098",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "reply",
+  "created_at": "2026-12-08T06:29:01.000Z",
+  "text": "@michelMX65 🔥💎",
+  "url": "https://x.com/CryptoInsightsX/status/2130187875102888098",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 4,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130185276865839137",
+   "text": "15x \n哈哈，这原本只是一个愿景和预测，没想到竟然成了大家真正想要的结果。\nFour 目前正与 Binance Charity 洽谈，计划通过 Binance Charity 将本月全部收入以加密货币形式捐赠给梁杰才（Liang Jiecai）的家属。\n\n0x6740a97e4a9e95d20bdb67f96c90dfe69dc9ffff https://t.co/XD3SqvfqdU https://t.co/GqGsvfAdJw"
   }
  }
 ]

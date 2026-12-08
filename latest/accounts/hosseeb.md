@@ -1,50 +1,32 @@
-# @hosseeb — посты за 2026-12-07
+# @hosseeb — посты за 2026-12-08
 
-Всего: 5
+Всего: 3
 
-## 2026-12-06 11:23 UTC · репост
+## 2026-12-08 01:08 UTC · репост
 
-RT @ilblackdragon: The new all time high in volume two days after previous all time high.
+RT @Thomas_Woodside: Today, two bills were introduced in California that are likely to be the most significant pieces of proposed AI policy…
 
-People are on the move via @near_intents
+❤ 0 · 🔁 89 · 💬 0 · цитат 0 · просмотров 1321  
+https://x.com/hosseeb/status/2130107323532161480
 
-❤ 0 · 🔁 78 · 💬 0 · цитат 0 · просмотров 1782  
-https://x.com/hosseeb/status/2129537122474279035
+## 2026-12-08 01:48 UTC · цитата
 
-## 2026-12-06 16:00 UTC · репост
+Every cycle, investors convince themselves that they can finally write BTC  off and stop paying attention.
 
-RT @ethereumfndn: Security update: BN254 should now be treated as insecure.
+Every single time they're wrong. It always comes back.
 
-BN254 is an elliptic curve used by some zero-knowledge protoco…
+Not because of hype or speculation. 
 
-❤ 0 · 🔁 659 · 💬 0 · цитат 0 · просмотров 1627  
-https://x.com/hosseeb/status/2129606801628791071
+But because civilization now has a Bitcoin-shaped hole in it. If Bitcoin were destroyed tomorrow, we'd have no choice but to reinvent it.
 
-## 2026-12-06 18:27 UTC · цитата
+❤ 197 · 🔁 11 · 💬 31 · цитат 1 · просмотров 12133  
+https://x.com/hosseeb/status/2130117171556630898
 
-Timely, clear communication with action plans. No downplaying, but also no panicking.
+## 2026-12-08 05:48 UTC · репост
 
-Markets like to see this. 
+RT @TrustlessState: Near Intents consistently putting big numbers on the board 
 
-Cryptography risk is real. But crypto will survive. In the meantime, markets will reward thoughtful leadership until we're in the other side of this storm. https://t.co/j3Qd6RcxEN
+If @near_intents we're a CEX, it would rank about 10th-12t…
 
-❤ 188 · 🔁 14 · 💬 19 · цитат 1 · просмотров 9643  
-https://x.com/hosseeb/status/2129643834527121844
-
-## 2026-12-07 02:24 UTC · цитата
-
-The tradeoffs around decentralization have changed.
-
-In the before-times, cryptography migrations were rare. An algorithm might get weakened once a decade, requiring you to migrate a hash function or bump a key size.
-
-Blockchain governance grew up between 2008 and 2025, in https://t.co/RQGkVqyTEW
-
-❤ 70 · 🔁 7 · 💬 21 · цитат 6 · просмотров 9955  
-https://x.com/hosseeb/status/2129763966490640853
-
-## 2026-12-07 03:20 UTC · ответ
-
-@DavisNc9527 Yes
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
-https://x.com/hosseeb/status/2129778082345279983
+❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 907  
+https://x.com/hosseeb/status/2130177785050083594

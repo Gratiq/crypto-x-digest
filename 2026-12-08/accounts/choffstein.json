@@ -1,0 +1,387 @@
+[
+ {
+  "id": "2129955450003067344",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-07T15:05:26.000Z",
+  "text": "1/ Got into a debate recently: if you're replicating a hedge fund index, how important is it to do it net or gross of underlying manager fees?\n\nIntuition on the impact in the thread below. https://t.co/PcQb5ncUXH",
+  "url": "https://x.com/choffstein/status/2129955450003067344",
+  "likes": 49,
+  "retweets": 1,
+  "replies": 5,
+  "quotes": 2,
+  "impressions": 10272,
+  "bookmarks": 60
+ },
+ {
+  "id": "2129955453560078457",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:27.000Z",
+  "text": "2/ Regression-based replication takes an index's daily returns and regresses them on underlying factors (e.g. futures markets).\n\nThe beta on each factor is your position in it.\n\nBut if fees are baked into the index's return, does that somehow leak into position sizing? https://t.co/R3X8mGz0LD",
+  "url": "https://x.com/choffstein/status/2129955453560078457",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1002,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955450003067344",
+   "text": "1/ Got into a debate recently: if you're replicating a hedge fund index, how important is it to do it net or gross of underlying manager fees?\n\nIntuition on the impact in the thread below. https://t.co/PcQb5ncUXH"
+  }
+ },
+ {
+  "id": "2129955459511591319",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:28.000Z",
+  "text": "4/ Performance fees, however, are a totally different animal.\n\nThese fees accrue whenever a fund is above it's previously crystalized high-water mark (highest NAV at the end of its prior fee period, often quarterly).  \n\nWhen above this level, a 20% fee means net returns move 80% https://t.co/rwiIugm55G",
+  "url": "https://x.com/choffstein/status/2129955459511591319",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 565,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955456718123367",
+   "text": "3/ To build some intuition, let's start with a fund that only ever holds 100% long gold.\n\nTrivial for the regression-based approach to back out.\n\nWhat happens if we slap on a large management fee?\n\nThe returns will still be driven entirely by a 100% position in gold.  No amount https://t.co/gV3H7JG4OV"
+  }
+ },
+ {
+  "id": "2129955456718123367",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:28.000Z",
+  "text": "3/ To build some intuition, let's start with a fund that only ever holds 100% long gold.\n\nTrivial for the regression-based approach to back out.\n\nWhat happens if we slap on a large management fee?\n\nThe returns will still be driven entirely by a 100% position in gold.  No amount https://t.co/gV3H7JG4OV",
+  "url": "https://x.com/choffstein/status/2129955456718123367",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 822,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955453560078457",
+   "text": "2/ Regression-based replication takes an index's daily returns and regresses them on underlying factors (e.g. futures markets).\n\nThe beta on each factor is your position in it.\n\nBut if fees are baked into the index's return, does that somehow leak into position sizing? https://t.co/R3X8mGz0LD"
+  }
+ },
+ {
+  "id": "2129955462078493126",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:29.000Z",
+  "text": "5/ Now consider the same 100% gold fund and slap on a 100% performance fee.\n\nAbove the mark, net NAV can't move.  The returns will look like 0% gold.\n\nBelow the mark, returns look like 100% gold. https://t.co/aUgzkG3IOO",
+  "url": "https://x.com/choffstein/status/2129955462078493126",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 533,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955459511591319",
+   "text": "4/ Performance fees, however, are a totally different animal.\n\nThese fees accrue whenever a fund is above it's previously crystalized high-water mark (highest NAV at the end of its prior fee period, often quarterly).  \n\nWhen above this level, a 20% fee means net returns move 80% https://t.co/rwiIugm55G"
+  }
+ },
+ {
+  "id": "2129955467535298950",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:30.000Z",
+  "text": "7/ But now consider a fund that seeks to provide gold exposure with a constant 10% volatility.\n\nThe performance fee will still shrink the regressed weights when they're in play.  \n\nBut if you know it's targeting 10% volatility, you really just need the regression for direction https://t.co/uc9Od522ow",
+  "url": "https://x.com/choffstein/status/2129955467535298950",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 474,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955464699854874",
+   "text": "6/ Clearly you'd want to be modeling gross returns rather than net returns here to capture the underlying return driver.\n\nIf you don't, the position you get back will shrink when the performance fee is in play.\n\nSo, performance fees scale position sizes.  \n\nAnd that's the problem https://t.co/EoYlwUJoaX"
+  }
+ },
+ {
+  "id": "2129955464699854874",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:30.000Z",
+  "text": "6/ Clearly you'd want to be modeling gross returns rather than net returns here to capture the underlying return driver.\n\nIf you don't, the position you get back will shrink when the performance fee is in play.\n\nSo, performance fees scale position sizes.  \n\nAnd that's the problem https://t.co/EoYlwUJoaX",
+  "url": "https://x.com/choffstein/status/2129955464699854874",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 510,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955462078493126",
+   "text": "5/ Now consider the same 100% gold fund and slap on a 100% performance fee.\n\nAbove the mark, net NAV can't move.  The returns will look like 0% gold.\n\nBelow the mark, returns look like 100% gold. https://t.co/aUgzkG3IOO"
+  }
+ },
+ {
+  "id": "2129955470307672113",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:31.000Z",
+  "text": "8/ For CTAs, most funds look like the latter.  \n\nThey tend to size by volatility and target a known level of risk.\n\nSo, if you regress and then vol target after, fitting to net is \"fine.\" https://t.co/qi6vnISLlP",
+  "url": "https://x.com/choffstein/status/2129955470307672113",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 436,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955467535298950",
+   "text": "7/ But now consider a fund that seeks to provide gold exposure with a constant 10% volatility.\n\nThe performance fee will still shrink the regressed weights when they're in play.  \n\nBut if you know it's targeting 10% volatility, you really just need the regression for direction https://t.co/uc9Od522ow"
+  }
+ },
+ {
+  "id": "2129955476271955979",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:32.000Z",
+  "text": "10/ The implications are clear at extremes.  Assume a 100% performance fee on the underlying managers.\n\nLet's say Gold is above its mark but WTI isn't.  The net index will move entirely with WTI and the regression will say \"100% oil\"  The vol target scales oil up to full risk. https://t.co/zGYEPdaiRI",
+  "url": "https://x.com/choffstein/status/2129955476271955979",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 409,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955473293975665",
+   "text": "9/ There are, of course, important wrinkles to consider.\n\nThese indexes are made up of multiple managers.  How does this logic change depending on how homogenous they are?\n\nConsider two cases.  In the first, an index is made up of two 10% volatility targeting funds: Brent and https://t.co/qpa2ZGEusF"
+  }
+ },
+ {
+  "id": "2129955473293975665",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:32.000Z",
+  "text": "9/ There are, of course, important wrinkles to consider.\n\nThese indexes are made up of multiple managers.  How does this logic change depending on how homogenous they are?\n\nConsider two cases.  In the first, an index is made up of two 10% volatility targeting funds: Brent and https://t.co/qpa2ZGEusF",
+  "url": "https://x.com/choffstein/status/2129955473293975665",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 431,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955470307672113",
+   "text": "8/ For CTAs, most funds look like the latter.  \n\nThey tend to size by volatility and target a known level of risk.\n\nSo, if you regress and then vol target after, fitting to net is \"fine.\" https://t.co/qi6vnISLlP"
+  }
+ },
+ {
+  "id": "2129955478935396715",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:33.000Z",
+  "text": "11/ In the same setup with Brent and WTI, not only is it far less likely for them to be hitting high water marks at different times, but even if they are, they're so correlated it doesn't really matter. https://t.co/QBexEvbjZ2",
+  "url": "https://x.com/choffstein/status/2129955478935396715",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 377,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955476271955979",
+   "text": "10/ The implications are clear at extremes.  Assume a 100% performance fee on the underlying managers.\n\nLet's say Gold is above its mark but WTI isn't.  The net index will move entirely with WTI and the regression will say \"100% oil\"  The vol target scales oil up to full risk. https://t.co/zGYEPdaiRI"
+  }
+ },
+ {
+  "id": "2129955481510666296",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:34.000Z",
+  "text": "12/ In a simulation with a 20% fee, applying a post-fit volatility target removed 91% of the fees tracking error for a Brent/WTI mix, but only 42% for gold and WTI.\n\nThe volatility target can fix a resize but not a tilt. https://t.co/dTgvzyaC1r",
+  "url": "https://x.com/choffstein/status/2129955481510666296",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 365,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955478935396715",
+   "text": "11/ In the same setup with Brent and WTI, not only is it far less likely for them to be hitting high water marks at different times, but even if they are, they're so correlated it doesn't really matter. https://t.co/QBexEvbjZ2"
+  }
+ },
+ {
+  "id": "2129955488603267533",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:35.000Z",
+  "text": "14/ But why not just gross the index back up instead?  Even if you get every manager's fee rate and crystallization schedule, you'd also need their individual returns.  Which, often, simply aren't published.\n\nSo, you can try to approximate it at the index level, but we return back to the homogenous vs heterogenous composition issue.",
+  "url": "https://x.com/choffstein/status/2129955488603267533",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 318,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955485646291312",
+   "text": "13/ This means that if we're blending managers that are reasonably correlated and all applying volatility targeting approaches, we can scale our weights after we fit net index returns to get back to a gross approximation."
+  }
+ },
+ {
+  "id": "2129955485646291312",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:35.000Z",
+  "text": "13/ This means that if we're blending managers that are reasonably correlated and all applying volatility targeting approaches, we can scale our weights after we fit net index returns to get back to a gross approximation.",
+  "url": "https://x.com/choffstein/status/2129955485646291312",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 327,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955481510666296",
+   "text": "12/ In a simulation with a 20% fee, applying a post-fit volatility target removed 91% of the fees tracking error for a Brent/WTI mix, but only 42% for gold and WTI.\n\nThe volatility target can fix a resize but not a tilt. https://t.co/dTgvzyaC1r"
+  }
+ },
+ {
+  "id": "2129955490574524421",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:36.000Z",
+  "text": "15/ One last catch: volatility targeting assumes you know the target.  \n\nFor one fund, that's possible.  \n\nFor an index, you're estimating it and it's technically a moving target given position divergences among underlying managers. https://t.co/uQ3o7EJwgg",
+  "url": "https://x.com/choffstein/status/2129955490574524421",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1626,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955488603267533",
+   "text": "14/ But why not just gross the index back up instead?  Even if you get every manager's fee rate and crystallization schedule, you'd also need their individual returns.  Which, often, simply aren't published.\n\nSo, you can try to approximate it at the index level, but we return back to the homogenous vs heterogenous composition issue."
+  }
+ },
+ {
+  "id": "2129955494517264890",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T15:05:37.000Z",
+  "text": "16/ TL;DR: Management fees don't impact your regressed positions.  \n\nIn a single strategy, performance fees shrink positions.  If it's a volatility-targeting strategy, you can re-scale weights to target gross.\n\nIn a multi-manager index, composition matters.  No matter what you do to reconstruct gross, there is noise.  But in certain scenarios – which I think an index of trend managers falls under – you can use volatility targeting re-scaling as a proxy.",
+  "url": "https://x.com/choffstein/status/2129955494517264890",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1582,
+  "bookmarks": 5,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2129955490574524421",
+   "text": "15/ One last catch: volatility targeting assumes you know the target.  \n\nFor one fund, that's possible.  \n\nFor an index, you're estimating it and it's technically a moving target given position divergences among underlying managers. https://t.co/uQ3o7EJwgg"
+  }
+ },
+ {
+  "id": "2129987216860672232",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-07T17:11:40.000Z",
+  "text": "New stacked fund about to hit the market...\n\n$WNTE from Winton.\n\n100% US Equity + 100% Managed Futures (mostly trend + some carry).\n\nRead more: https://t.co/ieagcZkWPt\n\nExpecting it to be listed on the Nasdaq soon.\n\n🥞🚀",
+  "url": "https://x.com/choffstein/status/2129987216860672232",
+  "likes": 57,
+  "retweets": 4,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 7816,
+  "bookmarks": 30
+ },
+ {
+  "id": "2129999716746445221",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-07T18:01:20.000Z",
+  "text": "This Thursday 👇 https://t.co/hWft9rUjgG",
+  "url": "https://x.com/choffstein/status/2129999716746445221",
+  "likes": 7,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3147,
+  "bookmarks": 1,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129994487879413982",
+   "text": "How are the new @WisdomTreeFunds / Return Stacked® Model Portfolios built? What’s inside them? Get the answers live from @choffstein, @JeremyDSchwartz, and John Hill on Thursday, Dec. 10 at 3:00 PM ET, with Q&amp;A to follow. https://t.co/IkD5AWb8bR"
+  }
+ },
+ {
+  "id": "2130009744593105403",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-07T18:41:11.000Z",
+  "text": "👋 Hey LPL Advisors\n\nAfter 2+ years of conversations, your home office has built out its governance controls enough to consider Return Stacked® ETFs.\n\nThe bad news is that with internal personnel turnover, previously filed onboarding requests were lost.\n\nSo, if you're interested",
+  "url": "https://x.com/choffstein/status/2130009744593105403",
+  "likes": 42,
+  "retweets": 3,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 10249,
+  "bookmarks": 13
+ },
+ {
+  "id": "2130023520021467553",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-07T19:35:55.000Z",
+  "text": "@Keifreibierrr Well, they're not even available yet... so, not yet.",
+  "url": "https://x.com/choffstein/status/2130023520021467553",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 334,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130020494875476305",
+   "text": "@choffstein Are they NTF on sam?"
+  }
+ }
+]
