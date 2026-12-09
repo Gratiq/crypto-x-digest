@@ -1,22 +1,142 @@
 [
  {
-  "id": "2129982073855488514",
+  "id": "2130361678449750396",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "quote",
+  "created_at": "2026-12-08T17:59:39.000Z",
+  "text": "Congratulations to the entire Mecka team!\n\nAfter leading early rounds we are ecstactic to quadruple down here https://t.co/kItGzB0AeY",
+  "url": "https://x.com/pythianism/status/2130361678449750396",
+  "likes": 114,
+  "retweets": 4,
+  "replies": 11,
+  "quotes": 0,
+  "impressions": 14142,
+  "bookmarks": 12,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130358491034554688",
+   "text": "Today @MeckaAI announces our $126M Series C at a $1.4B valuation led by @lightspeedvp, with @CapitalG \n\nWe continue to accelerate towards a future of abundant general purpose robotics and it seems closer than ever https://t.co/O4zOGHvNtt"
+  }
+ },
+ {
+  "id": "2130379252617154642",
   "username": "pythianism",
   "username_canon": "pythianism",
   "type": "retweet",
-  "created_at": "2026-12-07T16:51:14.000Z",
-  "text": "RT @jasontheutopian: bring in the hands!",
-  "url": "https://x.com/pythianism/status/2129982073855488514",
+  "created_at": "2026-12-08T19:09:29.000Z",
+  "text": "RT @jonahcader: Robotics needs training data that reflects the diversity of tasks robots will perform in the real world.\n\nExcited to announ…",
+  "url": "https://x.com/pythianism/status/2130379252617154642",
   "likes": 0,
-  "retweets": 1,
+  "retweets": 2,
   "replies": 0,
   "quotes": 0,
-  "impressions": 851,
+  "impressions": 803,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129973944472019047",
-   "text": "bring in the hands! https://t.co/gkHStxbvuz"
+   "id": "2130378647127335266",
+   "text": "Robotics needs training data that reflects the diversity of tasks robots will perform in the real world.\n\nExcited to announce that we at @Lightspeedvp are leading @MeckaAI’s $126M Series C!\n\nCC: Sebastian Duesterhoeft https://t.co/j8XuHffIKr"
+  }
+ },
+ {
+  "id": "2130390280398623000",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-08T19:53:18.000Z",
+  "text": "RT @lightspeedvp: We’re excited to lead @MeckaAI’s $126M Series C!\n\nRobotics has the potential to transform how physical work gets done. Wh…",
+  "url": "https://x.com/pythianism/status/2130390280398623000",
+  "likes": 0,
+  "retweets": 16,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 838,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130363058304209405",
+   "text": "We’re excited to lead @MeckaAI’s $126M Series C!\n\nRobotics has the potential to transform how physical work gets done. While language models learned from vast amounts of text online, robotics needs training data that captures how people move, handle objects and perform tasks across different environments.\n\nMecka is building infrastructure for both training and deploying robots, combining custom hardware and sensors with global collection operations and in-house research.\n\nThe team is developing tools to help businesses put robots to work in the real world.\n\nCongratulations to co-founders @joshavata, @jasontheutopian, @duynguyxn and @mog3n and the entire Mecka team!\n\nCC: Sebastian Duesterhoeft, @jonahcader"
+  }
+ },
+ {
+  "id": "2130390430944834024",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "reply",
+  "created_at": "2026-12-08T19:53:54.000Z",
+  "text": "@jasontheutopian 🕊️🕊️🕊️",
+  "url": "https://x.com/pythianism/status/2130390430944834024",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 100,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130376017864957999",
+   "text": "@pythianism martingale"
+  }
+ },
+ {
+  "id": "2130400216432194028",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "reply",
+  "created_at": "2026-12-08T20:32:47.000Z",
+  "text": "@jonahcader Stoked!!!",
+  "url": "https://x.com/pythianism/status/2130400216432194028",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 98,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130400039428407471",
+   "text": "@pythianism Excited to work together here @pythianism !"
+  }
+ },
+ {
+  "id": "2130410141657018574",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-08T21:12:13.000Z",
+  "text": "RT @hiFramework: Huge congrats to @MeckaAI on becoming a unicorn with its $126M Series C at a $1.4B valuation!\n\nProud to join this round an…",
+  "url": "https://x.com/pythianism/status/2130410141657018574",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 732,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130408371266392485",
+   "text": "Huge congrats to @MeckaAI on becoming a unicorn with its $126M Series C at a $1.4B valuation!\n\nProud to join this round and quadruple down on @joshavata and the team pioneering how robots learn and put those skills to work in the real world. https://t.co/jrqF4EOQTG"
+  }
+ },
+ {
+  "id": "2130433399357862097",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-08T22:44:38.000Z",
+  "text": "RT @jasonkimvc: today we announced our series c led by lightspeed with google/alphabet\n\nour secret is to bring on the smartest and kindest…",
+  "url": "https://x.com/pythianism/status/2130433399357862097",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 793,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130412705144246726",
+   "text": "today we announced our series c led by lightspeed with google/alphabet\n\nour secret is to bring on the smartest and kindest world class people \n\nand work seven days a week \n\nif that sounds exciting \n\ncome join us\n\nwe are hiring \n https://t.co/eg60xS5iFf"
   }
  }
 ]

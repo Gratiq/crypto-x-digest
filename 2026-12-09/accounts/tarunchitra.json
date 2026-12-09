@@ -1,0 +1,57 @@
+[
+ {
+  "id": "2130350840867172577",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-08T17:16:35.000Z",
+  "text": "RT @_anishlk: wait so is the SOTA college application now just like \"I went to RSI/PROMYS and with my goofy ahh harness we resolved this co…",
+  "url": "https://x.com/tarunchitra/status/2130350840867172577",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 397,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130100561391608117",
+   "text": "wait so is the SOTA college application now just like \"I went to RSI/PROMYS and with my goofy ahh harness we resolved this conjecture which implies (IT)^s = (O) V E(R)\" https://t.co/RsfGkPeweM"
+  }
+ },
+ {
+  "id": "2130434683968364825",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-08T22:49:44.000Z",
+  "text": "Someone needs to redraw the Mumford map soon... https://t.co/XRRRlgQZAr https://t.co/bDASLb9YyL",
+  "url": "https://x.com/tarunchitra/status/2130434683968364825",
+  "likes": 12,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1893,
+  "bookmarks": 3,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130321935351308768",
+   "text": "Apropos of nothing, it might be a good time to catch up on some F1\n\nhttps://t.co/Z7uknJRW5f https://t.co/fsSx84yc8p"
+  }
+ },
+ {
+  "id": "2130511085233197064",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "original",
+  "created_at": "2026-12-09T03:53:20.000Z",
+  "text": "2026 https://t.co/CGXAeqxa8F",
+  "url": "https://x.com/tarunchitra/status/2130511085233197064",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1112,
+  "bookmarks": 0
+ }
+]

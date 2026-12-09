@@ -1,31 +1,30 @@
-# @rleshner — посты за 2026-12-08
+# @rleshner — посты за 2026-12-09
 
-Всего: 4
+Всего: 3
 
-## 2026-12-07 18:00 UTC · ответ
+## 2026-12-08 15:51 UTC · репост
 
-@argofowl This is not at all how Neon talks to me https://t.co/5hpF9w5iWo
+RT @SuperstateInc: Moving securities onchain means bringing more than private funds.
 
-❤ 37 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2378  
-https://x.com/rleshner/status/2129999385568116743
+With @InvescoUS IROXX, FundOS supports its first publ…
 
-## 2026-12-07 20:59 UTC · репост
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 604  
+https://x.com/rleshner/status/2130329362876813448
 
-RT @SuperstateInc: Three years in, the Superstate Soirée is still one of our favorite nights of the year. Thank you to everyone who filled…
+## 2026-12-08 17:04 UTC · цитата
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 522  
-https://x.com/rleshner/status/2130044578338398236
+This completely checks out.
 
-## 2026-12-07 21:00 UTC · ответ
+“I was 13 when I started sippin' lean”
 
-@jbrukh @argofowl Yes!
+Lean 0.1 was released June 16, 2014, while Lil Pump was exactly 13 years old. He's been at it since the very beginning. https://t.co/GpUTnPZ68u
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 191  
-https://x.com/rleshner/status/2130044867640541272
+❤ 6619 · 🔁 188 · 💬 22 · цитат 3 · просмотров 111513  
+https://x.com/rleshner/status/2130347720472666408
 
-## 2026-12-07 21:03 UTC · ответ
+## 2026-12-08 17:29 UTC · репост
 
-@WhatMathMeans You earned a follow
+RT @jpmorgan: We are aware of claims today on X of a data leak of our company information on the dark web. We have found no evidence this i…
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2462  
-https://x.com/rleshner/status/2130045620643663956
+❤ 0 · 🔁 245 · 💬 0 · цитат 0 · просмотров 593  
+https://x.com/rleshner/status/2130354091989647426

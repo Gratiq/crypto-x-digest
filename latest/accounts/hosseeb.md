@@ -1,32 +1,30 @@
-# @hosseeb — посты за 2026-12-08
+# @hosseeb — посты за 2026-12-09
 
 Всего: 3
 
-## 2026-12-08 01:08 UTC · репост
+## 2026-12-08 16:25 UTC · цитата
 
-RT @Thomas_Woodside: Today, two bills were introduced in California that are likely to be the most significant pieces of proposed AI policy…
+→Launch of Ethena USDTe: tokenized secured credit product 
+→XAU₮ integration as collateral for USDe gold basis 
+→Ethena to receive strategic investment from Tether, with an option to acquire up to 3% of token supply over the next year
 
-❤ 0 · 🔁 89 · 💬 0 · цитат 0 · просмотров 1321  
-https://x.com/hosseeb/status/2130107323532161480
+Rain or shine, Ethena ships. https://t.co/vHIxc4owJv
 
-## 2026-12-08 01:48 UTC · цитата
+❤ 127 · 🔁 11 · 💬 10 · цитат 0 · просмотров 8192  
+https://x.com/hosseeb/status/2130337999603061017
 
-Every cycle, investors convince themselves that they can finally write BTC  off and stop paying attention.
+## 2026-12-08 20:07 UTC · репост
 
-Every single time they're wrong. It always comes back.
+RT @soupsranjan: We recently tested TypeSafe AI’s Jev against Opus 5.5 to see how well it could detect fraud.
 
-Not because of hype or speculation. 
+We ran the same 100 labeled…
 
-But because civilization now has a Bitcoin-shaped hole in it. If Bitcoin were destroyed tomorrow, we'd have no choice but to reinvent it.
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 1485  
+https://x.com/hosseeb/status/2130393869770797476
 
-❤ 197 · 🔁 11 · 💬 31 · цитат 1 · просмотров 12133  
-https://x.com/hosseeb/status/2130117171556630898
+## 2026-12-09 04:53 UTC · цитата
 
-## 2026-12-08 05:48 UTC · репост
+The first steps toward nationalization have begun. https://t.co/dcWV8XI86j
 
-RT @TrustlessState: Near Intents consistently putting big numbers on the board 
-
-If @near_intents we're a CEX, it would rank about 10th-12t…
-
-❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 907  
-https://x.com/hosseeb/status/2130177785050083594
+❤ 68 · 🔁 5 · 💬 5 · цитат 1 · просмотров 6121  
+https://x.com/hosseeb/status/2130526106826743972

@@ -1,42 +1,26 @@
-# @tomhschmidt — посты за 2026-12-08
+# @tomhschmidt — посты за 2026-12-09
 
-Всего: 5
+Всего: 3
 
-## 2026-12-07 15:24 UTC · репост
+## 2026-12-08 13:38 UTC · репост
 
-RT @EthenaPay: Ethena Pay is now live in the largest consumer market in the world: the US 🇺🇸
+RT @ethena: We are collaborating with Tether, the largest stablecoin issuer in the world, to jointly support the growth of our respective p…
 
-Earn up to 5% cashback and 6% rewards on your…
+❤ 0 · 🔁 165 · 💬 0 · цитат 0 · просмотров 213  
+https://x.com/tomhschmidt/status/2130295852430233905
 
-❤ 0 · 🔁 61 · 💬 0 · цитат 0 · просмотров 200  
-https://x.com/tomhschmidt/status/2129960155215253993
+## 2026-12-08 13:58 UTC · цитата
 
-## 2026-12-07 18:00 UTC · репост
+this market is separating the serious stablecoin issuers from the tourists, and it’s clear that @ethena is bringing serious game.
 
-RT @joshua_j_lim: some quick thoughts here:
+huge congrats to @gdog97_ and team! https://t.co/B6fd1aoXti
 
-- Coinbase discount to Binance has completely closed here, this is the most positive the sprea…
+❤ 68 · 🔁 3 · 💬 4 · цитат 0 · просмотров 3639  
+https://x.com/tomhschmidt/status/2130301092923900247
 
-❤ 0 · 🔁 34 · 💬 0 · цитат 0 · просмотров 206  
-https://x.com/tomhschmidt/status/2129999486735016414
+## 2026-12-08 21:09 UTC · ответ
 
-## 2026-12-07 21:09 UTC · пост
+@valkenburgh I’m sitting my ass down and listening and learning
 
-made it to god’s country https://t.co/cC6KqBw62j
-
-❤ 79 · 🔁 1 · 💬 18 · цитат 0 · просмотров 5275  
-https://x.com/tomhschmidt/status/2130047045784203392
-
-## 2026-12-07 22:22 UTC · ответ
-
-@werningfacundo no mames güey 😹😹🙏
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 122  
-https://x.com/tomhschmidt/status/2130065337718857734
-
-## 2026-12-07 23:15 UTC · ответ
-
-@itszore 👎
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 103  
-https://x.com/tomhschmidt/status/2130078804626313307
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 87  
+https://x.com/tomhschmidt/status/2130409380990337231

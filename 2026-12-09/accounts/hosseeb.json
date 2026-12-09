@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2130337999603061017",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-08T16:25:33.000Z",
+  "text": "→Launch of Ethena USDTe: tokenized secured credit product \n→XAU₮ integration as collateral for USDe gold basis \n→Ethena to receive strategic investment from Tether, with an option to acquire up to 3% of token supply over the next year\n\nRain or shine, Ethena ships. https://t.co/vHIxc4owJv",
+  "url": "https://x.com/hosseeb/status/2130337999603061017",
+  "likes": 127,
+  "retweets": 11,
+  "replies": 10,
+  "quotes": 0,
+  "impressions": 8192,
+  "bookmarks": 12,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130287110880120864",
+   "text": "We are collaborating with Tether, the largest stablecoin issuer in the world, to jointly support the growth of our respective products.\n\n→Ethena to support onchain lending distribution for USD₮ &amp; USA₮\n→Upcoming launch of Ethena USDTe: tokenized secured credit product\n→XAU₮ https://t.co/Inwdrbm8oa"
+  }
+ },
+ {
+  "id": "2130393869770797476",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-08T20:07:34.000Z",
+  "text": "RT @soupsranjan: We recently tested TypeSafe AI’s Jev against Opus 5.5 to see how well it could detect fraud.\n\nWe ran the same 100 labeled…",
+  "url": "https://x.com/hosseeb/status/2130393869770797476",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1485,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130072653306434035",
+   "text": "We recently tested TypeSafe AI’s Jev against Opus 5.5 to see how well it could detect fraud.\n\nWe ran the same 100 labeled fraud events through both models and asked, “Is this event fraud?”\n\nI came away with 3 big takeaways:\n\n1. Jev won on both speed and cost.\n\nI’ll share the https://t.co/keDs7XXOi4"
+  }
+ },
+ {
+  "id": "2130526106826743972",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-09T04:53:01.000Z",
+  "text": "The first steps toward nationalization have begun. https://t.co/dcWV8XI86j",
+  "url": "https://x.com/hosseeb/status/2130526106826743972",
+  "likes": 68,
+  "retweets": 5,
+  "replies": 5,
+  "quotes": 1,
+  "impressions": 6121,
+  "bookmarks": 18,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130516002320593096",
+   "text": "The CIA is sharing top-secret foreign intelligence and analysis with leading U.S. AI companies to help them maintain their lead over China -  confirmed to The Washington Post by one current U.S. official with direct knowledge and two former officials briefed on the policy. https://t.co/CO50NEahvU"
+  }
+ }
+]

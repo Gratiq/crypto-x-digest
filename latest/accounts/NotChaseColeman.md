@@ -1,101 +1,84 @@
-# @NotChaseColeman — посты за 2026-12-08
+# @NotChaseColeman — посты за 2026-12-09
 
-Всего: 14
+Всего: 11
 
-## 2026-12-07 17:48 UTC · репост
+## 2026-12-08 19:11 UTC · цитата
 
-RT @ezrajsolo: https://t.co/IgmCpTP9sS
+Whoever selected “Lower” shouldn’t be trading onchain and have no idea how liquidity pools work. https://t.co/gE6EVTWzkE
 
-❤ 0 · 🔁 1512 · 💬 0 · цитат 0 · просмотров 657  
-https://x.com/NotChaseColeman/status/2129996372363645402
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1294  
+https://x.com/NotChaseColeman/status/2130379754968580164
 
-## 2026-12-07 20:53 UTC · репост
+## 2026-12-08 19:22 UTC · репост
 
-RT @floordotsupply: big week
+RT @TylerDurden: https://t.co/6kaiH575QF
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 625  
-https://x.com/NotChaseColeman/status/2130043141881233831
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 543  
+https://x.com/NotChaseColeman/status/2130382576754033026
 
-## 2026-12-08 01:51 UTC · пост
+## 2026-12-08 19:52 UTC · ответ
 
-The bonding curve and bundling are dead.
+@Solaratrade Looks cool
 
-❤ 19 · 🔁 0 · 💬 8 · цитат 0 · просмотров 1721  
-https://x.com/NotChaseColeman/status/2130117931036184614
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 61  
+https://x.com/NotChaseColeman/status/2130390176199516462
 
-## 2026-12-08 01:59 UTC · ответ
+## 2026-12-08 19:54 UTC · ответ
 
-@yishanyugong big week
+@0xOmnia https://t.co/Xw8Mht8Z6S
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 103  
-https://x.com/NotChaseColeman/status/2130119963143012591
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 100  
+https://x.com/NotChaseColeman/status/2130390520937710042
 
-## 2026-12-08 02:54 UTC · ответ
+## 2026-12-08 20:20 UTC · репост
 
-@yishanyugong @iAmNihaoCat @mihaopfps Hold my beer
+RT @medusa100x: I don't usually post like this.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 55  
-https://x.com/NotChaseColeman/status/2130133920725508555
+but I've seen what's coming, and in the next few months @floordotsupply is going to quite…
 
-## 2026-12-08 03:23 UTC · ответ
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 595  
+https://x.com/NotChaseColeman/status/2130397227856122047
 
-@frankdegods 100% guaranteed that most of your followers dk who Adam Back is (im not one of them)
+## 2026-12-08 20:28 UTC · репост
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 413  
-https://x.com/NotChaseColeman/status/2130141178746003740
+RT @XBTwave: As long as @floordotsupply gets some good runners and keeps good marketing I think it’ll be around to stay 
 
-## 2026-12-08 03:27 UTC · ответ
+It completely fli…
 
-@GlitchyMagic_ Floor
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 617  
+https://x.com/NotChaseColeman/status/2130399204027806003
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 86  
-https://x.com/NotChaseColeman/status/2130142181188932061
+## 2026-12-08 20:29 UTC · ответ
 
-## 2026-12-08 03:27 UTC · ответ
+@XBTwave @floordotsupply New Paradigm
 
-@baggioblue802 It is
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 178  
+https://x.com/NotChaseColeman/status/2130399287666147599
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 70  
-https://x.com/NotChaseColeman/status/2130142266706600314
+## 2026-12-08 20:45 UTC · ответ
 
-## 2026-12-08 03:28 UTC · ответ
+@RyzoBlue You realize the problem is because of how the bonding curve is designed right
 
-@GlitchyMagic_ @floordotsupply
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 414  
+https://x.com/NotChaseColeman/status/2130403514950332560
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 84  
-https://x.com/NotChaseColeman/status/2130142550669271146
+## 2026-12-08 20:56 UTC · ответ
 
-## 2026-12-08 03:33 UTC · ответ
+@RyzoBlue Study @floordotsupply live soon
 
-@GlitchyMagic_ @floordotsupply Youll see in time
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 153  
+https://x.com/NotChaseColeman/status/2130406102055727536
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 88  
-https://x.com/NotChaseColeman/status/2130143721236676694
+## 2026-12-08 21:09 UTC · ответ
 
-## 2026-12-08 04:03 UTC · цитата
+@RyzoBlue @floordotsupply Scrapping the token for now. No token for a while.
 
-I remember when a “higher cap” was $1B https://t.co/FKILeRGT6G
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 136  
+https://x.com/NotChaseColeman/status/2130409407968350244
 
-❤ 14 · 🔁 1 · 💬 5 · цитат 0 · просмотров 1785  
-https://x.com/NotChaseColeman/status/2130151275564261636
+## 2026-12-08 21:15 UTC · ответ
 
-## 2026-12-08 04:34 UTC · пост
+@RyzoBlue @floordotsupply It is technically live on mainnet but roll out starts soon.
 
-What do you think happens to charts if you flipped the bonding curve?
-
-❤ 7 · 🔁 1 · 💬 5 · цитат 0 · просмотров 1271  
-https://x.com/NotChaseColeman/status/2130159152647336092
-
-## 2026-12-08 04:47 UTC · ответ
-
-@8055ZKH New paradigm
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
-https://x.com/NotChaseColeman/status/2130162285658492950
-
-## 2026-12-08 06:14 UTC · ответ
-
-@yishanyugong Higher market caps https://t.co/C7MDuvrYla
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 61  
-https://x.com/NotChaseColeman/status/2130184338570399918
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 126  
+https://x.com/NotChaseColeman/status/2130411002520908166

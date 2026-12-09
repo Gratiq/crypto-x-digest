@@ -1,33 +1,28 @@
-# @hansolar21 — посты за 2026-12-08
+# @hansolar21 — посты за 2026-12-09
 
-Всего: 4
+Всего: 3
 
-## 2026-12-08 01:00 UTC · цитата
+## 2026-12-08 10:17 UTC · цитата
 
-Should've taken my advice and held my shorts 🥲 https://t.co/5x7kEjhFEh
+Feels like a new normal.
 
-❤ 27 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2869  
-https://x.com/hansolar21/status/2130105234785800438
+Alpha generation increasingly happens privately in corps that have access to compute and frontier models.
 
-## 2026-12-08 01:02 UTC · репост
+Adjust and adapt. https://t.co/3nz7MJiEsj
 
-RT @fejau_inc: So insiders knew and built up shorts for a whole month?
+❤ 57 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4467  
+https://x.com/hansolar21/status/2130245434367197235
 
-Would explain the absurd OI https://t.co/6wxqn2Hh41
+## 2026-12-08 14:18 UTC · пост
 
-❤ 0 · 🔁 67 · 💬 0 · цитат 0 · просмотров 752  
-https://x.com/hansolar21/status/2130105642098819448
+What if, after 17 years of crypto innovation, a 3x leveraged semiconductor ETF ends up banking the unbanked? https://t.co/8VlL7HIgXL
 
-## 2026-12-08 01:33 UTC · ответ
+❤ 100 · 🔁 2 · 💬 14 · цитат 1 · просмотров 5859  
+https://x.com/hansolar21/status/2130306011001159841
 
-@ColeGotTweets Congrats on the feature!
+## 2026-12-08 14:21 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 187  
-https://x.com/hansolar21/status/2130113392388264210
+@doodlely213 SOXL is the new BTC 😅
 
-## 2026-12-08 07:12 UTC · ответ
-
-@ponyo_fp Wow. This is so good!
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 49  
-https://x.com/hansolar21/status/2130198726853747164
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 277  
+https://x.com/hansolar21/status/2130306697587741081

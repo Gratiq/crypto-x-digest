@@ -1,0 +1,103 @@
+[
+ {
+  "id": "2130229613510987804",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "quote",
+  "created_at": "2026-12-08T09:14:52.000Z",
+  "text": "Aaaaaaaaaaaaaaaaaaaaa https://t.co/7udzugRYgt",
+  "url": "https://x.com/EvgenyGaevoy/status/2130229613510987804",
+  "likes": 143,
+  "retweets": 2,
+  "replies": 8,
+  "quotes": 0,
+  "impressions": 19866,
+  "bookmarks": 8,
+  "referenced": {
+   "type": "quoted",
+   "id": "2129976730752262630",
+   "text": "PETER JACKSON is reportedly coming out of narrative filmmaking retirement to write and direct a three-part theatrical trilogy adapting J.R.R. Tolkien’s ‘THE SILMARILLION’ for Warner Bros.\n\nInsiders claim the landmark multi-film agreement follows recent negotiations with the https://t.co/hcVPZfTuyc"
+  }
+ },
+ {
+  "id": "2130229617382621270",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "reply",
+  "created_at": "2026-12-08T09:14:53.000Z",
+  "text": "Pour one for Amazon",
+  "url": "https://x.com/EvgenyGaevoy/status/2130229617382621270",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1223,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130229613510987804",
+   "author": "EvgenyGaevoy",
+   "text": "Aaaaaaaaaaaaaaaaaaaaa https://t.co/7udzugRYgt"
+  }
+ },
+ {
+  "id": "2130294331772952799",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "quote",
+  "created_at": "2026-12-08T13:32:02.000Z",
+  "text": "can I just say that it takes a whole other type of perseverance to keep grinding in whatever market the way Guy is🫡 https://t.co/jjpLzGiFvS",
+  "url": "https://x.com/EvgenyGaevoy/status/2130294331772952799",
+  "likes": 259,
+  "retweets": 13,
+  "replies": 8,
+  "quotes": 2,
+  "impressions": 17796,
+  "bookmarks": 22,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130287420386283773",
+   "text": "Tether has created the single most important and widely used product in all of crypto that has had the largest impact on real people's lives.\n\nIt is now obvious this is a once in a century company that will continue to reshape how the world accesses and interacts with the largest https://t.co/Sr5uLpUM4D"
+  }
+ },
+ {
+  "id": "2130336816385372528",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "quote",
+  "created_at": "2026-12-08T16:20:51.000Z",
+  "text": "something something torment nexus https://t.co/Wvp20sWSnp",
+  "url": "https://x.com/EvgenyGaevoy/status/2130336816385372528",
+  "likes": 19,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 6816,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130316852018479367",
+   "text": "Let’s give a warm welcome to all Vault Dwellers entering Vault 66 and 99! \n\nWe can’t wait to see how you perform. 👍 https://t.co/xE7LOEJk8y"
+  }
+ },
+ {
+  "id": "2130409819748315430",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-08T21:10:56.000Z",
+  "text": "RT @mert: Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all t…",
+  "url": "https://x.com/EvgenyGaevoy/status/2130409819748315430",
+  "likes": 0,
+  "retweets": 308,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 976,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130401073236165045",
+   "text": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move all systems off Cloudlare. https://t.co/n3ZeXjDGBP"
+  }
+ }
+]

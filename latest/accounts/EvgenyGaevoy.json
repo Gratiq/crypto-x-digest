@@ -1,262 +1,103 @@
 [
  {
-  "id": "2129844622507888768",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-07T07:45:03.000Z",
-  "text": "RT @VitalikButerin: Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter a…",
-  "url": "https://x.com/EvgenyGaevoy/status/2129844622507888768",
-  "likes": 0,
-  "retweets": 633,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 857,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129807379802018193",
-   "text": "Part of why I believe that cryptography will survive, and the \"AI cryptography apocalypse\" will not look like smarter and smarter AIs that keep breaking everything - rather, I expect it will be a one-time event from which we will settle into a new normal. https://t.co/hb9enIUWEC"
-  }
- },
- {
-  "id": "2129872807060463860",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-07T09:37:02.000Z",
-  "text": "RT @inversebrah: vegas https://t.co/317tyXB9mJ",
-  "url": "https://x.com/EvgenyGaevoy/status/2129872807060463860",
-  "likes": 0,
-  "retweets": 17,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1288,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129749627725570370",
-   "text": "vegas https://t.co/317tyXB9mJ https://t.co/Eonq2M8n7q"
-  }
- },
- {
-  "id": "2129886883870351747",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "reply",
-  "created_at": "2026-12-07T10:32:59.000Z",
-  "text": "@CL207 i dont think people follow clavicular for being genuine/truthful lol",
-  "url": "https://x.com/EvgenyGaevoy/status/2129886883870351747",
-  "likes": 27,
-  "retweets": 0,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 2045,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129885541890216178",
-   "text": ""
-  }
- },
- {
-  "id": "2129888668378927160",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "reply",
-  "created_at": "2026-12-07T10:40:04.000Z",
-  "text": "@CL207 I think people follow him for freak/cringe content. This sort of tracks (once he starts getting into fights with Ansem). Maybe they are all in arena trying (llm assisted) things",
-  "url": "https://x.com/EvgenyGaevoy/status/2129888668378927160",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 2,
-  "quotes": 0,
-  "impressions": 684,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2129888213338902955",
-   "text": ""
-  }
- },
- {
-  "id": "2129900632538521901",
+  "id": "2130229613510987804",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "quote",
-  "created_at": "2026-12-07T11:27:37.000Z",
-  "text": "My face as I watch the market tank thanks to doom/vague posting from washed up pharma execs and conflicted web2 security CEOs https://t.co/nBMKCz30Kr https://t.co/1XUR2NVwu2",
-  "url": "https://x.com/EvgenyGaevoy/status/2129900632538521901",
-  "likes": 342,
-  "retweets": 4,
-  "replies": 18,
-  "quotes": 1,
-  "impressions": 17619,
-  "bookmarks": 5,
+  "created_at": "2026-12-08T09:14:52.000Z",
+  "text": "Aaaaaaaaaaaaaaaaaaaaa https://t.co/7udzugRYgt",
+  "url": "https://x.com/EvgenyGaevoy/status/2130229613510987804",
+  "likes": 143,
+  "retweets": 2,
+  "replies": 8,
+  "quotes": 0,
+  "impressions": 19866,
+  "bookmarks": 8,
   "referenced": {
    "type": "quoted",
-   "id": "2128993609940680792",
-   "text": "Probably wasn’t the greatest timing for Wintermute end of year party https://t.co/fY5pZ6UYhe"
+   "id": "2129976730752262630",
+   "text": "PETER JACKSON is reportedly coming out of narrative filmmaking retirement to write and direct a three-part theatrical trilogy adapting J.R.R. Tolkien’s ‘THE SILMARILLION’ for Warner Bros.\n\nInsiders claim the landmark multi-film agreement follows recent negotiations with the https://t.co/hcVPZfTuyc"
   }
  },
  {
-  "id": "2129924650649960956",
+  "id": "2130229617382621270",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "reply",
-  "created_at": "2026-12-07T13:03:03.000Z",
-  "text": "@habibivc wintermute has never been net short crypto (like not even close, not even fully in stables, always long)🥲",
-  "url": "https://x.com/EvgenyGaevoy/status/2129924650649960956",
+  "created_at": "2026-12-08T09:14:53.000Z",
+  "text": "Pour one for Amazon",
+  "url": "https://x.com/EvgenyGaevoy/status/2130229617382621270",
   "likes": 3,
   "retweets": 0,
-  "replies": 1,
+  "replies": 2,
   "quotes": 0,
-  "impressions": 392,
+  "impressions": 1223,
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2129901689549545681",
-   "text": "@EvgenyGaevoy Haven’t heard you guys crime anything in a while \n\nIs Wintermute still nuking charts to zero or comfy in stables for next leg (to zero)"
+   "id": "2130229613510987804",
+   "author": "EvgenyGaevoy",
+   "text": "Aaaaaaaaaaaaaaaaaaaaa https://t.co/7udzugRYgt"
   }
  },
  {
-  "id": "2129929355497201803",
+  "id": "2130294331772952799",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
-  "type": "reply",
-  "created_at": "2026-12-07T13:21:45.000Z",
-  "text": "@habibivc its pointless analysis cause you cant see our positions on centralized venues",
-  "url": "https://x.com/EvgenyGaevoy/status/2129929355497201803",
-  "likes": 5,
+  "type": "quote",
+  "created_at": "2026-12-08T13:32:02.000Z",
+  "text": "can I just say that it takes a whole other type of perseverance to keep grinding in whatever market the way Guy is🫡 https://t.co/jjpLzGiFvS",
+  "url": "https://x.com/EvgenyGaevoy/status/2130294331772952799",
+  "likes": 259,
+  "retweets": 13,
+  "replies": 8,
+  "quotes": 2,
+  "impressions": 17796,
+  "bookmarks": 22,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130287420386283773",
+   "text": "Tether has created the single most important and widely used product in all of crypto that has had the largest impact on real people's lives.\n\nIt is now obvious this is a once in a century company that will continue to reshape how the world accesses and interacts with the largest https://t.co/Sr5uLpUM4D"
+  }
+ },
+ {
+  "id": "2130336816385372528",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "quote",
+  "created_at": "2026-12-08T16:20:51.000Z",
+  "text": "something something torment nexus https://t.co/Wvp20sWSnp",
+  "url": "https://x.com/EvgenyGaevoy/status/2130336816385372528",
+  "likes": 19,
   "retweets": 0,
-  "replies": 0,
+  "replies": 2,
   "quotes": 0,
-  "impressions": 237,
-  "bookmarks": 0,
+  "impressions": 6816,
+  "bookmarks": 2,
   "referenced": {
-   "type": "replied_to",
-   "id": "2129928326571839590",
-   "text": "@EvgenyGaevoy Can see that \n\nhttps://t.co/xVnhogz8i7"
+   "type": "quoted",
+   "id": "2130316852018479367",
+   "text": "Let’s give a warm welcome to all Vault Dwellers entering Vault 66 and 99! \n\nWe can’t wait to see how you perform. 👍 https://t.co/xE7LOEJk8y"
   }
  },
  {
-  "id": "2129992913631264983",
+  "id": "2130409819748315430",
   "username": "EvgenyGaevoy",
   "username_canon": "EvgenyGaevoy",
   "type": "retweet",
-  "created_at": "2026-12-07T17:34:18.000Z",
-  "text": "RT @0xWenMoon: Clavicular, Lil Pump and Martin Shkreli discussing Quantum Resistant encryption https://t.co/VGLDTPh6kA",
-  "url": "https://x.com/EvgenyGaevoy/status/2129992913631264983",
+  "created_at": "2026-12-08T21:10:56.000Z",
+  "text": "RT @mert: Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all t…",
+  "url": "https://x.com/EvgenyGaevoy/status/2130409819748315430",
   "likes": 0,
-  "retweets": 12,
+  "retweets": 308,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1227,
+  "impressions": 976,
   "bookmarks": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2129753342473543732",
-   "text": "Clavicular, Lil Pump and Martin Shkreli discussing Quantum Resistant encryption https://t.co/VGLDTPh6kA https://t.co/elQeAPUG43"
-  }
- },
- {
-  "id": "2129997983907447051",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-07T17:54:27.000Z",
-  "text": "RT @0xWenMoon: https://t.co/FhFfrUjSM6",
-  "url": "https://x.com/EvgenyGaevoy/status/2129997983907447051",
-  "likes": 0,
-  "retweets": 28,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1196,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129992827241365697",
-   "text": "https://t.co/FhFfrUjSM6 https://t.co/F06AKqxQbt"
-  }
- },
- {
-  "id": "2130016835160678577",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-07T19:09:21.000Z",
-  "text": "RT @mert: Sydney Sweeney's silence on the quantum threat to bitcoin is deafening",
-  "url": "https://x.com/EvgenyGaevoy/status/2130016835160678577",
-  "likes": 0,
-  "retweets": 1697,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 935,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129901657437958195",
-   "text": "Sydney Sweeney's silence on the quantum threat to bitcoin is deafening"
-  }
- },
- {
-  "id": "2130019504638120155",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "retweet",
-  "created_at": "2026-12-07T19:19:58.000Z",
-  "text": "RT @matthuang: Important and good (imo) set of cryptography predictions from @VitalikButerin https://t.co/mBS1bKluVw",
-  "url": "https://x.com/EvgenyGaevoy/status/2130019504638120155",
-  "likes": 0,
-  "retweets": 29,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1103,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2130014902588961203",
-   "text": "Important and good (imo) set of cryptography predictions from @VitalikButerin https://t.co/mBS1bKluVw"
-  }
- },
- {
-  "id": "2130066175421743151",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "reply",
-  "created_at": "2026-12-07T22:25:25.000Z",
-  "text": "@0xfyodor @CL207 Thanks but I’ll stick with freak/cringe",
-  "url": "https://x.com/EvgenyGaevoy/status/2130066175421743151",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 131,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130064897006534738",
-   "text": "Unfortunately, it's not completely true. If you observe Clavicular's comments across various platforms, you'll see plenty of people unironically taking him as a role model. \n\nIt's also curious that Clavicular practically constructed his persona (both internally and externally) and is quite direct about this fact. He's a product of the post-modern cocktail of internet culture, but the way how he's approaching his persona craftsmanship is actually sincere and staightforward. I guess, that's what's called metamodern nowadays. \n\nPostmodern influencer is nihilistic and possesses values for performative/clout purposes only. Metamodern like Clavicular actually sincerely believes in something (he's looksmaxxing quite unironically, although he often promotes it performatively). \n\nSo, by outsourcing a part of his persona to someone else, he's pushing himself back to the post-modern territory, rejection of which previously elevated him into success."
-  }
- },
- {
-  "id": "2130071166236668151",
-  "username": "EvgenyGaevoy",
-  "username_canon": "EvgenyGaevoy",
-  "type": "reply",
-  "created_at": "2026-12-07T22:45:15.000Z",
-  "text": "@CL207 so what you are saying in the very beginning... if those kids could read they'd be very upset",
-  "url": "https://x.com/EvgenyGaevoy/status/2130071166236668151",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 402,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130070627445100767",
-   "text": ""
+   "id": "2130401073236165045",
+   "text": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move all systems off Cloudlare. https://t.co/n3ZeXjDGBP"
   }
  }
 ]

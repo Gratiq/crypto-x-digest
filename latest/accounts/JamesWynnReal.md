@@ -1,231 +1,207 @@
-# @JamesWynnReal — посты за 2026-12-08
+# @JamesWynnReal — посты за 2026-12-09
 
-Всего: 21
+Всего: 23
 
-## 2026-12-07 07:48 UTC · пост
+## 2026-12-08 08:03 UTC · пост
 
-I’m ready to long $BTC 🚀
+Just added a couple more hundred dollars to Santa Hat.
  
-Capitulation &amp; max fear have been in.
- 
-LFG, its show time..
- 
-https://t.co/ouAZ4cLMcO
-
-❤ 90 · 🔁 2 · 💬 27 · цитат 1 · просмотров 48238  
-https://x.com/JamesWynnReal/status/2129845449817575471
-
-## 2026-12-07 08:19 UTC · цитата
-
-The comeback is back on. It is not going to be easy or fast. But the comeback is back on $BTC https://t.co/lZqkIAopmI
-
-❤ 256 · 🔁 16 · 💬 20 · цитат 0 · просмотров 35765  
-https://x.com/JamesWynnReal/status/2129853220537405585
-
-## 2026-12-07 08:22 UTC · цитата
-
-Right or wrong this wreaks of a bottom signal for bitcoin:native https://t.co/s9byEoRdPM
-
-❤ 139 · 🔁 2 · 💬 16 · цитат 0 · просмотров 36335  
-https://x.com/JamesWynnReal/status/2129854065567789138
-
-## 2026-12-07 08:35 UTC · пост
-
-Every major Bitcoin bear market has had its own capitulation event.
- 
-• 2014 — Mt. Gox collapse.
-• 2018 — ICO bubble burst, BitConnect collapse and regulatory crackdowns.
-• 2020 — COVID-19 global market crash.
-• 2021 — China’s Bitcoin mining ban.
-• 2022 — LUNA, Celsius, 3AC and FTX collapse.
-• 2026 — AI, quantum computing and fears surrounding cryptography.
- 
-Every cycle, there’s a new reason why Bitcoin is supposedly finished.
- 
-The narrative changes. Human psychology doesn’t.
- 
-Maximum fear. Mass liquidations. Forced selling. Complete capitulation.
- 
-I believe we’re witnessing another historic shakeout, and it’s one of the strongest indications that we’re approaching a cycle bottom.
- 
-Bottoms are formed when people lose hope, not when they regain confidence. Tail my DCA below, it’s already begun.
- 
-https://t.co/dhr1kO1OqJ
- 
-- Wynn
-
-❤ 71 · 🔁 3 · 💬 13 · цитат 0 · просмотров 29766  
-https://x.com/JamesWynnReal/status/2129857401960693869
-
-## 2026-12-07 18:23 UTC · пост
-
-Some respectable people have called this so I’m jumping on the band wagon. Yet to see a Santa runner. SANTAHAT does make a ring to it.
- 
-https://t.co/4c4coteEjD https://t.co/ysa3y6WhQM
-
-❤ 22 · 🔁 4 · 💬 13 · цитат 1 · просмотров 16974  
-https://x.com/JamesWynnReal/status/2130005213604176080
-
-## 2026-12-07 18:31 UTC · пост
-
-If you snooze you lose
- 
-https://t.co/4c4coteEjD https://t.co/bpQ2eT41jL
-
-❤ 5 · 🔁 1 · 💬 2 · цитат 0 · просмотров 14906  
-https://x.com/JamesWynnReal/status/2130007381635690979
-
-## 2026-12-07 18:54 UTC · пост
-
-Santa needs his milk 🥛
- 
-https://t.co/5Fn9tWNEOG https://t.co/dRl6FdF1wA
-
-❤ 15 · 🔁 4 · 💬 4 · цитат 1 · просмотров 16477  
-https://x.com/JamesWynnReal/status/2130013194660012100
-
-## 2026-12-07 18:57 UTC · цитата
-
-There’s no milk without cookies.
- 
-https://t.co/8nYRRcGL2e
- 
-$COOKIES https://t.co/AsrDNwI0rJ
-
-❤ 0 · 🔁 1 · 💬 1 · цитат 0 · просмотров 14608  
-https://x.com/JamesWynnReal/status/2130013944098259413
-
-## 2026-12-07 19:01 UTC · пост
-
-Don’t forget who gets him from A to B.
- 
-https://t.co/vAUUCXdY4u https://t.co/unxRB8hdM1
-
-❤ 1 · 🔁 1 · 💬 1 · цитат 0 · просмотров 14277  
-https://x.com/JamesWynnReal/status/2130014885358838110
-
-## 2026-12-07 19:03 UTC · пост
-
-And who’s gotta feed ‘em? 🥕 
-
-https://t.co/LFEdCjq1Yz
- 
-Santa’s Carrot https://t.co/7qlWERdBGr
-
-❤ 3 · 🔁 1 · 💬 3 · цитат 0 · просмотров 14687  
-https://x.com/JamesWynnReal/status/2130015431218045168
-
-## 2026-12-07 19:07 UTC · пост
-
-SANTAHAT
+..Before the meme coin cabal push it for its next leg up, i’m not part of them but I know when they’re pushing something.
  
 https://t.co/4c4coteEjD
  
-SANTA MILK
+Get in before USA wake up
  
-https://t.co/5Fn9tWNEOG
+- Wynn https://t.co/TXjDUDS2OG
+
+❤ 29 · 🔁 2 · 💬 16 · цитат 2 · просмотров 22039  
+https://x.com/JamesWynnReal/status/2130211709612937443
+
+## 2026-12-08 09:26 UTC · пост
+
+It’ll do a million today, bet!
  
-SANTA CARROT
+That’s a potential 5x. New trainers, take your girl out for a nice meal, go out with the boys, fill your tank of fuel up OR just re-invest it and make more money until you are rich like me :)
  
-https://t.co/LFEdCjq1Yz
+4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru https://t.co/rNHQFGZzbc
+
+❤ 50 · 🔁 5 · 💬 32 · цитат 0 · просмотров 27878  
+https://x.com/JamesWynnReal/status/2130232431836025279
+
+## 2026-12-08 09:28 UTC · ответ
+
+I’ve deliberately being an egotistical prick.
+
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5084  
+https://x.com/JamesWynnReal/status/2130233058192486873
+
+## 2026-12-08 11:17 UTC · пост
+
+Thanks for selling us the dip! 🎊 
  
-RUDOLPH
+@theRealKiyosaki I really didn’t think you’d be shaken out, but you was the a, MASSIVE BOTTOM SIGNAL for me and many others.
  
-https://t.co/vAUUCXdY4u
+Welcome to crypto. Hop back in while prices are still cheap 🫡
+
+❤ 106 · 🔁 2 · 💬 16 · цитат 0 · просмотров 26554  
+https://x.com/JamesWynnReal/status/2130260420212777145
+
+## 2026-12-08 11:23 UTC · пост
+
+Can you imagine the amount of HNW individuals like @GrantCardone who never admitted selling the dip.
  
-SANTA COOKIES
-
-https://t.co/8nYRRcGL2e https://t.co/3Th8hXTWqi
-
-❤ 8 · 🔁 2 · 💬 2 · цитат 0 · просмотров 15166  
-https://x.com/JamesWynnReal/status/2130016405580075246
-
-## 2026-12-07 19:11 UTC · пост
-
-I own all 5:
+For YEARS all he has ever spoken about was Real Estate and sales, and the way he got FOMO into $BTC, there’s no way he didn’t panic on this dip. 
  
-Find them on my pump fun page:
+The Quantum realm got to him and many others.
+
+❤ 35 · 🔁 1 · 💬 16 · цитат 2 · просмотров 37854  
+https://x.com/JamesWynnReal/status/2130261961384611887
+
+## 2026-12-08 11:26 UTC · пост
+
+I wanna create a meme coin on pump fun, @grok give me a name, a ticker and a logo and I’ll launch it from my personal pump fun page.
  
-@JWynnReal https://t.co/fdmdukAKBV
+https://t.co/luty3lyQYe
 
-❤ 8 · 🔁 2 · 💬 5 · цитат 1 · просмотров 16056  
-https://x.com/JamesWynnReal/status/2130017470895514094
+❤ 40 · 🔁 0 · 💬 32 · цитат 0 · просмотров 32743  
+https://x.com/JamesWynnReal/status/2130262832474431818
 
-## 2026-12-07 19:19 UTC · пост
+## 2026-12-08 12:07 UTC · репост
 
-When are we gonna max long $BTC?
-
-❤ 186 · 🔁 3 · 💬 59 · цитат 2 · просмотров 37770  
-https://x.com/JamesWynnReal/status/2130019477832225087
-
-## 2026-12-07 22:35 UTC · ответ
-
-@DougPolkVids I’ll call the jet
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2197  
-https://x.com/JamesWynnReal/status/2130068799949013257
-
-## 2026-12-07 23:11 UTC · пост
-
-The $10,000 to $1,000,000 challenge on @HyperliquidX (link in bio) starts now!
- 
-Longing $BTC 🚀 
- 
-- Code: WYNN https://t.co/D8YmbJNbn6
-
-❤ 417 · 🔁 9 · 💬 246 · цитат 42 · просмотров 118031  
-https://x.com/JamesWynnReal/status/2130077667068371278
-
-## 2026-12-07 23:15 UTC · ответ
-
-Sign up here for to save on trading fees or use code WYNN 
- 
-https://t.co/5d9gDHzScf
-
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 11620  
-https://x.com/JamesWynnReal/status/2130078859156754535
-
-## 2026-12-07 23:25 UTC · пост
-
-I mostly trade market sentiment, and right now is undoubtedly one of the worse it’s ever been in crypto / $BTC 
- 
-These times are like gold dust for high leverage swing traders like me.
- 
-- Wynn
-
-❤ 95 · 🔁 0 · 💬 23 · цитат 1 · просмотров 23850  
-https://x.com/JamesWynnReal/status/2130081418982347128
-
-## 2026-12-07 23:27 UTC · ответ
-
-@BobbyJamesPoker And you can’t take a piss without James Wynn pinging your phone 🤣.. thanks tho mate.
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1603  
-https://x.com/JamesWynnReal/status/2130081728090062850
-
-## 2026-12-08 00:19 UTC · пост
-
-https://t.co/QQXwNl8eII
-
-❤ 7 · 🔁 0 · 💬 4 · цитат 0 · просмотров 15139  
-https://x.com/JamesWynnReal/status/2130094997131415868
-
-## 2026-12-08 00:37 UTC · пост
-
-So what, you MAYBE get $BTC at $36-$42k
+RT @JamesWynnReal: So what, you MAYBE get $BTC at $36-$42k
  
 Unlikely, but didn’t you learn anything?
  
-Don’t try and catch the bottom nor sell at the top. 
+Don’t try and catch the bottom nor…
+
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2130273045600464947
+
+## 2026-12-08 13:02 UTC · пост
+
+If you was a $PEPE og, comment below, this may be a generational play on the cards.
  
-These prices are a steal.
+And I do not say this lightly. And no it is not a pump fun shitter. And no it has nothing to do with Pepe.
+ 
+Just tag me and say ‘I’m in’. I will then DM you. https://t.co/K3IehlGXnA
 
-❤ 328 · 🔁 7 · 💬 38 · цитат 2 · просмотров 34546  
-https://x.com/JamesWynnReal/status/2130099525935374735
+❤ 72 · 🔁 3 · 💬 42 · цитат 0 · просмотров 21815  
+https://x.com/JamesWynnReal/status/2130286983851471046
 
-## 2026-12-08 04:00 UTC · ответ
+## 2026-12-08 13:43 UTC · пост
 
-@BobbyJamesPoker Haha 🤣 still not slept got one $33 hyper left 1/11 remaining
+Bitcoin will be back above $50k today, they’ll be a fomo push after that from the panic sellers 😆
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 709  
-https://x.com/JamesWynnReal/status/2130150490164052400
+❤ 523 · 🔁 21 · 💬 77 · цитат 4 · просмотров 55057  
+https://x.com/JamesWynnReal/status/2130297227180724668
+
+## 2026-12-08 15:45 UTC · пост
+
+You wake up and your spot bag has done a 10x overnight. How much are you actually selling?
+
+❤ 79 · 🔁 1 · 💬 18 · цитат 0 · просмотров 23076  
+https://x.com/JamesWynnReal/status/2130328028123455997
+
+## 2026-12-08 16:28 UTC · пост
+
+Don’t forget or underestimate ETH, RobinHood Chain and GRAM. These eco’s will be the some of the biggest next time around. Prep now.
+
+❤ 99 · 🔁 3 · 💬 10 · цитат 0 · просмотров 24076  
+https://x.com/JamesWynnReal/status/2130338861561606198
+
+## 2026-12-08 16:39 UTC · пост
+
+Still can’t believe how much people lost on $ZEC, everyone bought into the paid media cabal.
+
+❤ 120 · 🔁 2 · 💬 36 · цитат 3 · просмотров 34509  
+https://x.com/JamesWynnReal/status/2130341440890994890
+
+## 2026-12-08 18:34 UTC · ответ
+
+@theRealKiyosaki Don’t be a bad loser Robert!
+
+❤ 14 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2536  
+https://x.com/JamesWynnReal/status/2130370421409427648
+
+## 2026-12-08 19:19 UTC · пост
+
+The world is so bent and corrupt from top to bottom we humans have really lost our ways, including myself but fuck that
+
+❤ 112 · 🔁 3 · 💬 25 · цитат 1 · просмотров 20941  
+https://x.com/JamesWynnReal/status/2130381804242878888
+
+## 2026-12-08 22:11 UTC · пост
+
+I used to think my biggest weakness as a trader was risk management. Now I know my biggest weakness as a trader is risk management.
+
+❤ 72 · 🔁 3 · 💬 9 · цитат 0 · просмотров 20881  
+https://x.com/JamesWynnReal/status/2130424994962534898
+
+## 2026-12-08 23:36 UTC · пост
+
+Aaaand another one bites the dust..
+ 
+GameStop sold their $BTC at a $150m loss
+ 
+No wonder they went out of business, oh wait, retail saved their ass because they was too lazy to innovate and move with the times https://t.co/GvMzeXkqfR
+
+❤ 85 · 🔁 5 · 💬 16 · цитат 2 · просмотров 20159  
+https://x.com/JamesWynnReal/status/2130446531673371013
+
+## 2026-12-08 23:37 UTC · ответ
+
+@crypto_bitlord7 This industry fucking loves you Jordan
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1124  
+https://x.com/JamesWynnReal/status/2130446600153825554
+
+## 2026-12-08 23:38 UTC · ответ
+
+@TonyGuoga @phil_hellmuth Haha! What was the bet?
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1554  
+https://x.com/JamesWynnReal/status/2130447060260528178
+
+## 2026-12-09 00:25 UTC · пост
+
+Solana shitter incoming, it has narra, deploying in a few secs get ready bois
+
+❤ 25 · 🔁 0 · 💬 6 · цитат 1 · просмотров 20278  
+https://x.com/JamesWynnReal/status/2130458886734025215
+
+## 2026-12-09 00:54 UTC · пост
+
+This is absolutely monumentally massive if you get the meme. TradFi is collapsing in real time. This meme ‘The Writing’s on the Wall’ $WALL indicates what is obvious is going to happen.
+ 
+$WALL is paired with $SPY
+ 
+Betting on $WALL = WE WIN
+Better on $WALL = THEY LOSE
+ 
+https://t.co/eT3f6LIbC6
+ 
+86ooAkEZQxjcbLB7NdbZ8yJbaX9EXJB5i9JUU4mTpump
+
+❤ 5 · 🔁 2 · 💬 5 · цитат 1 · просмотров 15417  
+https://x.com/JamesWynnReal/status/2130466012030210050
+
+## 2026-12-09 00:59 UTC · цитата
+
+im not selling its way too good. when word spreads and ppl jump in it will go full steam https://t.co/7fIQJsOGUY
+
+❤ 8 · 🔁 1 · 💬 9 · цитат 0 · просмотров 13279  
+https://x.com/JamesWynnReal/status/2130467301896118446
+
+## 2026-12-09 07:18 UTC · пост
+
+I’m actually bullish I think it’s a great time to be in crypto, they always said that’s when you make your money so let’s do it
+
+❤ 27 · 🔁 0 · 💬 6 · цитат 0 · просмотров 8853  
+https://x.com/JamesWynnReal/status/2130562785050247572
+
+## 2026-12-09 07:21 UTC · ответ
+
+@BobbyJamesPoker The Wynn encore that is, luxury
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 506  
+https://x.com/JamesWynnReal/status/2130563556567286191

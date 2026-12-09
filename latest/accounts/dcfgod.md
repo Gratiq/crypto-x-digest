@@ -1,26 +1,21 @@
-# @dcfgod — посты за 2026-12-08
+# @dcfgod — посты за 2026-12-09
 
-Всего: 3
+Всего: 2
 
-## 2026-12-07 13:53 UTC · репост
+## 2026-12-08 18:57 UTC · репост
 
-RT @0xVishnya: What did EtherFi do in 2026?
+RT @jaredsmev: I just acquired 10000 $ETH ~$10,410,000 at the price of $1410 
 
-Over $1B spent on its card, cashback paid in 3 different coins, its own stablecoin and stock t…
+See you at $10k in 2027 👍
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1446  
-https://x.com/dcfgod/status/2129937368480358600
+❤ 0 · 🔁 32 · 💬 0 · цитат 0 · просмотров 1328  
+https://x.com/dcfgod/status/2130376330407731325
 
-## 2026-12-07 13:54 UTC · репост
+## 2026-12-08 19:11 UTC · репост
 
-RT @VitalikButerin: My hopeful long-term prediction for cryptography: https://t.co/igoPWQ0jaB
+RT @nickforster: Still surreal to see $BTC 1+ week boards at 80% at the money implied vol after years of &lt;40% 
 
-❤ 0 · 🔁 169 · 💬 0 · цитат 0 · просмотров 960  
-https://x.com/dcfgod/status/2129937566850052535
+Never been a more interesti…
 
-## 2026-12-08 05:13 UTC · цитата
-
-?????? https://t.co/uRuSF1osjU
-
-❤ 80 · 🔁 0 · 💬 12 · цитат 0 · просмотров 7290  
-https://x.com/dcfgod/status/2130168932333912190
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1304  
+https://x.com/dcfgod/status/2130379824845963346

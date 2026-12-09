@@ -1,263 +1,54 @@
 [
  {
-  "id": "2129996372363645402",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "retweet",
-  "created_at": "2026-12-07T17:48:03.000Z",
-  "text": "RT @ezrajsolo: https://t.co/IgmCpTP9sS",
-  "url": "https://x.com/NotChaseColeman/status/2129996372363645402",
-  "likes": 0,
-  "retweets": 1512,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 657,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129966149530173835",
-   "text": "https://t.co/IgmCpTP9sS https://t.co/LGza8en5lq"
-  }
- },
- {
-  "id": "2130043141881233831",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "retweet",
-  "created_at": "2026-12-07T20:53:53.000Z",
-  "text": "RT @floordotsupply: big week",
-  "url": "https://x.com/NotChaseColeman/status/2130043141881233831",
-  "likes": 0,
-  "retweets": 5,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 625,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2129956812342366395",
-   "text": "big week"
-  }
- },
- {
-  "id": "2130117931036184614",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "original",
-  "created_at": "2026-12-08T01:51:05.000Z",
-  "text": "The bonding curve and bundling are dead.",
-  "url": "https://x.com/NotChaseColeman/status/2130117931036184614",
-  "likes": 19,
-  "retweets": 0,
-  "replies": 8,
-  "quotes": 0,
-  "impressions": 1721,
-  "bookmarks": 2
- },
- {
-  "id": "2130119963143012591",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T01:59:09.000Z",
-  "text": "@yishanyugong big week",
-  "url": "https://x.com/NotChaseColeman/status/2130119963143012591",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 103,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130118790574948384",
-   "text": "@NotChaseColeman big week"
-  }
- },
- {
-  "id": "2130133920725508555",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T02:54:37.000Z",
-  "text": "@yishanyugong @iAmNihaoCat @mihaopfps Hold my beer",
-  "url": "https://x.com/NotChaseColeman/status/2130133920725508555",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 55,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130132904772805111",
-   "text": ""
-  }
- },
- {
-  "id": "2130141178746003740",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T03:23:27.000Z",
-  "text": "@frankdegods 100% guaranteed that most of your followers dk who Adam Back is (im not one of them)",
-  "url": "https://x.com/NotChaseColeman/status/2130141178746003740",
-  "likes": 4,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 413,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130138500544725266",
-   "text": "damn bro is really old https://t.co/vhMtTBocgb"
-  }
- },
- {
-  "id": "2130142181188932061",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T03:27:26.000Z",
-  "text": "@GlitchyMagic_ Floor",
-  "url": "https://x.com/NotChaseColeman/status/2130142181188932061",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 86,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130141952528035969",
-   "text": "@NotChaseColeman What replaces it then ?"
-  }
- },
- {
-  "id": "2130142266706600314",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T03:27:47.000Z",
-  "text": "@baggioblue802 It is",
-  "url": "https://x.com/NotChaseColeman/status/2130142266706600314",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 70,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130133104186863721",
-   "text": "@NotChaseColeman thats good for crypto"
-  }
- },
- {
-  "id": "2130142550669271146",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T03:28:54.000Z",
-  "text": "@GlitchyMagic_ @floordotsupply",
-  "url": "https://x.com/NotChaseColeman/status/2130142550669271146",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 84,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130142371472179570",
-   "text": "@NotChaseColeman Floor price only then ?"
-  }
- },
- {
-  "id": "2130143721236676694",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T03:33:33.000Z",
-  "text": "@GlitchyMagic_ @floordotsupply Youll see in time",
-  "url": "https://x.com/NotChaseColeman/status/2130143721236676694",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 88,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130143411097288917",
-   "text": "@NotChaseColeman @floordotsupply Oh Floor was the project this whole time ?"
-  }
- },
- {
-  "id": "2130151275564261636",
+  "id": "2130379754968580164",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "quote",
-  "created_at": "2026-12-08T04:03:35.000Z",
-  "text": "I remember when a “higher cap” was $1B https://t.co/FKILeRGT6G",
-  "url": "https://x.com/NotChaseColeman/status/2130151275564261636",
-  "likes": 14,
-  "retweets": 1,
-  "replies": 5,
+  "created_at": "2026-12-08T19:11:28.000Z",
+  "text": "Whoever selected “Lower” shouldn’t be trading onchain and have no idea how liquidity pools work. https://t.co/gE6EVTWzkE",
+  "url": "https://x.com/NotChaseColeman/status/2130379754968580164",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 2,
   "quotes": 0,
-  "impressions": 1785,
+  "impressions": 1294,
   "bookmarks": 0,
   "referenced": {
    "type": "quoted",
-   "id": "2129984242306478126",
-   "text": "Cupsey reveals how much of your $1,000 he’d put on-chain\n\n“If you have $1,000 and want to trade, I’d put it all on-chain. But obviously, don’t put the whole $1,000 into one coin.”\n\n“With a $1,000 wallet, I’d put around $50 into a coin. Maybe $100 if it’s a higher-cap coin I’m super confident in.”\n\n“And by ‘higher cap,’ I mean a few million in market cap.”"
+   "id": "2130159152647336092",
+   "author": "NotChaseColeman",
+   "text": "What do you think happens to charts if you flipped the bonding curve?"
   }
  },
  {
-  "id": "2130159152647336092",
+  "id": "2130382576754033026",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
-  "type": "original",
-  "created_at": "2026-12-08T04:34:53.000Z",
-  "text": "What do you think happens to charts if you flipped the bonding curve?",
-  "url": "https://x.com/NotChaseColeman/status/2130159152647336092",
-  "likes": 7,
-  "retweets": 1,
-  "replies": 5,
-  "quotes": 0,
-  "impressions": 1271,
-  "bookmarks": 0
- },
- {
-  "id": "2130162285658492950",
-  "username": "NotChaseColeman",
-  "username_canon": "NotChaseColeman",
-  "type": "reply",
-  "created_at": "2026-12-08T04:47:20.000Z",
-  "text": "@8055ZKH New paradigm",
-  "url": "https://x.com/NotChaseColeman/status/2130162285658492950",
-  "likes": 1,
-  "retweets": 0,
+  "type": "retweet",
+  "created_at": "2026-12-08T19:22:41.000Z",
+  "text": "RT @TylerDurden: https://t.co/6kaiH575QF",
+  "url": "https://x.com/NotChaseColeman/status/2130382576754033026",
+  "likes": 0,
+  "retweets": 16,
   "replies": 0,
   "quotes": 0,
-  "impressions": 67,
+  "impressions": 543,
   "bookmarks": 0,
   "referenced": {
-   "type": "replied_to",
-   "id": "2130161927213179327",
-   "text": "@NotChaseColeman The new paradigm"
+   "type": "retweeted",
+   "id": "2130375762863878351",
+   "text": "https://t.co/6kaiH575QF"
   }
  },
  {
-  "id": "2130184338570399918",
+  "id": "2130390176199516462",
   "username": "NotChaseColeman",
   "username_canon": "NotChaseColeman",
   "type": "reply",
-  "created_at": "2026-12-08T06:14:57.000Z",
-  "text": "@yishanyugong Higher market caps https://t.co/C7MDuvrYla",
-  "url": "https://x.com/NotChaseColeman/status/2130184338570399918",
-  "likes": 1,
+  "created_at": "2026-12-08T19:52:53.000Z",
+  "text": "@Solaratrade Looks cool",
+  "url": "https://x.com/NotChaseColeman/status/2130390176199516462",
+  "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
@@ -265,8 +56,168 @@
   "bookmarks": 0,
   "referenced": {
    "type": "replied_to",
-   "id": "2130182506238582876",
-   "text": "@NotChaseColeman higher floors"
+   "id": "2130388822756389119",
+   "text": "Google chrome extension is live for Solara.\n\nNothing better than easy access. Private balances.\n\nhttps://t.co/1U4qwvywJB https://t.co/8sbBcviwO8"
+  }
+ },
+ {
+  "id": "2130390520937710042",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T19:54:15.000Z",
+  "text": "@0xOmnia https://t.co/Xw8Mht8Z6S",
+  "url": "https://x.com/NotChaseColeman/status/2130390520937710042",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 100,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130351540011708470",
+   "text": "That is very interesting https://t.co/kzQcgB4pE6"
+  }
+ },
+ {
+  "id": "2130397227856122047",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-08T20:20:54.000Z",
+  "text": "RT @medusa100x: I don't usually post like this.\n\nbut I've seen what's coming, and in the next few months @floordotsupply is going to quite…",
+  "url": "https://x.com/NotChaseColeman/status/2130397227856122047",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 595,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130394582764712181",
+   "text": "I don't usually post like this.\n\nbut I've seen what's coming, and in the next few months @floordotsupply is going to quite literally change memecoins as we know them. not a new token. not another launchpad. something different.\n\nI can't say more yet.\n\nremember this tweet."
+  }
+ },
+ {
+  "id": "2130399204027806003",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-08T20:28:45.000Z",
+  "text": "RT @XBTwave: As long as @floordotsupply gets some good runners and keeps good marketing I think it’ll be around to stay \n\nIt completely fli…",
+  "url": "https://x.com/NotChaseColeman/status/2130399204027806003",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 617,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130398283394601421",
+   "text": "As long as @floordotsupply gets some good runners and keeps good marketing I think it’ll be around to stay \n\nIt completely flips how you deploy on its head and changes incentives so we don’t have ex-Fortnite pros selling on each-other every 10 seconds\n\nhttps://t.co/iuccAslNOA https://t.co/iEKLjPijql"
+  }
+ },
+ {
+  "id": "2130399287666147599",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T20:29:05.000Z",
+  "text": "@XBTwave @floordotsupply New Paradigm",
+  "url": "https://x.com/NotChaseColeman/status/2130399287666147599",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 178,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130398283394601421",
+   "text": "As long as @floordotsupply gets some good runners and keeps good marketing I think it’ll be around to stay \n\nIt completely flips how you deploy on its head and changes incentives so we don’t have ex-Fortnite pros selling on each-other every 10 seconds\n\nhttps://t.co/iuccAslNOA https://t.co/iEKLjPijql"
+  }
+ },
+ {
+  "id": "2130403514950332560",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T20:45:53.000Z",
+  "text": "@RyzoBlue You realize the problem is because of how the bonding curve is designed right",
+  "url": "https://x.com/NotChaseColeman/status/2130403514950332560",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 414,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130323842178449598",
+   "text": "Nah bros its literally never been more over. \n\nSolana will not move forward until every single one of these fags are hanging from ceilings and the pump fun team is in prison. https://t.co/e7ISNYBQBY"
+  }
+ },
+ {
+  "id": "2130406102055727536",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T20:56:10.000Z",
+  "text": "@RyzoBlue Study @floordotsupply live soon",
+  "url": "https://x.com/NotChaseColeman/status/2130406102055727536",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 153,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130404554428895564",
+   "text": "@NotChaseColeman Yeah I’ve heard the argument. \n\nDoesn’t explain why their idea of marketing is throwing millions at scammers who are incentivised to rape the remaining participants in this market."
+  }
+ },
+ {
+  "id": "2130409407968350244",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T21:09:18.000Z",
+  "text": "@RyzoBlue @floordotsupply Scrapping the token for now. No token for a while.",
+  "url": "https://x.com/NotChaseColeman/status/2130409407968350244",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 136,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130407761775051111",
+   "text": "@NotChaseColeman @floordotsupply Just checked it out and it actually looks really good. Is the raise still active?"
+  }
+ },
+ {
+  "id": "2130411002520908166",
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-08T21:15:38.000Z",
+  "text": "@RyzoBlue @floordotsupply It is technically live on mainnet but roll out starts soon.",
+  "url": "https://x.com/NotChaseColeman/status/2130411002520908166",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 126,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130409623916310549",
+   "text": "@NotChaseColeman @floordotsupply Bet! Will check out the platform when its live."
   }
  }
 ]

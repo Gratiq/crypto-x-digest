@@ -1,0 +1,62 @@
+[
+ {
+  "id": "2130295852430233905",
+  "username": "tomhschmidt",
+  "username_canon": "tomhschmidt",
+  "type": "retweet",
+  "created_at": "2026-12-08T13:38:04.000Z",
+  "text": "RT @ethena: We are collaborating with Tether, the largest stablecoin issuer in the world, to jointly support the growth of our respective p…",
+  "url": "https://x.com/tomhschmidt/status/2130295852430233905",
+  "likes": 0,
+  "retweets": 165,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 213,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130287110880120864",
+   "text": "We are collaborating with Tether, the largest stablecoin issuer in the world, to jointly support the growth of our respective products.\n\n→Ethena to support onchain lending distribution for USD₮ &amp; USA₮\n→Upcoming launch of Ethena USDTe: tokenized secured credit product\n→XAU₮ https://t.co/Inwdrbm8oa"
+  }
+ },
+ {
+  "id": "2130301092923900247",
+  "username": "tomhschmidt",
+  "username_canon": "tomhschmidt",
+  "type": "quote",
+  "created_at": "2026-12-08T13:58:54.000Z",
+  "text": "this market is separating the serious stablecoin issuers from the tourists, and it’s clear that @ethena is bringing serious game.\n\nhuge congrats to @gdog97_ and team! https://t.co/B6fd1aoXti",
+  "url": "https://x.com/tomhschmidt/status/2130301092923900247",
+  "likes": 68,
+  "retweets": 3,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 3639,
+  "bookmarks": 2,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130287420386283773",
+   "text": "Tether has created the single most important and widely used product in all of crypto that has had the largest impact on real people's lives.\n\nIt is now obvious this is a once in a century company that will continue to reshape how the world accesses and interacts with the largest https://t.co/Sr5uLpUM4D"
+  }
+ },
+ {
+  "id": "2130409380990337231",
+  "username": "tomhschmidt",
+  "username_canon": "tomhschmidt",
+  "type": "reply",
+  "created_at": "2026-12-08T21:09:12.000Z",
+  "text": "@valkenburgh I’m sitting my ass down and listening and learning",
+  "url": "https://x.com/tomhschmidt/status/2130409380990337231",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 87,
+  "bookmarks": 0,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130375258913775797",
+   "text": "@tomhschmidt are you also a fan of Braulio?"
+  }
+ }
+]

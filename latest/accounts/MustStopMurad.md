@@ -1,77 +1,78 @@
-# @MustStopMurad — посты за 2026-12-08
+# @MustStopMurad — посты за 2026-12-09
 
-Всего: 8
+Всего: 9
 
-## 2026-12-07 08:54 UTC · репост
+## 2026-12-08 08:51 UTC · репост
 
-RT @GhostOfTanzCho: The nature of a movement coin is different than that of any other cryptocurrency. Once it ignites, it’s explosive, expo…
+RT @leongaban: Sun Dec 6th - SPX6900 volleyball spaces, @MustStopMurad  Monologue, feat @realcryptocow 
+yt: https://t.co/PS2BIDNrQw https:/…
 
-❤ 0 · 🔁 36 · 💬 0 · цитат 0 · просмотров 23377  
-https://x.com/MustStopMurad/status/2129862023538233707
+❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 23673  
+https://x.com/MustStopMurad/status/2130223790252839288
 
-## 2026-12-07 10:22 UTC · репост
+## 2026-12-08 10:14 UTC · пост
 
-RT @Spx6900Magazine: JUST IN: @MustStopMurad explains his spiritual experience with SPX6900 
+Markets used to reward High IQ people
 
-Link to full episode in the comments https://…
+Going forward, markets will reward High EQ people.
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 24659  
-https://x.com/MustStopMurad/status/2129884120239276109
+❤ 769 · 🔁 103 · 💬 102 · цитат 8 · просмотров 42923  
+https://x.com/MustStopMurad/status/2130244651206705596
 
-## 2026-12-07 11:11 UTC · пост
+## 2026-12-08 11:38 UTC · репост
 
-Most of Crypto is still in the TECH + TRADING mindset.
+RT @0xjohnny024: Today I did 12 hours of my shift and now I'm outside on -3°.
+In past I missed a lot opportunityes cuz lazyness, lack of pe…
 
-I am the MEME + HODL mindset.
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 23482  
+https://x.com/MustStopMurad/status/2130265715840110874
 
-Soon everyone will understand why.
+## 2026-12-08 12:10 UTC · пост
 
-❤ 1095 · 🔁 165 · 💬 174 · цитат 16 · просмотров 52636  
-https://x.com/MustStopMurad/status/2129896474825691536
+Top Tier "Memecoins" will outperform all other crypto categories.
 
-## 2026-12-07 12:34 UTC · репост
+❤ 1241 · 🔁 183 · 💬 313 · цитат 34 · просмотров 58162  
+https://x.com/MustStopMurad/status/2130273718513307922
 
-RT @realcryptocow: Amidst brutal capitulation in the broader crypto markets, SPX6900's trust machine continues to get objectively, verifiab…
+## 2026-12-08 13:19 UTC · репост
 
-❤ 0 · 🔁 66 · 💬 0 · цитат 0 · просмотров 22926  
-https://x.com/MustStopMurad/status/2129917442629509241
+RT @realthigh: In a world where AI attacks financial instruments, what would easily fork from the last block and still have the closest val…
 
-## 2026-12-07 13:41 UTC · пост
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 22351  
+https://x.com/MustStopMurad/status/2130291216117817711
 
-Crypto has forgotten how to dream.
+## 2026-12-08 14:40 UTC · пост
 
-SPX6900 is bringing that back.
+The Bull Run is coming.
 
-$69 Trillion and not a cent less.
+❤ 2846 · 🔁 261 · 💬 391 · цитат 56 · просмотров 91874  
+https://x.com/MustStopMurad/status/2130311503513547249
 
-❤ 929 · 🔁 162 · 💬 122 · цитат 12 · просмотров 44791  
-https://x.com/MustStopMurad/status/2129934214447742977
+## 2026-12-08 17:03 UTC · пост
 
-## 2026-12-07 16:12 UTC · пост
+If you do your research, it becomes obvious which crypto assets will be the biggest winners.
 
-Crypto will bottom before Stocks.
+The only remaining battle is
 
-Memecoins will bottom before Crypto.
+You vs. You
 
-Top-tier Memecoins will bottom before Memecoins.
+Do you have what it takes to Hold for a few years and make life-changing wealth?
 
-❤ 1101 · 🔁 166 · 💬 152 · цитат 15 · просмотров 52938  
-https://x.com/MustStopMurad/status/2129972233745445201
+❤ 671 · 🔁 97 · 💬 135 · цитат 12 · просмотров 37664  
+https://x.com/MustStopMurad/status/2130347544009912619
 
-## 2026-12-07 17:34 UTC · репост
+## 2026-12-08 18:17 UTC · репост
 
-RT @user_baproll: just how exactly did a group of retards on the internet flip the stock market
+RT @SlowAeon: 9.3k members. Do not give up. Do not lose hope. The only power they have over you is the power you give them. Free your mind.…
 
-❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 20475  
-https://x.com/MustStopMurad/status/2129993023459352956
+❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 19303  
+https://x.com/MustStopMurad/status/2130366149850484964
 
-## 2026-12-07 18:56 UTC · пост
+## 2026-12-08 20:12 UTC · пост
 
-SPX6900 isn't just the "final evolution" of Memecoins.
+SPX6900 will flip the stock market.
 
-SPX6900 is the "final evolution" of Crypto.
+It will be everywhere, and the world will readjust. https://t.co/I2m8uXONxv
 
-Sounds “delusional” today, but will be described as exceptional visionary genius 3 years from now.
-
-❤ 664 · 🔁 144 · 💬 72 · цитат 8 · просмотров 36160  
-https://x.com/MustStopMurad/status/2130013607182340564
+❤ 693 · 🔁 153 · 💬 77 · цитат 4 · просмотров 35414  
+https://x.com/MustStopMurad/status/2130395194805657938

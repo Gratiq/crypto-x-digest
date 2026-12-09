@@ -1,94 +1,38 @@
-# @EvgenyGaevoy — посты за 2026-12-08
+# @EvgenyGaevoy — посты за 2026-12-09
 
-Всего: 13
+Всего: 5
 
-## 2026-12-07 07:45 UTC · репост
+## 2026-12-08 09:14 UTC · цитата
 
-RT @VitalikButerin: Part of why I believe that cryptography will survive, and the "AI cryptography apocalypse" will not look like smarter a…
+Aaaaaaaaaaaaaaaaaaaaa https://t.co/7udzugRYgt
 
-❤ 0 · 🔁 633 · 💬 0 · цитат 0 · просмотров 857  
-https://x.com/EvgenyGaevoy/status/2129844622507888768
+❤ 143 · 🔁 2 · 💬 8 · цитат 0 · просмотров 19866  
+https://x.com/EvgenyGaevoy/status/2130229613510987804
 
-## 2026-12-07 09:37 UTC · репост
+## 2026-12-08 09:14 UTC · ответ
 
-RT @inversebrah: vegas https://t.co/317tyXB9mJ
+Pour one for Amazon
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 1288  
-https://x.com/EvgenyGaevoy/status/2129872807060463860
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1223  
+https://x.com/EvgenyGaevoy/status/2130229617382621270
 
-## 2026-12-07 10:32 UTC · ответ
+## 2026-12-08 13:32 UTC · цитата
 
-@CL207 i dont think people follow clavicular for being genuine/truthful lol
+can I just say that it takes a whole other type of perseverance to keep grinding in whatever market the way Guy is🫡 https://t.co/jjpLzGiFvS
 
-❤ 27 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2045  
-https://x.com/EvgenyGaevoy/status/2129886883870351747
+❤ 259 · 🔁 13 · 💬 8 · цитат 2 · просмотров 17796  
+https://x.com/EvgenyGaevoy/status/2130294331772952799
 
-## 2026-12-07 10:40 UTC · ответ
+## 2026-12-08 16:20 UTC · цитата
 
-@CL207 I think people follow him for freak/cringe content. This sort of tracks (once he starts getting into fights with Ansem). Maybe they are all in arena trying (llm assisted) things
+something something torment nexus https://t.co/Wvp20sWSnp
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 684  
-https://x.com/EvgenyGaevoy/status/2129888668378927160
+❤ 19 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6816  
+https://x.com/EvgenyGaevoy/status/2130336816385372528
 
-## 2026-12-07 11:27 UTC · цитата
+## 2026-12-08 21:10 UTC · репост
 
-My face as I watch the market tank thanks to doom/vague posting from washed up pharma execs and conflicted web2 security CEOs https://t.co/nBMKCz30Kr https://t.co/1XUR2NVwu2
+RT @mert: Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all t…
 
-❤ 342 · 🔁 4 · 💬 18 · цитат 1 · просмотров 17619  
-https://x.com/EvgenyGaevoy/status/2129900632538521901
-
-## 2026-12-07 13:03 UTC · ответ
-
-@habibivc wintermute has never been net short crypto (like not even close, not even fully in stables, always long)🥲
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 392  
-https://x.com/EvgenyGaevoy/status/2129924650649960956
-
-## 2026-12-07 13:21 UTC · ответ
-
-@habibivc its pointless analysis cause you cant see our positions on centralized venues
-
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 237  
-https://x.com/EvgenyGaevoy/status/2129929355497201803
-
-## 2026-12-07 17:34 UTC · репост
-
-RT @0xWenMoon: Clavicular, Lil Pump and Martin Shkreli discussing Quantum Resistant encryption https://t.co/VGLDTPh6kA
-
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 1227  
-https://x.com/EvgenyGaevoy/status/2129992913631264983
-
-## 2026-12-07 17:54 UTC · репост
-
-RT @0xWenMoon: https://t.co/FhFfrUjSM6
-
-❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 1196  
-https://x.com/EvgenyGaevoy/status/2129997983907447051
-
-## 2026-12-07 19:09 UTC · репост
-
-RT @mert: Sydney Sweeney's silence on the quantum threat to bitcoin is deafening
-
-❤ 0 · 🔁 1697 · 💬 0 · цитат 0 · просмотров 935  
-https://x.com/EvgenyGaevoy/status/2130016835160678577
-
-## 2026-12-07 19:19 UTC · репост
-
-RT @matthuang: Important and good (imo) set of cryptography predictions from @VitalikButerin https://t.co/mBS1bKluVw
-
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 1103  
-https://x.com/EvgenyGaevoy/status/2130019504638120155
-
-## 2026-12-07 22:25 UTC · ответ
-
-@0xfyodor @CL207 Thanks but I’ll stick with freak/cringe
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
-https://x.com/EvgenyGaevoy/status/2130066175421743151
-
-## 2026-12-07 22:45 UTC · ответ
-
-@CL207 so what you are saying in the very beginning... if those kids could read they'd be very upset
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 402  
-https://x.com/EvgenyGaevoy/status/2130071166236668151
+❤ 0 · 🔁 308 · 💬 0 · цитат 0 · просмотров 976  
+https://x.com/EvgenyGaevoy/status/2130409819748315430

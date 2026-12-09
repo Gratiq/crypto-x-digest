@@ -1,17 +1,19 @@
-# @lmrankhan — посты за 2026-12-08
+# @lmrankhan — посты за 2026-12-09
 
 Всего: 2
 
-## 2026-12-07 17:08 UTC · репост
+## 2026-12-08 18:56 UTC · репост
 
-RT @alliance: Wall Street lenders are asking if today’s GPUs will be worth anything in two years. Ai labs in San Francisco are worried thos…
+RT @alliance: "There is so much momentum behind Nvidia in the broader positioning, and Jensen is so good at creating competition a layer ab…
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 580  
-https://x.com/lmrankhan/status/2129986394068332697
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 548  
+https://x.com/lmrankhan/status/2130375951968301226
 
-## 2026-12-07 17:46 UTC · репост
+## 2026-12-08 19:31 UTC · репост
 
-RT @teddyfuse: Bitcoin rallying this morning on the realization that the tech stack of the entirety of Western and Eastern Civilization wil…
+RT @hyperlink_xyz: Best fee tiers were just the beginning.
 
-❤ 0 · 🔁 75 · 💬 0 · цитат 0 · просмотров 723  
-https://x.com/lmrankhan/status/2129996042439372882
+Trade on HyperLink to unlock free market data, fills and order updates, 200ms+…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 688  
+https://x.com/lmrankhan/status/2130384856769335378
