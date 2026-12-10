@@ -1,0 +1,192 @@
+[
+ {
+  "id": "2130779840248975780",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-09T21:41:16.000Z",
+  "text": "The quantum panic was a bit of an overreaction.\n\nWe have plenty of time to migrate, and the plans are coming together. But overcorrecting is also a risk, or shutting down access to cryptography research.\n\nWe brought on cryptographer @kaepora, who broke it all down for us: https://t.co/R6Es8ZlKZ4",
+  "url": "https://x.com/hosseeb/status/2130779840248975780",
+  "likes": 31,
+  "retweets": 5,
+  "replies": 8,
+  "quotes": 1,
+  "impressions": 7007,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130666523660280287",
+   "text": "The NSA blasted urgent warnings and Justin Drake went war mode.\n\n@kaepora's verdict: \"It's irresponsible to delay for more than a year or two, but it is also irresponsible to act like everything is broken today.\" \n\nTimestamps \n00:00 Intro \n01:34 How We Got Here \n05:51 Down to 85 Bits \n16:31 The NSA Closes Ranks \n26:43 Crypto Wars Round Two \n33:21 Cryptographic War Mode \n38:09 Satoshi's Coins and SPHINCS+ \n48:49 A Teeny Weeny Overreaction\n50:00 Cryptographic Singularity \n\n🔥Stay updated with all the latest hot takes by following and subscribing to @_ChoppingBlock and @unchained_pod!  \n\n🎥 YouTube: https://t.co/54dnAmdOOh\n🎧 Spotify: https://t.co/0ilprLbily\n🍎 Apple: https://t.co/jrnmstoLAN\n🎙 Podcast Home: https://t.co/r6OZC52hUx"
+  }
+ },
+ {
+  "id": "2130780008956432830",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-09T21:41:56.000Z",
+  "text": "RT @clipsofcrypto: Cryptographer Nadim Kobeissi explains why he leaked parts of Anthropic's lattice publication before release: it \"did not…",
+  "url": "https://x.com/hosseeb/status/2130780008956432830",
+  "likes": 0,
+  "retweets": 127,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1336,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130671675033448473",
+   "text": "Cryptographer Nadim Kobeissi explains why he leaked parts of Anthropic's lattice publication before release: it \"did not warrant the insane amount of FUD\" around crypto\n\n\"There was a lot to criticize regarding the initial Anthropic publication last Monday, which came after weeks https://t.co/hUPIpUcjTw https://t.co/8aY9AxvTDH"
+  }
+ },
+ {
+  "id": "2130780341141160185",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-09T21:43:15.000Z",
+  "text": "RT @shamelesslymean: 85 bits sounds scary until someone tells you what it actually costs.\n\n@kaepora on chopping block said: to break one wa…",
+  "url": "https://x.com/hosseeb/status/2130780341141160185",
+  "likes": 0,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1276,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130691620203114496",
+   "text": "85 bits sounds scary until someone tells you what it actually costs.\n\n@kaepora on chopping block said: to break one wallet you'd need to \"basically pause the world's GDP for two years\" https://t.co/v7YhI8nVHe"
+  }
+ },
+ {
+  "id": "2130780451526897668",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-09T21:43:42.000Z",
+  "text": "RT @CEOinterview: Haseeb Qureshi says Anthropic, OpenAI and Cloudflare all picked Q2 2027 for post quantum, about when China's open models…",
+  "url": "https://x.com/hosseeb/status/2130780451526897668",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1338,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130712445371199767",
+   "text": "Haseeb Qureshi says Anthropic, OpenAI and Cloudflare all picked Q2 2027 for post quantum, about when China's open models catch up to today's frontier\n\n\"So the first report that we got from the New York Times is that the NSA apparently weeks ago has asked the Frontier Labs to stop https://t.co/4vGanN4iya https://t.co/rS9Tsjv7l0"
+  }
+ },
+ {
+  "id": "2130801952883896372",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-09T23:09:08.000Z",
+  "text": "@kaepora breaks down what the ECC attack everyone is freaking out about actually means in practice.\n\nCurrently, the best public attacks against 256-bit keys would require more energy than boiling all of the oceans on earth. It's actually physically impossible.\n\nIf ECC is now weakened to 85 bits of security (as rumored), breaking a single key would only require directing all computing power in the world for two years continuously toward cracking a single wallet. \n\nIOTW, this new attack on ECC is a good reason to migrate. But not a good reason to panic.\n\n(Nadim is an excellent cryptography communicator!)",
+  "url": "https://x.com/hosseeb/status/2130801952883896372",
+  "likes": 51,
+  "retweets": 9,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 5611,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130691620203114496",
+   "text": "85 bits sounds scary until someone tells you what it actually costs.\n\n@kaepora on chopping block said: to break one wallet you'd need to \"basically pause the world's GDP for two years\" https://t.co/v7YhI8nVHe"
+  }
+ },
+ {
+  "id": "2130823420724261064",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T00:34:26.000Z",
+  "text": "RT @hosseeb: The quantum panic was a bit of an overreaction.\n\nWe have plenty of time to migrate, and the plans are coming together. But ove…",
+  "url": "https://x.com/hosseeb/status/2130823420724261064",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130779840248975780",
+   "text": "The quantum panic was a bit of an overreaction.\n\nWe have plenty of time to migrate, and the plans are coming together. But overcorrecting is also a risk, or shutting down access to cryptography research.\n\nWe brought on cryptographer @kaepora, who broke it all down for us: https://t.co/R6Es8ZlKZ4"
+  }
+ },
+ {
+  "id": "2130855560962769018",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-10T02:42:09.000Z",
+  "text": "Unclear. The 2^85 complexity has been circulating widely and is compatible with the \"few billion $\" estimate reported there IF done on optimized hardware (ASICs).\n\nBut no ASIC for elliptic curve operations exists today, and there would be no market for it aside from spy agencies. Plus the competition for fab time means it'd be totally impossible to build something like that in short order, the timelines would be almost certainly 1+ year (by which time many migrations will already be completed). So it's more accurate to look at the cost on GPUs/FPGAs, which does indeed stretch into the hundreds of billions.",
+  "url": "https://x.com/hosseeb/status/2130855560962769018",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 136,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130815252887654900",
+   "text": "@hosseeb @kaepora Is this take any different given the NYT piece that came out? In that article it said Anthropic researchers believed it’s possible to crack 256 keys with low billions $ compute: https://t.co/nR5HVaND7n"
+  }
+ },
+ {
+  "id": "2130855646371381556",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T02:42:30.000Z",
+  "text": "RT @_choppingblock: The NSA blasted urgent warnings and Justin Drake went war mode.\n\n@kaepora's verdict: \"It's irresponsible to delay for m…",
+  "url": "https://x.com/hosseeb/status/2130855646371381556",
+  "likes": 0,
+  "retweets": 13,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1254,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130666523660280287",
+   "text": "The NSA blasted urgent warnings and Justin Drake went war mode.\n\n@kaepora's verdict: \"It's irresponsible to delay for more than a year or two, but it is also irresponsible to act like everything is broken today.\" \n\nTimestamps \n00:00 Intro \n01:34 How We Got Here \n05:51 Down to 85 Bits \n16:31 The NSA Closes Ranks \n26:43 Crypto Wars Round Two \n33:21 Cryptographic War Mode \n38:09 Satoshi's Coins and SPHINCS+ \n48:49 A Teeny Weeny Overreaction\n50:00 Cryptographic Singularity \n\n🔥Stay updated with all the latest hot takes by following and subscribing to @_ChoppingBlock and @unchained_pod!  \n\n🎥 YouTube: https://t.co/54dnAmdOOh\n🎧 Spotify: https://t.co/0ilprLbily\n🍎 Apple: https://t.co/jrnmstoLAN\n🎙 Podcast Home: https://t.co/r6OZC52hUx"
+  }
+ },
+ {
+  "id": "2130863168977350662",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T03:12:23.000Z",
+  "text": "RT @monad: Work on Monad’s post-quantum upgrades is progressing\n\nTargeting quantum-resistant accounts in Q1 2027 and consensus upgrades in…",
+  "url": "https://x.com/hosseeb/status/2130863168977350662",
+  "likes": 0,
+  "retweets": 105,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1067,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130741725497065733",
+   "text": "Work on Monad’s post-quantum upgrades is progressing\n\nTargeting quantum-resistant accounts in Q1 2027 and consensus upgrades in H1 2027, with a path to 3x faster settlement and no need to migrate existing accounts https://t.co/NTcZpBcWqU"
+  }
+ },
+ {
+  "id": "2130928501012464036",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T07:32:00.000Z",
+  "text": "RT @iampaulgrewal: A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject i…",
+  "url": "https://x.com/hosseeb/status/2130928501012464036",
+  "likes": 0,
+  "retweets": 126,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 566,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130764266005209487",
+   "text": "A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject is poetry, politics, or open weight models."
+  }
+ }
+]

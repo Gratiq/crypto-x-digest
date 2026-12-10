@@ -1,118 +1,83 @@
-# @Route2FI — посты за 2026-12-09
+# @Route2FI — посты за 2026-12-10
 
-Всего: 15
+Всего: 7
 
-## 2026-12-08 09:21 UTC · ответ
+## 2026-12-09 17:13 UTC · пост
 
-@hfktrenches nope. end of Dec.
+Bear markets are where you learn what you actually believe in. Bull markets show you whether you were right.
 
-but sure, it doesn't necessarily mean sell pressure. price is down 60% from ATH also https://t.co/ONHNCar59j
+❤ 306 · 🔁 1 · 💬 4 · цитат 0 · просмотров 19247  
+https://x.com/Route2FI/status/2130712375070232674
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 296  
-https://x.com/Route2FI/status/2130231245489451392
+## 2026-12-09 17:55 UTC · пост
 
-## 2026-12-08 14:41 UTC · цитата
+Trying a long on the Nasdaq 100 ahead of today’s FOMC meeting. IMO, the hike is already priced in, so if there are no surprises, it should do well.
+You can follow my trades in real time on @phantom Trade Notes: https://t.co/jcRSwe5YQ2
 
-The first Stock Drop from Nansen just landed. Personally got 7.11 ANTx, about $824 in tokenized Anthropic, just from trading on their mobile app. Not bad tbh.
+There you write why you’re in a trade on the position page, and your followers see the reasoning, not just the ticker.
 
-New traders get an extra $30 in tokenized stocks too. 
+Sharing the reasoning is also where Trader Rewards comes in, if someone makes an eligible trade that gets credited to you, you can get rewards. They’re splitting $50,000 a day till Dec 21 among people whose shared trades others follow.
 
-That goes to the first 3,000 ppl to hit $1K in spot or $10K in https://t.co/6XCZTRaEaE https://t.co/EM5crnXt1m
+For context on the scale: Phantom has routed over $60B in trading volume through Hyperliquid, making it the #1 builder by cumulative volume.
 
-❤ 333 · 🔁 4 · 💬 10 · цитат 0 · просмотров 27208  
-https://x.com/Route2FI/status/2130311809764597850
+NFA & DYOR, anon.
 
-## 2026-12-08 14:45 UTC · ответ
+❤ 350 · 🔁 0 · 💬 5 · цитат 0 · просмотров 36560  
+https://x.com/Route2FI/status/2130722903960244263
 
-@nansen_ai ngl, good bonus incentive for traders
+## 2026-12-09 20:20 UTC · цитата
 
-❤ 7 · 🔁 1 · 💬 1 · цитат 0 · просмотров 874  
-https://x.com/Route2FI/status/2130312758361260062
+The @kastxyz KPU claim went live today. Tbh, I think an equity-linked path might be the smarter play in this market.
 
-## 2026-12-08 15:13 UTC · ответ
+The sector tokens are crushed. ETHFI is down >90% with a cancelled $50M buyback. Plasma (which I’m a big fan of) is facing blowback for the market.
 
-@nansen_ai gm, quant
+KAST is trying real equity instead:
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 264  
-https://x.com/Route2FI/status/2130319843098255787
+- 120k shares (>5% of the company) in an SPV backing KPUs
 
-## 2026-12-08 15:13 UTC · ответ
+- $ value still displays in-app
 
-@0xmagawa LFG
+- Non-transferable for now, with future buybacks mentioned
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 146  
-https://x.com/Route2FI/status/2130319897943052486
+Already they are backed by Sequoia and QED, with another raise rumored. 
 
-## 2026-12-08 15:43 UTC · ответ
+Whether they pay by buying back SPV shares or you actually own the shares, it's interesting. It could be the first airdrop that actually goes up since UNI and HYPE.
 
-@0xNairolf Ngl, think it is too early to call this. But I am also praying for this 🔥
+❤ 321 · 🔁 8 · 💬 15 · цитат 1 · просмотров 32608  
+https://x.com/Route2FI/status/2130759557844472119
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 274  
-https://x.com/Route2FI/status/2130327472583446548
+## 2026-12-09 20:52 UTC · ответ
 
-## 2026-12-08 16:58 UTC · ответ
+@cobie @clavicular Cobie handing over the baton to Clavicular was not on my bingo card @inversebrah
 
-@Valerie_Onchain $400k
+❤ 53 · 🔁 0 · 💬 5 · цитат 0 · просмотров 3110  
+https://x.com/Route2FI/status/2130767647222669771
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 143  
-https://x.com/Route2FI/status/2130346255448784991
+## 2026-12-09 20:55 UTC · ответ
 
-## 2026-12-08 17:11 UTC · цитата
+@Satovinci @KASTxyz they're vague about this but it sounds like they're going to offer a buyout on the shares upon the next round
 
-Exotic just went live alongside Pod Network's mainnet.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 216  
+https://x.com/Route2FI/status/2130768442634449078
 
-It's self-custodial perps that give you 24/7 synthetic exposure to frontier tech companies that are usually hard to reach. Think Asian chips and robotics, plus pre-IPO AI.
+## 2026-12-09 21:29 UTC · ответ
 
-Why you should care: a lot of the leading Asian https://t.co/cbYwAXQmTk
+@AlbertAnaBoss @KASTxyz A few hundred. hbu
 
-❤ 335 · 🔁 1 · 💬 10 · цитат 0 · просмотров 33471  
-https://x.com/Route2FI/status/2130349458873291055
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 183  
+https://x.com/Route2FI/status/2130776964613161044
 
-## 2026-12-08 17:37 UTC · ответ
+## 2026-12-09 21:33 UTC · цитата
 
-@exoticdotxyz real
+This is a pretty interesting batch of pre-IPO markets because they’re really three separate macro bets.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/Route2FI/status/2130356166584934567
+Perplexity = AI replacing traditional search.
 
-## 2026-12-08 17:50 UTC · пост
+Cognition = software engineering becoming increasingly autonomous.
 
-I think one reason I got into sports betting, investing, and trading is that, unlike most jobs, you can do it completely alone. You don't have to involve anyone. You don't depend on a boss, a team, or clients. It's just you vs the market, and success or failure is all on you.
+Anduril = defense spending shifting toward software, drones and autonomy.
 
-❤ 351 · 🔁 5 · 💬 21 · цитат 2 · просмотров 30307  
-https://x.com/Route2FI/status/2130359476905472218
+All three are still private, but now retail can actually get in before the IPO.
 
-## 2026-12-08 17:52 UTC · ответ
-
-@exoticdotxyz @poddotnetwork congrats with the launch!
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 233  
-https://x.com/Route2FI/status/2130359879869345922
-
-## 2026-12-08 18:02 UTC · ответ
-
-@bitcoinPalmer brother, check your DM
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 259  
-https://x.com/Route2FI/status/2130362445546025300
-
-## 2026-12-08 20:16 UTC · ответ
-
-@ThePumponomics Not alone 😉
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 239  
-https://x.com/Route2FI/status/2130396211492294916
-
-## 2026-12-09 06:58 UTC · ответ
-
-@web3_alina You as well?
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 54  
-https://x.com/Route2FI/status/2130557765475311682
-
-## 2026-12-09 06:59 UTC · ответ
-
-@rektdiomedes Real man
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 124  
-https://x.com/Route2FI/status/2130557829086126527
+❤ 122 · 🔁 2 · 💬 4 · цитат 0 · просмотров 31569  
+https://x.com/Route2FI/status/2130777766349922462

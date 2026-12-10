@@ -1,0 +1,224 @@
+[
+ {
+  "id": "2130625332331909197",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "retweet",
+  "created_at": "2026-12-09T11:27:18.000Z",
+  "text": "RT @ceterispar1bus: actually kind of funny eth and sol are both down the same.\n\nso much debating between the two to be cut in half by the e…",
+  "url": "https://x.com/frankdegods/status/2130625332331909197",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12337,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130611794121257371",
+   "text": "actually kind of funny eth and sol are both down the same.\n\nso much debating between the two to be cut in half by the exact same amount."
+  }
+ },
+ {
+  "id": "2130645440873845083",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "reply",
+  "created_at": "2026-12-09T12:47:13.000Z",
+  "text": "@chang_defi 😂😂😂",
+  "url": "https://x.com/frankdegods/status/2130645440873845083",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1554,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130456879033962616",
+   "text": "https://t.co/raqLKZcnod"
+  }
+ },
+ {
+  "id": "2130645504144851199",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "retweet",
+  "created_at": "2026-12-09T12:47:28.000Z",
+  "text": "RT @chang_defi: https://t.co/raqLKZcnod",
+  "url": "https://x.com/frankdegods/status/2130645504144851199",
+  "likes": 0,
+  "retweets": 20,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11870,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130456879033962616",
+   "text": "https://t.co/raqLKZcnod"
+  }
+ },
+ {
+  "id": "2130657633489068271",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "reply",
+  "created_at": "2026-12-09T13:35:40.000Z",
+  "text": "@EvgenyGaevoy ???",
+  "url": "https://x.com/frankdegods/status/2130657633489068271",
+  "likes": 33,
+  "retweets": 0,
+  "replies": 11,
+  "quotes": 0,
+  "impressions": 6496,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130656304532533587",
+   "text": "was nice while it lasted wasnt it?"
+  }
+ },
+ {
+  "id": "2130724013995683912",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "original",
+  "created_at": "2026-12-09T17:59:26.000Z",
+  "text": "little ironic seeing everyone complaining about anthropic/cloudflare fear mongering when that's also going to be the crypto marketing strategy next year",
+  "url": "https://x.com/frankdegods/status/2130724013995683912",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 11447
+ },
+ {
+  "id": "2130724172989145432",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "original",
+  "created_at": "2026-12-09T18:00:04.000Z",
+  "text": "funny seeing everyone complain about anthropic/cloudflare fear mongering when that's also going to be the crypto marketing strategy next year",
+  "url": "https://x.com/frankdegods/status/2130724172989145432",
+  "likes": 349,
+  "retweets": 10,
+  "replies": 57,
+  "quotes": 3,
+  "impressions": 23489
+ },
+ {
+  "id": "2130724517785854031",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "original",
+  "created_at": "2026-12-09T18:01:26.000Z",
+  "text": "crypto bro 2026: \"these labs are horrible for talking about cryptography breaking\"\n\ncrypto bros 2027: \"cryptography is broken, our coins are the only safe place to put your money\"",
+  "url": "https://x.com/frankdegods/status/2130724517785854031",
+  "likes": 337,
+  "retweets": 12,
+  "replies": 68,
+  "quotes": 3,
+  "impressions": 48776
+ },
+ {
+  "id": "2130735411731575283",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "reply",
+  "created_at": "2026-12-09T18:44:43.000Z",
+  "text": "@SKARROFFICIAL i mean i think its a good narrative since it’ll likely be true",
+  "url": "https://x.com/frankdegods/status/2130735411731575283",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 5,
+  "quotes": 0,
+  "impressions": 1480,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130731101597610011",
+   "text": "@frankdegods Who's fucking team are you on"
+  }
+ },
+ {
+  "id": "2130834844720697574",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "reply",
+  "created_at": "2026-12-10T01:19:50.000Z",
+  "text": "@yogurt_eth usd?",
+  "url": "https://x.com/frankdegods/status/2130834844720697574",
+  "likes": 24,
+  "retweets": 0,
+  "replies": 10,
+  "quotes": 1,
+  "impressions": 4271,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130809192449773749",
+   "text": "zec over 1k by new years ?"
+  }
+ },
+ {
+  "id": "2130836467740283108",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "original",
+  "created_at": "2026-12-10T01:26:17.000Z",
+  "text": "be honest, ur grateful for the bears in ur life",
+  "url": "https://x.com/frankdegods/status/2130836467740283108",
+  "likes": 203,
+  "retweets": 5,
+  "replies": 67,
+  "quotes": 2,
+  "impressions": 19529
+ },
+ {
+  "id": "2130871831607320995",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "original",
+  "created_at": "2026-12-10T03:46:48.000Z",
+  "text": "its _ _ _ _",
+  "url": "https://x.com/frankdegods/status/2130871831607320995",
+  "likes": 139,
+  "retweets": 9,
+  "replies": 139,
+  "quotes": 8,
+  "impressions": 19292
+ },
+ {
+  "id": "2130872222239850506",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "reply",
+  "created_at": "2026-12-10T03:48:22.000Z",
+  "text": "@rasmr_eth gonna need a hint",
+  "url": "https://x.com/frankdegods/status/2130872222239850506",
+  "likes": 24,
+  "retweets": 0,
+  "replies": 8,
+  "quotes": 0,
+  "impressions": 2421,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130872114391756849",
+   "text": "@frankdegods _____ __’_ ____"
+  }
+ },
+ {
+  "id": "2130890684605268150",
+  "username": "frankdegods",
+  "username_canon": "frankdegods",
+  "type": "reply",
+  "created_at": "2026-12-10T05:01:43.000Z",
+  "text": "@CookerFlips n",
+  "url": "https://x.com/frankdegods/status/2130890684605268150",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1489,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130873999781474326",
+   "text": "@frankdegods Can I buy a vowel"
+  }
+ }
+]

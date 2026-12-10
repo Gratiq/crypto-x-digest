@@ -1,0 +1,296 @@
+[
+ {
+  "id": "2130639503920615929",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-09T12:23:37.000Z",
+  "text": "@nihilunbounded Come on, you need a new map for F1 if this is real; another Connes paper itself already suggests some drawings (I just don’t think anyone cared about it before) https://t.co/jMh1nQrv4m",
+  "url": "https://x.com/tarunchitra/status/2130639503920615929",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 164,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130621092205379962",
+   "text": "@tarunchitra Please. That's Spec Z[x], not Spec Z. The latter is just all the primes with a noodle at the end representing the zero ideal."
+  }
+ },
+ {
+  "id": "2130664735867830535",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T14:03:53.000Z",
+  "text": "RT @JamesJouissance: If you want to look at F1 geometry and Spec(Z), it is good to remember that Alain Connes has, with Caterina Consani, p…",
+  "url": "https://x.com/tarunchitra/status/2130664735867830535",
+  "likes": 0,
+  "retweets": 27,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 415,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130389645120971004",
+   "text": "If you want to look at F1 geometry and Spec(Z), it is good to remember that Alain Connes has, with Caterina Consani, published three papers on the subject this year. https://t.co/EKTLIupC66"
+  }
+ },
+ {
+  "id": "2130667630688088112",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T14:15:23.000Z",
+  "text": "RT @Raullen: We pushed classical attacks on BN254 down to ~68 bits—and validated the exact pipeline on NVIDIA B200s by breaking a live pair…",
+  "url": "https://x.com/tarunchitra/status/2130667630688088112",
+  "likes": 0,
+  "retweets": 140,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 413,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130522955893682391",
+   "text": "We pushed classical attacks on BN254 down to ~68 bits—and validated the exact pipeline on NVIDIA B200s by breaking a live pairing curve on https://t.co/7UewFnDcw4\n\nHere is what we found:\n\n1. One-Time Table at ~68 Bits\nBy combining tower-symmetry tricks with a heavily optimized sparse linear algebra pipeline, we pushed BN254's one-time precomputation down to ~68 bits (~30x faster than prior SOTA). Building the full table in a year is still a multi-billion-dollar ASIC effort, but the sieving step is 100% parallelizable and verifiable—meaning it can be crowdsourced (like PoW) across distributed compute over time.\n\n2. Once Built, Breaking Groth16 Costs ~$48k\nEvery BN254 contract on Ethereum shares the exact same curve. Once that single table exists, forging arbitrary Groth16 proofs (Tornado Cash, unmigrated zkRollups/zkVMs) drops to ~52 bits - just ~$48k in rented GPUs.\n\n3. Validated on B200s against MNT4-126\nTo prove the architecture end-to-end, we ran the full pipeline on BN254's reduced-parameter twin, MNT4-126 (503-bit target field). On B200s, we computed a 2.63M-ideal table and recovered the live challenge key on the leaderboard:\nhttps://t.co/aUrgQdbsyN\n\n4. ~68 Bits Is Likely the Ceiling of Current Math\nWe tested 16 potential shortcuts—none can break 60 bits without precomputing the table or a leaked setup. Short of a whole new mathematical breakthrough beyond STNFS, ~68 bits is essentially the floor.\n\nEthereum L1 (BLS12-381) is safe. Upgradeable BN254 systems should schedule migration; immutable contracts face permanent exposure.\n\nNot releasing the full paper publicly just yet—if you're working on this or want to exchange notes, DM me and @cryptoxfan"
+  }
+ },
+ {
+  "id": "2130668344076554513",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-09T14:18:13.000Z",
+  "text": "@bfarmer I also like the other conspiracies — that somehow mapping F_p curves to Spec(Z) over F_1 gives you efficient embeddings unconditionally",
+  "url": "https://x.com/tarunchitra/status/2130668344076554513",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 674,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130667186783920273",
+   "text": "Kind of skeptical of this but it'd be pretty cool if the attack used some new technique useful for BSD, like lifting E(F_p) to a curve defined over Q, or some isomorphism from E(F_p) to (F_p, +) for curves with high embedding degree. https://t.co/G5mNxDuZJt"
+  }
+ },
+ {
+  "id": "2130668541313687947",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "quote",
+  "created_at": "2026-12-09T14:19:00.000Z",
+  "text": "@bfarmer https://t.co/RaM34uuToL https://t.co/oP2uzEo3LD",
+  "url": "https://x.com/tarunchitra/status/2130668541313687947",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 526,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130389645120971004",
+   "text": "If you want to look at F1 geometry and Spec(Z), it is good to remember that Alain Connes has, with Caterina Consani, published three papers on the subject this year. https://t.co/EKTLIupC66"
+  }
+ },
+ {
+  "id": "2130676186980508047",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T14:49:23.000Z",
+  "text": "RT @kaepora: It was a pleasure to participate in the Chopping Block podcast. Full episode below:",
+  "url": "https://x.com/tarunchitra/status/2130676186980508047",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 367,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130675390746071313",
+   "text": "It was a pleasure to participate in the Chopping Block podcast. Full episode below: https://t.co/irUgNSA4A0"
+  }
+ },
+ {
+  "id": "2130676215447220699",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T14:49:30.000Z",
+  "text": "RT @_choppingblock: The NSA blasted urgent warnings and Justin Drake went war mode.\n\n@kaepora's verdict: \"It's irresponsible to delay for m…",
+  "url": "https://x.com/tarunchitra/status/2130676215447220699",
+  "likes": 0,
+  "retweets": 13,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 377,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130666523660280287",
+   "text": "The NSA blasted urgent warnings and Justin Drake went war mode.\n\n@kaepora's verdict: \"It's irresponsible to delay for more than a year or two, but it is also irresponsible to act like everything is broken today.\" \n\nTimestamps \n00:00 Intro \n01:34 How We Got Here \n05:51 Down to 85 Bits \n16:31 The NSA Closes Ranks \n26:43 Crypto Wars Round Two \n33:21 Cryptographic War Mode \n38:09 Satoshi's Coins and SPHINCS+ \n48:49 A Teeny Weeny Overreaction\n50:00 Cryptographic Singularity \n\n🔥Stay updated with all the latest hot takes by following and subscribing to @_ChoppingBlock and @unchained_pod!  \n\n🎥 YouTube: https://t.co/54dnAmdOOh\n🎧 Spotify: https://t.co/0ilprLbily\n🍎 Apple: https://t.co/jrnmstoLAN\n🎙 Podcast Home: https://t.co/r6OZC52hUx"
+  }
+ },
+ {
+  "id": "2130680820398436380",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "reply",
+  "created_at": "2026-12-09T15:07:48.000Z",
+  "text": "@bfarmer yeah tbh, I am only on page 3 of one of them and I am sitting here consulting Hartshorne or an LLM every 5 minutes",
+  "url": "https://x.com/tarunchitra/status/2130680820398436380",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 49,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130680363114516527",
+   "text": "@tarunchitra Me commenting on these papers would be a small step up from Lil Pump / Clavicular posting about quantum attacks 😂"
+  }
+ },
+ {
+  "id": "2130691902714359824",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T15:51:50.000Z",
+  "text": "RT @NousResearch: @DarioAmodei No thanks",
+  "url": "https://x.com/tarunchitra/status/2130691902714359824",
+  "likes": 0,
+  "retweets": 370,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 382,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130477253180158253",
+   "text": "@DarioAmodei No thanks"
+  }
+ },
+ {
+  "id": "2130706996219240604",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "original",
+  "created_at": "2026-12-09T16:51:49.000Z",
+  "text": "😅 https://t.co/D6X9ZkMytm",
+  "url": "https://x.com/tarunchitra/status/2130706996219240604",
+  "likes": 156,
+  "retweets": 2,
+  "replies": 9,
+  "quotes": 0,
+  "impressions": 9132
+ },
+ {
+  "id": "2130707256211619972",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T16:52:51.000Z",
+  "text": "RT @khushii_w: Tokens are easy to sell, but what it costs to produce them usually isn’t revealed.\n\nThat matters more as agents work through…",
+  "url": "https://x.com/tarunchitra/status/2130707256211619972",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 423,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130702856835477818",
+   "text": "Tokens are easy to sell, but what it costs to produce them usually isn’t revealed.\n\nThat matters more as agents work through longer tasks and use more tokens. \n\nSmall pricing differences add up fast, but buyers have limited visibility into whether those differences reflect compute costs or provider margins.\n\nGood point from @tarunchitra on @TheDryRunPod."
+  }
+ },
+ {
+  "id": "2130750518339203250",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "original",
+  "created_at": "2026-12-09T19:44:45.000Z",
+  "text": "OH: “Most compute brokers are dropshippers except you don’t get to surf in Bali 23 hours a day”",
+  "url": "https://x.com/tarunchitra/status/2130750518339203250",
+  "likes": 51,
+  "retweets": 1,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 3464
+ },
+ {
+  "id": "2130752399555879385",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T19:52:14.000Z",
+  "text": "RT @humanfermion: overheard at the IAS:\n&gt; yes, my conjecture was proven false by AI, but your conjecture was proven false by humans",
+  "url": "https://x.com/tarunchitra/status/2130752399555879385",
+  "likes": 0,
+  "retweets": 27,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 397,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130696914278457571",
+   "text": "overheard at the IAS:\n&gt; yes, my conjecture was proven false by AI, but your conjecture was proven false by humans"
+  }
+ },
+ {
+  "id": "2130787598872277266",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-09T22:12:06.000Z",
+  "text": "RT @chelseakomlo: Access to knowledge shouldn’t be a crime",
+  "url": "https://x.com/tarunchitra/status/2130787598872277266",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 375,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130784919865688074",
+   "text": "Access to knowledge shouldn’t be a crime https://t.co/dJa2Tsu86p"
+  }
+ },
+ {
+  "id": "2130834514544840811",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-10T01:18:31.000Z",
+  "text": "RT @tarunchitra: Go hang out with @ani_pai this week! Sad I am not there (but will be there later) — excited to cohost w/ @NousResearch + @…",
+  "url": "https://x.com/tarunchitra/status/2130834514544840811",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 0,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2129789818456490014",
+   "text": "Go hang out with @ani_pai this week! Sad I am not there (but will be there later) — excited to cohost w/ @NousResearch + @MeckaAI https://t.co/IrzgW5zoqW"
+  }
+ },
+ {
+  "id": "2130841681876398105",
+  "username": "tarunchitra",
+  "username_canon": "tarunchitra",
+  "type": "retweet",
+  "created_at": "2026-12-10T01:47:00.000Z",
+  "text": "RT @perrymetzger: @RepJoshG Can you explain how this will do anything at all? It won't stop the Chinese from posting open source models or…",
+  "url": "https://x.com/tarunchitra/status/2130841681876398105",
+  "likes": 0,
+  "retweets": 7,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 350,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130703896242712915",
+   "text": "@RepJoshG Can you explain how this will do anything at all? It won't stop the Chinese from posting open source models or people all around the world downloading them without restriction, all it will do is hurt US users."
+  }
+ }
+]

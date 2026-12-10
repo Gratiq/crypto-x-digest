@@ -1,25 +1,48 @@
-# @QwQiao — посты за 2026-12-09
+# @QwQiao — посты за 2026-12-10
 
-Всего: 2
+Всего: 5
 
-## 2026-12-08 18:57 UTC · репост
+## 2026-12-09 13:03 UTC · пост
 
-RT @alliance: "There is so much momentum behind Nvidia in the broader positioning, and Jensen is so good at creating competition a layer ab…
+zcash devs 16 years ahead of the game https://t.co/lB8nsrdhdM
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1749  
-https://x.com/QwQiao/status/2130376190083129635
+❤ 465 · 🔁 79 · 💬 24 · цитат 9 · просмотров 32260  
+https://x.com/QwQiao/status/2130649460707315819
 
-## 2026-12-08 23:18 UTC · пост
+## 2026-12-09 17:58 UTC · репост
 
-have put on a short cloudflare position 
+RT @alliance: Firecrawl (@firecrawl) is now an Alliance Partner.
 
-- has run a gaap net loss every quarter since ipo and deteriorating every year 
+Firecrawl is the knowledge infrastructure to make your agents smarter. It…
 
-- generated nine-month free cash flow of only about $222 million. that is less than half of the stock comp expense
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1820  
+https://x.com/QwQiao/status/2130723812572549610
 
-- gross margin fell 3% yoy
+## 2026-12-09 18:10 UTC · пост
 
-- is
+btc +7%
+net -7%
 
-❤ 904 · 🔁 73 · 💬 46 · цитат 21 · просмотров 117633  
-https://x.com/QwQiao/status/2130442025283490203
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2614  
+https://x.com/QwQiao/status/2130726745816863123
+
+## 2026-12-09 18:10 UTC · пост
+
+bitcoin +7%
+cloudflare -7%
+
+❤ 405 · 🔁 14 · 💬 12 · цитат 8 · просмотров 13606  
+https://x.com/QwQiao/status/2130726916810482113
+
+## 2026-12-10 01:23 UTC · пост
+
+given 
+
+- its recent pivot to sov
+- institutional acceptance
+- and crypto-agility 
+
+there may be a compelling bull case for eth for the first time in 5 years
+
+❤ 410 · 🔁 25 · 💬 36 · цитат 4 · просмотров 27143  
+https://x.com/QwQiao/status/2130835723452666295

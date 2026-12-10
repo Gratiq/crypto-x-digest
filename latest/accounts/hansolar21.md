@@ -1,28 +1,27 @@
-# @hansolar21 — посты за 2026-12-09
+# @hansolar21 — посты за 2026-12-10
 
 Всего: 3
 
-## 2026-12-08 10:17 UTC · цитата
+## 2026-12-09 13:20 UTC · цитата
 
-Feels like a new normal.
+again, i'd like to thank all the academics with no grasp on reality for liquidating me https://t.co/uiyH28GKDq
 
-Alpha generation increasingly happens privately in corps that have access to compute and frontier models.
+❤ 109 · 🔁 6 · 💬 6 · цитат 0 · просмотров 5964  
+https://x.com/hansolar21/status/2130653737492656206
 
-Adjust and adapt. https://t.co/3nz7MJiEsj
+## 2026-12-09 13:34 UTC · ответ
 
-❤ 57 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4467  
-https://x.com/hansolar21/status/2130245434367197235
+@AxisFDN 👀
 
-## 2026-12-08 14:18 UTC · пост
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 242  
+https://x.com/hansolar21/status/2130657379343884329
 
-What if, after 17 years of crypto innovation, a 3x leveraged semiconductor ETF ends up banking the unbanked? https://t.co/8VlL7HIgXL
+## 2026-12-10 04:41 UTC · цитата
 
-❤ 100 · 🔁 2 · 💬 14 · цитат 1 · просмотров 5859  
-https://x.com/hansolar21/status/2130306011001159841
+Neooto(212560) up 40% over two days 👀
 
-## 2026-12-08 14:21 UTC · ответ
+Samsung securities report
+https://t.co/2zRhCOWKUU https://t.co/xK3MergMag
 
-@doodlely213 SOXL is the new BTC 😅
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 277  
-https://x.com/hansolar21/status/2130306697587741081
+❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2086  
+https://x.com/hansolar21/status/2130885532846784760

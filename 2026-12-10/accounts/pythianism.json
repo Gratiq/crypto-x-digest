@@ -1,0 +1,59 @@
+[
+ {
+  "id": "2130687347910164560",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-09T15:33:44.000Z",
+  "text": "RT @apartovi: In the race to enable robotics with real-world training data, all roads lead to Mecka, now a $1.4B juggernaut.\n\nIt was March…",
+  "url": "https://x.com/pythianism/status/2130687347910164560",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 835,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130525532316160359",
+   "text": "In the race to enable robotics with real-world training data, all roads lead to Mecka, now a $1.4B juggernaut.\n\nIt was March 2025 in Canada when @conconconling and I first heard of Mecka (at a dinner we hosted for Waterloo students).\n\nMonths later, we met Josh &amp; Jason and knew https://t.co/0vWg2GHOCe"
+  }
+ },
+ {
+  "id": "2130775860781494441",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-09T21:25:27.000Z",
+  "text": "RT @MeckaAI: Excited to welcome @MatanHalevy to lead research and evals!",
+  "url": "https://x.com/pythianism/status/2130775860781494441",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 755,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130775598905626830",
+   "text": "Excited to welcome @MatanHalevy to lead research and evals! https://t.co/NQojkK1pGa"
+  }
+ },
+ {
+  "id": "2130825569545982074",
+  "username": "pythianism",
+  "username_canon": "pythianism",
+  "type": "retweet",
+  "created_at": "2026-12-10T00:42:59.000Z",
+  "text": "RT @intelcapital: Yesterday, @MeckaAI announced a $126M Series C at a $1.4B valuation, led by @LightspeedVP with @CapitalG. Intel Capital i…",
+  "url": "https://x.com/pythianism/status/2130825569545982074",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 737,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130814908506010049",
+   "text": "Yesterday, @MeckaAI announced a $126M Series C at a $1.4B valuation, led by @LightspeedVP with @CapitalG. Intel Capital is proud to participate and endorse Mecka's thesis: robotics is moving beyond the pretraining era, and the question is now whether a robot is ready for the job, and what closes the gap to deployment.\n\nRead more below:"
+  }
+ }
+]

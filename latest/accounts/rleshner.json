@@ -1,62 +1,40 @@
 [
  {
-  "id": "2130329362876813448",
+  "id": "2130713500519727592",
   "username": "rleshner",
   "username_canon": "rleshner",
   "type": "retweet",
-  "created_at": "2026-12-08T15:51:14.000Z",
-  "text": "RT @SuperstateInc: Moving securities onchain means bringing more than private funds.\n\nWith @InvescoUS IROXX, FundOS supports its first publ…",
-  "url": "https://x.com/rleshner/status/2130329362876813448",
+  "created_at": "2026-12-09T17:17:39.000Z",
+  "text": "RT @therollupco: AI labs say they're pausing any work that affects cryptography.\n\nRobert Leshner, CEO of Superstate, thinks AI will crack m…",
+  "url": "https://x.com/rleshner/status/2130713500519727592",
   "likes": 0,
   "retweets": 2,
   "replies": 0,
   "quotes": 0,
-  "impressions": 604,
-  "bookmarks": 0,
+  "impressions": 602,
   "referenced": {
    "type": "retweeted",
-   "id": "2130328551694258233",
-   "text": "Moving securities onchain means bringing more than private funds.\n\nWith @InvescoUS IROXX, FundOS supports its first publicly registered fund, extending a proven fund structure into onchain markets.\n\nThanks @shannybasar and @marketsmedia for coverage: https://t.co/AalaLGY3sk"
+   "id": "2130437559394476065",
+   "text": "AI labs say they're pausing any work that affects cryptography.\n\nRobert Leshner, CEO of Superstate, thinks AI will crack math faster than people believe.\n\n“I think it's a little bit late for that.”\n\n@rleshner @SuperstateInc https://t.co/ShCl7XKQWY"
   }
  },
  {
-  "id": "2130347720472666408",
-  "username": "rleshner",
-  "username_canon": "rleshner",
-  "type": "quote",
-  "created_at": "2026-12-08T17:04:11.000Z",
-  "text": "This completely checks out.\n\n“I was 13 when I started sippin' lean”\n\nLean 0.1 was released June 16, 2014, while Lil Pump was exactly 13 years old. He's been at it since the very beginning. https://t.co/GpUTnPZ68u",
-  "url": "https://x.com/rleshner/status/2130347720472666408",
-  "likes": 6619,
-  "retweets": 188,
-  "replies": 22,
-  "quotes": 3,
-  "impressions": 111513,
-  "bookmarks": 260,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130227886078689765",
-   "text": "When I said \"my lean cost more than your rent,\" I was of course referring to Lean the formal verification programming language. It has been instrumental in my understanding of cryptography."
-  }
- },
- {
-  "id": "2130354091989647426",
+  "id": "2130770626231124073",
   "username": "rleshner",
   "username_canon": "rleshner",
   "type": "retweet",
-  "created_at": "2026-12-08T17:29:30.000Z",
-  "text": "RT @jpmorgan: We are aware of claims today on X of a data leak of our company information on the dark web. We have found no evidence this i…",
-  "url": "https://x.com/rleshner/status/2130354091989647426",
+  "created_at": "2026-12-09T21:04:39.000Z",
+  "text": "RT @SuperstateInc: Private credit has been one of the hardest asset classes to get into.\n\nAPRIME brings @apolloglobal's investment-grade cr…",
+  "url": "https://x.com/rleshner/status/2130770626231124073",
   "likes": 0,
-  "retweets": 245,
+  "retweets": 2,
   "replies": 0,
   "quotes": 0,
-  "impressions": 593,
-  "bookmarks": 0,
+  "impressions": 554,
   "referenced": {
    "type": "retweeted",
-   "id": "2130348845464780902",
-   "text": "We are aware of claims today on X of a data leak of our company information on the dark web. We have found no evidence this is true."
+   "id": "2130761903953818019",
+   "text": "Private credit has been one of the hardest asset classes to get into.\n\nAPRIME brings @apolloglobal's investment-grade credit onto @solana, @ethereum, and @tempo.\n\n@convergedefiant breaks it down: https://t.co/zpSzIoI1EO"
   }
  }
 ]

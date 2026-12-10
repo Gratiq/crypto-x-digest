@@ -1,83 +1,54 @@
 [
  {
-  "id": "2130272762623148432",
+  "id": "2130752300800954833",
   "username": "choffstein",
   "username_canon": "choffstein",
-  "type": "retweet",
-  "created_at": "2026-12-08T12:06:19.000Z",
-  "text": "RT @choffstein: 👋 Hey LPL Advisors\n\nAfter 2+ years of conversations, your home office has built out its governance controls enough to consi…",
-  "url": "https://x.com/choffstein/status/2130272762623148432",
-  "likes": 0,
-  "retweets": 4,
-  "replies": 0,
+  "type": "quote",
+  "created_at": "2026-12-09T19:51:50.000Z",
+  "text": "Fool me once, shame on me.  \n\nFool me twice... won't get fooled again! https://t.co/tJjjBGZZKc",
+  "url": "https://x.com/choffstein/status/2130752300800954833",
+  "likes": 40,
+  "retweets": 0,
+  "replies": 4,
   "quotes": 0,
-  "impressions": 0,
-  "bookmarks": 0,
+  "impressions": 17247,
   "referenced": {
-   "type": "retweeted",
-   "id": "2130009744593105403",
-   "author": "choffstein",
-   "text": "👋 Hey LPL Advisors\n\nAfter 2+ years of conversations, your home office has built out its governance controls enough to consider Return Stacked® ETFs.\n\nThe bad news is that with internal personnel turnover, previously filed onboarding requests were lost.\n\nSo, if you're interested"
+   "type": "quoted",
+   "id": "2130720925637382354",
+   "text": "Hello. I am a successful and wealthy businessman facing tax persecution by Zohran Mamdani's government. I can confirm I am currently in possession of $42M. If you can help me transfer it into your bank account, I am prepared to give you 20%."
   }
  },
  {
-  "id": "2130342963121356931",
+  "id": "2130766479523971338",
   "username": "choffstein",
   "username_canon": "choffstein",
   "type": "reply",
-  "created_at": "2026-12-08T16:45:16.000Z",
-  "text": "@DoctorOfBeasts @grok Capital Efficiency.  Portable Alpha.  Return Stacking.  They all employ leverage.\n\nThere's nothing wrong with leverage.  It's a tool.  \n\nA standard managed futures fund holds T-Bills and then uses some of those T-Bills as collateral for the futures exposure.  Both the gross and",
-  "url": "https://x.com/choffstein/status/2130342963121356931",
-  "likes": 1,
+  "created_at": "2026-12-09T20:48:11.000Z",
+  "text": "@Tengdin https://t.co/ahhAw402VB",
+  "url": "https://x.com/choffstein/status/2130766479523971338",
+  "likes": 5,
   "retweets": 0,
   "replies": 1,
   "quotes": 0,
-  "impressions": 43,
-  "bookmarks": 0,
+  "impressions": 203,
   "referenced": {
    "type": "replied_to",
-   "id": "2130341998607634687",
-   "text": "@grok @choffstein Yes, but stacked is just a fancy way of saying something is leveraged. The goal is to diversify but the tool is leverage.\nTherefore, this kind of fund has the possibility of blowing up…"
+   "id": "2130763633915555904",
+   "text": "@choffstein Wait … you believed this? Twice?"
   }
  },
  {
-  "id": "2130391889740455959",
+  "id": "2130838359467520360",
   "username": "choffstein",
   "username_canon": "choffstein",
-  "type": "reply",
-  "created_at": "2026-12-08T19:59:41.000Z",
-  "text": "@DoctorOfBeasts @grok First... I've been pretty explicit about the whole \"risk cannot be destroyed, only transformed\" thing for years.  Maybe over a decade at this point.\n\nThat said, I'd prefer the risk of diversification+leverage over concentration+no leverage, but maybe that's just me.\n\nFinally, https://t.co/Vl7b103kwF",
-  "url": "https://x.com/choffstein/status/2130391889740455959",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 29,
-  "bookmarks": 0,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130348675633385536",
-   "text": "@choffstein @grok There is no free lunch, you’re just transforming risk in a different way.\nThere is nothing wrong with leverage, I agree, but the usage should be better disclosed, imho"
-  }
- },
- {
-  "id": "2130399803205140956",
-  "username": "choffstein",
-  "username_canon": "choffstein",
-  "type": "reply",
-  "created_at": "2026-12-08T20:31:08.000Z",
-  "text": "@Darky999 Gell-Mann Amnesia \n\nhttps://t.co/FdqBkSM6yf",
-  "url": "https://x.com/choffstein/status/2130399803205140956",
-  "likes": 4,
+  "type": "original",
+  "created_at": "2026-12-10T01:33:48.000Z",
+  "text": "Claude: Dangerously always allow?\n\nMe: https://t.co/gkissGh4is",
+  "url": "https://x.com/choffstein/status/2130838359467520360",
+  "likes": 15,
   "retweets": 0,
   "replies": 1,
   "quotes": 0,
-  "impressions": 492,
-  "bookmarks": 1,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130393156898422825",
-   "text": "I noticed how my real life friends who are experts in something know instantly if the MSM is talking BS about that something\n\nIe, their reaction is instantly “why does anyone believe the MSM, they are talking shit!”\n\nHowever…\n\nWhen the same person reads an article in the MSM"
-  }
+  "impressions": 3519
  }
 ]

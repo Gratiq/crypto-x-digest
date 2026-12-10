@@ -1,143 +1,194 @@
-# @DefiIgnas — посты за 2026-12-09
+# @DefiIgnas — посты за 2026-12-10
 
-Всего: 14
+Всего: 19
 
-## 2026-12-08 08:09 UTC · ответ
+## 2026-12-09 10:11 UTC · пост
 
-@izebel_eth @based16z No way. This is criminal
+Hard to like crypto when an average crypto holder is down bad over 5 year period. 
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 780  
-https://x.com/DefiIgnas/status/2130213128767991979
+If not totally wiped out with leverage, hacks, and fell into memecoin KOL shills.
 
-## 2026-12-08 09:39 UTC · ответ
+BTC is up by measly +15% while boring SPX 55%.
 
-@waleswoosh Damn i just checked my wallets for leftover balances. 
+Worse, ETH and SOL are down by ~65% and other actively shilled tokens are REKT
 
-Might afford bread this week
+Crypto sold a vision of economic freedom by updating tradfi system.
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 536  
-https://x.com/DefiIgnas/status/2130235767029199206
+Sure, we did bring some freedom with stablecoins and self-custody to a group of users. 
 
-## 2026-12-08 11:45 UTC · ответ
+But most of the upside went to Circle, Tether and other major players.
 
-@Fiskantes Bullish because of surprised prices
+However the sub-message of "economic freedom" was that YOU would get rich.
 
-Bearish because of the rest lol
+Early crypto natives indeed got rich but if you joined crypto after the DeFi summer, you're at best case scenario flat.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 464  
-https://x.com/DefiIgnas/status/2130267581218967587
+So seeing this abysmal price performance why would anyone new join crypto now?
 
-## 2026-12-08 12:54 UTC · пост
+And add to the list existential threat of AI/quantum hacks?
 
-"I will bid [my bags] token because it's quantum proof"
+I think to join crypto now, one needs to be extremely smart and educated on multiple risk factors.
 
-Nice narrative play but one 'quantum proof' chain won't be enough to get crypto past ATHs.
+I can't recommend it to a total novice: I'd first tell them to put 100 USDC and survive 365 days with the balance intact while learning how all this stuff works.
 
-Take NEAR.
+But perhaps it's just a nature of investment? 
 
-Defillama lists quantum-resistant account signing as live on mainnet, but opt-in.
+Where only a minority of active traders can be profitable while the rest is exit liquidity.
 
-That doesn't mean everything on NEAR https://t.co/H1JhRs1ukU
+In this case crypto's vision could be "the best global casino & entertainment industry" you can get.
 
-❤ 100 · 🔁 8 · 💬 36 · цитат 0 · просмотров 10728  
-https://x.com/DefiIgnas/status/2130284759217758596
+❤ 226 · 🔁 8 · 💬 75 · цитат 1 · просмотров 21167  
+https://x.com/DefiIgnas/status/2130606287851262320
 
-## 2026-12-08 12:59 UTC · ответ
+## 2026-12-09 10:28 UTC · ответ
 
-Or Starknet:
+@JoestarCrypto so gambling industry. not gonna be a big industry then
 
-it could be the best super duper quantum proof chain but what's the value of it?
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 237  
+https://x.com/DefiIgnas/status/2130610450756669480
 
-Currently Ethereum Defi and bitcoin Defi.
+## 2026-12-09 10:37 UTC · пост
 
-But if bitcoin fails to solve satoshi question, bitcoin underperformance directly affects Starknet's investment thesis
+.@solana, it's time to get Coingecko stop using Cloudflare trash.
 
-❤ 10 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1555  
-https://x.com/DefiIgnas/status/2130286145267527692
+First, their CEO hates our industry.
 
-## 2026-12-08 13:17 UTC · пост
+Secondly, captchas are annoying. Not even CMC use them. https://t.co/8a6QsnjKCu
 
-Unpopular take:
+❤ 463 · 🔁 15 · 💬 36 · цитат 2 · просмотров 18242  
+https://x.com/DefiIgnas/status/2130612689546145832
 
-Bitcoin can die and crypto will survive.
+## 2026-12-09 10:39 UTC · цитата
 
-But if Ethereum or Solana die, there won't be crypto industry anymore.
+@solana oh it's a movement now
 
-Tokenization, payments, prediction markets, Defi (lending, leverage) all depend on smart contracts.
+https://t.co/cwX5kVcEPp
 
-Without them, there would be no crypto jobs,
+❤ 40 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1915  
+https://x.com/DefiIgnas/status/2130613399537008836
 
-❤ 445 · 🔁 30 · 💬 130 · цитат 16 · просмотров 37583  
-https://x.com/DefiIgnas/status/2130290767339954368
+## 2026-12-09 10:52 UTC · ответ
 
-## 2026-12-08 13:36 UTC · ответ
+@ape_rture @solana no competitor to use?
 
-@filbef For bitcoiners there is BTC and shitcoins.
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 139  
+https://x.com/DefiIgnas/status/2130616654635950479
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 755  
-https://x.com/DefiIgnas/status/2130295393107771534
+## 2026-12-09 10:57 UTC · ответ
 
-## 2026-12-08 13:44 UTC · ответ
+@Fiskantes oh yeah... my bad
 
-@SCBuergel yet speculation has been the no 1 fee driver since ever.
+so it makes everything even worse https://t.co/zoak2qJX6N
 
-Even defi lending first use case was leverage.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 463  
+https://x.com/DefiIgnas/status/2130617907101274311
 
-Ethena's USDe 1) delta neutral or recently 2) defi yields are all dependent on leverage
+## 2026-12-09 11:15 UTC · ответ
 
-Prediction markets? speculation
+@ape_rture @solana so why doesnt CMC require Captcha for me? never asked me
 
-Payments still a small part of crypto
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 145  
+https://x.com/DefiIgnas/status/2130622295396033000
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 990  
-https://x.com/DefiIgnas/status/2130297514267971800
+## 2026-12-09 11:29 UTC · пост
 
-## 2026-12-08 13:48 UTC · ответ
+Last time I had fun onchain was during meme/tokenized stock pairing period 3-4 months ago.
 
-@SCBuergel agreed
+Barely touched my wallets since then.
 
-unfortunately this would surpress most of our token bag valuations
+Volumes are down 90% yet surprisingly still do ~$100m in daily vol. Not bad.
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 191  
-https://x.com/DefiIgnas/status/2130298495676686583
+More surprising is the TVL which still stable at $140M.
 
-## 2026-12-08 14:00 UTC · ответ
+Wonder why they stayed onchain? 
 
-@SCBuergel wow og 2017 article. gonna read it first
+My guess is that LPing stocks is still profitable:
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 184  
-https://x.com/DefiIgnas/status/2130301605312594012
+You can still get double to triple digits APR on current volumes. 
 
-## 2026-12-08 14:03 UTC · ответ
+Of course, IL will reduce those final ROIs.
 
-@LeonWaidmann hopefully tokenized commodities etc issuers have a fast "Freeze" button in case of hacks
+❤ 69 · 🔁 3 · 💬 33 · цитат 0 · просмотров 8953  
+https://x.com/DefiIgnas/status/2130625958201733241
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 691  
-https://x.com/DefiIgnas/status/2130302132465365354
+## 2026-12-09 11:30 UTC · ответ
 
-## 2026-12-08 14:55 UTC · ответ
+sample of LP yields https://t.co/C57stCR496
 
-@Bitcoineo Solana has much better liquidity for most tokenized stocks sir.
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1399  
+https://x.com/DefiIgnas/status/2130626070827393440
 
-Also wrapped assets like trx, xrp etc are much more liquid on solana.
+## 2026-12-09 12:45 UTC · пост
 
-Plus user experience is superior there..
+Why is it so hard to sell the top but so easy to sell the bottom?
 
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 929  
-https://x.com/DefiIgnas/status/2130315322439966779
+Fml
 
-## 2026-12-08 15:13 UTC · ответ
+❤ 181 · 🔁 3 · 💬 64 · цитат 0 · просмотров 14828  
+https://x.com/DefiIgnas/status/2130644914018922792
 
-@Bitcoineo mhm that is a good investment thesis! Solana must not lose the SPOT market coz they lost perps already
+## 2026-12-09 13:43 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 360  
-https://x.com/DefiIgnas/status/2130319935821812204
+@Cryptoyieldinfo Superomptimist didnt do well over 5 years
 
-## 2026-12-09 01:00 UTC · репост
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 386  
+https://x.com/DefiIgnas/status/2130659478609723852
 
-RT @DefiIgnas: "I will bid [my bags] token because it's quantum proof"
+## 2026-12-09 13:43 UTC · ответ
 
-Nice narrative play but one 'quantum proof' chain won't be enough t…
+@lurkaroundfind V reverse confirmed
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/DefiIgnas/status/2130467539381792863
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 282  
+https://x.com/DefiIgnas/status/2130659538902634661
+
+## 2026-12-09 13:43 UTC · ответ
+
+@monosarin Profit..? Haha
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 317  
+https://x.com/DefiIgnas/status/2130659597883171041
+
+## 2026-12-09 13:43 UTC · ответ
+
+@web3_lord I’m their exit liquidity
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 316  
+https://x.com/DefiIgnas/status/2130659642594492639
+
+## 2026-12-09 14:13 UTC · ответ
+
+@dan_deadhead Man that is so true
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 400  
+https://x.com/DefiIgnas/status/2130667254102597698
+
+## 2026-12-09 14:48 UTC · ответ
+
+@CryptoCapo_ I'm with you on the boat Capo. The cope boat :(
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1213  
+https://x.com/DefiIgnas/status/2130675915076341789
+
+## 2026-12-09 14:56 UTC · ответ
+
+@TrustlessState what selling ETH does to a man
+
+❤ 32 · 🔁 0 · 💬 1 · цитат 0 · просмотров 995  
+https://x.com/DefiIgnas/status/2130677880896004157
+
+## 2026-12-09 16:43 UTC · ответ
+
+@_jhunsaker Check spx over the years. 
+
+Up only
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 377  
+https://x.com/DefiIgnas/status/2130704789851803968
+
+## 2026-12-09 17:30 UTC · ответ
+
+@Pickle_cRypto man.. this trend has been growing since 2020 lol
+
+a bit late to the trade sir
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 499  
+https://x.com/DefiIgnas/status/2130716657941442675

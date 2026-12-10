@@ -1,31 +1,35 @@
-# @santiagoroel — посты за 2026-12-09
+# @santiagoroel — посты за 2026-12-10
 
 Всего: 4
 
-## 2026-12-08 10:30 UTC · ответ
+## 2026-12-09 15:08 UTC · репост
 
-@rob_miller87 @theempirepod Yes
+RT @humanlore_: Charlie Munger on why smart people make dumb decisions: https://t.co/J2GLEu0qWz
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 100  
-https://x.com/santiagoroel/status/2130248524017344934
+❤ 0 · 🔁 140 · 💬 0 · цитат 0 · просмотров 1277  
+https://x.com/santiagoroel/status/2130680904762679476
 
-## 2026-12-08 10:31 UTC · ответ
+## 2026-12-09 18:34 UTC · репост
 
-@johnnyutah @theempirepod I do. I don’t need to be precisely right just approximately right and for now I don’t think I’m being paid enough to take this level of risk owning Bitcoin
+RT @Humanoholic: I'll always thank Charlie Munger for his inversion theory. https://t.co/fbXlAg54s7
 
-❤ 2 · 🔁 0 · 💬 3 · цитат 0 · просмотров 116  
-https://x.com/santiagoroel/status/2130248916998529052
+❤ 0 · 🔁 103 · 💬 0 · цитат 0 · просмотров 1230  
+https://x.com/santiagoroel/status/2130732785157754967
 
-## 2026-12-08 12:03 UTC · ответ
+## 2026-12-09 23:25 UTC · репост
 
-@sjdedic Bitcoin is a commodity
+RT @venkyganesan: A few thoughts on the current state of venture capital.
 
-❤ 12 · 🔁 0 · 💬 6 · цитат 0 · просмотров 1525  
-https://x.com/santiagoroel/status/2130271962903757077
+When the Music Is Playing
 
-## 2026-12-08 13:32 UTC · ответ
+In July 2007, a few weeks before the…
 
-@mhluongo @ajwarner90 @sjdedic +1 on market manipulation
+❤ 0 · 🔁 312 · 💬 0 · цитат 0 · просмотров 1076  
+https://x.com/santiagoroel/status/2130805963506749918
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 96  
-https://x.com/santiagoroel/status/2130294571070365805
+## 2026-12-09 23:26 UTC · репост
+
+RT @prayag_sonar: if you still don't know why AI companies burn billions on GPUs instead of CPUs, watch this https://t.co/pe68PszsRf
+
+❤ 0 · 🔁 607 · 💬 0 · цитат 0 · просмотров 1124  
+https://x.com/santiagoroel/status/2130806367296606443

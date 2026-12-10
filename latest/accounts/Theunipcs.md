@@ -1,80 +1,66 @@
-# @Theunipcs — посты за 2026-12-09
+# @Theunipcs — посты за 2026-12-10
 
 Всего: 7
 
-## 2026-12-08 08:44 UTC · цитата
+## 2026-12-09 14:07 UTC · пост
 
-$MARSCOIN is looking like one of the most asymmetric opportunities in crypto right now
+you could literally buy the top 5 coins in my fomo portfolio and be set for the rest of the cycle:
 
-it frontran much of the market-wide nuke, is now extremely oversold, and is listed on a ton of liquid spot and perps exchanges, including Binance
+- solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+- $PONS
+- $MARSCOIN
+- Super Inu / $SI
+- $MASK
 
-it's also trading at a tiny fraction of its https://t.co/dr3yr0PQ2N https://t.co/uTjJkTWw87
+i genuinely believe every single one of these coins has a 10x minimum ahead of https://t.co/uFAqFKOzEB
 
-❤ 426 · 🔁 58 · 💬 100 · цитат 6 · просмотров 54842  
-https://x.com/theunipcs/status/2130221847044075541
+❤ 1096 · 🔁 144 · 💬 370 · цитат 45 · просмотров 109084  
+https://x.com/theunipcs/status/2130665519703318948
 
-## 2026-12-08 10:12 UTC · цитата
+## 2026-12-10 00:18 UTC · репост
 
-there genuinely doesn't seem to be a better-looking memecoin chart than Super Inu / $SI right now
+RT @skmakeit: The acceleration of whale accumulation on $USELESS here is so impressive
 
-and i'm saying this as someone who constantly analyzes a LOT of memecoin charts
+Whales have already net bought up $1.5M worth of US…
 
-the setup looks increasingly explosive, and i think it's only a matter of time before $SI makes a seriously aggressive expansion to the upside
+❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 15200  
+https://x.com/theunipcs/status/2130819475607834825
 
-likely MUCH sooner than most people expect 👀
+## 2026-12-10 00:19 UTC · цитата
 
-❤ 555 · 🔁 100 · 💬 145 · цитат 16 · просмотров 53595  
-https://x.com/theunipcs/status/2130244101945581690
+aggressive whale accumulation has always preceded parabolic moves in solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
 
-## 2026-12-08 10:15 UTC · репост
+it is happening again... https://t.co/SPibymPfts
 
-RT @TGWCapital_: $USELESS on the 4 hour.
+❤ 338 · 🔁 39 · 💬 69 · цитат 9 · просмотров 29183  
+https://x.com/theunipcs/status/2130819695318089984
 
-It has showed incredible strength despite $BTC dumping to 40K.
+## 2026-12-10 00:20 UTC · ответ
 
-It has now had 3 tap bottom, whic…
+@CattoDegen ❤️‍🔥🫡
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 20038  
-https://x.com/theunipcs/status/2130244994250268829
+❤ 30 · 🔁 1 · 💬 8 · цитат 0 · просмотров 2690  
+https://x.com/theunipcs/status/2130819922359959591
 
-## 2026-12-08 10:16 UTC · репост
+## 2026-12-10 00:24 UTC · репост
 
-RT @FesCrypto: 10 billion or nothing. Thats the new $USELESS target given current price of $BTC and new rebirth stage of crypto and amidst…
+RT @dippy_eth: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk has one habit and it has repeated the whole year
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 21631  
-https://x.com/theunipcs/status/2130245046960353439
+&gt; outperforms everythi…
 
-## 2026-12-08 12:18 UTC · цитата
+❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 16281  
+https://x.com/theunipcs/status/2130820840195494343
 
-$USELESS has consistently been the fastest horse every single time the market rebounds after a major $BTC flush
+## 2026-12-10 00:24 UTC · ответ
 
-and there are already signs that whales are positioning for another aggressively explosive move to the upside
+@mert chad 🫡
 
-but that's not even the most exciting part...
+❤ 24 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2761  
+https://x.com/theunipcs/status/2130821015059960213
 
-the chart looks absolutely primed for a massive expansion
+## 2026-12-10 00:27 UTC · ответ
 
-the relative strength, the whale positioning, the setup...
+@saminvarkyche 🫡
 
-everything is lining up
-
-i genuinely think $USELESS is about to catch everyone off guard again
-
-this time will NOT be different!
-
-❤ 466 · 🔁 70 · 💬 107 · цитат 12 · просмотров 49171  
-https://x.com/theunipcs/status/2130275812410642493
-
-## 2026-12-08 12:30 UTC · ответ
-
-@rutradebtc GOD WILLING
-
-❤ 30 · 🔁 2 · 💬 6 · цитат 0 · просмотров 2997  
-https://x.com/theunipcs/status/2130278874193805381
-
-## 2026-12-08 12:30 UTC · ответ
-
-@FesCrypto 👀👀
-
-❤ 19 · 🔁 0 · 💬 5 · цитат 1 · просмотров 2998  
-https://x.com/theunipcs/status/2130278929902739751
+❤ 21 · 🔁 1 · 💬 4 · цитат 1 · просмотров 2396  
+https://x.com/theunipcs/status/2130821777609671147

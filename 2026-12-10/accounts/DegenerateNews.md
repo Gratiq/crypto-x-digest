@@ -1,0 +1,156 @@
+# @DegenerateNews — посты за 2026-12-10
+
+Всего: 19
+
+## 2026-12-09 10:41 UTC · пост
+
+📊 NEW: @HyperliquidX-BASED @tradexyz'S $NET PERP DOES $87.6M IN 24H VOLUME VS UNDER $2.1M ON A NORMAL DAY
+
+IT COMES AS @Cloudflare SAW A SPIKE IN ISSUE REPORTS ON @downdetector https://t.co/LNuGyBfNi9
+
+❤ 91 · 🔁 8 · 💬 11 · цитат 2 · просмотров 23042  
+https://x.com/DegenerateNews/status/2130613747907436858
+
+## 2026-12-09 11:26 UTC · пост
+
+🛡️ BREAKING: SECURITY GROUP @BTCconsortium SAYS "NOTHING CHANGES FOR BITCOIN TODAY" AFTER @GoogleQuantumAI ESTIMATED 13 LINKED QUANTUM COMPUTERS COULD CRACK $BTC KEYS IN ~21 SECONDS https://t.co/DwrFzp6nPx
+
+❤ 126 · 🔁 15 · 💬 22 · цитат 3 · просмотров 25640  
+https://x.com/DegenerateNews/status/2130625037136777534
+
+## 2026-12-09 11:35 UTC · пост
+
+📊 NEW: @glassnode SAYS $BTC FLASHED A "RARE BOTTOM SIGNAL" - HITTING ITS CVDD LEVEL FOR THE FIRST TIME IN ~4 YEARS, THE 4TH SIGNAL SINCE 2010 AFTER 2015, 2018 AND 2022
+
+IT COMES AS $BTC TRADES AT $48,688 - 61.4% BELOW ITS $126,198 ALL-TIME HIGH FROM OCT 2025
+
+❤ 93 · 🔁 7 · 💬 12 · цитат 0 · просмотров 21662  
+https://x.com/DegenerateNews/status/2130627514707931359
+
+## 2026-12-09 11:49 UTC · пост
+
+🏦 NEW: NEOBANK @Revolut LAUNCHES 24/7 FUTURES ON REVOLUT X ACROSS MOST OF THE EEA - UP TO 10X LEVERAGE, 0% MAKER AND 0.04% TAKER FEES https://t.co/032bcvW6mF
+
+❤ 121 · 🔁 6 · 💬 16 · цитат 2 · просмотров 25953  
+https://x.com/DegenerateNews/status/2130630846331932850
+
+## 2026-12-09 12:46 UTC · пост
+
+🇫🇷 NEW: FRENCH LAWMAKER AND 25 OTHER DEPUTIES PROPOSE UP TO 5 YEARS IN PRISON AND A €375K FINE FOR USING PRIVACY COINS OR CRYPTO MIXERS
+
+IT COMES AS THE BILL ALSO REVIVES SELF-CUSTODY WALLET DECLARATIONS - WHICH THE FRENCH SENATE REJECTED ON NOV 24 https://t.co/cRiwGxTIg4
+
+❤ 231 · 🔁 20 · 💬 59 · цитат 34 · просмотров 49568  
+https://x.com/DegenerateNews/status/2130645182815109186
+
+## 2026-12-09 13:24 UTC · пост
+
+📈 NEW: $SOL ON @HyperliquidX SPOT SPIKED TO $71 AT 12:48 UTC WHILE ITS $SOL PERP PEAKED AT $62.04 - A GAP OF UP TO 14.8%
+
+IT COMES AS THE SPOT PREMIUM HAD HELD ABOVE 3% SINCE 12:31 UTC - WITH ~78.9K $SOL (~$5.0M) TRADED ON SPOT ABOVE A 1% PREMIUM
+
+H/T: @VietnamPenguin https://t.co/kG5qU5Gogj
+
+❤ 133 · 🔁 10 · 💬 15 · цитат 0 · просмотров 23635  
+https://x.com/DegenerateNews/status/2130654836408582195
+
+## 2026-12-09 14:30 UTC · пост
+
+🚨 NEW: @solana LAUNCHES A POST-QUANTUM WORKING GROUP WITH 62 MEMBERS - INCLUDING @binance, @coinbase, PAYMENTS GIANTS @Mastercard AND @stripe, AND @googlecloud https://t.co/kZ2ktlR5SM
+
+❤ 330 · 🔁 44 · 💬 22 · цитат 3 · просмотров 22903  
+https://x.com/DegenerateNews/status/2130671323789885852
+
+## 2026-12-09 14:41 UTC · пост
+
+🚨 BREAKING: $BTC RECLAIMS $50K https://t.co/kkKe10FCAI
+
+❤ 212 · 🔁 11 · 💬 22 · цитат 2 · просмотров 19664  
+https://x.com/DegenerateNews/status/2130674133390516465
+
+## 2026-12-09 14:49 UTC · цитата
+
+NEW: @Ondo AND CBOE GLOBAL MARKETS SIGN MOU TO EXPLORE TOKENIZED STOCKS, ETFS AND DERIVATIVES 
+
+CBOE, HOME OF THE VIX AND S&amp;P 500 INDEX OPTIONS, OPENED THE FIRST LISTED OPTIONS EXCHANGE IN 1973 - IN 2026 IT IS ASSESSING GOING ONCHAIN VIA ONDO https://t.co/JN1dvYAWtP https://t.co/tXkVpL6pQS
+
+❤ 43 · 🔁 6 · 💬 6 · цитат 0 · просмотров 16949  
+https://x.com/DegenerateNews/status/2130676324733780328
+
+## 2026-12-09 15:16 UTC · пост
+
+🚨 NEW: @binance SAYS "NO USER FUNDS WERE AFFECTED" AFTER RESOLVING A FLAW THAT SECURITY ALLIANCE @GCSA_COM SAYS LET OUTSIDERS SEE USERS' LIVE TRADES AND POSITIONS
+
+IT COMES AS GCSA SAYS IT RECEIVED 63,485 USER NOTIFICATIONS IN 200 SECONDS WITHOUT AN ACCOUNT https://t.co/tvxYzmRMyh
+
+❤ 54 · 🔁 4 · 💬 18 · цитат 5 · просмотров 21273  
+https://x.com/DegenerateNews/status/2130683024430051602
+
+## 2026-12-09 15:48 UTC · пост
+
+📊 NEW: @HyperliquidX-BASED @tradexyz'S $NET (@Cloudflare) PERP IS DOWN 3.96% SINCE TUESDAY'S CLOSE - WHILE THE $BTC PERP IS UP 6.58% https://t.co/84YNG0pGwE
+
+❤ 66 · 🔁 2 · 💬 7 · цитат 0 · просмотров 17644  
+https://x.com/DegenerateNews/status/2130691106434142466
+
+## 2026-12-09 16:45 UTC · пост
+
+🚨 NEW: @SuiNetwork TURNS ON POST-QUANTUM SIGNATURES ON MAINNET, LETTING USERS SWITCH TO QUANTUM-RESISTANT KEYS WITHOUT CHANGING ADDRESSES OR MOVING FUNDS https://t.co/Zwm1nOf3oz
+
+❤ 171 · 🔁 21 · 💬 18 · цитат 2 · просмотров 21044  
+https://x.com/DegenerateNews/status/2130705496273232101
+
+## 2026-12-09 17:34 UTC · пост
+
+💸 NEW: PAYMENTS GIANT @stripe NOW SUPPORTS STABLECOIN PAYOUTS TO LOCAL BANK ACCOUNTS IN 51 CURRENCIES, UP FROM 9 - INCLUDING AUD, CAD AND INR https://t.co/f9uUG130xw
+
+❤ 68 · 🔁 7 · 💬 13 · цитат 0 · просмотров 18631  
+https://x.com/DegenerateNews/status/2130717800721207408
+
+## 2026-12-09 17:50 UTC · пост
+
+🚨 BREAKING: $NET (@Cloudflare) DOWN 7% TODAY https://t.co/Teat6NCyOJ
+
+❤ 566 · 🔁 36 · 💬 57 · цитат 11 · просмотров 29769  
+https://x.com/DegenerateNews/status/2130721816541053121
+
+## 2026-12-09 18:44 UTC · пост
+
+🔥 NEW: LOOKSMAXXER @clavicular SAYS "NOT EVEN ANSEM CAN SCAM" HIS BUY WALL https://t.co/7RxnXIDGly
+
+❤ 126 · 🔁 6 · 💬 24 · цитат 2 · просмотров 26358  
+https://x.com/DegenerateNews/status/2130735250548654480
+
+## 2026-12-09 19:05 UTC · пост
+
+🇺🇸 NEW: US FEDERAL RESERVE RAISES RATES BY 25BPS TO 4.00%-4.25% IN A 12-0 VOTE - $BTC DROPPED 0.82% TO $50,500 WITHIN A MINUTE AND IS NOW AT $50,679.88
+
+IT COMES AHEAD OF FED CHAIR KEVIN WARSH'S PRESS CONFERENCE AT 19:30 UTC https://t.co/MovA9OS66M
+
+❤ 76 · 🔁 5 · 💬 6 · цитат 0 · просмотров 20051  
+https://x.com/DegenerateNews/status/2130740589121712529
+
+## 2026-12-10 02:38 UTC · пост
+
+🚨 NEW: @SolanaFndn'S @joshyote SAYS @solana AIMS FOR "PQ SAFE BY Q1 2027" - @anza_xyz RUNS A PQ CLUSTER AT 18K TPS, @multisig HAS FALCON-512 ON MAINNET, @blueshift VERIFIES PQ SIGS ONCHAIN, @metaplex HAS A PQ TOKEN PROGRAM AND PROPOSALS AIM TO DOUBLE TX SIZE https://t.co/skMyo2DzQi
+
+❤ 25 · 🔁 2 · 💬 7 · цитат 2 · просмотров 12657  
+https://x.com/DegenerateNews/status/2130854594292982035
+
+## 2026-12-10 02:50 UTC · пост
+
+📊 NEW: @HyperliquidX HIP-3 MARKETS HOLD $3.93B IN OPEN INTEREST - MORE THAN $BTC AND $ETH PERPS COMBINED AT $3.25B
+
+IT COMES AS 12 OF HYPERLIQUID'S TOP 15 PERPS AFTER $BTC AND $ETH ARE NON-CRYPTO HIP-3 MARKETS LIKE THE S&amp;P 500, $NVDA AND GOLD https://t.co/8syacbwsgd
+
+❤ 91 · 🔁 6 · 💬 11 · цитат 2 · просмотров 14651  
+https://x.com/DegenerateNews/status/2130857545556217980
+
+## 2026-12-10 02:55 UTC · пост
+
+🇪🇺 NEW: EU PARLIAMENT AND COUNCIL AGREE ON DIGITAL EURO RULES - CAPPING INDIVIDUAL HOLDINGS AND LETTING REGULATED CRYPTO-ASSET PROVIDERS DISTRIBUTE IT
+
+IT COMES HOURS AFTER ECB PRESIDENT CHRISTINE LAGARDE SAID HOLDINGS WILL BE "CAPPED AT AROUND 3,000 EUROS" https://t.co/mvz3wgxKMN
+
+❤ 42 · 🔁 4 · 💬 8 · цитат 2 · просмотров 15007  
+https://x.com/DegenerateNews/status/2130858994998632772

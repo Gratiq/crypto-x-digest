@@ -1,0 +1,21 @@
+[
+ {
+  "id": "2130713357787541699",
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "retweet",
+  "created_at": "2026-12-09T17:17:05.000Z",
+  "text": "RT @sidroopdaska: Introducing Familiar-1: a 27B model that matches GPT-Live, without delegation.\n\n- Full-duplex speech\n- On par with GPT-Li…",
+  "url": "https://x.com/lmrankhan/status/2130713357787541699",
+  "likes": 0,
+  "retweets": 134,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 702,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130709313023095209",
+   "text": "Introducing Familiar-1: a 27B model that matches GPT-Live, without delegation.\n\n- Full-duplex speech\n- On par with GPT-Live-1.1 (GPT-6 Luna, reasoning off) on intelligence and natural conversation, with 25% lower response latency\n- Reasoning off\n- Built in 2 months by 3 https://t.co/Xb82NCrROv"
+  }
+ }
+]

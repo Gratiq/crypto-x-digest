@@ -1,0 +1,173 @@
+[
+ {
+  "id": "2130706384656425337",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-09T16:49:23.000Z",
+  "text": "RT @Fupsey: How fast things can change on @Pumpfun https://t.co/Highx9CbMd",
+  "url": "https://x.com/a1lon9/status/2130706384656425337",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 18950,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130507040611283443",
+   "text": "How fast things can change on @Pumpfun https://t.co/Highx9CbMd"
+  }
+ },
+ {
+  "id": "2130707401888108923",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-09T16:53:25.000Z",
+  "text": "RT @Armoskii: Thank god the callouts have been covering a lot of the roundtrips tho , great tek by @Pumpfun https://t.co/IQHfBLqODg",
+  "url": "https://x.com/a1lon9/status/2130707401888108923",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 19389,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130634874302390287",
+   "text": "Thank god the callouts have been covering a lot of the roundtrips tho , great tek by @Pumpfun https://t.co/IQHfBLqODg"
+  }
+ },
+ {
+  "id": "2130732980490359037",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-09T18:35:04.000Z",
+  "text": "RT @Pumpfun: Traders with a low following have never had opportunities this good\n\nSince inception, smaller accounts have taken more of the…",
+  "url": "https://x.com/a1lon9/status/2130732980490359037",
+  "likes": 0,
+  "retweets": 44,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11035,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130730970567639416",
+   "text": "Traders with a low following have never had opportunities this good\n\nSince inception, smaller accounts have taken more of the Callout Rewards pot every single week!\n\nIf you're a low-following trader with bright ideas, post them on Pumpfun. https://t.co/xErK2wKinR"
+  }
+ },
+ {
+  "id": "2130733069506363471",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-09T18:35:25.000Z",
+  "text": "@Pumpfun small accounts keep winning",
+  "url": "https://x.com/a1lon9/status/2130733069506363471",
+  "likes": 132,
+  "retweets": 7,
+  "replies": 96,
+  "quotes": 3,
+  "impressions": 6743,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130730970567639416",
+   "text": "Traders with a low following have never had opportunities this good\n\nSince inception, smaller accounts have taken more of the Callout Rewards pot every single week!\n\nIf you're a low-following trader with bright ideas, post them on Pumpfun. https://t.co/xErK2wKinR"
+  }
+ },
+ {
+  "id": "2130736960394203172",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-09T18:50:53.000Z",
+  "text": "RT @charliefx_: I hope people look back in a few months from now and realize how much pumpfun call out rewards carried the trenches in one…",
+  "url": "https://x.com/a1lon9/status/2130736960394203172",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17880,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130627653610692703",
+   "text": "I hope people look back in a few months from now and realize how much pumpfun call out rewards carried the trenches in one of the driest periods in crypto in the past few years, yes there’s been a couple of things to criticize but basically sacrificing their revenue to keep the active participants still having something to play for has been a good step in the right direction"
+  }
+ },
+ {
+  "id": "2130776497015398789",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "quote",
+  "created_at": "2026-12-09T21:27:59.000Z",
+  "text": "The block0 fee has only been live for a few days, and we transparently didn't see any reason for a 1% fee to have an impact on block0 sniping/bundling\n\nSurprisingly, initial results have shown a small but noticeable improvement in the reduction of block0 buys from non-dev wallets. Here are our early findings:\n\n1) Launches with a non-dev buy in block0 dropped from 26.3% to 19.2% (our data is slightly different to Adam’s)\n\n2) Data indicates that many deployers are moving their bundle buys to block 1, which we’re actively analyzing. The addition of a fee on the following blocks is being considered.\n\nGiven the 1% fee was implemented as the lowest value which would show *no* change, it's interesting to see that even with a small fee, behavior does change.\n\nThe plan remains to gradually increase the fee over the coming weeks, and the approach will continue to be data-driven.\n\nThis isn't a victory lap of any kind - we want to provide transparency along the journey of disincentivizing block0 bundling & sniping. \n\nThe ultimate goal is to create a healthier ecosystem environment by reducing non-transparent behavior at launch (such as bundling), thereby giving everyday traders a fairer chance to get involved in a coin’s earliest stages.",
+  "url": "https://x.com/a1lon9/status/2130776497015398789",
+  "likes": 286,
+  "retweets": 28,
+  "replies": 172,
+  "quotes": 13,
+  "impressions": 52964,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130246296519008703",
+   "text": "since the new 1% block0 fee went live, the share of pumpfun launches with a non-dev/creator buy in block0 has dropped from 25.2% to 18.9%\n\nthe share of launches with a non-dev buy within the first 4 blocks (first ~1.6 seconds) hasn't changed yet\n\nthe new block0 fee has generated $72.4k in additional fees so far"
+  }
+ },
+ {
+  "id": "2130777746036908042",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "reply",
+  "created_at": "2026-12-09T21:32:57.000Z",
+  "text": "@ProofOfEly @grok I’ll give you five words: step in the right direction",
+  "url": "https://x.com/a1lon9/status/2130777746036908042",
+  "likes": 28,
+  "retweets": 1,
+  "replies": 18,
+  "quotes": 0,
+  "impressions": 4648,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130776813265703342",
+   "text": "@a1lon9 Hey @grok can you summarize this into 2 sentences"
+  }
+ },
+ {
+  "id": "2130871709452443898",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-10T03:46:19.000Z",
+  "text": "RT @kreo444: callouts have been saving the state of the trenches @PumpfunEco https://t.co/LYKSIB9EqH",
+  "url": "https://x.com/a1lon9/status/2130871709452443898",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11558,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130840710035513721",
+   "text": "callouts have been saving the state of the trenches @PumpfunEco https://t.co/LYKSIB9EqH"
+  }
+ },
+ {
+  "id": "2130871826452525174",
+  "username": "a1lon9",
+  "username_canon": "a1lon9",
+  "type": "retweet",
+  "created_at": "2026-12-10T03:46:47.000Z",
+  "text": "RT @CookerFlips: I know the trenches are bad right now and prob feels like u can’t win but just think what happens when vibes are back and…",
+  "url": "https://x.com/a1lon9/status/2130871826452525174",
+  "likes": 0,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11809,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130838391235490177",
+   "text": "I know the trenches are bad right now and prob feels like u can’t win but just think what happens when vibes are back and these numbers for callouts go ballistic @PumpfunEco contrarian thought but I think they’re doing more than most companies in crypto https://t.co/oGmRpqpq6G"
+  }
+ }
+]

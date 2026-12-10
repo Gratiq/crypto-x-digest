@@ -1,0 +1,40 @@
+[
+ {
+  "id": "2130692966595665965",
+  "username": "zeuuss_01",
+  "username_canon": "zeuuss_01",
+  "type": "reply",
+  "created_at": "2026-12-09T15:56:04.000Z",
+  "text": "@Wivyai You are doing an amazing job.",
+  "url": "https://x.com/zeuuss_01/status/2130692966595665965",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 113,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130671884245316054",
+   "text": "Wivy is the lowest-cost API for AI video, images &amp; audio\n\n– Seedance 2.5 from $0.04/s. Save 70%+\n– All models up to 5× cheaper &amp; 3× faster\n– No concurrency or hourly limits\n– Face references\n\n100+ models (Seedance 2.5, HappyWan, MAGI-2, Nano Banana 3, Eleven v4) https://t.co/fUo5pfypgL"
+  }
+ },
+ {
+  "id": "2130849031735710059",
+  "username": "zeuuss_01",
+  "username_canon": "zeuuss_01",
+  "type": "quote",
+  "created_at": "2026-12-10T02:16:13.000Z",
+  "text": "F*cking awesome... 5.1M views on a video that looks like a PS2 game 🤯\n\nRight now on 3ddamien dot off:\n\n→ 5.1M views on this video\n→ 230K followers\n→ 565 posts\n→ \"No actors. No camera. 500M views\" in his bio\n→ 3.7K people in his VIP channel\n\nAnd it's all retro 3D characters https://t.co/AtG3u9wZRP https://t.co/xGIavL5FBb",
+  "url": "https://x.com/zeuuss_01/status/2130849031735710059",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 761,
+  "referenced": {
+   "type": "quoted",
+   "id": "2109799143598100510",
+   "text": "https://t.co/JKNr5R84as"
+  }
+ }
+]

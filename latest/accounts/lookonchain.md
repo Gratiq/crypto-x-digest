@@ -1,129 +1,138 @@
-# @lookonchain — посты за 2026-12-09
+# @lookonchain — посты за 2026-12-10
 
 Всего: 12
 
-## 2026-12-08 08:17 UTC · пост
+## 2026-12-09 10:11 UTC · пост
 
-Arthur Hayes (@CryptoHayes) is starting to nibble at altcoins, withdrawing 4,302 $HYPE ($248K) from #Bybit 7 hours ago.
+2 wallets went long on a total of 51,542 $PIEVERSE ($210K) on @Aster_DEX and are now up $166K, with returns as high as 409.24%!
 
-https://t.co/DXKXubxP65 https://t.co/93TnOYXvDi
+https://t.co/btt0XGrILP
+https://t.co/hEOOCgIpFB https://t.co/ILcBe3qXs4
 
-❤ 354 · 🔁 14 · 💬 41 · цитат 3 · просмотров 70256  
-https://x.com/lookonchain/status/2130215278802010475
+❤ 92 · 🔁 6 · 💬 18 · цитат 1 · просмотров 50254  
+https://x.com/lookonchain/status/2130606135292108828
 
-## 2026-12-08 08:25 UTC · пост
+## 2026-12-09 11:11 UTC · пост
 
-A newly created wallet (0x62EE) withdrew 117,016 $HYPE ($6.89M) from #Coinbase, #OKX and #Kraken over the past hour.
+Aguila Trades(@AguilaTrades) is back after $BTC broke above $49,000!
 
-https://t.co/Zj1D7iuS2u https://t.co/LauaLk7yEf
+He deposited 2M $USDC into Hyperliquid and opened a 40x short on 500 $BTC ($24.26M).
 
-❤ 220 · 🔁 8 · 💬 43 · цитат 4 · просмотров 58896  
-https://x.com/lookonchain/status/2130217274615443910
+Liq. price: $52,004.03
 
-## 2026-12-08 13:41 UTC · пост
+https://t.co/3KebVFQ2Rw https://t.co/B3eCme9536
 
-Dec 8 Update:
+❤ 336 · 🔁 15 · 💬 87 · цитат 12 · просмотров 80271  
+https://x.com/lookonchain/status/2130621305200542168
+
+## 2026-12-09 13:27 UTC · пост
+
+Another 500 $BTC from Clifton Collins' wallets was deposited into #CoinbasePrime 1 hour ago!
+
+The Irish drug dealer bought 6,000 $BTC in 2011–2012 but lost his private keys after his arrest in 2017.
+
+Irish authorities began recovering the lost Bitcoin in March 2026 with help from https://t.co/MTXXW5HyhJ
+
+❤ 581 · 🔁 56 · 💬 64 · цитат 12 · просмотров 224443  
+https://x.com/lookonchain/status/2130655555723411945
+
+## 2026-12-09 13:47 UTC · пост
+
+Dec 9 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: +5,118 $BTC(+$242.8M)🟢
-7D NetFlow: -21,989 $BTC(-$1.04B)🔴
+1D NetFlow: +2,858 $BTC(+$141.73M)🟢
+7D NetFlow: -12,336 $BTC(-$611.79M)🔴
 
 #Ethereum ETFs:
-1D NetFlow: +14,780 $ETH(+$21.36M)🟢
-7D NetFlow: -132,190 $ETH(-$191.02M)🔴 https://t.co/zzEV4ylHfR
+1D NetFlow: +2,696 $ETH(+$3.97M)🟢
+7D NetFlow: -124,570 $ETH(-$183.43M)🔴 https://t.co/rdHTiB4Vmz
 
-❤ 153 · 🔁 14 · 💬 52 · цитат 3 · просмотров 52442  
-https://x.com/lookonchain/status/2130296751122972819
+❤ 115 · 🔁 13 · 💬 33 · цитат 0 · просмотров 47838  
+https://x.com/lookonchain/status/2130660717275881804
 
-## 2026-12-08 14:07 UTC · пост
+## 2026-12-09 14:09 UTC · пост
 
-Whale 0x70c5 has accumulated 9,355 $ETH ($13.63M) over the past 2 days.
+Whale 0x70c5 keeps accumulating $ETH, withdrawing 14,865 $ETH ($21.6M) from #Binance over the past 2 days.
 
-https://t.co/bNb71v5rZi https://t.co/p31EmQ1NVr
+https://t.co/bNb71v5rZi https://t.co/t1ULU3mckw
 
-❤ 303 · 🔁 23 · 💬 51 · цитат 6 · просмотров 58536  
-https://x.com/lookonchain/status/2130303324020937076
+❤ 229 · 🔁 12 · 💬 31 · цитат 2 · просмотров 51759  
+https://x.com/lookonchain/status/2130666160182231239
 
-## 2026-12-09 02:02 UTC · пост
-
-GameStop sold 3,858 $BTC ($328.7M) at an average price of $85,200.
-
-With an average purchase price of $106,157, GameStop took a loss of $80.85M on the sale. https://t.co/IQcOy5WEwN
-
-❤ 214 · 🔁 11 · 💬 52 · цитат 3 · просмотров 41807  
-https://x.com/lookonchain/status/2130483183066247553
-
-## 2026-12-09 02:28 UTC · пост
+## 2026-12-10 01:31 UTC · пост
 
 Whales keep accumulating $BTC!
 
-A newly created wallet, bc1q2l, received 3,738 $BTC ($177.16M) from #FalconX 1 hour ago.
+2 newly created wallets (bc1qel and bc1qs5) withdrew a total of 2,000 $BTC ($100.38M) from #FalconX 3 hours ago.
 
-Whale bc1qve withdrew another 500 $BTC ($23.19M) from #Binance 8 hours ago, bringing his total accumulation to 2,500 $BTC ($118.5M) over the past 5 days. https://t.co/Ud7jKGqtuk
+Whale bc1qa2 received 1,250 $BTC ($62.77M) from #GalaxyDigital 6 hours ago.
 
-❤ 215 · 🔁 20 · 💬 42 · цитат 6 · просмотров 37392  
-https://x.com/lookonchain/status/2130489809290616883
+https://t.co/kgUBthvBNO
+https://t.co/C911UfDad1
+https://t.co/N5CjHdd7O6
 
-## 2026-12-09 02:41 UTC · пост
+❤ 164 · 🔁 14 · 💬 39 · цитат 6 · просмотров 37931  
+https://x.com/lookonchain/status/2130837782880989538
 
-A newly created wallet, 0x6049, withdrew 5,000 $ETH ($7.2M) from #Kraken 6 hours ago.
+## 2026-12-10 02:16 UTC · цитата
 
-https://t.co/tqP7SvBgH9 https://t.co/MhULvs1R02
+Smart trader 0x15a4 went short on 200 $BTC ($9.8M) at an entry price of $50,742.6 and is already up $351K.
 
-❤ 132 · 🔁 6 · 💬 28 · цитат 1 · просмотров 36919  
-https://x.com/lookonchain/status/2130492930678993124
+His total profit on Hyperliquid has now reached $44.85M.
+https://t.co/DNtx37ZIX6 https://t.co/VmWaunmlnp
 
-## 2026-12-09 03:19 UTC · пост
+❤ 166 · 🔁 7 · 💬 25 · цитат 1 · просмотров 41987  
+https://x.com/lookonchain/status/2130849162925310058
 
-Arthur Hayes(@CryptoHayes) bought 5.29M $ENA ($591K) 2 hours ago.
+## 2026-12-10 02:56 UTC · пост
 
-He sold 28M $ENA ($5.49M) at $0.196 a month ago and is now buying back at a lower price.
+Trader 0x4b62 got liquidated 63 times in just 10 days, with a total of 722 $BTC ($36.2M) liquidated!
 
-Over the past 2 days, Arthur Hayes has bought 5.29M $ENA ($591K) and 8,607 $HYPE ($504K).
+Whether he goes long or short on $BTC, he can't escape liquidation.
 
-https://t.co/gau6egd7Vm https://t.co/zOYYxml6bp
+https://t.co/XN998NEuOz https://t.co/Q6juIOkWp0
 
-❤ 223 · 🔁 14 · 💬 28 · цитат 5 · просмотров 55062  
-https://x.com/lookonchain/status/2130502602802770342
+❤ 142 · 🔁 10 · 💬 60 · цитат 9 · просмотров 39201  
+https://x.com/lookonchain/status/2130859165581242799
 
-## 2026-12-09 03:40 UTC · пост
+## 2026-12-10 03:15 UTC · пост
 
-While Arthur Hayes is buying back $ENA, whale 0x9a80 has exited his entire position at a loss.
+Whale 0xc998 is using looping on Morpho to go long on $VVV.
 
-The whale bought 37.96M $ENA ($10.29M) at a high price of $0.271 two months ago and sold his remaining 17.95M $ENA ($1.63M) 12 hours ago, losing a total of $6.3M (-61.5%). https://t.co/W6WRoCMYgn
+10 hours ago, he borrowed 1M $USDC from Morpho, bought 42,579 $VVV at $23.5, and deposited it back into Morpho.
 
-❤ 101 · 🔁 7 · 💬 36 · цитат 1 · просмотров 38291  
-https://x.com/lookonchain/status/2130507848295891445
+He now has 421,636 $VVV ($10.6M) deposited as collateral and 5.2M $USDC in loans on Morpho. https://t.co/b2jK4wm6TP
 
-## 2026-12-09 05:42 UTC · пост
+❤ 98 · 🔁 6 · 💬 14 · цитат 4 · просмотров 37157  
+https://x.com/lookonchain/status/2130864010333733236
 
-Ethereum OG 0x31aa deposited all his remaining 5,000 $ETH ($7.19M) into #Coinbase 8 hours ago.
+## 2026-12-10 03:47 UTC · пост
 
-This OG spent just $15.5K in the ICO to receive 50,000 $ETH ($71M now).
+Trader 0xC374 bought back 450,000 $UNI ($1.77M) at a higher price!
 
-https://t.co/UaenVwt6a9 https://t.co/ky5mi0GmBw
+He initially bought 1.32M $UNI ($11.05M) at $8.35, sold 650K $UNI ($2.35M) at $3.62 to cut his losses 4 days ago, and bought back 450K $UNI ($1.77M) at $3.94 just 4 hours ago.
 
-❤ 92 · 🔁 5 · 💬 22 · цитат 1 · просмотров 32110  
-https://x.com/lookonchain/status/2130538454538973647
+Classic buy high, sell low! https://t.co/HjMR2SLLuS
 
-## 2026-12-09 05:57 UTC · цитата
+❤ 100 · 🔁 3 · 💬 23 · цитат 2 · просмотров 38513  
+https://x.com/lookonchain/status/2130871944107212896
 
-This unknown whale previously lost $18.8M on $ETH in 2 weeks and then turned to gold.
+## 2026-12-10 05:28 UTC · пост
 
-He spent $53.4M to buy 11,162 ethereum:0x68749665ff8d2d112fa859aa293f07a622782f38 at ~$4,786 and is now down another $11.66M!
+A wallet associated with Braiins Mining (formerly Slush Pool) moved all 568 $BTC ($28.05M) after over 15 years of dormancy.
 
-Today, he sold 1,654 https://t.co/yOaRtrzBT4 https://t.co/p0vxAFzZ8L
+Braiins Mining is the world's first public Bitcoin mining pool.
 
-❤ 90 · 🔁 2 · 💬 20 · цитат 3 · просмотров 33011  
-https://x.com/lookonchain/status/2130542224945610885
+https://t.co/KDF6oOzIPA https://t.co/VsVxC8WQpl
 
-## 2026-12-09 06:21 UTC · пост
+❤ 126 · 🔁 5 · 💬 40 · цитат 4 · просмотров 33703  
+https://x.com/lookonchain/status/2130897519853142435
 
-The Binance hacker keeps dumping $ETH!
+## 2026-12-10 05:52 UTC · цитата
 
-In the past 24 hours alone, the hacker sold 17,321 $ETH ($24.8M) at an average price of $1,432.
+The newly created wallet, 0x6049, just withdrew another 5,000 $ETH ($7.42M) from #Kraken.
+https://t.co/aapb1HYvke https://t.co/zasyOZA1k6
 
-https://t.co/jKWvcOSJCB https://t.co/we5tf45aEc
-
-❤ 124 · 🔁 12 · 💬 43 · цитат 3 · просмотров 35011  
-https://x.com/lookonchain/status/2130548435266990145
+❤ 78 · 🔁 2 · 💬 18 · цитат 0 · просмотров 31550  
+https://x.com/lookonchain/status/2130903383041339665

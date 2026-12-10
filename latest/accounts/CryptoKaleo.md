@@ -1,120 +1,139 @@
-# @CryptoKaleo — посты за 2026-12-09
+# @CryptoKaleo — посты за 2026-12-10
 
-Всего: 13
+Всего: 14
 
-## 2026-12-08 18:33 UTC · репост
+## 2026-12-09 20:31 UTC · пост
 
-RT @unceenc: There are many important technical decisions that are being made around quantum. Make sure to check out  @EmanAbio on @CryptoK…
+GOOD MORNING BULLS
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 9762  
-https://x.com/CryptoKaleo/status/2130370292367204465
+Been knocked out with a migraine since last night
 
-## 2026-12-08 18:46 UTC · цитата
+Finally starting to feel a bit better after getting the right meds
 
-Never thought I'd live to see the day that S&amp;P has official NBA indices.
+UNFORTUNATE THING is that when I caught up on the charts, I noticed the market shot up with the migraine and started to move down again as soon as I started to feel a bit better
 
-Gonna be really interesting to watch performance expectation odds spike or plummet before Shams breaks the news of what happened.
+Moral of the story is - sometimes unplugging for a bit is healthy and sometimes taking meds isn't
 
-Basically anyone who licenses the product can build tradable products that https://t.co/qzgfrmocPR
+❤ 49 · 🔁 1 · 💬 8 · цитат 0 · просмотров 18080  
+https://x.com/CryptoKaleo/status/2130762246280073680
 
-❤ 22 · 🔁 1 · 💬 10 · цитат 0 · просмотров 16256  
-https://x.com/CryptoKaleo/status/2130373481745338630
+## 2026-12-09 20:34 UTC · ответ
 
-## 2026-12-08 19:01 UTC · пост
+@GT28115 been stuck in bed all day brother 😭
 
-Hearing rumors from a lot of VERY high up individuals regarding potentially confirmed math breakthroughs exploiting NSA backdoors in traditional cryptography from AI &amp; Quantum computing.
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 350  
+https://x.com/CryptoKaleo/status/2130762990832013656
 
-I can't say who they are or what they said - but if it's true... the traditional banking
+## 2026-12-09 20:35 UTC · цитата
 
-❤ 625 · 🔁 34 · 💬 76 · цитат 5 · просмотров 89409  
-https://x.com/CryptoKaleo/status/2130377240672174083
+$SUI POST-QUANTUM SIGNATURES ARE OFFICIALLY LIVE ON MAINNET
 
-## 2026-12-08 19:02 UTC · ответ
+LET'S GOOOOOO https://t.co/NuxBY9Edmi
 
-@0xSammy wow
+❤ 147 · 🔁 13 · 💬 11 · цитат 0 · просмотров 16485  
+https://x.com/CryptoKaleo/status/2130763396953809402
 
-I trust people
+## 2026-12-09 20:37 UTC · ответ
 
-must be true
+@Spicy_Rich hmm
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2547  
-https://x.com/CryptoKaleo/status/2130377567433617774
+just noise in the big picture
 
-## 2026-12-08 19:03 UTC · ответ
+thinking we see the thinking cat continue the V reversal straight back to all time highs soon enough
 
-@TylerP_Poker hmm
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1040  
+https://x.com/CryptoKaleo/status/2130763752857297070
 
-always has been always will be
+## 2026-12-09 20:41 UTC · репост
 
-❤ 6 · 🔁 2 · 💬 1 · цитат 0 · просмотров 2152  
-https://x.com/CryptoKaleo/status/2130377677819552080
+RT @gainzy222: Safe to say no other CEOs will be fudding crypto with AI bullshit
 
-## 2026-12-08 19:04 UTC · ответ
+CT just priced them out
 
-@ethview Ethereum too
+❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 8776  
+https://x.com/CryptoKaleo/status/2130764791631511762
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1664  
-https://x.com/CryptoKaleo/status/2130378062072058170
+## 2026-12-09 20:46 UTC · цитата
 
-## 2026-12-08 19:27 UTC · ответ
+$NET 
 
-@signalnotyap even higher
+CloudFlare is down more than 7% solely due to their CEO's arrogance.
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2579  
-https://x.com/CryptoKaleo/status/2130383906524344690
+That's ~ $3.8 BILLION that @eastdakota cost his company's shareholders (so far) today.
 
-## 2026-12-08 20:16 UTC · цитата
+Matthew Prince should resign immediately. https://t.co/tJSSnZumNU https://t.co/Ku5TtXwBlz
+
+❤ 325 · 🔁 21 · 💬 10 · цитат 2 · просмотров 21707  
+https://x.com/CryptoKaleo/status/2130766049461301661
+
+## 2026-12-09 21:04 UTC · пост
+
+Bitcoin reclaimed $50K and held on to it despite Fed rate hikes, and the entire crypto community is united in a way I've only seen a few times EVER after the quantum FUD.
+
+Thinking we see a pretty sizable short squeeze soon.
+
+It's time for a Santa rally.
+
+❤ 809 · 🔁 36 · 💬 49 · цитат 2 · просмотров 37678  
+https://x.com/CryptoKaleo/status/2130770605637349659
+
+## 2026-12-09 21:33 UTC · цитата
+
+$SUI 
+
+Sui is the first major Layer 1 to activate new post-quantum signatures on mainnet since the NSA advisory was issued last week.
+
+Hard to imagine the chart staying disconnected from how fast the team is shipping for much longer. https://t.co/wz4WpI4Abx https://t.co/I0V2tYsxjv
+
+❤ 259 · 🔁 30 · 💬 20 · цитат 1 · просмотров 21782  
+https://x.com/CryptoKaleo/status/2130777908545274344
+
+## 2026-12-09 21:34 UTC · ответ
+
+@deltaxbt wow
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 575  
+https://x.com/CryptoKaleo/status/2130778132898869442
+
+## 2026-12-09 21:40 UTC · ответ
+
+@SuiNetwork @suidevelopers Insanely bullish
+
+Could y’all help Bitcoin devs speed up their timeline too please 🙏😂
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 963  
+https://x.com/CryptoKaleo/status/2130779532353311123
+
+## 2026-12-09 23:00 UTC · цитата
+
+"Mostly on BlueSky these days" https://t.co/GpaejOdB0X https://t.co/rT2yqRQo07
+
+❤ 135 · 🔁 2 · 💬 12 · цитат 1 · просмотров 16207  
+https://x.com/CryptoKaleo/status/2130799870634340819
+
+## 2026-12-09 23:40 UTC · цитата
+
+Bottom is in for $NVDA https://t.co/jnbvwYznw3
+
+❤ 49 · 🔁 1 · 💬 11 · цитат 0 · просмотров 13827  
+https://x.com/CryptoKaleo/status/2130809863353573390
+
+## 2026-12-09 23:41 UTC · цитата
 
 #Bitcoin / $BTC 
 
-Be more bullish https://t.co/FuccheWTGj https://t.co/YY6Xv3k8Hy
+INITIATE THE SHORT SQUEEZE https://t.co/uG6QRzdcMC https://t.co/q1mBjB4xif
 
-❤ 683 · 🔁 65 · 💬 72 · цитат 5 · просмотров 58687  
-https://x.com/CryptoKaleo/status/2130396101584756791
+❤ 652 · 🔁 57 · 💬 60 · цитат 5 · просмотров 50699  
+https://x.com/CryptoKaleo/status/2130810174260515040
 
-## 2026-12-08 22:35 UTC · пост
+## 2026-12-09 23:55 UTC · цитата
 
-UP ONLY
+I still believe Robinhood Chain is an asymmetric momentum bet for capital inflows and growth, and will lead the next leg up for the trenches.
 
-❤ 197 · 🔁 6 · 💬 34 · цитат 1 · просмотров 17850  
-https://x.com/CryptoKaleo/status/2130431053974134940
+Might be an unpopular opinion, but most things are when they're early.
 
-## 2026-12-09 01:30 UTC · пост
+Only a matter of time before we see charts like $HMM that have https://t.co/8xYD4wnESY https://t.co/bAhY5pcY4a
 
-Wow.
-
-Cloudflare might actually be done for.
-
-❤ 790 · 🔁 23 · 💬 38 · цитат 2 · просмотров 46474  
-https://x.com/CryptoKaleo/status/2130475072401940802
-
-## 2026-12-09 01:30 UTC · репост
-
-RT @ColeMacro: 🚨 URGENT 🚨 
-The situation appears to have gotten worse. 
-Cloudflare operaitons no longer appear normal.
-
-If you're experienc…
-
-❤ 0 · 🔁 267 · 💬 0 · цитат 0 · просмотров 6745  
-https://x.com/CryptoKaleo/status/2130475175858798783
-
-## 2026-12-09 01:34 UTC · цитата
-
-Why is @eastdakota so silent tonight?
-
-Are things at Cloudflare really that bad?
-
-RIP $NET https://t.co/w058PuwfyF
-
-❤ 236 · 🔁 9 · 💬 15 · цитат 2 · просмотров 18193  
-https://x.com/CryptoKaleo/status/2130476052673700299
-
-## 2026-12-09 02:34 UTC · цитата
-
-Interesting.
-
-69% odds on Kalshi @eastdakota is removed as CloudFlare CEO by January 1st. https://t.co/L2RHpwETDn https://t.co/lPmqHhnEA0
-
-❤ 596 · 🔁 49 · 💬 46 · цитат 6 · просмотров 23902  
-https://x.com/CryptoKaleo/status/2130491307932164428
+❤ 62 · 🔁 3 · 💬 19 · цитат 2 · просмотров 14484  
+https://x.com/CryptoKaleo/status/2130813645013778828

@@ -1,38 +1,82 @@
-# @EvgenyGaevoy — посты за 2026-12-09
+# @EvgenyGaevoy — посты за 2026-12-10
 
-Всего: 5
+Всего: 11
 
-## 2026-12-08 09:14 UTC · цитата
+## 2026-12-09 08:24 UTC · репост
 
-Aaaaaaaaaaaaaaaaaaaaa https://t.co/7udzugRYgt
+RT @KonstantinKisin: Some people are saying that my Jubilee Surrounded debate was the most one-sided ever.
 
-❤ 143 · 🔁 2 · 💬 8 · цитат 0 · просмотров 19866  
-https://x.com/EvgenyGaevoy/status/2130229613510987804
+Most of the credit deserves to…
 
-## 2026-12-08 09:14 UTC · ответ
+❤ 0 · 🔁 9288 · 💬 0 · цитат 0 · просмотров 1407  
+https://x.com/EvgenyGaevoy/status/2130579436680757683
 
-Pour one for Amazon
+## 2026-12-09 13:30 UTC · пост
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1223  
-https://x.com/EvgenyGaevoy/status/2130229617382621270
+was nice while it lasted wasnt it?
 
-## 2026-12-08 13:32 UTC · цитата
+❤ 528 · 🔁 16 · 💬 91 · цитат 30 · просмотров 88779  
+https://x.com/EvgenyGaevoy/status/2130656304532533587
 
-can I just say that it takes a whole other type of perseverance to keep grinding in whatever market the way Guy is🫡 https://t.co/jjpLzGiFvS
+## 2026-12-09 13:48 UTC · цитата
 
-❤ 259 · 🔁 13 · 💬 8 · цитат 2 · просмотров 17796  
-https://x.com/EvgenyGaevoy/status/2130294331772952799
+https://t.co/jQodFjRrc6 https://t.co/pad1Gf499T
 
-## 2026-12-08 16:20 UTC · цитата
+❤ 166 · 🔁 2 · 💬 9 · цитат 0 · просмотров 13218  
+https://x.com/EvgenyGaevoy/status/2130660788310557133
 
-something something torment nexus https://t.co/Wvp20sWSnp
+## 2026-12-09 13:51 UTC · ответ
 
-❤ 19 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6816  
-https://x.com/EvgenyGaevoy/status/2130336816385372528
+god forbid trading firm has maintenance
 
-## 2026-12-08 21:10 UTC · репост
+❤ 144 · 🔁 5 · 💬 14 · цитат 6 · просмотров 8325  
+https://x.com/EvgenyGaevoy/status/2130661670183747904
 
-RT @mert: Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all t…
+## 2026-12-09 14:40 UTC · репост
 
-❤ 0 · 🔁 308 · 💬 0 · цитат 0 · просмотров 976  
-https://x.com/EvgenyGaevoy/status/2130409819748315430
+RT @cmsholdings: FIFTY THOUSAND AMERICAN POST QUANTUM DOLLARS PER AMERICAN BITCOIN
+
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 1165  
+https://x.com/EvgenyGaevoy/status/2130673876229083185
+
+## 2026-12-09 14:48 UTC · пост
+
+https://t.co/uVoCTcPDvG
+
+❤ 133 · 🔁 8 · 💬 8 · цитат 0 · просмотров 6233  
+https://x.com/EvgenyGaevoy/status/2130675896940187950
+
+## 2026-12-09 15:10 UTC · репост
+
+RT @cmsholdings: https://t.co/MeQDMvZRSt
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1187  
+https://x.com/EvgenyGaevoy/status/2130681443374252172
+
+## 2026-12-09 22:01 UTC · ответ
+
+@clavicular Slay queen
+
+❤ 67 · 🔁 1 · 💬 5 · цитат 0 · просмотров 3079  
+https://x.com/EvgenyGaevoy/status/2130785015353278750
+
+## 2026-12-09 23:56 UTC · ответ
+
+@DCinvestor It’s pretty clear they will rug with some memecoin scam but it’s like a test at this point and if you lose money it’s either because you are mega dumb or because you are part of the hot potato scam
+
+❤ 88 · 🔁 1 · 💬 3 · цитат 0 · просмотров 1753  
+https://x.com/EvgenyGaevoy/status/2130813797459972126
+
+## 2026-12-09 23:59 UTC · ответ
+
+@danrobinson It would not be a securities fraud case at all in fact
+
+❤ 38 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1439  
+https://x.com/EvgenyGaevoy/status/2130814551956537712
+
+## 2026-12-10 00:46 UTC · ответ
+
+@MartinShkreli If I understand this correctly this is not super informative cause same firms might hold capital with other primes
+
+❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1275  
+https://x.com/EvgenyGaevoy/status/2130826467239956523

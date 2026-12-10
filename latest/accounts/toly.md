@@ -1,506 +1,413 @@
-# @toly — посты за 2026-12-09
+# @toly — посты за 2026-12-10
 
-Всего: 68
+Всего: 56
 
-## 2026-12-08 14:27 UTC · цитата
+## 2026-12-09 12:14 UTC · цитата
 
-Core is just 2700 lines. https://t.co/GX131fqelO
+👑👑👑 https://t.co/8i2H7Y6fJJ
 
-❤ 97 · 🔁 5 · 💬 0 · цитат 2 · просмотров 29355  
-https://x.com/toly/status/2130308301682511877
+❤ 46 · 🔁 4 · 💬 0 · цитат 1 · просмотров 27141  
+https://x.com/toly/status/2130637200215937395
 
-## 2026-12-08 14:48 UTC · цитата
+## 2026-12-09 12:56 UTC · цитата
 
-Probably the right end stage.  Sphincs/xmss can be scaled down to a 64k spends with the leaf authorizing the key rotation.  
+👑👑👑 https://t.co/aziBNLX3kT
 
-Humans don’t need this optimization, but all the trading bots and anything automated can trivially handle rotation.  
+❤ 200 · 🔁 44 · 💬 0 · цитат 7 · просмотров 14586  
+https://x.com/toly/status/2130647702111477889
 
-I don’t expect the median fees to https://t.co/LSbEdQGK18
+## 2026-12-09 13:29 UTC · цитата
 
-❤ 66 · 🔁 4 · 💬 2 · цитат 2 · просмотров 23787  
-https://x.com/toly/status/2130313631619559497
+👑👑👑 https://t.co/G4YA3wViff
 
-## 2026-12-08 14:58 UTC · ответ
+❤ 76 · 🔁 5 · 💬 0 · цитат 4 · просмотров 30934  
+https://x.com/toly/status/2130656166359507222
 
-Why support ML-DSA then? 
+## 2026-12-09 14:07 UTC · пост
 
-Passkeys and tradfi institutions are likely to end up using ML-DSA, and I want solana to have first class out of the box UX for passkeys.
+My clanker cut percolator-lean from 244k → 84k LoC (~3× smaller) with lean-svm's Typed DSL.
 
-❤ 15 · 🔁 2 · 💬 0 · цитат 1 · просмотров 3358  
-https://x.com/toly/status/2130316160705191943
+https://t.co/ZVGAbJOjpg
 
-## 2026-12-08 15:06 UTC · цитата
+❤ 146 · 🔁 14 · 💬 36 · цитат 6 · просмотров 27145  
+https://x.com/toly/status/2130665635642535944
 
-@PospisilAdam Whatever passkeys need for human users. https://t.co/fvVpWVKaeq
+## 2026-12-09 14:08 UTC · ответ
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1858  
-https://x.com/toly/status/2130318115200508326
+@jimcramer I hear they are working on p-257
 
-## 2026-12-08 15:42 UTC · репост
+❤ 26 · 🔁 2 · 💬 0 · цитат 0 · просмотров 9087  
+https://x.com/toly/status/2130666001650119002
 
-RT @hackerdocc: rug-pulled by google, what a way to start my day
-https://t.co/qq5vPpPjz2
+## 2026-12-09 14:13 UTC · ответ
 
-❤ 0 · 🔁 82 · 💬 0 · цитат 0 · просмотров 13658  
-https://x.com/toly/status/2130327139316838620
+@7LayerMagik @trentdotsol There is no such thing https://t.co/CcXlyDab3F
 
-## 2026-12-08 16:39 UTC · репост
+❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1988  
+https://x.com/toly/status/2130667058144964962
 
-RT @MidTermDev: The modern day bug bounty program.
+## 2026-12-09 14:35 UTC · цитата
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 12500  
-https://x.com/toly/status/2130341548122570798
+PQIBRL https://t.co/kUjXf4MIqN
 
-## 2026-12-08 16:39 UTC · ответ
+❤ 154 · 🔁 18 · 💬 1 · цитат 3 · просмотров 25066  
+https://x.com/toly/status/2130672702952526074
 
-@MidTermDev Tag @garious14; its your dream
+## 2026-12-09 15:44 UTC · ответ
 
-❤ 26 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3404  
-https://x.com/toly/status/2130341590422126959
+@tanmayy4l @7LayerMagik @trentdotsol This is a dumb idea.  User should be using squads or some other on chain wallet or native pqc instead of a protocol specific thing.
 
-## 2026-12-08 16:40 UTC · цитата
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1826  
+https://x.com/toly/status/2130690108206764353
 
-Institutional grade pqc asset custody https://t.co/Aw1aLCFmmq
+## 2026-12-09 15:50 UTC · ответ
 
-❤ 176 · 🔁 17 · 💬 29 · цитат 1 · просмотров 23755  
-https://x.com/toly/status/2130341810006553069
+@its_phobia @Evan_ss6 @MidTermDev Lean proof that it’s not a rug
 
-## 2026-12-08 16:56 UTC · цитата
+❤ 8 · 🔁 1 · 💬 7 · цитат 0 · просмотров 2347  
+https://x.com/toly/status/2130691684493312272
 
-By end of 2027 onchain finance will be the most secure finance on the planet.  Fully formally verified defi, future proof pqai cryptography https://t.co/DjQxAMiZ0T
+## 2026-12-09 16:05 UTC · ответ
 
-❤ 682 · 🔁 87 · 💬 3 · цитат 18 · просмотров 44877  
-https://x.com/toly/status/2130345826153283963
+@LoveXCryptho @its_phobia @Evan_ss6 @MidTermDev Yes. Frozen code, no admin keys, fair launch notice before mint, slow warmup ramp, 100% of the supply is allocated towards the protocol.
 
-## 2026-12-08 17:20 UTC · репост
+❤ 6 · 🔁 2 · 💬 4 · цитат 2 · просмотров 2748  
+https://x.com/toly/status/2130695407869329664
 
-RT @shergin: Holy cow, you can write Lean right inside your Rust, and cargo build checks the proofs.
+## 2026-12-09 16:46 UTC · ответ
 
-Finally, you can rewrite everything i…
+@redacted_noah @brianlong Don’t make machines do this.  It’s for humans.
 
-❤ 0 · 🔁 31 · 💬 0 · цитат 0 · просмотров 12922  
-https://x.com/toly/status/2130351784212550080
+❤ 13 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2617  
+https://x.com/toly/status/2130705748925796464
 
-## 2026-12-08 17:47 UTC · репост
+## 2026-12-09 16:50 UTC · ответ
 
-RT @bitbanter: When I said "my lean cost more than your rent," I was of course referring to your state rent on Solana (which is technically…
+@redacted_noah @brianlong That’s up to that machine.
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 12781  
-https://x.com/toly/status/2130358593920922027
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1833  
+https://x.com/toly/status/2130706567108669666
 
-## 2026-12-08 18:03 UTC · цитата
+## 2026-12-09 16:54 UTC · цитата
 
-IBRL + quantum = solana https://t.co/8gAMDjXXaH
+👑👑👑 https://t.co/xqJd8G87ck
 
-❤ 85 · 🔁 9 · 💬 0 · цитат 4 · просмотров 19585  
-https://x.com/toly/status/2130362735842189515
+❤ 57 · 🔁 9 · 💬 1 · цитат 0 · просмотров 21281  
+https://x.com/toly/status/2130707644289839472
 
-## 2026-12-08 18:16 UTC · цитата
+## 2026-12-09 18:28 UTC · ответ
 
-👑👑👑 https://t.co/6ecRjXDkdI
+@drjasper_eth I don’t want to close a loophole.  I want to blame some small group of people for everything.
 
-❤ 55 · 🔁 6 · 💬 0 · цитат 0 · просмотров 17666  
-https://x.com/toly/status/2130365955578773589
+❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2154  
+https://x.com/toly/status/2130731257592226145
 
-## 2026-12-08 18:20 UTC · репост
+## 2026-12-09 18:34 UTC · цитата
 
-RT @SolPlay_jonas: Yay more devnet faucets \o/
+👑👑👑 https://t.co/QKb47bGYLA
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 11825  
-https://x.com/toly/status/2130367008051232844
+❤ 28 · 🔁 4 · 💬 0 · цитат 0 · просмотров 7431  
+https://x.com/toly/status/2130732725405728945
 
-## 2026-12-08 18:28 UTC · цитата
+## 2026-12-09 18:39 UTC · цитата
 
-Claude&gt; So: is the bounty provably unclaimable? Substantively yes https://t.co/Wl0OYSb3H4
+🧠🧠🧠 https://t.co/pFgicYFSrK
 
-❤ 58 · 🔁 5 · 💬 14 · цитат 1 · просмотров 29466  
-https://x.com/toly/status/2130368992036663383
+❤ 32 · 🔁 5 · 💬 0 · цитат 0 · просмотров 22426  
+https://x.com/toly/status/2130733983159996680
 
-## 2026-12-08 18:29 UTC · репост
+## 2026-12-09 18:41 UTC · репост
 
-RT @joshyote: PQIBRL
+RT @cavemanloverboy: historically, compute has been the bottleneck when building blocks; we often hit the CU limit under day to day load bu…
 
-buckle up
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 12699  
+https://x.com/toly/status/2130734493594190048
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 11878  
-https://x.com/toly/status/2130369072093336027
+## 2026-12-09 18:41 UTC · ответ
 
-## 2026-12-08 18:32 UTC · репост
+@cavemanloverboy Machines don’t need large sigs.  Sphincs can be scaled down to a small number of spends with a bigger key for rotation
 
-RT @Alchemy: Making it easier to build for @solana_devs one step at a time.
+❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4673  
+https://x.com/toly/status/2130734706270630195
 
-Shout-out to @SolanaFndn for working with us to get our Solana…
+## 2026-12-09 18:42 UTC · ответ
 
-❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 12052  
-https://x.com/toly/status/2130369897779859708
+@cavemanloverboy All the human txs can be 64kb and it won’t matter to the chain as is.
 
-## 2026-12-08 18:33 UTC · ответ
+❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4263  
+https://x.com/toly/status/2130734829528625625
 
-@robustus Ed448? Less risk trusting one man than a committee.
+## 2026-12-09 20:24 UTC · цитата
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2069  
-https://x.com/toly/status/2130370154328649751
+🧠🧠🧠 https://t.co/BSY9nwWrqM
 
-## 2026-12-08 19:03 UTC · цитата
+❤ 29 · 🔁 5 · 💬 0 · цитат 0 · просмотров 7875  
+https://x.com/toly/status/2130760606919856154
 
-👑👑👑 https://t.co/p0UI0fAmUT
+## 2026-12-09 20:58 UTC · пост
 
-❤ 52 · 🔁 3 · 💬 0 · цитат 0 · просмотров 6983  
-https://x.com/toly/status/2130377773290254636
+💀💀💀 https://t.co/7UdDcuXrXZ
 
-## 2026-12-08 19:05 UTC · цитата
+❤ 31 · 🔁 3 · 💬 1 · цитат 0 · просмотров 18884  
+https://x.com/toly/status/2130769060136968357
 
-If there is only one accelerationist left, than I am the last accelerationist https://t.co/rPfEYXPOwY
+## 2026-12-09 21:15 UTC · репост
 
-❤ 49 · 🔁 5 · 💬 0 · цитат 1 · просмотров 23988  
-https://x.com/toly/status/2130378285200847018
+RT @HarmonicMath: Porting to Rust this year? Do it confidently with Aristotle.
 
-## 2026-12-08 19:06 UTC · цитата
+Formally verify that your new code has no undefined behavio…
 
-👑👑👑 https://t.co/ZAlk7JyLCY
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 11763  
+https://x.com/toly/status/2130773283394248815
 
-❤ 35 · 🔁 3 · 💬 0 · цитат 0 · просмотров 8763  
-https://x.com/toly/status/2130378443523310071
+## 2026-12-09 21:17 UTC · цитата
 
-## 2026-12-08 19:21 UTC · ответ
+👑👑👑 https://t.co/wlSq2zBJTs
 
-@jed @solana @MeckaAI @joshavata Congrats!!!  We’ll miss you!
+❤ 20 · 🔁 1 · 💬 0 · цитат 0 · просмотров 16815  
+https://x.com/toly/status/2130773958278734245
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1982  
-https://x.com/toly/status/2130382318200320344
+## 2026-12-09 21:48 UTC · цитата
 
-## 2026-12-08 21:04 UTC · репост
+😭😭😭 https://t.co/TMqAx1GAi7
 
-RT @MaxResnick: Keynes vs Hayek
+❤ 15 · 🔁 5 · 💬 0 · цитат 0 · просмотров 16249  
+https://x.com/toly/status/2130781679484879190
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 12400  
-https://x.com/toly/status/2130408083398750602
+## 2026-12-09 21:52 UTC · репост
 
-## 2026-12-08 21:04 UTC · ответ
+RT @solana: Solana: only place your rent gets lower
 
-@MaxResnick It’s aliens 👽 https://t.co/AX6E3Czigf
+❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 7285  
+https://x.com/toly/status/2130782760021479558
 
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2169  
-https://x.com/toly/status/2130408320054034656
+## 2026-12-09 21:55 UTC · цитата
 
-## 2026-12-08 21:15 UTC · ответ
+AI boom is causing demand side inflation =&gt; fed raises rates =&gt; credit tightens =&gt; businesses use AI more to cut costs =&gt; AI boom continues https://t.co/TMqAx1GAi7
 
-@qkniep @TheWattenhofer @_weidai different family of hash functions?
+❤ 28 · 🔁 2 · 💬 2 · цитат 1 · просмотров 17015  
+https://x.com/toly/status/2130783429872787666
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1693  
-https://x.com/toly/status/2130410980949786676
+## 2026-12-09 22:06 UTC · цитата
 
-## 2026-12-08 21:18 UTC · репост
+Fed is raising raises, solana is giving you back some rent money https://t.co/WSTZaeG6ki
 
-RT @tushar_jain: 0/ Today we announced that @multicoin led a $5M investment in @proto_xyz.
+❤ 280 · 🔁 16 · 💬 1 · цитат 3 · просмотров 33969  
+https://x.com/toly/status/2130786282515411053
 
-You know RWAs. Meet RWMs: real world metrics.…
+## 2026-12-09 22:08 UTC · цитата
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 12170  
-https://x.com/toly/status/2130411644560015416
+1) what https://t.co/RDNJPfE7TG
 
-## 2026-12-08 21:41 UTC · ответ
+❤ 81 · 🔁 6 · 💬 4 · цитат 1 · просмотров 30485  
+https://x.com/toly/status/2130786626494398652
 
-@MartinShkreli A thing
+## 2026-12-09 23:02 UTC · репост
 
-❤ 18 · 🔁 0 · 💬 14 · цитат 0 · просмотров 2416  
-https://x.com/toly/status/2130417621715841067
+RT @Helius: Call an ambulance, but not for Solana
 
-## 2026-12-08 22:04 UTC · цитата
+Solana is well-positioned to become post-quantum ready in Q1 2027
 
-PQIBRL https://t.co/VOplCLzS32
+Read about how Solana…
 
-❤ 42 · 🔁 3 · 💬 1 · цитат 3 · просмотров 22739  
-https://x.com/toly/status/2130423211108290685
+❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 10878  
+https://x.com/toly/status/2130800211111121064
 
-## 2026-12-08 22:06 UTC · ответ
+## 2026-12-09 23:08 UTC · репост
 
-@cocoahomology @nocircuit @0xngmi @blueshift has had a winternitz vault for over a year now. 
+RT @avsm: The AI finally came for my name! https://t.co/CdXwXl6AfE
 
-If you want to wait for a simple retail button, wait for @solflare and @phantom and @multisig to give you one.  
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 11749  
+https://x.com/toly/status/2130801817797919078
 
-https://t.co/jGD42qZox2
+## 2026-12-10 00:18 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1593  
-https://x.com/toly/status/2130423768292159533
+RT @rpinho_sci: Wildest part of @toly's lean-svm is how fast you go from auditing the compiler to shipping real verified Solana programs. T…
 
-## 2026-12-08 22:07 UTC · ответ
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 10623  
+https://x.com/toly/status/2130819327041659070
 
-@trentdotsol 759 no registry, stateless right?
+## 2026-12-10 00:18 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1828  
-https://x.com/toly/status/2130424037105193414
+@rpinho_sci It’s churning.  I have it clean room all fixes to double check any submissions
 
-## 2026-12-08 22:12 UTC · ответ
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1407  
+https://x.com/toly/status/2130819491416408562
 
-@trentdotsol No blockers :)
+## 2026-12-10 00:31 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1662  
-https://x.com/toly/status/2130425322579616208
+@rpinho_sci Did your bot use any of the higher level type dsl mine invented?  It’s basically compressing my percolator proofs into higher level generic types.
 
-## 2026-12-08 22:17 UTC · ответ
+❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1399  
+https://x.com/toly/status/2130822751594381689
 
-@trentdotsol @deanmlittle Why not multiple signers? 1 is busted
+## 2026-12-10 00:38 UTC · репост
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1611  
-https://x.com/toly/status/2130426457784795357
+RT @multisig: We've spent the last 5 years building Solana's leading multisig and smart account infrastructure.
 
-## 2026-12-08 22:34 UTC · ответ
+Smart accounts are uniquel…
 
-@trentdotsol @deanmlittle Sure.  If we go down that path we need a standard for a pda wallet so it can be parsed in a trusted display
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 10258  
+https://x.com/toly/status/2130824442091798602
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1595  
-https://x.com/toly/status/2130430866245693897
+## 2026-12-10 00:49 UTC · цитата
 
-## 2026-12-08 22:59 UTC · цитата
+🤯🤯🤯 https://t.co/grJazMYMMy
 
-👑👑👑 https://t.co/luMamwac2O
+❤ 46 · 🔁 3 · 💬 19 · цитат 0 · просмотров 16773  
+https://x.com/toly/status/2130827326313333180
 
-❤ 41 · 🔁 5 · 💬 0 · цитат 3 · просмотров 20029  
-https://x.com/toly/status/2130437027737018681
+## 2026-12-10 00:53 UTC · цитата
 
-## 2026-12-08 23:13 UTC · репост
+This is because the ussr was running out of money 🤦‍♂️
 
-RT @jarxiao: In the age of AI, people care even less about implementation details than they used to.
+You can literally ask ai these days. https://t.co/YrYI7YROuH
 
-That's a bit unfortunate for @Phoenix…
+❤ 20 · 🔁 2 · 💬 2 · цитат 0 · просмотров 16433  
+https://x.com/toly/status/2130828265262887133
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11402  
-https://x.com/toly/status/2130440598327111706
+## 2026-12-10 00:55 UTC · ответ
 
-## 2026-12-08 23:18 UTC · репост
+If we have an adversary that is hell bent on our destruction like the ussr was, then we need to scale ai as fast as we did nukes.
 
-RT @anza_xyz: 🚨 Mainnet validators: Agave v4.5.0 is recommended for general adoption. Upgrade now.
+❤ 8 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2919  
+https://x.com/toly/status/2130828779585192180
 
-https://t.co/I0vEPzhwTg
+## 2026-12-10 00:56 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 11176  
-https://x.com/toly/status/2130441885265305841
+Or, if you want to slow down ai, 10x our nuke deterrent.
 
-## 2026-12-09 00:40 UTC · ответ
+❤ 3 · 🔁 1 · 💬 1 · цитат 0 · просмотров 3765  
+https://x.com/toly/status/2130829082422362273
 
-@deanmlittle @trentdotsol @trentdotsol 1 sig seems like a weak hold out for moving the tx processor into a program.  2 sigs are better for rotation anyways.
+## 2026-12-10 01:09 UTC · цитата
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3331  
-https://x.com/toly/status/2130462464416289103
+Omg.  This is so triggering. 
 
-## 2026-12-09 00:41 UTC · ответ
+Ussr had basically 10x the troops and armor in Europe as USA did post ww2. 
 
-@deanmlittle @trentdotsol There is no reason to couple these two things.  Make the program not suck and people will move there.
+USA had to scale nukes as fast as possible because the threat of ussr going all the way to the English Channel was a real and present danger.  
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3248  
-https://x.com/toly/status/2130462763759886841
+Ussr’s arsenal originally https://t.co/YrYI7YROuH
 
-## 2026-12-09 00:57 UTC · репост
+❤ 104 · 🔁 11 · 💬 1 · цитат 1 · просмотров 26181  
+https://x.com/toly/status/2130832261541208353
 
-RT @typesfast: Mathematics is over. Riemann is solved. Come do lifecycle email marketing at Flexport.
+## 2026-12-10 01:21 UTC · репост
 
-❤ 0 · 🔁 61 · 💬 0 · цитат 0 · просмотров 9812  
-https://x.com/toly/status/2130466862194737435
+RT @qtmoses: PQC defi https://t.co/wb9CKektq3
 
-## 2026-12-09 00:57 UTC · ответ
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 9601  
+https://x.com/toly/status/2130835272455864742
 
-@typesfast lol
+## 2026-12-10 01:21 UTC · цитата
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2020  
-https://x.com/toly/status/2130466905849029084
+Wen the most pqc txs per day https://t.co/3RWQvlwKBa
 
-## 2026-12-09 01:02 UTC · ответ
+❤ 31 · 🔁 1 · 💬 17 · цитат 2 · просмотров 21416  
+https://x.com/toly/status/2130835353422667830
 
-@connan_james @mert @notthreadguy Wrestle with a pig as they say
+## 2026-12-10 01:24 UTC · цитата
 
-❤ 2 · 🔁 1 · 💬 2 · цитат 1 · просмотров 1512  
-https://x.com/toly/status/2130468019356995607
+🧈🧈🧈 https://t.co/xSnAAzr3W3
 
-## 2026-12-09 01:04 UTC · пост
+❤ 62 · 🔁 2 · 💬 13 · цитат 0 · просмотров 19546  
+https://x.com/toly/status/2130835978810200112
 
-A higher level language like lean is its own jevons paradox for models. The weaker models, flash-light or qwen, are able to deterministically solve smaller lemmas.  So the frontier model can break up and farm out the work to low cost models without introducing errors.
+## 2026-12-10 01:35 UTC · ответ
 
-❤ 100 · 🔁 13 · 💬 5 · цитат 8 · просмотров 32869  
-https://x.com/toly/status/2130468637513535898
+@DrNickA As soon as an attack becomes quantifiable.  It takes $10 trillion to pull off or whatever, it’s time for the boring routine upgrade cycle.
 
-## 2026-12-09 01:06 UTC · ответ
+❤ 12 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1960  
+https://x.com/toly/status/2130838785353245024
 
-I’ve been able to solve basically the same amount of “defi protocol” in the last week with lean as 6 months of rust.
+## 2026-12-10 01:39 UTC · ответ
 
-❤ 18 · 🔁 2 · 💬 0 · цитат 0 · просмотров 3421  
-https://x.com/toly/status/2130469003781169318
+@JackyReaps Dot com had no demand.  Ai boom is demand driven.
 
-## 2026-12-09 01:09 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1256  
+https://x.com/toly/status/2130839895782658204
 
-@trentdotsol @deanmlittle This is all great.  Separate proposal.  It doesn’t break by 759 as is.  So it’s not a blocker.
+## 2026-12-10 01:40 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1291  
-https://x.com/toly/status/2130469952033632541
+@sanjsol Txs are 4kb already
 
-## 2026-12-09 01:13 UTC · ответ
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1681  
+https://x.com/toly/status/2130840148439077310
 
-@deanmlittle @trentdotsol Trent wants the ix processor to be a program that calls invoke signed
+## 2026-12-10 01:56 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1319  
-https://x.com/toly/status/2130470980627951777
+@7LayerMagik Zcash is gonna be fine.
 
-## 2026-12-09 01:15 UTC · ответ
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1331  
+https://x.com/toly/status/2130844050190397573
 
-@trentdotsol @deanmlittle That’s not a blocker.  Build the ix nonce processor program and if it doesn’t suck people will use it.
+## 2026-12-10 01:57 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1263  
-https://x.com/toly/status/2130471410510520458
+@7LayerMagik @sanjsol With 256 spends, sure
 
-## 2026-12-09 01:17 UTC · репост
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3431  
+https://x.com/toly/status/2130844201927774251
 
-RT @Pedromiranda: The Proto team is unlocking a new class of predictions on @Solana 
+## 2026-12-10 01:57 UTC · ответ
 
-Go join their waitlist below!
+@7LayerMagik @sanjsol You basically need a big sig less than 1% of the time
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 9245  
-https://x.com/toly/status/2130471803474825587
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3442  
+https://x.com/toly/status/2130844370043887763
 
-## 2026-12-09 01:18 UTC · репост
+## 2026-12-10 01:58 UTC · ответ
 
-RT @koeppelmann: Have to say, @antigravity Neon is crushing it. I now have multiple examples where my Claude agents got stuck on problems a…
+@ThinkingUSD The entire thing is kabuki so the fed can actually govern in peace.
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 9717  
-https://x.com/toly/status/2130472104743276816
+❤ 19 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3581  
+https://x.com/toly/status/2130844551783051476
 
-## 2026-12-09 01:18 UTC · ответ
+## 2026-12-10 02:13 UTC · ответ
 
-@koeppelmann @antigravity 💯
+@adorkssssss @ThinkingUSD Congress could pass a balanced budget 🤣🤣🤣😭😭😭
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 1 · просмотров 1625  
-https://x.com/toly/status/2130472154160644376
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1368  
+https://x.com/toly/status/2130848371376320781
 
-## 2026-12-09 01:35 UTC · ответ
+## 2026-12-10 02:28 UTC · цитата
 
-@trentdotsol @deanmlittle Build your thing and if doesn’t suck people will use it.  Don’t block other people from building their own.
+Rust is the new Java https://t.co/5DTY2XSI40
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1346  
-https://x.com/toly/status/2130476395679879541
+❤ 147 · 🔁 5 · 💬 3 · цитат 6 · просмотров 30161  
+https://x.com/toly/status/2130852046337352159
 
-## 2026-12-09 01:44 UTC · ответ
+## 2026-12-10 02:28 UTC · репост
 
-@trentdotsol @deanmlittle As long as it’s stateless it’s embarrassingly parallel and easy to optimize.
+RT @anza_xyz: Public Service Announcement, SIMD-0500
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1331  
-https://x.com/toly/status/2130478630669279551
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 9295  
+https://x.com/toly/status/2130852131188187235
 
-## 2026-12-09 02:03 UTC · репост
+## 2026-12-10 03:07 UTC · цитата
 
-RT @NeerajKA: Ct is back
+😭😭😭 https://t.co/d8A69kzaC2
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 9970  
-https://x.com/toly/status/2130483356496507158
+❤ 15 · 🔁 1 · 💬 0 · цитат 0 · просмотров 15609  
+https://x.com/toly/status/2130861894852579379
 
-## 2026-12-09 03:02 UTC · цитата
+## 2026-12-10 03:07 UTC · цитата
 
-I am trying to gas town 160k loc of proofs down to 20k.  May the stochastic parrot distribution be in my favor. https://t.co/uooI1Yu9VB
+🐐🐐🐐 https://t.co/Nmn22vewNU
 
-❤ 35 · 🔁 3 · 💬 15 · цитат 1 · просмотров 16919  
-https://x.com/toly/status/2130498183944167820
+❤ 38 · 🔁 2 · 💬 0 · цитат 1 · просмотров 17661  
+https://x.com/toly/status/2130862035370131712
 
-## 2026-12-09 03:05 UTC · цитата
+## 2026-12-10 03:09 UTC · цитата
 
-🧠🧠🧠 https://t.co/MnhHXYyDKL
+Keep the prs coming, but while its grinding on this the agent is just pulling in bug fixes.  I’ll pull the features and perf tomorrow hopefully https://t.co/przkWnkFvI
 
-❤ 18 · 🔁 3 · 💬 0 · цитат 1 · просмотров 16574  
-https://x.com/toly/status/2130498975774212382
+❤ 22 · 🔁 2 · 💬 0 · цитат 2 · просмотров 16208  
+https://x.com/toly/status/2130862534920130923
 
-## 2026-12-09 03:06 UTC · ответ
+## 2026-12-10 03:37 UTC · цитата
 
-@rpinho_sci Wow. Awesome! Did you find it by grinding on it or via some clever prompting?
+🚂🚂🚂 https://t.co/2XOWYbnTl4
 
-❤ 10 · 🔁 1 · 💬 1 · цитат 3 · просмотров 3054  
-https://x.com/toly/status/2130499261481767021
-
-## 2026-12-09 03:15 UTC · ответ
-
-@rpinho_sci 🧠🧠🧠, I’ll try this overnight too after it’s done with reducing all the boilerplate it generated.
-
-❤ 10 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1408  
-https://x.com/toly/status/2130501570848780673
-
-## 2026-12-09 04:32 UTC · ответ
-
-@Evan_ss6 .@MidTermDev wen “is this lean defi protocol frozen and provably safe to farm ex price risk”
-
-Make no mastakes
-
-❤ 31 · 🔁 3 · 💬 4 · цитат 9 · просмотров 4999  
-https://x.com/toly/status/2130520852638896346
-
-## 2026-12-09 04:37 UTC · цитата
-
-Lmao, I’ve been able even to get grok-4.7-fast to generate some lemmas https://t.co/v7Ymg5aTOl
-
-❤ 34 · 🔁 2 · 💬 1 · цитат 1 · просмотров 15614  
-https://x.com/toly/status/2130522124905586913
-
-## 2026-12-09 04:45 UTC · цитата
-
-👑👑👑 https://t.co/fP5T0TJdrI
-
-❤ 56 · 🔁 5 · 💬 7 · цитат 2 · просмотров 16423  
-https://x.com/toly/status/2130524291548737627
-
-## 2026-12-09 04:48 UTC · ответ
-
-@MidTermDev I think the defi dream of pure protocol, no team, no upgrade keys, pure code with token incentives that are fully user owned will never die.
-
-❤ 20 · 🔁 1 · 💬 5 · цитат 0 · просмотров 1793  
-https://x.com/toly/status/2130524874401800382
-
-## 2026-12-09 04:48 UTC · ответ
-
-@cavemanloverboy Neon thinks it’s borderline brain dead
-
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1344  
-https://x.com/toly/status/2130525028760645989
-
-## 2026-12-09 04:51 UTC · ответ
-
-@cavemanloverboy You know its bad when it answers “here is the honest…” https://t.co/pMUHkxwETg
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1208  
-https://x.com/toly/status/2130525638503342307
-
-## 2026-12-09 04:55 UTC · ответ
-
-@trentdotsol Those clankers are running on American chips
-
-❤ 8 · 🔁 1 · 💬 4 · цитат 0 · просмотров 1607  
-https://x.com/toly/status/2130526627272827322
-
-## 2026-12-09 04:58 UTC · ответ
-
-@cavemanloverboy I told it to figure it out on its own, is xhigh better roi?
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1263  
-https://x.com/toly/status/2130527446172889125
-
-## 2026-12-09 05:05 UTC · ответ
-
-@therealchaseeb Lean proof or it didn’t happen
-
-❤ 22 · 🔁 0 · 💬 5 · цитат 2 · просмотров 2656  
-https://x.com/toly/status/2130529347849388177
-
-## 2026-12-09 05:17 UTC · цитата
-
-👑👑👑 https://t.co/ur9mN4jaVQ
-
-❤ 47 · 🔁 6 · 💬 10 · цитат 0 · просмотров 7145  
-https://x.com/toly/status/2130532144154063072
-
-## 2026-12-09 05:18 UTC · ответ
-
-You should be asking your clanker “assume project is dprk, verify if the claims are provable”
-
-❤ 13 · 🔁 1 · 💬 5 · цитат 0 · просмотров 3257  
-https://x.com/toly/status/2130532634568855586
-
-## 2026-12-09 05:54 UTC · репост
-
-RT @EricForgy: We are not near the singularity. https://t.co/nUzR1nPChG
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 8773  
-https://x.com/toly/status/2130541526040433107
+❤ 74 · 🔁 11 · 💬 0 · цитат 7 · просмотров 16620  
+https://x.com/toly/status/2130869529333096780

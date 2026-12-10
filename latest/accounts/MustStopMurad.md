@@ -1,78 +1,104 @@
-# @MustStopMurad — посты за 2026-12-09
+# @MustStopMurad — посты за 2026-12-10
 
-Всего: 9
+Всего: 10
 
-## 2026-12-08 08:51 UTC · репост
+## 2026-12-09 09:28 UTC · ответ
 
-RT @leongaban: Sun Dec 6th - SPX6900 volleyball spaces, @MustStopMurad  Monologue, feat @realcryptocow 
-yt: https://t.co/PS2BIDNrQw https:/…
+@jessewldn look into spx6900
 
-❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 23673  
-https://x.com/MustStopMurad/status/2130223790252839288
+❤ 146 · 🔁 13 · 💬 6 · цитат 0 · просмотров 2866  
+https://x.com/MustStopMurad/status/2130595359504417124
 
-## 2026-12-08 10:14 UTC · пост
+## 2026-12-09 09:33 UTC · ответ
 
-Markets used to reward High IQ people
+@jessewldn look into SPX6900 https://t.co/H8IehqYPzp
 
-Going forward, markets will reward High EQ people.
+❤ 130 · 🔁 14 · 💬 3 · цитат 0 · просмотров 2994  
+https://x.com/MustStopMurad/status/2130596809349406856
 
-❤ 769 · 🔁 103 · 💬 102 · цитат 8 · просмотров 42923  
-https://x.com/MustStopMurad/status/2130244651206705596
+## 2026-12-09 10:45 UTC · пост
 
-## 2026-12-08 11:38 UTC · репост
+Never use leverage.
 
-RT @0xjohnny024: Today I did 12 hours of my shift and now I'm outside on -3°.
-In past I missed a lot opportunityes cuz lazyness, lack of pe…
+Only Hold. Only DCA.
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 23482  
-https://x.com/MustStopMurad/status/2130265715840110874
+This is the only way to win in Crypto.
 
-## 2026-12-08 12:10 UTC · пост
+❤ 2105 · 🔁 195 · 💬 276 · цитат 34 · просмотров 75823  
+https://x.com/MustStopMurad/status/2130614745816555618
 
-Top Tier "Memecoins" will outperform all other crypto categories.
+## 2026-12-09 11:54 UTC · репост
 
-❤ 1241 · 🔁 183 · 💬 313 · цитат 34 · просмотров 58162  
-https://x.com/MustStopMurad/status/2130273718513307922
+RT @Matthew_C_Beck: Learn to be Patient
 
-## 2026-12-08 13:19 UTC · репост
+Learn to be Peaceful 
 
-RT @realthigh: In a world where AI attacks financial instruments, what would easily fork from the last block and still have the closest val…
+Learn to Decide for Yourself
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 22351  
-https://x.com/MustStopMurad/status/2130291216117817711
+Learn Conviction
 
-## 2026-12-08 14:40 UTC · пост
+Learn to Believe in Somethi…
 
-The Bull Run is coming.
+❤ 0 · 🔁 64 · 💬 0 · цитат 0 · просмотров 23047  
+https://x.com/MustStopMurad/status/2130632119160570258
 
-❤ 2846 · 🔁 261 · 💬 391 · цитат 56 · просмотров 91874  
-https://x.com/MustStopMurad/status/2130311503513547249
+## 2026-12-09 13:06 UTC · пост
 
-## 2026-12-08 17:03 UTC · пост
+Community has always been the most important source of value for every Crypto Asset.
 
-If you do your research, it becomes obvious which crypto assets will be the biggest winners.
+Because of AI, Community will become a 1,000x more important.
 
-The only remaining battle is
+In fact, it will become THE ONLY important thing.
 
-You vs. You
+❤ 805 · 🔁 152 · 💬 179 · цитат 20 · просмотров 41681  
+https://x.com/MustStopMurad/status/2130650174141673917
 
-Do you have what it takes to Hold for a few years and make life-changing wealth?
+## 2026-12-09 14:15 UTC · репост
 
-❤ 671 · 🔁 97 · 💬 135 · цитат 12 · просмотров 37664  
-https://x.com/MustStopMurad/status/2130347544009912619
+RT @archm1chael: spx will transition into a veblen good for ct at 10B
 
-## 2026-12-08 18:17 UTC · репост
+spx will transition into a veblen good for normies at 10OB
 
-RT @SlowAeon: 9.3k members. Do not give up. Do not lose hope. The only power they have over you is the power you give them. Free your mind.…
+spx will…
 
-❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 19303  
-https://x.com/MustStopMurad/status/2130366149850484964
+❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 22351  
+https://x.com/MustStopMurad/status/2130667636660863399
 
-## 2026-12-08 20:12 UTC · пост
+## 2026-12-09 15:34 UTC · пост
 
-SPX6900 will flip the stock market.
+You have no idea how lucky you are to be here in Crypto at this moment.
 
-It will be everywhere, and the world will readjust. https://t.co/I2m8uXONxv
+I genuinely hope you are able to see the right asset and Hold it for as long as you can.
 
-❤ 693 · 🔁 153 · 💬 77 · цитат 4 · просмотров 35414  
-https://x.com/MustStopMurad/status/2130395194805657938
+Seeing it is not that hard if you actually look deep and accept that making it is a multi year HODL process, not an
+
+❤ 1111 · 🔁 180 · 💬 163 · цитат 15 · просмотров 51369  
+https://x.com/MustStopMurad/status/2130687531066748988
+
+## 2026-12-09 16:51 UTC · репост
+
+RT @krazyaeon: the simpsons really predicted everything https://t.co/BM9KolFJc4
+
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 21866  
+https://x.com/MustStopMurad/status/2130707019837411360
+
+## 2026-12-09 17:39 UTC · пост
+
+Here are my thoughts:
+
+- ETH will outperform BTC
+- Altseason is coming
+- It will be more concentrated than ever
+- The biggest Altcoin of this cycle will be a “Memecoin”
+- No, not the new launches memecoin gambling nonsense
+- But a hardcore “memecoin” with many years of community
+
+❤ 2019 · 🔁 319 · 💬 312 · цитат 67 · просмотров 124787  
+https://x.com/MustStopMurad/status/2130718923242844559
+
+## 2026-12-09 20:15 UTC · пост
+
+SPX6900 will be so big that it will cause ETH to flip BTC due to the raw insatiable demand for an Ethereum based memecoin called SPX6900 https://t.co/JYtyQ7CEa6
+
+❤ 790 · 🔁 191 · 💬 121 · цитат 11 · просмотров 38506  
+https://x.com/MustStopMurad/status/2130758279760658648

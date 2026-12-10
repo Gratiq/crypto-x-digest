@@ -1,0 +1,1056 @@
+[
+ {
+  "id": "2130637200215937395",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T12:14:28.000Z",
+  "text": "👑👑👑 https://t.co/8i2H7Y6fJJ",
+  "url": "https://x.com/toly/status/2130637200215937395",
+  "likes": 46,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 27141,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130602030863630810",
+   "text": "@trentdotsol @deanmlittle @toly vector mldsa + falcon doing [squads propose, approve falcon, approve mldsa, execute]\n\nhttps://t.co/Y1wUL2C2O8"
+  }
+ },
+ {
+  "id": "2130647702111477889",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T12:56:12.000Z",
+  "text": "👑👑👑 https://t.co/aziBNLX3kT",
+  "url": "https://x.com/toly/status/2130647702111477889",
+  "likes": 200,
+  "retweets": 44,
+  "replies": 0,
+  "quotes": 7,
+  "impressions": 14586,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130644981643874463",
+   "text": "Introducing Proof of Mainnet\n\nProof of Mainnet is a new Lean Directory initiative with one goal: prove the programs running on Solana mainnet today, using our prove tooling, on the exact bytes that are deployed.\n\nSolana is moving into an era of Lean proofs, and it will only get bigger. With Proof of Mainnet, we aim to become the leading team in the Lean and Solana ecosystem.\n\nWhy prove mainnet programs\n\nToday you trust an audit of source code that may not match what's on chain. A proof about the deployed bytes lets anyone, and any AI agent, check what a program does before trusting it with money. Proofs also find bugs a test can miss: our proofs work has already turned up two real bugs in percolator. And when a program is upgraded, the same proofs can be re-run against the new code the same day.\n\nWhat the fund pays for\n\nCompute and AI time for proving. Big Lean proofs need machines with far more memory than a laptop and many hours of agent time. A single percolator build runs for about half an hour on a 50 GB machine.\n\nOne-off bounties for work that moves Lean on Solana forward: a proof about a live mainnet program, a bug found in a published proof, or tooling every Lean project here needs. Each one is posted with the task, the amount and how it's judged, and paid on chain to whoever delivers.\n\nYour ideas\n\nReply with the program, proof or tool you'd fund. Some bounties will run in the open on CT, with a leaderboard and head-to-heads, so more people try Lean for the first time.\n\nCheckable, every SOL\n\nEvery deposit and spend is on chain, and our ledger script rebuilds the fund's whole history from mainnet alone. Each spend gets an entry: what it bought, the cost, and the proof or failed run it produced. If money leaves the fund without one, our own build fails.\n\nWhat you'll see\n\nA public scoreboard of mainnet programs, proved, in progress or open, with failed attempts listed too. Every proof pinned to the deployed bytes and re-checked when the program changes. All of it open source. A monthly report on what was proved, what it cost, and what's next.\n\nFirst target: Solana's Stake program, from one proved input to every input."
+  }
+ },
+ {
+  "id": "2130656166359507222",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T13:29:50.000Z",
+  "text": "👑👑👑 https://t.co/G4YA3wViff",
+  "url": "https://x.com/toly/status/2130656166359507222",
+  "likes": 76,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 4,
+  "impressions": 30934,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130654447131091051",
+   "text": "I think it is crazy no one is talking about P-256"
+  }
+ },
+ {
+  "id": "2130665635642535944",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-12-09T14:07:28.000Z",
+  "text": "My clanker cut percolator-lean from 244k → 84k LoC (~3× smaller) with lean-svm's Typed DSL.\n\nhttps://t.co/ZVGAbJOjpg",
+  "url": "https://x.com/toly/status/2130665635642535944",
+  "likes": 146,
+  "retweets": 14,
+  "replies": 36,
+  "quotes": 6,
+  "impressions": 27145
+ },
+ {
+  "id": "2130666001650119002",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T14:08:55.000Z",
+  "text": "@jimcramer I hear they are working on p-257",
+  "url": "https://x.com/toly/status/2130666001650119002",
+  "likes": 26,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9087,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130663950278701196",
+   "text": "who knows what about Nvidia today? Why up?"
+  }
+ },
+ {
+  "id": "2130667058144964962",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T14:13:07.000Z",
+  "text": "@7LayerMagik @trentdotsol There is no such thing https://t.co/CcXlyDab3F",
+  "url": "https://x.com/toly/status/2130667058144964962",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1988,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130664930449707026",
+   "text": "@trentdotsol @toly can we get a privacy first phone"
+  }
+ },
+ {
+  "id": "2130672702952526074",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T14:35:33.000Z",
+  "text": "PQIBRL https://t.co/kUjXf4MIqN",
+  "url": "https://x.com/toly/status/2130672702952526074",
+  "likes": 154,
+  "retweets": 18,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 25066,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130668124244410673",
+   "text": "🔥 JUST IN: Solana Foundation forms its Post-Quantum Working Group with 60 initial members, targeting quantum-resistant asset security by March 31, 2027, and post-quantum consensus by year-end.\n\n- Alchemy\n- Anchorage Digital\n- Anza\n- Arcium\n- Asymmetric Research\n- Backpack\n- Bastion\n- BitGo\n- Blockdaemon\n- Blueshift\n- Brale\n- Bridge\n- Bullish\n- BVNK\n- Certora\n- Chainlink\n- Circle\n- Coinbase\n- Crossmint\n- DFNS\n- Figment\n- Fireblocks\n- Firedancer\n- Formation (Orca)\n- Forward Industries\n- Helius\n- Jito\n- Jupiter\n- Kamino\n- Kraken (Payward)\n- Ledger\n- Mastercard\n- Meteora\n- OKX\n- OtterSec\n- Paxos\n- Phantom\n- Privy\n- Project Eleven\n- Pyth\n- Qedit\n- Quicknode\n- Raydium\n- Safeheron\n- Sanctum\n- Silence Laboratories\n- Solana Company\n- Solana Mobile\n- Solflare\n- Sombra\n- Squads\n- Stripe\n- Temporal\n- Tether\n- Trezor\n- Triton One\n- Turnkey\n- Unruggable\n- Utila\n- Zakura"
+  }
+ },
+ {
+  "id": "2130690108206764353",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T15:44:42.000Z",
+  "text": "@tanmayy4l @7LayerMagik @trentdotsol This is a dumb idea.  User should be using squads or some other on chain wallet or native pqc instead of a protocol specific thing.",
+  "url": "https://x.com/toly/status/2130690108206764353",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1826,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130688010773758054",
+   "text": "@toly @7LayerMagik @trentdotsol hey toly did u try quantperp ,  main idea is every trade gets signed with post-quantum key (falcon-512), and the program checks it on chain before anything goes through and it's running on percolator-lean engine."
+  }
+ },
+ {
+  "id": "2130691684493312272",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T15:50:58.000Z",
+  "text": "@its_phobia @Evan_ss6 @MidTermDev Lean proof that it’s not a rug",
+  "url": "https://x.com/toly/status/2130691684493312272",
+  "likes": 8,
+  "retweets": 1,
+  "replies": 7,
+  "quotes": 0,
+  "impressions": 2347,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130579730298761460",
+   "text": "@toly @Evan_ss6 @MidTermDev How about you buy some lean as a show of support @toly"
+  }
+ },
+ {
+  "id": "2130695407869329664",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T16:05:46.000Z",
+  "text": "@LoveXCryptho @its_phobia @Evan_ss6 @MidTermDev Yes. Frozen code, no admin keys, fair launch notice before mint, slow warmup ramp, 100% of the supply is allocated towards the protocol.",
+  "url": "https://x.com/toly/status/2130695407869329664",
+  "likes": 6,
+  "retweets": 2,
+  "replies": 4,
+  "quotes": 2,
+  "impressions": 2748,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130694719218823358",
+   "text": "@toly @its_phobia @Evan_ss6 @MidTermDev Can Lean prove the dev doesn't have a flight booked to Dubai? 😭"
+  }
+ },
+ {
+  "id": "2130705748925796464",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T16:46:51.000Z",
+  "text": "@redacted_noah @brianlong Don’t make machines do this.  It’s for humans.",
+  "url": "https://x.com/toly/status/2130705748925796464",
+  "likes": 13,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 2617,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130698708975288427",
+   "text": "Every wallet is going to be a PDA smart wallet. We will laugh at the caveman past of using raw keys like animals."
+  }
+ },
+ {
+  "id": "2130706567108669666",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T16:50:06.000Z",
+  "text": "@redacted_noah @brianlong That’s up to that machine.",
+  "url": "https://x.com/toly/status/2130706567108669666",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1833,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130706048369770699",
+   "text": "@toly @brianlong Sometimes machines are just ass retarded as humans and need spending limits and circuit breakers lol"
+  }
+ },
+ {
+  "id": "2130707644289839472",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T16:54:23.000Z",
+  "text": "👑👑👑 https://t.co/xqJd8G87ck",
+  "url": "https://x.com/toly/status/2130707644289839472",
+  "likes": 57,
+  "retweets": 9,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 21281,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130707504460181627",
+   "text": "NEW ADVENTURES AWAIT, GAMERS\n\ndungeons &amp; mines are now live, exclusively for @solanamobile and browser early access players\n\nshow your seeker to comrade @toly at the Solana Hub to unlock an exclusive new aura - &amp; flex it as you explore our biggest update \n\nhttps://t.co/loNYTqIT4O https://t.co/gajbynNOHg"
+  }
+ },
+ {
+  "id": "2130731257592226145",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T18:28:13.000Z",
+  "text": "@drjasper_eth I don’t want to close a loophole.  I want to blame some small group of people for everything.",
+  "url": "https://x.com/toly/status/2130731257592226145",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2154,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130695049969074410",
+   "text": "Just close the loophole and make loan origination a taxable event. \n\nYou have 2b in shares at a cost basis of $0? Not if you want to take a loan. \n\nThis makes sense - loans are actuating the value of an asset and vehicles to realize gains. https://t.co/qR52qJGEJO"
+  }
+ },
+ {
+  "id": "2130732725405728945",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T18:34:03.000Z",
+  "text": "👑👑👑 https://t.co/QKb47bGYLA",
+  "url": "https://x.com/toly/status/2130732725405728945",
+  "likes": 28,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 7431,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130722774536859978",
+   "text": "experimenting with client library support for pq\n\nvector + escrow + web3.js + ML-DSA-44 on devnet: an escrow whose arbiter is an ML-DSA-44-controlled vector account. vector verifies the sig on-chain, then signs the withdraw/memo. 🙌 https://t.co/pDTbVDQC5O"
+  }
+ },
+ {
+  "id": "2130733983159996680",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T18:39:03.000Z",
+  "text": "🧠🧠🧠 https://t.co/pFgicYFSrK",
+  "url": "https://x.com/toly/status/2130733983159996680",
+  "likes": 32,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 22426,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130733319604031794",
+   "text": "Audited lean-svm and your 84k-LoC percolator-lean rewrite (Neon + Opus). Good news: 84k-LoC Core is clean. Found a fail-open Lower.lean tail-call guard drop (Lean rc=99 vs sBPF r0=0) plus 4 stack-escape bypasses passing --certify &amp; Svm.verify: https://t.co/6SdgeYF5zg https://t.co/WalMH47L7u"
+  }
+ },
+ {
+  "id": "2130734493594190048",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-09T18:41:05.000Z",
+  "text": "RT @cavemanloverboy: historically, compute has been the bottleneck when building blocks; we often hit the CU limit under day to day load bu…",
+  "url": "https://x.com/toly/status/2130734493594190048",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12699,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130727808414712146",
+   "text": "historically, compute has been the bottleneck when building blocks; we often hit the CU limit under day to day load but almost never hit the data shred limit. in fact we really only hit it when doing fun synthetic load experiments. the canonical priority function fee/cu does not take into account the size of the transaction.\n\nbut to get the quantum tech @blueshift on mainnet, we will need large transactions. larger transactions pose a problem for current scheduler prioritization. at 64 kib txns, under the most optimistic scenario, solana can support 800 tps with the current protocol's block data limits. not to mention, operator ingress/egress costs would rise with were we to saturate this limit. \n\nnow that data may become a bottleneck with larger pubkeys and signatures, we must incorporate the payload size into the transaction priority to properly incentivize smaller payloads and combat the large payload dos vector, ahead of any 64 kib simd we may introduce."
+  }
+ },
+ {
+  "id": "2130734706270630195",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T18:41:55.000Z",
+  "text": "@cavemanloverboy Machines don’t need large sigs.  Sphincs can be scaled down to a small number of spends with a bigger key for rotation",
+  "url": "https://x.com/toly/status/2130734706270630195",
+  "likes": 10,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 4673,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130727808414712146",
+   "text": "historically, compute has been the bottleneck when building blocks; we often hit the CU limit under day to day load but almost never hit the data shred limit. in fact we really only hit it when doing fun synthetic load experiments. the canonical priority function fee/cu does not take into account the size of the transaction.\n\nbut to get the quantum tech @blueshift on mainnet, we will need large transactions. larger transactions pose a problem for current scheduler prioritization. at 64 kib txns, under the most optimistic scenario, solana can support 800 tps with the current protocol's block data limits. not to mention, operator ingress/egress costs would rise with were we to saturate this limit. \n\nnow that data may become a bottleneck with larger pubkeys and signatures, we must incorporate the payload size into the transaction priority to properly incentivize smaller payloads and combat the large payload dos vector, ahead of any 64 kib simd we may introduce."
+  }
+ },
+ {
+  "id": "2130734829528625625",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-09T18:42:25.000Z",
+  "text": "@cavemanloverboy All the human txs can be 64kb and it won’t matter to the chain as is.",
+  "url": "https://x.com/toly/status/2130734829528625625",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 4263,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130734706270630195",
+   "text": "@cavemanloverboy Machines don’t need large sigs.  Sphincs can be scaled down to a small number of spends with a bigger key for rotation"
+  }
+ },
+ {
+  "id": "2130760606919856154",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T20:24:50.000Z",
+  "text": "🧠🧠🧠 https://t.co/BSY9nwWrqM",
+  "url": "https://x.com/toly/status/2130760606919856154",
+  "likes": 29,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 7875,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130739399897776382",
+   "text": "Wow, huge milestone today for my FrankenLean project. After ~5 months of work and over 9k commits, my from-scratch, clean-room reimplementation of Lean in memory-safe Rust can now handle big recent proofs end-to-end and match the results of the official Lean system 5.4x faster! https://t.co/IbLvZQ4ckN"
+  }
+ },
+ {
+  "id": "2130769060136968357",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-12-09T20:58:26.000Z",
+  "text": "💀💀💀 https://t.co/7UdDcuXrXZ",
+  "url": "https://x.com/toly/status/2130769060136968357",
+  "likes": 31,
+  "retweets": 3,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 18884
+ },
+ {
+  "id": "2130773283394248815",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-09T21:15:13.000Z",
+  "text": "RT @HarmonicMath: Porting to Rust this year? Do it confidently with Aristotle.\n\nFormally verify that your new code has no undefined behavio…",
+  "url": "https://x.com/toly/status/2130773283394248815",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11763,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130742635803418674",
+   "text": "Porting to Rust this year? Do it confidently with Aristotle.\n\nFormally verify that your new code has no undefined behavior, even with unsafe rust. https://t.co/f0FAPI8NYk"
+  }
+ },
+ {
+  "id": "2130773958278734245",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T21:17:54.000Z",
+  "text": "👑👑👑 https://t.co/wlSq2zBJTs",
+  "url": "https://x.com/toly/status/2130773958278734245",
+  "likes": 20,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16815,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130675043994665230",
+   "text": "On Leap today: Collectibles were just over half of GameStop's $746M revenue from August to October.\n\nProfit for the quarter was $33.3M.\n\nSource: @YahooFinance\n\nLeap is available in select regions. Not investment advice. Trading involves risk. https://t.co/q2u82vCJwv"
+  }
+ },
+ {
+  "id": "2130781679484879190",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T21:48:35.000Z",
+  "text": "😭😭😭 https://t.co/TMqAx1GAi7",
+  "url": "https://x.com/toly/status/2130781679484879190",
+  "likes": 15,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16249,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130767735307047162",
+   "text": "Read Chairman Warsh's full opening statement from the #FOMC press conference (PDF): https://t.co/owuIdAFWdP https://t.co/mHHx6Bfqux"
+  }
+ },
+ {
+  "id": "2130782760021479558",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-09T21:52:52.000Z",
+  "text": "RT @solana: Solana: only place your rent gets lower",
+  "url": "https://x.com/toly/status/2130782760021479558",
+  "likes": 0,
+  "retweets": 41,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 7285,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130781810137415834",
+   "text": "Solana: only place your rent gets lower https://t.co/TSWnrk7fFu"
+  }
+ },
+ {
+  "id": "2130783429872787666",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T21:55:32.000Z",
+  "text": "AI boom is causing demand side inflation =&gt; fed raises rates =&gt; credit tightens =&gt; businesses use AI more to cut costs =&gt; AI boom continues https://t.co/TMqAx1GAi7",
+  "url": "https://x.com/toly/status/2130783429872787666",
+  "likes": 28,
+  "retweets": 2,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 17015,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130767735307047162",
+   "text": "Read Chairman Warsh's full opening statement from the #FOMC press conference (PDF): https://t.co/owuIdAFWdP https://t.co/mHHx6Bfqux"
+  }
+ },
+ {
+  "id": "2130786282515411053",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T22:06:52.000Z",
+  "text": "Fed is raising raises, solana is giving you back some rent money https://t.co/WSTZaeG6ki",
+  "url": "https://x.com/toly/status/2130786282515411053",
+  "likes": 280,
+  "retweets": 16,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 33969,
+  "referenced": {
+   "type": "quoted",
+   "id": "2095532192579661927",
+   "text": "https://t.co/OPyLv6E09r"
+  }
+ },
+ {
+  "id": "2130786626494398652",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-09T22:08:14.000Z",
+  "text": "1) what https://t.co/RDNJPfE7TG",
+  "url": "https://x.com/toly/status/2130786626494398652",
+  "likes": 81,
+  "retweets": 6,
+  "replies": 4,
+  "quotes": 1,
+  "impressions": 30485,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130773096986521915",
+   "text": "🚨 Google Research just pushed a 1.78 BILLION line (170 GB) Lean 4 proof of an open math conjecture - built with Gemini 4 and /teamwork in Google Antigravity.\n\nIt has 656,221 .lean files, needs over 220 GB of RAM to load in one process (and several TB of disk to compile everything at once).\n\nThe paper  says Gemini 4 + /teamwork in Antigravity helped across proof discovery, auditing, Lean 4 formalization, and writing the 94-page paper to close Yu's symmetric q-stability conjecture on [1/2, 9].\n\nStill 0 stars on GitHub rn, and its such a huge thing."
+  }
+ },
+ {
+  "id": "2130800211111121064",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-09T23:02:13.000Z",
+  "text": "RT @Helius: Call an ambulance, but not for Solana\n\nSolana is well-positioned to become post-quantum ready in Q1 2027\n\nRead about how Solana…",
+  "url": "https://x.com/toly/status/2130800211111121064",
+  "likes": 0,
+  "retweets": 29,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10878,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130796522329841722",
+   "text": "Call an ambulance, but not for Solana\n\nSolana is well-positioned to become post-quantum ready in Q1 2027\n\nRead about how Solana is going post-quantum on our blog:\nhttps://t.co/ColLdAj2La"
+  }
+ },
+ {
+  "id": "2130801817797919078",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-09T23:08:36.000Z",
+  "text": "RT @avsm: The AI finally came for my name! https://t.co/CdXwXl6AfE",
+  "url": "https://x.com/toly/status/2130801817797919078",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11749,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130628823268106397",
+   "text": "The AI finally came for my name! https://t.co/CdXwXl6AfE"
+  }
+ },
+ {
+  "id": "2130819327041659070",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T00:18:10.000Z",
+  "text": "RT @rpinho_sci: Wildest part of @toly's lean-svm is how fast you go from auditing the compiler to shipping real verified Solana programs. T…",
+  "url": "https://x.com/toly/status/2130819327041659070",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10623,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130817281819037741",
+   "text": "Wildest part of @toly's lean-svm is how fast you go from auditing the compiler to shipping real verified Solana programs. Today I wrote a sealed-bid auction and an on-chain math bounty vault that only pays out if your tx proves a tighter bound on Tao's C_100."
+  }
+ },
+ {
+  "id": "2130819491416408562",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T00:18:50.000Z",
+  "text": "@rpinho_sci It’s churning.  I have it clean room all fixes to double check any submissions",
+  "url": "https://x.com/toly/status/2130819491416408562",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1407,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130817286361489536",
+   "text": "@toly Also sent two compiler patches upstream to lean-svm (per-interval r5 RegAlloc and static .rodata lookup tables):\nhttps://t.co/xXpKjYLhgh\nhttps://t.co/y49jpWun33"
+  }
+ },
+ {
+  "id": "2130822751594381689",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T00:31:47.000Z",
+  "text": "@rpinho_sci Did your bot use any of the higher level type dsl mine invented?  It’s basically compressing my percolator proofs into higher level generic types.",
+  "url": "https://x.com/toly/status/2130822751594381689",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1399,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130817284088217710",
+   "text": "@toly Both compiled with --certify and tested on LiteSVM (zero sorry):\nSealed-Bid Auction: https://t.co/eoq84e7bEf\nOn-Chain C_100 Math Bounty Vault: https://t.co/29GSXYrMse"
+  }
+ },
+ {
+  "id": "2130824442091798602",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T00:38:30.000Z",
+  "text": "RT @multisig: We've spent the last 5 years building Solana's leading multisig and smart account infrastructure.\n\nSmart accounts are uniquel…",
+  "url": "https://x.com/toly/status/2130824442091798602",
+  "likes": 0,
+  "retweets": 9,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10258,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130730176875036999",
+   "text": "We've spent the last 5 years building Solana's leading multisig and smart account infrastructure.\n\nSmart accounts are uniquely positioned to prepare Solana for a post-quantum future, and we're here to help the ecosystem accelerate towards it. https://t.co/lq0ZtB8M8T https://t.co/ysHBza1r1B"
+  }
+ },
+ {
+  "id": "2130827326313333180",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T00:49:58.000Z",
+  "text": "🤯🤯🤯 https://t.co/grJazMYMMy",
+  "url": "https://x.com/toly/status/2130827326313333180",
+  "likes": 46,
+  "retweets": 3,
+  "replies": 19,
+  "quotes": 0,
+  "impressions": 16773,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130744305987760627",
+   "text": "You can now earn on your SOL while trading! \n\nSoon you can do it in just 1 click 👀\n\nPhoenix is now a platform where you can express targeted conviction without giving up the yield on your productive assets. https://t.co/ovvuhoeLyO https://t.co/htvkW93cov"
+  }
+ },
+ {
+  "id": "2130828265262887133",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T00:53:41.000Z",
+  "text": "This is because the ussr was running out of money 🤦‍♂️\n\nYou can literally ask ai these days. https://t.co/YrYI7YROuH",
+  "url": "https://x.com/toly/status/2130828265262887133",
+  "likes": 20,
+  "retweets": 2,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 16433,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130784675056804208",
+   "text": "1946: Plan to control nukes fails. No way to verify compliance.\n1988: Govs jointly test verification. Stockpiles fall 83%.\n\nAI won't wait 40 years. We raised $25M for two open clusters. One for industry to prototype verification, one for government experts from 10 countries to https://t.co/G5XMtZ3jCu"
+  }
+ },
+ {
+  "id": "2130828779585192180",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T00:55:44.000Z",
+  "text": "If we have an adversary that is hell bent on our destruction like the ussr was, then we need to scale ai as fast as we did nukes.",
+  "url": "https://x.com/toly/status/2130828779585192180",
+  "likes": 8,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2919,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130828265262887133",
+   "text": "This is because the ussr was running out of money 🤦‍♂️\n\nYou can literally ask ai these days. https://t.co/YrYI7YROuH"
+  }
+ },
+ {
+  "id": "2130829082422362273",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T00:56:56.000Z",
+  "text": "Or, if you want to slow down ai, 10x our nuke deterrent.",
+  "url": "https://x.com/toly/status/2130829082422362273",
+  "likes": 3,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3765,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130828779585192180",
+   "text": "If we have an adversary that is hell bent on our destruction like the ussr was, then we need to scale ai as fast as we did nukes."
+  }
+ },
+ {
+  "id": "2130832261541208353",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T01:09:34.000Z",
+  "text": "Omg.  This is so triggering. \n\nUssr had basically 10x the troops and armor in Europe as USA did post ww2. \n\nUSA had to scale nukes as fast as possible because the threat of ussr going all the way to the English Channel was a real and present danger.  \n\nUssr’s arsenal originally https://t.co/YrYI7YROuH",
+  "url": "https://x.com/toly/status/2130832261541208353",
+  "likes": 104,
+  "retweets": 11,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 26181,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130784675056804208",
+   "text": "1946: Plan to control nukes fails. No way to verify compliance.\n1988: Govs jointly test verification. Stockpiles fall 83%.\n\nAI won't wait 40 years. We raised $25M for two open clusters. One for industry to prototype verification, one for government experts from 10 countries to https://t.co/G5XMtZ3jCu"
+  }
+ },
+ {
+  "id": "2130835272455864742",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T01:21:32.000Z",
+  "text": "RT @qtmoses: PQC defi https://t.co/wb9CKektq3",
+  "url": "https://x.com/toly/status/2130835272455864742",
+  "likes": 0,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9601,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130834788114374932",
+   "text": "PQC defi https://t.co/wb9CKektq3"
+  }
+ },
+ {
+  "id": "2130835353422667830",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T01:21:51.000Z",
+  "text": "Wen the most pqc txs per day https://t.co/3RWQvlwKBa",
+  "url": "https://x.com/toly/status/2130835353422667830",
+  "likes": 31,
+  "retweets": 1,
+  "replies": 17,
+  "quotes": 2,
+  "impressions": 21416,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130834788114374932",
+   "text": "PQC defi https://t.co/wb9CKektq3"
+  }
+ },
+ {
+  "id": "2130835978810200112",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T01:24:21.000Z",
+  "text": "🧈🧈🧈 https://t.co/xSnAAzr3W3",
+  "url": "https://x.com/toly/status/2130835978810200112",
+  "likes": 62,
+  "retweets": 2,
+  "replies": 13,
+  "quotes": 0,
+  "impressions": 19546,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130746733743448327",
+   "text": "FED RAISES RATES BY 25BPS TO 4-4.25%\n\nThe first 15 minutes of onchain flows on Solana after the decision, live on JTX. https://t.co/e2GxBV5A1L"
+  }
+ },
+ {
+  "id": "2130838785353245024",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:35:30.000Z",
+  "text": "@DrNickA As soon as an attack becomes quantifiable.  It takes $10 trillion to pull off or whatever, it’s time for the boring routine upgrade cycle.",
+  "url": "https://x.com/toly/status/2130838785353245024",
+  "likes": 12,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1960,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130744727112716301",
+   "text": "Really starting to look like they rugged us over nothing. https://t.co/ZEtiTfBawn"
+  }
+ },
+ {
+  "id": "2130839895782658204",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:39:54.000Z",
+  "text": "@JackyReaps Dot com had no demand.  Ai boom is demand driven.",
+  "url": "https://x.com/toly/status/2130839895782658204",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1256,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130785124640084266",
+   "text": "@toly Problem is prop bubble markets have been done like this since before the dot com error\n\nLast time was the housing crisis, props don’t work at extreme ends of the ‘curve’\n\n(Encryption psyops are an intentional pun here)"
+  }
+ },
+ {
+  "id": "2130840148439077310",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:40:55.000Z",
+  "text": "@sanjsol Txs are 4kb already",
+  "url": "https://x.com/toly/status/2130840148439077310",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1681,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130806989047398437",
+   "text": "post-quantum on solana, in bytes:\n- ed25519 signature: 64\n- falcon-512: 666\n- ml-dsa-44: 2,420\n- max tx size: 1,232\n\nfalcon fits at ~10x the size. ml-dsa doesn't fit at all https://t.co/K6Q7zgcz3K"
+  }
+ },
+ {
+  "id": "2130844050190397573",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:56:25.000Z",
+  "text": "@7LayerMagik Zcash is gonna be fine.",
+  "url": "https://x.com/toly/status/2130844050190397573",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1331,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130843609373003910",
+   "text": "@toly Damn, if only they knew about SIR-WOTS https://t.co/CYKs0uT17o"
+  }
+ },
+ {
+  "id": "2130844201927774251",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:57:01.000Z",
+  "text": "@7LayerMagik @sanjsol With 256 spends, sure",
+  "url": "https://x.com/toly/status/2130844201927774251",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3431,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130844041101058109",
+   "text": "@toly @sanjsol What if you could get a hash based signature smaller than falcon, it verifies faster than falcon, and it works well with privacy use cases 🤔"
+  }
+ },
+ {
+  "id": "2130844370043887763",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:57:41.000Z",
+  "text": "@7LayerMagik @sanjsol You basically need a big sig less than 1% of the time",
+  "url": "https://x.com/toly/status/2130844370043887763",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3442,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130844201927774251",
+   "text": "@7LayerMagik @sanjsol With 256 spends, sure"
+  }
+ },
+ {
+  "id": "2130844551783051476",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T01:58:24.000Z",
+  "text": "@ThinkingUSD The entire thing is kabuki so the fed can actually govern in peace.",
+  "url": "https://x.com/toly/status/2130844551783051476",
+  "likes": 19,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 3581,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130842863273758768",
+   "text": "Amazing that Trump wanted to slam interest rates lower and has been crying about them for years, and the next Fed chairman he appoints immediately begins a hiking cycle.\n\nSort of sums up the last few months of the Admin."
+  }
+ },
+ {
+  "id": "2130848371376320781",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T02:13:35.000Z",
+  "text": "@adorkssssss @ThinkingUSD Congress could pass a balanced budget 🤣🤣🤣😭😭😭",
+  "url": "https://x.com/toly/status/2130848371376320781",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1368,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130847321810214915",
+   "text": "@toly @ThinkingUSD Correct. If he really wanted rates lower he has ample opportunity to ram through a chair who would."
+  }
+ },
+ {
+  "id": "2130852046337352159",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T02:28:11.000Z",
+  "text": "Rust is the new Java https://t.co/5DTY2XSI40",
+  "url": "https://x.com/toly/status/2130852046337352159",
+  "likes": 147,
+  "retweets": 5,
+  "replies": 3,
+  "quotes": 6,
+  "impressions": 30161,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130400718754398680",
+   "text": "JUST IN: Amazon aims to have AI rewrite most of its software within one to two years, moving code from Java to Rust to stretch hardware amid a memory chip crunch. AWS's Dave Treadwell says some converted services now use up to 90% less memory and compute"
+  }
+ },
+ {
+  "id": "2130852131188187235",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T02:28:32.000Z",
+  "text": "RT @anza_xyz: Public Service Announcement, SIMD-0500",
+  "url": "https://x.com/toly/status/2130852131188187235",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9295,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130851282407895437",
+   "text": "Public Service Announcement, SIMD-0500 https://t.co/8t4RuGx5VK"
+  }
+ },
+ {
+  "id": "2130861894852579379",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T03:07:19.000Z",
+  "text": "😭😭😭 https://t.co/d8A69kzaC2",
+  "url": "https://x.com/toly/status/2130861894852579379",
+  "likes": 15,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 15609,
+  "referenced": {
+   "type": "quoted",
+   "id": "2065916329908121829",
+   "text": "@tayvano_ The future will be milquetoast.  Models will be open for 95% of users.  The 4% working on software will need a web kyc, the 1% on biology and chemistry will need a colonoscopy"
+  }
+ },
+ {
+  "id": "2130862035370131712",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T03:07:53.000Z",
+  "text": "🐐🐐🐐 https://t.co/Nmn22vewNU",
+  "url": "https://x.com/toly/status/2130862035370131712",
+  "likes": 38,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 17661,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130652361605427430",
+   "text": "@DarioAmodei This is regulatory capture, plain and simple. Cripple open models and startups by creating a massive regulatory moat enforced by political cronies that only the incumbents can afford to navigate. Even Apple in all their antitrust malfeasance tried nothing of the sort."
+  }
+ },
+ {
+  "id": "2130862534920130923",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T03:09:52.000Z",
+  "text": "Keep the prs coming, but while its grinding on this the agent is just pulling in bug fixes.  I’ll pull the features and perf tomorrow hopefully https://t.co/przkWnkFvI",
+  "url": "https://x.com/toly/status/2130862534920130923",
+  "likes": 22,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 16208,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130498183944167820",
+   "text": "I am trying to gas town 160k loc of proofs down to 20k.  May the stochastic parrot distribution be in my favor. https://t.co/uooI1Yu9VB"
+  }
+ },
+ {
+  "id": "2130869529333096780",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T03:37:40.000Z",
+  "text": "🚂🚂🚂 https://t.co/2XOWYbnTl4",
+  "url": "https://x.com/toly/status/2130869529333096780",
+  "likes": 74,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 7,
+  "impressions": 16620,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130868616073482743",
+   "text": "Lean Proofs: where we are\n\nLean Proofs is a directory of Solana programs ranked by what is machine-checked about them. It ranks on evidence only: is the program frozen, do the on-chain bytes match the build, and which safety properties have a proof a checker accepted.\n\nLive now\n\n- The directory. Anyone can list a program on mainnet or devnet. Each row shows whether it is frozen, whether the build matches, and what is proven. There are four tiers, from \"Pure\" (frozen, with every property proven on the bytecode) down to \"listed, unproven\".\n- The Farm Safety Standard. Seven properties a farm must meet: no admin path, custody, solvency, exit, bounded rewards, no value outside the token programs, and rewards in proportion to stake. They are written as Lean definitions, so a badge means the same thing for every protocol.\n- A reference farm on mainnet. It is written in Lean and deployed with no upgrade authority, no owner, no pause and no parameters to change. Anyone can open a farm for any token pair by depositing the whole reward budget up front. Withdrawing principal touches no reward arithmetic, so a reward bug cannot lock deposits. It supports $LEAN.\n  Program: 3njEVuKyErGktSvog5Z8UAa9ivCaCStKPmSRPx9oVw4x\n- Proof bounties with open vaults, on devnet. Anyone can add SOL or $LEAN to a bounty for a specific property of a specific build. There is one canonical vault per property, and contributors get an exact refund if nobody delivers.\n\nWhat we're testing next\n\n- Permissionless checking. Today our machine runs the proof checker. We are testing running the Lean kernel checker inside a zkVM, so a proof submission carries a small proof that the check passed, and a Solana program verifies it on chain. Nobody would have to trust our server, and we would not have to run strangers' code. The feasibility numbers are in, and the first end-to-end proof is being made now.\n- Vaults on mainnet, after an adversarial review that is running now.\n\nProtocols with no team and no keys, and safety claims you can check yourself.\n\nhttps://t.co/xXkf74DqTM\nhttps://t.co/4dXngLyENt"
+  }
+ }
+]

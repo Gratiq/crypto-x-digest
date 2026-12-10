@@ -1,0 +1,54 @@
+[
+ {
+  "id": "2130752300800954833",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "quote",
+  "created_at": "2026-12-09T19:51:50.000Z",
+  "text": "Fool me once, shame on me.  \n\nFool me twice... won't get fooled again! https://t.co/tJjjBGZZKc",
+  "url": "https://x.com/choffstein/status/2130752300800954833",
+  "likes": 40,
+  "retweets": 0,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 17247,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130720925637382354",
+   "text": "Hello. I am a successful and wealthy businessman facing tax persecution by Zohran Mamdani's government. I can confirm I am currently in possession of $42M. If you can help me transfer it into your bank account, I am prepared to give you 20%."
+  }
+ },
+ {
+  "id": "2130766479523971338",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-09T20:48:11.000Z",
+  "text": "@Tengdin https://t.co/ahhAw402VB",
+  "url": "https://x.com/choffstein/status/2130766479523971338",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 203,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130763633915555904",
+   "text": "@choffstein Wait … you believed this? Twice?"
+  }
+ },
+ {
+  "id": "2130838359467520360",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-10T01:33:48.000Z",
+  "text": "Claude: Dangerously always allow?\n\nMe: https://t.co/gkissGh4is",
+  "url": "https://x.com/choffstein/status/2130838359467520360",
+  "likes": 15,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3519
+ }
+]
