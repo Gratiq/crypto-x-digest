@@ -1,258 +1,276 @@
 [
  {
-  "id": "2130762246280073680",
+  "id": "2131048985263816964",
   "username": "CryptoKaleo",
   "username_canon": "CryptoKaleo",
-  "type": "original",
-  "created_at": "2026-12-09T20:31:21.000Z",
-  "text": "GOOD MORNING BULLS\n\nBeen knocked out with a migraine since last night\n\nFinally starting to feel a bit better after getting the right meds\n\nUNFORTUNATE THING is that when I caught up on the charts, I noticed the market shot up with the migraine and started to move down again as soon as I started to feel a bit better\n\nMoral of the story is - sometimes unplugging for a bit is healthy and sometimes taking meds isn't",
-  "url": "https://x.com/CryptoKaleo/status/2130762246280073680",
-  "likes": 49,
-  "retweets": 1,
-  "replies": 8,
-  "quotes": 0,
-  "impressions": 18080
+  "type": "quote",
+  "created_at": "2026-12-10T15:30:45.000Z",
+  "text": "Let’s gooooooooo\n\n$PONS is officially tradable on the Robinhood App\n\nAs expected, the Robinhood Chain team is starting to list more native assets.\n\nHmm… wonder what cat launched on PONS that’s already been added as an official Robinhood asset gets listed next 🤔🐈 https://t.co/W2kD5WBlQB https://t.co/lvdsaA7RAR",
+  "url": "https://x.com/CryptoKaleo/status/2131048985263816964",
+  "likes": 131,
+  "retweets": 16,
+  "replies": 30,
+  "quotes": 1,
+  "impressions": 18358,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131044762333417502",
+   "text": "New asset now available to trade on Robinhood Crypto.\n\n$PONS https://t.co/ZkUNuOaYL3",
+   "author": "RobinhoodApp"
+  }
  },
  {
-  "id": "2130762990832013656",
+  "id": "2131134329850130753",
   "username": "CryptoKaleo",
   "username_canon": "CryptoKaleo",
   "type": "reply",
-  "created_at": "2026-12-09T20:34:19.000Z",
-  "text": "@GT28115 been stuck in bed all day brother 😭",
-  "url": "https://x.com/CryptoKaleo/status/2130762990832013656",
-  "likes": 1,
+  "created_at": "2026-12-10T21:09:53.000Z",
+  "text": "@icebagz_ Welcome back my man",
+  "url": "https://x.com/CryptoKaleo/status/2131134329850130753",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1252,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131097461934485650",
+   "text": "I am so fucking back baby",
+   "author": "icebagz_"
+  }
+ },
+ {
+  "id": "2131156650304176362",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "original",
+  "created_at": "2026-12-10T22:38:35.000Z",
+  "text": "Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years & the top HyperLiquid builder of all time.\n\nFollow me here: https://t.co/oBG0YuPIsC\n\nHave already publicly turned $20K into $1M+ once this year. Gonna run it back w/ perps & memes on the 👻 app.\n\nand if you're new - sign up and get 10% off 3 months of trading fees w/ my code",
+  "url": "https://x.com/CryptoKaleo/status/2131156650304176362",
+  "likes": 96,
+  "retweets": 9,
+  "replies": 34,
+  "quotes": 0,
+  "impressions": 25394
+ },
+ {
+  "id": "2131156655245283719",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T22:38:36.000Z",
+  "text": "Obviously with any trades or ideas I share on the app or on here, NFA &amp; DYOR.\n\nMarket has been crazy volatile, which makes for fun trading.\n\nAnd one last fun fact - it's currently 15% off fees until Dec 13th, back to 10% after ⬇️\nhttps://t.co/t1GbmoLSAC",
+  "url": "https://x.com/CryptoKaleo/status/2131156655245283719",
+  "likes": 8,
   "retweets": 0,
   "replies": 1,
   "quotes": 0,
-  "impressions": 350,
+  "impressions": 3304,
   "referenced": {
    "type": "replied_to",
-   "id": "2130762373309034524",
-   "text": "@CryptoKaleo https://t.co/jmuMn8uGJn"
+   "id": "2131156650304176362",
+   "text": "Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years &amp; the top HyperLiquid builder of all time.\n\nFollow me here: https://t.co/t1GbmoLkL4\n\nHave already publicly turned $20K into $1M+ once this year. Gonna run it back https://t.co/Em6mORLtCI",
+   "author": "CryptoKaleo"
   }
  },
  {
-  "id": "2130763396953809402",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T20:35:56.000Z",
-  "text": "$SUI POST-QUANTUM SIGNATURES ARE OFFICIALLY LIVE ON MAINNET\n\nLET'S GOOOOOO https://t.co/NuxBY9Edmi",
-  "url": "https://x.com/CryptoKaleo/status/2130763396953809402",
-  "likes": 147,
-  "retweets": 13,
-  "replies": 11,
-  "quotes": 0,
-  "impressions": 16485,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130679748468883574",
-   "text": "Today, Sui advances its quantum readiness with post-quantum signatures now live on Sui Mainnet.\n\nSui is leading the move to post-quantum security by bringing ML-DSA-65, following NIST-standardized signature scheme recommendations, to user transactions using industry best practices implemented by the Sui core cryptography team.\n\nFor developers, please upgrade to the latest SDK version.\n\n@SlushWallet will be releasing an alpha version supporting post-quantum addresses in the coming weeks.\n\nRead more 👉 https://t.co/4wQ1Yyi32d"
-  }
- },
- {
-  "id": "2130763752857297070",
+  "id": "2131156660089438547",
   "username": "CryptoKaleo",
   "username_canon": "CryptoKaleo",
   "type": "reply",
-  "created_at": "2026-12-09T20:37:21.000Z",
-  "text": "@Spicy_Rich hmm\n\njust noise in the big picture\n\nthinking we see the thinking cat continue the V reversal straight back to all time highs soon enough",
-  "url": "https://x.com/CryptoKaleo/status/2130763752857297070",
+  "created_at": "2026-12-10T22:38:37.000Z",
+  "text": "Also planning on being a bit more active w/ positions on Phantom than I am on X.\n\nSo as bullish as I'm inclined to be, and as close as I think we are to the bottom, I'll still swing both long & short.\n\nAnd I'll try to share my theses for positions as I enter like I did for the Bitcoin short I'm in currently below:",
+  "url": "https://x.com/CryptoKaleo/status/2131156660089438547",
+  "likes": 9,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2738,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131156655245283719",
+   "text": "Obviously with any trades or ideas I share on the app or on here, NFA &amp; DYOR.\n\nMarket has been crazy volatile, which makes for fun trading.\n\nAnd one last fun fact - it's currently 15% off fees until Dec 13th, back to 10% after ⬇️\nhttps://t.co/t1GbmoLSAC",
+   "author": "CryptoKaleo"
+  }
+ },
+ {
+  "id": "2131157013224927540",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T22:40:01.000Z",
+  "text": "@Spicy_Rich @phantom thanks brotha",
+  "url": "https://x.com/CryptoKaleo/status/2131157013224927540",
   "likes": 3,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1040,
+  "impressions": 398,
   "referenced": {
    "type": "replied_to",
-   "id": "2130733488819081321",
-   "text": "$HMM flipped green. \n\nUp about 6% in the last 6 hours.\n\nSoon this will rip and we'll be back. 🫡"
+   "id": "2131156887739535780",
+   "text": "@CryptoKaleo @phantom Congrats bro! 😎",
+   "author": "Spicy_Rich"
   }
  },
  {
-  "id": "2130764791631511762",
+  "id": "2131157050696544341",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T22:40:10.000Z",
+  "text": "@basedsnipez @phantom appreciate it sir",
+  "url": "https://x.com/CryptoKaleo/status/2131157050696544341",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 381,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131156750195896493",
+   "text": "@CryptoKaleo @phantom yoo big news",
+   "author": "basedsnipez"
+  }
+ },
+ {
+  "id": "2131157599064334836",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T22:42:21.000Z",
+  "text": "@phantom up only",
+  "url": "https://x.com/CryptoKaleo/status/2131157599064334836",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 1041,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131157231844626472",
+   "text": "@CryptoKaleo send it",
+   "author": "phantom"
+  }
+ },
+ {
+  "id": "2131159091657531812",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T22:48:17.000Z",
+  "text": "@EmorLePandu @phantom appreciate it emor 🤝",
+  "url": "https://x.com/CryptoKaleo/status/2131159091657531812",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 397,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131158311689187426",
+   "text": "@CryptoKaleo @phantom Awesome work partnering with the best wallet out!! Congratulations",
+   "author": "EmorLePandu"
+  }
+ },
+ {
+  "id": "2131161346859204855",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T22:57:14.000Z",
+  "text": "@RobinhoodApp hmm",
+  "url": "https://x.com/CryptoKaleo/status/2131161346859204855",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 456,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130754359864475792",
+   "text": "hi (say it back)",
+   "author": "RobinhoodApp"
+  }
+ },
+ {
+  "id": "2131163483005731015",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-10T23:05:44.000Z",
+  "text": "@0x_KeyserSoze up only",
+  "url": "https://x.com/CryptoKaleo/status/2131163483005731015",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 708,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131162718425993702",
+   "text": "This is why we are going down https://t.co/ccKlZtng5k",
+   "author": "0x_KeyserSoze"
+  }
+ },
+ {
+  "id": "2131208522893500891",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-11T02:04:42.000Z",
+  "text": "@DaanCrypto @phantom Let’s gooo congrats man!",
+  "url": "https://x.com/CryptoKaleo/status/2131208522893500891",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 605,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130688221168230627",
+   "text": "I partnered up with @phantom.\n\nI'll be sharing some of my trades there and why I'm taking them.\n\nThe trade notes show the reasoning behind each trade. Good for you to follow along, and good for my own process to look back on and learn from.\n\nThe first 200 people that follow me on Phantom will be able to see the trades in real time. There's already live trade ideas I just entered today on there: https://t.co/hUN7uo5sO2\n\nMore slots to follow will open later.\n\nNew to Phantom? Sign up with my code \"daancrypto\" and get 10% off your trading fees for 3 months. This supports me too.\n\nPhantom has been the top Hyperliquid builder of all time generating over $60 billion in volume on there.\n\nAs always, NFA & DYOR.",
+   "author": "DaanCrypto"
+  }
+ },
+ {
+  "id": "2131208716590481758",
+  "username": "CryptoKaleo",
+  "username_canon": "CryptoKaleo",
+  "type": "reply",
+  "created_at": "2026-12-11T02:05:28.000Z",
+  "text": "@playmatejaylene @phantom Appreciate it! Good luck in the Bahamas",
+  "url": "https://x.com/CryptoKaleo/status/2131208716590481758",
+  "likes": 4,
+  "retweets": 1,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 326,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131183305064071499",
+   "text": "@CryptoKaleo @phantom Hell yeah let’s go legend!!",
+   "author": "playmatejaylene"
+  }
+ },
+ {
+  "id": "2131256834732507522",
   "username": "CryptoKaleo",
   "username_canon": "CryptoKaleo",
   "type": "retweet",
-  "created_at": "2026-12-09T20:41:28.000Z",
-  "text": "RT @gainzy222: Safe to say no other CEOs will be fudding crypto with AI bullshit\n\nCT just priced them out",
-  "url": "https://x.com/CryptoKaleo/status/2130764791631511762",
+  "created_at": "2026-12-11T05:16:40.000Z",
+  "text": "RT @CryptoKaleo: Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years &amp; th…",
+  "url": "https://x.com/CryptoKaleo/status/2131256834732507522",
   "likes": 0,
-  "retweets": 46,
+  "retweets": 9,
   "replies": 0,
   "quotes": 0,
-  "impressions": 8776,
+  "impressions": 0,
   "referenced": {
    "type": "retweeted",
-   "id": "2130592607600607331",
-   "text": "Safe to say no other CEOs will be fudding crypto with AI bullshit\n\nCT just priced them out"
-  }
- },
- {
-  "id": "2130766049461301661",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T20:46:28.000Z",
-  "text": "$NET \n\nCloudFlare is down more than 7% solely due to their CEO's arrogance.\n\nThat's ~ $3.8 BILLION that @eastdakota cost his company's shareholders (so far) today.\n\nMatthew Prince should resign immediately. https://t.co/tJSSnZumNU https://t.co/Ku5TtXwBlz",
-  "url": "https://x.com/CryptoKaleo/status/2130766049461301661",
-  "likes": 325,
-  "retweets": 21,
-  "replies": 10,
-  "quotes": 2,
-  "impressions": 21707,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130592607600607331",
-   "text": "Safe to say no other CEOs will be fudding crypto with AI bullshit\n\nCT just priced them out"
-  }
- },
- {
-  "id": "2130770605637349659",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "original",
-  "created_at": "2026-12-09T21:04:34.000Z",
-  "text": "Bitcoin reclaimed $50K and held on to it despite Fed rate hikes, and the entire crypto community is united in a way I've only seen a few times EVER after the quantum FUD.\n\nThinking we see a pretty sizable short squeeze soon.\n\nIt's time for a Santa rally.",
-  "url": "https://x.com/CryptoKaleo/status/2130770605637349659",
-  "likes": 809,
-  "retweets": 36,
-  "replies": 49,
-  "quotes": 2,
-  "impressions": 37678
- },
- {
-  "id": "2130777908545274344",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T21:33:35.000Z",
-  "text": "$SUI \n\nSui is the first major Layer 1 to activate new post-quantum signatures on mainnet since the NSA advisory was issued last week.\n\nHard to imagine the chart staying disconnected from how fast the team is shipping for much longer. https://t.co/wz4WpI4Abx https://t.co/I0V2tYsxjv",
-  "url": "https://x.com/CryptoKaleo/status/2130777908545274344",
-  "likes": 259,
-  "retweets": 30,
-  "replies": 20,
-  "quotes": 1,
-  "impressions": 21782,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130747338347966866",
-   "text": "The last week has been horrific. But there is a silver lining in all of this, and its a big one.\n\n@SuiNetwork went live with post quantum signatures today. The rest of the major chains will follow over the next few months, and the whole space will be on quantum proof rails.\n\nThe https://t.co/cveZiSuPUM"
-  }
- },
- {
-  "id": "2130778132898869442",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "reply",
-  "created_at": "2026-12-09T21:34:29.000Z",
-  "text": "@deltaxbt wow",
-  "url": "https://x.com/CryptoKaleo/status/2130778132898869442",
-  "likes": 3,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 575,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130454797853618247",
-   "text": "cloudflare ceo sold me fent when i was 12"
-  }
- },
- {
-  "id": "2130779532353311123",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "reply",
-  "created_at": "2026-12-09T21:40:03.000Z",
-  "text": "@SuiNetwork @suidevelopers Insanely bullish\n\nCould y’all help Bitcoin devs speed up their timeline too please 🙏😂",
-  "url": "https://x.com/CryptoKaleo/status/2130779532353311123",
-  "likes": 5,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 963,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130679748468883574",
-   "text": "Today, Sui advances its quantum readiness with post-quantum signatures now live on Sui Mainnet.\n\nSui is leading the move to post-quantum security by bringing ML-DSA-65, following NIST-standardized signature scheme recommendations, to user transactions using industry best practices implemented by the Sui core cryptography team.\n\nFor developers, please upgrade to the latest SDK version.\n\n@SlushWallet will be releasing an alpha version supporting post-quantum addresses in the coming weeks.\n\nRead more 👉 https://t.co/4wQ1Yyi32d"
-  }
- },
- {
-  "id": "2130799870634340819",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T23:00:52.000Z",
-  "text": "\"Mostly on BlueSky these days\" https://t.co/GpaejOdB0X https://t.co/rT2yqRQo07",
-  "url": "https://x.com/CryptoKaleo/status/2130799870634340819",
-  "likes": 135,
-  "retweets": 2,
-  "replies": 12,
-  "quotes": 1,
-  "impressions": 16207,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130658316531777660",
-   "text": "Whatever you cryptocurrency people are doing against Cloudflare, it’s poorly thought out and ill-advised."
-  }
- },
- {
-  "id": "2130809863353573390",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T23:40:34.000Z",
-  "text": "Bottom is in for $NVDA https://t.co/jnbvwYznw3",
-  "url": "https://x.com/CryptoKaleo/status/2130809863353573390",
-  "likes": 49,
-  "retweets": 1,
-  "replies": 11,
-  "quotes": 0,
-  "impressions": 13827,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130697117643502004",
-   "text": "BREAKING: Nvidia expected to meet today's quarterly filing deadline\n\n$NVDA adds $150,000,000,000 in past few hours https://t.co/kLf3JZP3B8"
-  }
- },
- {
-  "id": "2130810174260515040",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T23:41:48.000Z",
-  "text": "#Bitcoin / $BTC \n\nINITIATE THE SHORT SQUEEZE https://t.co/uG6QRzdcMC https://t.co/q1mBjB4xif",
-  "url": "https://x.com/CryptoKaleo/status/2130810174260515040",
-  "likes": 652,
-  "retweets": 57,
-  "replies": 60,
-  "quotes": 5,
-  "impressions": 50699,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130396101584756791",
-   "text": "#Bitcoin / $BTC \n\nBe more bullish https://t.co/FuccheWTGj https://t.co/YY6Xv3k8Hy"
-  }
- },
- {
-  "id": "2130813645013778828",
-  "username": "CryptoKaleo",
-  "username_canon": "CryptoKaleo",
-  "type": "quote",
-  "created_at": "2026-12-09T23:55:36.000Z",
-  "text": "I still believe Robinhood Chain is an asymmetric momentum bet for capital inflows and growth, and will lead the next leg up for the trenches.\n\nMight be an unpopular opinion, but most things are when they're early.\n\nOnly a matter of time before we see charts like $HMM that have https://t.co/8xYD4wnESY https://t.co/bAhY5pcY4a",
-  "url": "https://x.com/CryptoKaleo/status/2130813645013778828",
-  "likes": 62,
-  "retweets": 3,
-  "replies": 19,
-  "quotes": 2,
-  "impressions": 14484,
-  "referenced": {
-   "type": "quoted",
-   "id": "2129027205552324799",
-   "text": "COMFY https://t.co/9mpNkYFb14"
+   "id": "2131156650304176362",
+   "text": "Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years &amp; the top HyperLiquid builder of all time.\n\nFollow me here: https://t.co/t1GbmoLkL4\n\nHave already publicly turned $20K into $1M+ once this year. Gonna run it back https://t.co/Em6mORLtCI",
+   "author": "CryptoKaleo"
   }
  }
 ]

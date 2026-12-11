@@ -1,21 +1,44 @@
-# @bon_g — посты за 2026-12-10
+# @bon_g — посты за 2026-12-11
 
-Всего: 2
+Всего: 5
 
-## 2026-12-09 21:15 UTC · ответ
+## 2026-12-10 18:51 UTC · пост
 
-@ShytoshiKusama another one
+90% of my trades on pumpfun over the last 48 hours were perps
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 925  
-https://x.com/bon_g/status/2130773271901778242
+my latest callout paid me $1333
 
-## 2026-12-10 02:14 UTC · пост
+30% of the $1M daily rewards pool went to perps traders
 
-Marseille are a different beast at home
+all you gotta do is lock the fuck in https://t.co/6GmODBXtFM
 
-Backing them to beat Celta Vigo today
+❤ 64 · 🔁 6 · 💬 27 · цитат 0 · просмотров 6743  
+https://x.com/bon_g/status/2131099619648057398
 
-2.42 looks great here https://t.co/DczOrQ3CCw
+## 2026-12-10 18:52 UTC · ответ
 
-❤ 35 · 🔁 0 · 💬 17 · цитат 0 · просмотров 3283  
-https://x.com/bon_g/status/2130848553316794584
+@Pumpfun lock in
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 84  
+https://x.com/bon_g/status/2131099782001184818
+
+## 2026-12-10 18:57 UTC · ответ
+
+@GlitchyMagic_ huge
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
+https://x.com/bon_g/status/2131101127064141946
+
+## 2026-12-10 18:59 UTC · ответ
+
+@huseyin1tekin w pumpfun
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/bon_g/status/2131101448343597300
+
+## 2026-12-10 22:08 UTC · ответ
+
+@a1lon9 just start calling 💥
+
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 594  
+https://x.com/bon_g/status/2131149098699096557

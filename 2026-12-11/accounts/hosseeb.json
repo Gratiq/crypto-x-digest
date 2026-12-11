@@ -1,0 +1,96 @@
+[
+ {
+  "id": "2130928501012464036",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T07:32:00.000Z",
+  "text": "RT @iampaulgrewal: A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject i…",
+  "url": "https://x.com/hosseeb/status/2130928501012464036",
+  "likes": 0,
+  "retweets": 355,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1831,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130764266005209487",
+   "text": "A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject is poetry, politics, or open weight models.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131056215296008268",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T15:59:29.000Z",
+  "text": "RT @avax: BREAKING: Clear Street to use Avalanche to instantly settle trades on the upcoming NYSE-affiliated tokenized securities platform…",
+  "url": "https://x.com/hosseeb/status/2131056215296008268",
+  "likes": 0,
+  "retweets": 239,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1433,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131027633622139048",
+   "text": "BREAKING: Clear Street to use Avalanche to instantly settle trades on the upcoming NYSE-affiliated tokenized securities platform\n\nThe U.S. clearing firm, which clears approximately $10 trillion annually, is building its settlement ledger using Avalanche technology, enabling the https://t.co/OQcuFVIiwA",
+   "author": null
+  }
+ },
+ {
+  "id": "2131112279810977869",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "original",
+  "created_at": "2026-12-10T19:42:16.000Z",
+  "text": "With the TRACE Act on the floor of Congress, a generational fight is about to begin about the rights of Americans to use AI freely.\n\nIn light of that, fantastic video by @LawofCodeFM on how First Amendment protections apply to AI models. \n\nThey walk through the history of how free speech interacted with new technologies, from the printing press => dangerous physics => encryption => burning DVDs => and now to AI models. \n\nTake an hour this weekend and educate yourself👇\n\nhttps://t.co/WkUldoJEth",
+  "url": "https://x.com/hosseeb/status/2131112279810977869",
+  "likes": 59,
+  "retweets": 10,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 10028
+ },
+ {
+  "id": "2131122568346403094",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-10T20:23:09.000Z",
+  "text": "RT @benhylak: agent issues are getting a lot harder to detect. and scarier too!\n\ntoday we’re announcing the first real-time, unsupervised i…",
+  "url": "https://x.com/hosseeb/status/2131122568346403094",
+  "likes": 0,
+  "retweets": 29,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1464,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131097929310171316",
+   "text": "agent issues are getting a lot harder to detect. and scarier too!\n\ntoday we’re announcing the first real-time, unsupervised issue detection system. @raindrop_ai  detects most issues within 15 minutes.\n\nwe hand-painted a launch video, narrated by yours truly, to explain https://t.co/o6GyM59iXc",
+   "author": null
+  }
+ },
+ {
+  "id": "2131175821503311975",
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-10T23:54:45.000Z",
+  "text": "@JacobRobinsonJD @LawofCodeFM 🫡",
+  "url": "https://x.com/hosseeb/status/2131175821503311975",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 152,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131141589938713015",
+   "text": "@hosseeb @LawofCodeFM Appreciate you sharing this @hosseeb!",
+   "author": "JacobRobinsonJD"
+  }
+ }
+]

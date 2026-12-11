@@ -1,129 +1,230 @@
-# @0xSammy — посты за 2026-12-10
+# @0xSammy — посты за 2026-12-11
 
-Всего: 16
+Всего: 28
 
-## 2026-12-09 08:26 UTC · ответ
+## 2026-12-10 09:25 UTC · ответ
 
-@waleswoosh Happy hump day
+@KobeissiLetter 7 figs / day
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 281  
-https://x.com/0xSammy/status/2130579820983812531
+Insane
 
-## 2026-12-09 08:40 UTC · ответ
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 764  
+https://x.com/0xSammy/status/2130957054747807801
 
-@saintniko He got me for full dharoks
+## 2026-12-10 11:07 UTC · цитата
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 581  
-https://x.com/0xSammy/status/2130583282702274933
+The repercussions of this could be severe! 
 
-## 2026-12-09 10:23 UTC · ответ
+Hargreaves Lansdown has allegedly had a data breach… imagine having your home address listed next to your account balance 
 
-@Eli5defi https://t.co/bVhwslKj0S
+This would be prime for nefarious actors, offering up a list for criminals to cherry pick their next victims https://t.co/VIbDRrvAkv
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 178  
-https://x.com/0xSammy/status/2130609200497631246
+❤ 64 · 🔁 2 · 💬 5 · цитат 0 · просмотров 11998  
+https://x.com/0xSammy/status/2130982781140488199
 
-## 2026-12-09 10:35 UTC · цитата
+## 2026-12-10 12:36 UTC · ответ
 
-“The enemy of my enemy is my friend” 
+@iMithrandir_ Amen
 
-- (Kautilya, ca. 300 B.C.E.)
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 449  
+https://x.com/0xSammy/status/2131005077263634681
 
-Cryptonians being united by the same cause is unmatched in any other industry https://t.co/RPi8cEO221
+## 2026-12-10 12:36 UTC · ответ
 
-❤ 53 · 🔁 2 · 💬 11 · цитат 0 · просмотров 5271  
-https://x.com/0xSammy/status/2130612378182042047
+@punk6529 It’s gonna become a public good whether governments try regulate or not imo
 
-## 2026-12-09 10:49 UTC · ответ
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 571  
+https://x.com/0xSammy/status/2131005234184946076
 
-@gghostbo4 yeah nobody likes this sub optimal fiat stuff
+## 2026-12-10 12:41 UTC · репост
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
-https://x.com/0xSammy/status/2130615705598927176
+RT @markjeffrey: The reason why open weight / open source AI is such a big deal: It's killing off OpenAI and Anthropic usage. 
 
-## 2026-12-09 10:57 UTC · цитата
+This is REA…
 
-Very detailed insights below:
+❤ 0 · 🔁 814 · 💬 0 · цитат 0 · просмотров 3164  
+https://x.com/0xSammy/status/2131006446783393928
 
-https://t.co/49TDG0mjAn
+## 2026-12-10 16:07 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 697  
-https://x.com/0xSammy/status/2130617868408811673
+RT @SubnetSummerTAO: Understanding Bittensor's growth requires looking beyond emissions.
 
-## 2026-12-09 10:59 UTC · ответ
+Which subnets are attracting paying customers? Ho…
 
-@chooserich i think it's prince
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 2876  
+https://x.com/0xSammy/status/2131058332924555506
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 409  
-https://x.com/0xSammy/status/2130618281237049504
+## 2026-12-10 16:52 UTC · репост
 
-## 2026-12-09 11:20 UTC · цитата
+RT @binji_x: This stuff is what will kick off the great crypto renaissance. 
 
-The UX feedback providers are out in force: https://t.co/HK3XSHVzBp https://t.co/iurP6o8XO3
+You laughed at decentralization. Do you see it now?
 
-❤ 21 · 🔁 0 · 💬 3 · цитат 1 · просмотров 4888  
-https://x.com/0xSammy/status/2130623547995574613
+❤ 0 · 🔁 51 · 💬 0 · цитат 0 · просмотров 2745  
+https://x.com/0xSammy/status/2131069665422299169
 
-## 2026-12-09 11:22 UTC · цитата
+## 2026-12-10 17:37 UTC · репост
 
-@inversebrah have a read squire, very interesting feedback
+RT @KhalaResearch: Read the full report here
+https://t.co/pYvfPDw4js
 
-https://t.co/W4TjxznEuR https://t.co/w8xW3CpsRY
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 2732  
+https://x.com/0xSammy/status/2131080828902072442
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 301  
-https://x.com/0xSammy/status/2130624044667974037
+## 2026-12-10 18:58 UTC · ответ
 
-## 2026-12-09 11:25 UTC · ответ
+@__Talley__ @whop Love to see it Talley
 
-@waleswoosh @MEXC isnt that to compensate for the additional regulatory risk?
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 159  
+https://x.com/0xSammy/status/2131101379892830480
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 266  
-https://x.com/0xSammy/status/2130624899576397996
+## 2026-12-10 18:59 UTC · репост
 
-## 2026-12-09 12:07 UTC · ответ
+RT @SubnetSummerT: Spent the last few weeks working with @KhalaResearch on this one.
 
-@Maziiiarkrm CEO has always hated Bitcoin 😅
+The standout for me: buybacks hit 15% of net new TAO…
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 181  
-https://x.com/0xSammy/status/2130635469683577234
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 2697  
+https://x.com/0xSammy/status/2131101478055985288
 
-## 2026-12-09 13:10 UTC · репост
+## 2026-12-10 18:59 UTC · ответ
 
-RT @ProudAp3: I'm hearing things about cloudflare. Do not ignore this. Do not underestimate it. Yes, there was a briefing on something. Yes…
+@SubnetSummerT @KhalaResearch @SubnetSummerTAO 🙏
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2954  
-https://x.com/0xSammy/status/2130651368277049406
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 155  
+https://x.com/0xSammy/status/2131101514521313668
 
-## 2026-12-09 13:11 UTC · репост
+## 2026-12-10 19:20 UTC · ответ
 
-RT @dom_kwok: JUST IN: Google officially ends the quantum FUD. 
+@Legendaryy We are gonna be digging bunkers to fill our servers
 
-google's most advanced quantum chip today has only 105 qubits. 
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 236  
+https://x.com/0xSammy/status/2131106843858555154
 
-a practic…
+## 2026-12-10 20:21 UTC · цитата
 
-❤ 0 · 🔁 867 · 💬 0 · цитат 0 · просмотров 3071  
-https://x.com/0xSammy/status/2130651655742042181
+Bittensor (TAO) subnets recorded $14.1M in onchain buybacks + Gamma payments across January–November
 
-## 2026-12-09 17:46 UTC · репост
+~$3.1M came in November alone, equivalent to 15% of net new $TAO that month
 
-RT @MoonOverlord: Bitcoin dumped -$50,000 because of a hypothetical computer that could maybe exist a few years from now that isnt even real
+> 2/3rds came from ONE subnet, Lium
 
-❤ 0 · 🔁 32 · 💬 0 · цитат 0 · просмотров 2645  
-https://x.com/0xSammy/status/2130720806695231507
+For me, the next milestone is more subnets consistently covering their miner emissions through customer-funded buybacks
 
-## 2026-12-09 23:19 UTC · ответ
+That’s where this gets interesting for token holders: paying customers creating recurring demand for the token
 
-@inversebrah surely someone else is writing on behalf of clav
+Our latest @KhalaResearch report digs into the numbers, the protocol changes + seven subnets at different stages of proving this
 
-this is too CT niche knowledge
+❤ 64 · 🔁 10 · 💬 8 · цитат 0 · просмотров 5824  
+https://x.com/0xSammy/status/2131122137838846189
 
-❤ 12 · 🔁 0 · 💬 0 · цитат 0 · просмотров 616  
-https://x.com/0xSammy/status/2130804645723549830
+## 2026-12-10 20:23 UTC · ответ
 
-## 2026-12-09 23:24 UTC · ответ
+Direct link to our "State of Bittensor" report:
 
-@heywiktor most mortgages are 30+ years
+https://t.co/AOEYQwcFrk
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 272  
-https://x.com/0xSammy/status/2130805924272967909
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 570  
+https://x.com/0xSammy/status/2131122535056171266
+
+## 2026-12-10 20:39 UTC · ответ
+
+@Polymarket imagine all the counterfeit passport replicas all over the world
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1914  
+https://x.com/0xSammy/status/2131126726155469193
+
+## 2026-12-10 20:40 UTC · цитата
+
+Open weight models are free speech https://t.co/tYB6SMKDLY
+
+❤ 54 · 🔁 8 · 💬 4 · цитат 5 · просмотров 6508  
+https://x.com/0xSammy/status/2131126812055077073
+
+## 2026-12-10 20:48 UTC · репост
+
+RT @DAHHEADBOY: Open weight models are free speech
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2672  
+https://x.com/0xSammy/status/2131129001725026809
+
+## 2026-12-10 20:56 UTC · ответ
+
+@WazzCrypto It’s over
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 316  
+https://x.com/0xSammy/status/2131130959903002872
+
+## 2026-12-10 21:15 UTC · репост
+
+RT @interpt_co: Open weight models are free speech
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 2449  
+https://x.com/0xSammy/status/2131135819737944210
+
+## 2026-12-10 21:15 UTC · репост
+
+RT @theblockinator: Open weight models are free speech
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 2653  
+https://x.com/0xSammy/status/2131135840080237003
+
+## 2026-12-10 21:16 UTC · ответ
+
+@lordyonx 😂😭
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 166  
+https://x.com/0xSammy/status/2131135912239153182
+
+## 2026-12-10 21:20 UTC · ответ
+
+@punk6529 Any perks for being the first person in a hex to run a validator?
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 560  
+https://x.com/0xSammy/status/2131136875746271594
+
+## 2026-12-10 21:31 UTC · репост
+
+RT @0xWideBack: Open weight models are free speech
+
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 2622  
+https://x.com/0xSammy/status/2131139761591271895
+
+## 2026-12-10 21:58 UTC · репост
+
+RT @0xSammy: Bittensor (TAO) subnets recorded $14.1M in onchain buybacks + Gamma payments across January–November
+
+~$3.1M came in November…
+
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2131146463996710965
+
+## 2026-12-10 22:32 UTC · ответ
+
+@Pentosh1 You too pentoshi, enjoy the family time
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1194  
+https://x.com/0xSammy/status/2131155239126606307
+
+## 2026-12-11 00:00 UTC · ответ
+
+@boldleonidas Profit after tax? Them tax boys lurve a crypto boyyyy
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 869  
+https://x.com/0xSammy/status/2131177194521305455
+
+## 2026-12-11 00:29 UTC · ответ
+
+@DimkatG Yep
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
+https://x.com/0xSammy/status/2131184496204562513
+
+## 2026-12-11 00:29 UTC · репост
+
+RT @KhalaResearch: More Bittensor subnets are putting revenue back into their own tokens
+
+Buybacks hit 15% of net new TAO in November, more…
+
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 2284  
+https://x.com/0xSammy/status/2131184586138771770

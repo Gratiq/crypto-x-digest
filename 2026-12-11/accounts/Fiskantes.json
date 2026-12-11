@@ -1,0 +1,122 @@
+[
+ {
+  "id": "2130931052386398447",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-10T07:42:08.000Z",
+  "text": "@danrobinson If they seemed more worried, would it help?",
+  "url": "https://x.com/Fiskantes/status/2130931052386398447",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 706,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130900343391478140",
+   "text": "I don’t really understand why most VCs don’t seem worried about AI safety and RSI\n\nOne common characteristic of great VCs is the ability to reason about counterintuitive exponentials (like COVID) \n\nAnd yet many seem to dramatically underestimate the power of a superexponential",
+   "author": "danrobinson"
+  }
+ },
+ {
+  "id": "2130973660722700646",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-10T10:31:26.000Z",
+  "text": "@mattigags Bullish Polkadot",
+  "url": "https://x.com/Fiskantes/status/2130973660722700646",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 465,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130965176560275606",
+   "text": "Credible neutrality and the separation of state and money are a major technological breakthrough.\n\nTrustless transacting creates a superior medium of exchange and store of value.\n\nThis will be civilization-defining.",
+   "author": "mattigags"
+  }
+ },
+ {
+  "id": "2130978196288053451",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-10T10:49:28.000Z",
+  "text": "RT @RyanWatkins_: It really feels like we’re about to pull forward years of technical progress across every major blockchain.\n\nFears of AI…",
+  "url": "https://x.com/Fiskantes/status/2130978196288053451",
+  "likes": 0,
+  "retweets": 42,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 616,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130879731515916421",
+   "text": "It really feels like we’re about to pull forward years of technical progress across every major blockchain.\n\nFears of AI cryptanalysis have lit a fire under the industry unlike anything we’ve seen in a long time.\n\nSo in a strange twist of fate, we’re now going full throttle",
+   "author": null
+  }
+ },
+ {
+  "id": "2131003829651202059",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-10T12:31:19.000Z",
+  "text": "@51mson he looks very unbothered by quantum risk, p(doom) and rate hikes",
+  "url": "https://x.com/Fiskantes/status/2131003829651202059",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 53,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131001679697039680",
+   "text": "@Fiskantes \n\nI think I found the guy soft on linkedin\n\nhe appears to be doing fine (selling vegetable crates or something)\n\n(yes ct has become so boring that I’m scrolling linkedin for entertainment) https://t.co/oZVSgooNpk https://t.co/kQzNYtutMF",
+   "author": "51mson"
+  }
+ },
+ {
+  "id": "2131004354186596609",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "reply",
+  "created_at": "2026-12-10T12:33:24.000Z",
+  "text": "Tfw people engage with your shitpost like its a serious academic hypothesis https://t.co/aWeJfOE2ue",
+  "url": "https://x.com/Fiskantes/status/2131004354186596609",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 659,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130792363479974228",
+   "text": "Study hyperstition\n\nIf AI ends us all, I believe sci-fi writers and directors who produced content about AI ending us all are partially to blame\n\nTheir works are permanently ingrained in the training datasets and could prod the AI to reenact them \n\nAlso there is an alarming lack https://t.co/fwimE2xLDP",
+   "author": "Fiskantes"
+  }
+ },
+ {
+  "id": "2131074487768465778",
+  "username": "Fiskantes",
+  "username_canon": "Fiskantes",
+  "type": "retweet",
+  "created_at": "2026-12-10T17:12:05.000Z",
+  "text": "RT @nic_carter: In hindsight, the idea that a massive, complex software project needed to “ossify” was so stupid it makes my head spin",
+  "url": "https://x.com/Fiskantes/status/2131074487768465778",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 502,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131059892186390909",
+   "text": "In hindsight, the idea that a massive, complex software project needed to “ossify” was so stupid it makes my head spin",
+   "author": "nic_carter"
+  }
+ }
+]

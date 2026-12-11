@@ -1,35 +1,96 @@
 [
  {
-  "id": "2130773271901778242",
+  "id": "2131099619648057398",
+  "username": "bon_g",
+  "username_canon": "bon_g",
+  "type": "original",
+  "created_at": "2026-12-10T18:51:57.000Z",
+  "text": "90% of my trades on pumpfun over the last 48 hours were perps\n\nmy latest callout paid me $1333\n\n30% of the $1M daily rewards pool went to perps traders\n\nall you gotta do is lock the fuck in https://t.co/6GmODBXtFM",
+  "url": "https://x.com/bon_g/status/2131099619648057398",
+  "likes": 64,
+  "retweets": 6,
+  "replies": 27,
+  "quotes": 0,
+  "impressions": 6743
+ },
+ {
+  "id": "2131099782001184818",
   "username": "bon_g",
   "username_canon": "bon_g",
   "type": "reply",
-  "created_at": "2026-12-09T21:15:10.000Z",
-  "text": "@ShytoshiKusama another one",
-  "url": "https://x.com/bon_g/status/2130773271901778242",
+  "created_at": "2026-12-10T18:52:36.000Z",
+  "text": "@Pumpfun lock in",
+  "url": "https://x.com/bon_g/status/2131099782001184818",
   "likes": 1,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 925,
+  "impressions": 84,
   "referenced": {
    "type": "replied_to",
-   "id": "2130772670275067923",
-   "text": "LONG READ BUT IMPORTANT:\n\nThis year was a reset for me and quite difficult like it was for many of you. First, spiritually, as many of you witnessed so I praise the most High God. Second, in work and plans. Taking all the knowledge from my mistakes and armed with SI, how can I"
+   "id": "2131064853251158095",
+   "text": "The $1,000,000 Christmas Comp is LIVE 🎄🏆\n\nUse up to $10k to compete for $1,000,000 in prizes. The Top 30 eligible traders with the highest spot PnL by Christmas Eve take it home.\n\nFree to enter. No whale games, no restarts 👇 https://t.co/AayVMO6qjb",
+   "author": "Pumpfun"
   }
  },
  {
-  "id": "2130848553316794584",
+  "id": "2131101127064141946",
   "username": "bon_g",
   "username_canon": "bon_g",
-  "type": "original",
-  "created_at": "2026-12-10T02:14:19.000Z",
-  "text": "Marseille are a different beast at home\n\nBacking them to beat Celta Vigo today\n\n2.42 looks great here https://t.co/DczOrQ3CCw",
-  "url": "https://x.com/bon_g/status/2130848553316794584",
-  "likes": 35,
+  "type": "reply",
+  "created_at": "2026-12-10T18:57:57.000Z",
+  "text": "@GlitchyMagic_ huge",
+  "url": "https://x.com/bon_g/status/2131101127064141946",
+  "likes": 0,
   "retweets": 0,
-  "replies": 17,
+  "replies": 1,
   "quotes": 0,
-  "impressions": 3283
+  "impressions": 87,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131100517753557073",
+   "text": "@bon_g Perps taking 30% of the pool is a lot",
+   "author": "GlitchyMagic_"
+  }
+ },
+ {
+  "id": "2131101448343597300",
+  "username": "bon_g",
+  "username_canon": "bon_g",
+  "type": "reply",
+  "created_at": "2026-12-10T18:59:13.000Z",
+  "text": "@huseyin1tekin w pumpfun",
+  "url": "https://x.com/bon_g/status/2131101448343597300",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 95,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131100471083274545",
+   "text": "@bon_g win",
+   "author": "huseyin1tekin"
+  }
+ },
+ {
+  "id": "2131149098699096557",
+  "username": "bon_g",
+  "username_canon": "bon_g",
+  "type": "reply",
+  "created_at": "2026-12-10T22:08:34.000Z",
+  "text": "@a1lon9 just start calling 💥",
+  "url": "https://x.com/bon_g/status/2131149098699096557",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 594,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131146902490280300",
+   "text": "https://t.co/NFmFcss4ju",
+   "author": "a1lon9"
+  }
  }
 ]

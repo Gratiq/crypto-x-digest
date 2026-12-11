@@ -1,194 +1,154 @@
-# @DefiIgnas — посты за 2026-12-10
+# @DefiIgnas — посты за 2026-12-11
 
-Всего: 19
+Всего: 17
 
-## 2026-12-09 10:11 UTC · пост
+## 2026-12-10 09:46 UTC · цитата
 
-Hard to like crypto when an average crypto holder is down bad over 5 year period. 
+@TokenBrice exactly!
 
-If not totally wiped out with leverage, hacks, and fell into memecoin KOL shills.
+https://t.co/Z7TnYfQAbg
 
-BTC is up by measly +15% while boring SPX 55%.
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 364  
+https://x.com/DefiIgnas/status/2130962456017310184
 
-Worse, ETH and SOL are down by ~65% and other actively shilled tokens are REKT
+## 2026-12-10 11:24 UTC · пост
 
-Crypto sold a vision of economic freedom by updating tradfi system.
+Uniswap is doing 90% of Coinbase volume (30d).
 
-Sure, we did bring some freedom with stablecoins and self-custody to a group of users. 
+and 26% more than Kraken.
 
-But most of the upside went to Circle, Tether and other major players.
+Without wash trading that is so common &amp; cheap on CEXs*, Uniswap would probably be 5th.
 
-However the sub-message of "economic freedom" was that YOU would get rich.
+*seriously, who uses Bullish? https://t.co/pSP6b4lLdS
 
-Early crypto natives indeed got rich but if you joined crypto after the DeFi summer, you're at best case scenario flat.
+❤ 198 · 🔁 12 · 💬 49 · цитат 4 · просмотров 18537  
+https://x.com/DefiIgnas/status/2130987048454779308
 
-So seeing this abysmal price performance why would anyone new join crypto now?
+## 2026-12-10 11:27 UTC · цитата
 
-And add to the list existential threat of AI/quantum hacks?
+Great post on Bullish scam
 
-I think to join crypto now, one needs to be extremely smart and educated on multiple risk factors.
+"Adjusted Transaction Revenue blends fees with unrealized gains, with core transaction revenue ~$2M against ~$158M ATR, implying ~5000x multiple, plus consistent negative operating cash flow."
 
-I can't recommend it to a total novice: I'd first tell them to put 100 USDC and survive 365 days with the balance intact while learning how all this stuff works.
+https://t.co/QzO3QU9ssy
 
-But perhaps it's just a nature of investment? 
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1900  
+https://x.com/DefiIgnas/status/2130987647967400437
 
-Where only a minority of active traders can be profitable while the rest is exit liquidity.
+## 2026-12-10 11:28 UTC · ответ
 
-In this case crypto's vision could be "the best global casino & entertainment industry" you can get.
+This post was supposed to be on Uniswap but block one - bullish- scam is so poisonous, it hurts.
 
-❤ 226 · 🔁 8 · 💬 75 · цитат 1 · просмотров 21167  
-https://x.com/DefiIgnas/status/2130606287851262320
+- Volume spikes that diverged from Binance, Coinbase, Kraken and Bybit.
+- Low or zero trading fees, which make generating artificial volume cheaper.
+- Relationships between shareholders, trading customers and Bullish's own liquidity operations.
 
-## 2026-12-09 10:28 UTC · ответ
+"Bullish also gives a plausible explanation for its volumes: in March 2026, it said professional market makers, quantitative firms and algorithmic funds accounted for 98% of February activity"
 
-@JoestarCrypto so gambling industry. not gonna be a big industry then
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1479  
+https://x.com/DefiIgnas/status/2130988133009211587
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 237  
-https://x.com/DefiIgnas/status/2130610450756669480
+## 2026-12-10 11:37 UTC · ответ
 
-## 2026-12-09 10:37 UTC · пост
+@0xNairolf Scam to launder EOS token sale money? whatever...
 
-.@solana, it's time to get Coingecko stop using Cloudflare trash.
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 488  
+https://x.com/DefiIgnas/status/2130990243771994584
 
-First, their CEO hates our industry.
+## 2026-12-10 11:45 UTC · ответ
 
-Secondly, captchas are annoying. Not even CMC use them. https://t.co/8a6QsnjKCu
+@MustStopMurad what is your thesis for eth to do better than btc?
 
-❤ 463 · 🔁 15 · 💬 36 · цитат 2 · просмотров 18242  
-https://x.com/DefiIgnas/status/2130612689546145832
+❤ 6 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2367  
+https://x.com/DefiIgnas/status/2130992183188578658
 
-## 2026-12-09 10:39 UTC · цитата
+## 2026-12-10 14:33 UTC · пост
 
-@solana oh it's a movement now
+It's Dec 10 and I haven't seen a single crypto prediction for 2027 on X
 
-https://t.co/cwX5kVcEPp
+This shit is unpredictable and we finally gave up.
 
-❤ 40 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1915  
-https://x.com/DefiIgnas/status/2130613399537008836
+❤ 226 · 🔁 6 · 💬 64 · цитат 7 · просмотров 13746  
+https://x.com/DefiIgnas/status/2131034455003300103
 
-## 2026-12-09 10:52 UTC · ответ
+## 2026-12-10 14:36 UTC · ответ
 
-@ape_rture @solana no competitor to use?
+@Deebs_DeFi hey legend
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 139  
-https://x.com/DefiIgnas/status/2130616654635950479
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 346  
+https://x.com/DefiIgnas/status/2131035432494288936
 
-## 2026-12-09 10:57 UTC · ответ
+## 2026-12-10 14:54 UTC · ответ
 
-@Fiskantes oh yeah... my bad
+@saintniko insane. this included memecoin period so volumes are higher right?
 
-so it makes everything even worse https://t.co/zoak2qJX6N
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 296  
+https://x.com/DefiIgnas/status/2131039906646622618
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 463  
-https://x.com/DefiIgnas/status/2130617907101274311
+## 2026-12-10 15:18 UTC · ответ
 
-## 2026-12-09 11:15 UTC · ответ
+@jormpt Rock it!
 
-@ape_rture @solana so why doesnt CMC require Captcha for me? never asked me
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 266  
+https://x.com/DefiIgnas/status/2131045840928272773
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 145  
-https://x.com/DefiIgnas/status/2130622295396033000
+## 2026-12-10 16:13 UTC · ответ
 
-## 2026-12-09 11:29 UTC · пост
+@uttam_singhk @Alchemy share to me too
 
-Last time I had fun onchain was during meme/tokenized stock pairing period 3-4 months ago.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 237  
+https://x.com/DefiIgnas/status/2131059740985987154
 
-Barely touched my wallets since then.
+## 2026-12-10 17:30 UTC · ответ
 
-Volumes are down 90% yet surprisingly still do ~$100m in daily vol. Not bad.
+@Artem_Oak give spoiler: high conviction prediction?
 
-More surprising is the TVL which still stable at $140M.
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 228  
+https://x.com/DefiIgnas/status/2131079035761393842
 
-Wonder why they stayed onchain? 
+## 2026-12-10 17:50 UTC · цитата
 
-My guess is that LPing stocks is still profitable:
+@Cbb0fe point 3 I made here too:
 
-You can still get double to triple digits APR on current volumes. 
+Instead of tradfi buying our bags, we buy tradfi bags. But onchain.
 
-Of course, IL will reduce those final ROIs.
+Instead of buying SOL or ETH dip, degens buy NVDA dips.
 
-❤ 69 · 🔁 3 · 💬 33 · цитат 0 · просмотров 8953  
-https://x.com/DefiIgnas/status/2130625958201733241
+https://t.co/8Y5ttYRCFS
 
-## 2026-12-09 11:30 UTC · ответ
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1533  
+https://x.com/DefiIgnas/status/2131084222802588081
 
-sample of LP yields https://t.co/C57stCR496
+## 2026-12-10 21:52 UTC · ответ
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1399  
-https://x.com/DefiIgnas/status/2130626070827393440
+@crypto_linn so optimistic...?
 
-## 2026-12-09 12:45 UTC · пост
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 405  
+https://x.com/DefiIgnas/status/2131144970333774071
 
-Why is it so hard to sell the top but so easy to sell the bottom?
+## 2026-12-11 07:01 UTC · цитата
 
-Fml
+So my BTC was vulnerable on Ledger but I had no idea it was. 
 
-❤ 181 · 🔁 3 · 💬 64 · цитат 0 · просмотров 14828  
-https://x.com/DefiIgnas/status/2130644914018922792
+(i was very actively trading ordinals)
 
-## 2026-12-09 13:43 UTC · ответ
+My fear, FUD infected mind makes me wonder what is currently vulnerable but I have no idea. https://t.co/qrUYhiUoEx
 
-@Cryptoyieldinfo Superomptimist didnt do well over 5 years
+❤ 33 · 🔁 0 · 💬 14 · цитат 1 · просмотров 3134  
+https://x.com/DefiIgnas/status/2131283229273432289
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 386  
-https://x.com/DefiIgnas/status/2130659478609723852
+## 2026-12-11 07:15 UTC · ответ
 
-## 2026-12-09 13:43 UTC · ответ
+@BambouClub You couldnt do it with Ordinals.
 
-@lurkaroundfind V reverse confirmed
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 52  
+https://x.com/DefiIgnas/status/2131286699317854242
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 282  
-https://x.com/DefiIgnas/status/2130659538902634661
+## 2026-12-11 07:23 UTC · ответ
 
-## 2026-12-09 13:43 UTC · ответ
+To be fair it was my Ordinals ledger i used. 
 
-@monosarin Profit..? Haha
+Props to @xverse for actively discouraging using main holding ledger for Ordinals. This saved me
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 317  
-https://x.com/DefiIgnas/status/2130659597883171041
-
-## 2026-12-09 13:43 UTC · ответ
-
-@web3_lord I’m their exit liquidity
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 316  
-https://x.com/DefiIgnas/status/2130659642594492639
-
-## 2026-12-09 14:13 UTC · ответ
-
-@dan_deadhead Man that is so true
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 400  
-https://x.com/DefiIgnas/status/2130667254102597698
-
-## 2026-12-09 14:48 UTC · ответ
-
-@CryptoCapo_ I'm with you on the boat Capo. The cope boat :(
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1213  
-https://x.com/DefiIgnas/status/2130675915076341789
-
-## 2026-12-09 14:56 UTC · ответ
-
-@TrustlessState what selling ETH does to a man
-
-❤ 32 · 🔁 0 · 💬 1 · цитат 0 · просмотров 995  
-https://x.com/DefiIgnas/status/2130677880896004157
-
-## 2026-12-09 16:43 UTC · ответ
-
-@_jhunsaker Check spx over the years. 
-
-Up only
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 377  
-https://x.com/DefiIgnas/status/2130704789851803968
-
-## 2026-12-09 17:30 UTC · ответ
-
-@Pickle_cRypto man.. this trend has been growing since 2020 lol
-
-a bit late to the trade sir
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 499  
-https://x.com/DefiIgnas/status/2130716657941442675
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/DefiIgnas/status/2131288786071884048

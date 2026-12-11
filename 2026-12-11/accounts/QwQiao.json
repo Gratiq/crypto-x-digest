@@ -1,0 +1,36 @@
+[
+ {
+  "id": "2131022399017451732",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-12-10T13:45:07.000Z",
+  "text": "in a way this whole ecc drama reminds me of covid in that people are incapable of reasoning about exponentials.\n\n\"we still got 85 bits of security. it takes $100b and 200 years to crack one key, we're fine.\"\n\nbut each bit shaved off the attack *halves* that! every ten 10 bits = 1000x.\n\n10 more bits: $100m and 10 weeks.\n 20 bits: $100k and under 2 hours.\n\nand cryptography history is one long story of successive bits getting shaved after the first breakthrough.\n\n(fwiw, my base case is we have night time to migrate. but the lack of urgency and outright denial from some folks is mind boggling a this point.)",
+  "url": "https://x.com/QwQiao/status/2131022399017451732",
+  "likes": 271,
+  "retweets": 12,
+  "replies": 25,
+  "quotes": 8,
+  "impressions": 24354
+ },
+ {
+  "id": "2131071119855849508",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "retweet",
+  "created_at": "2026-12-10T16:58:43.000Z",
+  "text": "RT @alliance: @convex is now an Alliance Partner.\n\nConvex is the reactive backend platform that keeps up with you and your agents.\n\nAllianc…",
+  "url": "https://x.com/QwQiao/status/2131071119855849508",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1819,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131070522020474892",
+   "text": "@convex is now an Alliance Partner.\n\nConvex is the reactive backend platform that keeps up with you and your agents.\n\nAlliance Alumni get a Convex Business account with up to $150k in savings over 2 years. https://t.co/zwNrGlwtWc",
+   "author": null
+  }
+ }
+]

@@ -1,77 +1,36 @@
 [
  {
-  "id": "2130649460707315819",
+  "id": "2131022399017451732",
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "original",
-  "created_at": "2026-12-09T13:03:11.000Z",
-  "text": "zcash devs 16 years ahead of the game https://t.co/lB8nsrdhdM",
-  "url": "https://x.com/QwQiao/status/2130649460707315819",
-  "likes": 465,
-  "retweets": 79,
-  "replies": 24,
-  "quotes": 9,
-  "impressions": 32260
+  "created_at": "2026-12-10T13:45:07.000Z",
+  "text": "in a way this whole ecc drama reminds me of covid in that people are incapable of reasoning about exponentials.\n\n\"we still got 85 bits of security. it takes $100b and 200 years to crack one key, we're fine.\"\n\nbut each bit shaved off the attack *halves* that! every ten 10 bits = 1000x.\n\n10 more bits: $100m and 10 weeks.\n 20 bits: $100k and under 2 hours.\n\nand cryptography history is one long story of successive bits getting shaved after the first breakthrough.\n\n(fwiw, my base case is we have night time to migrate. but the lack of urgency and outright denial from some folks is mind boggling a this point.)",
+  "url": "https://x.com/QwQiao/status/2131022399017451732",
+  "likes": 271,
+  "retweets": 12,
+  "replies": 25,
+  "quotes": 8,
+  "impressions": 24354
  },
  {
-  "id": "2130723812572549610",
+  "id": "2131071119855849508",
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "retweet",
-  "created_at": "2026-12-09T17:58:38.000Z",
-  "text": "RT @alliance: Firecrawl (@firecrawl) is now an Alliance Partner.\n\nFirecrawl is the knowledge infrastructure to make your agents smarter. It…",
-  "url": "https://x.com/QwQiao/status/2130723812572549610",
+  "created_at": "2026-12-10T16:58:43.000Z",
+  "text": "RT @alliance: @convex is now an Alliance Partner.\n\nConvex is the reactive backend platform that keeps up with you and your agents.\n\nAllianc…",
+  "url": "https://x.com/QwQiao/status/2131071119855849508",
   "likes": 0,
   "retweets": 2,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1820,
+  "impressions": 1819,
   "referenced": {
    "type": "retweeted",
-   "id": "2130723344253141239",
-   "text": "Firecrawl (@firecrawl) is now an Alliance Partner.\n\nFirecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, its library of everything else. Over 1.5 million users build with it.\n\nAlliance Alumni get 2.5x https://t.co/bOCaeHxIaz"
+   "id": "2131070522020474892",
+   "text": "@convex is now an Alliance Partner.\n\nConvex is the reactive backend platform that keeps up with you and your agents.\n\nAlliance Alumni get a Convex Business account with up to $150k in savings over 2 years. https://t.co/zwNrGlwtWc",
+   "author": null
   }
- },
- {
-  "id": "2130726745816863123",
-  "username": "QwQiao",
-  "username_canon": "QwQiao",
-  "type": "original",
-  "created_at": "2026-12-09T18:10:17.000Z",
-  "text": "btc +7%\nnet -7%",
-  "url": "https://x.com/QwQiao/status/2130726745816863123",
-  "likes": 3,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2614
- },
- {
-  "id": "2130726916810482113",
-  "username": "QwQiao",
-  "username_canon": "QwQiao",
-  "type": "original",
-  "created_at": "2026-12-09T18:10:58.000Z",
-  "text": "bitcoin +7%\ncloudflare -7%",
-  "url": "https://x.com/QwQiao/status/2130726916810482113",
-  "likes": 405,
-  "retweets": 14,
-  "replies": 12,
-  "quotes": 8,
-  "impressions": 13606
- },
- {
-  "id": "2130835723452666295",
-  "username": "QwQiao",
-  "username_canon": "QwQiao",
-  "type": "original",
-  "created_at": "2026-12-10T01:23:20.000Z",
-  "text": "given \n\n- its recent pivot to sov\n- institutional acceptance\n- and crypto-agility \n\nthere may be a compelling bull case for eth for the first time in 5 years",
-  "url": "https://x.com/QwQiao/status/2130835723452666295",
-  "likes": 410,
-  "retweets": 25,
-  "replies": 36,
-  "quotes": 4,
-  "impressions": 27143
  }
 ]

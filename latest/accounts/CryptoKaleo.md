@@ -1,139 +1,122 @@
-# @CryptoKaleo — посты за 2026-12-10
+# @CryptoKaleo — посты за 2026-12-11
 
 Всего: 14
 
-## 2026-12-09 20:31 UTC · пост
+## 2026-12-10 15:30 UTC · цитата
 
-GOOD MORNING BULLS
+Let’s gooooooooo
 
-Been knocked out with a migraine since last night
+$PONS is officially tradable on the Robinhood App
 
-Finally starting to feel a bit better after getting the right meds
+As expected, the Robinhood Chain team is starting to list more native assets.
 
-UNFORTUNATE THING is that when I caught up on the charts, I noticed the market shot up with the migraine and started to move down again as soon as I started to feel a bit better
+Hmm… wonder what cat launched on PONS that’s already been added as an official Robinhood asset gets listed next 🤔🐈 https://t.co/W2kD5WBlQB https://t.co/lvdsaA7RAR
 
-Moral of the story is - sometimes unplugging for a bit is healthy and sometimes taking meds isn't
+❤ 131 · 🔁 16 · 💬 30 · цитат 1 · просмотров 18358  
+https://x.com/CryptoKaleo/status/2131048985263816964
 
-❤ 49 · 🔁 1 · 💬 8 · цитат 0 · просмотров 18080  
-https://x.com/CryptoKaleo/status/2130762246280073680
+## 2026-12-10 21:09 UTC · ответ
 
-## 2026-12-09 20:34 UTC · ответ
+@icebagz_ Welcome back my man
 
-@GT28115 been stuck in bed all day brother 😭
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1252  
+https://x.com/CryptoKaleo/status/2131134329850130753
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 350  
-https://x.com/CryptoKaleo/status/2130762990832013656
+## 2026-12-10 22:38 UTC · пост
 
-## 2026-12-09 20:35 UTC · цитата
+Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years & the top HyperLiquid builder of all time.
 
-$SUI POST-QUANTUM SIGNATURES ARE OFFICIALLY LIVE ON MAINNET
+Follow me here: https://t.co/oBG0YuPIsC
 
-LET'S GOOOOOO https://t.co/NuxBY9Edmi
+Have already publicly turned $20K into $1M+ once this year. Gonna run it back w/ perps & memes on the 👻 app.
 
-❤ 147 · 🔁 13 · 💬 11 · цитат 0 · просмотров 16485  
-https://x.com/CryptoKaleo/status/2130763396953809402
+and if you're new - sign up and get 10% off 3 months of trading fees w/ my code
 
-## 2026-12-09 20:37 UTC · ответ
+❤ 96 · 🔁 9 · 💬 34 · цитат 0 · просмотров 25394  
+https://x.com/CryptoKaleo/status/2131156650304176362
 
-@Spicy_Rich hmm
+## 2026-12-10 22:38 UTC · ответ
 
-just noise in the big picture
+Obviously with any trades or ideas I share on the app or on here, NFA &amp; DYOR.
 
-thinking we see the thinking cat continue the V reversal straight back to all time highs soon enough
+Market has been crazy volatile, which makes for fun trading.
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1040  
-https://x.com/CryptoKaleo/status/2130763752857297070
+And one last fun fact - it's currently 15% off fees until Dec 13th, back to 10% after ⬇️
+https://t.co/t1GbmoLSAC
 
-## 2026-12-09 20:41 UTC · репост
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3304  
+https://x.com/CryptoKaleo/status/2131156655245283719
 
-RT @gainzy222: Safe to say no other CEOs will be fudding crypto with AI bullshit
+## 2026-12-10 22:38 UTC · ответ
 
-CT just priced them out
+Also planning on being a bit more active w/ positions on Phantom than I am on X.
 
-❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 8776  
-https://x.com/CryptoKaleo/status/2130764791631511762
+So as bullish as I'm inclined to be, and as close as I think we are to the bottom, I'll still swing both long & short.
 
-## 2026-12-09 20:46 UTC · цитата
+And I'll try to share my theses for positions as I enter like I did for the Bitcoin short I'm in currently below:
 
-$NET 
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2738  
+https://x.com/CryptoKaleo/status/2131156660089438547
 
-CloudFlare is down more than 7% solely due to their CEO's arrogance.
+## 2026-12-10 22:40 UTC · ответ
 
-That's ~ $3.8 BILLION that @eastdakota cost his company's shareholders (so far) today.
+@Spicy_Rich @phantom thanks brotha
 
-Matthew Prince should resign immediately. https://t.co/tJSSnZumNU https://t.co/Ku5TtXwBlz
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 398  
+https://x.com/CryptoKaleo/status/2131157013224927540
 
-❤ 325 · 🔁 21 · 💬 10 · цитат 2 · просмотров 21707  
-https://x.com/CryptoKaleo/status/2130766049461301661
+## 2026-12-10 22:40 UTC · ответ
 
-## 2026-12-09 21:04 UTC · пост
+@basedsnipez @phantom appreciate it sir
 
-Bitcoin reclaimed $50K and held on to it despite Fed rate hikes, and the entire crypto community is united in a way I've only seen a few times EVER after the quantum FUD.
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 381  
+https://x.com/CryptoKaleo/status/2131157050696544341
 
-Thinking we see a pretty sizable short squeeze soon.
+## 2026-12-10 22:42 UTC · ответ
 
-It's time for a Santa rally.
+@phantom up only
 
-❤ 809 · 🔁 36 · 💬 49 · цитат 2 · просмотров 37678  
-https://x.com/CryptoKaleo/status/2130770605637349659
+❤ 4 · 🔁 0 · 💬 0 · цитат 1 · просмотров 1041  
+https://x.com/CryptoKaleo/status/2131157599064334836
 
-## 2026-12-09 21:33 UTC · цитата
+## 2026-12-10 22:48 UTC · ответ
 
-$SUI 
+@EmorLePandu @phantom appreciate it emor 🤝
 
-Sui is the first major Layer 1 to activate new post-quantum signatures on mainnet since the NSA advisory was issued last week.
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 397  
+https://x.com/CryptoKaleo/status/2131159091657531812
 
-Hard to imagine the chart staying disconnected from how fast the team is shipping for much longer. https://t.co/wz4WpI4Abx https://t.co/I0V2tYsxjv
+## 2026-12-10 22:57 UTC · ответ
 
-❤ 259 · 🔁 30 · 💬 20 · цитат 1 · просмотров 21782  
-https://x.com/CryptoKaleo/status/2130777908545274344
+@RobinhoodApp hmm
 
-## 2026-12-09 21:34 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 456  
+https://x.com/CryptoKaleo/status/2131161346859204855
 
-@deltaxbt wow
+## 2026-12-10 23:05 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 575  
-https://x.com/CryptoKaleo/status/2130778132898869442
+@0x_KeyserSoze up only
 
-## 2026-12-09 21:40 UTC · ответ
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 708  
+https://x.com/CryptoKaleo/status/2131163483005731015
 
-@SuiNetwork @suidevelopers Insanely bullish
+## 2026-12-11 02:04 UTC · ответ
 
-Could y’all help Bitcoin devs speed up their timeline too please 🙏😂
+@DaanCrypto @phantom Let’s gooo congrats man!
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 963  
-https://x.com/CryptoKaleo/status/2130779532353311123
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 605  
+https://x.com/CryptoKaleo/status/2131208522893500891
 
-## 2026-12-09 23:00 UTC · цитата
+## 2026-12-11 02:05 UTC · ответ
 
-"Mostly on BlueSky these days" https://t.co/GpaejOdB0X https://t.co/rT2yqRQo07
+@playmatejaylene @phantom Appreciate it! Good luck in the Bahamas
 
-❤ 135 · 🔁 2 · 💬 12 · цитат 1 · просмотров 16207  
-https://x.com/CryptoKaleo/status/2130799870634340819
+❤ 4 · 🔁 1 · 💬 4 · цитат 0 · просмотров 326  
+https://x.com/CryptoKaleo/status/2131208716590481758
 
-## 2026-12-09 23:40 UTC · цитата
+## 2026-12-11 05:16 UTC · репост
 
-Bottom is in for $NVDA https://t.co/jnbvwYznw3
+RT @CryptoKaleo: Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years &amp; th…
 
-❤ 49 · 🔁 1 · 💬 11 · цитат 0 · просмотров 13827  
-https://x.com/CryptoKaleo/status/2130809863353573390
-
-## 2026-12-09 23:41 UTC · цитата
-
-#Bitcoin / $BTC 
-
-INITIATE THE SHORT SQUEEZE https://t.co/uG6QRzdcMC https://t.co/q1mBjB4xif
-
-❤ 652 · 🔁 57 · 💬 60 · цитат 5 · просмотров 50699  
-https://x.com/CryptoKaleo/status/2130810174260515040
-
-## 2026-12-09 23:55 UTC · цитата
-
-I still believe Robinhood Chain is an asymmetric momentum bet for capital inflows and growth, and will lead the next leg up for the trenches.
-
-Might be an unpopular opinion, but most things are when they're early.
-
-Only a matter of time before we see charts like $HMM that have https://t.co/8xYD4wnESY https://t.co/bAhY5pcY4a
-
-❤ 62 · 🔁 3 · 💬 19 · цитат 2 · просмотров 14484  
-https://x.com/CryptoKaleo/status/2130813645013778828
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoKaleo/status/2131256834732507522

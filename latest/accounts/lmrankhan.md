@@ -1,13 +1,10 @@
-# @lmrankhan — посты за 2026-12-10
+# @lmrankhan — посты за 2026-12-11
 
 Всего: 1
 
-## 2026-12-09 17:17 UTC · репост
+## 2026-12-11 01:41 UTC · ответ
 
-RT @sidroopdaska: Introducing Familiar-1: a 27B model that matches GPT-Live, without delegation.
+@ljin18 agree
 
-- Full-duplex speech
-- On par with GPT-Li…
-
-❤ 0 · 🔁 134 · 💬 0 · цитат 0 · просмотров 702  
-https://x.com/lmrankhan/status/2130713357787541699
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 375  
+https://x.com/lmrankhan/status/2131202761790533803

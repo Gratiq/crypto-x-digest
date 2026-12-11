@@ -1,48 +1,32 @@
-# @QwQiao — посты за 2026-12-10
+# @QwQiao — посты за 2026-12-11
 
-Всего: 5
+Всего: 2
 
-## 2026-12-09 13:03 UTC · пост
+## 2026-12-10 13:45 UTC · пост
 
-zcash devs 16 years ahead of the game https://t.co/lB8nsrdhdM
+in a way this whole ecc drama reminds me of covid in that people are incapable of reasoning about exponentials.
 
-❤ 465 · 🔁 79 · 💬 24 · цитат 9 · просмотров 32260  
-https://x.com/QwQiao/status/2130649460707315819
+"we still got 85 bits of security. it takes $100b and 200 years to crack one key, we're fine."
 
-## 2026-12-09 17:58 UTC · репост
+but each bit shaved off the attack *halves* that! every ten 10 bits = 1000x.
 
-RT @alliance: Firecrawl (@firecrawl) is now an Alliance Partner.
+10 more bits: $100m and 10 weeks.
+ 20 bits: $100k and under 2 hours.
 
-Firecrawl is the knowledge infrastructure to make your agents smarter. It…
+and cryptography history is one long story of successive bits getting shaved after the first breakthrough.
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1820  
-https://x.com/QwQiao/status/2130723812572549610
+(fwiw, my base case is we have night time to migrate. but the lack of urgency and outright denial from some folks is mind boggling a this point.)
 
-## 2026-12-09 18:10 UTC · пост
+❤ 271 · 🔁 12 · 💬 25 · цитат 8 · просмотров 24354  
+https://x.com/QwQiao/status/2131022399017451732
 
-btc +7%
-net -7%
+## 2026-12-10 16:58 UTC · репост
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2614  
-https://x.com/QwQiao/status/2130726745816863123
+RT @alliance: @convex is now an Alliance Partner.
 
-## 2026-12-09 18:10 UTC · пост
+Convex is the reactive backend platform that keeps up with you and your agents.
 
-bitcoin +7%
-cloudflare -7%
+Allianc…
 
-❤ 405 · 🔁 14 · 💬 12 · цитат 8 · просмотров 13606  
-https://x.com/QwQiao/status/2130726916810482113
-
-## 2026-12-10 01:23 UTC · пост
-
-given 
-
-- its recent pivot to sov
-- institutional acceptance
-- and crypto-agility 
-
-there may be a compelling bull case for eth for the first time in 5 years
-
-❤ 410 · 🔁 25 · 💬 36 · цитат 4 · просмотров 27143  
-https://x.com/QwQiao/status/2130835723452666295
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1819  
+https://x.com/QwQiao/status/2131071119855849508

@@ -1,83 +1,93 @@
-# @Route2FI — посты за 2026-12-10
+# @Route2FI — посты за 2026-12-11
 
-Всего: 7
+Всего: 10
 
-## 2026-12-09 17:13 UTC · пост
+## 2026-12-10 08:40 UTC · пост
 
-Bear markets are where you learn what you actually believe in. Bull markets show you whether you were right.
+Hawkish Fed, as expected. The Fed hiked to 4-4.25% and signaled more hikes in 2027. $BTC is sitting around $48k now, and it is hard for me to see a quick V when money keeps getting more expensive.
 
-❤ 306 · 🔁 1 · 💬 4 · цитат 0 · просмотров 19247  
-https://x.com/Route2FI/status/2130712375070232674
+❤ 74 · 🔁 2 · 💬 21 · цитат 2 · просмотров 12043  
+https://x.com/Route2FI/status/2130945688217235712
 
-## 2026-12-09 17:55 UTC · пост
+## 2026-12-10 08:47 UTC · ответ
 
-Trying a long on the Nasdaq 100 ahead of today’s FOMC meeting. IMO, the hike is already priced in, so if there are no surprises, it should do well.
-You can follow my trades in real time on @phantom Trade Notes: https://t.co/jcRSwe5YQ2
+@BoubaniOfficial real
 
-There you write why you’re in a trade on the position page, and your followers see the reasoning, not just the ticker.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 330  
+https://x.com/Route2FI/status/2130947427905523963
 
-Sharing the reasoning is also where Trader Rewards comes in, if someone makes an eligible trade that gets credited to you, you can get rewards. They’re splitting $50,000 a day till Dec 21 among people whose shared trades others follow.
+## 2026-12-10 15:09 UTC · пост
 
-For context on the scale: Phantom has routed over $60B in trading volume through Hyperliquid, making it the #1 builder by cumulative volume.
+Took a long on Nadaq 100 yesterday. Was a bet that the rate increase was already priced in. The position ended in profit, as seen here: https://t.co/jcRSwe5YQ2
 
-NFA & DYOR, anon.
+Turns out some of you followed this trade on @phantom, and I just got my first share of the $50K daily Trader Rewards bonus pool (see screenshot).
 
-❤ 350 · 🔁 0 · 💬 5 · цитат 0 · просмотров 36560  
-https://x.com/Route2FI/status/2130722903960244263
+Not a bad start IMO.
 
-## 2026-12-09 20:20 UTC · цитата
+If you're trading on Phantom, it might be worth adding some Trade Notes to your positions. If others trade based on your ideas, you could get a daily share too
 
-The @kastxyz KPU claim went live today. Tbh, I think an equity-linked path might be the smarter play in this market.
+NFA & DYOR.
 
-The sector tokens are crushed. ETHFI is down >90% with a cancelled $50M buyback. Plasma (which I’m a big fan of) is facing blowback for the market.
+❤ 133 · 🔁 2 · 💬 8 · цитат 0 · просмотров 22461  
+https://x.com/Route2FI/status/2131043741322396118
 
-KAST is trying real equity instead:
+## 2026-12-10 15:42 UTC · ответ
 
-- 120k shares (>5% of the company) in an SPV backing KPUs
+@jumperapp LFG
 
-- $ value still displays in-app
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 910  
+https://x.com/Route2FI/status/2131052027069468703
 
-- Non-transferable for now, with future buybacks mentioned
+## 2026-12-10 15:46 UTC · ответ
 
-Already they are backed by Sequoia and QED, with another raise rumored. 
+@StarPlatinum_ Shouldn't @clavicular be here? kek
 
-Whether they pay by buying back SPV shares or you actually own the shares, it's interesting. It could be the first airdrop that actually goes up since UNI and HYPE.
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 586  
+https://x.com/Route2FI/status/2131053001322426810
 
-❤ 321 · 🔁 8 · 💬 15 · цитат 1 · просмотров 32608  
-https://x.com/Route2FI/status/2130759557844472119
+## 2026-12-10 16:33 UTC · пост
 
-## 2026-12-09 20:52 UTC · ответ
+What I like about Twitter is that it brings together many like-minded people with "unrealistic dreams" that are hard to find IRL. Their dreams aren't really unrealistic, but most people believe they are. Reading the thoughts of outliers forces you to think bigger.
 
-@cobie @clavicular Cobie handing over the baton to Clavicular was not on my bingo card @inversebrah
+❤ 205 · 🔁 4 · 💬 11 · цитат 0 · просмотров 20076  
+https://x.com/Route2FI/status/2131064886872383827
 
-❤ 53 · 🔁 0 · 💬 5 · цитат 0 · просмотров 3110  
-https://x.com/Route2FI/status/2130767647222669771
+## 2026-12-10 18:44 UTC · ответ
 
-## 2026-12-09 20:55 UTC · ответ
+@PhilOnChain @phantom 🔥
 
-@Satovinci @KASTxyz they're vague about this but it sounds like they're going to offer a buyout on the shares upon the next round
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
+https://x.com/Route2FI/status/2131097750469017806
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 216  
-https://x.com/Route2FI/status/2130768442634449078
+## 2026-12-10 19:07 UTC · цитата
 
-## 2026-12-09 21:29 UTC · ответ
+Options are one of the biggest markets in tradfi, but only 0.58% of crypto options volume happened onchain in 2025.
 
-@AlbertAnaBoss @KASTxyz A few hundred. hbu
+IMO that's one of the most underbuilt corners of DeFi rn.
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 183  
-https://x.com/Route2FI/status/2130776964613161044
+@layerv_official is trying to change that. It's an onchain options venue with an order book and RFQ, but the products are built around outcomes instead of greeks:
 
-## 2026-12-09 21:33 UTC · цитата
+-Protected Leverage: high leverage with no liquidation risk, time-bounded, with a perps-like UI
+-Premium Markets: earn yield on your assets by picking a strategy and getting the premium upfront
+-Vaults for curator-managed yield, plus a trading terminal and API access for institutions
 
-This is a pretty interesting batch of pre-IPO markets because they’re really three separate macro bets.
+Most people don't want to learn options tbh. They want yield on their assets, leverage or protection, and that's the angle here. It will launch on Arbitrum and BNB Chain, with a waitlist open for the beta!
 
-Perplexity = AI replacing traditional search.
+❤ 345 · 🔁 1 · 💬 15 · цитат 0 · просмотров 33545  
+https://x.com/Route2FI/status/2131103487798768061
 
-Cognition = software engineering becoming increasingly autonomous.
+## 2026-12-10 22:33 UTC · ответ
 
-Anduril = defense spending shifting toward software, drones and autonomy.
+@DeFi_Dad @layerv_official I think January? Need to check this closer.
 
-All three are still private, but now retail can actually get in before the IPO.
+Awesome 💪
 
-❤ 122 · 🔁 2 · 💬 4 · цитат 0 · просмотров 31569  
-https://x.com/Route2FI/status/2130777766349922462
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 192  
+https://x.com/Route2FI/status/2131155457800798701
+
+## 2026-12-11 05:16 UTC · ответ
+
+@phantom 🌟🌟🌟🌟🌟
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
+https://x.com/Route2FI/status/2131256745972432960

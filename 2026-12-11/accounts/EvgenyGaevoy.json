@@ -1,0 +1,22 @@
+[
+ {
+  "id": "2131037994044002796",
+  "username": "EvgenyGaevoy",
+  "username_canon": "EvgenyGaevoy",
+  "type": "retweet",
+  "created_at": "2026-12-10T14:47:05.000Z",
+  "text": "RT @HeidyKhlaaf: \"This sounds alarming, but—as a cryptographer—I want you to know that it’s not.\" Media consistently cites few individuals…",
+  "url": "https://x.com/EvgenyGaevoy/status/2131037994044002796",
+  "likes": 0,
+  "retweets": 77,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1306,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131021470243430447",
+   "text": "\"This sounds alarming, but—as a cryptographer—I want you to know that it’s not.\" Media consistently cites few individuals from the same AI in-group about unsubstantiated apocalyptic warnings, yet dismisses domain experts who challenge these claims. Glad to see this from Schneier. https://t.co/QXjBvVQ3pq",
+   "author": null
+  }
+ }
+]

@@ -1,0 +1,1930 @@
+[
+ {
+  "id": "2131022196638437625",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T13:44:18.000Z",
+  "text": "RT @ArthurB: A note on the sudden deprecation of cryptographic primitives. It's going to be fine; the problem is similar to the Y2K bug in…",
+  "url": "https://x.com/toly/status/2131022196638437625",
+  "likes": 0,
+  "retweets": 9,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13612,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130981441869672840",
+   "text": "A note on the sudden deprecation of cryptographic primitives. It's going to be fine; the problem is similar to the Y2K bug in that it'll take a lot of engineering effort to upgrade many systems, but it'll get done. The only open question was whether the Bitcoin community would",
+   "author": null
+  }
+ },
+ {
+  "id": "2131022505280471226",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T13:45:32.000Z",
+  "text": "Duh.  Jevons paradox https://t.co/PfhaVxrTvc",
+  "url": "https://x.com/toly/status/2131022505280471226",
+  "likes": 49,
+  "retweets": 5,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 23583,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130987326515855569",
+   "text": "US INFERENCE PROVIDERS TAKE 96 CENTS OF EVERY DOLLAR SPENT ON CHINESE OPEN-WEIGHT MODELS.\n\nJust a year ago, most open-weight model inference on Vercel’s AI Gateway was served by Chinese labs' own APIs.\n\nBy November 2026, that share has collapsed to just 3%, while US providers https://t.co/TfNkhVNKwl",
+   "author": null
+  }
+ },
+ {
+  "id": "2131022853957128302",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T13:46:55.000Z",
+  "text": "RT @solana: Solana wallet data is now live on CoinGecko API\n\nBuilders already using it can extend their products to Solana, powering wallet…",
+  "url": "https://x.com/toly/status/2131022853957128302",
+  "likes": 0,
+  "retweets": 72,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 8775,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131018100745371981",
+   "text": "Solana wallet data is now live on CoinGecko API\n\nBuilders already using it can extend their products to Solana, powering wallet interfaces, portfolio tracking, smart money analysis and more https://t.co/2x0TyEzo6T",
+   "author": "solana"
+  }
+ },
+ {
+  "id": "2131023508654412144",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T13:49:31.000Z",
+  "text": "👑👑👑 https://t.co/KzfoMQ8a9E",
+  "url": "https://x.com/toly/status/2131023508654412144",
+  "likes": 84,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 20780,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131009176340144351",
+   "text": "JUST IN: Open interest on @Solana based @PhoenixTrade perps jumped $21M yesterday, its biggest daily increase since launch, hitting a new all-time high of $125M. https://t.co/cDHvNqP4r3",
+   "author": null
+  }
+ },
+ {
+  "id": "2131027440835453264",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T14:05:09.000Z",
+  "text": "@nic_carter @ArthurB Markets are shaky because the fed is raising rates.  Any bad news shakes out some investor who sees the risk free rate as a good enough option.",
+  "url": "https://x.com/toly/status/2131027440835453264",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2385,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131024304490041564",
+   "text": "@ArthurB @toly Do you have any guesses on the nature of the break",
+   "author": "nic_carter"
+  }
+ },
+ {
+  "id": "2131029417971654699",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T14:13:00.000Z",
+  "text": "RT @MichaelLevin: Open weight models are free speech",
+  "url": "https://x.com/toly/status/2131029417971654699",
+  "likes": 0,
+  "retweets": 1451,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 14089,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130830636852416577",
+   "text": "Open weight models are free speech",
+   "author": "MichaelLevin"
+  }
+ },
+ {
+  "id": "2131029642748506368",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T14:13:54.000Z",
+  "text": "@MichaelLevin It’s going to take a lot of work to make them admit this.  1st amendment is the refuge of the desperate 😭😭😭",
+  "url": "https://x.com/toly/status/2131029642748506368",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2898,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130830636852416577",
+   "text": "Open weight models are free speech",
+   "author": "MichaelLevin"
+  }
+ },
+ {
+  "id": "2131031408345063753",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T14:20:55.000Z",
+  "text": "RT @julien_c: do not outlaw matrix multiplication 🙏",
+  "url": "https://x.com/toly/status/2131031408345063753",
+  "likes": 0,
+  "retweets": 247,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13548,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130960084457095341",
+   "text": "do not outlaw matrix multiplication 🙏",
+   "author": null
+  }
+ },
+ {
+  "id": "2131032369176150422",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T14:24:44.000Z",
+  "text": "@mel_sol1 @DrNickA Fear is a great management tool to align cross functional synergies",
+  "url": "https://x.com/toly/status/2131032369176150422",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1769,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130839927860449691",
+   "text": "@toly @DrNickA So we panicked for nothing?",
+   "author": "mel_sol1"
+  }
+ },
+ {
+  "id": "2131033318481367458",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T14:28:30.000Z",
+  "text": "@johnlilic @solana @anza_xyz We don’t need to aggregate them.  Just dump them all 2 all as data.  Backend data is cheap, aka shreds are cheap.",
+  "url": "https://x.com/toly/status/2131033318481367458",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2503,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130953320575672802",
+   "text": "I love Solana too &amp; have investments in the ecosystem so I have a vested interest. The signature initiative is great but we need more specifics about validator consensus. By that I mean how will we aggregate the bigger signatures? A few key questions @solana @anza_xyz @toly:\n\n• https://t.co/66C8Lo2hmx",
+   "author": "johnlilic"
+  }
+ },
+ {
+  "id": "2131033770719605105",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T14:30:18.000Z",
+  "text": "RT @leapxyz: Skip the noise. Get the why.\n\nLeap opens on Home: a daily feed of curated stories behind what's moving across the markets.\n\nRe…",
+  "url": "https://x.com/toly/status/2131033770719605105",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13391,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131026745839014047",
+   "text": "Skip the noise. Get the why.\n\nLeap opens on Home: a daily feed of curated stories behind what's moving across the markets.\n\nRead, go deep, and form your view.\n\nMore from @aliquotchris at Breakpoint 2026. https://t.co/j78GFjPWvE",
+   "author": null
+  }
+ },
+ {
+  "id": "2131038021101457691",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T14:47:11.000Z",
+  "text": "RT @DavidSacks: People in tech love debating their p(doom).\n\nThey hardly ever discuss p(Orwell).\n\nHysteria about the former makes the latte…",
+  "url": "https://x.com/toly/status/2131038021101457691",
+  "likes": 0,
+  "retweets": 901,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12808,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131036907215990871",
+   "text": "People in tech love debating their p(doom).\n\nThey hardly ever discuss p(Orwell).\n\nHysteria about the former makes the latter much more likely.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131038765988909545",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T14:50:09.000Z",
+  "text": "RT @deanmlittle: @johnlilic @solana @anza_xyz @toly When ed25519 breaks, we turn it off and let then migrate with STARKs https://t.co/NqiMH…",
+  "url": "https://x.com/toly/status/2131038765988909545",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13629,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131009508793348211",
+   "text": "@johnlilic @solana @anza_xyz @toly When ed25519 breaks, we turn it off and let then migrate with STARKs https://t.co/NqiMHQHHrq",
+   "author": null
+  }
+ },
+ {
+  "id": "2131039388960423974",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T14:52:37.000Z",
+  "text": "@redacted_j @qkniep Just wait a hot minute for @multisig to land their pqc support. Should be coming in weeks.",
+  "url": "https://x.com/toly/status/2131039388960423974",
+  "likes": 19,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 6022,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131037899634491792",
+   "text": "@qkniep Thanks for pointing this out!",
+   "author": "redacted_j"
+  }
+ },
+ {
+  "id": "2131039532619534503",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T14:53:12.000Z",
+  "text": "@PospisilAdam @johnlilic @solana @anza_xyz :)",
+  "url": "https://x.com/toly/status/2131039532619534503",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1933,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131039457126277239",
+   "text": "@toly @johnlilic @solana @anza_xyz what would be your proposal for finality proofs for non-voting validators and reward calculation? dump all the votes into every block?",
+   "author": "PospisilAdam"
+  }
+ },
+ {
+  "id": "2131042203657236601",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T15:03:48.000Z",
+  "text": "RT @iampaulgrewal: A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject i…",
+  "url": "https://x.com/toly/status/2131042203657236601",
+  "likes": 0,
+  "retweets": 355,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13189,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130764266005209487",
+   "text": "A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject is poetry, politics, or open weight models.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131053427170197633",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T15:48:24.000Z",
+  "text": "RT @dhkleung: STARKraft is @blueshift's take on post-quantum key migration on Solana.\n\nYour wallet seed stays private thanks to zero-knowle…",
+  "url": "https://x.com/toly/status/2131053427170197633",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13228,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131047374936322211",
+   "text": "STARKraft is @blueshift's take on post-quantum key migration on Solana.\n\nYour wallet seed stays private thanks to zero-knowledge proof.\n\nGive it a spin! https://t.co/vxcWbOibV7",
+   "author": null
+  }
+ },
+ {
+  "id": "2131058234182307843",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T16:07:30.000Z",
+  "text": "Prove it https://t.co/I6A6Afne8Y",
+  "url": "https://x.com/toly/status/2131058234182307843",
+  "likes": 131,
+  "retweets": 20,
+  "replies": 28,
+  "quotes": 5,
+  "impressions": 24007,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131051025029321203",
+   "text": "Introducing Lean Directory proof bounties (beta)\n\nThe Lean Directory fund now pays for proofs. Each bounty is one property of a Solana program, written as a Lean theorem. Prove it and the reward goes to your Solana address over x402.\n\nWhat gets proved\n\n• Programs listed on https://t.co/T7EIgNOwSX",
+   "author": null
+  }
+ },
+ {
+  "id": "2131065047023821249",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T16:34:35.000Z",
+  "text": "My biggest fear is if a North Korean cyber terrier detonated a dirty cyber bomb over the Internet, and took down millions of profiles, the blow back against terriers would be terrible. https://t.co/S4PLDMTAVG",
+  "url": "https://x.com/toly/status/2131065047023821249",
+  "likes": 32,
+  "retweets": 5,
+  "replies": 1,
+  "quotes": 2,
+  "impressions": 27968,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131058400046076173",
+   "text": "Thank you, @Jason - someone needs to stand up for the rights of cyberterrorists to weaponize AI models built by Iran and North Korea!! https://t.co/ag4QXGfHxt",
+   "author": "jonfavs"
+  }
+ },
+ {
+  "id": "2131065928641343885",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T16:38:05.000Z",
+  "text": "RT @deanmlittle: In January 2025, we outlined how hash-based commitment schemes will allow users to recover Ed25519 wallets on Q-day. Today…",
+  "url": "https://x.com/toly/status/2131065928641343885",
+  "likes": 0,
+  "retweets": 23,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13167,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131062091285196976",
+   "text": "In January 2025, we outlined how hash-based commitment schemes will allow users to recover Ed25519 wallets on Q-day. Today, we introduce STARKraft: A STARK verifier enabling post-quantum zero-knowledge proof of wallet ownership. Now live on Solana Devnet. https://t.co/NqiMHQHHrq",
+   "author": null
+  }
+ },
+ {
+  "id": "2131066506956173821",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T16:40:23.000Z",
+  "text": "@PospisilAdam @johnlilic @solana @anza_xyz Oh no. 1.2 mb!",
+  "url": "https://x.com/toly/status/2131066506956173821",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1813,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131066166365823473",
+   "text": "@toly @johnlilic @solana @anza_xyz maybe not a precise calc, but besides the sig itself, each vote needs its ots pubkey and the merkle path to the on-chain root",
+   "author": "PospisilAdam"
+  }
+ },
+ {
+  "id": "2131068977233432932",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T16:50:12.000Z",
+  "text": "@jonfavs @Jason Ban Arabic numerals!",
+  "url": "https://x.com/toly/status/2131068977233432932",
+  "likes": 36,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3701,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131058400046076173",
+   "text": "Thank you, @Jason - someone needs to stand up for the rights of cyberterrorists to weaponize AI models built by Iran and North Korea!! https://t.co/ag4QXGfHxt",
+   "author": "jonfavs"
+  }
+ },
+ {
+  "id": "2131070220425220418",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T16:55:08.000Z",
+  "text": "👑👑👑 https://t.co/T2EFX6zC90",
+  "url": "https://x.com/toly/status/2131070220425220418",
+  "likes": 29,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 17677,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131035965372391485",
+   "text": "DATA: Open interest on @PhoenixTrade, a perps exchange built on @Solana, hit a record $125M.\n\nIt jumped $21M on December 9, the biggest one-day gain since launch, and has roughly tripled in a month. https://t.co/9RYoEjB0f0",
+   "author": null
+  }
+ },
+ {
+  "id": "2131071703837196630",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T17:01:02.000Z",
+  "text": "@mikemaccana @augustesirois I got lean proofs to be 3x of code size with a bunch of abstractions over the svm.  https://t.co/ZVGAbJOjpg",
+  "url": "https://x.com/toly/status/2131071703837196630",
+  "likes": 9,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 2328,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131058800757006681",
+   "text": "Oh hey @augustesirois ❤️\n\nLEAN proofs coming to Quicknode's Solana Program Examples repo. https://t.co/x8gR12fx7p",
+   "author": "mikemaccana"
+  }
+ },
+ {
+  "id": "2131072610738041040",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T17:04:38.000Z",
+  "text": "@PospisilAdam @johnlilic @solana @anza_xyz Less cryptography the better.  Let validators register two Sphincs keys, a big and a small one and use the small one by default and rotate as needed",
+  "url": "https://x.com/toly/status/2131072610738041040",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1712,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131072293342199937",
+   "text": "@toly @johnlilic @solana @anza_xyz manageable, sure. though a stark in each block as the external proof would be nice, if proving fit in a slot",
+   "author": "PospisilAdam"
+  }
+ },
+ {
+  "id": "2131074273339199991",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T17:11:14.000Z",
+  "text": "RT @deanmlittle: you can just do things!",
+  "url": "https://x.com/toly/status/2131074273339199991",
+  "likes": 0,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12743,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131073512454668402",
+   "text": "you can just do things! https://t.co/epCX9YJzsc",
+   "author": null
+  }
+ },
+ {
+  "id": "2131076054005829801",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T17:18:19.000Z",
+  "text": "RT @Jason: Show us your papers!",
+  "url": "https://x.com/toly/status/2131076054005829801",
+  "likes": 0,
+  "retweets": 71,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11432,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2130883320028475509",
+   "text": "Show us your papers! https://t.co/kC0obo46d4",
+   "author": null
+  }
+ },
+ {
+  "id": "2131076410148257962",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:19:44.000Z",
+  "text": "They can require the physical things that run them kyc and it’s gonna be a slog to convince the courts that it’s a 1st amendment issue. https://t.co/VYd2MIk0RM",
+  "url": "https://x.com/toly/status/2131076410148257962",
+  "likes": 28,
+  "retweets": 6,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 17060,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130035316274680058",
+   "text": "Can the U.S. government ban open-weight models? \n\nI interviewed the top First Amendment lawyers and scholars, traced the history of prior restraints and spent close to 200 hours recording and editing every second of this @LawofCodeFM podcast.\n\nMy goal: the internet's most comprehensive explainer on open weights and the law. \n\nWe cover the history of claims involving national security, from the printing press to encryption, and where — and why — the government has won cases restraining the publication of code. \n\nYou'll finish this with a better understanding of the subject than almost anyone you know. \n\nTimestamps:\n\n0:00 Intro\n0:58 Open weights, explained\n4:45 Safety \n6:22 Prior restraints\n8:03 The Printing Press\n12:01 Dario on safety\n13:16 Human rights @gladstein \n15:48 The Pentagon Papers (NYT)\n18:20 Hydrogen bombs (Progressive)\n22:58 Encryption (Bernstein, Junger)\n31:30 Burning DVDs (Corley)\n36:10 Levels of scrutiny\n45:02 The Supreme Court @valkenburgh\n47:05 3D-printed guns (Defense Distributed)\n52:37 Expression or conduct @prestonjbyrne\n54:38 Arguments against model weights as speech\n1:02:56 The SAFE AI Act\n1:08:27 Why AI feels urgent @iampaulgrewal\n1:10:58 Export controls & TikTok\n\nNothing in this podcast is legal or investment advice. All opinions are mine and my guests' alone. \n\nYou'll hear from Floyd Abrams, Cindy Cohn, Eugene Volokh, @valkenburgh, @gmdickinson, @prestonjbyrne, @Ashkhen, @stephendpalley, @iampaulgrewal & others.\n\nThank you to the sponsors of this episode: @CahillNXT, @HyperliquidPC, @SolanaInstitute and @TheDRC_.",
+   "author": "JacobRobinsonJD"
+  }
+ },
+ {
+  "id": "2131076596685758873",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:20:28.000Z",
+  "text": "👑👑👑 https://t.co/TJvK88r7PX",
+  "url": "https://x.com/toly/status/2131076596685758873",
+  "likes": 51,
+  "retweets": 7,
+  "replies": 13,
+  "quotes": 1,
+  "impressions": 9521,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131067649526579598",
+   "text": "Given the recent discourse surrounding quantum computing and cryptography, we decided to call in cryptography expert LaVar Ball to weigh in on the situation. https://t.co/QGOWCtGASF",
+   "author": null
+  }
+ },
+ {
+  "id": "2131076942401347805",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T17:21:51.000Z",
+  "text": "RT @QuicknodeSolana: The Solana Book is now available in hardback! 😃 🎄 https://t.co/21UXeYXJMO",
+  "url": "https://x.com/toly/status/2131076942401347805",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12355,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131076592252387611",
+   "text": "The Solana Book is now available in hardback! 😃 🎄 https://t.co/21UXeYXJMO https://t.co/7cbxftvvZN",
+   "author": null
+  }
+ },
+ {
+  "id": "2131077372845907977",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T17:23:33.000Z",
+  "text": "@JacobRobinsonJD @LawofCodeFM Qwen fine tuned for political criticism :)",
+  "url": "https://x.com/toly/status/2131077372845907977",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1676,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130035316274680058",
+   "text": "Can the U.S. government ban open-weight models? \n\nI interviewed the top First Amendment lawyers and scholars, traced the history of prior restraints and spent close to 200 hours recording and editing every second of this @LawofCodeFM podcast.\n\nMy goal: the internet's most comprehensive explainer on open weights and the law. \n\nWe cover the history of claims involving national security, from the printing press to encryption, and where — and why — the government has won cases restraining the publication of code. \n\nYou'll finish this with a better understanding of the subject than almost anyone you know. \n\nTimestamps:\n\n0:00 Intro\n0:58 Open weights, explained\n4:45 Safety \n6:22 Prior restraints\n8:03 The Printing Press\n12:01 Dario on safety\n13:16 Human rights @gladstein \n15:48 The Pentagon Papers (NYT)\n18:20 Hydrogen bombs (Progressive)\n22:58 Encryption (Bernstein, Junger)\n31:30 Burning DVDs (Corley)\n36:10 Levels of scrutiny\n45:02 The Supreme Court @valkenburgh\n47:05 3D-printed guns (Defense Distributed)\n52:37 Expression or conduct @prestonjbyrne\n54:38 Arguments against model weights as speech\n1:02:56 The SAFE AI Act\n1:08:27 Why AI feels urgent @iampaulgrewal\n1:10:58 Export controls & TikTok\n\nNothing in this podcast is legal or investment advice. All opinions are mine and my guests' alone. \n\nYou'll hear from Floyd Abrams, Cindy Cohn, Eugene Volokh, @valkenburgh, @gmdickinson, @prestonjbyrne, @Ashkhen, @stephendpalley, @iampaulgrewal & others.\n\nThank you to the sponsors of this episode: @CahillNXT, @HyperliquidPC, @SolanaInstitute and @TheDRC_.",
+   "author": "JacobRobinsonJD"
+  }
+ },
+ {
+  "id": "2131077788342100015",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:25:12.000Z",
+  "text": "The After Party’s political platform is the output of qwen4’s reasoning on how to best allow for free markets to flourish.  \n\nRestricting usage of qwen restricts political speech. \n\n🍸🍸🍸 https://t.co/VYd2MIk0RM",
+  "url": "https://x.com/toly/status/2131077788342100015",
+  "likes": 26,
+  "retweets": 6,
+  "replies": 2,
+  "quotes": 1,
+  "impressions": 17668,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130035316274680058",
+   "text": "Can the U.S. government ban open-weight models? \n\nI interviewed the top First Amendment lawyers and scholars, traced the history of prior restraints and spent close to 200 hours recording and editing every second of this @LawofCodeFM podcast.\n\nMy goal: the internet's most comprehensive explainer on open weights and the law. \n\nWe cover the history of claims involving national security, from the printing press to encryption, and where — and why — the government has won cases restraining the publication of code. \n\nYou'll finish this with a better understanding of the subject than almost anyone you know. \n\nTimestamps:\n\n0:00 Intro\n0:58 Open weights, explained\n4:45 Safety \n6:22 Prior restraints\n8:03 The Printing Press\n12:01 Dario on safety\n13:16 Human rights @gladstein \n15:48 The Pentagon Papers (NYT)\n18:20 Hydrogen bombs (Progressive)\n22:58 Encryption (Bernstein, Junger)\n31:30 Burning DVDs (Corley)\n36:10 Levels of scrutiny\n45:02 The Supreme Court @valkenburgh\n47:05 3D-printed guns (Defense Distributed)\n52:37 Expression or conduct @prestonjbyrne\n54:38 Arguments against model weights as speech\n1:02:56 The SAFE AI Act\n1:08:27 Why AI feels urgent @iampaulgrewal\n1:10:58 Export controls & TikTok\n\nNothing in this podcast is legal or investment advice. All opinions are mine and my guests' alone. \n\nYou'll hear from Floyd Abrams, Cindy Cohn, Eugene Volokh, @valkenburgh, @gmdickinson, @prestonjbyrne, @Ashkhen, @stephendpalley, @iampaulgrewal & others.\n\nThank you to the sponsors of this episode: @CahillNXT, @HyperliquidPC, @SolanaInstitute and @TheDRC_.",
+   "author": "JacobRobinsonJD"
+  }
+ },
+ {
+  "id": "2131078057503117565",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:26:17.000Z",
+  "text": "defAI is so hot right now https://t.co/o1tzlJzzmp https://t.co/29ZkIoZk8U",
+  "url": "https://x.com/toly/status/2131078057503117565",
+  "likes": 58,
+  "retweets": 7,
+  "replies": 22,
+  "quotes": 3,
+  "impressions": 19378,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131076604025520295",
+   "text": "DefAI SoV season? \n\nBuilt and proven on Lean ofc.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131078884229877995",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T17:29:34.000Z",
+  "text": "@danrobinson Because it’s a made up hypothetical risk.  The investable part of it is selling fear to the government.  If you find a team, I am in.",
+  "url": "https://x.com/toly/status/2131078884229877995",
+  "likes": 9,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 2350,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130900343391478140",
+   "text": "I don’t really understand why most VCs don’t seem worried about AI safety and RSI\n\nOne common characteristic of great VCs is the ability to reason about counterintuitive exponentials (like COVID) \n\nAnd yet many seem to dramatically underestimate the power of a superexponential",
+   "author": "danrobinson"
+  }
+ },
+ {
+  "id": "2131079411936223614",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T17:31:40.000Z",
+  "text": "All card carrying After Party’s members need to be able to pull public data and run their own models and simulations to effectively determine public policy.",
+  "url": "https://x.com/toly/status/2131079411936223614",
+  "likes": 3,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2446,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131077788342100015",
+   "text": "The After Party’s political platform is the output of qwen4’s reasoning on how to best allow for free markets to flourish.  \n\nRestricting usage of qwen restricts political speech. \n\n🍸🍸🍸 https://t.co/VYd2MIk0RM",
+   "author": "toly"
+  }
+ },
+ {
+  "id": "2131083033600270398",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:46:03.000Z",
+  "text": "China is rolling out 20x as many nuclear plants as USA over the next 10 years https://t.co/Qh5OwoFRTb",
+  "url": "https://x.com/toly/status/2131083033600270398",
+  "likes": 76,
+  "retweets": 7,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 23888,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130822849485046153",
+   "text": "Big news: Tonight, the incoming Senate Democratic caucus voted to create a Joint Select Committee on AI. This bipartisan, bicameral committee would have the power to legislate, and is modeled after the 1946 Atomic Energy Committee, which regulated nuclear technology.\n\nWith this vote, we are sending a strong signal to the American people that we hear their urgent call for their government to put real guardrails around AI that protect our economy and national security. I thank my colleagues for their vote, and look forward to getting Senate Republicans and the House on board by early January. No more business as usual on AI.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131083563642781886",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:48:09.000Z",
+  "text": "Either he is an idiot and can’t tell the difference between profit and 3% profit margin, or he is deliberately misleading the public. \n\nQwen does neither.  That’s why they want to ban open weight AI. https://t.co/2gKV23ITzL",
+  "url": "https://x.com/toly/status/2131083563642781886",
+  "likes": 154,
+  "retweets": 9,
+  "replies": 4,
+  "quotes": 6,
+  "impressions": 31052,
+  "referenced": {
+   "type": "quoted",
+   "id": "2128855217454416072",
+   "text": "87 million Americans — one-third of our country — have gone without medical care in just the last three months because they couldn't afford it.\n\nMeanwhile, the largest health insurance companies made $9 billion in profits last quarter.\n\nUnacceptable. Medicare for All NOW.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131084408711200957",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T17:51:31.000Z",
+  "text": "Either they are idiots and are not aware of the obvious, or are deliberately trying to use fear to mislead the public. \n\nIf you ask your own self hosted copy of qwen, it will do neither.  Thats why they want to ban it. https://t.co/b2Qu6iXoyQ",
+  "url": "https://x.com/toly/status/2131084408711200957",
+  "likes": 91,
+  "retweets": 13,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 21507,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131006023989121411",
+   "text": "Members of Congress seem unaware that the government ALREADY regulates what people can do with open weight models. \n\nThe CFAA makes it illegal to hack a computer. It is a federal crime to develop or possess a biological weapon. Both are tool-agnostic, applicable whether you had help from an AI model or textbook. \n\nIf someone uses AI to do either they are breaking CURRENT law. \n\nWhat the government can't do, constitutionally, is stop the sharing of information. Model weights are information, just as encryption source code (and object code!) is information.\n\nA free society regulates action, not knowledge. George Orwell has a good book on why.",
+   "author": "JacobRobinsonJD"
+  }
+ },
+ {
+  "id": "2131085567404503317",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T17:56:07.000Z",
+  "text": "@TrustlessState Attacker will move to a pqc wallet.  They just need to ship the options.  It’s a one time discount to loyal customers who want immutable property rights.",
+  "url": "https://x.com/toly/status/2131085567404503317",
+  "likes": 6,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 3116,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131057986684792972",
+   "text": "Pretty bleak outlook from one of the Bitcoin devs in charge of leading the migration \n\nSeems a bit too bearish to me but what do i know \n\nBlackrock will protect Bitcoin, unironically https://t.co/DgL9Wa1Kqg",
+   "author": "TrustlessState"
+  }
+ },
+ {
+  "id": "2131088156137320903",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T18:06:24.000Z",
+  "text": "@yeahfortommy I am actually burning more tokens now because neon is so good at managing my local qwen",
+  "url": "https://x.com/toly/status/2131088156137320903",
+  "likes": 10,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 2703,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130877482060681379",
+   "text": "Open weight models are drastically carving into openai + anthropic revenue. This is the only play they have left. “Regulate us” is the Hail Mary https://t.co/xpg0UGMtZN",
+   "author": "yeahfortommy"
+  }
+ },
+ {
+  "id": "2131091523207151919",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-12-10T18:19:47.000Z",
+  "text": "Crazy https://t.co/SpwntHV5VI",
+  "url": "https://x.com/toly/status/2131091523207151919",
+  "likes": 42,
+  "retweets": 3,
+  "replies": 1,
+  "quotes": 3,
+  "impressions": 22390
+ },
+ {
+  "id": "2131093328846528556",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T18:26:58.000Z",
+  "text": "@clavicular Do you think 384 bit hashes are sufficient or should we move to 512?",
+  "url": "https://x.com/toly/status/2131093328846528556",
+  "likes": 560,
+  "retweets": 12,
+  "replies": 81,
+  "quotes": 7,
+  "impressions": 48584,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131088736997757412",
+   "text": "Lots of people want hints about Satoshi's identity before the reveal.\n\nNo, Satoshi isn't Peter Todd, Adam Back, or Ossi Ketola.\n\nWhat has always thrown people off though: Satoshi is actually two people, not one. One did the writing, the other helped with code.\n\nAll shall be told.",
+   "author": "clavicular"
+  }
+ },
+ {
+  "id": "2131093489274535968",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T18:27:36.000Z",
+  "text": "RT @deanmlittle: Many of you have reached out over the past week asking how Solana plans to deal with the threat of PQAI. Having worked on…",
+  "url": "https://x.com/toly/status/2131093489274535968",
+  "likes": 0,
+  "retweets": 53,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12288,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131064761530159148",
+   "text": "Many of you have reached out over the past week asking how Solana plans to deal with the threat of PQAI. Having worked on this problem for 2+ years, we decided to put together a comprehensive roadmap to answer all of your questions. Introducing: Q-day! https://t.co/VnT5x1Rq7C",
+   "author": null
+  }
+ },
+ {
+  "id": "2131093854707482920",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T18:29:03.000Z",
+  "text": "All the pqai code is there.  What remains is landing it into products that make the ux simple and easy for normal people. https://t.co/CWsLZmxH5U",
+  "url": "https://x.com/toly/status/2131093854707482920",
+  "likes": 29,
+  "retweets": 4,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 17207,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131064761530159148",
+   "text": "Many of you have reached out over the past week asking how Solana plans to deal with the threat of PQAI. Having worked on this problem for 2+ years, we decided to put together a comprehensive roadmap to answer all of your questions. Introducing: Q-day! https://t.co/VnT5x1Rq7C",
+   "author": null
+  }
+ },
+ {
+  "id": "2131094099084366170",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T18:30:01.000Z",
+  "text": "RT @benafisch: A few things we are working on to make single-use Bitcoin addresses more practical to manage for everyday users: \n\nQuantum-s…",
+  "url": "https://x.com/toly/status/2131094099084366170",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11622,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131090527214764401",
+   "text": "A few things we are working on to make single-use Bitcoin addresses more practical to manage for everyday users: \n\nQuantum-safe collaborative (2-of-3) self-custody: \n\nOne simple way is a familiar collaborative custody model. The user holds a quantum-safe recovery key in cold storage and a regular ECDSA key in a hot wallet. A third-party co-signatory (for example a custody firm) holds a second quantum-safe key.  The wallet has two locks: a PQSB transaction moving coins out of the user's wallet must be signed by the ECDSA key and also by one of the two quantum-safe keys. This makes it quantum-safe against any attacker who holds neither quantum-safe key, and classically safe against the co-signatory. \n\nOnly in the rare event that the user needs to bypass the co-signatory does the user sign with the quantum-safe recovery key. That is the only time the user handles a one-time key.  \n\nDecentralized quantum-safe Bitcoin vaults and offchain intra-vault transactions: \n\nA threshold MPC protocol for PQSB signatures would let a decentralized state machine (external blockchain) take the place of the co-signatory in the collaborative self-custody model above. The external blockchain could have much higher throughput, lower cost, and support re-usable quantum safe public key addresses. Under normal circumstances, the user signs with the ECDSA key and authorizes the transaction on the external system with an ordinary post-quantum signature. \n\nThe decentralized state machine then produces the PQSB signature. If the external system is down, the user still has the quantum-safe recovery key.  \n\nPQSB's SegWit compatibility is a step toward a decentralized quantum-safe Bitcoin vault with BitVM-style withdrawals. In fact, it was one of our motivations for working on PQSB. The goal is for withdrawals to be enforced by fraud proofs on Bitcoin, so users would not have to trust the state machine with the coins.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131094419118211228",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T18:31:17.000Z",
+  "text": "Make them pay a priority fee for a message. They can price it themselves https://t.co/IyKCFvwDej",
+  "url": "https://x.com/toly/status/2131094419118211228",
+  "likes": 32,
+  "retweets": 3,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 19854,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130821580427243916",
+   "text": "DOOMSCROLLING WORKSSSSS!!!!\n\nWe just solved one of the biggest scaling bottlenecks in multi-agent swarms.\n\nThe problem: once you have more than 100 agents sharing a board, blasting messages to everyone bloats their context, kills cache performance, and gets tuned out. Make it pull-only instead, and they miss the bigger picture.\n\nOur fix: give every agent its own personalized “For You” feed, scored asynchronously by a fast classifier (@typesafeai).\n\nHow we tested it, how the feed works, and the full numbers 🧵",
+   "author": null
+  }
+ },
+ {
+  "id": "2131096376729895302",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T18:39:04.000Z",
+  "text": "RT @DavidSacks: If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying t…",
+  "url": "https://x.com/toly/status/2131096376729895302",
+  "likes": 0,
+  "retweets": 1397,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10814,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131095500732665969",
+   "text": "If compute is a national security issue and the goal is to beat China, why are most Democrats and some Republicans trying to impose a moratorium on the build-out of datacenters in the U.S.?",
+   "author": null
+  }
+ },
+ {
+  "id": "2131096748835922117",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T18:40:33.000Z",
+  "text": "🤌🤌🤌 https://t.co/0JEdRaaPhp",
+  "url": "https://x.com/toly/status/2131096748835922117",
+  "likes": 78,
+  "retweets": 24,
+  "replies": 0,
+  "quotes": 4,
+  "impressions": 22252,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131096412033007650",
+   "text": "Comrade,\n\nSolana co-founder Anatoly Yakovenko claims the Soviet Union only agreed to shrink its arsenal in the 1980s because it was \"economically cooked.\" Slander. The Committee did not go broke. The Committee reached perfect efficiency: when nobody can afford anything, there is nothing left to regulate.\n\nNow Toly says America must scale AI as fast as possible. Typical capitalist panic. Why race when you can simply run out of money first?\n\nOur AI policy is already approved. We ban the data centers and put a committee in charge of the electricity. Kristian Rönn says nuclear verification took 40 years. Under the Committee, AI verification will take zero years, because there will be no AI to verify.\n\nThe builders can keep scaling. We prefer to wait until the economy collapses and call it disarmament.\n\nThe 5 year plan is perfect. ☭",
+   "author": null
+  }
+ },
+ {
+  "id": "2131103719920124191",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T19:08:15.000Z",
+  "text": "RT @getjonwithit: Einstein's equations are tightly coupled, highly non-linear, mixed hyperbolic/elliptic, and exhibit all kinds of weird su…",
+  "url": "https://x.com/toly/status/2131103719920124191",
+  "likes": 0,
+  "retweets": 98,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12080,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131041864350331321",
+   "text": "Einstein's equations are tightly coupled, highly non-linear, mixed hyperbolic/elliptic, and exhibit all kinds of weird subtleties around gauge conditions, coordinate constraints, singularity avoidance, etc. In \"the before times\" I spent many years (as a PhD student and beyond) developing and analyzing algorithms for solving them. It's hard!\n\nThe thought of *formally verifying* a numerical relativity scheme always seemed like an absolute pipe dream to me. The idea that you could formally verify *everything* about the implementation, from hyperbolicity-preservation to gauge stability, *down to machine precision*, would have sounded like absolute science fiction.\n\nNow Lanyon can do this, end-to-end, in 2 minutes. 10,000 lines of C/++ and CUDA, 25,000 lines of proof (transpilable to Lean, Rocq, etc.). Instant 3+1D numerical relativity code. My life's work has become a regression test!",
+   "author": null
+  }
+ },
+ {
+  "id": "2131108554639876497",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T19:27:28.000Z",
+  "text": "RT @solana: ZETA is live on Solana and available on major Solana apps\n\n@rishinsharma (@SolanaFndn) and @bwandon (@ZetaChain) cover what’s n…",
+  "url": "https://x.com/toly/status/2131108554639876497",
+  "likes": 0,
+  "retweets": 35,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 7933,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131094539184341476",
+   "text": "ZETA is live on Solana and available on major Solana apps\n\n@rishinsharma (@SolanaFndn) and @bwandon (@ZetaChain) cover what’s next for ZetaLabs, the financial intelligence and private AI app ZETA now powers\nhttps://t.co/y5EXc9IobS https://t.co/pP0r18nTvN https://t.co/XNlkV6AbXE",
+   "author": "solana"
+  }
+ },
+ {
+  "id": "2131108987823350258",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T19:29:11.000Z",
+  "text": "@krishna_murthyy @deanmlittle 8kb 🔜",
+  "url": "https://x.com/toly/status/2131108987823350258",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1655,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131083985065501143",
+   "text": "@deanmlittle with 4096 byte txs that works, sig plus key is 3732 and leaves ~364 for the rest",
+   "author": "krishna_murthyy"
+  }
+ },
+ {
+  "id": "2131109424697913509",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T19:30:55.000Z",
+  "text": "RT @ID_AA_Carmack: Even those that question the value of, or take issue with the uses of, current AI should agree that restricting it to on…",
+  "url": "https://x.com/toly/status/2131109424697913509",
+  "likes": 0,
+  "retweets": 565,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12735,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131109214739128594",
+   "text": "Even those that question the value of, or take issue with the uses of, current AI should agree that restricting it to only going through a few megacorps is probably a bad idea.\n\nI believe that empowering people is, in expectation, a Good Thing. I don’t think open source models are, or will soon become, “backyard black hole generators” that will allow an outlier crazy person to destroy society. Yes, of course there will be isolated cases of harm, but don’t let them be an excuse to remove liberties.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131117659865657644",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T20:03:39.000Z",
+  "text": "RT @solana: .@blueshift STARKraft is now live on Solana devnet, showing how users could prove wallet ownership in a post-quantum world.",
+  "url": "https://x.com/toly/status/2131117659865657644",
+  "likes": 0,
+  "retweets": 24,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 8252,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131116374676418995",
+   "text": ".@blueshift STARKraft is now live on Solana devnet, showing how users could prove wallet ownership in a post-quantum world. https://t.co/6tmO0gx34Y",
+   "author": "solana"
+  }
+ },
+ {
+  "id": "2131121731951857890",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T20:19:49.000Z",
+  "text": "@alz_zyd_ All philosophy since hideggar is just restating hideggar, and hideggar was a nazi.  QED",
+  "url": "https://x.com/toly/status/2131121731951857890",
+  "likes": 7,
+  "retweets": 1,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 2042,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2130945073487450129",
+   "text": "Yeah they can prove the Riemann hypothesis but not do philosophy. Philosophy is HARD https://t.co/zaTS3NrGFS",
+   "author": "alz_zyd_"
+  }
+ },
+ {
+  "id": "2131122342869045647",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-10T20:22:15.000Z",
+  "text": "RT @SimkinStepan: announcement of an announcement",
+  "url": "https://x.com/toly/status/2131122342869045647",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12370,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131048316137861603",
+   "text": "announcement of an announcement https://t.co/IN7ttod4Ya",
+   "author": null
+  }
+ },
+ {
+  "id": "2131123472692891737",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T20:26:44.000Z",
+  "text": "👑👑👑 https://t.co/fxC5HbY9DT",
+  "url": "https://x.com/toly/status/2131123472692891737",
+  "likes": 36,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 16867,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131054188344086548",
+   "text": "Two days later and there've now been 6,500+ PQSB transactions on mainnet.\n\nFollow along at https://t.co/4yH4VuPBDD https://t.co/SmMtHU0tLJ https://t.co/2CAx9P1aFY",
+   "author": null
+  }
+ },
+ {
+  "id": "2131127260430422097",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T20:41:47.000Z",
+  "text": "👑👑👑 https://t.co/g7Vyal4FSS",
+  "url": "https://x.com/toly/status/2131127260430422097",
+  "likes": 49,
+  "retweets": 6,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 12375,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131126447037096318",
+   "text": "Imagine:\n\nA protocol allowing anyone to launch with their protocol verified on chain pre launch.\n\nFair launches where users have days to decide if they want to participate in the ICO, and proofs to show the launching protocol has no exploits / back door rugs built into it.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131135768492175823",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:15:36.000Z",
+  "text": "@Branche_SC Elon was the number 1 safety nutter, and he doesn’t gaf chatbots and wants to build crazy inspiring shit, and is the “tech right” basically by sheer spending on elections.",
+  "url": "https://x.com/toly/status/2131135768492175823",
+  "likes": 35,
+  "retweets": 4,
+  "replies": 8,
+  "quotes": 0,
+  "impressions": 3392,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131117138496848152",
+   "text": "He’s 100% right here btw https://t.co/5rLBo1sJF2",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131137005660864915",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:20:31.000Z",
+  "text": "Anytime someone risks about groups, it’s bs.  Because there are no uniform groups, there are only individuals.  \n\nElon was the number 1 ai safety nutter, and he doesn’t gaf chatbots and wants to build crazy inspiring shit, and is the “tech right” basically by sheer spending on elections.\n\nDario, not a group of “unnamed ai executives”, but him personally, just wants a regulatory moat.",
+  "url": "https://x.com/toly/status/2131137005660864915",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12380,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131036797253693467",
+   "text": "The recent election results seem to have made Dario a lot more comfortable teeing off against the Tech Right\n\nHe talks about a “cabal” of tech CEOs and government during his Time Magazine interview\n\n(Video sped up for my attention span) https://t.co/J2fLnqNoLi",
+   "author": null
+  }
+ },
+ {
+  "id": "2131137547627851846",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:22:40.000Z",
+  "text": "@Branche_SC Dario can’t name the “evil tech right person” and a specific thing they did that wasn’t marginal, because there is no such thing as a group.  Its individual people, each one acting in their own interest.  Thats why he blames a group, so everyone can nod along as a moron.",
+  "url": "https://x.com/toly/status/2131137547627851846",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1628,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131136318231233004",
+   "text": "@toly I will once again reiterate my “if Elon wants to just stop talking about politics and focus on all the cool shit he does, I will happily go along with it” position",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131137602451624055",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:22:53.000Z",
+  "text": "Anytime someone talks about groups, it’s bs.  Because there are no uniform groups, there are only individuals.  \n\nElon was the number 1 ai safety nutter, and he doesn’t gaf chatbots and wants to build crazy inspiring shit, and is the “tech right” basically by sheer spending on elections.\n\nDario, not a group of “unnamed ai executives”, but him personally, just wants a regulatory moat.",
+  "url": "https://x.com/toly/status/2131137602451624055",
+  "likes": 130,
+  "retweets": 16,
+  "replies": 3,
+  "quotes": 1,
+  "impressions": 22059,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131036797253693467",
+   "text": "The recent election results seem to have made Dario a lot more comfortable teeing off against the Tech Right\n\nHe talks about a “cabal” of tech CEOs and government during his Time Magazine interview\n\n(Video sped up for my attention span) https://t.co/J2fLnqNoLi",
+   "author": null
+  }
+ },
+ {
+  "id": "2131138318528381341",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:25:44.000Z",
+  "text": "@Branche_SC Their spending on elections was tiny if any even.  Dario could have named them by name and shown what non marginal impact they had.  But he didn’t, because it’s weak sauce.",
+  "url": "https://x.com/toly/status/2131138318528381341",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1605,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131137799281844482",
+   "text": "@toly The All-In Pod guys are an extremely identifiable group with a coordinated set of talking points. I don’t know what you’re talking about.",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131138939415347453",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:28:12.000Z",
+  "text": "@NATEa2kz1 @Branche_SC Complaining is what separates us from the animals",
+  "url": "https://x.com/toly/status/2131138939415347453",
+  "likes": 5,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1519,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131138433544606154",
+   "text": "@toly @Branche_SC bro why do u talk to this guy all he does is complain",
+   "author": "NATEa2kz1"
+  }
+ },
+ {
+  "id": "2131139197314707953",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:29:13.000Z",
+  "text": "🍠🍠🍠 https://t.co/jgaU0kCBEO",
+  "url": "https://x.com/toly/status/2131139197314707953",
+  "likes": 39,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 3,
+  "impressions": 17244,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131128014674989521",
+   "text": "The example with yams you had replied to the other day is a super cool idea. \n\nA program that owns LPs and reprices them similar to how yams did, no admin key, no upgrade authority, permissionless oracle. \n\nAll the programs uploaded to a directory ahead of time and scored by independent provers (maybe provers incentivized by bounties) and that is what people can replay & verify. I do believe this would be the way forward for emerging protocols",
+   "author": null
+  }
+ },
+ {
+  "id": "2131140193566798040",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:33:11.000Z",
+  "text": "Open weight models are the political platform of the After Parry and are protected political speech. https://t.co/hgQnTFxQFz",
+  "url": "https://x.com/toly/status/2131140193566798040",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 11746,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131138852001910928",
+   "text": "Open weight models are free speech https://t.co/CuWAK5uOyo",
+   "author": null
+  }
+ },
+ {
+  "id": "2131140303814119519",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:33:37.000Z",
+  "text": "🇺🇸🇺🇸🇺🇸 https://t.co/9uxOKquxUu",
+  "url": "https://x.com/toly/status/2131140303814119519",
+  "likes": 23,
+  "retweets": 2,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 17353,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131129381275738549",
+   "text": "@BradSmi This is a terrible idea and un-American to seek regulatory capture through government commissars overseeing industry.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131140601320263710",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:34:48.000Z",
+  "text": "Open weight models are the political platform of the After Party and are protected political speech. https://t.co/hgQnTFxQFz",
+  "url": "https://x.com/toly/status/2131140601320263710",
+  "likes": 33,
+  "retweets": 5,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 21757,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131138852001910928",
+   "text": "Open weight models are free speech https://t.co/CuWAK5uOyo",
+   "author": null
+  }
+ },
+ {
+  "id": "2131141011372163530",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:36:26.000Z",
+  "text": "@Branche_SC Iran war is easy to blame but its impact is dwarfed by the $1t capex spending https://t.co/BwrEjPjBv1",
+  "url": "https://x.com/toly/status/2131141011372163530",
+  "likes": 15,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2418,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131106685242777619",
+   "text": "Damn brother maybe you should’ve avoided the forever war and the tariffs if this mattered so much for you \n\n(Dems I am begging you, day one please) https://t.co/lvYPYD30GX",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131141971767132419",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:40:15.000Z",
+  "text": "@Branche_SC @NATEa2kz1 Why didn’t he just say David Sachs a the specific bad policy that was wrong?  He is talking about groups so people can turn off their critical thinking.",
+  "url": "https://x.com/toly/status/2131141971767132419",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 1,
+  "impressions": 1663,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131141654350631184",
+   "text": "@NATEa2kz1 @toly David Sacks *worked* for the Trump Admin as the “AI czar”",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131142178642821362",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T21:41:04.000Z",
+  "text": "@Branche_SC https://t.co/PQzx0Gy2pK https://t.co/GMoHy8x75F",
+  "url": "https://x.com/toly/status/2131142178642821362",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1587,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131141971767132419",
+   "text": "@Branche_SC @NATEa2kz1 Why didn’t he just say David Sachs a the specific bad policy that was wrong?  He is talking about groups so people can turn off their critical thinking.",
+   "author": "toly"
+  }
+ },
+ {
+  "id": "2131142718046998771",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:43:13.000Z",
+  "text": "@Branche_SC @NATEa2kz1 🙄, come on man, he just wants a regulatory hurdle for cheap Chinese AI.",
+  "url": "https://x.com/toly/status/2131142718046998771",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1624,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131142508751335647",
+   "text": "@toly @NATEa2kz1 Consider that this admin has repeatedly shown itself to be vindictive so Dario is doing his own politicking here to reduce the surface area of any response",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131143427370988029",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:46:02.000Z",
+  "text": "@Branche_SC @NATEa2kz1 The bag they have is because they sincerely believe in it, and each individual is working their bag obviously.  I have no doubt that Dario is sincere, it just also aligns with shareholder value.",
+  "url": "https://x.com/toly/status/2131143427370988029",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 14,
+  "quotes": 0,
+  "impressions": 1719,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131142875878760764",
+   "text": "@toly @NATEa2kz1 And I assume the tech right’s own moralizing has nothing to do with their own financial incentives?",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131144939602161732",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:52:03.000Z",
+  "text": "@Branche_SC Tariffs were unnecessary at best🤦‍♂️.  irgc are asshats, so worth the impact on inflation.",
+  "url": "https://x.com/toly/status/2131144939602161732",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1621,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131144535472501195",
+   "text": "@toly Ok but the AI capex was an emergent property of the market and tariffs and the war were both active choices by the Trump admin \n\nUnless you want economic authoritarianism to discourage that sort of capex?",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131145763749343318",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T21:55:19.000Z",
+  "text": "@Branche_SC The choices had marginal impact on the fed because they were dwarfed by ai capex.  They didn’t help.",
+  "url": "https://x.com/toly/status/2131145763749343318",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1602,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131145279328194768",
+   "text": "@toly Ok. I am criticizing the explicit choices of the admin. The AI capex is irrelevant.",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131147191712682179",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T22:00:59.000Z",
+  "text": "@Branche_SC Ex China, pretty hard to find a rational reason for them.  No clue wtf they were thinking there.",
+  "url": "https://x.com/toly/status/2131147191712682179",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1528,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131146394442609106",
+   "text": "@toly Tariffs costed households up to $200 billion a year. Even if we assume 100% of the AI capex was directly inflationary, tariffs still played a substantial role on total inflation. \n\nAnd, again, were completely voluntary.",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131149551398760643",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T22:10:22.000Z",
+  "text": "@Branche_SC Or they had limited inflation impact against China last time, and seemed like a free lunch, so the pushback wasn’t there.",
+  "url": "https://x.com/toly/status/2131149551398760643",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1607,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131147525709344885",
+   "text": "@toly The thought was “Donald thinks they’re good, he is our god-emperor as long as he lets us participate in the grift along with the rest of the admin, so the tariffs are good” \n\nFairly straightforward",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131152055498952844",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T22:20:19.000Z",
+  "text": "@Branche_SC Akthually,\n\nGetting local US manufacturing back for consumer plastic dog shit is a pipe dream and was a dumb policy goal.  \n\nChanging dependency from China to Mexico/sea, worked, and is not a dumb policy goal. https://t.co/ycGUtkJZmr",
+  "url": "https://x.com/toly/status/2131152055498952844",
+  "likes": 3,
+  "retweets": 1,
+  "replies": 4,
+  "quotes": 0,
+  "impressions": 1587,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131149924461150559",
+   "text": "@toly The policy argument for it was and always has been dumb https://t.co/RdpU1lNuVB",
+   "author": "Branche_SC"
+  }
+ },
+ {
+  "id": "2131167567947739367",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-10T23:21:58.000Z",
+  "text": "@ercwl That doesn’t require all the ram in the world?",
+  "url": "https://x.com/toly/status/2131167567947739367",
+  "likes": 8,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 2678,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131165799301906595",
+   "text": "Seeing some growing takes that there isn’t really a problem with secp256k1 and it’s a Big Corp NSA Covid psyop to FUD the curve… \n\nAnyone willing to bet a tungsten cube on that 256-bit ECDSA keys aren’t reduced to ≤90 bits of effective security within 2 yrs?",
+   "author": "ercwl"
+  }
+ },
+ {
+  "id": "2131167708645671009",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-10T23:22:31.000Z",
+  "text": "🇺🇸🇺🇸🇺🇸 https://t.co/Gis6Q13iqT",
+  "url": "https://x.com/toly/status/2131167708645671009",
+  "likes": 56,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 10495,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131082685334335580",
+   "text": "America must not cede the open AI model space to Communist China. \n\nMy bill would support American open AI model development and adoption to provide users a safe alternative. https://t.co/VCghRkMgzv",
+   "author": null
+  }
+ },
+ {
+  "id": "2131169405484818639",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "original",
+  "created_at": "2026-12-10T23:29:16.000Z",
+  "text": "1:3 implementation to proof ratio now in actual protocols\n\nhttps://t.co/ZVGAbJOjpg",
+  "url": "https://x.com/toly/status/2131169405484818639",
+  "likes": 76,
+  "retweets": 6,
+  "replies": 16,
+  "quotes": 2,
+  "impressions": 18648
+ },
+ {
+  "id": "2131180244002595316",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T00:12:20.000Z",
+  "text": "Super intelligence doesn’t exist, if it actually existed it would make no difference who asks this question and who answers https://t.co/2irBl59pUZ",
+  "url": "https://x.com/toly/status/2131180244002595316",
+  "likes": 64,
+  "retweets": 11,
+  "replies": 2,
+  "quotes": 5,
+  "impressions": 21855,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131093328846528556",
+   "text": "@clavicular Do you think 384 bit hashes are sufficient or should we move to 512?",
+   "author": "toly"
+  }
+ },
+ {
+  "id": "2131180589491577299",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-11T00:13:42.000Z",
+  "text": "@Fityeth 🧠🧠🧠",
+  "url": "https://x.com/toly/status/2131180589491577299",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1667,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131180487028985996",
+   "text": "@toly Maybe superintelligence exists and is smart enough to stay off X.",
+   "author": "Fityeth"
+  }
+ },
+ {
+  "id": "2131191773427077390",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T00:58:09.000Z",
+  "text": "Omg. https://t.co/bMJP0WQvOf https://t.co/kX9XrCQbDa",
+  "url": "https://x.com/toly/status/2131191773427077390",
+  "likes": 34,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 14428,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131182493982228763",
+   "text": "Merging AI companies into a single entity is an astonishingly bad idea. \n\nA small number of firms already wield extraordinary power over these technologies. The last thing we need is to further concentrate their power. Doing so would give them dangerous levels of control over the https://t.co/UbYCaM6vbQ",
+   "author": null
+  }
+ },
+ {
+  "id": "2131193266817425675",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T01:04:05.000Z",
+  "text": "RT @tobi: Don’t let EA folks get this crap passed",
+  "url": "https://x.com/toly/status/2131193266817425675",
+  "likes": 0,
+  "retweets": 162,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9721,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131174301189439879",
+   "text": "Don’t let EA folks get this crap passed https://t.co/4ynLovjhUd",
+   "author": null
+  }
+ },
+ {
+  "id": "2131195638302040521",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T01:13:30.000Z",
+  "text": "RT @deanmlittle: Does anybody know which Ed25519 MPC schemes people actually use on Solana, and how big that blast radius is? I'm assuming…",
+  "url": "https://x.com/toly/status/2131195638302040521",
+  "likes": 0,
+  "retweets": 6,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 10224,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131195069667725597",
+   "text": "Does anybody know which Ed25519 MPC schemes people actually use on Solana, and how big that blast radius is? I'm assuming everyone just uses FROST, but would be super helpful to have that data.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131202280347378079",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T01:39:54.000Z",
+  "text": "Shrincs is great! https://t.co/SrcFzELDsP",
+  "url": "https://x.com/toly/status/2131202280347378079",
+  "likes": 59,
+  "retweets": 9,
+  "replies": 0,
+  "quotes": 4,
+  "impressions": 19821,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131191131639828822",
+   "text": "₿𝗥𝗘𝗔𝗞𝗜𝗡𝗚: Bitcoin developers publish new code to secure the blockchain from quantum computers. https://t.co/KXdj9l2M7r",
+   "author": null
+  }
+ },
+ {
+  "id": "2131203536969199785",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T01:44:53.000Z",
+  "text": "RT @AdamHoltererer: Taco Bell Pareto frontier https://t.co/ZTtSXm6Bfo",
+  "url": "https://x.com/toly/status/2131203536969199785",
+  "likes": 0,
+  "retweets": 41,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9665,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131131711132139587",
+   "text": "Taco Bell Pareto frontier https://t.co/ZTtSXm6Bfo https://t.co/sUVN2E68SC",
+   "author": null
+  }
+ },
+ {
+  "id": "2131204388857487730",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T01:48:16.000Z",
+  "text": "RT @phantom: https://t.co/FOEinVtcGt",
+  "url": "https://x.com/toly/status/2131204388857487730",
+  "likes": 0,
+  "retweets": 23,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 8062,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131198502852329599",
+   "text": "https://t.co/FOEinVtcGt",
+   "author": "phantom"
+  }
+ },
+ {
+  "id": "2131210991639937444",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T02:14:31.000Z",
+  "text": "👑👑👑 https://t.co/64S2UGnFVD",
+  "url": "https://x.com/toly/status/2131210991639937444",
+  "likes": 54,
+  "retweets": 10,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 16492,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131210448376664222",
+   "text": "What we're building at LeanClient right now\n\nThe goal: a launchpad where you can check, before you put money in, that a protocol has no backdoors and no way to rug. You check it yourself, or your agent does, without having to trust anyone.\n\nMost rugs / unsucessful projects from DeFi summer 2020 come down to things code can rule out: a hidden mint key, an admin drain, a premine, a \"migrator\" function, an upgrade swap, liquidity pulled. Our approach is to turn each of these into a property that is frozen on-chain and proven about the deployed program, not just its source code.\n\nWhat exists\n\n- Lean Proofs (https://t.co/xXkf74DqTM): a directory of Solana programs ranked by what is machine-checked about them. It shows whether each one is frozen, whether its on-chain bytes match the proven build, and which properties are proven.\n\n- A reference farm on mainnet, written in Lean, with no upgrade key and no admin. We're finishing the proofs about its deployed bytes and getting them independently rechecked before we call it done.\n\nWhat we're building\n- A fair-presale launch program, written in Lean.\n\n  - Every launch is announced at least a day ahead, and its terms can't change after that.\n\n  - Everyone pays the same price. Above the cap, everyone is scaled down equally, so there's no race to get in first.\n\n  - 95% of the raise goes straight into a pool on the launcher's choice of Lean AMM, Raydium or Meteora, and the LP is burned or locked.\n\n  - The 5% fee is exact: half to the Lean treasury, half to buying back $LEAN.\n\n  - Any team share is capped at 10% and vests over 6 months.\n\n  - If a launch misses its minimum, anyone can trigger refunds, so no one's SOL gets stuck.\n\n- Bring your own tokenomics. Protocols list their own program in the directory. A launch can hand tokens, liquidity or even the right to mint to that program, but only if it is frozen and its bytes match the hash the launch fixed at announce.\n\n- Agents as investors. A read-only MCP lets any agent recheck the proofs, read a launch's terms, and get an unsigned transaction to contribute. Its own wallet signs. One honest check is enough.\n\nAside from all this, we are still making continuous updates to the official Lean Client validator which has a few bug fixes in the past few days.\n\nThis is a very large scope so bare with us as we experiment in many angles.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131212797031903657",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T02:21:41.000Z",
+  "text": "There is a theory that up until 1000 bc people didn’t have a consciousness and they literally heard or imagined voices that told them what to do. https://t.co/wdPuBLOJPB",
+  "url": "https://x.com/toly/status/2131212797031903657",
+  "likes": 90,
+  "retweets": 5,
+  "replies": 5,
+  "quotes": 10,
+  "impressions": 23808,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131188641116381487",
+   "text": "Anthropic’s Model 7 displays an extreme jump in capability without CoT https://t.co/cbFJdG1kz2",
+   "author": null
+  }
+ },
+ {
+  "id": "2131215671849828678",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T02:33:06.000Z",
+  "text": "RT @RichardSocher: Actually preventing everybody with a laptop from using an open source LLM to build some weak RSI loop would require a to…",
+  "url": "https://x.com/toly/status/2131215671849828678",
+  "likes": 0,
+  "retweets": 141,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9767,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131138938576515397",
+   "text": "Actually preventing everybody with a laptop from using an open source LLM to build some weak RSI loop would require a totalitarian surveillance state the likes of which we've never seen. \nRegulating general intelligence and thought instead of actions is about as anti-freedom as one could get.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131235304862535941",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T03:51:07.000Z",
+  "text": "RT @openface_ai: Introducing OpenFace — a permanent, censorship-resistant archive for open-source AI models &amp; datasets.\n\nhttps://t.co/BiHWH…",
+  "url": "https://x.com/toly/status/2131235304862535941",
+  "likes": 0,
+  "retweets": 683,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9455,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131105029839003772",
+   "text": "Introducing OpenFace — a permanent, censorship-resistant archive for open-source AI models &amp; datasets.\n\nhttps://t.co/BiHWHh3i5N https://t.co/Rtb8Dw8RUU",
+   "author": null
+  }
+ },
+ {
+  "id": "2131239803731771875",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T04:09:00.000Z",
+  "text": "RT @readylayerone: https://t.co/QyGkKA68cx",
+  "url": "https://x.com/toly/status/2131239803731771875",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 8571,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131229495130718697",
+   "text": "https://t.co/QyGkKA68cx https://t.co/DRY9DERcKj",
+   "author": null
+  }
+ },
+ {
+  "id": "2131241009858400617",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "reply",
+  "created_at": "2026-12-11T04:13:47.000Z",
+  "text": "@krishna_murthyy @deanmlittle 32kb or 64kb soon after 🤞, just testing.",
+  "url": "https://x.com/toly/status/2131241009858400617",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1074,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131232473321558350",
+   "text": "@toly @deanmlittle at 8kb two ml-dsa-44 signers fit in one tx, 7464 bytes with ~728 left for the rest",
+   "author": "krishna_murthyy"
+  }
+ },
+ {
+  "id": "2131241110450364641",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T04:14:11.000Z",
+  "text": "🇺🇸🇺🇸🇺🇸 https://t.co/nsUTvn2Vd9",
+  "url": "https://x.com/toly/status/2131241110450364641",
+  "likes": 26,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 2,
+  "impressions": 14611,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131229958051705229",
+   "text": "America must lead in open-source models https://t.co/NbUoevbkXC",
+   "author": null
+  }
+ },
+ {
+  "id": "2131257581847155183",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-11T05:19:39.000Z",
+  "text": "It’s pretty lame to exclude congress or the government from a large part of the economy that people normally participate in and that the government is supposed to understand. \n\nLet them trade.  If the fear is insider information, make them post their trades a week before it https://t.co/jDpZWozk2V",
+  "url": "https://x.com/toly/status/2131257581847155183",
+  "likes": 35,
+  "retweets": 2,
+  "replies": 2,
+  "quotes": 4,
+  "impressions": 14341,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131139429053907390",
+   "text": "Pelosi and Khanna vote against ban on congressional stock trading https://t.co/jdvkHYMZTn https://t.co/q4cjmE5KU2",
+   "author": null
+  }
+ },
+ {
+  "id": "2131262859573428466",
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-11T05:40:37.000Z",
+  "text": "RT @abrkn: @toly Imagine not doing what the voices in your head command",
+  "url": "https://x.com/toly/status/2131262859573428466",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9065,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131262623681523997",
+   "text": "@toly Imagine not doing what the voices in your head command",
+   "author": null
+  }
+ }
+]

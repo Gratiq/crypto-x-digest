@@ -1,0 +1,144 @@
+[
+ {
+  "id": "2131079593092358236",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-10T17:32:23.000Z",
+  "text": "when you stack gold on your portfolio in 2026 https://t.co/feaiqFbXgb",
+  "url": "https://x.com/choffstein/status/2131079593092358236",
+  "likes": 184,
+  "retweets": 6,
+  "replies": 14,
+  "quotes": 0,
+  "impressions": 19849
+ },
+ {
+  "id": "2131096328264450178",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-10T18:38:53.000Z",
+  "text": "@MebFaber i think that implies if you do, and you get away with it, you must be a genius? https://t.co/TE8UvRPs37",
+  "url": "https://x.com/choffstein/status/2131096328264450178",
+  "likes": 10,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1084,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131089928734027872",
+   "text": "If you are running an investment fraud in the age of AI you have to be an absolute effing moron.",
+   "author": "MebFaber"
+  }
+ },
+ {
+  "id": "2131137222954897461",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-10T21:21:23.000Z",
+  "text": "had claude turn dwarf fortress, played by df-ai, into the screen saver for my omarchy box.\n\ntook like... 20 minutes.\n\nvery much looking forward to watching the rise and eventual downfall of a great dwarven civilization while I work.",
+  "url": "https://x.com/choffstein/status/2131137222954897461",
+  "likes": 20,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 5008
+ },
+ {
+  "id": "2131147204224299311",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "original",
+  "created_at": "2026-12-10T22:01:02.000Z",
+  "text": "Looks like Direxion + Auspice (@AuspiceTim) will be bringing another return stacking fund to market. \n\n100% 20+ Year US Treasuries\n+ 100% Long/Flat Commodities\n\n🥞🚀\n\nhttps://t.co/7NUl2Loyl5 https://t.co/4k5YP7NKn4",
+  "url": "https://x.com/choffstein/status/2131147204224299311",
+  "likes": 16,
+  "retweets": 1,
+  "replies": 6,
+  "quotes": 1,
+  "impressions": 3339
+ },
+ {
+  "id": "2131153506774270130",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-10T22:26:05.000Z",
+  "text": "Had Claude add a summary table plus a journal (generated via claude from game events) so I can look over and read what's going on in the world. https://t.co/3X16BzTtSD",
+  "url": "https://x.com/choffstein/status/2131153506774270130",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1692,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131137222954897461",
+   "text": "had claude turn dwarf fortress, played by df-ai, into the screen saver for my omarchy box.\n\ntook like... 20 minutes.\n\nvery much looking forward to watching the rise and eventual downfall of a great dwarven civilization while I work.",
+   "author": "choffstein"
+  }
+ },
+ {
+  "id": "2131182014023995620",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-11T00:19:22.000Z",
+  "text": "The problem with calling it a standard is that it implies everyone should be able to do it at any time. \n\nBut there's plenty of reasons why carrying extra muscle just to meet this standard may be detrimental to someone's athletic goals. \n\nYes, it's largely achievable (especially for 20-30 year old men), but not something any man should be able to, or even want to, achieve at any given time.",
+  "url": "https://x.com/choffstein/status/2131182014023995620",
+  "likes": 8,
+  "retweets": 0,
+  "replies": 3,
+  "quotes": 0,
+  "impressions": 1640,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131157296747307445",
+   "text": "this should be doable for any male at any weight with 2-3 years of training and no real genetics needed https://t.co/LAkVtrg5aB",
+   "author": "0xFaust12"
+  }
+ },
+ {
+  "id": "2131215135503269889",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-11T02:30:59.000Z",
+  "text": "@TheDevilsAdvo11 Haiku.  Passing in both world information and information from each dwarf's page.",
+  "url": "https://x.com/choffstein/status/2131215135503269889",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 30,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131208551703924865",
+   "text": "@choffstein I might need this. What model is the journal running off? Assuming haiku should do it but sonnet for better vibes?",
+   "author": "TheDevilsAdvo11"
+  }
+ },
+ {
+  "id": "2131215942793544167",
+  "username": "choffstein",
+  "username_canon": "choffstein",
+  "type": "reply",
+  "created_at": "2026-12-11T02:34:11.000Z",
+  "text": "@EffMktHype \"Chriskmas\" is good.  I'm stealing it.",
+  "url": "https://x.com/choffstein/status/2131215942793544167",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 1517,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131214730853585229",
+   "text": "Allow me this indulgence of shameless self-promotion, but given it's X'mas time and the rates market threatens to burn down the chRISKmas tree, why not gift yourself the ultimate present: The Ultimate Tourist Guide to Bondistan!\n🎄🎅🎁\n\nhttps://t.co/aV7j6XsUn9",
+   "author": "EffMktHype"
+  }
+ }
+]

@@ -1,10 +1,12 @@
-# @ZeMariaMacedo — посты за 2026-12-10
+# @ZeMariaMacedo — посты за 2026-12-11
 
 Всего: 1
 
-## 2026-12-09 18:22 UTC · ответ
+## 2026-12-10 16:23 UTC · репост
 
-@packyM Thanks man! Means a lot coming from you
+RT @Delphi_Digital: Our Crypto Year Ahead 2027 report is out!
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 38  
-https://x.com/ZeMariaMacedo/status/2130729760477122653
+Quantum and AI fears are testing the foundation of crypto, and investors hav…
+
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 438  
+https://x.com/ZeMariaMacedo/status/2131062304708161967
