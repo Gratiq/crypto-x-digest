@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2131344799286628858",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-11T11:06:13.000Z",
+  "text": "RT @Cameron_Dennis_: I can't express how proud I am of the @NEARProtocol team. We're firing on all cylinders across so many verticals:\n\n• A…",
+  "url": "https://x.com/arthur0x/status/2131344799286628858",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2117,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131069409372614799",
+   "text": "I can't express how proud I am of the @NEARProtocol team. We're firing on all cylinders across so many verticals:\n\n• A peer-to-peer confidential exchange that makes money no matter the market conditions \n\n• AI that's verifiably private and owned by the user\n\n• New yield-bearing assets so people aren't left behind by rising inflation and an uncertain macro environment\n\n• Post-quantum secure treasury products\n\n• Cutting-edge formal verification research that's actually shipping to production\n\n…and so much more.\n\nThe people here are absolutely brilliant and I couldn't imagine a better team, sprea",
+   "author": null
+  }
+ },
+ {
+  "id": "2131458115753374140",
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-11T18:36:30.000Z",
+  "text": "RT @SahilBloom: I regret to inform you that some of the best advice you'll ever receive will come from people who don't deliver it very nic…",
+  "url": "https://x.com/arthur0x/status/2131458115753374140",
+  "likes": 0,
+  "retweets": 1440,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1712,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131374686579593407",
+   "text": "I regret to inform you that some of the best advice you'll ever receive will come from people who don't deliver it very nicely. The blunt mentor. The old coach. The demanding boss. Never become so focused on their delivery that you miss the truth in what they're saying.",
+   "author": null
+  }
+ }
+]

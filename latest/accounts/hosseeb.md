@@ -1,48 +1,76 @@
-# @hosseeb — посты за 2026-12-11
+# @hosseeb — посты за 2026-12-12
 
-Всего: 5
+Всего: 9
 
-## 2026-12-10 07:32 UTC · репост
+## 2026-12-11 17:11 UTC · цитата
 
-RT @iampaulgrewal: A friendly reminder: the First Amendment jealously guards against prior restraints on publication, whether the subject i…
+It's time to build on @VeniceAI.
 
-❤ 0 · 🔁 355 · 💬 0 · цитат 0 · просмотров 1831  
-https://x.com/hosseeb/status/2130928501012464036
+$2.5M incentive fund for ambitious founders to cover their inference costs 👇 https://t.co/olyui6h5I3
 
-## 2026-12-10 15:59 UTC · репост
+❤ 255 · 🔁 26 · 💬 11 · цитат 1 · просмотров 18248  
+https://x.com/hosseeb/status/2131436813093069289
 
-RT @avax: BREAKING: Clear Street to use Avalanche to instantly settle trades on the upcoming NYSE-affiliated tokenized securities platform…
+## 2026-12-11 22:08 UTC · цитата
 
-❤ 0 · 🔁 239 · 💬 0 · цитат 0 · просмотров 1433  
-https://x.com/hosseeb/status/2131056215296008268
+With Astra 6.3, OpenAI is now mogging the pareto frontier.
 
-## 2026-12-10 19:42 UTC · пост
+Ball is back in Anthropic's corner. https://t.co/zqQnrzpfUx https://t.co/OX5YDjPP1H
 
-With the TRACE Act on the floor of Congress, a generational fight is about to begin about the rights of Americans to use AI freely.
+❤ 70 · 🔁 2 · 💬 7 · цитат 0 · просмотров 10843  
+https://x.com/hosseeb/status/2131511524653175232
 
-In light of that, fantastic video by @LawofCodeFM on how First Amendment protections apply to AI models. 
+## 2026-12-11 23:58 UTC · репост
 
-They walk through the history of how free speech interacted with new technologies, from the printing press => dangerous physics => encryption => burning DVDs => and now to AI models. 
+RT @dragonfly: .@ErikVoorhees is building @VeniceAI like the great port of Venice: Al models come in, builders take what they need.
 
-Take an hour this weekend and educate yourself👇
+"Anyth…
 
-https://t.co/WkUldoJEth
+❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 1214  
+https://x.com/hosseeb/status/2131539229373272443
 
-❤ 59 · 🔁 10 · 💬 6 · цитат 0 · просмотров 10028  
-https://x.com/hosseeb/status/2131112279810977869
+## 2026-12-12 00:03 UTC · репост
 
-## 2026-12-10 20:23 UTC · репост
+RT @WuBlockchain: Haseeb Qureshi: Bitcoin Must Go Post-Quantum to Regain Institutional Confidence
 
-RT @benhylak: agent issues are getting a lot harder to detect. and scarier too!
+Dragonfly Capital Managing Partner Hasee…
 
-today we’re announcing the first real-time, unsupervised i…
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 1161  
+https://x.com/hosseeb/status/2131540461508829492
 
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 1464  
-https://x.com/hosseeb/status/2131122568346403094
+## 2026-12-12 00:23 UTC · ответ
 
-## 2026-12-10 23:54 UTC · ответ
+@tmcinerney4 @VeniceAI you just had to ask nicely
 
-@JacobRobinsonJD @LawofCodeFM 🫡
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 149  
+https://x.com/hosseeb/status/2131545326746243233
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 152  
-https://x.com/hosseeb/status/2131175821503311975
+## 2026-12-12 01:44 UTC · репост
+
+RT @matthew_d_green: Some of the top cryptographers in my field have written an open letter to the frontier AI labs, explaining the impact…
+
+❤ 0 · 🔁 276 · 💬 0 · цитат 0 · просмотров 1207  
+https://x.com/hosseeb/status/2131565764767523005
+
+## 2026-12-12 01:54 UTC · цитата
+
+The most hilarious outcome would be if the US govt legalized psychedelics to win the AI race. https://t.co/OwaXVig3dO
+
+❤ 83 · 🔁 2 · 💬 14 · цитат 0 · просмотров 10778  
+https://x.com/hosseeb/status/2131568322978402622
+
+## 2026-12-12 02:43 UTC · репост
+
+RT @spinningjoe: HEARTBREAKING: podcast you like has digression into topic you actually know about
+
+❤ 0 · 🔁 883 · 💬 0 · цитат 0 · просмотров 1221  
+https://x.com/hosseeb/status/2131580705247477939
+
+## 2026-12-12 02:46 UTC · репост
+
+RT @GavinSBaker: Open-source is profoundly American.
+
+Freedom of speech and freedom of religion are foundational to our country. Every Amer…
+
+❤ 0 · 🔁 554 · 💬 0 · цитат 0 · просмотров 1110  
+https://x.com/hosseeb/status/2131581364822818867

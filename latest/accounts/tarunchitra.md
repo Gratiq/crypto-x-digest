@@ -1,79 +1,107 @@
-# @tarunchitra — посты за 2026-12-11
+# @tarunchitra — посты за 2026-12-12
 
-Всего: 10
+Всего: 14
 
-## 2026-12-10 12:21 UTC · цитата
+## 2026-12-11 17:55 UTC · репост
 
-tl;dr: Ramanujan might have lived in the 1920s but was a time traveler who reached the singularity before everyone else https://t.co/fBSyLUjh15
+RT @LyberAI: Lyber’s frontier zero refusal &amp; zero data retention uncensored models are now accessible on @NousResearch’s Hermes.
 
-❤ 486 · 🔁 12 · 💬 12 · цитат 4 · просмотров 48303  
-https://x.com/tarunchitra/status/2131001276871614818
+Access it…
 
-## 2026-12-10 12:36 UTC · репост
+❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 420  
+https://x.com/tarunchitra/status/2131447899829702877
 
-RT @ArthurB: https://t.co/Ayk4sunoog
+## 2026-12-11 19:21 UTC · репост
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 451  
-https://x.com/tarunchitra/status/2131005184302039094
+RT @theemozilla: Truly we live in remarkable times. I built Proof Finder as a side project over two weeks and seeing it develop novel findi…
 
-## 2026-12-10 13:02 UTC · цитата
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 408  
+https://x.com/tarunchitra/status/2131469527623860557
 
-Everyone is wondering about what happens to B300 prices after US legislation, but not enough people are worried about hagoromo prices now that mathematicians have moved on to prompting from chalkboards https://t.co/p1OkDPTHH1
+## 2026-12-11 19:30 UTC · репост
 
-❤ 27 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2284  
-https://x.com/tarunchitra/status/2131011624861589579
+RT @GavinSBaker: Open-source is profoundly American.
 
-## 2026-12-10 13:04 UTC · репост
+Freedom of speech and freedom of religion are foundational to our country. Every Amer…
 
-RT @ClementDelangue: If you haven’t yet, it’s time to start speaking up about the importance of protecting open-source AI!
+❤ 0 · 🔁 554 · 💬 0 · цитат 0 · просмотров 347  
+https://x.com/tarunchitra/status/2131471690781589966
 
-❤ 0 · 🔁 1209 · 💬 0 · цитат 0 · просмотров 442  
-https://x.com/tarunchitra/status/2131012274387112193
+## 2026-12-11 19:41 UTC · репост
 
-## 2026-12-10 15:19 UTC · репост
+RT @valkenburgh: Open weight models are free speech
 
-RT @zeynep: Ed was the Deputy U.S. Chief Technology Officer in the Obama White House, btw.
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 362  
+https://x.com/tarunchitra/status/2131474470242258959
 
-We are on a path that’s very lucrative for US b…
+## 2026-12-11 20:09 UTC · репост
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 435  
-https://x.com/tarunchitra/status/2131046037544456276
+RT @bgurley: A Message for U.S. Legislators on the Consequences of Blocking Open AI Models: https://t.co/SIP720gHHX
 
-## 2026-12-10 20:44 UTC · репост
+❤ 0 · 🔁 584 · 💬 0 · цитат 0 · просмотров 347  
+https://x.com/tarunchitra/status/2131481510175814026
 
-RT @OseroHQ: Osero expands into institutional credit with allocation capacity from @SkyEcosystem.
+## 2026-12-11 21:05 UTC · репост
 
-Introducing Osero Foundry, a stablecoin…
+RT @albertwenger: This is infuriating because Anthropic has chosen the most complex and least safe path of one model to rule them all with…
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 355  
-https://x.com/tarunchitra/status/2131127985550066108
+❤ 0 · 🔁 152 · 💬 0 · цитат 0 · просмотров 336  
+https://x.com/tarunchitra/status/2131495563007066273
 
-## 2026-12-10 20:44 UTC · репост
+## 2026-12-11 21:05 UTC · репост
 
-RT @TaylorLorenz: People need to recognize that this effort to crack down on our rights isn’t just a Dario thing. For the past decade I hav…
+RT @innovationcncl: 🚨 Google Brain co-founder Andrew Ng at Stanford:
 
-❤ 0 · 🔁 234 · 💬 0 · цитат 0 · просмотров 375  
-https://x.com/tarunchitra/status/2131128029220860263
+"AI safety has been used as a weapon against open weight models in a…
 
-## 2026-12-10 20:47 UTC · репост
+❤ 0 · 🔁 2114 · 💬 0 · цитат 0 · просмотров 353  
+https://x.com/tarunchitra/status/2131495592442675609
 
-RT @ilblackdragon: The new U.S. bill proposing KYC on open weights model usage is a major red flag. In just a few days we went from concern…
+## 2026-12-11 21:11 UTC · репост
 
-❤ 0 · 🔁 173 · 💬 0 · цитат 0 · просмотров 349  
-https://x.com/tarunchitra/status/2131128805204934863
+RT @deliprao: If Dario can pirate books, we should be able to pirate models.
 
-## 2026-12-11 00:03 UTC · репост
+❤ 0 · 🔁 1132 · 💬 0 · цитат 0 · просмотров 366  
+https://x.com/tarunchitra/status/2131497031344730619
 
-RT @NousResearch: Science and math are opening up to anyone with a laptop and an agent. We believe this will have an immensely positive imp…
+## 2026-12-11 21:50 UTC · репост
 
-❤ 0 · 🔁 268 · 💬 0 · цитат 0 · просмотров 306  
-https://x.com/tarunchitra/status/2131178088050413836
+RT @ilblackdragon: Governments banning privacy and encryption in the name of safety and security is not new.  It happened in the US in 1998…
 
-## 2026-12-11 00:24 UTC · репост
+❤ 0 · 🔁 66 · 💬 0 · цитат 0 · просмотров 333  
+https://x.com/tarunchitra/status/2131506814541828607
 
-RT @linamkhan: Merging AI companies into a single entity is an astonishingly bad idea. 
+## 2026-12-11 21:50 UTC · репост
 
-A small number of firms already wield extraordinar…
+RT @matthew_d_green: I realize everyone has bigger things to worry about right now. But while everyone was distracted, representatives in t…
 
-❤ 0 · 🔁 661 · 💬 0 · цитат 0 · просмотров 335  
-https://x.com/tarunchitra/status/2131183264912245057
+❤ 0 · 🔁 1494 · 💬 0 · цитат 0 · просмотров 354  
+https://x.com/tarunchitra/status/2131506900621807648
+
+## 2026-12-11 21:54 UTC · репост
+
+RT @openface_ai: Thank you to everyone who donated — 100% is going directly into multi-TB super-seeders, high-speed indexing, and independe…
+
+❤ 0 · 🔁 65 · 💬 0 · цитат 0 · просмотров 394  
+https://x.com/tarunchitra/status/2131507838736310361
+
+## 2026-12-11 23:46 UTC · репост
+
+RT @TimSweeneyEpic: This is every bit as insane as holding Microsoft liable for everything everyone writes with Microsoft Word, and holding…
+
+❤ 0 · 🔁 918 · 💬 0 · цитат 0 · просмотров 363  
+https://x.com/tarunchitra/status/2131536233360753133
+
+## 2026-12-12 00:08 UTC · репост
+
+RT @MurielMedard: So it seems that our conjecture might be resolved!
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 342  
+https://x.com/tarunchitra/status/2131541719493837105
+
+## 2026-12-12 04:03 UTC · репост
+
+RT @star_okx: The crypto industry has proven its resilience time and again. I’m confident we can meet the post-quantum challenge, but movin…
+
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 275  
+https://x.com/tarunchitra/status/2131600693685334456

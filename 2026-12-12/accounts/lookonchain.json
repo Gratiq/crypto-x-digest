@@ -1,0 +1,92 @@
+[
+ {
+  "id": "2131381906784854033",
+  "username": "lookonchain",
+  "username_canon": "lookonchain",
+  "type": "original",
+  "created_at": "2026-12-11T13:33:40.000Z",
+  "text": "Dec 11 Update:\n\n#Bitcoin ETFs:\n1D NetFlow: +3,123 $BTC(+$145.81M)🟢\n7D NetFlow: +1,663 $BTC(+$77.61M)🟢\n\n#Ethereum ETFs:\n1D NetFlow: +24,052 $ETH(+$34.89M)🟢\n7D NetFlow: -12,720 $ETH(-$18.45M)🔴 https://t.co/GmDt6FJOZM",
+  "url": "https://x.com/lookonchain/status/2131381906784854033",
+  "likes": 152,
+  "retweets": 13,
+  "replies": 40,
+  "quotes": 6,
+  "impressions": 46947
+ },
+ {
+  "id": "2131390943035297824",
+  "username": "lookonchain",
+  "username_canon": "lookonchain",
+  "type": "original",
+  "created_at": "2026-12-11T14:09:34.000Z",
+  "text": "BlackRock has seen 4 consecutive days of $ETH inflows, totaling 136,579 $ETH ($197.4M), and 3 consecutive days of $BTC inflows, totaling 4,933 $BTC ($230M). https://t.co/H2Vg1rnvL7",
+  "url": "https://x.com/lookonchain/status/2131390943035297824",
+  "likes": 353,
+  "retweets": 26,
+  "replies": 65,
+  "quotes": 7,
+  "impressions": 54120
+ },
+ {
+  "id": "2131554386862285056",
+  "username": "lookonchain",
+  "username_canon": "lookonchain",
+  "type": "original",
+  "created_at": "2026-12-12T00:59:02.000Z",
+  "text": "Arthur Hayes (@CryptoHayes) bought another 8,432 $HYPE ($504K), 67,204 $UNI ($253K), and 2.62M $ENA ($253K).\n\nhttps://t.co/DXKXubxP65 https://t.co/7szdx2tHSB",
+  "url": "https://x.com/lookonchain/status/2131554386862285056",
+  "likes": 265,
+  "retweets": 14,
+  "replies": 57,
+  "quotes": 8,
+  "impressions": 47925
+ },
+ {
+  "id": "2131570483418345574",
+  "username": "lookonchain",
+  "username_canon": "lookonchain",
+  "type": "quote",
+  "created_at": "2026-12-12T02:03:00.000Z",
+  "text": "Whale 0xc998 bought another 95,265 $VVV ($2.16M) and now holds 665,604 $VVV ($14.8M).\nhttps://t.co/MWDsiWcNoV https://t.co/hV8Xz7pNoS",
+  "url": "https://x.com/lookonchain/status/2131570483418345574",
+  "likes": 85,
+  "retweets": 4,
+  "replies": 11,
+  "quotes": 2,
+  "impressions": 31794,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130864010333733236",
+   "text": "Whale 0xc998 is using looping on Morpho to go long on $VVV.\n\n10 hours ago, he borrowed 1M $USDC from Morpho, bought 42,579 $VVV at $23.5, and deposited it back into Morpho.\n\nHe now has 421,636 $VVV ($10.6M) deposited as collateral and 5.2M $USDC in loans on Morpho.\n\nhttps://t.co/izyUJ9EW8M",
+   "author": "lookonchain"
+  }
+ },
+ {
+  "id": "2131572018076385299",
+  "username": "lookonchain",
+  "username_canon": "lookonchain",
+  "type": "original",
+  "created_at": "2026-12-12T02:09:06.000Z",
+  "text": "After over a year of dormancy, whale 0xDEd1 sold 300,001 $LINK ($2.11M) at $7.05 over the past 24 hours.\n\nhttps://t.co/bdCRuKiZsd\nhttps://t.co/WyUzXp0eln https://t.co/hTTlmy2gkf",
+  "url": "https://x.com/lookonchain/status/2131572018076385299",
+  "likes": 97,
+  "retweets": 8,
+  "replies": 24,
+  "quotes": 1,
+  "impressions": 32233
+ },
+ {
+  "id": "2131573277902700987",
+  "username": "lookonchain",
+  "username_canon": "lookonchain",
+  "type": "original",
+  "created_at": "2026-12-12T02:14:06.000Z",
+  "text": "Aguila Trades (@AguilaTrades) is back again!\n\nHe opened a 40x long on 1,500 $BTC ($71.2M) and is already up $1.11M.\n\nLiquidation price: $46,356.59\n\nhttps://t.co/3KebVFQ2Rw https://t.co/8bUl6dKL8b",
+  "url": "https://x.com/lookonchain/status/2131573277902700987",
+  "likes": 240,
+  "retweets": 9,
+  "replies": 68,
+  "quotes": 7,
+  "impressions": 47540
+ }
+]

@@ -1,138 +1,185 @@
-# @Theunipcs — посты за 2026-12-11
+# @Theunipcs — посты за 2026-12-12
 
-Всего: 12
+Всего: 16
 
-## 2026-12-10 14:11 UTC · пост
+## 2026-12-11 10:26 UTC · ответ
 
-a lot of altcoins and memecoins are trading significantly below their highs this year
+@outoftrencheees 🙏
 
-some of these dips could end up being generational buying opportunities
+❤ 12 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2591  
+https://x.com/theunipcs/status/2131334774065389757
 
-what are you accumulating here?
+## 2026-12-11 10:27 UTC · репост
 
-which dips are you buying? 👀
+RT @SunFlowSolana: $PONS fell 30% from yesterday’s highs
 
-❤ 1125 · 🔁 93 · 💬 647 · цитат 25 · просмотров 85280  
-https://x.com/theunipcs/status/2131028913941836267
+Most of that sell pressure came from CEX wallets
 
-## 2026-12-10 17:17 UTC · цитата
+Whales and small wallets were a…
 
-Robinhood taking so long to list what is by far the biggest launchpad (or project of any nature) native to their chain was 100% a fumble
+❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 20787  
+https://x.com/theunipcs/status/2131334980701913537
 
-but them listing $PONS here near the pico-bottom of an 86% correction from its impulsive move to ATH will end up being a chad move in hindsight
+## 2026-12-11 10:32 UTC · цитата
 
-make no mistake:
+imagine selling the Robinhood $PONS listing when every user cohort is aggressively buying the dip
 
-there will be another Robinhood season, and it will be far more aggressive than any of the previous ones
+read that again
 
-❤ 824 · 🔁 63 · 💬 123 · цитат 8 · просмотров 114414  
-https://x.com/theunipcs/status/2131075824732262475
+the most dominant launchpad on the hottest new blockchain of the cycle just got listed on the world's most significant retail trading platform after an 86% drawdown
 
-## 2026-12-10 17:23 UTC · ответ
+and your reaction is to SELL?
 
-also:
+when you have an opportunity like this, you don't panic sell into the listing
 
-many have asked me why i haven't actively posted about PONS or Robinhood chain recently 
+you aggressively slam the BUY button
 
-it's simple: there's no point acting holier than the pope.
+the people selling the Robinhood $PONS listing are going to regret it
 
-i figured there was no point aggressively bull posting their chain if they can't do basic stuff like listing assets that deserve it on time
+BIG TIME 👀
 
-so this listing is pretty good step in the right direction!
+❤ 489 · 🔁 67 · 💬 102 · цитат 17 · просмотров 79501  
+https://x.com/theunipcs/status/2131336212128403554
 
-❤ 97 · 🔁 3 · 💬 14 · цитат 1 · просмотров 7404  
-https://x.com/theunipcs/status/2131077302503043215
+## 2026-12-11 10:37 UTC · ответ
 
-## 2026-12-10 17:35 UTC · ответ
+@FTPager GOD WILLING 🙏
 
-@cozypront yeah that's 100% bad ngl
+❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3235  
+https://x.com/theunipcs/status/2131337615848656991
 
-but it's going to be irrelevant in the grand scheme of things
+## 2026-12-11 10:38 UTC · ответ
 
-same happened with cashcat when it was listed
+you can whine about the insider front-running of the Robinhood listing 
 
-days later it was trading multiple Xs from listing lows
+or you can take advantage of the generational entry they gave and position accordingly
 
-❤ 53 · 🔁 5 · 💬 7 · цитат 0 · просмотров 4980  
-https://x.com/theunipcs/status/2131080313560522969
+up to you
 
-## 2026-12-10 17:42 UTC · репост
+❤ 59 · 🔁 3 · 💬 9 · цитат 0 · просмотров 5690  
+https://x.com/theunipcs/status/2131337938650660932
 
-RT @TheMemeMarketss: Unipcs Just Dropped His Top 5 Coins for 10x This Cycle 👀
+## 2026-12-11 11:00 UTC · ответ
 
-@theunipcs https://t.co/e1qxkD99qk
+i'm the #1 earner on fomo despite only joining around mid-year
 
-❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 19792  
-https://x.com/theunipcs/status/2131082078007496746
+tbh, i've objectively left 7 figures on the table by not being on pumpfun
 
-## 2026-12-10 19:22 UTC · репост
+and that's not even accounting for the fact that, based on offers they've made in the past, they'd happily pay me 7 figures minimum and make me an advisor if i chose to use their platform
 
-RT @SunFlowSolana: Over the past 30 days, $USELESS whales firmly flipped bullish 
+i wish fomo provided better incentives that allowed them to compete more aggressively for creators (something i've repeatedly communicated to them privately)
 
-Small wallets are entirely exhausted of sell pressure wi…
+i've mostly stayed away from pump out of principle
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 18747  
-https://x.com/theunipcs/status/2131107363608281515
+but i'll be honest: even i sometimes question whether leaving that much money on the table is the right decision
 
-## 2026-12-10 19:23 UTC · ответ
+especially after the past few months, during which i've been falsely accused of things i would never do, with those accusations continuing to this day
 
-@SunFlowSolana fading is solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+from a public perception standpoint, people are going to talk regardless
 
-❤ 85 · 🔁 10 · 💬 18 · цитат 0 · просмотров 5666  
-https://x.com/theunipcs/status/2131107432487362894
+yet i could potentially make several million without actually doing anything objectively wrong
 
-## 2026-12-10 19:31 UTC · ответ
+so i sometimes wonder whether my decision to stay away is based on sound, objective and critical thinking
 
-@gem_insider 👀👀
+i've so far avoided them out of principle, particularly when they still have their sponsored clowns, scooter and co, attacking me to this day
 
-❤ 28 · 🔁 2 · 💬 4 · цитат 0 · просмотров 3560  
-https://x.com/theunipcs/status/2131109491449942296
+at the end of the day, i think there's one thing we can all agree on:
 
-## 2026-12-10 20:24 UTC · цитата
+a more competitive fomo that provides better incentives for creators would be a massive positive for the entire space
 
-you can buy $PONS on Robinhood Chain for just $70m market cap
+❤ 35 · 🔁 4 · 💬 13 · цитат 1 · просмотров 2922  
+https://x.com/theunipcs/status/2131343271351730190
 
-yeah, you heard that right
+## 2026-12-11 11:09 UTC · ответ
 
-the launchpad commanding 80–90% market share on the hottest new chain in crypto is trading below $100m
+@PumpfunEco @PoorGoat_ interesting
 
-and here's where it gets REALLY interesting:
+❤ 161 · 🔁 1 · 💬 61 · цитат 4 · просмотров 16774  
+https://x.com/theunipcs/status/2131345738332553345
 
-- all tokens are already in circulation
-- 80% of revenue goes directly towards buying back and burning $PONS
-- it dominates its category with 80–90% market share
+## 2026-12-11 11:18 UTC · цитата
 
-now compare that to $PUMP, its closest Solana competitor, trading at a $1.1 BILLION valuation despite a significant supply overhang
+$MARSCOIN is displaying some VERY interesting relative strength today
 
-let that sink in
+and it's been doing so consistently lately
 
-the valuation gap is absolutely insane
+the more i look at the chart, the more convinced i become that this is a local bottom
 
-i genuinely believe most people haven't even begun to grasp how early they are to $PONS
+IMO, $MARSCOIN is setting up for a monster rally
 
-this is the kind of asymmetric opportunity people will wish they had paid attention to sooner 👀
+and i wouldn't be surprised if the move catches a LOT of people off guard 👀
 
-❤ 472 · 🔁 45 · 💬 117 · цитат 7 · просмотров 57996  
-https://x.com/theunipcs/status/2131122782066929843
+❤ 315 · 🔁 36 · 💬 104 · цитат 8 · просмотров 49696  
+https://x.com/theunipcs/status/2131347795999133741
 
-## 2026-12-10 23:07 UTC · ответ
+## 2026-12-11 11:47 UTC · ответ
 
-@liamcrpto ❤️‍🔥🫡
+@xeraphinesol @fomo 🙏🫡
 
-❤ 56 · 🔁 3 · 💬 11 · цитат 2 · просмотров 3941  
-https://x.com/theunipcs/status/2131164009466650851
+❤ 48 · 🔁 0 · 💬 9 · цитат 0 · просмотров 3914  
+https://x.com/theunipcs/status/2131355062345839044
 
-## 2026-12-11 00:03 UTC · ответ
+## 2026-12-11 14:12 UTC · цитата
 
-@Clark10x yeah prolly
+i'm once again reiterating that solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk will be the first memecoin to hit $1 BILLION this cycle
 
-❤ 19 · 🔁 0 · 💬 9 · цитат 0 · просмотров 2857  
-https://x.com/theunipcs/status/2131178040071708985
+it's also the $DOGE / $PEPE type runner of the cycle
 
-## 2026-12-11 00:03 UTC · репост
+bookmark this! https://t.co/My2kaedb4E
 
-RT @BujarskiEv: $USELESS will bounce the hardest and most aggressively HODL 
-2027 will be a banger
+❤ 736 · 🔁 82 · 💬 198 · цитат 20 · просмотров 72671  
+https://x.com/theunipcs/status/2131391553193349275
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 15789  
-https://x.com/theunipcs/status/2131178092408488034
+## 2026-12-11 15:05 UTC · ответ
+
+@Aurelius0121 very insightful exercise!
+
+❤ 13 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2760  
+https://x.com/theunipcs/status/2131405043689542124
+
+## 2026-12-11 15:23 UTC · репост
+
+RT @Flashvos: i don't have premium on x but i habe thesis for $USELESS on my notes https://t.co/Z2ixgkiJOV
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 20832  
+https://x.com/theunipcs/status/2131409422266073261
+
+## 2026-12-11 15:32 UTC · репост
+
+RT @theunipcs: you could literally buy the top 5 coins in my fomo portfolio and be set for the rest of the cycle:
+
+- solana:Dz9mQ9NzkBcCsuG…
+
+❤ 0 · 🔁 162 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2131411756488765814
+
+## 2026-12-11 17:17 UTC · ответ
+
+@Aurelius0121 it hit $38m on Gate today and volume is up over 1,000% there
+
+someone is definitely twapping hard on CEXs 👀
+
+❤ 175 · 🔁 19 · 💬 29 · цитат 4 · просмотров 15876  
+https://x.com/theunipcs/status/2131438162828222802
+
+## 2026-12-12 01:57 UTC · цитата
+
+$PONS has basically reversed the Robinhood listing sell-off
+
+barely 15 hours after i warned that sellers will regret it
+
+do you remember how relentless and aggressive the $PONS sell-off was after it hit $960m ATH?
+
+where it kept dumping non-stop until it went below $100m market cap
+
+now get ready for the reverse!
+
+❤ 380 · 🔁 49 · 💬 88 · цитат 8 · просмотров 38545  
+https://x.com/theunipcs/status/2131569041261154369
+
+## 2026-12-12 02:09 UTC · ответ
+
+@cryptoklotz 👀👀
+
+❤ 18 · 🔁 3 · 💬 10 · цитат 0 · просмотров 3120  
+https://x.com/theunipcs/status/2131572153581445344

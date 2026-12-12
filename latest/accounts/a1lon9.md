@@ -1,232 +1,146 @@
-# @a1lon9 — посты за 2026-12-11
+# @a1lon9 — посты за 2026-12-12
 
-Всего: 28
+Всего: 17
 
-## 2026-12-10 15:45 UTC · репост
+## 2026-12-11 17:40 UTC · репост
 
-RT @json1444: the next $1M Pumpfun competition starts in ~40 minutes
+RT @Pumpfun: Day 1 of the $1M Christmas Comp is a wrap 🎄🏆
 
-here's what the very long list of eligible winners will receive:
+@ilyunow sits at the top of the leaderboard after spending 19 of the first 24 ho…
 
-1st…
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 11278  
+https://x.com/a1lon9/status/2131444067951083940
 
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 18439  
-https://x.com/a1lon9/status/2131052805959852324
+## 2026-12-11 17:40 UTC · ответ
 
-## 2026-12-10 15:46 UTC · ответ
+@Pumpfun @ilyunow I can feel this is going to be genny
 
-@json1444 @DotKek69420 lock in
+❤ 63 · 🔁 1 · 💬 47 · цитат 4 · просмотров 5938  
+https://x.com/a1lon9/status/2131444097521197307
 
-❤ 134 · 🔁 14 · 💬 89 · цитат 3 · просмотров 6404  
-https://x.com/a1lon9/status/2131052821541994589
+## 2026-12-11 20:57 UTC · репост
 
-## 2026-12-10 17:07 UTC · репост
+RT @yogurt_eth: Pump fun saved my life https://t.co/GPfSIjwSrb
 
-RT @Pumpfun: The $1,000,000 Christmas Comp is LIVE 🎄🏆
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 17548  
+https://x.com/a1lon9/status/2131493568393159022
 
-Use up to $10k to compete for $1,000,000 in prizes. The Top 30 eligible traders with…
+## 2026-12-11 21:13 UTC · ответ
 
-❤ 0 · 🔁 65 · 💬 0 · цитат 0 · просмотров 11160  
-https://x.com/a1lon9/status/2131073211307798595
+@lonemikol Hell yea
 
-## 2026-12-10 17:22 UTC · пост
+❤ 34 · 🔁 1 · 💬 17 · цитат 0 · просмотров 3533  
+https://x.com/a1lon9/status/2131497513303912517
 
-literally a once in a lifetime moment during the final minute of the last spot trading competition on Pumpfun
+## 2026-12-11 21:13 UTC · репост
 
-shoutout @tofikyeah &amp; @tarzan for an absolutely incredible battle! 
+RT @lonemikol: Hell yea https://t.co/9NdJskyXA9
 
-excited to see some more action in the $1M Christmas Comp (live now!) https://t.co/oEiXa0fqN8
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 15867  
+https://x.com/a1lon9/status/2131497522283835897
 
-❤ 490 · 🔁 53 · 💬 199 · цитат 35 · просмотров 72463  
-https://x.com/a1lon9/status/2131077055324487750
+## 2026-12-11 21:13 UTC · репост
 
-## 2026-12-10 17:22 UTC · цитата
+RT @NOT_U_0x: Ape and call = callout rewards 
 
-Join the next one, live NOW! https://t.co/wydicdPimb
+Only on @Pumpfun 
 
-❤ 50 · 🔁 3 · 💬 28 · цитат 1 · просмотров 8898  
-https://x.com/a1lon9/status/2131077062320595357
+Started with 1 sol.. now I have over $800 on callout rewards https://t.co…
 
-## 2026-12-10 17:23 UTC · ответ
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 16024  
+https://x.com/a1lon9/status/2131497623198789684
 
-@Pumpfun imagine you finish top 30 and get one of the prizes on christmas eve that shit a movie to me
+## 2026-12-11 21:13 UTC · ответ
 
-❤ 188 · 🔁 11 · 💬 82 · цитат 7 · просмотров 11725  
-https://x.com/a1lon9/status/2131077252125495689
+@NOT_U_0x @Pumpfun love to see it
 
-## 2026-12-10 18:21 UTC · репост
+❤ 76 · 🔁 4 · 💬 29 · цитат 1 · просмотров 4254  
+https://x.com/a1lon9/status/2131497644212232198
 
-RT @TradingTerminal: The $1,000,000 Christmas Comp by Pumpfun is live on Terminal 🎄
+## 2026-12-11 21:14 UTC · репост
 
-Trade with up to $10k and compete for $1,000,000 in pr…
+RT @slevinon: $28K in a fucking week from callouts alone.
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 17829  
-https://x.com/a1lon9/status/2131092004486660103
+I'm so fucking thankful for @Pumpfun and everyone who's been supporting me. @Pum…
 
-## 2026-12-10 18:25 UTC · ответ
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 16912  
+https://x.com/a1lon9/status/2131497768602771752
 
-@TradingTerminal app, web, and Terminal! no excuse not to get involved with the christmas comp
+## 2026-12-11 22:03 UTC · пост
 
-❤ 64 · 🔁 2 · 💬 33 · цитат 1 · просмотров 4976  
-https://x.com/a1lon9/status/2131092962742308990
+Perps via Pumpfun have crossed $3.36B in volume just 76 days after launch, making Pumpfun the fastest Hyperliquid frontend to reach this milestone.
 
-## 2026-12-10 21:59 UTC · пост
+That’s more than twice the volume the runner-up had 76 days after its own launch.
 
-https://t.co/NFmFcss4ju
+The number of perps traders on Pumpfun has also https://t.co/Ca3SrkGE0d
 
-❤ 758 · 🔁 121 · 💬 355 · цитат 111 · просмотров 130703  
-https://x.com/a1lon9/status/2131146902490280300
+❤ 370 · 🔁 30 · 💬 126 · цитат 18 · просмотров 51103  
+https://x.com/a1lon9/status/2131510283676098840
 
-## 2026-12-10 22:01 UTC · ответ
+## 2026-12-11 22:28 UTC · репост
 
-@blu6k taste pays, so does consistency!
+RT @0xNasta: A third of wallets funding pumpfun perps got paid Callout Rewards before their first deposit,
 
-❤ 80 · 🔁 0 · 💬 35 · цитат 3 · просмотров 4897  
-https://x.com/a1lon9/status/2131147258641186893
+44% of tracked perps wallets st…
 
-## 2026-12-10 22:01 UTC · репост
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 16638  
+https://x.com/a1lon9/status/2131516473592226056
 
-RT @blu6k: ive been calling out coins on pf for the last few days and am not afraid to admit I was one of those people that assumed it was…
+## 2026-12-11 22:41 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 16558  
-https://x.com/a1lon9/status/2131147266463617052
+@CasterNL slowly at first...
 
-## 2026-12-10 22:19 UTC · репост
+❤ 81 · 🔁 1 · 💬 45 · цитат 3 · просмотров 4813  
+https://x.com/a1lon9/status/2131519887986344064
 
-RT @0xNasta: tldr of the new callout rewards algo:
+## 2026-12-11 22:42 UTC · репост
 
-&gt; One daily pot
-&gt; Scored on tailer volume and how far the coin ran at 1h, 4h, 24h and 4…
+RT @CasterNL: We’re so back 
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 16861  
-https://x.com/a1lon9/status/2131151793782743119
+I don’t have a huge following at all, so it’s unreal to see Pump give traders like me a real shot at earning…
 
-## 2026-12-10 22:21 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 16488  
+https://x.com/a1lon9/status/2131519898660884989
 
-@0xNasta good TL:DR;
+## 2026-12-11 23:05 UTC · репост
 
-❤ 29 · 🔁 0 · 💬 19 · цитат 0 · просмотров 3287  
-https://x.com/a1lon9/status/2131152426623513067
+RT @Limfork: Got cooked onchain today but at least we got paid on pumpfun callouts ✌🏻
 
-## 2026-12-10 22:49 UTC · ответ
+This shit is money glitch
 
-@insidecalls we're confident in our real-time anti-fraud moderation, but as with any rewards program it will always be cat and mouse
+If you’re still not calli…
 
-however, if you attempt to game the system - KOL or not - you will be permanently banned!
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 15918  
+https://x.com/a1lon9/status/2131525927922532440
 
-❤ 47 · 🔁 2 · 💬 15 · цитат 2 · просмотров 10866  
-https://x.com/a1lon9/status/2131159307697934777
+## 2026-12-11 23:42 UTC · ответ
 
-## 2026-12-10 22:49 UTC · ответ
+@LilCryptoCarrot @Pumpfun @PumpfunCreators @PumpfunEco 🥕🥕
 
-@Falconcrypto_ welcome!
+❤ 121 · 🔁 26 · 💬 53 · цитат 5 · просмотров 10646  
+https://x.com/a1lon9/status/2131535209208393985
 
-❤ 6 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3406  
-https://x.com/a1lon9/status/2131159379449897157
+## 2026-12-11 23:42 UTC · репост
 
-## 2026-12-10 22:50 UTC · ответ
+RT @LilCryptoCarrot: Just hit over $150,000 in callout rewards. 
 
-it's not coins specifically that are boosted, it's ecosystems or behaviors
+Can’t believe I started calling only 3 months ago on PumpFun.
 
-the previous day's boosts aren't a confirmation of what tomorrow will bring, but historically:
+I learned…
 
-• non-SOL has been boosted for many weeks
-• selective callers for many weeks
-• high market cap for many weeks
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 15723  
+https://x.com/a1lon9/status/2131535219236987212
 
-we usually announce limited time boosts on @Pumpfun, such as the recent Elysium & Base boosts
+## 2026-12-12 07:05 UTC · репост
 
-❤ 7 · 🔁 1 · 💬 6 · цитат 3 · просмотров 3389  
-https://x.com/a1lon9/status/2131159553853325343
+RT @f_nc_y: some memetic quants and tastemakers to follow on @Pumpfun https://t.co/gM6wpzXPk4
 
-## 2026-12-10 22:51 UTC · ответ
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 9238  
+https://x.com/a1lon9/status/2131646577597178086
 
-well, having an open position for your callout is what allows you to get tailers, so closing it too early means you no longer get tailers (closing most of it has a similar effect too, as potential tailers can see you've lost conviction in your own callout, so will choose not to tail your trade)
+## 2026-12-12 07:05 UTC · ответ
 
-however, if you do get tailers but choose to close your position before the payout takes place, the volume you previously generated when your position was open may still be eligible for rewards, especially if the callout continues performing
+@f_nc_y @Pumpfun good picks!
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2872  
-https://x.com/a1lon9/status/2131159978463641619
-
-## 2026-12-10 22:52 UTC · репост
-
-RT @Zzztiming_: It really doesn't matter if you have crazy much followers or very small followers on pumpfun. The callout pay reward trigge…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 16358  
-https://x.com/a1lon9/status/2131160049032806433
-
-## 2026-12-10 22:52 UTC · ответ
-
-@Zzztiming_ @Pumpfun nice!
-
-❤ 27 · 🔁 1 · 💬 13 · цитат 1 · просмотров 3128  
-https://x.com/a1lon9/status/2131160061884125484
-
-## 2026-12-10 22:53 UTC · ответ
-
-@enwardhardr happy to hear that! let me know if you have any additional feedback if we need to make this even clearer
-
-❤ 8 · 🔁 1 · 💬 9 · цитат 0 · просмотров 3206  
-https://x.com/a1lon9/status/2131160281057554453
-
-## 2026-12-10 23:15 UTC · репост
-
-RT @PumpfunEco: The Callout Rewards millionaire club has a new member!
-
-@PoorGoat_ has now earned $1,000,000 in Callout Rewards on Pumpfun.…
-
-❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 14652  
-https://x.com/a1lon9/status/2131165931309293893
-
-## 2026-12-10 23:15 UTC · ответ
-
-@PumpfunEco @PoorGoat_ W @PoorGoat_
-
-❤ 40 · 🔁 1 · 💬 15 · цитат 0 · просмотров 3761  
-https://x.com/a1lon9/status/2131165953509769473
-
-## 2026-12-10 23:26 UTC · репост
-
-RT @xhakiliri: Told you i will do it and i did it  @Pumpfun https://t.co/cQPCxThHpl
-
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 15801  
-https://x.com/a1lon9/status/2131168743615242571
-
-## 2026-12-10 23:27 UTC · репост
-
-RT @chasethemunny: That callout reward money hit like crack in the 80s bruh 😂🔥 https://t.co/ZzT08Zc9t5
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/a1lon9/status/2131168965330391090
-
-## 2026-12-10 23:32 UTC · ответ
-
-@tofikyeah @Pumpfun was so fun to watch!
-
-❤ 25 · 🔁 2 · 💬 12 · цитат 0 · просмотров 3308  
-https://x.com/a1lon9/status/2131170340269420708
-
-## 2026-12-11 00:31 UTC · репост
-
-RT @PumpfunEco: Perps volume via Pumpfun has surpassed $3,000,000,000!
-
-Over 25,000 traders have generated $1B in volume in just one week.…
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 12513  
-https://x.com/a1lon9/status/2131185137165668638
-
-## 2026-12-11 00:31 UTC · ответ
-
-@PumpfunEco holy acceleration
-
-❤ 63 · 🔁 0 · 💬 40 · цитат 5 · просмотров 4208  
-https://x.com/a1lon9/status/2131185155117322511
-
-## 2026-12-11 00:32 UTC · репост
-
-RT @sadcrissy: being early to the pump app was probably one of my best “trades” this year
-
-I’ve been long enough in the space to know that…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 14437  
-https://x.com/a1lon9/status/2131185227406225424
+❤ 31 · 🔁 1 · 💬 20 · цитат 0 · просмотров 2017  
+https://x.com/a1lon9/status/2131646638649434189

@@ -1,32 +1,37 @@
-# @QwQiao — посты за 2026-12-11
+# @QwQiao — посты за 2026-12-12
 
-Всего: 2
+Всего: 4
 
-## 2026-12-10 13:45 UTC · пост
+## 2026-12-11 10:33 UTC · пост
 
-in a way this whole ecc drama reminds me of covid in that people are incapable of reasoning about exponentials.
+https://t.co/bkTNDyRUny
 
-"we still got 85 bits of security. it takes $100b and 200 years to crack one key, we're fine."
+❤ 185 · 🔁 16 · 💬 8 · цитат 1 · просмотров 15898  
+https://x.com/QwQiao/status/2131336534968406317
 
-but each bit shaved off the attack *halves* that! every ten 10 bits = 1000x.
+## 2026-12-11 13:10 UTC · репост
 
-10 more bits: $100m and 10 weeks.
- 20 bits: $100k and under 2 hours.
+RT @robustus: @ceterispar1bus @zkDragon @JettMonroe0x @ZakuraZcash Triangulating various statements, my guess for basecase timeline for all…
 
-and cryptography history is one long story of successive bits getting shaved after the first breakthrough.
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 2095  
+https://x.com/QwQiao/status/2131375989741752350
 
-(fwiw, my base case is we have night time to migrate. but the lack of urgency and outright denial from some folks is mind boggling a this point.)
+## 2026-12-11 15:36 UTC · цитата
 
-❤ 271 · 🔁 12 · 💬 25 · цитат 8 · просмотров 24354  
-https://x.com/QwQiao/status/2131022399017451732
+many ppl are saying cloudflare has never traded on fundamentals and u shouldnt short it.
 
-## 2026-12-10 16:58 UTC · репост
+true, but the stock just put in a generational sfp. the exact same pattern that topped btc in 2021 and 2025.
 
-RT @alliance: @convex is now an Alliance Partner.
+therefore im shorting more for the culture.
 
-Convex is the reactive backend platform that keeps up with you and your agents.
+sl at new high. tp at $0. https://t.co/erVuY9Q1Na
 
-Allianc…
+❤ 205 · 🔁 7 · 💬 7 · цитат 2 · просмотров 14546  
+https://x.com/QwQiao/status/2131412703491363107
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1819  
-https://x.com/QwQiao/status/2131071119855849508
+## 2026-12-11 16:06 UTC · ответ
+
+tbf to cloudflare, ive been a user (free plan) for quite some time and its a good product. but ai has rendered it nearly moatless and i can migrate it to the competing hyperscalers product in under an hour. im only on it because its free and heavily subsidized.
+
+❤ 14 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1864  
+https://x.com/QwQiao/status/2131420458813665281

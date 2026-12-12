@@ -1,91 +1,65 @@
-# @lookonchain — посты за 2026-12-11
+# @lookonchain — посты за 2026-12-12
 
-Всего: 8
+Всего: 6
 
-## 2026-12-10 08:27 UTC · цитата
+## 2026-12-11 13:33 UTC · пост
 
-The Binance hacker sold another 12,626 $ETH ($18.54M) at $1,469 over the past 24 hours.
-
-The hacker is selling $ETH for $USDT, swapping the $USDT for $BTC via THORChain, and then laundering the $BTC through WabiSabi CoinJoin.
-https://t.co/SMVn2H4ubW https://t.co/J1ZCOZQAj2
-
-❤ 315 · 🔁 34 · 💬 55 · цитат 9 · просмотров 71345  
-https://x.com/lookonchain/status/2130942493361619310
-
-## 2026-12-10 09:39 UTC · пост
-
-Gambler 0x0488 just closed his long on 1,500 $BTC ($71.5M), losing $3.83M.
-
-In less than a month, this gambler has made 89 trades with a win rate of 55.06% and a total loss of over $430K.
-
-https://t.co/os2TL6c139 https://t.co/0RS46FmpXC
-
-❤ 188 · 🔁 5 · 💬 52 · цитат 6 · просмотров 65896  
-https://x.com/lookonchain/status/2130960484975493626
-
-## 2026-12-10 13:29 UTC · пост
-
-Dec 10 Update:
+Dec 11 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: +7,031 $BTC(+$339.91M)🟢
-7D NetFlow: -10,173 $BTC(-$491.82M)🔴
+1D NetFlow: +3,123 $BTC(+$145.81M)🟢
+7D NetFlow: +1,663 $BTC(+$77.61M)🟢
 
 #Ethereum ETFs:
-1D NetFlow: -479 $ETH(-$707.54K)🔴
-7D NetFlow: -133,228 $ETH(-$196.87M)🔴 https://t.co/hKtZmNCEiS
+1D NetFlow: +24,052 $ETH(+$34.89M)🟢
+7D NetFlow: -12,720 $ETH(-$18.45M)🔴 https://t.co/GmDt6FJOZM
 
-❤ 137 · 🔁 9 · 💬 49 · цитат 4 · просмотров 49978  
-https://x.com/lookonchain/status/2131018491834806363
+❤ 152 · 🔁 13 · 💬 40 · цитат 6 · просмотров 46947  
+https://x.com/lookonchain/status/2131381906784854033
 
-## 2026-12-11 01:27 UTC · пост
+## 2026-12-11 14:09 UTC · пост
 
-The U.S. government transferred $2.04M in assets 9 hours ago, including 34.49 $BTC ($1.64M), 256.55 $ETH ($375K), and 25,425 $USDC.
+BlackRock has seen 4 consecutive days of $ETH inflows, totaling 136,579 $ETH ($197.4M), and 3 consecutive days of $BTC inflows, totaling 4,933 $BTC ($230M). https://t.co/H2Vg1rnvL7
 
-https://t.co/esJntewKzz https://t.co/1nG41WMD2H
+❤ 353 · 🔁 26 · 💬 65 · цитат 7 · просмотров 54120  
+https://x.com/lookonchain/status/2131390943035297824
 
-❤ 194 · 🔁 16 · 💬 21 · цитат 8 · просмотров 42879  
-https://x.com/lookonchain/status/2131199054331949544
+## 2026-12-12 00:59 UTC · пост
 
-## 2026-12-11 01:37 UTC · пост
+Arthur Hayes (@CryptoHayes) bought another 8,432 $HYPE ($504K), 67,204 $UNI ($253K), and 2.62M $ENA ($253K).
 
-2 wallets, possibly belonging to the same whale, moved all 87,293 $ETH ($128.5M) after over 10 years of dormancy.
+https://t.co/DXKXubxP65 https://t.co/7szdx2tHSB
 
-The whale bought these $ETH 10 years ago at an average price of only $1.47 and is now sitting on a nearly 1,000x return.
+❤ 265 · 🔁 14 · 💬 57 · цитат 8 · просмотров 47925  
+https://x.com/lookonchain/status/2131554386862285056
 
-https://t.co/ofDRq1ICWY https://t.co/eWLO5ZFVjq
+## 2026-12-12 02:03 UTC · цитата
 
-❤ 179 · 🔁 7 · 💬 49 · цитат 4 · просмотров 43246  
-https://x.com/lookonchain/status/2131201650341900751
+Whale 0xc998 bought another 95,265 $VVV ($2.16M) and now holds 665,604 $VVV ($14.8M).
+https://t.co/MWDsiWcNoV https://t.co/hV8Xz7pNoS
 
-## 2026-12-11 02:34 UTC · цитата
+❤ 85 · 🔁 4 · 💬 11 · цитат 2 · просмотров 31794  
+https://x.com/lookonchain/status/2131570483418345574
 
-Gambler 0x0488 hasn't had much luck lately.
+## 2026-12-12 02:09 UTC · пост
 
-After losing $3.83M on a $BTC long, he flipped short and lost another $375K.
+After over a year of dormancy, whale 0xDEd1 sold 300,001 $LINK ($2.11M) at $7.05 over the past 24 hours.
 
-He then flipped long again and is now down another $1M+.
-https://t.co/ZxeqlgHS0I https://t.co/sPQN77knqr
+https://t.co/bdCRuKiZsd
+https://t.co/WyUzXp0eln https://t.co/hTTlmy2gkf
 
-❤ 109 · 🔁 4 · 💬 38 · цитат 1 · просмотров 37900  
-https://x.com/lookonchain/status/2131216118782230967
+❤ 97 · 🔁 8 · 💬 24 · цитат 1 · просмотров 32233  
+https://x.com/lookonchain/status/2131572018076385299
 
-## 2026-12-11 05:38 UTC · пост
+## 2026-12-12 02:14 UTC · пост
 
-An #EthereumOG wallet just transferred 0.1 $ETH as a test transaction after over 11 years of dormancy.
+Aguila Trades (@AguilaTrades) is back again!
 
-The OG spent $930 to buy 3,000 $ETH in the Ethereum ICO, now worth $4.34M — a 4,668x return!
+He opened a 40x long on 1,500 $BTC ($71.2M) and is already up $1.11M.
 
-https://t.co/S2clIn4Oih https://t.co/xkE1dn2RtL
+Liquidation price: $46,356.59
 
-❤ 82 · 🔁 4 · 💬 16 · цитат 2 · просмотров 31054  
-https://x.com/lookonchain/status/2131262426888945673
+https://t.co/3KebVFQ2Rw https://t.co/8bUl6dKL8b
 
-## 2026-12-11 06:17 UTC · пост
-
-A newly created wallet (0x26ae) withdrew 541,008 $HYPE ($32.34M) from #Kraken 5 hours ago.
-
-https://t.co/qvJWlBQJeH https://t.co/htZQnkjhYI
-
-❤ 60 · 🔁 3 · 💬 14 · цитат 0 · просмотров 29071  
-https://x.com/lookonchain/status/2131272155291853031
+❤ 240 · 🔁 9 · 💬 68 · цитат 7 · просмотров 47540  
+https://x.com/lookonchain/status/2131573277902700987

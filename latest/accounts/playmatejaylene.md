@@ -1,489 +1,353 @@
-# @playmatejaylene — посты за 2026-12-11
+# @playmatejaylene — посты за 2026-12-12
 
-Всего: 67
+Всего: 48
 
-## 2026-12-10 13:45 UTC · ответ
+## 2026-12-11 13:40 UTC · ответ
 
-@Cryptoking @WSOP sooo proud of you!!! i’ll be there cheering you on homie, you got this 🙌
+@lilybrodi aw honey this is the best news!! your dad looks like an absolute legend and a heck of a battler 👊 praying for him and your family 🙏🤍
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 229  
-https://x.com/playmatejaylene/status/2131022581763641618
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 308  
+https://x.com/playmatejaylene/status/2131383733894742412
 
-## 2026-12-10 13:49 UTC · ответ
+## 2026-12-11 14:53 UTC · репост
 
-@ClayOglesby nooo you can’t have him!! lol my videographer is the actual 🐐
+RT @world_xyz: JUST IN: Jaylene rises to a 14% chance to win the @Phantom x @Solana WSOP Showdown after she says she's the favorite. https:…
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
-https://x.com/playmatejaylene/status/2131023404233081334
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 624  
+https://x.com/playmatejaylene/status/2131401947689492573
 
-## 2026-12-10 14:32 UTC · пост
+## 2026-12-11 15:41 UTC · ответ
 
-insecurity closes the door on opportunity more than anything.
+@AiFlippa @world_xyz @phantom @solana @PayBox bro you have to be delusionally optimistic on yourself
 
-who really gives a f*ck, just go do stuff
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 63  
+https://x.com/playmatejaylene/status/2131413983114485854
 
-❤ 226 · 🔁 9 · 💬 54 · цитат 2 · просмотров 5136  
-https://x.com/playmatejaylene/status/2131034263126696056
+## 2026-12-11 18:12 UTC · ответ
 
-## 2026-12-10 15:45 UTC · ответ
+@krissyb24poker @WAFoxen @WSOP @solana @phantom @StableRonaldo TEAM ALEX 🙌
 
-@Cryptoking @WSOP @solana @phantom THATS MY 🐐!!
+(you’re awesome to Kristen)
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 129  
-https://x.com/playmatejaylene/status/2131052642797310290
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 195  
+https://x.com/playmatejaylene/status/2131451984691786012
 
-## 2026-12-10 16:03 UTC · ответ
+## 2026-12-11 18:12 UTC · ответ
 
-@Estefanoverse @WSOP @solana @phantom LGG!! the setup is actually insane!
+@MartinezOnChain @alexandrabotez @FaZeAdapt @solana @SolanaEvents LFGGGG
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 107  
-https://x.com/playmatejaylene/status/2131057286042849383
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 632  
+https://x.com/playmatejaylene/status/2131452058033443171
 
-## 2026-12-10 16:03 UTC · ответ
+## 2026-12-11 18:12 UTC · ответ
 
-@galileowilson now where will our kids live?
+@MoonEkko33 @solana @phantom @WSOP @idatsy it isss! finally showing a little more of it hehe
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 190  
-https://x.com/playmatejaylene/status/2131057343211397172
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 92  
+https://x.com/playmatejaylene/status/2131452193593242024
 
-## 2026-12-10 16:04 UTC · ответ
+## 2026-12-11 18:44 UTC · ответ
 
-@AshleyDCan your hair is so lush!!
-
-❤ 6 · 🔁 1 · 💬 0 · цитат 0 · просмотров 200  
-https://x.com/playmatejaylene/status/2131057483284435287
-
-## 2026-12-10 16:57 UTC · пост
-
-Come with me to Frontier Traders &amp; Breakpoint London
-
-Who will I see at the next one? https://t.co/ZTMPMnMwCb
-
-❤ 202 · 🔁 5 · 💬 30 · цитат 2 · просмотров 9463  
-https://x.com/playmatejaylene/status/2131070726140530811
-
-## 2026-12-10 16:58 UTC · ответ
-
-@phantom 👻💜 For entertainment purposes only. Not financial advice.  Not intended for UK audiences.
-
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 205  
-https://x.com/playmatejaylene/status/2131070984815833591
-
-## 2026-12-10 18:12 UTC · ответ
-
-@OMGinaeth good morning love of my life hehe
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
-https://x.com/playmatejaylene/status/2131089665834823931
-
-## 2026-12-10 19:27 UTC · ответ
-
-@Zenul_Abidin since my whole life! 😆
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 55  
-https://x.com/playmatejaylene/status/2131108675326456172
-
-## 2026-12-10 19:28 UTC · ответ
-
-@WealthG5924 nah, the other end
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 54  
-https://x.com/playmatejaylene/status/2131108722436952066
-
-## 2026-12-10 19:28 UTC · ответ
-
-@Grraccie ty my love 🥹
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 47  
-https://x.com/playmatejaylene/status/2131108794667020567
-
-## 2026-12-10 19:28 UTC · ответ
-
-@JimmyC_4 huge compliment, thank you legend!
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
-https://x.com/playmatejaylene/status/2131108846341070902
-
-## 2026-12-10 19:28 UTC · ответ
-
-@Lin_DAO_ thank YOU
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 81  
-https://x.com/playmatejaylene/status/2131108883309490337
-
-## 2026-12-10 20:04 UTC · ответ
-
-@EveyNFT ahhhh massive compliment! tysm! you should have seen me behind the scenes trying to gather my words etc 🤣 my video guys worked wonders putting it all together 🥹
-
-i appreciate you taking the time to watch it 🙏
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 49  
-https://x.com/playmatejaylene/status/2131117766102900804
-
-## 2026-12-10 20:12 UTC · ответ
-
-@0xHybrid_ ty brother!! i need to get some tips off you tho you’re a pro!
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 55  
-https://x.com/playmatejaylene/status/2131119854736580667
-
-## 2026-12-10 20:20 UTC · ответ
-
-@Valerie_Onchain I live in New Zealand 👏 no place like home
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
-https://x.com/playmatejaylene/status/2131122008889172120
-
-## 2026-12-10 20:21 UTC · ответ
-
-@joinfrontier Thankyou so much for having me. Who knows, maybe it’ll be me up there next year? 👀
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 74  
-https://x.com/playmatejaylene/status/2131122107992138116
-
-## 2026-12-10 22:33 UTC · ответ
-
-@WealthG5924 that takes away all the fun
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 50  
-https://x.com/playmatejaylene/status/2131155271716348252
-
-## 2026-12-10 23:37 UTC · ответ
-
-@crystalxbtt Oh heyyyy
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
-https://x.com/playmatejaylene/status/2131171555980005578
-
-## 2026-12-10 23:38 UTC · ответ
-
-@NotSoEasyMoney @chooserich The goat has arrived!
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 107  
-https://x.com/playmatejaylene/status/2131171681347727681
-
-## 2026-12-11 00:00 UTC · пост
-
-48 hours. Zero poker experience.
-
-What could possibly go wrong? 😳
-@solana @phantom @WSOP https://t.co/gtFIO2MdHG
-
-❤ 127 · 🔁 5 · 💬 42 · цитат 0 · просмотров 5075  
-https://x.com/playmatejaylene/status/2131177178343891080
-
-## 2026-12-11 00:03 UTC · ответ
-
-NFA. For entertainment purposes only 😆
-
-Follow me on Phantom 🤝
-https://t.co/3jKrxeT3Lt
-
-❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 507  
-https://x.com/playmatejaylene/status/2131177978784866669
-
-## 2026-12-11 00:04 UTC · ответ
-
-@niffywontmiss @solana @phantom @WSOP @idatsy 😤🫡 https://t.co/71zUMfq7JI
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 75  
-https://x.com/playmatejaylene/status/2131178148196938177
-
-## 2026-12-11 00:05 UTC · ответ
-
-@van00sa @solana @phantom @WSOP @idatsy I love that you are also delusional 😭🩵
-
-https://t.co/5gtIRHC1vV
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 114  
-https://x.com/playmatejaylene/status/2131178403898470566
-
-## 2026-12-11 00:12 UTC · ответ
-
-@CryptoStorm__ hated it in a good way?
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 174  
-https://x.com/playmatejaylene/status/2131180161232244958
-
-## 2026-12-11 00:12 UTC · ответ
-
-@DCburr44 @solana @phantom @WSOP @idatsy is that a real thing??
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
-https://x.com/playmatejaylene/status/2131180210615902235
-
-## 2026-12-11 00:13 UTC · ответ
-
-@DopeSayles @solana @phantom @WSOP @idatsy wym 😭
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 81  
-https://x.com/playmatejaylene/status/2131180446616535279
-
-## 2026-12-11 00:13 UTC · ответ
-
-@BraveTom @solana @phantom @WSOP @idatsy https://t.co/Js1f6NyEV8
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/playmatejaylene/status/2131180626548318516
-
-## 2026-12-11 00:13 UTC · ответ
-
-@Klaus68195964 @solana @phantom @WSOP @idatsy i’m not russian i’m kiwi
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 75  
-https://x.com/playmatejaylene/status/2131180657480970670
-
-## 2026-12-11 00:14 UTC · ответ
-
-@yalcn_tuncayy @solana @phantom @WSOP @idatsy i think so too 🤣
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 75  
-https://x.com/playmatejaylene/status/2131180765215912222
-
-## 2026-12-11 00:14 UTC · ответ
-
-@swandogs @solana @phantom @WSOP @idatsy they were v v angry at me 😭
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 112  
-https://x.com/playmatejaylene/status/2131180874536517685
-
-## 2026-12-11 00:16 UTC · ответ
-
-@DopeSayles @solana @phantom @WSOP @idatsy i will now https://t.co/TfKjWPoD3A
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
-https://x.com/playmatejaylene/status/2131181295401079287
-
-## 2026-12-11 00:17 UTC · ответ
-
-@tserof @solana @phantom @WSOP @idatsy you can’t love us both bean https://t.co/14Z8mLD6JX
+@____J_R____ @NotSoEasyMoney that’s a great head
 
 ❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 90  
-https://x.com/playmatejaylene/status/2131181531834019843
+https://x.com/playmatejaylene/status/2131460025121939496
 
-## 2026-12-11 00:17 UTC · ответ
+## 2026-12-11 18:51 UTC · ответ
 
-@van00sa That’s my booo
+@navic01gabino @world_xyz @phantom @solana appreciate you 🫶
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 89  
-https://x.com/playmatejaylene/status/2131181603766296682
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
+https://x.com/playmatejaylene/status/2131461779083694545
 
-## 2026-12-11 00:17 UTC · ответ
+## 2026-12-11 20:17 UTC · ответ
 
-@JamesHillier85 @solana @phantom @WSOP @idatsy that’s legit what i’m gonna wear 😂
+@NotSoEasyMoney @phantom @solana lesssgoooo
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
-https://x.com/playmatejaylene/status/2131181626684297660
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 127  
+https://x.com/playmatejaylene/status/2131483633496330604
 
-## 2026-12-11 00:22 UTC · ответ
+## 2026-12-11 21:23 UTC · ответ
 
-@swandogs @solana @phantom @WSOP @idatsy hahaha wait til you see the whole video, it’s so unhinged 😭
+@AshleyDCan @NotSoEasyMoney @phantom @solana ILYSM 😭❤️
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 65  
-https://x.com/playmatejaylene/status/2131182799885672752
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 91  
+https://x.com/playmatejaylene/status/2131500257192382835
 
-## 2026-12-11 00:24 UTC · ответ
+## 2026-12-11 21:24 UTC · ответ
 
-@chooserich 😂😂😂😂
+@gghostbo4 @NotSoEasyMoney @phantom @solana ty ghost
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 128  
-https://x.com/playmatejaylene/status/2131183208855421021
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
+https://x.com/playmatejaylene/status/2131500297948398054
 
-## 2026-12-11 00:24 UTC · ответ
+## 2026-12-11 21:24 UTC · ответ
 
-@CryptoKaleo @phantom Hell yeah let’s go legend!!
+@NotSoEasyMoney @phantom @solana GIDDY UPPP
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 189  
-https://x.com/playmatejaylene/status/2131183305064071499
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 225  
+https://x.com/playmatejaylene/status/2131500326473646271
 
-## 2026-12-11 00:24 UTC · ответ
+## 2026-12-11 22:23 UTC · ответ
 
-@DCburr44 @solana @phantom @WSOP @idatsy so you’re saying i have a shot!? 🥹
+@Tradermayne @WSOP @solana @phantom how did i not notice this shirt 😭
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 75  
-https://x.com/playmatejaylene/status/2131183323368005881
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 119  
+https://x.com/playmatejaylene/status/2131515342421958864
 
-## 2026-12-11 00:25 UTC · ответ
+## 2026-12-11 22:43 UTC · пост
 
-@cal_ej @solana @phantom @WSOP @idatsy distracting huh.. maybe that can be my strategy 🤣
+been practising reading my opponents in poker. 
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
-https://x.com/playmatejaylene/status/2131183678529155312
+turns out, it’s harder than i thought 😐 https://t.co/GV1fJsGx3A
 
-## 2026-12-11 00:36 UTC · ответ
+❤ 146 · 🔁 1 · 💬 55 · цитат 1 · просмотров 7135  
+https://x.com/playmatejaylene/status/2131520255994331188
 
-@cal_ej @solana @phantom @WSOP @idatsy https://t.co/laPNd3q5dM
+## 2026-12-11 22:47 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 25  
-https://x.com/playmatejaylene/status/2131186407284805638
+@kev0x13 they’re too good for me 😭
 
-## 2026-12-11 01:38 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
+https://x.com/playmatejaylene/status/2131521218654400718
 
-@____J_R____ @solana @phantom @WSOP @idatsy not the bedroom kind
+## 2026-12-11 23:43 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 65  
-https://x.com/playmatejaylene/status/2131201861248000448
+@WealthG5924 THATS WHAT I SUSPECTED!!
 
-## 2026-12-11 03:50 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 77  
+https://x.com/playmatejaylene/status/2131535437789553057
 
-@Anthonidus @solana @phantom @WSOP @idatsy 😂 hope this works on Saturday
+## 2026-12-11 23:44 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
-https://x.com/playmatejaylene/status/2131235075283116155
+@CorporateRekt yeah he’s suss af
 
-## 2026-12-11 03:51 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 84  
+https://x.com/playmatejaylene/status/2131535509478420511
 
-@galileowilson Can’t wait to watch!
+## 2026-12-11 23:45 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
-https://x.com/playmatejaylene/status/2131235290702573828
+@Lorrentz if i said me, i would be lying
 
-## 2026-12-11 03:51 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
+https://x.com/playmatejaylene/status/2131535843550507309
 
-@silksteele @solana @phantom @WSOP @idatsy It’s the only thing I remember from our lesson
+## 2026-12-11 23:52 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 51  
-https://x.com/playmatejaylene/status/2131235395346329988
+@PokerNews @Cryptoking 🤣
 
-## 2026-12-11 03:52 UTC · ответ
+❤ 3 · 🔁 1 · 💬 1 · цитат 0 · просмотров 105  
+https://x.com/playmatejaylene/status/2131537714973487176
 
-@idatsy @jadoodoo Hell yeah, more idatsy please
+## 2026-12-11 23:53 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 61  
-https://x.com/playmatejaylene/status/2131235626536079727
+@alex_goteam unhinged 😭
 
-## 2026-12-11 03:56 UTC · репост
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
+https://x.com/playmatejaylene/status/2131537972348743774
 
-RT @playmatejaylene: Come with me to Frontier Traders &amp; Breakpoint London
+## 2026-12-11 23:58 UTC · ответ
 
-Who will I see at the next one? https://t.co/ZTMPMnMwCb
+@AshleyDCan soldier has fallen 💔
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/playmatejaylene/status/2131236579494838336
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 96  
+https://x.com/playmatejaylene/status/2131539219600613678
 
-## 2026-12-11 04:08 UTC · ответ
+## 2026-12-12 00:06 UTC · ответ
 
-@crystalxbtt @solana @phantom @WSOP @idatsy thank you sis!! ❤️❤️
+@CryptoMagellan WSOP
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
+https://x.com/playmatejaylene/status/2131541271026020530
+
+## 2026-12-12 00:07 UTC · ответ
+
+@OGshoots i don’t even know and i’m sitting at the table
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 348  
+https://x.com/playmatejaylene/status/2131541341255663797
+
+## 2026-12-12 00:07 UTC · ответ
+
+@chaser_trades @OGshoots fax
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 124  
+https://x.com/playmatejaylene/status/2131541394002948367
+
+## 2026-12-12 00:07 UTC · ответ
+
+@limewire wipe em out
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 137  
+https://x.com/playmatejaylene/status/2131541464480088100
+
+## 2026-12-12 01:08 UTC · ответ
+
+@DCburr44 @NotSoEasyMoney @phantom @solana appreciate the support 🙏
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
+https://x.com/playmatejaylene/status/2131556792618655760
+
+## 2026-12-12 01:28 UTC · ответ
+
+@friskk should have kept this in drafts brother
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
+https://x.com/playmatejaylene/status/2131561811799322913
+
+## 2026-12-12 02:26 UTC · ответ
+
+@TinySpacePickle why don’t you?
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
+https://x.com/playmatejaylene/status/2131576499400548646
+
+## 2026-12-12 02:27 UTC · ответ
+
+@HopiumPapi @Pumpfun insane brother
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 166  
+https://x.com/playmatejaylene/status/2131576734135046499
+
+## 2026-12-12 03:54 UTC · пост
+
+The road to WSOP episode 2 
+$50K - 6 rules - 1 shot
+
+do you have any advice? https://t.co/BZPQZLY6hq
+
+❤ 15 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1312  
+https://x.com/playmatejaylene/status/2131598553260712201
+
+## 2026-12-12 04:01 UTC · ответ
+
+@kirbyongeo @phantom best christmas present everrr
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/playmatejaylene/status/2131239638341964211
+https://x.com/playmatejaylene/status/2131600336267640864
 
-## 2026-12-11 04:08 UTC · ответ
+## 2026-12-12 04:02 UTC · пост
 
-@Coocheeboy1 @solana @phantom @WSOP @idatsy standard Jay behaviour
+The road to WSOP episode 2 
+$50K - 6 rules - 1 shot
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
-https://x.com/playmatejaylene/status/2131239699234898281
+do you have any advice? https://t.co/oXxPxBc1R3
 
-## 2026-12-11 04:08 UTC · ответ
+❤ 119 · 🔁 4 · 💬 20 · цитат 0 · просмотров 5245  
+https://x.com/playmatejaylene/status/2131600629886046673
 
-@SolamenteTav @solana @phantom @WSOP @idatsy thank you tav honey 🥹
+## 2026-12-12 04:08 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 50  
-https://x.com/playmatejaylene/status/2131239764728946829
+@niffywontmiss @solana @idatsy Great bluffers that’s for sure
 
-## 2026-12-11 04:13 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 68  
+https://x.com/playmatejaylene/status/2131602023170924957
 
-@silksteele @solana @phantom @WSOP @idatsy hahahah all the poor farm animals are so sick of my shit 😭🤣
+## 2026-12-12 04:08 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
-https://x.com/playmatejaylene/status/2131240885878923731
+@Cjayson4444 @solana @idatsy You did but it’s ok
 
-## 2026-12-11 04:38 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
+https://x.com/playmatejaylene/status/2131602104267784300
 
-@whitterss @solana @phantom @WSOP @idatsy im coming for the apaches next
+## 2026-12-12 04:13 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 56  
-https://x.com/playmatejaylene/status/2131247117595467983
+@makersmarkbtc @solana @idatsy Me too 😤😤
 
-## 2026-12-11 04:48 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
+https://x.com/playmatejaylene/status/2131603279306223662
 
-@luvvjenny_ @solana @phantom @WSOP @idatsy yasss queen!
+## 2026-12-12 04:13 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 42  
-https://x.com/playmatejaylene/status/2131249725529838009
+@enochthegr8te @solana @idatsy What’s a really weight?
 
-## 2026-12-11 04:48 UTC · ответ
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 65  
+https://x.com/playmatejaylene/status/2131603318640435332
 
-@Fluxio_eth @solana @phantom @WSOP @idatsy thankyou for always supporting fluxio 🥹
+## 2026-12-12 04:13 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 47  
-https://x.com/playmatejaylene/status/2131249823231721889
+@mosexbt @solana @idatsy Tell me please
 
-## 2026-12-11 04:49 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
+https://x.com/playmatejaylene/status/2131603355055407273
 
-@TheBigDegen @solana @phantom @WSOP @idatsy such a classssic
+## 2026-12-12 04:14 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 38  
-https://x.com/playmatejaylene/status/2131249915493802069
+@phantom 👻💜 For entertainment purposes only. Not financial advice.
 
-## 2026-12-11 04:49 UTC · ответ
+Follow my trades 👇
+https://t.co/3jKrxeSvVV
 
-@CyberCollectin @solana @phantom @WSOP @idatsy ty my love!!
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 207  
+https://x.com/playmatejaylene/status/2131603569157480615
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
-https://x.com/playmatejaylene/status/2131249942559686660
+## 2026-12-12 04:17 UTC · ответ
 
-## 2026-12-11 04:49 UTC · ответ
+@BigDave58975 @solana @idatsy they’re a tough read
 
-@cakemeta @solana @phantom @WSOP @idatsy appreciate you watching cake 🫶
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
+https://x.com/playmatejaylene/status/2131604299415490852
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 58  
-https://x.com/playmatejaylene/status/2131250005037957398
+## 2026-12-12 04:17 UTC · ответ
 
-## 2026-12-11 04:49 UTC · ответ
+@DRPC777 @solana @idatsy that’s the best advice ever
 
-@coinempress @solana @phantom @WSOP @idatsy doing it for my gals 🔥
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
+https://x.com/playmatejaylene/status/2131604354738135534
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
-https://x.com/playmatejaylene/status/2131250089901392219
+## 2026-12-12 04:39 UTC · ответ
 
-## 2026-12-11 04:50 UTC · ответ
+@van00sa hi ily
 
-@the_sharmini @solana @phantom @WSOP @idatsy appreciate you queen 🥹❤️
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 176  
+https://x.com/playmatejaylene/status/2131609851956482286
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
-https://x.com/playmatejaylene/status/2131250180867711453
+## 2026-12-12 04:39 UTC · ответ
 
-## 2026-12-11 04:50 UTC · ответ
+@CyberCollectin @solana @idatsy that’s literally my game plan
 
-@solana it’s getting real now.. 😬
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 66  
+https://x.com/playmatejaylene/status/2131609977030603111
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
-https://x.com/playmatejaylene/status/2131250333057700114
+## 2026-12-12 05:18 UTC · ответ
 
-## 2026-12-11 04:57 UTC · ответ
+@ken_w3b3 he ate em
 
-@DopeSayles @solana @phantom @WSOP @idatsy you wont..
-https://t.co/5gtIRHC1vV
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
+https://x.com/playmatejaylene/status/2131619600282345874
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 57  
-https://x.com/playmatejaylene/status/2131251997638627566
+## 2026-12-12 06:32 UTC · ответ
 
-## 2026-12-11 05:03 UTC · ответ
+@____J_R____ @solana @idatsy great advice
 
-@crystalxbtt @phantom i like the thesis tbh
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 39  
+https://x.com/playmatejaylene/status/2131638336640913906
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 94  
-https://x.com/playmatejaylene/status/2131253625783717896
+## 2026-12-12 06:32 UTC · ответ
 
-## 2026-12-11 05:17 UTC · ответ
+@the_LisaLoveCat @solana @idatsy trying my best fam 🥹
 
-@genwealthXD @solana @phantom @WSOP @idatsy New Zealand :)
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 39  
+https://x.com/playmatejaylene/status/2131638381725745428
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 57  
-https://x.com/playmatejaylene/status/2131256938016985532
+## 2026-12-12 06:33 UTC · ответ
 
-## 2026-12-11 05:17 UTC · ответ
+@phamartology @solana @idatsy v helpful, thanks
 
-@cakemeta @solana @phantom @WSOP @idatsy go for it homie, that’ll be awesome!
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 41  
+https://x.com/playmatejaylene/status/2131638588328624638
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 62  
-https://x.com/playmatejaylene/status/2131257039062020452
+## 2026-12-12 06:48 UTC · ответ
 
-## 2026-12-11 05:17 UTC · ответ
+@CuriouslyAwoken @solana @idatsy i’ve already won ☺️🫶
 
-@CyberCollectin @solana @phantom @WSOP @idatsy thank you honeyyy 🙏
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
+https://x.com/playmatejaylene/status/2131642325348778376
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 52  
-https://x.com/playmatejaylene/status/2131257109077499916
+## 2026-12-12 07:25 UTC · пост
+
+have more than you show
+speak less than you know
+
+❤ 21 · 🔁 1 · 💬 9 · цитат 0 · просмотров 585  
+https://x.com/playmatejaylene/status/2131651593791578491

@@ -1,74 +1,70 @@
-# @choffstein — посты за 2026-12-11
+# @choffstein — посты за 2026-12-12
 
-Всего: 8
+Всего: 7
 
-## 2026-12-10 17:32 UTC · пост
+## 2026-12-11 14:58 UTC · цитата
 
-when you stack gold on your portfolio in 2026 https://t.co/feaiqFbXgb
+Had Claude customize it so that when the screensaver starts, it generates a tour, showing the different levels of the fort, key locations, and major story beats. https://t.co/Cof7ke36J8 https://t.co/Ps3ODvFvIN
 
-❤ 184 · 🔁 6 · 💬 14 · цитат 0 · просмотров 19849  
-https://x.com/choffstein/status/2131079593092358236
+❤ 13 · 🔁 0 · 💬 1 · цитат 1 · просмотров 3786  
+https://x.com/choffstein/status/2131403279078916476
 
-## 2026-12-10 18:38 UTC · ответ
+## 2026-12-11 15:54 UTC · ответ
 
-@MebFaber i think that implies if you do, and you get away with it, you must be a genius? https://t.co/TE8UvRPs37
+@Finumus1 @AuspiceTim Not listed yet.
 
-❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1084  
-https://x.com/choffstein/status/2131096328264450178
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 59  
+https://x.com/choffstein/status/2131417377153941665
 
-## 2026-12-10 21:21 UTC · пост
+## 2026-12-11 19:43 UTC · ответ
 
-had claude turn dwarf fortress, played by df-ai, into the screen saver for my omarchy box.
+These are portfolio-level concepts and the ETFs are just building blocks.
 
-took like... 20 minutes.
+So, the idea of "it works when stacked on X and not on Y" doesn't really make sense if you hold both X and Y in your portfolio.
 
-very much looking forward to watching the rise and eventual downfall of a great dwarven civilization while I work.
+Of course, there's some subtle stuff about rebalancing cadence at the portfolio vs within the ETF, but that's trees for the forest stuff.
 
-❤ 20 · 🔁 0 · 💬 3 · цитат 0 · просмотров 5008  
-https://x.com/choffstein/status/2131137222954897461
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 48  
+https://x.com/choffstein/status/2131475043141951856
 
-## 2026-12-10 22:01 UTC · пост
+## 2026-12-11 19:55 UTC · ответ
 
-Looks like Direxion + Auspice (@AuspiceTim) will be bringing another return stacking fund to market. 
+@HashOverCash21 @AuspiceTim Just think of a factor-tilted fund as a market-cap fund stacked with a constrained long/short.  Then it's really just a question of how that constrained long/short interacts with the trend overlay.
 
-100% 20+ Year US Treasuries
-+ 100% Long/Flat Commodities
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 39  
+https://x.com/choffstein/status/2131477932694810826
 
-🥞🚀
+## 2026-12-11 23:14 UTC · ответ
 
-https://t.co/7NUl2Loyl5 https://t.co/4k5YP7NKn4
+@GravisKatten @0xFaust12 I've done plenty of physical feats that require months to years of training. 
 
-❤ 16 · 🔁 1 · 💬 6 · цитат 1 · просмотров 3339  
-https://x.com/choffstein/status/2131147204224299311
+Rowing 100km in 48 hours. 
 
-## 2026-12-10 22:26 UTC · ответ
+Rowing a marathon at a 1:52/500m place.
 
-Had Claude add a summary table plus a journal (generated via claude from game events) so I can look over and read what's going on in the world. https://t.co/3X16BzTtSD
+Rucking 26 miles with 80lb on my back at a 13:20/mi pace.
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1692  
-https://x.com/choffstein/status/2131153506774270130
+None of which required dead lifting 415lb.
 
-## 2026-12-11 00:19 UTC · ответ
+If I train for it, could I do
 
-The problem with calling it a standard is that it implies everyone should be able to do it at any time. 
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 104  
+https://x.com/choffstein/status/2131528070959927713
 
-But there's plenty of reasons why carrying extra muscle just to meet this standard may be detrimental to someone's athletic goals. 
+## 2026-12-11 23:44 UTC · ответ
 
-Yes, it's largely achievable (especially for 20-30 year old men), but not something any man should be able to, or even want to, achieve at any given time.
+@GravisKatten @0xFaust12 I've certainly benefited from significant muscular endurance in many activities.  
 
-❤ 8 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1640  
-https://x.com/choffstein/status/2131182014023995620
+I can't think of a siituation where deadlifting 405 versus, say, 315, made a huge difference in my life. 
 
-## 2026-12-11 02:30 UTC · ответ
+I'd rather spend my days with kettlebells than training a strict deadlift.
 
-@TheDevilsAdvo11 Haiku.  Passing in both world information and information from each dwarf's page.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
+https://x.com/choffstein/status/2131535569133969800
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
-https://x.com/choffstein/status/2131215135503269889
+## 2026-12-11 23:48 UTC · ответ
 
-## 2026-12-11 02:34 UTC · ответ
+@0xFaust12 @GravisKatten I over index on endurance.  Always been quite weak for my size.
 
-@EffMktHype "Chriskmas" is good.  I'm stealing it.
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1517  
-https://x.com/choffstein/status/2131215942793544167
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 114  
+https://x.com/choffstein/status/2131536638383697940

@@ -1,135 +1,92 @@
-# @MustStopMurad — посты за 2026-12-11
+# @MustStopMurad — посты за 2026-12-12
 
-Всего: 11
+Всего: 10
 
-## 2026-12-10 08:57 UTC · репост
+## 2026-12-11 08:17 UTC · ответ
 
-RT @SergSurpreme: 69 different ways to become the first multi millionaire in your family 💹🧲 https://t.co/fQ7uVzhOYm
+@Route2FI look into spx6900 for an "extreme, on steroids" version of that. https://t.co/UFc3W3uAP4
 
-❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/MustStopMurad/status/2130950111756968170
+❤ 162 · 🔁 18 · 💬 10 · цитат 1 · просмотров 3881  
+https://x.com/MustStopMurad/status/2131302463214903764
 
-## 2026-12-10 10:15 UTC · репост
+## 2026-12-11 09:33 UTC · репост
 
-RT @leongaban: Starting to TikTok again https://t.co/L4jSiqTmQx 
+RT @erostrate6900: Day 100 of DCAing into #SPX6900 
 
-If this is your first crypto cycle, congrats this is the best place to st…
+($100 today for the 100th day)
 
-❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 23679  
-https://x.com/MustStopMurad/status/2130969689824133238
+Persist Forever 💹🧲 https://t.co/XpSX5ShkhW
 
-## 2026-12-10 11:04 UTC · пост
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 22966  
+https://x.com/MustStopMurad/status/2131321579946610995
 
-The best investments of the future will look like noticing an emerging new religion before its popularity 1000x’s.
+## 2026-12-11 11:01 UTC · пост
 
-❤ 684 · 🔁 121 · 💬 108 · цитат 7 · просмотров 39650  
-https://x.com/MustStopMurad/status/2130981975980904876
+Cult Memecoins are the most post-AGI ready assets in the entire Crypto Space.
 
-## 2026-12-10 12:07 UTC · репост
+❤ 796 · 🔁 119 · 💬 157 · цитат 18 · просмотров 44102  
+https://x.com/MustStopMurad/status/2131343705592545568
 
-RT @SPXReigns: #SPX6900 is not a financial instrument, it's a spiritual one. Once you see the difference it makes a lot more sense.
+## 2026-12-11 12:11 UTC · репост
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 23329  
-https://x.com/MustStopMurad/status/2130997930064757119
+RT @LilTibetanFox: 6900% in spx6900. https://t.co/NcNbJdl14X
 
-## 2026-12-10 13:14 UTC · пост
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 2  
+https://x.com/MustStopMurad/status/2131361148788498461
 
-The people who do best during the bull market are the ones who are buying during the bear market.
+## 2026-12-11 12:56 UTC · пост
 
-It's simple as that.
+https://t.co/SJVjUmF5cN
 
-❤ 1039 · 🔁 128 · 💬 132 · цитат 9 · просмотров 44974  
-https://x.com/MustStopMurad/status/2131014595565305911
+❤ 518 · 🔁 115 · 💬 47 · цитат 9 · просмотров 35370  
+https://x.com/MustStopMurad/status/2131372672315785294
 
-## 2026-12-10 14:16 UTC · репост
+## 2026-12-11 14:03 UTC · репост
 
-RT @TUOWONE: Had the most vivid dream last night: $SPX climbing all the way to €230 while the rest of the market just watched.
-Not saying i…
+RT @shambholotus: Day 95
+$SPX 
 
-❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 68  
-https://x.com/MustStopMurad/status/2131030265900179813
+SPX6900 will mark the birth of the New Earth. The collective cage of financial enslavement is about to coll…
 
-## 2026-12-10 15:37 UTC · пост
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 22311  
+https://x.com/MustStopMurad/status/2131389445748433282
 
-You have to HODL to Win.
+## 2026-12-11 15:09 UTC · пост
 
-But that’s not enough.
+Crypto will bottom before Stocks.
 
-You also have to HODL *the right thing*
+❤ 1067 · 🔁 96 · 💬 129 · цитат 7 · просмотров 45754  
+https://x.com/MustStopMurad/status/2131405989983424596
 
-So what SHOULD YOU HOLD?
+## 2026-12-11 16:13 UTC · репост
 
-There are different kinds of coins.
+RT @Matthew_C_Beck: Still are. Primary use case. 
 
-Category 1 - These are “Revenue coins” - Quasi stocks, equity onchain  Their proponents argue - “Guys, buy my coin because it makes a certain amount of revenue etc.)”
+https://t.co/KAxrya0nbZ https://t.co/STO475pmKn
 
-Category 2 - Then there are coins like Ethereum, Bitcoin, Zcash - Their proponents say things like: “There are certain properties (scarcity, programmability, privacy), because of certain network properties you should buy my coin because it’s better than others at a certain function”
+❤ 0 · 🔁 43 · 💬 0 · цитат 0 · просмотров 21339  
+https://x.com/MustStopMurad/status/2131422221256241661
 
-Category 3 - These are the Top Tier “Memecoins” that have persisted for years and continue to grow (mentioned earlier). They start to resemble Movements more than just memecoins. Once again, I’m *NOT* talking about the the flavor of the day gambling memecoins, I don’t even consider them. I am talking about Blue chip memecoins with giant communities and years of history (e.g. DOGE, SPX6900). 99% of their value comes entirely from the community, the goal, the symbolism, the mission. I am a believer in this Category (Category 3)
+## 2026-12-11 17:14 UTC · пост
 
-I believe that AI, whether it is AI of megacorps, or self-sovereign AI, will disrupt the first two categories.
+In the coming Bull Run you will be tempted to lose your mind.
 
-I am skeptical that the way these systems are currently built is “the last word”. This isn’t even about security and cryptography, but their entire top-to-bottom design. It is likely that it is still very far from optimal.
+Many of you will make more money than you’ve ever seen in your life.
 
-There is a high risk that over the next 10 years, a lot of crypto category leaders when it comes to Utility or Revenue, will be disrupted by something that will be 5-10x+ better.
+Be prepared for that.
 
-As a human being, a human engineer, you won’t be able to compete with machines when it comes to making something faster, more private, more verifiable, higher throughput etc.
+Be stoic. Be modest. Stay focused.
 
-This goes against what everyone (VC, bloggers) are saying.
+Remember why you are here.
 
-I strongly believe that this is totally paradoxical but think of it this way:
+Always Choose Peaceful Life Over Greed.
 
-If you knew that ASI or AGI is coming next week would you rather buy the Mona Lisa or an Accounting SaaS company?
+❤ 2021 · 🔁 294 · 💬 215 · цитат 21 · просмотров 71433  
+https://x.com/MustStopMurad/status/2131437469526536660
 
-Mona Lisa doesn’t derive its value from optimizing stuff or making things more efficient.
+## 2026-12-11 19:50 UTC · пост
 
-It derives its value from Provenance, Culture, Symbolism. 
+I am *extremely bullish* on SPX6900
 
-It's a Sociocultural Schelling Point rather than a Technological one.
-
-You will see a similar dynamic in Crypto.
-
-Things that rely on Utility or Revenue - these things will be disrupted 10 more times over the coming decade.
-
-It may sound crazy but I think that the strongest “memecoins” that are truly cult like (aka movement coins) are more likely to survive and thrive through the AGI transition.
-
-Their value doesn’t come from Software, Utility or Revenue.
-
-Their value comes from people who Evangelize the coin’s mission, hence they are infinitely more undisruptable. 
-
-Over the next 3-4 years, Top Tier memecoins will outperform all utility coins and revenue coins.
-
-❤ 804 · 🔁 161 · 💬 153 · цитат 32 · просмотров 50561  
-https://x.com/MustStopMurad/status/2131050587810672767
-
-## 2026-12-10 16:43 UTC · ответ
-
-@twalter3001 Welcome to the Cognisphere 💹🧲
-
-❤ 103 · 🔁 3 · 💬 8 · цитат 0 · просмотров 3385  
-https://x.com/MustStopMurad/status/2131067235150262742
-
-## 2026-12-10 16:43 UTC · репост
-
-RT @twalter3001: Bought my first bitcoins in 2013. The passion and fervor was unlike anything Ive ever seen. Then it was "When Litecoin on…
-
-❤ 0 · 🔁 73 · 💬 0 · цитат 0 · просмотров 20651  
-https://x.com/MustStopMurad/status/2131067254989320375
-
-## 2026-12-10 17:41 UTC · пост
-
-The bear market is coming to an end.
-
-❤ 1909 · 🔁 178 · 💬 269 · цитат 32 · просмотров 88299  
-https://x.com/MustStopMurad/status/2131081981287121114
-
-## 2026-12-10 20:28 UTC · пост
-
-The single biggest opportunity in the history of Crypto is hiding in plain sight.
-
-Will you capture it, or let it slip?
-
-credit: @STPC_Pro https://t.co/N7kMDLvwMK
-
-❤ 641 · 🔁 168 · 💬 61 · цитат 11 · просмотров 34909  
-https://x.com/MustStopMurad/status/2131123954639376464
+❤ 773 · 🔁 144 · 💬 113 · цитат 26 · просмотров 39965  
+https://x.com/MustStopMurad/status/2131476746411323592

@@ -1,122 +1,141 @@
-# @CryptoKaleo — посты за 2026-12-11
+# @CryptoKaleo — посты за 2026-12-12
 
 Всего: 14
 
-## 2026-12-10 15:30 UTC · цитата
+## 2026-12-11 10:59 UTC · цитата
 
-Let’s gooooooooo
+CloudFlare has lost $19B in market capitalization week to date.
 
-$PONS is officially tradable on the Robinhood App
+FAFO https://t.co/nvFOSotEo6 https://t.co/rgf96Rze7H
 
-As expected, the Robinhood Chain team is starting to list more native assets.
+❤ 1188 · 🔁 35 · 💬 48 · цитат 5 · просмотров 80644  
+https://x.com/CryptoKaleo/status/2131343011846189315
 
-Hmm… wonder what cat launched on PONS that’s already been added as an official Robinhood asset gets listed next 🤔🐈 https://t.co/W2kD5WBlQB https://t.co/lvdsaA7RAR
+## 2026-12-11 11:38 UTC · ответ
 
-❤ 131 · 🔁 16 · 💬 30 · цитат 1 · просмотров 18358  
-https://x.com/CryptoKaleo/status/2131048985263816964
+Hmm…
 
-## 2026-12-10 21:09 UTC · ответ
+V back to the highs 🤔🐈 https://t.co/6vS4WFq0FE
 
-@icebagz_ Welcome back my man
+❤ 10 · 🔁 3 · 💬 3 · цитат 0 · просмотров 3420  
+https://x.com/CryptoKaleo/status/2131353034454429990
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1252  
-https://x.com/CryptoKaleo/status/2131134329850130753
+## 2026-12-11 15:50 UTC · пост
 
-## 2026-12-10 22:38 UTC · пост
+GOOD MORNING BULLS
 
-Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years & the top HyperLiquid builder of all time.
+❤ 142 · 🔁 3 · 💬 58 · цитат 0 · просмотров 18637  
+https://x.com/CryptoKaleo/status/2131416407606727021
 
-Follow me here: https://t.co/oBG0YuPIsC
+## 2026-12-11 16:18 UTC · цитата
 
-Have already publicly turned $20K into $1M+ once this year. Gonna run it back w/ perps & memes on the 👻 app.
+LMFAO HE ALREADY DELETED THE POST https://t.co/EkmnBrtOjq https://t.co/LXurBy7rDP
 
-and if you're new - sign up and get 10% off 3 months of trading fees w/ my code
+❤ 751 · 🔁 28 · 💬 43 · цитат 1 · просмотров 39015  
+https://x.com/CryptoKaleo/status/2131423479677559222
 
-❤ 96 · 🔁 9 · 💬 34 · цитат 0 · просмотров 25394  
-https://x.com/CryptoKaleo/status/2131156650304176362
+## 2026-12-11 16:22 UTC · пост
 
-## 2026-12-10 22:38 UTC · ответ
+$NET 
 
-Obviously with any trades or ideas I share on the app or on here, NFA &amp; DYOR.
+In the words of the great @eastdakota :
 
-Market has been crazy volatile, which makes for fun trading.
+"FAFO. Sorry you ruined your life being a dumbass." https://t.co/wtgcfofVbh
 
-And one last fun fact - it's currently 15% off fees until Dec 13th, back to 10% after ⬇️
-https://t.co/t1GbmoLSAC
+❤ 234 · 🔁 15 · 💬 31 · цитат 1 · просмотров 19735  
+https://x.com/CryptoKaleo/status/2131424416965988526
 
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3304  
-https://x.com/CryptoKaleo/status/2131156655245283719
+## 2026-12-11 16:45 UTC · цитата
 
-## 2026-12-10 22:38 UTC · ответ
+I’ve earned over $14K the last several days from Trader Rewards on Phantom.
 
-Also planning on being a bit more active w/ positions on Phantom than I am on X.
+Still another 10 days of a $50K daily bonus pool left.
 
-So as bullish as I'm inclined to be, and as close as I think we are to the bottom, I'll still swing both long & short.
+If you trade decent size, there’s a good chance you’ll earn more of that split.
 
-And I'll try to share my theses for positions as I enter like I did for the Bitcoin short I'm in currently below:
+e.g. I’ve had the number one position for Bitcoin in terms of OI on the app, and I’ve traded $28M of volume so far.
 
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2738  
-https://x.com/CryptoKaleo/status/2131156660089438547
+Just be active, share notes on your trades, and earn from anyone who follows your takes.
 
-## 2026-12-10 22:40 UTC · ответ
+Still relatively easy to make a name for yourself on the social side.
 
-@Spicy_Rich @phantom thanks brotha
+Also have enjoyed hanging out in the live chat for anyone who has a position. Reminds me of the og Poloniex troll box.
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 398  
-https://x.com/CryptoKaleo/status/2131157013224927540
+Follow me on the app here and get 15% off on fees ➡️ https://t.co/oBG0YuPIsC
 
-## 2026-12-10 22:40 UTC · ответ
+❤ 13 · 🔁 0 · 💬 6 · цитат 0 · просмотров 13324  
+https://x.com/CryptoKaleo/status/2131430216140533859
 
-@basedsnipez @phantom appreciate it sir
+## 2026-12-11 17:06 UTC · цитата
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 381  
-https://x.com/CryptoKaleo/status/2131157050696544341
+I’ve earned over $14K the last several days from Trader Rewards on Phantom.
 
-## 2026-12-10 22:42 UTC · ответ
+Still another 10 days of a $50K daily bonus pool left.
 
-@phantom up only
+If you trade decent size, there’s a good chance you’ll earn more of that split.
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 1 · просмотров 1041  
-https://x.com/CryptoKaleo/status/2131157599064334836
+e.g. I’ve had the number one position for Bitcoin in terms of OI on the app, and I’ve traded $28M of volume so far.
 
-## 2026-12-10 22:48 UTC · ответ
+Just be active, share notes on your trades, and earn from anyone who follows your takes.
 
-@EmorLePandu @phantom appreciate it emor 🤝
+Still relatively easy to make a name for yourself on the social side.
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 397  
-https://x.com/CryptoKaleo/status/2131159091657531812
+Also have enjoyed hanging out in the live chat for anyone who has a position. Reminds me of the og Poloniex troll box.
 
-## 2026-12-10 22:57 UTC · ответ
+Follow me on the app here and get 15% off on fees ➡️ https://t.co/oBG0YuPIsC
 
-@RobinhoodApp hmm
+❤ 56 · 🔁 1 · 💬 20 · цитат 0 · просмотров 11602  
+https://x.com/CryptoKaleo/status/2131435557423030704
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 456  
-https://x.com/CryptoKaleo/status/2131161346859204855
+## 2026-12-11 17:38 UTC · цитата
 
-## 2026-12-10 23:05 UTC · ответ
+The more AI advances, the less SciFi movies like The Matrix feel. https://t.co/iESno3eCll
 
-@0x_KeyserSoze up only
+❤ 24 · 🔁 0 · 💬 7 · цитат 0 · просмотров 16283  
+https://x.com/CryptoKaleo/status/2131443591578832896
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 708  
-https://x.com/CryptoKaleo/status/2131163483005731015
+## 2026-12-11 20:03 UTC · цитата
 
-## 2026-12-11 02:04 UTC · ответ
+Wow.
 
-@DaanCrypto @phantom Let’s gooo congrats man!
+OpenAI just one upped Fable 5.2 at a third of the cost of Opus 5.5. https://t.co/Ld3tlNa7gf
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 605  
-https://x.com/CryptoKaleo/status/2131208522893500891
+❤ 82 · 🔁 1 · 💬 13 · цитат 0 · просмотров 21964  
+https://x.com/CryptoKaleo/status/2131480000943767691
 
-## 2026-12-11 02:05 UTC · ответ
+## 2026-12-11 20:11 UTC · цитата
 
-@playmatejaylene @phantom Appreciate it! Good luck in the Bahamas
+@curiouscry24 ????? https://t.co/k1ZPIOpjFm
 
-❤ 4 · 🔁 1 · 💬 4 · цитат 0 · просмотров 326  
-https://x.com/CryptoKaleo/status/2131208716590481758
+❤ 4 · 🔁 0 · 💬 2 · цитат 1 · просмотров 635  
+https://x.com/CryptoKaleo/status/2131482119901716982
 
-## 2026-12-11 05:16 UTC · репост
+## 2026-12-11 20:12 UTC · цитата
 
-RT @CryptoKaleo: Have some cool news to share: I'm officially partnering w/ @phantom - one of the biggest products in crypto for years &amp; th…
+@curiouscry24 ?????? https://t.co/1isL4KSkoA
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoKaleo/status/2131256834732507522
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2772  
+https://x.com/CryptoKaleo/status/2131482268271292585
+
+## 2026-12-11 20:12 UTC · ответ
+
+@curiouscry24 lol
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2438  
+https://x.com/CryptoKaleo/status/2131482309643911292
+
+## 2026-12-11 23:41 UTC · ответ
+
+And another $10K from the bonus pool today.
+
+Feels good man https://t.co/8vB8AGVljT
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2849  
+https://x.com/CryptoKaleo/status/2131534801114939575
+
+## 2026-12-12 01:40 UTC · пост
+
+I’m a lucky guy fellas https://t.co/Bao7T1S3b4
+
+❤ 807 · 🔁 3 · 💬 81 · цитат 3 · просмотров 72189  
+https://x.com/CryptoKaleo/status/2131564886312575467

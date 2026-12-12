@@ -1,10 +1,10 @@
-# @EvgenyGaevoy — посты за 2026-12-11
+# @EvgenyGaevoy — посты за 2026-12-12
 
 Всего: 1
 
-## 2026-12-10 14:47 UTC · репост
+## 2026-12-11 11:54 UTC · репост
 
-RT @HeidyKhlaaf: "This sounds alarming, but—as a cryptographer—I want you to know that it’s not." Media consistently cites few individuals…
+RT @TaylorLorenz: People need to recognize that this effort to crack down on our rights isn’t just a Dario thing. For the past decade I hav…
 
-❤ 0 · 🔁 77 · 💬 0 · цитат 0 · просмотров 1306  
-https://x.com/EvgenyGaevoy/status/2131037994044002796
+❤ 0 · 🔁 311 · 💬 0 · цитат 0 · просмотров 1434  
+https://x.com/EvgenyGaevoy/status/2131356841846141089

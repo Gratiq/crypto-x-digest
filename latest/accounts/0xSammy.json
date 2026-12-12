@@ -1,474 +1,14 @@
 [
  {
-  "id": "2130957054747807801",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T09:25:27.000Z",
-  "text": "@KobeissiLetter 7 figs / day\n\nInsane",
-  "url": "https://x.com/0xSammy/status/2130957054747807801",
-  "likes": 4,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 764,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130795878952669187",
-   "text": "BREAKING: Nvidia, $NVDA, awards CFO Colette Kress $20.25 million in compensation for serving as interim CEO during the 11 days Jensen Huang was out of the company.\n\nKress was also awarded an additional $15 million in restricted stock units as a retention award, bringing her total https://t.co/POh4mfYSZq",
-   "author": "KobeissiLetter"
-  }
- },
- {
-  "id": "2130982781140488199",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "quote",
-  "created_at": "2026-12-10T11:07:41.000Z",
-  "text": "The repercussions of this could be severe! \n\nHargreaves Lansdown has allegedly had a data breach… imagine having your home address listed next to your account balance \n\nThis would be prime for nefarious actors, offering up a list for criminals to cherry pick their next victims https://t.co/VIbDRrvAkv",
-  "url": "https://x.com/0xSammy/status/2130982781140488199",
-  "likes": 64,
-  "retweets": 2,
-  "replies": 5,
-  "quotes": 0,
-  "impressions": 11998,
-  "referenced": {
-   "type": "quoted",
-   "id": "2130980083493933457",
-   "text": "I think what people want to know @HLInvest  is whether their specific data has been exposed. Your current statement to customers is loose as to whether it's some or everybody's profiles have had some information hacked. I accept if it is 'some' you may not be able to specify who just yet but it is important you let us know whether you will tell people soon or not. People are already upset about the data breach how you handle it now matters.",
-   "author": null
-  }
- },
- {
-  "id": "2131005077263634681",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T12:36:17.000Z",
-  "text": "@iMithrandir_ Amen",
-  "url": "https://x.com/0xSammy/status/2131005077263634681",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 449,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130985962234696191",
-   "text": "@0xSammy Another reminder why financial privacy should be a priority, right? The risk goes well beyond someone stealing your money.",
-   "author": "iMithrandir_"
-  }
- },
- {
-  "id": "2131005234184946076",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T12:36:54.000Z",
-  "text": "@punk6529 It’s gonna become a public good whether governments try regulate or not imo",
-  "url": "https://x.com/0xSammy/status/2131005234184946076",
-  "likes": 3,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 571,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131004606985417019",
-   "text": "Open-weights advocates should be preparing for the First Amendment fight now.\n\nAmericans do not need government permission to talk to their own computers.",
-   "author": "punk6529"
-  }
- },
- {
-  "id": "2131006446783393928",
+  "id": "2131331456089690226",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "retweet",
-  "created_at": "2026-12-10T12:41:43.000Z",
-  "text": "RT @markjeffrey: The reason why open weight / open source AI is such a big deal: It's killing off OpenAI and Anthropic usage. \n\nThis is REA…",
-  "url": "https://x.com/0xSammy/status/2131006446783393928",
-  "likes": 0,
-  "retweets": 814,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 3164,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2130854392203293155",
-   "text": "The reason why open weight / open source AI is such a big deal: It's killing off OpenAI and Anthropic usage. \n\nThis is REALLY why both companies are pushing gov-types to outlaw it: open is winning, and these companies have no moat. \n\nThis would be like AOL trying to get the government to outlaw the open Internet in the 90's: same idea. \n\nOpenAI and Anthropic will eventually lose and maybe even die -- unless they can trick gov into saving them from open source AI models.",
-   "author": null
-  }
- },
- {
-  "id": "2131058332924555506",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T16:07:54.000Z",
-  "text": "RT @SubnetSummerTAO: Understanding Bittensor's growth requires looking beyond emissions.\n\nWhich subnets are attracting paying customers? Ho…",
-  "url": "https://x.com/0xSammy/status/2131058332924555506",
-  "likes": 0,
-  "retweets": 7,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2876,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131055749509911004",
-   "text": "Understanding Bittensor's growth requires looking beyond emissions.\n\nWhich subnets are attracting paying customers? How are they adapting to changes in the protocol? And how much of the value they generate is making its way back to their token holders?\n\nOur State of the Network https://t.co/E4Z73e2nDW",
-   "author": null
-  }
- },
- {
-  "id": "2131069665422299169",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T16:52:56.000Z",
-  "text": "RT @binji_x: This stuff is what will kick off the great crypto renaissance. \n\nYou laughed at decentralization. Do you see it now?",
-  "url": "https://x.com/0xSammy/status/2131069665422299169",
-  "likes": 0,
-  "retweets": 51,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2745,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131012174877528524",
-   "text": "This stuff is what will kick off the great crypto renaissance. \n\nYou laughed at decentralization. Do you see it now? https://t.co/6iwJiJG536",
-   "author": null
-  }
- },
- {
-  "id": "2131080828902072442",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T17:37:17.000Z",
-  "text": "RT @KhalaResearch: Read the full report here\nhttps://t.co/pYvfPDw4js",
-  "url": "https://x.com/0xSammy/status/2131080828902072442",
-  "likes": 0,
-  "retweets": 2,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2732,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131053691675328725",
-   "text": "Read the full report here\nhttps://t.co/pYvfPDw4js",
-   "author": null
-  }
- },
- {
-  "id": "2131101379892830480",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T18:58:57.000Z",
-  "text": "@__Talley__ @whop Love to see it Talley",
-  "url": "https://x.com/0xSammy/status/2131101379892830480",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 159,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131069610413998572",
-   "text": "excited to announce i’m joining @whop \n\n8 years ago, i taught myself how to edit videos on the internet. that skill ended up changing my life &amp; becoming a career i never could’ve imagined.\n\nit’s time to make the internet a place where anyone can build their future. https://t.co/tlUWDoEwI7",
-   "author": "__Talley__"
-  }
- },
- {
-  "id": "2131101478055985288",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T18:59:20.000Z",
-  "text": "RT @SubnetSummerT: Spent the last few weeks working with @KhalaResearch on this one.\n\nThe standout for me: buybacks hit 15% of net new TAO…",
-  "url": "https://x.com/0xSammy/status/2131101478055985288",
-  "likes": 0,
-  "retweets": 3,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2697,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131058529851355199",
-   "text": "Spent the last few weeks working with @KhalaResearch on this one.\n\nThe standout for me: buybacks hit 15% of net new TAO in November, and 79% of them came from compute and inference subnets. The flywheel is starting to turn.\n\nFull report from @SubnetSummerTAO x Khala below. https://t.co/qvdIZxOjDF",
-   "author": "SubnetSummerT"
-  }
- },
- {
-  "id": "2131101514521313668",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T18:59:29.000Z",
-  "text": "@SubnetSummerT @KhalaResearch @SubnetSummerTAO 🙏",
-  "url": "https://x.com/0xSammy/status/2131101514521313668",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 155,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131058529851355199",
-   "text": "Spent the last few weeks working with @KhalaResearch on this one.\n\nThe standout for me: buybacks hit 15% of net new TAO in November, and 79% of them came from compute and inference subnets. The flywheel is starting to turn.\n\nFull report from @SubnetSummerTAO x Khala below. https://t.co/qvdIZxOjDF",
-   "author": "SubnetSummerT"
-  }
- },
- {
-  "id": "2131106843858555154",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T19:20:40.000Z",
-  "text": "@Legendaryy We are gonna be digging bunkers to fill our servers",
-  "url": "https://x.com/0xSammy/status/2131106843858555154",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 236,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2130954036824473956",
-   "text": "I said it month ago. Buy 10-20TB of storage and download AI models before the day will come where you can’t do that anymore. https://t.co/05vw9jTyUL",
-   "author": "Legendaryy"
-  }
- },
- {
-  "id": "2131122137838846189",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "quote",
-  "created_at": "2026-12-10T20:21:26.000Z",
-  "text": "Bittensor (TAO) subnets recorded $14.1M in onchain buybacks + Gamma payments across January–November\n\n~$3.1M came in November alone, equivalent to 15% of net new $TAO that month\n\n> 2/3rds came from ONE subnet, Lium\n\nFor me, the next milestone is more subnets consistently covering their miner emissions through customer-funded buybacks\n\nThat’s where this gets interesting for token holders: paying customers creating recurring demand for the token\n\nOur latest @KhalaResearch report digs into the numbers, the protocol changes + seven subnets at different stages of proving this",
-  "url": "https://x.com/0xSammy/status/2131122137838846189",
-  "likes": 64,
-  "retweets": 10,
-  "replies": 8,
-  "quotes": 0,
-  "impressions": 5824,
-  "referenced": {
-   "type": "quoted",
-   "id": "2131053688529530939",
-   "text": "More Bittensor subnets are putting revenue back into their own tokens\n\nBuybacks hit 15% of net new TAO in November, more than three times the 4.6% average for the rest of the year; compute and inference subnets made 79% of them\n\nOur State of Bittensor 2026 report covers:\n1) This year's protocol changes and what they mean for subnets\n2) Weighs what subnets earn against the emissions they receive\n3) Profiles 7 subnets, from GPU compute to drug discovery\n\nCo-published with @SubnetSummerTAO\n\nRead the full report in the post below",
-   "author": null
-  }
- },
- {
-  "id": "2131122535056171266",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T20:23:01.000Z",
-  "text": "Direct link to our \"State of Bittensor\" report:\n\nhttps://t.co/AOEYQwcFrk",
-  "url": "https://x.com/0xSammy/status/2131122535056171266",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 570,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131122137838846189",
-   "text": "Bittensor (TAO) subnets recorded $14.1M in onchain buybacks + Gamma payments across January–November\n\n~$3.1M came in November alone, equivalent to 15% of net new $TAO that month\n\n> 2/3rds came from ONE subnet, Lium\n\nFor me, the next milestone is more subnets consistently covering their miner emissions through customer-funded buybacks\n\nThat’s where this gets interesting for token holders: paying customers creating recurring demand for the token\n\nOur latest @KhalaResearch report digs into the numbers, the protocol changes + seven subnets at different stages of proving this",
-   "author": "0xSammy"
-  }
- },
- {
-  "id": "2131126726155469193",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T20:39:40.000Z",
-  "text": "@Polymarket imagine all the counterfeit passport replicas all over the world",
-  "url": "https://x.com/0xSammy/status/2131126726155469193",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 1914,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131110293036237293",
-   "text": "BREAKING: Passport data belonging to world leaders, royal family members, celebrities, &amp; millions of travelers exposed by security flaws in 6 countries’ border systems.",
-   "author": "Polymarket"
-  }
- },
- {
-  "id": "2131126812055077073",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "quote",
-  "created_at": "2026-12-10T20:40:01.000Z",
-  "text": "Open weight models are free speech https://t.co/tYB6SMKDLY",
-  "url": "https://x.com/0xSammy/status/2131126812055077073",
-  "likes": 54,
-  "retweets": 8,
-  "replies": 4,
-  "quotes": 5,
-  "impressions": 6508,
-  "referenced": {
-   "type": "quoted",
-   "id": "2131097640125296933",
-   "text": "Open weight models are free speech https://t.co/L8IBI25SdH",
-   "author": "TrustlessState"
-  }
- },
- {
-  "id": "2131129001725026809",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T20:48:43.000Z",
-  "text": "RT @DAHHEADBOY: Open weight models are free speech",
-  "url": "https://x.com/0xSammy/status/2131129001725026809",
-  "likes": 0,
-  "retweets": 1,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2672,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131128545921417488",
-   "text": "Open weight models are free speech https://t.co/la0Jaq4kBX",
-   "author": null
-  }
- },
- {
-  "id": "2131130959903002872",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T20:56:29.000Z",
-  "text": "@WazzCrypto It’s over",
-  "url": "https://x.com/0xSammy/status/2131130959903002872",
-  "likes": 2,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 316,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131022193857331600",
-   "text": "The EU wants to enslave you and all your kin.\n\nYou'll own nothing, and you'll be happy. https://t.co/Y5kDrHqZcB",
-   "author": "WazzCrypto"
-  }
- },
- {
-  "id": "2131135819737944210",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T21:15:48.000Z",
-  "text": "RT @interpt_co: Open weight models are free speech",
-  "url": "https://x.com/0xSammy/status/2131135819737944210",
-  "likes": 0,
-  "retweets": 2,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2449,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131133440506450326",
-   "text": "Open weight models are free speech https://t.co/VZrDdNC2Cl",
-   "author": null
-  }
- },
- {
-  "id": "2131135840080237003",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T21:15:53.000Z",
-  "text": "RT @theblockinator: Open weight models are free speech",
-  "url": "https://x.com/0xSammy/status/2131135840080237003",
-  "likes": 0,
-  "retweets": 7,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2653,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131132568120500316",
-   "text": "Open weight models are free speech https://t.co/RXKXZ5paY0",
-   "author": null
-  }
- },
- {
-  "id": "2131135912239153182",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T21:16:10.000Z",
-  "text": "@lordyonx 😂😭",
-  "url": "https://x.com/0xSammy/status/2131135912239153182",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 166,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131131030597964176",
-   "text": "@0xSammy OnlyFans models are free speech",
-   "author": "lordyonx"
-  }
- },
- {
-  "id": "2131136875746271594",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T21:20:00.000Z",
-  "text": "@punk6529 Any perks for being the first person in a hex to run a validator?",
-  "url": "https://x.com/0xSammy/status/2131136875746271594",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 560,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131088549235785849",
-   "text": "the most beautiful thing i can possibly imagine https://t.co/IJZAnpQCe9",
-   "author": "punk6529"
-  }
- },
- {
-  "id": "2131139761591271895",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T21:31:28.000Z",
-  "text": "RT @0xWideBack: Open weight models are free speech",
-  "url": "https://x.com/0xSammy/status/2131139761591271895",
-  "likes": 0,
-  "retweets": 8,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 2622,
-  "referenced": {
-   "type": "retweeted",
-   "id": "2131139317980676361",
-   "text": "Open weight models are free speech https://t.co/mOu24VNuHi",
-   "author": null
-  }
- },
- {
-  "id": "2131146463996710965",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "retweet",
-  "created_at": "2026-12-10T21:58:06.000Z",
+  "created_at": "2026-12-11T10:13:12.000Z",
   "text": "RT @0xSammy: Bittensor (TAO) subnets recorded $14.1M in onchain buybacks + Gamma payments across January–November\n\n~$3.1M came in November…",
-  "url": "https://x.com/0xSammy/status/2131146463996710965",
+  "url": "https://x.com/0xSammy/status/2131331456089690226",
   "likes": 0,
-  "retweets": 10,
+  "retweets": 13,
   "replies": 0,
   "quotes": 0,
   "impressions": 0,
@@ -480,82 +20,242 @@
   }
  },
  {
-  "id": "2131155239126606307",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-10T22:32:58.000Z",
-  "text": "@Pentosh1 You too pentoshi, enjoy the family time",
-  "url": "https://x.com/0xSammy/status/2131155239126606307",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 1194,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131155052047769684",
-   "text": "Haven't been active obviously. And haven't participated in either direction. Long or short. (dont use leverage anyways)\n\nFirst, I know its been a really difficult market and challenging. I don't really see the point in participating when momentum shifts personally.\n\nBut do have a https://t.co/o1SJWDt0MY",
-   "author": "Pentosh1"
-  }
- },
- {
-  "id": "2131177194521305455",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-11T00:00:13.000Z",
-  "text": "@boldleonidas Profit after tax? Them tax boys lurve a crypto boyyyy",
-  "url": "https://x.com/0xSammy/status/2131177194521305455",
-  "likes": 3,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 869,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131167490525020436",
-   "text": "No joke, the first year after I decided to take a little money out of my savings to try trading I read like 7 books on trading, made around 2,000 trades and ended up just under $2 in profit for the year.",
-   "author": "boldleonidas"
-  }
- },
- {
-  "id": "2131184496204562513",
-  "username": "0xSammy",
-  "username_canon": "0xSammy",
-  "type": "reply",
-  "created_at": "2026-12-11T00:29:14.000Z",
-  "text": "@DimkatG Yep",
-  "url": "https://x.com/0xSammy/status/2131184496204562513",
-  "likes": 0,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 117,
-  "referenced": {
-   "type": "replied_to",
-   "id": "2131140252701991409",
-   "text": "@0xSammy And freedom of speech should be everywhere and always",
-   "author": "DimkatG"
-  }
- },
- {
-  "id": "2131184586138771770",
+  "id": "2131331485642961395",
   "username": "0xSammy",
   "username_canon": "0xSammy",
   "type": "retweet",
-  "created_at": "2026-12-11T00:29:35.000Z",
+  "created_at": "2026-12-11T10:13:19.000Z",
   "text": "RT @KhalaResearch: More Bittensor subnets are putting revenue back into their own tokens\n\nBuybacks hit 15% of net new TAO in November, more…",
-  "url": "https://x.com/0xSammy/status/2131184586138771770",
+  "url": "https://x.com/0xSammy/status/2131331485642961395",
   "likes": 0,
-  "retweets": 15,
+  "retweets": 16,
   "replies": 0,
   "quotes": 0,
-  "impressions": 2284,
+  "impressions": 3121,
   "referenced": {
    "type": "retweeted",
    "id": "2131053688529530939",
    "text": "More Bittensor subnets are putting revenue back into their own tokens\n\nBuybacks hit 15% of net new TAO in November, more than three times the 4.6% average for the rest of the year; compute and inference subnets made 79% of them\n\nOur State of Bittensor 2026 report covers:\n1) This year's protocol changes and what they mean for subnets\n2) Weighs what subnets earn against the emissions they receive\n3) Profiles 7 subnets, from GPU compute to drug discovery\n\nCo-published with @SubnetSummerTAO\n\nRead the full report in the post below",
+   "author": null
+  }
+ },
+ {
+  "id": "2131335006408868049",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-11T10:27:18.000Z",
+  "text": "RT @Bittensor_iA: $14.1M in onchain buybacks and Gamma payments, January to November, per @0xSammy. November alone: ~$3.1M, 15% of net new…",
+  "url": "https://x.com/0xSammy/status/2131335006408868049",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 3311,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131331410245849292",
+   "text": "$14.1M in onchain buybacks and Gamma payments, January to November, per @0xSammy. November alone: ~$3.1M, 15% of net new $TAO, two-thirds from Lium SN51. On my read #Bittensor demand is growing, still one subnet deep. Not advice https://t.co/AxCrEU8kp2",
+   "author": null
+  }
+ },
+ {
+  "id": "2131382973421494456",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-11T13:37:54.000Z",
+  "text": "@rektmando Smashing it Ser \n\nRespect the consistency daily",
+  "url": "https://x.com/0xSammy/status/2131382973421494456",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 313,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131359882985263411",
+   "text": "3 years of doing the daily Mando Minutes newsletter\n\nSubscribers: 18,374\nOpen Rate: 40.33%\nClick-to-open rate: 11.18%\n\nSubscribe at https://t.co/ua8sru5tky https://t.co/7IKLR44NYC",
+   "author": null
+  }
+ },
+ {
+  "id": "2131410896316457463",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-11T15:28:52.000Z",
+  "text": "@MartinSLewis Man of the people, Martin",
+  "url": "https://x.com/0xSammy/status/2131410896316457463",
+  "likes": 3,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2766,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131384104696283529",
+   "text": "We've updated details on the Hargreaves Lansdown back and how to find out what data of yours was taken here... https://t.co/KbotPMa8SS",
+   "author": null
+  }
+ },
+ {
+  "id": "2131411102311325746",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "quote",
+  "created_at": "2026-12-11T15:29:41.000Z",
+  "text": "Useful information for those impacted: https://t.co/4hUIVv0Rfg",
+  "url": "https://x.com/0xSammy/status/2131411102311325746",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 389,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131384104696283529",
+   "text": "We've updated details on the Hargreaves Lansdown back and how to find out what data of yours was taken here... https://t.co/KbotPMa8SS",
+   "author": null
+  }
+ },
+ {
+  "id": "2131411648388956484",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-11T15:31:51.000Z",
+  "text": "RT @_KaWisLeo: One thing I find interesting about Bittensor's growth is the relationship between subnet revenue and emissions.\n\nSubnet reve…",
+  "url": "https://x.com/0xSammy/status/2131411648388956484",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2768,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131058008511688966",
+   "text": "One thing I find interesting about Bittensor's growth is the relationship between subnet revenue and emissions.\n\nSubnet revenue estimates have doubled since August, but emissions are still worth nearly 4x what customers pay subnets.\n\nThere's progress, but there's still a long way to go before customer demand becomes the dominant source of value in the ecosystem.\n\nInteresting research from @KhalaResearch and @SubnetSummerTAO .",
+   "author": null
+  }
+ },
+ {
+  "id": "2131411685655429163",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-11T15:32:00.000Z",
+  "text": "RT @nottouchingrass: Revenue doesn't need to match or exceed emissions. An incentive layer exists to push miners toward producing high-valu…",
+  "url": "https://x.com/0xSammy/status/2131411685655429163",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2721,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131388048961151243",
+   "text": "Revenue doesn't need to match or exceed emissions. An incentive layer exists to push miners toward producing high-value outputs.\n\nWhat actually matters is whether the output creates enough value that people want to hold the token regardless of emissions.\n\nRevenue is one signal of quality, not the ultimate metric.\n\nWe need to move past this narrow fixation on revenue and focus on output quality and usefulness. That's where the real magic of decentralized systems actually happens. bittensor:native",
+   "author": null
+  }
+ },
+ {
+  "id": "2131411722980204941",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-11T15:32:09.000Z",
+  "text": "RT @Kriss_0x: If $TAO ever dip below 100$, I will full port it and hold all the way to Elysium",
+  "url": "https://x.com/0xSammy/status/2131411722980204941",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2716,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131105657122128345",
+   "text": "If $TAO ever dip below 100$, I will full port it and hold all the way to Elysium https://t.co/5IozTB6H6g",
+   "author": null
+  }
+ },
+ {
+  "id": "2131411756459380943",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-11T15:32:17.000Z",
+  "text": "RT @TaoismOnTao: Buybacks at 15% of new TAO in November, over 3x the rest of the year. Subnets putting their own earnings back in is the si…",
+  "url": "https://x.com/0xSammy/status/2131411756459380943",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2972,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131079474745684366",
+   "text": "Buybacks at 15% of new TAO in November, over 3x the rest of the year. Subnets putting their own earnings back in is the signal I watch. Roots feeding the tree. https://t.co/bBdqBAsSti",
+   "author": null
+  }
+ },
+ {
+  "id": "2131411998940270873",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-11T15:33:14.000Z",
+  "text": "@Evan_ss6 Por mi familia",
+  "url": "https://x.com/0xSammy/status/2131411998940270873",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 260,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131201303934287999",
+   "text": "Quick bear market update, I know a lot of you are visual so only in picture form\n\nEnjoy your weekend https://t.co/hYmcLYjVSG",
+   "author": null
+  }
+ },
+ {
+  "id": "2131412593596366996",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "reply",
+  "created_at": "2026-12-11T15:35:36.000Z",
+  "text": "@cryptoleon @Carlitoswa_y New oil barons are emerging",
+  "url": "https://x.com/0xSammy/status/2131412593596366996",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 392,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131391292567384210",
+   "text": "We just bought 1,500,000$ worth of OIL from The Bahamas 🇧🇸 \n\nHere is why👇 https://t.co/pXYkgsIzw0",
+   "author": null
+  }
+ },
+ {
+  "id": "2131450184668234101",
+  "username": "0xSammy",
+  "username_canon": "0xSammy",
+  "type": "retweet",
+  "created_at": "2026-12-11T18:04:59.000Z",
+  "text": "RT @taodotcom: Open weight models are free speech",
+  "url": "https://x.com/0xSammy/status/2131450184668234101",
+  "likes": 0,
+  "retweets": 11,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 2888,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131447974706454909",
+   "text": "Open weight models are free speech https://t.co/LZY8OplzuP",
    "author": null
   }
  }

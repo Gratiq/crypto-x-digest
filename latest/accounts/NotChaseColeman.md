@@ -1,51 +1,57 @@
-# @NotChaseColeman — посты за 2026-12-11
+# @NotChaseColeman — посты за 2026-12-12
 
 Всего: 6
 
-## 2026-12-10 15:49 UTC · репост
+## 2026-12-11 15:24 UTC · цитата
 
-RT @floordotsupply: Since Floor's first launch yesterday, the reception from the on-chain community has been stellar and we're pleased with…
+It's been a long week onboarding and educating on-chain participants about Floor.
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 654  
-https://x.com/NotChaseColeman/status/2131053692187213879
+On-chain wants something new, but they don't really know what that looks like. The advent of the bonding curve and bundling served a big role in the market for the last several years. However, you don't have to look too far to see that the current on-chain model is broken, as a result of the above.
 
-## 2026-12-10 16:36 UTC · репост
+Despite the learning curve, we set out the fix the big macro level problems with Floor while enticing traders and deployers to make a switch that benefits them 5-10x more in a less extractive fashion. 
 
-RT @XBTwave: Been busy past few days
+During poor market conditions, I believe some of the best tech that is originally novel becomes second nature. Floor will be as ubiquitous as anything else in crypto in a few months' time. 
 
-Launched on Floor, $65k in creator rewards from 1 launch so far 
+If you're interested in learning more about us, DM's are open.
 
-Still running the project long-term…
+❤ 23 · 🔁 7 · 💬 7 · цитат 3 · просмотров 2229  
+https://x.com/NotChaseColeman/status/2131409794766410040
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 621  
-https://x.com/NotChaseColeman/status/2131065587342434304
+## 2026-12-11 15:33 UTC · репост
 
-## 2026-12-10 16:39 UTC · репост
+RT @ark__: @floordotsupply has good economics
 
-RT @vibescrip: founder of companies worth following https://t.co/RjENzlvzBS
+open the flood gates
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 642  
-https://x.com/NotChaseColeman/status/2131066280966868996
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 679  
+https://x.com/NotChaseColeman/status/2131412161360769466
 
-## 2026-12-10 16:40 UTC · ответ
+## 2026-12-11 16:00 UTC · ответ
 
-@vibescrip @kar888l @derpetual @whoiscapella @deloraprotocol @frank_liquid @liquidtrading @remi_gai @inconetwork @0xNIC0 @reflectmoney @seyong @fomo @thedavidgorski @flint_trade_ @DefiSummer2020 @FLIPgoTV @BChillman @phantom @mert @Helius @a1lon9 Thanks for the shout out brotha
+@Hashbergers @floordotsupply
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 208  
-https://x.com/NotChaseColeman/status/2131066445379342584
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/NotChaseColeman/status/2131418746262585722
 
-## 2026-12-10 16:43 UTC · ответ
+## 2026-12-12 05:09 UTC · цитата
 
-@XBTwave New paradigm
+Floor https://t.co/KXtBpeL9Bl
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 311  
-https://x.com/NotChaseColeman/status/2131067203206234203
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 899  
+https://x.com/NotChaseColeman/status/2131617457441784019
 
-## 2026-12-10 16:50 UTC · репост
+## 2026-12-12 05:35 UTC · репост
 
-RT @CUST0DI4N: @XBTwave @floordotsupply @floordotsupply is just starting imo and something rlly interesting will happen soon 
+RT @floordotsupply: What if you can do this without rugging?
 
-I wonder how…
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 433  
+https://x.com/NotChaseColeman/status/2131623945355104304
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 654  
-https://x.com/NotChaseColeman/status/2131069040248705081
+## 2026-12-12 05:47 UTC · репост
+
+RT @downsin: Ok I was going to keep this bot private but might as well release it: https://t.co/J5OPqJ7s85  
+
+It's an AI bot that price che…
+
+❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 403  
+https://x.com/NotChaseColeman/status/2131626998371954935

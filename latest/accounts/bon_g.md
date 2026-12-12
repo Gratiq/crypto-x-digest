@@ -1,44 +1,33 @@
-# @bon_g — посты за 2026-12-11
+# @bon_g — посты за 2026-12-12
 
-Всего: 5
+Всего: 4
 
-## 2026-12-10 18:51 UTC · пост
+## 2026-12-11 11:51 UTC · цитата
 
-90% of my trades on pumpfun over the last 48 hours were perps
+Punch will live on the internet forever
 
-my latest callout paid me $1333
+RIP 🕊️ https://t.co/qkrvSEMZ2d https://t.co/cf6rZNFQuK
 
-30% of the $1M daily rewards pool went to perps traders
+❤ 88 · 🔁 2 · 💬 23 · цитат 0 · просмотров 3087  
+https://x.com/bon_g/status/2131356225606750377
 
-all you gotta do is lock the fuck in https://t.co/6GmODBXtFM
+## 2026-12-11 12:32 UTC · ответ
 
-❤ 64 · 🔁 6 · 💬 27 · цитат 0 · просмотров 6743  
-https://x.com/bon_g/status/2131099619648057398
+@Arcane_Crypto_ legends never die
 
-## 2026-12-10 18:52 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 94  
+https://x.com/bon_g/status/2131366534006329787
 
-@Pumpfun lock in
+## 2026-12-11 12:51 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 84  
-https://x.com/bon_g/status/2131099782001184818
+@Napa_Fi 💔
 
-## 2026-12-10 18:57 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
+https://x.com/bon_g/status/2131371386224386205
 
-@GlitchyMagic_ huge
+## 2026-12-11 21:22 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
-https://x.com/bon_g/status/2131101127064141946
+@CoinbaseAssets mogged
 
-## 2026-12-10 18:59 UTC · ответ
-
-@huseyin1tekin w pumpfun
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
-https://x.com/bon_g/status/2131101448343597300
-
-## 2026-12-10 22:08 UTC · ответ
-
-@a1lon9 just start calling 💥
-
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 594  
-https://x.com/bon_g/status/2131149098699096557
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 381  
+https://x.com/bon_g/status/2131499943537885199

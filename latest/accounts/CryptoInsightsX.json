@@ -1,21 +1,35 @@
 [
  {
-  "id": "2131265983855862229",
+  "id": "2131371814400225295",
   "username": "CryptoInsightsX",
   "username_canon": "CryptoInsightsX",
-  "type": "quote",
-  "created_at": "2026-12-11T05:53:02.000Z",
-  "text": "Daily Market Overview: EXTREME FEAR\nDec 11, 2026\n\n #BTC price trades around $46K \n \nIn the past 24 hours, 95,866 traders(77.0% Long) liquidated. Total liquidations were $403.55M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/H0jtgrJnO0 https://t.co/OtTpLI5X35",
-  "url": "https://x.com/CryptoInsightsX/status/2131265983855862229",
-  "likes": 0,
+  "type": "original",
+  "created_at": "2026-12-11T12:53:34.000Z",
+  "text": "Success requires patience. https://t.co/Y2YtWaPUTc",
+  "url": "https://x.com/CryptoInsightsX/status/2131371814400225295",
+  "likes": 1,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 74,
+  "impressions": 180
+ },
+ {
+  "id": "2131639316388647008",
+  "username": "CryptoInsightsX",
+  "username_canon": "CryptoInsightsX",
+  "type": "quote",
+  "created_at": "2026-12-12T06:36:31.000Z",
+  "text": "Daily Market Overview: EXTREME FEAR\nDec 12, 2026\n\n #BTC price trades around $47K \n \nIn the past 24 hours, 91,095 traders(50.1% Short) liquidated. Total liquidations were $301.77M.\n\n#CryptoNews #Crypto $BTC https://t.co/YffHoLRvy9 https://t.co/yGbaGlWFoB",
+  "url": "https://x.com/CryptoInsightsX/status/2131639316388647008",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 163,
   "referenced": {
    "type": "quoted",
-   "id": "2130912277805367797",
-   "text": "Daily Market Overview: EXTREME FEAR\nDec 10, 2026\n\n #BTC price trades around $48K \n \nIn the past 24 hours, 118,394 traders(60.1% Short) liquidated. Total liquidations were $638.23M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/sBB81L0YaJ https://t.co/R6JQ0BB6Od",
+   "id": "2131265983855862229",
+   "text": "Daily Market Overview: EXTREME FEAR\nDec 11, 2026\n\n #BTC price trades around $46K \n \nIn the past 24 hours, 95,866 traders(77.0% Long) liquidated. Total liquidations were $403.55M.\n\n#CryptoNews #Crypto bitcoin:native https://t.co/H0jtgrJnO0 https://t.co/OtTpLI5X35",
    "author": "CryptoInsightsX"
   }
  }

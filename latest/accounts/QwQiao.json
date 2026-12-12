@@ -1,36 +1,76 @@
 [
  {
-  "id": "2131022399017451732",
+  "id": "2131336534968406317",
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "original",
-  "created_at": "2026-12-10T13:45:07.000Z",
-  "text": "in a way this whole ecc drama reminds me of covid in that people are incapable of reasoning about exponentials.\n\n\"we still got 85 bits of security. it takes $100b and 200 years to crack one key, we're fine.\"\n\nbut each bit shaved off the attack *halves* that! every ten 10 bits = 1000x.\n\n10 more bits: $100m and 10 weeks.\n 20 bits: $100k and under 2 hours.\n\nand cryptography history is one long story of successive bits getting shaved after the first breakthrough.\n\n(fwiw, my base case is we have night time to migrate. but the lack of urgency and outright denial from some folks is mind boggling a this point.)",
-  "url": "https://x.com/QwQiao/status/2131022399017451732",
-  "likes": 271,
-  "retweets": 12,
-  "replies": 25,
-  "quotes": 8,
-  "impressions": 24354
+  "created_at": "2026-12-11T10:33:22.000Z",
+  "text": "https://t.co/bkTNDyRUny",
+  "url": "https://x.com/QwQiao/status/2131336534968406317",
+  "likes": 185,
+  "retweets": 16,
+  "replies": 8,
+  "quotes": 1,
+  "impressions": 15898
  },
  {
-  "id": "2131071119855849508",
+  "id": "2131375989741752350",
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "retweet",
-  "created_at": "2026-12-10T16:58:43.000Z",
-  "text": "RT @alliance: @convex is now an Alliance Partner.\n\nConvex is the reactive backend platform that keeps up with you and your agents.\n\nAllianc…",
-  "url": "https://x.com/QwQiao/status/2131071119855849508",
+  "created_at": "2026-12-11T13:10:09.000Z",
+  "text": "RT @robustus: @ceterispar1bus @zkDragon @JettMonroe0x @ZakuraZcash Triangulating various statements, my guess for basecase timeline for all…",
+  "url": "https://x.com/QwQiao/status/2131375989741752350",
   "likes": 0,
-  "retweets": 2,
+  "retweets": 5,
   "replies": 0,
   "quotes": 0,
-  "impressions": 1819,
+  "impressions": 2095,
   "referenced": {
    "type": "retweeted",
-   "id": "2131070522020474892",
-   "text": "@convex is now an Alliance Partner.\n\nConvex is the reactive backend platform that keeps up with you and your agents.\n\nAlliance Alumni get a Convex Business account with up to $150k in savings over 2 years. https://t.co/zwNrGlwtWc",
+   "id": "2131373285938004452",
+   "text": "Triangulating various statements, my guess for basecase timeline for all this is:\n\n- Next week: PQAI safe keys for t-addrs deployed.\n\n- End of January: in place upgrade to Ironwood for PQAI-privacy going forward.\n\n- Also end of Jan: given prior tweets from Dev, I’m assuming the code ready for in-place upgrade of Ironwood for PQAI-soundness by end of Jan, with mainnnet activation tbd but probably Q1 (?).\n\nIn-place upgrade is very cool btw, enabled by the quantum-recoverability already live in Ironwood. This means no new pool or migration for users is required.\n\n** at this point Zcash would be P",
    "author": null
+  }
+ },
+ {
+  "id": "2131412703491363107",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "quote",
+  "created_at": "2026-12-11T15:36:02.000Z",
+  "text": "many ppl are saying cloudflare has never traded on fundamentals and u shouldnt short it.\n\ntrue, but the stock just put in a generational sfp. the exact same pattern that topped btc in 2021 and 2025.\n\ntherefore im shorting more for the culture.\n\nsl at new high. tp at $0. https://t.co/erVuY9Q1Na",
+  "url": "https://x.com/QwQiao/status/2131412703491363107",
+  "likes": 205,
+  "retweets": 7,
+  "replies": 7,
+  "quotes": 2,
+  "impressions": 14546,
+  "referenced": {
+   "type": "quoted",
+   "id": "2130442025283490203",
+   "text": "have put on a short cloudflare position \n\n- has run a gaap net loss every quarter since ipo and deteriorating every year \n\n- generated nine-month free cash flow of only about $222 million. that is less than half of the stock comp expense\n\n- gross margin fell 3% yoy\n\n- is",
+   "author": "QwQiao"
+  }
+ },
+ {
+  "id": "2131420458813665281",
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-11T16:06:51.000Z",
+  "text": "tbf to cloudflare, ive been a user (free plan) for quite some time and its a good product. but ai has rendered it nearly moatless and i can migrate it to the competing hyperscalers product in under an hour. im only on it because its free and heavily subsidized.",
+  "url": "https://x.com/QwQiao/status/2131420458813665281",
+  "likes": 14,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1864,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131412703491363107",
+   "text": "many ppl are saying cloudflare has never traded on fundamentals and u shouldnt short it.\n\ntrue, but the stock just put in a generational sfp. the exact same pattern that topped btc in 2021 and 2025.\n\ntherefore im shorting more for the culture.\n\nsl at new high. tp at $0. https://t.co/erVuY9Q1Na",
+   "author": "QwQiao"
   }
  }
 ]

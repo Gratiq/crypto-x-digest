@@ -1,10 +1,10 @@
-# @pythianism — посты за 2026-12-11
+# @pythianism — посты за 2026-12-12
 
 Всего: 1
 
-## 2026-12-10 20:16 UTC · цитата
+## 2026-12-11 15:44 UTC · репост
 
-Fire ze missles https://t.co/mvza8jt8B9
+RT @NewDealJacobin: Being named person of the year and using it as a launch pad to tell everyone in your industry to eat shit and die is so…
 
-❤ 16 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3545  
-https://x.com/pythianism/status/2131120964910116983
+❤ 0 · 🔁 109 · 💬 0 · цитат 0 · просмотров 894  
+https://x.com/pythianism/status/2131414821363237000

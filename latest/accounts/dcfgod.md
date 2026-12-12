@@ -1,28 +1,14 @@
-# @dcfgod — посты за 2026-12-11
+# @dcfgod — посты за 2026-12-12
 
-Всего: 3
+Всего: 1
 
-## 2026-12-10 14:14 UTC · репост
+## 2026-12-11 21:03 UTC · цитата
 
-RT @kidponga: Grass revenues are cyclical and loaded towards the end of the year. H2 2025 revenues were ~5x H1 2025 revenues. 
+the trump accounts are very cool
 
-Grass has a…
+rich people used to donate to charities and the people running them would grift the money 
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1377  
-https://x.com/dcfgod/status/2131029743395045856
+now rich people can just airdrop money straight to the kids with barely any middle men and fees https://t.co/CnwoJN7EE0
 
-## 2026-12-10 14:14 UTC · репост
-
-RT @AustinBarack: The Grass team just launched the largest publicly available video dataset for robotics. 
-
-$GRASS is in my view one of the…
-
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 1389  
-https://x.com/dcfgod/status/2131029816677966105
-
-## 2026-12-11 04:51 UTC · ответ
-
-@banteg This content is way better than the crypto stuff keep it up bunny
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 442  
-https://x.com/dcfgod/status/2131250545549848745
+❤ 2078 · 🔁 98 · 💬 26 · цитат 4 · просмотров 34169  
+https://x.com/dcfgod/status/2131494997879034032

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "2131341169766379850",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-12-11T10:51:47.000Z",
+  "text": "@justinsuntron Bring them down, Justin. \n\nBe the Robin Hood to take from the rich and give to the poor also if on it lol",
+  "url": "https://x.com/DefiIgnas/status/2131341169766379850",
+  "likes": 10,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1510,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131188595478454666",
+   "text": "美国联邦法官刚刚追究了 World Liberty Financial 及其律师的责任。\n\n今天，审理我案件的加州联邦法院认定：World Liberty 及其律师隐瞒公司的外国公民身份，属于鲁莽行为。他们曾想把我的案子强行推进秘密仲裁，法院命令他们赔付我为此花的费用。\n\n事情是这样的。\n\n我起诉时，规则要求 World Liberty 披露每一个所有者以及他们的公民身份。它只列了自己和控股公司，声称自己只是佛罗里达州公民；它的律师也签字保证，没有其他需要披露的人了。\n\n接下来几个月，World Liberty 一边拿这套说法打官司，一边想把我的案子埋进不公开的仲裁。\n\n8 月，法院明确表示，我的案子大部分会留在公开法庭审理。\n\n六天后，World Liberty 突然「更正」：成员共 22 名，公民身份涉及阿联酋、波多黎各、特拉华州和佛罗里达州。紧接着它就主张，因为有这些刚披露出来的外国所有者，联邦法院无权审理我的案子。\n\n我们问这是怎么回事，他们拒绝解释。\n\n今天法院也问了同样的问题，并指出：律师接案时本来就要拿每一位成员做利益冲突审查。法院说这个时机「可疑」，指出「更正」后的披露仍然有错，还说整件事搞成了「一团糟」。\n\nWorld Liberty 卖代币时以美国公司自居，一需要逃离美国法庭，就成了阿联酋公司。\n\n感谢法院。这场官司还远没结束：我已经在加州州法院重新起诉，我不会",
+   "author": null
+  }
+ },
+ {
+  "id": "2131356511742157294",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "quote",
+  "created_at": "2026-12-11T11:52:45.000Z",
+  "text": "If self-custody value proposition is removed from Bitcoin and we hold in CEXs or ETFs…\n\n… BTC potential market size and price should be cut by 80% https://t.co/7AEL39VScu",
+  "url": "https://x.com/DefiIgnas/status/2131356511742157294",
+  "likes": 72,
+  "retweets": 2,
+  "replies": 24,
+  "quotes": 0,
+  "impressions": 8268,
+  "referenced": {
+   "type": "quoted",
+   "id": "2131345156913938598",
+   "text": "What's the bull case for holding long term BTC onchain vs in an ETF? I get the \"not your keys\" argument but an ETF is a different beast. Isn't it the superior option? Certainly better than a CEX.",
+   "author": null
+  }
+ },
+ {
+  "id": "2131356786707841422",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-12-11T11:53:51.000Z",
+  "text": "I made up the 80% number, yeah. \n\nBut if self custody, being a sovereign individual, your own bank etc thesis is dead, then buy and hold good etf.",
+  "url": "https://x.com/DefiIgnas/status/2131356786707841422",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 2,
+  "quotes": 0,
+  "impressions": 1289,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131356511742157294",
+   "text": "If self-custody value proposition is removed from Bitcoin and we hold in CEXs or ETFs…\n\n… BTC potential market size and price should be cut by 80% https://t.co/7AEL39VScu",
+   "author": "DefiIgnas"
+  }
+ },
+ {
+  "id": "2131357311629398468",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-12-11T11:55:56.000Z",
+  "text": "@BambouClub It is clear you never traded Ordinals. \n\nYou had one address for ordinals and other for ‘buying’ or storing btc. \n\nThose who exposed i believe could be mostly ordinal traders",
+  "url": "https://x.com/DefiIgnas/status/2131357311629398468",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 197,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131321371406037354",
+   "text": "",
+   "author": null
+  }
+ },
+ {
+  "id": "2131382423971635422",
+  "username": "DefiIgnas",
+  "username_canon": "DefiIgnas",
+  "type": "reply",
+  "created_at": "2026-12-11T13:35:43.000Z",
+  "text": "@lowercaseboot We have the option which is good. But due to security reasons majority moving to etfs is not sexy narrative",
+  "url": "https://x.com/DefiIgnas/status/2131382423971635422",
+  "likes": 0,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 219,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131360195628732462",
+   "text": "@DefiIgnas Would it not expand though? I feel like most people just want the asset and the self custody is much more niche.",
+   "author": null
+  }
+ }
+]

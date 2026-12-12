@@ -1,0 +1,42 @@
+[
+ {
+  "id": "2131466448526819557",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "retweet",
+  "created_at": "2026-12-11T19:09:36.000Z",
+  "text": "RT @fomo: External holders are now live on fomo.\n\nSee the top outside wallets for any token.\n\nAvailable in the About tab. https://t.co/aFMC…",
+  "url": "https://x.com/orangie/status/2131466448526819557",
+  "likes": 0,
+  "retweets": 19,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 8071,
+  "referenced": {
+   "type": "retweeted",
+   "id": "2131426296769159322",
+   "text": "External holders are now live on fomo.\n\nSee the top outside wallets for any token.\n\nAvailable in the About tab. https://t.co/aFMCsFkrKA",
+   "author": null
+  }
+ },
+ {
+  "id": "2131468910159638625",
+  "username": "orangie",
+  "username_canon": "Orangie",
+  "type": "reply",
+  "created_at": "2026-12-11T19:19:23.000Z",
+  "text": "@SALAMANDER12_ ????",
+  "url": "https://x.com/orangie/status/2131468910159638625",
+  "likes": 25,
+  "retweets": 0,
+  "replies": 12,
+  "quotes": 0,
+  "impressions": 3698,
+  "referenced": {
+   "type": "replied_to",
+   "id": "2131401699139195240",
+   "text": "That one time @orangie side eyed me \n\n😭 https://t.co/7H9R8NSp7D",
+   "author": null
+  }
+ }
+]
