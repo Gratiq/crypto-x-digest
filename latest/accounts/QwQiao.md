@@ -1,37 +1,45 @@
-# @QwQiao — посты за 2026-12-12
+# @QwQiao — посты за 2026-12-13
 
 Всего: 4
 
-## 2026-12-11 10:33 UTC · пост
+## 2026-12-12 13:45 UTC · пост
 
-https://t.co/bkTNDyRUny
+the largest-scale evil of the 20th century came from people who centralized power, weaponized fear, invented enemies, held a quasi-messianic view of themselves, and justified it all in the name of the greater good.
 
-❤ 185 · 🔁 16 · 💬 8 · цитат 1 · просмотров 15898  
-https://x.com/QwQiao/status/2131336534968406317
+who does that remind u of today
 
-## 2026-12-11 13:10 UTC · репост
+❤ 323 · 🔁 36 · 💬 31 · цитат 1 · просмотров 22365  
+https://x.com/QwQiao/status/2131747179618554332
 
-RT @robustus: @ceterispar1bus @zkDragon @JettMonroe0x @ZakuraZcash Triangulating various statements, my guess for basecase timeline for all…
+## 2026-12-12 18:33 UTC · пост
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 2095  
-https://x.com/QwQiao/status/2131375989741752350
+ok i successfully talked myself into owning eth for the first time in 5 yrs:
 
-## 2026-12-11 15:36 UTC · цитата
+- institutions are only really comfortable with 2 cryptoassets btc and eth
+- eth will be execution-layer-pqai in q1 while btc still debating initial proposals
+- eth will look good in the eyes of
 
-many ppl are saying cloudflare has never traded on fundamentals and u shouldnt short it.
+❤ 1713 · 🔁 153 · 💬 112 · цитат 49 · просмотров 150685  
+https://x.com/QwQiao/status/2131819651541643516
 
-true, but the stock just put in a generational sfp. the exact same pattern that topped btc in 2021 and 2025.
+## 2026-12-12 18:39 UTC · ответ
 
-therefore im shorting more for the culture.
+eth is the pqai cryptocurrency of the institutions 
 
-sl at new high. tp at $0. https://t.co/erVuY9Q1Na
+zec is the pqai cryptocurrency of the plebs 
 
-❤ 205 · 🔁 7 · 💬 7 · цитат 2 · просмотров 14546  
-https://x.com/QwQiao/status/2131412703491363107
+(for now)
 
-## 2026-12-11 16:06 UTC · ответ
+❤ 174 · 🔁 5 · 💬 6 · цитат 1 · просмотров 14138  
+https://x.com/QwQiao/status/2131821148161839600
 
-tbf to cloudflare, ive been a user (free plan) for quite some time and its a good product. but ai has rendered it nearly moatless and i can migrate it to the competing hyperscalers product in under an hour. im only on it because its free and heavily subsidized.
+## 2026-12-12 21:04 UTC · ответ
 
-❤ 14 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1864  
-https://x.com/QwQiao/status/2131420458813665281
+@eastdakota History of Cloudflare security incidents and major outages:
+
+•Feb 2017, security (Cloudbleed): a parser bug leaked bits of memory, potentially including passwords and tokens, from customer sites.
+•July 2019, outage: one misconfigured WAF rule produced global 502 errors.
+•July
+
+❤ 205 · 🔁 10 · 💬 8 · цитат 0 · просмотров 4024  
+https://x.com/QwQiao/status/2131857659209101348

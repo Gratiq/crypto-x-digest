@@ -1,94 +1,81 @@
-# Крипто-X дайджест — 12.12.2026
+# Crypto-X digest — 2026-12-13 (UTC)
 
-📊 **Проанализировано аккаунтов: 40 из 44 · постов: 608 · в среднем 15.2 поста на аккаунт** (окно 2026-12-11 07:35 – 2026-12-12 07:35 UTC)
+📊 Проанализировано аккаунтов: 33 из 44 · постов: 489 · в среднем 14,8 поста на аккаунт (окно: 2026-12-12 07:31 – 2026-12-13 07:31 UTC; оригиналы, цитаты и ответы, без чистых репостов)
 
-## 1. Общие темы дня
+**1. Общие темы дня**
 
-**Квантовый FUD вокруг BTC — главная тема.** Рынок обсуждает квантовую угрозу как причину распродажи.
-- @AshCrypto сравнивает «квантовый» слив с COVID-крэшем: месячный RSI ещё ниже, дно может быть близко ([пост](https://x.com/AshCrypto/status/2131333206104490193)); пишет о первой квантово-устойчивой мультисиг-транзакции BTC в тестнете ([пост](https://x.com/AshCrypto/status/2131440470773694930)) и о словах Билла Гейтса, что ИИ может сломать криптографию BTC ([пост](https://x.com/AshCrypto/status/2131508523691540553)).
-- @blknoiz06: угроза касается не только биткоина, переходить на пост-квантовую защиту придётся всей техиндустрии ([пост](https://x.com/blknoiz06/status/2131446333949235698)).
-- @JamesWynnReal называет «квантовую» историю скоординированной атакой на BTC, чтобы вытряхнуть людей ([пост](https://x.com/JamesWynnReal/status/2131447823342440896)).
-- @toly продвигает OP_CAT как ответ на «квантовый айсберг» ([пост](https://x.com/toly/status/2131460933251928400)) и поддержку пост-квантовых подписей в Solana Keychain ([пост](https://x.com/toly/status/2131572541512925230)). @CryptoWendyO: Zcash включил квантово-устойчивые прозрачные адреса в тестнете ([пост](https://x.com/CryptoWendyO/status/2131358381608693786)).
-- @DegenerateNews: Тайлер Винклвосс против Anthropic, которая якобы «пытается уничтожить NVIDIA и биткоин» ([пост](https://x.com/DegenerateNews/status/2131499315298554336)); Брайан Армстронг говорит, что блокчейны обновят криптографию быстрее TradFi ([пост](https://x.com/DegenerateNews/status/2131545053407395967)).
+• **Квантовая угроза для BTC и «пост-квантовые» ставки.** Тема недели продолжилась: Saylor считает, что «квантовая паника» сделает сеть сильнее, Ardoino — что BTC «скоро поддержит PQ-криптографию» ([DegenerateNews](https://x.com/DegenerateNews/status/2131787487613718985), [DegenerateNews](https://x.com/DegenerateNews/status/2131773545545924786)). @QwQiao впервые за 5 лет покупает ETH: ETH станет «PQ-ready» уровнем исполнения уже в Q1, а BTC всё ещё спорит о предложениях ([пост](https://x.com/QwQiao/status/2131819651541643516)); ZEC он называет PQ-монетой «для плебса» ([пост](https://x.com/QwQiao/status/2131821148161839600)). @Fiskantes согласен, что роадмап ETH выигрывает в мире кибер-угроз ([пост](https://x.com/Fiskantes/status/2131753633561579949)), но отмечает, что пока ETH падает как рыночная бета, а стейкеры стоят в очереди на выход ([пост](https://x.com/Fiskantes/status/2131845599930753442)). @CryptoKaleo продвигает $SUI как готовую к пост-квантовой эпохе ([пост](https://x.com/CryptoKaleo/status/2131736246510657646)), @choffstein разбирает, как разные PQ-миграции BTC могут заморозить старые монеты ([пост](https://x.com/choffstein/status/2131808526569791821)). @CryptoWendyO в Forbes развенчивает часть квантовых страхов ([пост](https://x.com/CryptoWendyO/status/2131765008602439762)).
 
-**Уязвимость Ledger и Taproot.** @AshCrypto: устройства на ОС старше 2.6.0, сообщения о потерях BTC на bc1p-адресах ([пост](https://x.com/AshCrypto/status/2131304470982299928)). @DegenerateNews: Ledger просит перевести средства сегодня, сид-фразы не под угрозой ([пост](https://x.com/DegenerateNews/status/2131331063104307273)); CZ ответил репостом «монеты на Binance безопаснее» ([пост](https://x.com/DegenerateNews/status/2131389047503515944)). @CryptoWendyO просит пользователей Ledger прочитать официальное обновление ([пост](https://x.com/CryptoWendyO/status/2131415430413828169)). Отдельная ветка: @DefiIgnas считает, что без ценности самокастодии рынок BTC стоит на 80% меньше ([пост](https://x.com/DefiIgnas/status/2131356511742157294)).
+• **Глава Cloudflare и его «вагпостинг».** @eastdakota ответил «yup» на пост о том, что биткоинеры недооценивают риск ИИ для криптографии BTC, и написал, что «многие скоро окажутся неправы» ([DegenerateNews](https://x.com/DegenerateNews/status/2131817877288460742), [DegenerateNews](https://x.com/DegenerateNews/status/2131859140720877672)). Реакция резкая: @Fiskantes упрекает его в нарушении ответственного раскрытия и называет Cloudflare «удобным шортом» ([пост](https://x.com/Fiskantes/status/2131851378855203032), [пост](https://x.com/Fiskantes/status/2131851929139425341)), @QwQiao выложил историю инцидентов Cloudflare ([пост](https://x.com/QwQiao/status/2131857659209101348)), @CryptoKaleo и @CryptoWendyO просто троллят ([1](https://x.com/CryptoKaleo/status/2131734946742202752), [2](https://x.com/CryptoWendyO/status/2131827740274000317)).
 
-**Дно или нет: настроения.** @MustStopMurad: «крипта найдёт дно раньше акций» ([пост](https://x.com/MustStopMurad/status/2131405989983424596)) и призывает готовиться к буллрану ([пост](https://x.com/MustStopMurad/status/2131437469526536660)). @hansolar21 о корейской семье, где все активы в минусе на 32–63% от ATH ([пост](https://x.com/hansolar21/status/2131316206233633146)); @Fiskantes комментирует это ([пост](https://x.com/Fiskantes/status/2131342682324656632)). @frankdegods скептичнее: «вчера впервые не видел постов про buy the dip» ([пост](https://x.com/frankdegods/status/2131540152958996633)), «единственный бычий кейс — купить и надеяться» ([пост](https://x.com/frankdegods/status/2131456719372833148)). @Route2FI: «если крипте конец, почему вы каждый день о ней говорите» ([пост](https://x.com/Route2FI/status/2131405490861343212)). @AshCrypto: BTC ниже $46 000 после открытия рынка США ([пост](https://x.com/AshCrypto/status/2131400750354092150)).
+• **Дно медвежьего рынка?** @AshCrypto: тред «декабрь может закончить медвежий рынок» — >12 млн BTC в убытке, Fear & Greed на 1, BTC ~$47K ниже реализованной цены ([тред](https://x.com/AshCrypto/status/2131693141824831847), [3/](https://x.com/AshCrypto/status/2131693148443390220)), плюс первые за 7 недель притоки в ETF на $570,9 млн ([пост](https://x.com/AshCrypto/status/2131951895090810996)). @MustStopMurad: «лучшие входы за 3 года, покупайте дип» ([пост](https://x.com/MustStopMurad/status/2131804855551348924)). @CryptoKaleo «максимально в лонге BTC» и ждёт, что BTC обгонит альты на отскоке ([пост](https://x.com/CryptoKaleo/status/2131859159838851308)). Против: @JamesWynnReal предупреждает о «чёрном лебеде на выходных» ([пост](https://x.com/JamesWynnReal/status/2131713905395409032)), @frankdegods пишет, что ястребиный ФРС давит на рынок ([пост](https://x.com/frankdegods/status/2131925520178692152)), а @toly ждёт, что ФРС заставит «грайндить ещё 18 месяцев» ([пост](https://x.com/toly/status/2131803963033014629)).
 
-**Cloudflare ($NET): драма и шорты.** CEO Cloudflare ответил «FAFO» юзеру, которому прислали cease-and-desist, затем удалил пост ([пост](https://x.com/DegenerateNews/status/2131328318574145999), [удаление](https://x.com/DegenerateNews/status/2131407310484602949)). @CryptoKaleo: −$19 млрд капитализации за неделю ([пост](https://x.com/CryptoKaleo/status/2131343011846189315)). @QwQiao наращивает шорт NET: «генерационный SFP», как на вершинах BTC в 2021 и 2025 ([пост](https://x.com/QwQiao/status/2131412703491363107)). @Fiskantes тоже перевернулся в шорт и называет кибербез таким же нарративным трейдом, как крипта ([пост](https://x.com/Fiskantes/status/2131401983831769289)).
+• **ИИ-кодинг: пик или начало?** @frankdegods считает, что ИИ-кодинг «уже на пике», а xQc, запускающий агентов, — сигнал вершины ([пост](https://x.com/frankdegods/status/2131801966649172055)), и одновременно — что «массы идут» ([пост](https://x.com/frankdegods/status/2131842086735683783)). @toly, наоборот: ИИ «в 100 раз лучший инженер, чем я», будущее DeFi — агенты, которые торгуют только формально верифицированным кодом ([пост](https://x.com/toly/status/2131803963033014629), [пост](https://x.com/toly/status/2131805808912634099)). @blknoiz06 связывает ситуацию с SoftBank с сомнениями в выручке OpenAI/Anthropic ([пост](https://x.com/blknoiz06/status/2131818365488656786)).
 
-**Открытые ИИ-модели и регулирование.** @toly: SAFE AI Act — «на 100% про запрет open-source моделей» ([пост](https://x.com/toly/status/2131549482886353132)), LLM и вычисления — это политическая речь ([пост](https://x.com/toly/status/2131561087141400866)). @tarunchitra, @0xSammy и @EvgenyGaevoy делают репосты в защиту open-weight моделей. Параллельно выход GPT-6.3 Astra: @hosseeb («мяч на стороне Anthropic», [пост](https://x.com/hosseeb/status/2131511524653175232)), @CryptoKaleo ([пост](https://x.com/CryptoKaleo/status/2131480000943767691)), @frankdegods ([пост](https://x.com/frankdegods/status/2131544364992037085)).
+**2. Горячие темы**
 
-## 2. Горячие темы
+• **Эксплойт Hylo (Solana) и @zachxbt.** По данным DegenerateNews, @zachxbt не будет расследовать взлом @hylo_so, потому что Solana не донатит ему ([пост](https://x.com/DegenerateNews/status/2131697450784039148)). @toly пообещал «поорать» на Solana Foundation ([пост](https://x.com/toly/status/2131751073702666715)), @Theunipcs подколол ([пост](https://x.com/Theunipcs/status/2131779583712125136)). Blueshift приводит Hylo как аргумент за kill-switch «Abort» и мониторинг «Microscope» ([пост](https://x.com/DegenerateNews/status/2131782116098625744)).
+• **@zachxbt против $BTW**: обвиняет проект в контроле 99% предложения и пампе до $45B FDV на CEX ([пост](https://x.com/zachxbt/status/2131758843076214902)).
+• **Взлом банковского счёта / финтеха** обсуждают @dcfgod ([пост](https://x.com/dcfgod/status/2131854508993200386)), @frankdegods ([пост](https://x.com/frankdegods/status/2131869081146110220)), @santiagoroel ([пост](https://x.com/santiagoroel/status/2131896647592329386)). @blknoiz06 «не верит, что сейчас не в шорте банков» и просит $KRE на tradexyz ([1](https://x.com/blknoiz06/status/2131907365071196648), [2](https://x.com/blknoiz06/status/2131908763841888606)).
+• **Трамп**: «меня волновало одно — будем ли мы номер один в крипте» ([AshCrypto](https://x.com/AshCrypto/status/2131871147234898166)). При этом Trump Media за 2 дня завела 300 BTC ($14,2 млн) на Binance ([lookonchain](https://x.com/lookonchain/status/2131985276474114289)).
+• **Arthur Hayes за неделю купил** HYPE на $1 млн, ENA на $1,1 млн и UNI на $506K ([lookonchain](https://x.com/lookonchain/status/2131959759410737228)).
+• **Pump.fun**: рекордный день Callout Rewards (>5 800 получателей), буст $1 млн/день закончился, выплаты возвращаются к ~$400K+ ([a1lon9](https://x.com/a1lon9/status/2131839825468887241)). @fomo показывает концентрацию токенов: доли дева, бандлеров и снайперов ([пост](https://x.com/DegenerateNews/status/2131807010773758132)).
+• **Две V1 CryptoPunks** продали с убытком ~93% (~$3,1 млн) ([пост](https://x.com/DegenerateNews/status/2131937815587942413)). Кит после 3 лет простоя завёл 6 000 ETH на Coinbase и сидит в минусе на $3,6 млн ([lookonchain](https://x.com/lookonchain/status/2131987486641692795)).
 
-- 🔓 **Взлом Hylo (Solana):** по подозрению в атаке через флэш-займ выведено 91 255 SOL (~$5,22 млн), Loopscale поставил на паузу свои Hylo-хранилища ([пост](https://x.com/DegenerateNews/status/2131542069147505084)). @zachxbt отказался расследовать: Solana-проекты не донатят и не на ретейнере ([ответ](https://x.com/zachxbt/status/2131641543379607965)).
-- 🇺🇸 @AshCrypto: опубликовано финальное правило по 401(k), которое открывает крипту для 90+ млн американцев с 16.02.2027 ([пост](https://x.com/AshCrypto/status/2131291907531886596), ❤ ~5 тыс., самый лайкаемый пост дня). Ещё он пишет, что регуляторы США готовят правила на 2027 год, не дожидаясь CLARITY Act ([пост](https://x.com/AshCrypto/status/2131423973644918928)).
-- 🏦 Член ФРС Уоллер: «DeFi-криптобро, удачи. Тот мир давно ушёл» ([пост](https://x.com/DegenerateNews/status/2131478651728486836)); @blknoiz06 отвечает одним словом: «hyperliquid» ([ответ](https://x.com/blknoiz06/status/2131510824166637573)); @toly — про defAI и формально верифицируемые протоколы ([пост](https://x.com/toly/status/2131526723418394671)).
-- 🐋 Binance перевёл 185,9 тыс. BTC (~$8,71 млрд) на новые адреса после восстановления кошельков по итогам инцидента ([пост](https://x.com/DegenerateNews/status/2131361610396803374)). Фандинг по BTC ушёл в минус на CEX, а на Hyperliquid остался положительным ([пост](https://x.com/DegenerateNews/status/2131365662341615829)).
-- 📈 Aguila Trades открыл лонг 40x на 1 500 BTC ($71,2 млн), ликвидация на $46 356 ([пост](https://x.com/lookonchain/status/2131573277902700987)). Артур Хейс докупил HYPE, UNI и ENA ([пост](https://x.com/lookonchain/status/2131554386862285056)).
-- 🪙 Coinbase приостановит торги $MOG 11.01.2027 ([пост](https://x.com/DegenerateNews/status/2131451160909300102)). Свежий кошелёк получил 541 тыс. HYPE (~$31,9 млн) с адреса Kraken — больше минимума стейка для HIP-3 ([пост](https://x.com/DegenerateNews/status/2131329518967148914)).
-- 💸 ETF: BlackRock 4 дня подряд в притоках по ETH и 3 дня по BTC ([пост](https://x.com/lookonchain/status/2131390943035297824)), но @AshCrypto позже пишет об оттоке $197,2 млн из BTC-ETF ([пост](https://x.com/AshCrypto/status/2131618198340686322)). Спотовые XRP-ETF идут к худшему месяцу ([пост](https://x.com/CryptoWendyO/status/2131388636654694471)).
-- 🏛 Отток людей из TON: ушёл вице-президент TON Foundation ([пост](https://x.com/DegenerateNews/status/2131390904829395000)).
-- 👶 @dcfgod о «Trump accounts»: богатые раздают деньги детям напрямую, без посредников ([пост](https://x.com/dcfgod/status/2131494997879034032), ❤ ~2 тыс.).
+**3. Интересное**
 
-## 3. Интересное
+• @MustStopMurad: будущее крипты — «чисто символические движения веры без техполезности», SPX6900 — «поколенческая возможность» ([1](https://x.com/MustStopMurad/status/2131770381744717977), [2](https://x.com/MustStopMurad/status/2131841795084493228)). Спейс «The End of the Bear Market» сегодня в 19:00 UTC ([пост](https://x.com/MustStopMurad/status/2131911617524715917)).
+• **Robinhood Chain просыпается**: @Theunipcs — $PONS отыграл весь слив после листинга на Robinhood ([пост](https://x.com/Theunipcs/status/2131802877425291442)), @CryptoKaleo — $HMM «готов продолжить V» ([пост](https://x.com/CryptoKaleo/status/2131856574394114340)). Ещё @Theunipcs ставит на $SI (Super Inu) ([пост](https://x.com/Theunipcs/status/2131772463981686954)).
+• @Fiskantes: «ZEC — страховка от BTC, только если так думает достаточно людей» ([пост](https://x.com/Fiskantes/status/2131854109300908166)). Его же: «шортить гордыню — вечный трейд» ([пост](https://x.com/Fiskantes/status/2131737257950183928)).
+• @0xSammy: Affine (SN120, Bittensor) — майнеры сдают модель вместе с GPU-кредитами, «команда больше не нужна». По его мнению, это самое интересное изменение токеномики в Bittensor ([пост](https://x.com/0xSammy/status/2131669522717233344)).
+• @frankdegods: «доступ к данным важнее интеллекта модели» ([пост](https://x.com/frankdegods/status/2131890549196239335)).
+• @CryptoWendyO: «если крипта всё ещё на Ledger — снимайте» ([пост](https://x.com/CryptoWendyO/status/2131917024708186183)).
+• @JamesWynnReal заново запускает «Quantum Pepe» на Pump.fun ([пост](https://x.com/JamesWynnReal/status/2131734936646545447)).
 
-- **Pump.fun perps:** $3,36 млрд объёма за 76 дней, самый быстрый фронтенд Hyperliquid до этой отметки ([пост](https://x.com/a1lon9/status/2131510283676098840)). Тема callout-наград Pump.fun обсуждается в ответах @a1lon9 и @Theunipcs ([ответ](https://x.com/Theunipcs/status/2131345738332553345)); @inversebrah выносит на обсуждение: «празднуют миллионеров-коллаутеров, а не трейдеров» ([пост](https://x.com/inversebrah/status/2131556531539984799)).
-- **$PONS (Robinhood Chain):** @Theunipcs называл продажу на листинге в Robinhood ошибкой ([пост](https://x.com/Theunipcs/status/2131336212128403554)), через 15 часов — «откат полностью выкуплен» ([пост](https://x.com/Theunipcs/status/2131569041261154369)). @CryptoKaleo тоже считает Robinhood Chain асимметричной ставкой ([пост](https://x.com/CryptoKaleo/status/2131482268271292585)).
-- **Мемы-колы:** @Theunipcs снова: $USELESS станет первым мемкоином на $1 млрд в этом цикле ([пост](https://x.com/Theunipcs/status/2131391553193349275)), плюс $MARSCOIN как локальное дно ([пост](https://x.com/Theunipcs/status/2131347795999133741)). @MustStopMurad: «*крайне бычий* на SPX6900» ([пост](https://x.com/MustStopMurad/status/2131476746411323592)). @JamesWynnReal шиллит $QEPE с целью $100 млн ([пост](https://x.com/JamesWynnReal/status/2131434659641008495)), но вечером объявлен перезапуск токена с обменом 1:1 ([пост](https://x.com/JamesWynnReal/status/2131543909134430657)) — красный флаг.
-- **$VVV / Venice:** @hosseeb анонсирует фонд $2,5 млн для разработчиков на Venice ([пост](https://x.com/hosseeb/status/2131436813093069289)), а кит 0xc998 держит 665 тыс. VVV (~$14,8 млн) и докупает, в том числе в кредит через Morpho ([пост](https://x.com/lookonchain/status/2131570483418345574)).
-- **Bittensor:** @0xSammy в репостах про ончейн-байбэки сабнетов ($14,1 млн за январь–ноябрь, в ноябре 15% новой эмиссии TAO).
-- **Solana-перпы:** @toly приветствует Phoenix, который обошёл GMTrade по OI ([пост](https://x.com/toly/status/2131515388517318813)); @rektdiomedes активно продвигает мобильную бету @FX100Perp ([пост](https://x.com/rektdiomedes/status/2131571052966822067)).
-- **Стейблы и платежи:** @Fiskantes вложился в PACT (стейблкоин-зарплаты) ([пост](https://x.com/Fiskantes/status/2131479456321765616)); Ethena Pay интегрирует MoonPay ([пост](https://x.com/DegenerateNews/status/2131407935607595026)).
-- **Контртренд:** @frankdegods видит бычий кейс в том, что банки не успеют защитить софт от взломов и USDC/BTC станут удобнее ([пост](https://x.com/frankdegods/status/2131542736599753003)). @LucaNetz: Pudgy Vibes TCG продаётся в 7 000+ розничных магазинах ([пост](https://x.com/LucaNetz/status/2131488006490202619)).
+Без постов за окно (или не нашлись поиском): @hosseeb, @tomhschmidt, @lmrankhan, @ZeMariaMacedo, @rleshner, @hansolar21, @DefiIgnas, @CryptoInsightsX, @0xVonGogh, @NotChaseColeman, @AltcoinPsycho. У @rektdiomedes 76 постов, почти все — бытовые ответы, рыночной сути мало.
 
-## Аккаунты без постов
-Нет постов за окно: @ZeMariaMacedo, @gametheorizing, @0xVonGogh, @AltcoinPsycho.
-
-## Посты по аккаунтам
-- @hosseeb: 9 (оригинальных 0, цитат 3, ответов 1, репостов 5)
-- @tomhschmidt: 2 (оригинальных 0, цитат 0, ответов 1, репостов 1)
-- @QwQiao: 4 (оригинальных 1, цитат 1, ответов 1, репостов 1)
-- @lmrankhan: 2 (оригинальных 0, цитат 0, ответов 0, репостов 2)
-- @arthur0x: 2 (оригинальных 0, цитат 0, ответов 0, репостов 2)
-- @pythianism: 1 (оригинальных 0, цитат 0, ответов 0, репостов 1)
+## Posts per account
+- @rektdiomedes: 76
+- @playmatejaylene: 42
+- @JamesWynnReal: 40
+- @inversebrah: 40
+- @CryptoWendyO: 39
+- @blknoiz06: 35
+- @frankdegods: 34
+- @Fiskantes: 28
+- @toly: 23
+- @0xSammy: 18
+- @AshCrypto: 15
+- @CryptoKaleo: 15
+- @DegenerateNews: 11
+- @choffstein: 9
+- @MustStopMurad: 7
+- @dcfgod: 6
+- @Route2FI: 5
+- @Theunipcs: 5
+- @bon_g: 5
+- @QwQiao: 4
+- @tarunchitra: 4
+- @a1lon9: 4
+- @LucaNetz: 4
+- @andrewtalksdefi: 4
+- @Orangie: 4
+- @lookonchain: 3
+- @zachxbt: 3
+- @pythianism: 1
+- @arthur0x: 1
+- @santiagoroel: 1
+- @EvgenyGaevoy: 1
+- @gametheorizing: 1
+- @zeuuss_01: 1
+- @hosseeb: 0
+- @tomhschmidt: 0
+- @lmrankhan: 0
 - @ZeMariaMacedo: 0
-- @Fiskantes: 14 (оригинальных 0, цитат 7, ответов 5, репостов 2)
-- @santiagoroel: 5 (оригинальных 0, цитат 0, ответов 2, репостов 3)
-- @EvgenyGaevoy: 1 (оригинальных 0, цитат 0, ответов 0, репостов 1)
-- @gametheorizing: 0
-- @tarunchitra: 14 (оригинальных 0, цитат 0, ответов 0, репостов 14)
-- @choffstein: 7 (оригинальных 0, цитат 1, ответов 6, репостов 0)
-- @toly: 63 (оригинальных 3, цитат 27, ответов 18, репостов 15)
-- @a1lon9: 17 (оригинальных 1, цитат 0, ответов 6, репостов 10)
-- @rleshner: 2 (оригинальных 0, цитат 0, ответов 0, репостов 2)
-- @LucaNetz: 12 (оригинальных 0, цитат 1, ответов 9, репостов 2)
-- @hansolar21: 5 (оригинальных 1, цитат 0, ответов 4, репостов 0)
-- @DefiIgnas: 5 (оригинальных 0, цитат 1, ответов 4, репостов 0)
-- @dcfgod: 1 (оригинальных 0, цитат 1, ответов 0, репостов 0)
-- @rektdiomedes: 72 (оригинальных 1, цитат 7, ответов 48, репостов 16)
-- @Route2FI: 7 (оригинальных 1, цитат 0, ответов 6, репостов 0)
-- @0xSammy: 13 (оригинальных 0, цитат 1, ответов 4, репостов 8)
-- @zeuuss_01: 1 (оригинальных 0, цитат 1, ответов 0, репостов 0)
-- @CryptoInsightsX: 2 (оригинальных 1, цитат 1, ответов 0, репостов 0)
-- @andrewtalksdefi: 36 (оригинальных 1, цитат 0, ответов 33, репостов 2)
-- @lookonchain: 6 (оригинальных 5, цитат 1, ответов 0, репостов 0)
-- @zachxbt: 1 (оригинальных 0, цитат 0, ответов 1, репостов 0)
-- @DegenerateNews: 16 (оригинальных 15, цитат 1, ответов 0, репостов 0)
-- @blknoiz06: 22 (оригинальных 5, цитат 1, ответов 14, репостов 2)
-- @MustStopMurad: 10 (оригинальных 5, цитат 0, ответов 1, репостов 4)
-- @Orangie: 2 (оригинальных 0, цитат 0, ответов 1, репостов 1)
+- @rleshner: 0
+- @hansolar21: 0
+- @DefiIgnas: 0
+- @CryptoInsightsX: 0
 - @0xVonGogh: 0
-- @Theunipcs: 16 (оригинальных 0, цитат 4, ответов 9, репостов 3)
-- @NotChaseColeman: 6 (оригинальных 0, цитат 2, ответов 1, репостов 3)
-- @JamesWynnReal: 31 (оригинальных 16, цитат 5, ответов 6, репостов 4)
+- @NotChaseColeman: 0
 - @AltcoinPsycho: 0
-- @AshCrypto: 12 (оригинальных 12, цитат 0, ответов 0, репостов 0)
-- @frankdegods: 32 (оригинальных 14, цитат 0, ответов 14, репостов 4)
-- @CryptoKaleo: 14 (оригинальных 3, цитат 8, ответов 3, репостов 0)
-- @inversebrah: 57 (оригинальных 11, цитат 18, ответов 5, репостов 23)
-- @CryptoWendyO: 34 (оригинальных 8, цитат 2, ответов 24, репостов 0)
-- @playmatejaylene: 48 (оригинальных 4, цитат 0, ответов 43, репостов 1)
-- @bon_g: 4 (оригинальных 0, цитат 1, ответов 3, репостов 0)
-
-[архив](https://github.com/Gratiq/crypto-x-digest/raw/main/latest/digest.zip) · [репозиторий](https://github.com/Gratiq/crypto-x-digest)

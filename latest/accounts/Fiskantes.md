@@ -1,131 +1,235 @@
-# @Fiskantes — посты за 2026-12-12
+# @Fiskantes — посты за 2026-12-13
 
-Всего: 14
+Всего: 28
 
-## 2026-12-11 09:06 UTC · ответ
+## 2026-12-12 09:13 UTC · цитата
 
-@0xNeena No, I mostly trade perps
+Imagine seeing this and shorting ANT https://t.co/hdkFtK1GVT
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
-https://x.com/Fiskantes/status/2131314685660016745
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1262  
+https://x.com/Fiskantes/status/2131678848139825639
 
-## 2026-12-11 10:53 UTC · ответ
+## 2026-12-12 09:33 UTC · цитата
 
-@MapleLeafCap "Traditional valuation metrics like P/E ratios don't apply to internet companies. It's about market share and future potential"
+Imagine seeing this and not shorting ANT https://t.co/hdkFtK1GVT
 
-❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 445  
-https://x.com/Fiskantes/status/2131341622692421886
+❤ 19 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3345  
+https://x.com/Fiskantes/status/2131683882894336101
 
-## 2026-12-11 10:57 UTC · цитата
+## 2026-12-12 09:48 UTC · цитата
 
-SoVs and where to find them https://t.co/HIcbf5yJ2a
+https://t.co/wTjOYui6O0 https://t.co/9HVU6qFVqr
 
-❤ 11 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4999  
-https://x.com/Fiskantes/status/2131342682324656632
+❤ 44 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3490  
+https://x.com/Fiskantes/status/2131687546501611907
 
-## 2026-12-11 12:34 UTC · цитата
+## 2026-12-12 10:02 UTC · ответ
 
-But if Bitcoin goes to zero, this will all disappear as well
+@eastdakota @Cloudflare Step 1: vaguepost about a serious new threat publicly while ignoring the principles of responsible disclosure, that the whole cybersecurity industry stands on
 
-/s
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 156  
+https://x.com/Fiskantes/status/2131691075651944840
 
-Note: I don't want Bitcoin to go to zero, I am still a big fan, although the BTC leadership (BTC maxis, Saylor, ETF peddlers) disenfranchised by ideologically 
+## 2026-12-12 10:32 UTC · цитата
 
-But I find the idea "if BTC goes to 0 the rest of crypto industry goes to zero too" backward facing and wrong
+Now do crypto bros https://t.co/6hdl8AMOwX
 
-❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1304  
-https://x.com/Fiskantes/status/2131366964333249018
+❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2840  
+https://x.com/Fiskantes/status/2131698614930165868
 
-## 2026-12-11 12:44 UTC · цитата
+## 2026-12-12 13:05 UTC · цитата
 
-But if Bitcoin goes to zero, this will all disappear as well
+Shorting hubris is an immortal trade no?
 
-/s
+(If you can stay in it without getting liquidated for few months) https://t.co/pN6kghEPyO
 
-Note: I don't want Bitcoin to go to zero, I am still a big fan, although the BTC leadership (BTC maxis, Saylor, ETF peddlers) disenfranchised me ideologically 
+❤ 16 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2788  
+https://x.com/Fiskantes/status/2131737257950183928
 
-But I find the idea "if BTC goes to 0 the rest of crypto industry goes to zero too" backward facing and wrong
+## 2026-12-12 13:33 UTC · ответ
 
-❤ 12 · 🔁 0 · 💬 4 · цитат 1 · просмотров 4938  
-https://x.com/Fiskantes/status/2131369617129906357
+@saintnfa 1x leverage and you are good
 
-## 2026-12-11 12:45 UTC · цитата
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 58  
+https://x.com/Fiskantes/status/2131744185787023705
 
-Fwiw I may not like real estate agents but I still own real estate https://t.co/0lnVsxENfB
+## 2026-12-12 13:35 UTC · цитата
 
-❤ 11 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3065  
-https://x.com/Fiskantes/status/2131369879932649701
+for the culture https://t.co/7ISu13k30e https://t.co/WJgAi9bMMu
 
-## 2026-12-11 13:05 UTC · ответ
+❤ 59 · 🔁 2 · 💬 6 · цитат 0 · просмотров 3049  
+https://x.com/Fiskantes/status/2131744764907102368
 
-@uPeterKris "Lets say you were lucky enough to be hoarding cash. KRWUSD also down 12% since 2021 highs."
+## 2026-12-12 14:10 UTC · пост
 
-only if you have the right type of cash
+Ethereum roadmap had much less of an appeal in the super fast competitive business driven world, it simply couldn't compete
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
-https://x.com/Fiskantes/status/2131374720184672759
+In a world where people genuinely seek sanctuary from AI/cybersec threats, censorship and surveillance, Ethereum roadmap starts to look pretty good
 
-## 2026-12-11 14:53 UTC · цитата
+❤ 178 · 🔁 14 · 💬 14 · цитат 3 · просмотров 8869  
+https://x.com/Fiskantes/status/2131753633561579949
 
-Cybersec is the same narrative trade the crypto was
+## 2026-12-12 14:11 UTC · ответ
 
-Hype and FOMO went way ahead of fundamentals
+@Shaughnessy119 Or AI labs will monetise via embedded "ads" aka forced shopping preferences for agents and we are back to square one
 
-Now we go back to the mean
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 249  
+https://x.com/Fiskantes/status/2131753838051008730
 
-CEOs self-important vagueposting is just one nail in the coffin
+## 2026-12-12 17:39 UTC · ответ
 
-(discl: I was long NET for a year+, flipped short few days ago) https://t.co/pjn8EGPbF2
+@DPGSpurs Yeah, many weak points in the DeFi ecosystem on top of ETH, but there are pressures for them to strengthen as well. ETH as an SoV is not that threatened by most of them, maybe with the exception of money markets and stablecoins
 
-❤ 23 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2890  
-https://x.com/Fiskantes/status/2131401983831769289
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 163  
+https://x.com/Fiskantes/status/2131806038706049033
 
-## 2026-12-11 14:59 UTC · ответ
+## 2026-12-12 18:05 UTC · цитата
 
-@chang_defi Big if true
+Imagine fading unsubstantiated rumours spread by angry crypto bros https://t.co/jHLJJJkd0B
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 166  
-https://x.com/Fiskantes/status/2131403586147926386
+❤ 18 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2693  
+https://x.com/Fiskantes/status/2131812781615947814
 
-## 2026-12-11 15:31 UTC · репост
+## 2026-12-12 18:18 UTC · ответ
 
-RT @0xJaehaerys: Lighter migrated both L1 verifiers (batch and Desert Mode) from BN254 to BLS12-381
+@BaggerWalmart https://t.co/9DqW9XtloM
 
-There are also commits moving DA from…
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
+https://x.com/Fiskantes/status/2131816069572559236
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 651  
-https://x.com/Fiskantes/status/2131411505019035757
+## 2026-12-12 18:21 UTC · ответ
 
-## 2026-12-11 20:01 UTC · цитата
+@5dayoldburrito I sidestepped few years of ETH underperformance, now I can buy the local bottom, not too bad
 
-Payroll is huge TAM and stablecoins can dramatically improve it
+Also its far from clear ETH can outperform from here, they still need to outdeliver and outcompete others against their technical debt and leadership weaknesses
 
-Happy to back PACT on their mission https://t.co/8uuqDJD7S6
+This is just the first
 
-❤ 17 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2510  
-https://x.com/Fiskantes/status/2131479456321765616
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 112  
+https://x.com/Fiskantes/status/2131816702929174844
 
-## 2026-12-11 21:02 UTC · репост
+## 2026-12-12 20:16 UTC · цитата
 
-RT @mert: zcash transparent becomes fully quantum proof next week
+@5dayoldburrito So far ETH is dumping with everything else as a market beta, and stakers are lining up at the exit so idk where is this strength 
 
-shielded pool will be shortly after that
+https://t.co/ZpKbxSPu32
 
-and then it's back to scaling…
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 53  
+https://x.com/Fiskantes/status/2131845599930753442
 
-❤ 0 · 🔁 152 · 💬 0 · цитат 0 · просмотров 435  
-https://x.com/Fiskantes/status/2131494895601009145
+## 2026-12-12 20:19 UTC · цитата
 
-## 2026-12-11 21:03 UTC · цитата
+Another angle for the same thesis
 
-Who is going to be the CZ https://t.co/YaTdZcPN3o
+https://t.co/d8iD7C1CqO
 
-❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2058  
-https://x.com/Fiskantes/status/2131495202586054922
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 781  
+https://x.com/Fiskantes/status/2131846425806020886
 
-## 2026-12-11 21:16 UTC · ответ
+## 2026-12-12 20:20 UTC · ответ
 
-@elonmusk @scaling01 Why even do anything if this is the case
+@QwQiao https://t.co/Z2PfpswULn
 
-❤ 33 · 🔁 0 · 💬 3 · цитат 0 · просмотров 6660  
-https://x.com/Fiskantes/status/2131498459509231664
+❤ 8 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2737  
+https://x.com/Fiskantes/status/2131846560111796272
+
+## 2026-12-12 20:33 UTC · ответ
+
+@andyyy https://t.co/8Xj3Zepjcq
+
+❤ 11 · 🔁 0 · 💬 1 · цитат 0 · просмотров 634  
+https://x.com/Fiskantes/status/2131849936576843901
+
+## 2026-12-12 20:39 UTC · ответ
+
+@eastdakota @presentlyMihai Do you know what responsible disclosure is?
+
+❤ 86 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2464  
+https://x.com/Fiskantes/status/2131851378855203032
+
+## 2026-12-12 20:41 UTC · ответ
+
+@eastdakota @presentlyMihai Either you don't know or you do and willingly choose to act against this principle
+
+In both cases public cybersec company with a CEO like you is a comfy short https://t.co/gcmINDGJaH
+
+❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 608  
+https://x.com/Fiskantes/status/2131851929139425341
+
+## 2026-12-12 20:47 UTC · ответ
+
+@ElkimXOC @eastdakota @Cloudflare https://t.co/QJRf0v778i
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
+https://x.com/Fiskantes/status/2131853417563963653
+
+## 2026-12-12 20:50 UTC · цитата
+
+PSA: ZEC can only be insurance against BTC if enough people think so
+
+Similar to BTC can only be money if enough people think so
+
+Don't hate the player (tbh don't even hate the game)
+
+It's mimetism and memetism all the way down in this cold world https://t.co/3uHKHqXbOr
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2413  
+https://x.com/Fiskantes/status/2131854109300908166
+
+## 2026-12-12 20:59 UTC · цитата
+
+https://t.co/i3gkQJ8QqJ https://t.co/USmbkdCRD3
+
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2011  
+https://x.com/Fiskantes/status/2131856476377690393
+
+## 2026-12-12 21:10 UTC · цитата
+
+could just be a coincidence tho https://t.co/b0WjsPUeKa
+
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1976  
+https://x.com/Fiskantes/status/2131859218126827682
+
+## 2026-12-12 21:17 UTC · цитата
+
+This needs to consolidate fast
+
+We can't run the same BS playbook we did with stablecoins here
+
+"I didn't mean yUSDTcrv but yUSDCcrv"
+
+"Aahhhhh ok got it, and which network? Mainnet or Optimism?"
+
+BS playbook all over again https://t.co/7vziWWDxCy
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 610  
+https://x.com/Fiskantes/status/2131861051805155718
+
+## 2026-12-12 21:18 UTC · цитата
+
+This needs to consolidate fast
+
+We can't run the same BS playbook we did with stablecoins here
+
+"I didn't mean yUSDTcrv but yUSDCcrv"
+
+"Aahhhhh ok got it, and which network? Mainnet or Optimism?" https://t.co/7vziWWDxCy
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1639  
+https://x.com/Fiskantes/status/2131861148085428563
+
+## 2026-12-12 21:29 UTC · цитата
+
+Every doomposter understands that fear sells
+
+Few make it into multibillion USD trade tho https://t.co/0DnBYLFfjl
+
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2427  
+https://x.com/Fiskantes/status/2131863921774461310
+
+## 2026-12-12 21:38 UTC · ответ
+
+@fammetaX @JoeHedgedHog wdyt
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 104  
+https://x.com/Fiskantes/status/2131866278436716966

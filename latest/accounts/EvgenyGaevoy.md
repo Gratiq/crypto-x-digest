@@ -1,10 +1,10 @@
-# @EvgenyGaevoy — посты за 2026-12-12
+# @EvgenyGaevoy — посты за 2026-12-13
 
 Всего: 1
 
-## 2026-12-11 11:54 UTC · репост
+## 2026-12-12 23:07 UTC · цитата
 
-RT @TaylorLorenz: People need to recognize that this effort to crack down on our rights isn’t just a Dario thing. For the past decade I hav…
+Great conversation! https://t.co/iKEscEY4wt
 
-❤ 0 · 🔁 311 · 💬 0 · цитат 0 · просмотров 1434  
-https://x.com/EvgenyGaevoy/status/2131356841846141089
+❤ 152 · 🔁 10 · 💬 8 · цитат 0 · просмотров 21766  
+https://x.com/EvgenyGaevoy/status/2131888735935414276

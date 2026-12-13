@@ -1,21 +1,33 @@
-# @Orangie — посты за 2026-12-12
+# @Orangie — посты за 2026-12-13
 
-Всего: 2
+Всего: 4
 
-## 2026-12-11 19:09 UTC · репост
+## 2026-12-12 14:44 UTC · ответ
 
-RT @fomo: External holders are now live on fomo.
+@Amystreet @Tesla @robotaxi the $5 is a promo 
 
-See the top outside wallets for any token.
+nevertheless it will still be cheaper
 
-Available in the About tab. https://t.co/aFMC…
+❤ 132 · 🔁 0 · 💬 6 · цитат 0 · просмотров 11107  
+https://x.com/orangie/status/2131762119867834575
 
-❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 8071  
-https://x.com/orangie/status/2131466448526819557
+## 2026-12-12 21:59 UTC · ответ
 
-## 2026-12-11 19:19 UTC · ответ
+@OnlyTerp claude add subtitles
 
-@SALAMANDER12_ ????
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1748  
+https://x.com/orangie/status/2131871649544774021
 
-❤ 25 · 🔁 0 · 💬 12 · цитат 0 · просмотров 3698  
-https://x.com/orangie/status/2131468910159638625
+## 2026-12-12 22:22 UTC · ответ
+
+@champtgram this is what you start saying at 29 https://t.co/Cfbw35JXQu
+
+❤ 11 · 🔁 0 · 💬 1 · цитат 1 · просмотров 9892  
+https://x.com/orangie/status/2131877365148234128
+
+## 2026-12-12 22:39 UTC · ответ
+
+@champtgram Give it up unc
+
+❤ 15 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1923  
+https://x.com/orangie/status/2131881604520038641

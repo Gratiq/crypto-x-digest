@@ -1,33 +1,42 @@
-# @bon_g — посты за 2026-12-12
+# @bon_g — посты за 2026-12-13
 
-Всего: 4
+Всего: 5
 
-## 2026-12-11 11:51 UTC · цитата
+## 2026-12-12 23:59 UTC · пост
 
-Punch will live on the internet forever
+we’re all just gambling addicts larping as traders
 
-RIP 🕊️ https://t.co/qkrvSEMZ2d https://t.co/cf6rZNFQuK
+❤ 163 · 🔁 20 · 💬 40 · цитат 0 · просмотров 3074  
+https://x.com/bon_g/status/2131901663740879309
 
-❤ 88 · 🔁 2 · 💬 23 · цитат 0 · просмотров 3087  
-https://x.com/bon_g/status/2131356225606750377
+## 2026-12-13 00:01 UTC · ответ
 
-## 2026-12-11 12:32 UTC · ответ
+@Sol_dium “one trade can change your life”
 
-@Arcane_Crypto_ legends never die
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 271  
+https://x.com/bon_g/status/2131902351762243883
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 94  
-https://x.com/bon_g/status/2131366534006329787
+## 2026-12-13 02:27 UTC · пост
 
-## 2026-12-11 12:51 UTC · ответ
+Rome derby today
 
-@Napa_Fi 💔
+Roma are unbeaten in their last 6 games against Lazio and they’re winning this one too
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
-https://x.com/bon_g/status/2131371386224386205
+Taking Roma at 2.04 https://t.co/8CHVeTCkrG
 
-## 2026-12-11 21:22 UTC · ответ
+❤ 48 · 🔁 8 · 💬 24 · цитат 0 · просмотров 3623  
+https://x.com/bon_g/status/2131939155022074365
 
-@CoinbaseAssets mogged
+## 2026-12-13 02:30 UTC · ответ
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 381  
-https://x.com/bon_g/status/2131499943537885199
+@Sol_dium yes but risky
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 148  
+https://x.com/bon_g/status/2131939692824150300
+
+## 2026-12-13 02:33 UTC · ответ
+
+@chats_and_chart HUH
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 92  
+https://x.com/bon_g/status/2131940586399957457

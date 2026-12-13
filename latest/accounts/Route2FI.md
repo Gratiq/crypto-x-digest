@@ -1,52 +1,40 @@
-# @Route2FI — посты за 2026-12-12
+# @Route2FI — посты за 2026-12-13
 
-Всего: 7
+Всего: 5
 
-## 2026-12-11 08:06 UTC · ответ
+## 2026-12-12 11:26 UTC · ответ
 
-@CryptoVikings07 well said, king
+@petitfilo LFG
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 372  
-https://x.com/Route2FI/status/2131299490912928244
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 120  
+https://x.com/Route2FI/status/2131712268442177905
 
-## 2026-12-11 08:34 UTC · ответ
+## 2026-12-12 11:39 UTC · ответ
 
-@MustStopMurad yeah, I can imagine...
+@petitfilo Let’s try it some time brother 🥰
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 310  
-https://x.com/Route2FI/status/2131306662828880258
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 111  
+https://x.com/Route2FI/status/2131715582978601292
 
-## 2026-12-11 15:07 UTC · пост
+## 2026-12-12 15:24 UTC · ответ
 
-If crypto is so over, then why do you still log in and talk about it every day.
+@EthanDeFi_ but wouldn't this lead to low TVL to begin with? if people know they can't withdraw everything in one go
 
-❤ 420 · 🔁 9 · 💬 80 · цитат 8 · просмотров 29625  
-https://x.com/Route2FI/status/2131405490861343212
+❤ 2 · 🔁 2 · 💬 4 · цитат 0 · просмотров 672  
+https://x.com/Route2FI/status/2131772193293967432
 
-## 2026-12-11 15:13 UTC · ответ
+## 2026-12-12 15:46 UTC · ответ
 
-@beemtothemoon keeping it real
+@EthanDeFi_ I agree with your thinking, I'm just saying many people would not deposit into a protocol in the first place if it took several days to withdraw it.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
-https://x.com/Route2FI/status/2131407123795808473
+❤ 2 · 🔁 2 · 💬 3 · цитат 0 · просмотров 160  
+https://x.com/Route2FI/status/2131777641979986346
 
-## 2026-12-11 15:21 UTC · ответ
+## 2026-12-12 15:51 UTC · ответ
 
-@CristiXBT it really is
+@EthanDeFi_ of course, but whales would not deposit into here in the first place.
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 270  
-https://x.com/Route2FI/status/2131408981411205178
+3-4% in AAVE over something like this every day of the week.
 
-## 2026-12-11 20:04 UTC · ответ
-
-@LoganJastremski 👏👏
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 221  
-https://x.com/Route2FI/status/2131480208280637803
-
-## 2026-12-11 21:17 UTC · ответ
-
-@web3_alina you wanna talk about it? 🥹
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 129  
-https://x.com/Route2FI/status/2131498757682254285
+❤ 2 · 🔁 2 · 💬 3 · цитат 0 · просмотров 157  
+https://x.com/Route2FI/status/2131778876330447077

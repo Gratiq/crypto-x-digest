@@ -1,10 +1,10 @@
-# @pythianism — посты за 2026-12-12
+# @pythianism — посты за 2026-12-13
 
 Всего: 1
 
-## 2026-12-11 15:44 UTC · репост
+## 2026-12-12 18:41 UTC · пост
 
-RT @NewDealJacobin: Being named person of the year and using it as a launch pad to tell everyone in your industry to eat shit and die is so…
+Brave new world https://t.co/iHHvxlThXR
 
-❤ 0 · 🔁 109 · 💬 0 · цитат 0 · просмотров 894  
-https://x.com/pythianism/status/2131414821363237000
+❤ 43 · 🔁 3 · 💬 2 · цитат 0 · просмотров 3786  
+https://x.com/pythianism/status/2131821721317773510

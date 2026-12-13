@@ -1,335 +1,359 @@
-# @JamesWynnReal — посты за 2026-12-12
+# @JamesWynnReal — посты за 2026-12-13
 
-Всего: 31
+Всего: 40
 
-## 2026-12-11 08:27 UTC · репост
+## 2026-12-12 07:46 UTC · пост
 
-RT @JamesWynnReal: My $QEPE (Quantum Pepe) prediction as long as it don’t rug.
+Gm, talk soon
+
+❤ 40 · 🔁 1 · 💬 13 · цитат 0 · просмотров 19386  
+https://x.com/JamesWynnReal/status/2131656888270106918
+
+## 2026-12-12 08:55 UTC · пост
+
+Habibi, touch grass this weekend!
+
+❤ 76 · 🔁 7 · 💬 26 · цитат 0 · просмотров 19823  
+https://x.com/JamesWynnReal/status/2131674218744123470
+
+## 2026-12-12 09:14 UTC · пост
+
+Who created pepe? Askin for a fren.
+
+❤ 231 · 🔁 5 · 💬 73 · цитат 2 · просмотров 36540  
+https://x.com/JamesWynnReal/status/2131679091564884267
+
+## 2026-12-12 09:15 UTC · цитата
+
+Not exactly. AJ did avoid Fury for yearssss. But then again I don’t know the behind the scenes. https://t.co/nwsEd4T9As
+
+❤ 13 · 🔁 2 · 💬 5 · цитат 1 · просмотров 23982  
+https://x.com/JamesWynnReal/status/2131679425372774844
+
+## 2026-12-12 09:33 UTC · ответ
+
+@anthonyjoshua gg be humble inshallah
+
+❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2333  
+https://x.com/JamesWynnReal/status/2131683910308499532
+
+## 2026-12-12 09:40 UTC · пост
+
+I feel so back
+
+❤ 103 · 🔁 3 · 💬 19 · цитат 0 · просмотров 20345  
+https://x.com/JamesWynnReal/status/2131685496783057091
+
+## 2026-12-12 09:40 UTC · пост
+
+No more shitters just 100 mil runners
+
+❤ 37 · 🔁 2 · 💬 24 · цитат 1 · просмотров 21456  
+https://x.com/JamesWynnReal/status/2131685593755390381
+
+## 2026-12-12 11:22 UTC · пост
+
+It’s disgusting to see anyone disrespecting Fury.
  
-Current mc: $300k
-My target 🎯 $100m
+He went to the highest of highs and to the lowest of lows.
  
-That’s a potential 3…
-
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/JamesWynnReal/status/2131304865666371655
-
-## 2026-12-11 08:39 UTC · пост
-
-Everyone who sold out on the $BTC dip..
+Thought his way out of hell, came back, became heathy weight world champion 
  
-Cardone Capital (@GrantCardone) - 484 BTC
-GameStop ($GME) - 4,710 BTC
-Empery Digital ($EMPD) - 4,000+ BTC
-Sequans ($SQNS) - 3,200+ BTC
-Ionic Digital ($IOND) - 2,991 BTC
-Bitfarms ($KEEL) - 2,520 BTC
-Satsuma Technology ($SATS) - 1,199 BTC
-Bitdeer ($BTDR) - 1,133 BTC
-Hyperscale Data ($GPUS) - 1,113 BTC
-KULR Technology ($KULR) - 1,099 BTC
-Meitu ($1357.HK) - 940 BTC
-Prenetics ($PRE) - ~510 BTC
-Genius Group ($GNS) - 440 BTC
-Rumble ($RUM) - ~293 BTC
-Cypherpunk Holdings ($HODL) - 215 BTC
-K Wave Media ($KWM) - 88 BTC
-OneMedNet ($ONMD) - 34 BTC
+He is the GYPSY KING.
 
-❤ 135 · 🔁 14 · 💬 47 · цитат 2 · просмотров 48252  
-https://x.com/JamesWynnReal/status/2131307752882651588
+❤ 40 · 🔁 1 · 💬 13 · цитат 0 · просмотров 20438  
+https://x.com/JamesWynnReal/status/2131711266075152428
 
-## 2026-12-11 10:41 UTC · пост
+## 2026-12-12 11:24 UTC · цитата
 
-I’m excited to see how the US stocks perform today.
+I’d choose Fury. LMAO 😂 https://t.co/3tEx7HVIGR
+
+❤ 13 · 🔁 1 · 💬 1 · цитат 0 · просмотров 17968  
+https://x.com/JamesWynnReal/status/2131711813587009688
+
+## 2026-12-12 11:29 UTC · цитата
+
+HE IS ONE OF THE GUYS WHO EXTORTED ME FOR $5M IN MOONPIG DAYS!!!!
  
-What is your sentiment? Bullish or Bearish for today?
+HIM, AND A MAN FROM AUSTRALIA. https://t.co/hfxJ2CyK1z
+
+❤ 42 · 🔁 7 · 💬 13 · цитат 0 · просмотров 29143  
+https://x.com/JamesWynnReal/status/2131713167562768414
+
+## 2026-12-12 11:32 UTC · пост
+
+A black swan coming this weekend.
  
-And do you think it will effect $BTC? Comment below.
-
-❤ 43 · 🔁 3 · 💬 9 · цитат 2 · просмотров 27616  
-https://x.com/JamesWynnReal/status/2131338698398867521
-
-## 2026-12-11 11:14 UTC · пост
-
-Good Morning USA.. and Hello to the rest of the world.
+Don’t get liquidated.
  
-Have you seen $QEPE yet?
+One of the final warnings.
+
+❤ 928 · 🔁 41 · 💬 159 · цитат 10 · просмотров 108413  
+https://x.com/JamesWynnReal/status/2131713905395409032
+
+## 2026-12-12 11:35 UTC · ответ
+
+@BeachOnX They are gonna take longs out!
+
+❤ 30 · 🔁 2 · 💬 11 · цитат 0 · просмотров 8487  
+https://x.com/JamesWynnReal/status/2131714521542853113
+
+## 2026-12-12 11:38 UTC · ответ
+
+@Infinity31492 @0x48M Man I wish I had his posts
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2699  
+https://x.com/JamesWynnReal/status/2131715249749553209
+
+## 2026-12-12 11:38 UTC · ответ
+
+@Infinity31492 @0x48M Messages* he and another guy fucked me
+
+❤ 3 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2723  
+https://x.com/JamesWynnReal/status/2131715319907696939
+
+## 2026-12-12 11:40 UTC · пост
+
+Idk but I think I’m main character again?
  
-Someone launched it yesterday.
+No ego this time.
+
+❤ 64 · 🔁 2 · 💬 26 · цитат 2 · просмотров 22484  
+https://x.com/JamesWynnReal/status/2131715857458065871
+
+## 2026-12-12 12:56 UTC · пост
+
+I’am recreating Quantum Pepe, completely open and transparent.
  
-Pumped and smashed $1.3m mc.
+I will be launching it from @PumpFun 
  
-Today, been lots of heavy sell pressure (probs bundlers but who are now out of ammo) - chart looks solid. Sitting at a strong floor of $220k - $250k, and in hindsight a pullback like that on a fresh launch after going from zero to $1.3m isn’t actually that unusual.
+There is no one else (or very few) who will ever understand pepe and the lore behind this meme as ‘’creators’’.
  
-I’am OG $PEPE, I think the Quantum meta + PEPE + PEPE on ETH looks soooo so bottomed its about to start making noise.
+I have zero bundle, and no money to bundle. I will collect
+
+❤ 72 · 🔁 3 · 💬 33 · цитат 0 · просмотров 27167  
+https://x.com/JamesWynnReal/status/2131734936646545447
+
+## 2026-12-12 13:15 UTC · пост
+
+I own this one. Zero bundle. I just get the creator rewards which if/when will be used accordingly at my discretion for the purpose of the project.
  
-This could be a very strong deriv. I’m bullish.
+https://t.co/4cIHlKzxld
  
-https://t.co/Lw1j7wdjOb
+6nZMdR9fSKKZSriwZ8o39oCgKUsz8TaenBdUSqUFpump https://t.co/y3HG75Rc2A
 
-❤ 33 · 🔁 4 · 💬 5 · цитат 0 · просмотров 18769  
-https://x.com/JamesWynnReal/status/2131346903438954733
+❤ 18 · 🔁 1 · 💬 8 · цитат 1 · просмотров 21706  
+https://x.com/JamesWynnReal/status/2131739750344298726
 
-## 2026-12-11 11:51 UTC · ответ
+## 2026-12-12 13:22 UTC · цитата
 
-@Cointelegraph Correct and overdue and blatantly obvious.
-
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2501  
-https://x.com/JamesWynnReal/status/2131356273585402034
-
-## 2026-12-11 11:54 UTC · пост
-
-Remember $PEPE went to $1.6bn in a bear market when crypto was less than half the size it is today.
+I say zero now until post bond which it will because I’ll make sure of it one way or another.
  
-Pepe has a cult-minded and contagious following. I’m already seeing sentiment changing towards Pepe.
+https://t.co/4cIHlKzxld
  
-People are posting gm memes, (me😅) and many others including exchanges. It’s like a hidden truth that if you know you know.
+- James Wynn. https://t.co/e2KyPqfWrC
 
-❤ 222 · 🔁 17 · 💬 37 · цитат 1 · просмотров 29613  
-https://x.com/JamesWynnReal/status/2131356960021008523
+❤ 14 · 🔁 4 · 💬 7 · цитат 1 · просмотров 21514  
+https://x.com/JamesWynnReal/status/2131741462127911141
 
-## 2026-12-11 11:56 UTC · ответ
+## 2026-12-12 13:30 UTC · цитата
 
-@o_owunna It’s holding well. I believe so. https://t.co/HGii2E8T28
-
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1609  
-https://x.com/JamesWynnReal/status/2131357530962165941
-
-## 2026-12-11 12:04 UTC · цитата
-
-V interesting, 50/50 split thus far.
+Post bond I will create a website within short period using AI and update DEX socials.
  
-We’re going downnnn, but crypto should hold well https://t.co/t6AONRHFNw
-
-❤ 37 · 🔁 2 · 💬 7 · цитат 0 · просмотров 20788  
-https://x.com/JamesWynnReal/status/2131359353617957201
-
-## 2026-12-11 13:49 UTC · пост
-
-https://t.co/p5yGrlUlau
+Then we send it to #1 on PumpFun.
  
-Reversal in play? https://t.co/prPrWRPZOm
-
-❤ 21 · 🔁 4 · 💬 6 · цитат 1 · просмотров 17145  
-https://x.com/JamesWynnReal/status/2131385921392312781
-
-## 2026-12-11 13:53 UTC · репост
-
-RT @Qepe_OnSol: We holding strong 
-
-About to play the reverse card
-
-$QEPE https://t.co/UWt7P9KiHC
-
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 12857  
-https://x.com/JamesWynnReal/status/2131386802506486234
-
-## 2026-12-11 13:53 UTC · ответ
-
-@Qepe_OnSol Follow me back, let’s send this. It has monumental potential.
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1247  
-https://x.com/JamesWynnReal/status/2131386911193485399
-
-## 2026-12-11 13:54 UTC · пост
-
-@Qepe_OnSol 
+You can buy through my link:
  
-(I’am not affiliated, just an investor who often loses in memes but once in a blue moon I catch a jackpot!)
+https://t.co/4cIHlKzxld
  
-https://t.co/p5yGrlUlau
+Or rape the CA:
  
-QUANTUM PEPE https://t.co/zTiGpCU9oY
+6nZMdR9fSKKZSriwZ8o39oCgKUsz8TaenBdUSqUFpump https://t.co/W1k9xjWOFu https://t.co/JSZZ7uQ3Bd
 
-❤ 22 · 🔁 7 · 💬 9 · цитат 4 · просмотров 16660  
-https://x.com/JamesWynnReal/status/2131387263091437761
+❤ 13 · 🔁 4 · 💬 5 · цитат 0 · просмотров 17502  
+https://x.com/JamesWynnReal/status/2131743552720060486
 
-## 2026-12-11 14:41 UTC · цитата
+## 2026-12-12 13:32 UTC · ответ
 
-Gotten in touch with team. Community is rock solid atm hence the floor holding.
+Please use my call out link:
  
-https://t.co/p5yGrlUlau
+https://t.co/4cIHlKzxld
  
-I wanna push but I need your help!!!!
+$QPEPE
+
+❤ 6 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2289  
+https://x.com/JamesWynnReal/status/2131744036184814036
+
+## 2026-12-12 13:34 UTC · цитата
+
+And I’m not even opened up a $100m long yet 😭 🚀 https://t.co/2NubzHCnRv
+
+❤ 30 · 🔁 3 · 💬 12 · цитат 0 · просмотров 19985  
+https://x.com/JamesWynnReal/status/2131744585449918684
+
+## 2026-12-12 13:35 UTC · ответ
+
+@BSCNews @pepecoineth @binance Where’s the wallet address? Fake newwsssssss
+
+❤ 1 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1917  
+https://x.com/JamesWynnReal/status/2131744756162289786
+
+## 2026-12-12 13:39 UTC · ответ
+
+@cosmo_shmozmo of course, 100%%%
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1129  
+https://x.com/JamesWynnReal/status/2131745643471544498
+
+## 2026-12-12 13:39 UTC · ответ
+
+@CryptoAlpha360 you must have a boring life
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1179  
+https://x.com/JamesWynnReal/status/2131745727198154759
+
+## 2026-12-12 13:46 UTC · цитата
+
+Mnetal and once $QPEPE surpasses a billion dollar valuation, not only will I be on top of @Pumpfun but will be main character again, perps on PF is good to, you can follow one anothers trades..
  
-https://t.co/p5yGrlUlau
+My meme coin, that I own and created is:
  
-A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL https://t.co/vUwLsl6YrJ
+https://t.co/4cIHlKzxld https://t.co/dUHfub0pEP
 
-❤ 28 · 🔁 5 · 💬 7 · цитат 1 · просмотров 17656  
-https://x.com/JamesWynnReal/status/2131398900582154546
+❤ 13 · 🔁 2 · 💬 6 · цитат 0 · просмотров 19820  
+https://x.com/JamesWynnReal/status/2131747424419078221
 
-## 2026-12-11 15:47 UTC · пост
+## 2026-12-12 14:48 UTC · цитата
 
-I’ll make it pop get in now because I’m on one.
+Toby is such a good guy, always has been and we have mutual friends. He has been around longer than all of us and he should have a far bigger following.
  
-https://t.co/p5yGrlUlau
+Digestive enzymes (because I know to some degree you are post recovery with the microbiome)
  
-Tail me. https://t.co/Ip0dDoOTZ8
+Glutathione and Vit C essential https://t.co/2XseZ5okIM
 
-❤ 29 · 🔁 6 · 💬 17 · цитат 0 · просмотров 18216  
-https://x.com/JamesWynnReal/status/2131415567685071053
+❤ 25 · 🔁 3 · 💬 3 · цитат 0 · просмотров 19610  
+https://x.com/JamesWynnReal/status/2131763021420638316
 
-## 2026-12-11 15:58 UTC · цитата
+## 2026-12-12 14:51 UTC · ответ
 
-It has a community and that’s all that matters. There not just buyers, they’re workers 🔥 https://t.co/os4kz0snWx
+@sircryptotips You handled the wave well that was experience, you knew you couldn’t take it so you made bail at the right time. Fuck the ski. You lived. Good video do you have it in non-slowmo
 
-❤ 11 · 🔁 4 · 💬 3 · цитат 0 · просмотров 15265  
-https://x.com/JamesWynnReal/status/2131418336621903955
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1574  
+https://x.com/JamesWynnReal/status/2131763811367755783
 
-## 2026-12-11 16:17 UTC · пост
+## 2026-12-12 14:52 UTC · пост
 
-I’am Pepe, and so are you.
+just a small advertisement to keep things going
  
-We all are.
+6nZMdR9fSKKZSriwZ8o39oCgKUsz8TaenBdUSqUFpump
  
-https://t.co/p5yGrlUlau https://t.co/5Bv3Too1Ed
+i will try my absolute fucing best, https://t.co/KoNxZGYTMn
 
-❤ 67 · 🔁 2 · 💬 9 · цитат 1 · просмотров 17737  
-https://x.com/JamesWynnReal/status/2131423076076425706
+❤ 12 · 🔁 2 · 💬 8 · цитат 0 · просмотров 17672  
+https://x.com/JamesWynnReal/status/2131764177828266319
 
-## 2026-12-11 16:19 UTC · репост
+## 2026-12-12 15:01 UTC · пост
 
-RT @JamesWynnReal: @phantom are at war with @Pumpfun 
+Fuck you @Qepe_OnSol knew you was fake when I heard your black nigga voice
  
-I’ve just noticed Phantom, now you can just get your recovery phrase instantly inst…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/JamesWynnReal/status/2131423525689041138
-
-## 2026-12-11 17:03 UTC · цитата
-
-I’m often wrong but that time I’m right it pays off so big. $QEPE 🐸
+Begging me for money. “$100” - “$500”
  
-https://t.co/p5yGrlUlau https://t.co/Us85E6rbYN
-
-❤ 31 · 🔁 4 · 💬 6 · цитат 0 · просмотров 17232  
-https://x.com/JamesWynnReal/status/2131434659641008495
-
-## 2026-12-11 17:10 UTC · пост
-
-Quantum calls 🐸
+You didn’t even create the toke you just created an X for it. Fuck you.
  
-https://t.co/p5yGrlUlau
+Bitch ass pussy cunt. Broke ass pussy cunt. I did so much to help and believed in the https://t.co/46LvYUqaVJ
+
+❤ 21 · 🔁 2 · 💬 29 · цитат 1 · просмотров 21464  
+https://x.com/JamesWynnReal/status/2131766350020563299
+
+## 2026-12-12 15:10 UTC · ответ
+
+@Qepe_OnSol I don’t understand your comment. Genuinely. I’m not mad. Yes, I’am trying to express to people the scenario.
  
-🔥 💚🐸 https://t.co/9CcrIZg25y
-
-❤ 22 · 🔁 2 · 💬 2 · цитат 1 · просмотров 16493  
-https://x.com/JamesWynnReal/status/2131436556728844442
-
-## 2026-12-11 17:52 UTC · пост
-
-We need to fix this block zero shit otherwise I’ll do it myself, it ain’t fair on creators or investors. I’ve actually gotten so bad.
+You could have made a lot of money. I woke up to you fucking me.
  
-Someone, some company who has the money, know how, and desire to fix it will be the next multi billion dollar launchpad.
+And now you’ve fucked it.
  
-Who will do it first? The only company competing at this level is @Pumpfun. They need to build on top of their original launchpad to protect devs and creators.
+Yours will go to zero and I’ll run it properly (mine):
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1246  
+https://x.com/JamesWynnReal/status/2131768745886712165
+
+## 2026-12-12 15:18 UTC · ответ
+
+@Qepe_OnSol you are genuinely retarded. and i think you have enough brain power to know that you are actually retarded. lmao
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1530  
+https://x.com/JamesWynnReal/status/2131770551563919870
+
+## 2026-12-12 15:23 UTC · ответ
+
+@Qepe_OnSol Release them!!!!!
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1453  
+https://x.com/JamesWynnReal/status/2131771864859193514
+
+## 2026-12-12 15:26 UTC · цитата
+
+“Tapes” lmao! I’m actually laughing. If you said recording it would be different.
  
-It’s not fair if one creates a coin but it’s already been sniped on block zero before you (as the creator) click create. Major floor and hurting the industry.
+Send my coin to 100 billion dollars.
  
-Money will flow bath to ETH and T1 + perps / trading. Memes could be over if they fail to evolve. A lot of people are angry and hurt. Time for an upgrade? @a1lon9
-
-❤ 22 · 🔁 0 · 💬 7 · цитат 1 · просмотров 17249  
-https://x.com/JamesWynnReal/status/2131447134860070928
-
-## 2026-12-11 17:53 UTC · ответ
-
-@Qepe_OnSol Don’t start being shitty or I’ll just take over
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1021  
-https://x.com/JamesWynnReal/status/2131447261012131868
-
-## 2026-12-11 17:55 UTC · цитата
-
-Correct.
+https://t.co/4cIHlKzxld
  
-Imagine ‘worrying’ about bitcoin.
+6nZMdR9fSKKZSriwZ8o39oCgKUsz8TaenBdUSqUFpump https://t.co/VrTjKQFRIS
+
+❤ 13 · 🔁 2 · 💬 12 · цитат 0 · просмотров 20248  
+https://x.com/JamesWynnReal/status/2131772608253477004
+
+## 2026-12-12 15:28 UTC · ответ
+
+@Qepe_OnSol You are stupid and you know it why would you fuck me i relentlessly promo’s this coin and bought dips. I already know you live a miserable life so I hope (genuinely) that you have a bright future. I have no hate it’s just funny to me
+
+❤ 0 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1392  
+https://x.com/JamesWynnReal/status/2131773113419632972
+
+## 2026-12-12 15:31 UTC · ответ
+
+@Qepe_OnSol Release the “tapes” lmao. You literally know you’ve fucked it
+
+❤ 0 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1352  
+https://x.com/JamesWynnReal/status/2131773948081926620
+
+## 2026-12-12 20:14 UTC · пост
+
+https://t.co/4cIHlKzxld
  
-If bitcoin blocks get hijacked and wallets get drained, believe you me, your entire banking system and everything else falls.
+1bn within 24hrs
+
+❤ 16 · 🔁 2 · 💬 3 · цитат 0 · просмотров 16112  
+https://x.com/JamesWynnReal/status/2131845245260484783
+
+## 2026-12-12 20:19 UTC · пост
+
+@a1lon9 I love you brother.
+
+❤ 26 · 🔁 0 · 💬 11 · цитат 0 · просмотров 17896  
+https://x.com/JamesWynnReal/status/2131846312127828401
+
+## 2026-12-12 20:23 UTC · пост
+
+Hello everyone
+
+❤ 65 · 🔁 2 · 💬 36 · цитат 1 · просмотров 20186  
+https://x.com/JamesWynnReal/status/2131847383197872302
+
+## 2026-12-12 20:59 UTC · ответ
+
+@BsSchmidt_ Who the fuck do you think your talking too? Do you know how much I try and push everyday and lose money but try my best to create a runner simultaneously I get fucked over from devs / team / etc:
  
-This ‘Quantum’ gig was an orchestrated attack on Bitcoin to wipe people out.
- 
-It’s coordinated. I promise you.
- 
-BTC will be jussss fine.
+I never take a % or money.
 
-❤ 598 · 🔁 39 · 💬 13 · цитат 2 · просмотров 33645  
-https://x.com/JamesWynnReal/status/2131447823342440896
+❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1077  
+https://x.com/JamesWynnReal/status/2131856409491050533
 
-## 2026-12-11 17:56 UTC · ответ
+## 2026-12-12 20:59 UTC · ответ
 
-@cryptostifl3r Gg’s you still in? Gonna call u now
+@MrChappelleBets @a1lon9 LOL
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1167  
-https://x.com/JamesWynnReal/status/2131447968180080985
-
-## 2026-12-11 17:59 UTC · пост
-
-Is this good or not?
- 
-What will 140 tailors pay?
- 
-Can someone explain. I prefer just hitting the order book with 10x leverage.
- 
-Shall I move to PF? https://t.co/MsMI8bu1Qf
-
-❤ 21 · 🔁 0 · 💬 13 · цитат 2 · просмотров 15997  
-https://x.com/JamesWynnReal/status/2131448840788308317
-
-## 2026-12-11 18:17 UTC · пост
-
-https://t.co/OSAVdpDjm3
-
-❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 15193  
-https://x.com/JamesWynnReal/status/2131453305817792731
-
-## 2026-12-11 18:30 UTC · пост
-
-https://t.co/cgwDDpmLT0
-
-❤ 25 · 🔁 6 · 💬 23 · цитат 0 · просмотров 15195  
-https://x.com/JamesWynnReal/status/2131456613882237212
-
-## 2026-12-11 18:42 UTC · репост
-
-RT @Qepe_OnSol: Guys beware of this X account @Qepe_OnSoll 
-
-Its a scam, and disregard anything from this X account. 
-
-This is the only X a…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 12663  
-https://x.com/JamesWynnReal/status/2131459547671965750
-
-## 2026-12-11 19:55 UTC · пост
-
-https://t.co/p5yGrlUlau
-
-❤ 14 · 🔁 2 · 💬 2 · цитат 0 · просмотров 14818  
-https://x.com/JamesWynnReal/status/2131477995080896659
-
-## 2026-12-11 20:37 UTC · пост
-
-https://t.co/p5yGrlUlau https://t.co/ONJuxrNydH
-
-❤ 24 · 🔁 3 · 💬 5 · цитат 0 · просмотров 15675  
-https://x.com/JamesWynnReal/status/2131488672122057147
-
-## 2026-12-12 00:17 UTC · пост
-
-STEP 1: We are re-launching due to various reasons that are holding us back.
-
-STEP 2: Send your existing tokens to this address and get 1:1 tokens back. Or sell and wait for the re-launch.
-
-STEP 3: A new and improved Quantum Pepe. One where we regain proper supply control with
-
-❤ 24 · 🔁 2 · 💬 46 · цитат 5 · просмотров 22882  
-https://x.com/JamesWynnReal/status/2131543909134430657
-
-## 2026-12-12 00:33 UTC · ответ
-
-@TonyGuoga Fury, 5th round KO!
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1163  
-https://x.com/JamesWynnReal/status/2131547892695658748
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1028  
+https://x.com/JamesWynnReal/status/2131856606325555280

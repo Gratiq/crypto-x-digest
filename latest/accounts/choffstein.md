@@ -1,70 +1,80 @@
-# @choffstein — посты за 2026-12-12
+# @choffstein — посты за 2026-12-13
 
-Всего: 7
+Всего: 9
 
-## 2026-12-11 14:58 UTC · цитата
+## 2026-12-12 14:01 UTC · ответ
 
-Had Claude customize it so that when the screensaver starts, it generates a tour, showing the different levels of the fort, key locations, and major story beats. https://t.co/Cof7ke36J8 https://t.co/Ps3ODvFvIN
+@dampedspring Always a question of what's priced into the market already.
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 1 · просмотров 3786  
-https://x.com/choffstein/status/2131403279078916476
+A couple of years ago, people would have assumed that those coins were largely frozen anyway, so total fixed supply was actually lower than 21 million. 
 
-## 2026-12-11 15:54 UTC · ответ
+Now there's an increasing probability that they do get stolen,
 
-@Finumus1 @AuspiceTim Not listed yet.
+❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1403  
+https://x.com/choffstein/status/2131751282545176858
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 59  
-https://x.com/choffstein/status/2131417377153941665
+## 2026-12-12 15:13 UTC · ответ
 
-## 2026-12-11 19:43 UTC · ответ
+@UnumVerum_ @dampedspring Stealing and selling one of them pretty much implies all of them can be stolen and means the entire supply is on the table again.
 
-These are portfolio-level concepts and the ETFs are just building blocks.
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 63  
+https://x.com/choffstein/status/2131769541147365814
 
-So, the idea of "it works when stacked on X and not on Y" doesn't really make sense if you hold both X and Y in your portfolio.
+## 2026-12-12 16:18 UTC · ответ
 
-Of course, there's some subtle stuff about rebalancing cadence at the portfolio vs within the ETF, but that's trees for the forest stuff.
+@cullenroche Dividend folks could be right if prices deviate from fundamentals and the gap mean-reverts.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 48  
-https://x.com/choffstein/status/2131475043141951856
+Of course, you'd get the same edge by funding withdrawals from bonds when stocks are cheap.  Which requires knowing when they're unfairly cheap, though.
 
-## 2026-12-11 19:55 UTC · ответ
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 859  
+https://x.com/choffstein/status/2131785738588963096
 
-@HashOverCash21 @AuspiceTim Just think of a factor-tilted fund as a market-cap fund stacked with a constrained long/short.  Then it's really just a question of how that constrained long/short interacts with the trend overlay.
+## 2026-12-12 16:41 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 39  
-https://x.com/choffstein/status/2131477932694810826
+@cullenroche https://t.co/mzeB91cKed
 
-## 2026-12-11 23:14 UTC · ответ
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 366  
+https://x.com/choffstein/status/2131791672035979737
 
-@GravisKatten @0xFaust12 I've done plenty of physical feats that require months to years of training. 
+## 2026-12-12 17:48 UTC · ответ
 
-Rowing 100km in 48 hours. 
+That's not at all how some of the current post-quantum proposals work for Bitcoin. 
 
-Rowing a marathon at a 1:52/500m place.
+Some are proposing a chain wide migration (which would freeze old coins) and others propose wallet by wallet.  In the latter case, the wallets that migrate would be safe while the old wallets could be hacked.
 
-Rucking 26 miles with 80lb on my back at a 13:20/mi pace.
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
+https://x.com/choffstein/status/2131808526569791821
 
-None of which required dead lifting 415lb.
+## 2026-12-12 19:10 UTC · ответ
 
-If I train for it, could I do
+@EconomPic *acquired an AI finance app started by the CEO for $23.3M
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 104  
-https://x.com/choffstein/status/2131528070959927713
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 719  
+https://x.com/choffstein/status/2131829084116152404
 
-## 2026-12-11 23:44 UTC · ответ
+## 2026-12-12 20:07 UTC · ответ
 
-@GravisKatten @0xFaust12 I've certainly benefited from significant muscular endurance in many activities.  
+@EconomPic It was an all equity deal and half the equity is in an earn out that only applies if the stock hits $9 five years from now.
 
-I can't think of a siituation where deadlifting 405 versus, say, 315, made a huge difference in my life. 
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 321  
+https://x.com/choffstein/status/2131843323333910679
 
-I'd rather spend my days with kettlebells than training a strict deadlift.
+## 2026-12-12 22:03 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/choffstein/status/2131535569133969800
+Nobody's making it complicated. It's just that, for the stance on dividends to make logical sense, the assumption is that the spread between prices and fundamentals is inherently mean-reverting. 
 
-## 2026-12-11 23:48 UTC · ответ
+Otherwise, the bias towards dividends makes no rational sense versus selling appreciated stock.  In fact, it might be worse because you're getting taxed on the entire dividend versus just the appreciation component on the stock. 
 
-@0xFaust12 @GravisKatten I over index on endurance.  Always been quite weak for my size.
+And, arguably, if there is a large market biased for dividends, it could actually make it worse.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 114  
-https://x.com/choffstein/status/2131536638383697940
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 53  
+https://x.com/choffstein/status/2131872477206794650
+
+## 2026-12-12 22:23 UTC · ответ
+
+You can and likely should do absolutely whatever helps you stick to your financial plan best, especially if it's the one that lets you achieve the goals you have. 
+
+But objectively, investing for dividends, especially when taxes are taken into account, is largely irrational unless you believe that the spread between price and fundamentals is mean-reverting.
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
+https://x.com/choffstein/status/2131877531246850409

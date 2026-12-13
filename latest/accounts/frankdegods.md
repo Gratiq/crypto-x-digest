@@ -1,234 +1,286 @@
-# @frankdegods — посты за 2026-12-12
+# @frankdegods — посты за 2026-12-13
 
-Всего: 32
+Всего: 34
 
-## 2026-12-11 08:29 UTC · пост
+## 2026-12-12 07:58 UTC · пост
 
-whats worse for coin prices?
+is she your day one but about to get cracked by hella koreans?
 
-❤ 101 · 🔁 0 · 💬 73 · цитат 3 · просмотров 24470  
-https://x.com/frankdegods/status/2131305316138496105
+sorry bro that’s not your girl, that’s elliptical curve cryptography.
 
-## 2026-12-11 14:08 UTC · ответ
+❤ 8 · 🔁 1 · 💬 5 · цитат 0 · просмотров 12854  
+https://x.com/frankdegods/status/2131659965953929490
 
-@tryfomo @kv4rl best in the game rn
+## 2026-12-12 07:59 UTC · пост
 
-❤ 31 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2477  
-https://x.com/frankdegods/status/2131390590566715497
+is she your day 1 but about to get cracked by hella koreans?
 
-## 2026-12-11 15:05 UTC · репост
+sorry bro that’s not your girl, that’s elliptic curve cryptography.
 
-RT @convexititties: Equities have taken this much punishment with positive flows the entire way down. 
+❤ 325 · 🔁 13 · 💬 69 · цитат 1 · просмотров 25480  
+https://x.com/frankdegods/status/2131660169448915018
 
-Now imagine what happens when those…
+## 2026-12-12 14:46 UTC · цитата
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 11134  
-https://x.com/frankdegods/status/2131404964928819388
+crypto twitter’s ability to spread psyops and fear mongering with no repercussions might be it’s biggest advantage in 2027 https://t.co/g17ooWqpwZ
 
-## 2026-12-11 16:48 UTC · пост
+❤ 443 · 🔁 25 · 💬 78 · цитат 3 · просмотров 30984  
+https://x.com/frankdegods/status/2131762521644425217
 
-when they do these fake bounces is it just like some whale or hedge fund that can push the market up until they’re bored or how does it work?
+## 2026-12-12 14:56 UTC · пост
 
-❤ 447 · 🔁 12 · 💬 112 · цитат 1 · просмотров 56542  
-https://x.com/frankdegods/status/2131430861715226984
+the fate of AI rests on XQC’s attention span
 
-## 2026-12-11 16:51 UTC · ответ
+if he makes something cool or makes money with it, we could enter a golden age
 
-@BasedShillBH it’s deplorable what theyre doing to the working class
+if he gets bored its probably over forever
 
-❤ 36 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4693  
-https://x.com/frankdegods/status/2131431764094767299
+❤ 865 · 🔁 32 · 💬 66 · цитат 6 · просмотров 69138  
+https://x.com/frankdegods/status/2131765211673792779
 
-## 2026-12-11 16:58 UTC · ответ
+## 2026-12-12 15:05 UTC · ответ
 
-@mclansol bounce to 52k basically a bull market rn
+@loudzxbt @xQc i can’t help him but the labs probably can by throwing 9 figs at him
 
-❤ 34 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3662  
-https://x.com/frankdegods/status/2131433515807809691
+❤ 20 · 🔁 0 · 💬 5 · цитат 0 · просмотров 5135  
+https://x.com/frankdegods/status/2131767371912396958
 
-## 2026-12-11 18:22 UTC · пост
+## 2026-12-12 16:32 UTC · ответ
 
-when they run your stops before nuking it https://t.co/t5k2PS9Ual
+@saylor im just a pleb but i think you should lean into fear mongering regional banks and tradfi rail hacks
 
-❤ 85 · 🔁 5 · 💬 28 · цитат 1 · просмотров 17604  
-https://x.com/frankdegods/status/2131454668354281923
+retweet and amplify every scary story you see!
 
-## 2026-12-11 18:30 UTC · пост
+❤ 35 · 🔁 1 · 💬 7 · цитат 0 · просмотров 4475  
+https://x.com/frankdegods/status/2131789371544395984
 
-the best (and only) bullcase is just buy and somehow things magically work out
+## 2026-12-12 17:22 UTC · пост
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 11959  
-https://x.com/frankdegods/status/2131456634614362378
+after a day of playing with astra 6.3 im fairly certain that ai coding has already topped
 
-## 2026-12-11 18:30 UTC · пост
+improvements in models are imperceptible, the hyperbolization is cope only found in bubbles on the decline
 
-the best (and only) bullcase is just buy and things magically work out
+xqc running swarms is a top signal but because things are down, its being treated
 
-❤ 499 · 🔁 31 · 💬 160 · цитат 3 · просмотров 20386  
-https://x.com/frankdegods/status/2131456719372833148
+❤ 607 · 🔁 24 · 💬 94 · цитат 20 · просмотров 72536  
+https://x.com/frankdegods/status/2131801966649172055
 
-## 2026-12-11 22:16 UTC · репост
+## 2026-12-12 17:44 UTC · цитата
 
-RT @joshcrnls: the internet when   the internet now that
-software was hard:  you can do literally anything: https://t.co/oNuobx41OV
+a year later and it’s still the same process https://t.co/9q5We7aTVH
 
-❤ 0 · 🔁 3383 · 💬 0 · цитат 0 · просмотров 9903  
-https://x.com/frankdegods/status/2131513460102222234
+❤ 207 · 🔁 6 · 💬 24 · цитат 0 · просмотров 32204  
+https://x.com/frankdegods/status/2131807472428134796
 
-## 2026-12-11 22:23 UTC · репост
+## 2026-12-12 17:53 UTC · пост
 
-RT @liquidity4yew: guy who is cool with a decade of hyperinflation because he wants to make $20k on a swing trade
+“i got Astra 6.3 early! look what i one-shotted with unlimited free credits 🤯” 
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 9555  
-https://x.com/frankdegods/status/2131515173554847920
+just stop
 
-## 2026-12-12 00:02 UTC · пост
+❤ 324 · 🔁 4 · 💬 49 · цитат 1 · просмотров 32407  
+https://x.com/frankdegods/status/2131809716900876465
 
-yesterday was the first time i didnt really see any posts about buying the dip
+## 2026-12-12 17:53 UTC · ответ
 
-❤ 233 · 🔁 5 · 💬 93 · цитат 0 · просмотров 21004  
-https://x.com/frankdegods/status/2131540152958996633
+@VentureCoinist agreed
 
-## 2026-12-12 00:06 UTC · ответ
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1465  
+https://x.com/frankdegods/status/2131809789575680034
 
-@0xboards i tried it 🫣
+## 2026-12-12 18:00 UTC · пост
 
-❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1513  
-https://x.com/frankdegods/status/2131541037277401557
+“one-shotting” might be the worst thing to optimize or evaluate a model on
 
-## 2026-12-12 00:12 UTC · пост
+❤ 154 · 🔁 4 · 💬 40 · цитат 0 · просмотров 19477  
+https://x.com/frankdegods/status/2131811331783446990
 
-another good bull case popping up recently is if banks take too long to protect their software 
+## 2026-12-12 18:01 UTC · ответ
 
-worst case scenario is hackers delete the database or system recovery takes long time (like that 401k bank) 
+@KryptoMaxee nah both the labs do this, its always lame
 
-in that case usdc/btc/exchange probably more convenient place
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1891  
+https://x.com/frankdegods/status/2131811731823571066
 
-❤ 236 · 🔁 2 · 💬 30 · цитат 1 · просмотров 20877  
-https://x.com/frankdegods/status/2131542736599753003
+## 2026-12-12 18:01 UTC · ответ
 
-## 2026-12-12 00:13 UTC · пост
+@404flipped tiktok
 
-2027 year of who can fear monger hardest
+❤ 19 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3942  
+https://x.com/frankdegods/status/2131811818444296580
 
-❤ 222 · 🔁 9 · 💬 48 · цитат 1 · просмотров 17810  
-https://x.com/frankdegods/status/2131542817281655209
+## 2026-12-12 18:06 UTC · ответ
 
-## 2026-12-12 00:19 UTC · пост
+@kevins just clearly plateaued because of cybersecurity 
 
-ive tried every ai model since 2023 and i must say i wasnt expecting it but astra 6.3 is definitely one of them 🔥
+anything substantially more capable than fable/astra presents security risks, so roll outs will be nerfed &amp; delayed
 
-❤ 269 · 🔁 5 · 💬 35 · цитат 0 · просмотров 26433  
-https://x.com/frankdegods/status/2131544364992037085
+❤ 10 · 🔁 2 · 💬 3 · цитат 0 · просмотров 2170  
+https://x.com/frankdegods/status/2131812867871854634
 
-## 2026-12-12 00:27 UTC · пост
+## 2026-12-12 18:36 UTC · ответ
 
-bullcase its can’t go out of frame https://t.co/oBiUAK3JsG
+@blaykoo what’s the differences you notice?
 
-❤ 34 · 🔁 0 · 💬 7 · цитат 0 · просмотров 10983  
-https://x.com/frankdegods/status/2131546490871099791
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2479  
+https://x.com/frankdegods/status/2131820392893587727
 
-## 2026-12-12 00:32 UTC · пост
+## 2026-12-12 18:50 UTC · ответ
 
-bullcase be like it can’t go out of frame https://t.co/T4wqpRBfSA
+@Alpha0x9 nah, but i did back then
 
-❤ 147 · 🔁 3 · 💬 33 · цитат 3 · просмотров 14713  
-https://x.com/frankdegods/status/2131547704043937894
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1215  
+https://x.com/frankdegods/status/2131824016021442561
 
-## 2026-12-12 00:39 UTC · пост
+## 2026-12-12 18:50 UTC · ответ
 
-im gonna try to be bullish for a day
+@nxtizm the og post is a year old
 
-❤ 346 · 🔁 3 · 💬 134 · цитат 2 · просмотров 20009  
-https://x.com/frankdegods/status/2131549349008056791
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1254  
+https://x.com/frankdegods/status/2131824074057978360
 
-## 2026-12-12 02:25 UTC · пост
+## 2026-12-12 19:59 UTC · пост
 
-东方的兄弟们好！这周末求求别砸盘。好久没做多币了，这次我上车了。兄弟们一起吃肉！"上车"
+they should stop giving models to Xfluencers before release
 
-❤ 340 · 🔁 9 · 💬 186 · цитат 6 · просмотров 37936  
-https://x.com/frankdegods/status/2131576045614874965
+-anything that gets too much glaze on day 1
+-gets infinite hate for the rest of time
 
-## 2026-12-12 02:34 UTC · ответ
+obsession, grokbot, gta 6 all had mixed reviews on release then consensus shifted to glaze
 
-@klys7788 我不能保证这一点 😂
+people don’t believe something can be the
 
-❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2626  
-https://x.com/frankdegods/status/2131578482941374814
+❤ 114 · 🔁 3 · 💬 33 · цитат 0 · просмотров 18927  
+https://x.com/frankdegods/status/2131841333950337343
 
-## 2026-12-12 03:08 UTC · пост
+## 2026-12-12 20:02 UTC · пост
 
-m-movin like a snail you get hit
+XQC drops $20k on AI credits in 5 hours to make a 70% functional Roblox game 🤯
 
-❤ 78 · 🔁 0 · 💬 44 · цитат 2 · просмотров 14249  
-https://x.com/frankdegods/status/2131587088458105044
+The masses are coming 🚀🚀🚀
 
-## 2026-12-12 03:42 UTC · ответ
+❤ 737 · 🔁 11 · 💬 81 · цитат 0 · просмотров 60355  
+https://x.com/frankdegods/status/2131842086735683783
 
-@BitCloutCat 大佬给我们留口汤喝吧，你太猛了！
+## 2026-12-12 21:49 UTC · цитата
 
-❤ 16 · 🔁 0 · 💬 7 · цитат 0 · просмотров 3231  
-https://x.com/frankdegods/status/2131595488830857292
+how does a bank account get hacked and how do they not reverse it? i dont get it https://t.co/2W1cA092mt
 
-## 2026-12-12 04:13 UTC · ответ
+❤ 247 · 🔁 8 · 💬 33 · цитат 3 · просмотров 37390  
+https://x.com/frankdegods/status/2131869081146110220
 
-@ManaMoonNFT if sam is still CEO by then. doubt it.
+## 2026-12-12 21:59 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 845  
-https://x.com/frankdegods/status/2131603369718427913
+@HadickM @JamesChristoph wow. insane.
 
-## 2026-12-12 04:30 UTC · ответ
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2158  
+https://x.com/frankdegods/status/2131871532330983787
 
-@JehovaTrades 🥶🥶🥶
+## 2026-12-12 22:30 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 773  
-https://x.com/frankdegods/status/2131607619919864236
+@nic_carter based
 
-## 2026-12-12 04:31 UTC · ответ
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1719  
+https://x.com/frankdegods/status/2131879283165647272
 
-@Cryptoqixia 😂😂😂 那我们真的是兄弟了
+## 2026-12-12 22:32 UTC · цитата
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1360  
-https://x.com/frankdegods/status/2131607932244750594
+ok maybe 2 days https://t.co/0LhdrXeFgz
 
-## 2026-12-12 04:46 UTC · ответ
+❤ 205 · 🔁 6 · 💬 77 · цитат 1 · просмотров 20964  
+https://x.com/frankdegods/status/2131879891381711202
 
-@elixir1x 😂😂😂
+## 2026-12-12 22:35 UTC · ответ
 
-❤ 16 · 🔁 1 · 💬 7 · цитат 1 · просмотров 1180  
-https://x.com/frankdegods/status/2131611700139073568
+@SalamanderSaid why not tonight 🔥🔥🔥
 
-## 2026-12-12 04:46 UTC · репост
+❤ 5 · 🔁 0 · 💬 2 · цитат 1 · просмотров 1339  
+https://x.com/frankdegods/status/2131880542253809705
 
-RT @elixir1x: insane https://t.co/hefT8Q5wdv
+## 2026-12-12 22:35 UTC · ответ
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 7294  
-https://x.com/frankdegods/status/2131611739938853304
+@BubbleRisk that’s wild. learning more every day
 
-## 2026-12-12 04:54 UTC · ответ
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1867  
+https://x.com/frankdegods/status/2131880684059070831
 
-@usr_bin_roygbiv what’s that
+## 2026-12-12 23:14 UTC · пост
 
-❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1144  
-https://x.com/frankdegods/status/2131613749736087743
+data access &gt; model intelligence 
 
-## 2026-12-12 05:02 UTC · ответ
+grokbot access to X makes it my go-to for most day to day stuff, i dont even care how smart the model is. its smart enough.
 
-@The_Airmass airmass tweets when ur long 🔥🔥🔥
+models w/o interesting data sources are kinda useless 
 
-❤ 16 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1265  
-https://x.com/frankdegods/status/2131615562371592505
+its not discussed enough, too much focus on larp benchmarks.
 
-## 2026-12-12 05:03 UTC · ответ
+❤ 275 · 🔁 18 · 💬 62 · цитат 8 · просмотров 25953  
+https://x.com/frankdegods/status/2131890549196239335
 
-@blqtantly 😁😁😁
+## 2026-12-13 00:25 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 714  
-https://x.com/frankdegods/status/2131615790365638790
+@jonjondefi no
 
-## 2026-12-12 07:00 UTC · ответ
+❤ 7 · 🔁 0 · 💬 4 · цитат 0 · просмотров 953  
+https://x.com/frankdegods/status/2131908441589567704
 
-@98sThoughts how
+## 2026-12-13 01:00 UTC · цитата
 
-❤ 7 · 🔁 0 · 💬 12 · цитат 0 · просмотров 749  
-https://x.com/frankdegods/status/2131645420338344413
+lowk cooked w this one https://t.co/4Q43zLHvMF
+
+❤ 117 · 🔁 1 · 💬 36 · цитат 1 · просмотров 20397  
+https://x.com/frankdegods/status/2131917082497597747
+
+## 2026-12-13 01:02 UTC · цитата
+
+@jonjondefi said this around the top 
+
+https://t.co/2J2yViAnYv
+
+❤ 5 · 🔁 0 · 💬 6 · цитат 0 · просмотров 865  
+https://x.com/frankdegods/status/2131917763015061696
+
+## 2026-12-13 01:04 UTC · ответ
+
+@sershokunin @blknoiz06 @tradexyz when
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1048  
+https://x.com/frankdegods/status/2131918092720890164
+
+## 2026-12-13 01:18 UTC · пост
+
+im bullish tbh
+
+will explain in replies https://t.co/GVOExYIN2M
+
+❤ 696 · 🔁 12 · 💬 98 · цитат 7 · просмотров 85763  
+https://x.com/frankdegods/status/2131921567219077375
+
+## 2026-12-13 01:18 UTC · ответ
+
+sike im deleting this if im wrong
+
+❤ 260 · 🔁 0 · 💬 36 · цитат 0 · просмотров 11442  
+https://x.com/frankdegods/status/2131921570008367390
+
+## 2026-12-13 01:33 UTC · ответ
+
+real talk, i think it’s hard to recreate conditions we experienced on the drive down to 40k
+
+also in general capital loves certainty. markets prefer certain bad news over uncertain good news. so fed being explicitly hawkish is bad but at least we know now.
+
+as a bear for last few months, i didn’t really flip much. this week, was the first time i felt a majority of posts were calling for much lower but the reasoning was missing. 
+
+don’t think this means forever bottom is in but i like the idea that we’ll test higher until a resistance where the trade is exhausted again
+
+even if i get stopped out of some of my positions here, feel decent about being long biased going forward until i come up with more reasons to be bearish
+
+❤ 82 · 🔁 1 · 💬 6 · цитат 0 · просмотров 6787  
+https://x.com/frankdegods/status/2131925520178692152
+
+## 2026-12-13 03:22 UTC · ответ
+
+@0xiluminado which one?
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3342  
+https://x.com/frankdegods/status/2131952883125940422

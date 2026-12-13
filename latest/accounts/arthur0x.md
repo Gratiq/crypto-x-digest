@@ -1,19 +1,10 @@
-# @arthur0x — посты за 2026-12-12
+# @arthur0x — посты за 2026-12-13
 
-Всего: 2
+Всего: 1
 
-## 2026-12-11 11:06 UTC · репост
+## 2026-12-12 15:01 UTC · пост
 
-RT @Cameron_Dennis_: I can't express how proud I am of the @NEARProtocol team. We're firing on all cylinders across so many verticals:
+Asia maxxing with @thedaoofwei @DegenPing @0xTack https://t.co/RoNfNzBnc9
 
-• A…
-
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 2117  
-https://x.com/arthur0x/status/2131344799286628858
-
-## 2026-12-11 18:36 UTC · репост
-
-RT @SahilBloom: I regret to inform you that some of the best advice you'll ever receive will come from people who don't deliver it very nic…
-
-❤ 0 · 🔁 1440 · 💬 0 · цитат 0 · просмотров 1712  
-https://x.com/arthur0x/status/2131458115753374140
+❤ 51 · 🔁 0 · 💬 8 · цитат 1 · просмотров 8232  
+https://x.com/arthur0x/status/2131766389451157840

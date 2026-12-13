@@ -1,92 +1,75 @@
-# @MustStopMurad — посты за 2026-12-12
+# @MustStopMurad — посты за 2026-12-13
 
-Всего: 10
+Всего: 7
 
-## 2026-12-11 08:17 UTC · ответ
+## 2026-12-12 10:48 UTC · пост
 
-@Route2FI look into spx6900 for an "extreme, on steroids" version of that. https://t.co/UFc3W3uAP4
+Only Invest in things that are worth HODL-ing for years.
 
-❤ 162 · 🔁 18 · 💬 10 · цитат 1 · просмотров 3881  
-https://x.com/MustStopMurad/status/2131302463214903764
+Don’t trade this stuff. You will end up missing the biggest moves and will end up outperformed by a simple diamondhanded spot holder.
 
-## 2026-12-11 09:33 UTC · репост
+❤ 665 · 🔁 103 · 💬 124 · цитат 15 · просмотров 42359  
+https://x.com/MustStopMurad/status/2131702808663429594
 
-RT @erostrate6900: Day 100 of DCAing into #SPX6900 
+## 2026-12-12 13:15 UTC · пост
 
-($100 today for the 100th day)
+The coins that will do best are the ones that inspire you to persist for reasons beyond your personal enrichment.
 
-Persist Forever 💹🧲 https://t.co/XpSX5ShkhW
+❤ 721 · 🔁 121 · 💬 121 · цитат 17 · просмотров 40160  
+https://x.com/MustStopMurad/status/2131739769575227743
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 22966  
-https://x.com/MustStopMurad/status/2131321579946610995
+## 2026-12-12 15:17 UTC · пост
 
-## 2026-12-11 11:01 UTC · пост
+My view on the future of Crypto:
 
-Cult Memecoins are the most post-AGI ready assets in the entire Crypto Space.
+Purely symbolic community belief movements without any unnecessary technical utility are the future of crypto, whether you like it or not.
 
-❤ 796 · 🔁 119 · 💬 157 · цитат 18 · просмотров 44102  
-https://x.com/MustStopMurad/status/2131343705592545568
+No one is talking about this. 99.9% think what I'm saying is insanity, but it's already happening.
 
-## 2026-12-11 12:11 UTC · репост
+The
 
-RT @LilTibetanFox: 6900% in spx6900. https://t.co/NcNbJdl14X
+❤ 752 · 🔁 137 · 💬 130 · цитат 24 · просмотров 48063  
+https://x.com/MustStopMurad/status/2131770381744717977
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 2  
-https://x.com/MustStopMurad/status/2131361148788498461
+## 2026-12-12 15:56 UTC · ответ
 
-## 2026-12-11 12:56 UTC · пост
+@funcry the chances are high.
 
-https://t.co/SJVjUmF5cN
+don't think small with a single Billion.
+think tens of Trillions.
 
-❤ 518 · 🔁 115 · 💬 47 · цитат 9 · просмотров 35370  
-https://x.com/MustStopMurad/status/2131372672315785294
+spx6900
 
-## 2026-12-11 14:03 UTC · репост
+❤ 310 · 🔁 43 · 💬 13 · цитат 1 · просмотров 6350  
+https://x.com/MustStopMurad/status/2131780291232706909
 
-RT @shambholotus: Day 95
-$SPX 
+## 2026-12-12 17:34 UTC · пост
 
-SPX6900 will mark the birth of the New Earth. The collective cage of financial enslavement is about to coll…
+The market is giving you the best entries compared to the last 3 years and you are complaining?
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 22311  
-https://x.com/MustStopMurad/status/2131389445748433282
+Man the fuck up and Buy the Dip.
 
-## 2026-12-11 15:09 UTC · пост
+❤ 1153 · 🔁 153 · 💬 145 · цитат 28 · просмотров 61905  
+https://x.com/MustStopMurad/status/2131804855551348924
 
-Crypto will bottom before Stocks.
+## 2026-12-12 20:01 UTC · пост
 
-❤ 1067 · 🔁 96 · 💬 129 · цитат 7 · просмотров 45754  
-https://x.com/MustStopMurad/status/2131405989983424596
+SPX6900 is the strongest emerging community in all of crypto right now
 
-## 2026-12-11 16:13 UTC · репост
+This is a GENERATIONAL OPPORTUNITY to get involved in the most epic mission the world of Finance has ever seen.
 
-RT @Matthew_C_Beck: Still are. Primary use case. 
+❤ 671 · 🔁 134 · 💬 89 · цитат 19 · просмотров 38265  
+https://x.com/MustStopMurad/status/2131841795084493228
 
-https://t.co/KAxrya0nbZ https://t.co/STO475pmKn
+## 2026-12-13 00:38 UTC · пост
 
-❤ 0 · 🔁 43 · 💬 0 · цитат 0 · просмотров 21339  
-https://x.com/MustStopMurad/status/2131422221256241661
+The End of the Bear Market
 
-## 2026-12-11 17:14 UTC · пост
+Join our Spaces Tomorrow Sunday (Dec 13) 2pm EST / 7pm UTC
 
-In the coming Bull Run you will be tempted to lose your mind.
+Set your reminder below👇
 
-Many of you will make more money than you’ve ever seen in your life.
+ https://t.co/i0Di6mvJvq
 
-Be prepared for that.
-
-Be stoic. Be modest. Stay focused.
-
-Remember why you are here.
-
-Always Choose Peaceful Life Over Greed.
-
-❤ 2021 · 🔁 294 · 💬 215 · цитат 21 · просмотров 71433  
-https://x.com/MustStopMurad/status/2131437469526536660
-
-## 2026-12-11 19:50 UTC · пост
-
-I am *extremely bullish* on SPX6900
-
-❤ 773 · 🔁 144 · 💬 113 · цитат 26 · просмотров 39965  
-https://x.com/MustStopMurad/status/2131476746411323592
+❤ 234 · 🔁 65 · 💬 29 · цитат 2 · просмотров 22951  
+https://x.com/MustStopMurad/status/2131911617524715917
