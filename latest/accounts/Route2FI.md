@@ -1,40 +1,56 @@
-# @Route2FI — посты за 2026-12-13
+# @Route2FI — посты за 2026-12-14
 
-Всего: 5
+Всего: 7
 
-## 2026-12-12 11:26 UTC · ответ
+## 2026-12-13 14:59 UTC · цитата
 
-@petitfilo LFG
+Interesting what Vitalik describes here. 
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 120  
-https://x.com/Route2FI/status/2131712268442177905
+Anyone know how you can implement a revert transfer today? https://t.co/CkpV1G7wKv
 
-## 2026-12-12 11:39 UTC · ответ
+❤ 136 · 🔁 0 · 💬 18 · цитат 0 · просмотров 29556  
+https://x.com/Route2FI/status/2132128242337550440
 
-@petitfilo Let’s try it some time brother 🥰
+## 2026-12-13 18:12 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 111  
-https://x.com/Route2FI/status/2131715582978601292
+@A_Leutenegger 👀
 
-## 2026-12-12 15:24 UTC · ответ
+Can you revert some bad decisions India 1y ago? 😉
 
-@EthanDeFi_ but wouldn't this lead to low TVL to begin with? if people know they can't withdraw everything in one go
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 162  
+https://x.com/Route2FI/status/2132176887107494207
 
-❤ 2 · 🔁 2 · 💬 4 · цитат 0 · просмотров 672  
-https://x.com/Route2FI/status/2131772193293967432
+## 2026-12-13 18:12 UTC · ответ
 
-## 2026-12-12 15:46 UTC · ответ
+@drjasper_eth Tell me more?
 
-@EthanDeFi_ I agree with your thinking, I'm just saying many people would not deposit into a protocol in the first place if it took several days to withdraw it.
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 164  
+https://x.com/Route2FI/status/2132176950093599011
 
-❤ 2 · 🔁 2 · 💬 3 · цитат 0 · просмотров 160  
-https://x.com/Route2FI/status/2131777641979986346
+## 2026-12-13 22:33 UTC · ответ
 
-## 2026-12-12 15:51 UTC · ответ
+@A_Leutenegger 😅😌
 
-@EthanDeFi_ of course, but whales would not deposit into here in the first place.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 97  
+https://x.com/Route2FI/status/2132242533191385113
 
-3-4% in AAVE over something like this every day of the week.
+## 2026-12-13 22:33 UTC · ответ
 
-❤ 2 · 🔁 2 · 💬 3 · цитат 0 · просмотров 157  
-https://x.com/Route2FI/status/2131778876330447077
+@drjasper_eth Appreciate it!
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
+https://x.com/Route2FI/status/2132242585716724178
+
+## 2026-12-14 05:31 UTC · ответ
+
+@123skely But then you have to trust that third party service, though. But yes, could def work
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 100  
+https://x.com/Route2FI/status/2132347847421133066
+
+## 2026-12-14 07:14 UTC · ответ
+
+@123skely personally not technical enough to do that heh
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
+https://x.com/Route2FI/status/2132373762469195876

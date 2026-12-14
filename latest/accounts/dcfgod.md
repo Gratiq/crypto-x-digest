@@ -1,55 +1,41 @@
-# @dcfgod — посты за 2026-12-13
+# @dcfgod — посты за 2026-12-14
 
-Всего: 6
+Всего: 4
 
-## 2026-12-12 16:20 UTC · ответ
+## 2026-12-13 15:32 UTC · цитата
 
-You handed the keys to these people, and they aren’t responsive or doing anything in discord. Just announced a new token? 
+web3 gaming went poorly because we couldn't build good games, or took too long to ship the games that interest fizzled out
 
-We’ve tried asking them to stake eth, do buybacks to book value, etc. but none of it is happening
+but if good games become easy to build, strapping on shitcoins could make them a lot more fun / addicting 
 
-Basically everyone is -99% or whatever so what does a holder do? 
+particularly as humans run out of useful things https://t.co/uKUvKfGnjx
 
-Can’t even make proposals and vote on them
+❤ 81 · 🔁 0 · 💬 23 · цитат 1 · просмотров 6501  
+https://x.com/dcfgod/status/2132136568924311553
 
-❤ 13 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2785  
-https://x.com/dcfgod/status/2131786251019882518
+## 2026-12-13 16:17 UTC · ответ
 
-## 2026-12-12 16:21 UTC · цитата
+@capybaraonchain Ai fixes this
 
-@0mllwntrmt3 What does this demand your money back mean? https://t.co/zpgRrlyXK5
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 194  
+https://x.com/dcfgod/status/2132147896917365129
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1449  
-https://x.com/dcfgod/status/2131786412081176585
+## 2026-12-13 16:20 UTC · цитата
 
-## 2026-12-12 16:32 UTC · ответ
+For now ai is breaking everything humans wrote
 
-@0mllwntrmt3 There is plenty left in the treasury even if the product failed token holders can be fairly let out like you did with white
+But when the same ai is writing the code it will be unbreakable 
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 262  
-https://x.com/dcfgod/status/2131789281744318563
+Which will lead to the greatest web3 renaissance for defi, gaming, and everything we got scared of from smart contract exploits in the last few years
 
-## 2026-12-12 16:50 UTC · ответ
+The products https://t.co/38PQv43lpR
 
-@SSnuffalupagus @0mllwntrmt3 😭😭😭
+❤ 58 · 🔁 4 · 💬 11 · цитат 2 · просмотров 5561  
+https://x.com/dcfgod/status/2132148639082709082
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 125  
-https://x.com/dcfgod/status/2131793717048856845
+## 2026-12-13 21:34 UTC · пост
 
-## 2026-12-12 20:51 UTC · цитата
+Yeah have the tech bros thought about this?!!!! https://t.co/0YsMn5I6yc
 
-Can someone explain how this would work 
-
-If you have a bank account and someone malicious gets in and wires your money away
-
-Even if the bank can’t “reverse” it… the recipient is another bank account with kyc or whatever so you know who stole it https://t.co/MvwLKm64Oq
-
-❤ 175 · 🔁 0 · 💬 38 · цитат 2 · просмотров 26135  
-https://x.com/dcfgod/status/2131854508993200386
-
-## 2026-12-12 21:00 UTC · ответ
-
-@avi_eisen It’s always gotta touch crypto eh 😞
-
-❤ 13 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3009  
-https://x.com/dcfgod/status/2131856748944531753
+❤ 26 · 🔁 0 · 💬 8 · цитат 0 · просмотров 6034  
+https://x.com/dcfgod/status/2132227797536153957

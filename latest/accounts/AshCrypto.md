@@ -1,177 +1,105 @@
-# @AshCrypto — посты за 2026-12-13
+# @AshCrypto — посты за 2026-12-14
 
-Всего: 15
+Всего: 12
 
-## 2026-12-12 08:06 UTC · пост
+## 2026-12-13 08:30 UTC · пост
 
-16 years ago today, Satoshi Nakamoto made his last post on the Bitcoin forum.
+FOR THE FIRST TIME IN HISTORY:
 
-$BTC was trading at just $0.22 back then.
+Bitcoin Fear &amp; Greed Index has stayed below 10 in Extreme Fear for 10 straight days.
 
-Since then, Bitcoin has gone through 4 halvings, become legal tender in El Salvador, got US spot ETFs, a Strategic Bitcoin Reserve and hit an ATH of $126,000 in October 2025.
+Last time we came close was June 2022 when $BTC was near $17,500 which was one of the greatest buying opportunities ever.
 
-Today, it's a $1.72 TRILLION asset and all of this without its creator.
+Retail is panic selling at the bottom https://t.co/0SqBvIaenk
 
-And the story is far from over.
+❤ 776 · 🔁 94 · 💬 172 · цитат 15 · просмотров 83141  
+https://x.com/AshCrypto/status/2132030442534793253
 
-❤ 37 · 🔁 2 · 💬 7 · цитат 1 · просмотров 42437  
-https://x.com/AshCrypto/status/2131661915005026464
+## 2026-12-13 10:24 UTC · пост
 
-## 2026-12-12 08:10 UTC · пост
+THIS IS MASSIVE
 
-16 years ago today, Satoshi Nakamoto made his last post on the Bitcoin forum.
+Large whales have bought 125K BTC worth $6 Billion this month.
 
-$BTC was trading at just $0.22 back then.
+They sold the greed last year and are now buying the fear. https://t.co/U6teGDOaAw
 
-Since then, Bitcoin has gone through 4 halvings, become legal tender in El Salvador, got US spot ETFs, a Strategic Bitcoin Reserve and hit an ATH of $126,000 in October 2025.
+❤ 1523 · 🔁 176 · 💬 137 · цитат 14 · просмотров 94771  
+https://x.com/AshCrypto/status/2132059008421007484
 
-Today, it's a billion-dollar asset and all of this without its creator.
+## 2026-12-13 11:55 UTC · пост
 
-And the story is far from over.
+Someone opened a $95.6 Million BTC long with 40x leverage.
 
-❤ 1607 · 🔁 170 · 💬 133 · цитат 22 · просмотров 133775  
-https://x.com/AshCrypto/status/2131662858618388983
+He is now $820 away from getting wiped out. https://t.co/f9UItbf0SJ
 
-## 2026-12-12 10:10 UTC · пост
+❤ 1393 · 🔁 94 · 💬 180 · цитат 17 · просмотров 148052  
+https://x.com/AshCrypto/status/2132082028690432212
 
-DECEMBER COULD MARK THE END OF BITCOIN'S BEAR MARKET.
+## 2026-12-13 13:07 UTC · пост
 
-A thread 🧵👇
+Bitcoin dies every 4 years and then revives. https://t.co/ugf62XBxNE
 
-❤ 1807 · 🔁 88 · 💬 102 · цитат 7 · просмотров 149886  
-https://x.com/AshCrypto/status/2131693141824831847
+❤ 1130 · 🔁 102 · 💬 92 · цитат 12 · просмотров 75147  
+https://x.com/AshCrypto/status/2132100089812500752
 
-## 2026-12-12 10:10 UTC · ответ
+## 2026-12-13 13:13 UTC · пост
 
-2/ The amount of fear in the market right now is insane.
+🇺🇸 Saylor hints at buying more Bitcoin. https://t.co/3fzwWyGJUc
 
-- Over 12M BTC are held at a loss.
-- RSI has been oversold for 18 days.
-- Fear &amp; Greed Index hit 1.
+❤ 1589 · 🔁 118 · 💬 90 · цитат 4 · просмотров 78439  
+https://x.com/AshCrypto/status/2132101687850704931
 
-Glassnode's realized loss data is also reaching levels seen near previous bear market bottoms. https://t.co/DAvgAol3qt
+## 2026-12-13 14:09 UTC · пост
 
-❤ 47 · 🔁 1 · 💬 1 · цитат 1 · просмотров 5074  
-https://x.com/AshCrypto/status/2131693146128138558
+BREAKING: Vitalik says he will not sell his $ETH even if an AI security collapse wipes out 90% of his net worth. https://t.co/J3Keio7ThE
 
-## 2026-12-12 10:10 UTC · ответ
+❤ 1637 · 🔁 96 · 💬 113 · цитат 25 · просмотров 100400  
+https://x.com/AshCrypto/status/2132115746842874084
 
-1/ Bitcoin has already crashed over 60% from its Oct 2025 peak, and even institutions are selling heavily.
+## 2026-12-13 15:02 UTC · пост
 
-- Bitcoin ETFs saw $6.2 billion in outflows in Nov.
-- Open interest has dropped 40%.
-- Miners are selling BTC as mining costs exceed Bitcoin's price. https://t.co/TdeMCYfQtr
+Banks get hacked. Governments get hacked. Billion-dollar tech companies get hacked.
 
-❤ 73 · 🔁 3 · 💬 3 · цитат 0 · просмотров 8986  
-https://x.com/AshCrypto/status/2131693143984910430
+All of them spend heavily on cybersecurity.
 
-## 2026-12-12 10:10 UTC · ответ
+Meanwhile, Bitcoin has been running without a central authority since 2009.
 
-4/ But Dec could still be a difficult month for Bitcoin.
+And yet, Bitcoin is considered unsafe.
 
-Stablecoin supply has dropped nearly $11B in just four weeks, signaling potential liquidity leaving the crypto market.
+❤ 1923 · 🔁 202 · 💬 139 · цитат 13 · просмотров 93910  
+https://x.com/AshCrypto/status/2132128968526725586
 
-The Fed signalling more rate hikes could put further pressure on BTC. https://t.co/WBsYgaoevL
+## 2026-12-13 17:13 UTC · пост
 
-❤ 34 · 🔁 0 · 💬 1 · цитат 0 · просмотров 13895  
-https://x.com/AshCrypto/status/2131693150746079484
+Bitcoin is about to close green for the first time in 9 weeks. https://t.co/0PvU5xpsNR
 
-## 2026-12-12 10:10 UTC · ответ
+❤ 2669 · 🔁 238 · 💬 245 · цитат 39 · просмотров 131225  
+https://x.com/AshCrypto/status/2132161958736756746
 
-3/ BTC is trading near $47K, below its realized price and electrical cost of around $51K.
+## 2026-12-13 19:01 UTC · ответ
 
-Historically, Bitcoin trading below its realized price has been a sign that we're getting closer to a bear market bottom.
+@BullTheoryio Damn
 
-❤ 39 · 🔁 1 · 💬 1 · цитат 0 · просмотров 3864  
-https://x.com/AshCrypto/status/2131693148443390220
+❤ 20 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4750  
+https://x.com/AshCrypto/status/2132189247893598715
 
-## 2026-12-12 10:10 UTC · ответ
+## 2026-12-13 20:36 UTC · пост
 
-5/ CONCLUSION
+Do not ignore this. Do not underestimate it. Yes, I was briefed on something. Yes, it’s a big deal. No, I can’t give you all the details yet. But it is urgent to accumulate Bitcoin as the bear market is about to end.
 
-Bitcoin holders have already taken massive losses, leverage has been wiped out, and fear is close to its highest levels.
+❤ 1402 · 🔁 92 · 💬 195 · цитат 8 · просмотров 125385  
+https://x.com/AshCrypto/status/2132213188942819548
 
-I don't think catching the exact bottom matters that much.
+## 2026-12-14 06:06 UTC · пост
 
-But for anyone looking at the next 2-3 years, December could turn out to be a very
+BREAKING: Bitcoin just printed its first green weekly close in 10 weeks. https://t.co/mHcmntv8qG
 
-❤ 64 · 🔁 2 · 💬 4 · цитат 1 · просмотров 11666  
-https://x.com/AshCrypto/status/2131693154784948533
+❤ 842 · 🔁 57 · 💬 112 · цитат 15 · просмотров 51617  
+https://x.com/AshCrypto/status/2132356539507708096
 
-## 2026-12-12 11:22 UTC · пост
+## 2026-12-14 07:20 UTC · пост
 
-Quantum FUD = dump
-Quantum FUD over = dump
-Inflation up = dump
-Inflation down = dump
-Good economic data = dump
-Bad economic data = dump
-Bullish news = dump
-Bearish news = dump
-Institutions buying = dump
-Institutions selling = dump
-Weekend = dump
-No news = dump
+🇺🇸 The Fed will inject $7,000,000,000 into the economy this week. https://t.co/8lfvW30QZU
 
-Worst bear market
-
-❤ 922 · 🔁 104 · 💬 187 · цитат 15 · просмотров 83761  
-https://x.com/AshCrypto/status/2131711163633107321
-
-## 2026-12-12 14:18 UTC · пост
-
-If we get this by Christmas, Santa is real. https://t.co/d8GGCkLXuf
-
-❤ 1612 · 🔁 131 · 💬 169 · цитат 13 · просмотров 92272  
-https://x.com/AshCrypto/status/2131755490589962461
-
-## 2026-12-12 14:29 UTC · пост
-
-Low liquidity weekend pump is here. https://t.co/KWhXxPTref
-
-❤ 2149 · 🔁 160 · 💬 140 · цитат 10 · просмотров 109745  
-https://x.com/AshCrypto/status/2131758273879781422
-
-## 2026-12-12 16:28 UTC · пост
-
-Bitcoin's bear market crashes get smaller every single cycle.
-
-Do you think -67% is the bottom this time? https://t.co/Wsr258VNMu
-
-❤ 1767 · 🔁 252 · 💬 202 · цитат 26 · просмотров 100708  
-https://x.com/AshCrypto/status/2131788377636909450
-
-## 2026-12-12 18:36 UTC · пост
-
-You have to risk $100 to make your first $1,000.
-
-You have to risk thousands to make millions.
-
-You have to risk millions to make billions.
-
-The journey to becoming a billionaire starts with your first $100.
-
-Find a way to make that first $100 and start investing.
-
-❤ 774 · 🔁 72 · 💬 124 · цитат 12 · просмотров 73158  
-https://x.com/AshCrypto/status/2131820477949915316
-
-## 2026-12-12 21:57 UTC · пост
-
-🇺🇸 President Trump: 
-
-“I only cared about one thing, would we be number one in crypto.” https://t.co/s2z0neIIGr
-
-❤ 1824 · 🔁 179 · 💬 199 · цитат 35 · просмотров 124645  
-https://x.com/AshCrypto/status/2131871147234898166
-
-## 2026-12-13 03:18 UTC · пост
-
-🚨BREAKING🚨
-
-BlackRock and other ETFs bought $570.9 million worth of Bitcoin this week.
-
-First weekly inflows in 7 weeks. https://t.co/kfjaMlXow5
-
-❤ 909 · 🔁 89 · 💬 103 · цитат 21 · просмотров 54785  
-https://x.com/AshCrypto/status/2131951895090810996
+❤ 172 · 🔁 15 · 💬 25 · цитат 0 · просмотров 27387  
+https://x.com/AshCrypto/status/2132375106349678928

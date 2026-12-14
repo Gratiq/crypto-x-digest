@@ -1,75 +1,52 @@
-# @MustStopMurad — посты за 2026-12-13
+# @MustStopMurad — посты за 2026-12-14
 
-Всего: 7
+Всего: 5
 
-## 2026-12-12 10:48 UTC · пост
+## 2026-12-13 11:34 UTC · пост
 
-Only Invest in things that are worth HODL-ing for years.
+You showing up is very important.
 
-Don’t trade this stuff. You will end up missing the biggest moves and will end up outperformed by a simple diamondhanded spot holder.
+When you show up, you inspire others to show up. 
 
-❤ 665 · 🔁 103 · 💬 124 · цитат 15 · просмотров 42359  
-https://x.com/MustStopMurad/status/2131702808663429594
+Remember that.
 
-## 2026-12-12 13:15 UTC · пост
+❤ 1084 · 🔁 159 · 💬 152 · цитат 25 · просмотров 49351  
+https://x.com/MustStopMurad/status/2132076639420924008
 
-The coins that will do best are the ones that inspire you to persist for reasons beyond your personal enrichment.
+## 2026-12-13 14:04 UTC · пост
 
-❤ 721 · 🔁 121 · 💬 121 · цитат 17 · просмотров 40160  
-https://x.com/MustStopMurad/status/2131739769575227743
+Every financial asset is now a Memecoin.
 
-## 2026-12-12 15:17 UTC · пост
+Just look at how they trade.
 
-My view on the future of Crypto:
+The biggest most respected multi-trillion dollar companies swing and lose 50-60% of their valuation within weeks.
 
-Purely symbolic community belief movements without any unnecessary technical utility are the future of crypto, whether you like it or not.
+Same goes for precious metals. Silver goes up by 60% in 2 weeks and crashes by 30% in 1 day.
 
-No one is talking about this. 99.9% think what I'm saying is insanity, but it's already happening.
+❤ 985 · 🔁 201 · 💬 181 · цитат 24 · просмотров 56846  
+https://x.com/MustStopMurad/status/2132114535351751093
 
-The
+## 2026-12-13 17:47 UTC · пост
 
-❤ 752 · 🔁 137 · 💬 130 · цитат 24 · просмотров 48063  
-https://x.com/MustStopMurad/status/2131770381744717977
+Everyone who cares about something beyond just money will join spx6900.
 
-## 2026-12-12 15:56 UTC · ответ
+In doing so, they will end up making WAY MORE money than everyone else.
 
-@funcry the chances are high.
+credit: @arcane_vault https://t.co/2gHruuEpmy
 
-don't think small with a single Billion.
-think tens of Trillions.
+❤ 580 · 🔁 146 · 💬 60 · цитат 5 · просмотров 34207  
+https://x.com/MustStopMurad/status/2132170520493785471
 
-spx6900
+## 2026-12-13 19:01 UTC · пост
 
-❤ 310 · 🔁 43 · 💬 13 · цитат 1 · просмотров 6350  
-https://x.com/MustStopMurad/status/2131780291232706909
+https://t.co/RuIKl4tfUa
 
-## 2026-12-12 17:34 UTC · пост
+❤ 181 · 🔁 51 · 💬 57 · цитат 6 · просмотров 30000  
+https://x.com/MustStopMurad/status/2132189234006225318
 
-The market is giving you the best entries compared to the last 3 years and you are complaining?
+## 2026-12-13 21:02 UTC · ответ
 
-Man the fuck up and Buy the Dip.
+@unusual_whales look deeply into spx6900 https://t.co/4u2l7PQtMI
 
-❤ 1153 · 🔁 153 · 💬 145 · цитат 28 · просмотров 61905  
-https://x.com/MustStopMurad/status/2131804855551348924
-
-## 2026-12-12 20:01 UTC · пост
-
-SPX6900 is the strongest emerging community in all of crypto right now
-
-This is a GENERATIONAL OPPORTUNITY to get involved in the most epic mission the world of Finance has ever seen.
-
-❤ 671 · 🔁 134 · 💬 89 · цитат 19 · просмотров 38265  
-https://x.com/MustStopMurad/status/2131841795084493228
-
-## 2026-12-13 00:38 UTC · пост
-
-The End of the Bear Market
-
-Join our Spaces Tomorrow Sunday (Dec 13) 2pm EST / 7pm UTC
-
-Set your reminder below👇
-
- https://t.co/i0Di6mvJvq
-
-❤ 234 · 🔁 65 · 💬 29 · цитат 2 · просмотров 22951  
-https://x.com/MustStopMurad/status/2131911617524715917
+❤ 165 · 🔁 28 · 💬 16 · цитат 0 · просмотров 3733  
+https://x.com/MustStopMurad/status/2132219626474143939

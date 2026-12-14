@@ -1,169 +1,95 @@
-# @0xSammy — посты за 2026-12-13
+# @0xSammy — посты за 2026-12-14
 
-Всего: 18
+Всего: 12
 
-## 2026-12-12 08:36 UTC · цитата
+## 2026-12-13 10:39 UTC · цитата
 
-“Team no longer needed"
+I’m an advocate for crypto rails, but building better ones means understanding tradfi’s strengths AND its flaws
 
-That's Const on Affine (SN120) this week, and I think it's the most interesting tokenomics change on Bittensor right now
+Two unnamed fintech hacks tell us very little about the relative security of onchain &amp; traditional finance
 
-As of Wednesday, miners have to submit their model together with the GPU credits (Gamma from Lium, SN51) the validator needs to evaluate it
+By Rob’s account, the fintechs’ systems were compromised, https://t.co/JPS2jPaWoj https://t.co/iq7XaTtEIv
 
-The owner's 13% cut of emissions dropped to 0%. And instead of going to miners or validators, that 13% now gets burnedd
+❤ 30 · 🔁 2 · 💬 4 · цитат 0 · просмотров 5510  
+https://x.com/0xSammy/status/2132062951930535945
 
-So miners pay for their own exams, and nobody in the middle takes a cut… disintermediation at its finest
+## 2026-12-13 10:40 UTC · ответ
 
-The owner take is basically a subnet's management fee. Normally owners keep 18% of new alpha, and right now they're pricing it in opposite directions
+@newlightvisuals @OGDfarmer https://t.co/gWxHnkY6T7
 
-Synth (SN50) went from 18% to 0% last week, around when Const took over running it, and miners and validators jumped from 41% to 50% each
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 156  
+https://x.com/0xSammy/status/2132063055383339334
 
-Affine went from 13% to 0% & burns it
+## 2026-12-13 23:48 UTC · ответ
 
-Almanac (SN41) went the other way, from 10% to 15%
+@punk9059 😂 gotta be doing something right to get that response
 
-Zero isn't automatically bullish though. A team that takes nothing still has to get paid from somewhere. Affine can afford it because the eval loop doesn't need humans anymore. Most subnets can't say that yet
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 316  
+https://x.com/0xSammy/status/2132261349514149977
 
-So the question I'd put to every subnet owner: what does your 18% buy that miners and validators can't do themselves?
+## 2026-12-14 00:46 UTC · цитата
 
-If the answer is "not much anymore", expect more subnets to follow Affine. If it's "a lot", fair enough, but demonstrate what that is
+Can you read what it says?
 
-Feels like fee compression is coming to decentralised AI, same as it did to asset management
+Yes? Pause it, then tell me what it says. https://t.co/N7QBC3ZsZx https://t.co/tvZPs0VITC
 
-Want to know more about the position of the TAO eco? Check the latest Khala “State of Bittensor” report below
+❤ 25 · 🔁 0 · 💬 9 · цитат 0 · просмотров 6037  
+https://x.com/0xSammy/status/2132276064391241994
 
-❤ 47 · 🔁 5 · 💬 5 · цитат 3 · просмотров 7344  
-https://x.com/0xSammy/status/2131669522717233344
+## 2026-12-14 00:49 UTC · ответ
 
-## 2026-12-12 08:36 UTC · ответ
+@DAHHEADBOY Close
 
-@ayzndel Agreed
+We have a color seer
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 171  
-https://x.com/0xSammy/status/2131669629290361113
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 181  
+https://x.com/0xSammy/status/2132276731595960375
 
-## 2026-12-12 08:38 UTC · ответ
+## 2026-12-14 00:58 UTC · ответ
 
-@dtrain22k 🎯
+@Zagosh There’s a certain irony in that I can’t see any words in the visual 😅
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 242  
-https://x.com/0xSammy/status/2131669992622231896
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 161  
+https://x.com/0xSammy/status/2132279148814942698
 
-## 2026-12-12 09:13 UTC · ответ
+## 2026-12-14 07:07 UTC · ответ
 
-@suggestionii Automation at its finest
+@gogotalks I can’t even read this one 😂
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
-https://x.com/0xSammy/status/2131678914497982961
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
+https://x.com/0xSammy/status/2132371783340933528
 
-## 2026-12-12 09:17 UTC · ответ
+## 2026-12-14 07:07 UTC · ответ
 
-@JonJonBelloo Sheesh, they gonna provide physical security services as the compensation?
+@kirkdesoto I wish
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 227  
-https://x.com/0xSammy/status/2131679832312578152
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
+https://x.com/0xSammy/status/2132371810574291262
 
-## 2026-12-12 09:18 UTC · ответ
+## 2026-12-14 07:07 UTC · ответ
 
-@osf_rekt It’s wild
+@Yap452 Close but no cigar
 
-I’m burning tokens no end leveraging it for every aspect of my life 
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
+https://x.com/0xSammy/status/2132371845513134463
 
-Concerning how dependant we are becoming on these frontier models
+## 2026-12-14 07:07 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 375  
-https://x.com/0xSammy/status/2131680195077898636
+@esanfarmgirl The trolling of those that cannot see colors continues
 
-## 2026-12-12 09:20 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
+https://x.com/0xSammy/status/2132371948541719038
 
-@GrindingPoet 😅
+## 2026-12-14 07:07 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 193  
-https://x.com/0xSammy/status/2131680497508225270
+@TaishiroGames14 Damn Daniel, you can see. Got one up on me
 
-## 2026-12-12 09:20 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
+https://x.com/0xSammy/status/2132372003982049344
 
-@OGDfarmer Mint this as an open edition for the lads
+## 2026-12-14 07:08 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 394  
-https://x.com/0xSammy/status/2131680579150045659
+@kuroqnt There is no Claude code mascot 🙃
 
-## 2026-12-12 09:21 UTC · ответ
-
-@sayinshallah Investing at 49k likes
-
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 812  
-https://x.com/0xSammy/status/2131680757282214271
-
-## 2026-12-12 09:23 UTC · цитата
-
-Invest in the infrastructure that enables agentic tokenmaxxing
-
-Which companies/protocols are your top picks? https://t.co/wYsbsGu1h2
-
-❤ 51 · 🔁 2 · 💬 19 · цитат 0 · просмотров 8213  
-https://x.com/0xSammy/status/2131681311249011070
-
-## 2026-12-12 09:33 UTC · ответ
-
-@CiaranzX @AskSurplus 🙂
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 368  
-https://x.com/0xSammy/status/2131683888925942231
-
-## 2026-12-12 09:45 UTC · ответ
-
-@dabit3 Smart
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 491  
-https://x.com/0xSammy/status/2131686810950729875
-
-## 2026-12-12 09:46 UTC · ответ
-
-@SadAlbert10 @MaxSebti could score essentially moving to this also in real time?
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1004  
-https://x.com/0xSammy/status/2131687120246874134
-
-## 2026-12-12 10:55 UTC · ответ
-
-@benroy I’d agree with this
-
-Education systems should be teaching agency and transferable skills rather than vocational stuff that can be assumed by robots or AI
-
-teach a man to fish with the FisherRod3000 and he’ll feed a villa into perpetuity
-
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 399  
-https://x.com/0xSammy/status/2131704473856655493
-
-## 2026-12-12 15:11 UTC · ответ
-
-@sayinshallah My bad 😅
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 171  
-https://x.com/0xSammy/status/2131768797434703921
-
-## 2026-12-12 15:11 UTC · ответ
-
-@inversebrah Top is in
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 321  
-https://x.com/0xSammy/status/2131768997289107749
-
-## 2026-12-12 22:35 UTC · ответ
-
-Need to completely revamp traditional syllabus
-
-We are taught to think a certain way, it’s almost embracing kids distinct learning patterns but would need more 1:1 tutoring and unfortunately we don’t (currently) have the resources
-
-Maybe 1:1 AI tutors are better that identify their own unique learning systems and lean into that - bespoke tuition at a fraction of the cost
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
-https://x.com/0xSammy/status/2131880541083312207
-
-## 2026-12-12 22:38 UTC · ответ
-
-@Kalshi More than Bitcoin 😭
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 364  
-https://x.com/0xSammy/status/2131881364421259708
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
+https://x.com/0xSammy/status/2132372103169212897

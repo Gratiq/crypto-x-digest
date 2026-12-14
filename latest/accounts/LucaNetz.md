@@ -1,31 +1,17 @@
-# @LucaNetz — посты за 2026-12-13
+# @LucaNetz — посты за 2026-12-14
 
-Всего: 4
+Всего: 2
 
-## 2026-12-12 16:09 UTC · ответ
+## 2026-12-13 19:23 UTC · ответ
 
-@divinefallacy @pudgypenguins @mrdubaiweb3 🔥🔥
+@GrantYun2 @vibes_tcg @Ocapgames @PSAcard Epic
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 430  
-https://x.com/LucaNetz/status/2131783503477887451
+❤ 6 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1323  
+https://x.com/LucaNetz/status/2132194813625672116
 
-## 2026-12-12 20:20 UTC · цитата
+## 2026-12-13 19:24 UTC · пост
 
-🔥 https://t.co/05nc69AjxV
+Pudgy Christmas toy drive https://t.co/xvB4hRJuoG
 
-❤ 91 · 🔁 1 · 💬 11 · цитат 0 · просмотров 6031  
-https://x.com/LucaNetz/status/2131846565710975262
-
-## 2026-12-12 20:20 UTC · цитата
-
-👀 https://t.co/Us6IyqV24E
-
-❤ 151 · 🔁 11 · 💬 18 · цитат 0 · просмотров 7562  
-https://x.com/LucaNetz/status/2131846600427536669
-
-## 2026-12-12 20:20 UTC · ответ
-
-@7warlords @vibes_tcg 🤝
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 396  
-https://x.com/LucaNetz/status/2131846678730654185
+❤ 283 · 🔁 32 · 💬 40 · цитат 1 · просмотров 10263  
+https://x.com/LucaNetz/status/2132195047277789315

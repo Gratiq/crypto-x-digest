@@ -1,10 +1,10 @@
-# @arthur0x — посты за 2026-12-13
+# @arthur0x — посты за 2026-12-14
 
 Всего: 1
 
-## 2026-12-12 15:01 UTC · пост
+## 2026-12-13 08:38 UTC · пост
 
-Asia maxxing with @thedaoofwei @DegenPing @0xTack https://t.co/RoNfNzBnc9
+Globalization peaked in 2010s
 
-❤ 51 · 🔁 0 · 💬 8 · цитат 1 · просмотров 8232  
-https://x.com/arthur0x/status/2131766389451157840
+❤ 41 · 🔁 1 · 💬 6 · цитат 0 · просмотров 7621  
+https://x.com/arthur0x/status/2132032511241081182

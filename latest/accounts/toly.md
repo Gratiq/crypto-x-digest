@@ -1,178 +1,98 @@
-# @toly — посты за 2026-12-13
+# @toly — посты за 2026-12-14
 
-Всего: 23
+Всего: 13
 
-## 2026-12-12 10:54 UTC · ответ
+## 2026-12-13 13:19 UTC · пост
 
-@JeffreyHenryy 🦞🦞🦞
+Each field has 10-100x less ai progress than the one to its right.  And all the p(doom) is progress on the left half. https://t.co/0brvySdh7b
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2136  
-https://x.com/toly/status/2131704206021255212
+❤ 111 · 🔁 8 · 💬 3 · цитат 4 · просмотров 34307  
+https://x.com/toly/status/2132103133145006213
 
-## 2026-12-12 11:42 UTC · ответ
+## 2026-12-13 13:23 UTC · ответ
 
-@fd_ripatel 🐐🐐🐐
+@danrobinson They are drunk
 
-❤ 7 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2430  
-https://x.com/toly/status/2131716253261897956
+❤ 17 · 🔁 0 · 💬 6 · цитат 0 · просмотров 4028  
+https://x.com/toly/status/2132104091904176350
 
-## 2026-12-12 13:10 UTC · цитата
+## 2026-12-13 13:27 UTC · ответ
 
-🐐🐐🐐 https://t.co/xbA9nRBYwl
+@RepThomasMassie Put qwen4 into the congressional record
 
-❤ 44 · 🔁 5 · 💬 0 · цитат 1 · просмотров 30544  
-https://x.com/toly/status/2131738392417497456
+❤ 25 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3437  
+https://x.com/toly/status/2132105051879682101
 
-## 2026-12-12 14:00 UTC · ответ
+## 2026-12-13 13:43 UTC · ответ
 
-@zachxbt @smellypinappl92 @hylo_so I can yell at some people.  Tag @jacobvcreech
+@ganjathang No, it moves at 1/100th of the speed.
 
-❤ 97 · 🔁 1 · 💬 12 · цитат 6 · просмотров 15155  
-https://x.com/toly/status/2131751073702666715
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2323  
+https://x.com/toly/status/2132109071096639764
 
-## 2026-12-12 14:07 UTC · ответ
+## 2026-12-13 13:52 UTC · цитата
 
-@Copenhagen0x What’s cool is that reward dilution can’t impact user funds or any funds really.  Just rewards for that epoch.
+Tell your ai to only take actions that are proven in lean to be safe, and tell it to monitor and exit if there is an anomaly. https://t.co/z9w4irRZOT
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2106  
-https://x.com/toly/status/2131752811218292967
+❤ 192 · 🔁 19 · 💬 3 · цитат 4 · просмотров 38889  
+https://x.com/toly/status/2132111502501204333
 
-## 2026-12-12 14:34 UTC · ответ
+## 2026-12-13 13:53 UTC · ответ
 
-@ercwl @gladstein Ample historical evidence of p(Orwell) zero for p(doom), rationally we should give up p(Orwell) for p(doom)
+@HadickM In USA?
 
-❤ 6 · 🔁 0 · 💬 7 · цитат 1 · просмотров 2521  
-https://x.com/toly/status/2131759537371927020
+❤ 21 · 🔁 0 · 💬 5 · цитат 0 · просмотров 9028  
+https://x.com/toly/status/2132111670168396081
 
-## 2026-12-12 14:35 UTC · пост
+## 2026-12-13 14:03 UTC · цитата
 
-Those who would sacrifice p(orwell) for p(doom), will maximize both p(orwell) and p(doom)
+Let’s see it build kdb+ https://t.co/JODuE8VAjK
 
-❤ 121 · 🔁 15 · 💬 0 · цитат 5 · просмотров 47284  
-https://x.com/toly/status/2131759775897764284
+❤ 17 · 🔁 6 · 💬 0 · цитат 0 · просмотров 19464  
+https://x.com/toly/status/2132114268829233573
 
-## 2026-12-12 15:18 UTC · цитата
+## 2026-12-13 14:10 UTC · цитата
 
-👑👑👑 https://t.co/dl7p4Ih5Va
+💯
 
-❤ 68 · 🔁 8 · 💬 0 · цитат 0 · просмотров 23484  
-https://x.com/toly/status/2131770652101349764
+You don’t need mutability for reversibility either.  My clankers proved all the percolator code works over token22 as well as spl-token. 
 
-## 2026-12-12 15:37 UTC · ответ
+So you can ship immutable protocols and have an escape hatch with fine grained controls with your own token22 instance.  All with is immutable code with isolated privileges.
 
-@ercwl @gladstein Empower individuals to defend their own property.  Then p(doom) becomes 0.  
+❤ 102 · 🔁 13 · 💬 2 · цитат 5 · просмотров 31714  
+https://x.com/toly/status/2132115903269773543
 
-Worried about pathogens? Use ai to build your own personal real time pathogen identifier.  Your own filters and mitigation system.  Etc…
+## 2026-12-13 20:01 UTC · цитата
 
-p(doom) = (1-p(defend))^(num(defenders)) = 0
+🧠🧠🧠 https://t.co/b1GKwsBcZ7
 
-The state will
+❤ 111 · 🔁 10 · 💬 28 · цитат 0 · просмотров 36632  
+https://x.com/toly/status/2132204163090296919
 
-❤ 6 · 🔁 2 · 💬 2 · цитат 2 · просмотров 2223  
-https://x.com/toly/status/2131775333154353220
+## 2026-12-14 01:34 UTC · цитата
 
-## 2026-12-12 16:33 UTC · ответ
+16/17 in the playoffs 🐐🐐🐐 https://t.co/no2ZLR37SR
 
-@ercwl @gladstein The state already makes it illegal to make bioweapons.
+❤ 61 · 🔁 2 · 💬 23 · цитат 1 · просмотров 34875  
+https://x.com/toly/status/2132288111019467039
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1953  
-https://x.com/toly/status/2131789584799555742
+## 2026-12-14 03:44 UTC · цитата
 
-## 2026-12-12 16:44 UTC · ответ
+Provable farms https://t.co/yenUZICZcp
 
-@_prestwich @ercwl @gladstein No big ai lab is going to release the bioweapons model, Chinese or American or even Iranian.  It would be stupid af, without any additional laws.   
+❤ 56 · 🔁 5 · 💬 19 · цитат 3 · просмотров 17980  
+https://x.com/toly/status/2132320887781335134
 
-A bunch of open source nerds are not going to build one that works even if they tried.  So it’s moot.  If it was easy to just hack
+## 2026-12-14 05:25 UTC · цитата
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1821  
-https://x.com/toly/status/2131792195548221889
+🐐🐐🐐 https://t.co/pbr21mikqU
 
-## 2026-12-12 17:30 UTC · цитата
+❤ 57 · 🔁 6 · 💬 9 · цитат 4 · просмотров 15070  
+https://x.com/toly/status/2132346103924404463
 
-Fed is gonna make us grind for the next 18 months no matter what.  Might as well focus on quality. 
+## 2026-12-14 05:25 UTC · цитата
 
-AI is already 100x better engineer than me, and better at writing and verifying proofs.  I think the future of defi is literally Claude or whatever agent you use as the defi https://t.co/hmz06S9D4W
+🐐🐐🐐 https://t.co/Pw9ppQ0HN8
 
-❤ 125 · 🔁 10 · 💬 2 · цитат 4 · просмотров 27839  
-https://x.com/toly/status/2131803963033014629
-
-## 2026-12-12 17:35 UTC · ответ
-
-https://t.co/dQa9JbDUUM
-
-❤ 5 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2849  
-https://x.com/toly/status/2131805190152167768
-
-## 2026-12-12 17:38 UTC · пост
-
-This would have been a pipe dream without ai, or two years of starring at two monitors with 8 vim windows.  
-
-But it’s happily grinding at fully proving that the elf bytecode output is sealed by all the program proofs.  
-
-https://t.co/9DZQ8DogRa
-
-❤ 77 · 🔁 4 · 💬 0 · цитат 2 · просмотров 21704  
-https://x.com/toly/status/2131805808912634099
-
-## 2026-12-12 17:39 UTC · цитата
-
-Based professor https://t.co/BrR9GmIykF
-
-❤ 38 · 🔁 2 · 💬 1 · цитат 1 · просмотров 26337  
-https://x.com/toly/status/2131806167794065611
-
-## 2026-12-12 19:43 UTC · ответ
-
-@trentdotsol 3rd amendment in shambles
-
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2677  
-https://x.com/toly/status/2131837489031884930
-
-## 2026-12-12 23:26 UTC · ответ
-
-@Copenhagen0x That’s a good one
-
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1529  
-https://x.com/toly/status/2131893479219548533
-
-## 2026-12-12 23:27 UTC · цитата
-
-👑👑👑 https://t.co/Nw7xpFlb2N
-
-❤ 47 · 🔁 7 · 💬 0 · цитат 2 · просмотров 20929  
-https://x.com/toly/status/2131893817880334495
-
-## 2026-12-13 00:21 UTC · цитата
-
-🐐🐐🐐 https://t.co/IZCsBWGsVz
-
-❤ 63 · 🔁 6 · 💬 0 · цитат 1 · просмотров 20842  
-https://x.com/toly/status/2131907382527828367
-
-## 2026-12-13 00:58 UTC · цитата
-
-🤯🤯🤯 https://t.co/8BysNX677V
-
-❤ 36 · 🔁 3 · 💬 0 · цитат 1 · просмотров 25108  
-https://x.com/toly/status/2131916631706423502
-
-## 2026-12-13 01:01 UTC · ответ
-
-@Copenhagen0x No live hacks.
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1378  
-https://x.com/toly/status/2131917377126445470
-
-## 2026-12-13 02:00 UTC · цитата
-
-🐐🐐🐐 https://t.co/1pdHnLNCuN
-
-❤ 80 · 🔁 14 · 💬 0 · цитат 2 · просмотров 8689  
-https://x.com/toly/status/2131932187884912757
-
-## 2026-12-13 03:20 UTC · ответ
-
-@ercwl Falcon is still cool. Lattices didn’t break yet
-
-❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1595  
-https://x.com/toly/status/2131952413779411344
+❤ 27 · 🔁 1 · 💬 10 · цитат 1 · просмотров 7315  
+https://x.com/toly/status/2132346205284041004

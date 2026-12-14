@@ -1,235 +1,321 @@
-# @Fiskantes — посты за 2026-12-13
+# @Fiskantes — посты за 2026-12-14
 
-Всего: 28
+Всего: 30
 
-## 2026-12-12 09:13 UTC · цитата
+## 2026-12-13 09:27 UTC · ответ
 
-Imagine seeing this and shorting ANT https://t.co/hdkFtK1GVT
+If you are investing in frontier early stage stuff, most of your theses will turn out to be wrong
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1262  
-https://x.com/Fiskantes/status/2131678848139825639
+There is a long list of theses crypto people including me were betting on that turned out to be hilariously wrong in hindsight
 
-## 2026-12-12 09:33 UTC · цитата
+It's not about whether you are right or wrong, it's about how much you lose if you are wrong and how much you make if you are right
 
-Imagine seeing this and not shorting ANT https://t.co/hdkFtK1GVT
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 125  
+https://x.com/Fiskantes/status/2132044623908319620
 
-❤ 19 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3345  
-https://x.com/Fiskantes/status/2131683882894336101
+## 2026-12-13 09:32 UTC · цитата
 
-## 2026-12-12 09:48 UTC · цитата
+The return of Web3 gaming, powered by AI, will be glorious https://t.co/l04TVY3fmG
 
-https://t.co/wTjOYui6O0 https://t.co/9HVU6qFVqr
+❤ 51 · 🔁 1 · 💬 10 · цитат 3 · просмотров 10414  
+https://x.com/Fiskantes/status/2132045875191190011
 
-❤ 44 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3490  
-https://x.com/Fiskantes/status/2131687546501611907
+## 2026-12-13 09:39 UTC · пост
 
-## 2026-12-12 10:02 UTC · ответ
+The biggest problem of Web3 gaming were misaligned incentives
 
-@eastdakota @Cloudflare Step 1: vaguepost about a serious new threat publicly while ignoring the principles of responsible disclosure, that the whole cybersecurity industry stands on
+Planning and releasing a token takes days or weeks. Building a solid game takes years. Finding a game concept that works well with tokens/web3 ethos is almost impossible. At least without turning any game into a short lived casino.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 156  
-https://x.com/Fiskantes/status/2131691075651944840
+Now AI collapses the time and tech expertise to build a game.
 
-## 2026-12-12 10:32 UTC · цитата
+AI can also help with new game mechanisms and economic models that are well balanced and suitable for "web3" ethos (real money economics, tokenised assets...)
 
-Now do crypto bros https://t.co/6hdl8AMOwX
+Not just developing the game , but modeling, simulating and testing it becomes 10x+ cheaper and faster.
 
-❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2840  
-https://x.com/Fiskantes/status/2131698614930165868
+And crypto? Apart from asset tokenisation, in-game economy etc, it can help with fundraising.
 
-## 2026-12-12 13:05 UTC · цитата
+Web3 gaming is back.
 
-Shorting hubris is an immortal trade no?
+(Or I am wrong and nobody ever really cared about it)
 
-(If you can stay in it without getting liquidated for few months) https://t.co/pN6kghEPyO
+❤ 33 · 🔁 0 · 💬 21 · цитат 0 · просмотров 4837  
+https://x.com/Fiskantes/status/2132047692603773223
 
-❤ 16 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2788  
-https://x.com/Fiskantes/status/2131737257950183928
+## 2026-12-13 09:40 UTC · ответ
 
-## 2026-12-12 13:33 UTC · ответ
+@tttttxttttttt @Davissko_
 
-@saintnfa 1x leverage and you are good
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 97  
+https://x.com/Fiskantes/status/2132047965652934789
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 58  
-https://x.com/Fiskantes/status/2131744185787023705
+## 2026-12-13 09:57 UTC · ответ
 
-## 2026-12-12 13:35 UTC · цитата
+@0xJermo I'm ok with it tbh
 
-for the culture https://t.co/7ISu13k30e https://t.co/WJgAi9bMMu
+Its not about whether you are right or wrong (you will be both), but how much you make when you are right, and how much you lose when you are wrong ^^
 
-❤ 59 · 🔁 2 · 💬 6 · цитат 0 · просмотров 3049  
-https://x.com/Fiskantes/status/2131744764907102368
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 132  
+https://x.com/Fiskantes/status/2132052200083870086
 
-## 2026-12-12 14:10 UTC · пост
+## 2026-12-13 10:15 UTC · пост
 
-Ethereum roadmap had much less of an appeal in the super fast competitive business driven world, it simply couldn't compete
+The prevailing narrative in crypto today is that the closer a token gets to equity, the better. I'm not so sure.
 
-In a world where people genuinely seek sanctuary from AI/cybersec threats, censorship and surveillance, Ethereum roadmap starts to look pretty good
+Equity is a pretty messy instrument. It comes with a whole set of rights, obligations and governance structures, all of which ultimately rely on trust and the rule of law.
 
-❤ 178 · 🔁 14 · 💬 14 · цитат 3 · просмотров 8869  
-https://x.com/Fiskantes/status/2131753633561579949
+And I'd argue that some of the most successful examples of value accrual in crypto today have more in common with royalties than equities.
 
-## 2026-12-12 14:11 UTC · ответ
+Let's take the most shining example of all: Hyperliquid and HYPE.
 
-@Shaughnessy119 Or AI labs will monetise via embedded "ads" aka forced shopping preferences for agents and we are back to square one
+Imagine Hyperliquid Labs doubled its payroll tomorrow.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 249  
-https://x.com/Fiskantes/status/2131753838051008730
+All else being equal, how much less HYPE would the protocol buy back?
 
-## 2026-12-12 17:39 UTC · ответ
+Zero. There would be zero changes to HYPE buybacks.
 
-@DPGSpurs Yeah, many weak points in the DeFi ecosystem on top of ETH, but there are pressures for them to strengthen as well. ETH as an SoV is not that threatened by most of them, maybe with the exception of money markets and stablecoins
+If you owned equity in a traditional business, you'd care about its cost structure, margins, capital allocation and ultimately the cash flows available to shareholders.
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 163  
-https://x.com/Fiskantes/status/2131806038706049033
+HYPE works differently.
 
-## 2026-12-12 18:05 UTC · цитата
+A portion of trading fees is automatically used to buy back and burn HYPE, irrespective of how much Hyperliquid Labs spends running its business.
 
-Imagine fading unsubstantiated rumours spread by angry crypto bros https://t.co/jHLJJJkd0B
+That's kinda similar to royalty, isn't it? The mechanism is different, of course, but the economics are basically the same - value accrual is tied to the top line, not bottom line.
 
-❤ 18 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2693  
-https://x.com/Fiskantes/status/2131812781615947814
+You can work out how much goes towards buybacks without ever seeing the Hyperliquid Lab's P&L.
 
-## 2026-12-12 18:18 UTC · ответ
+I'm not claiming we should call HYPE a "royalty token". It has other features (staking, HIP-3 deployment). But it's definitely not equity and I think we need a new category name for it.
 
-@BaggerWalmart https://t.co/9DqW9XtloM
+❤ 41 · 🔁 2 · 💬 11 · цитат 4 · просмотров 5578  
+https://x.com/Fiskantes/status/2132056888061624614
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
-https://x.com/Fiskantes/status/2131816069572559236
+## 2026-12-13 10:18 UTC · ответ
 
-## 2026-12-12 18:21 UTC · ответ
+@_imhamzah There is only one I was comfortably shorting, and its been basically played out...haven't closed the short yet but idk if it's such a great trade anymore. CT memes will fade out and for all we know, next AI cybersec fear can spark another round of normie buying.
 
-@5dayoldburrito I sidestepped few years of ETH underperformance, now I can buy the local bottom, not too bad
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 213  
+https://x.com/Fiskantes/status/2132057578574320128
 
-Also its far from clear ETH can outperform from here, they still need to outdeliver and outcompete others against their technical debt and leadership weaknesses
+## 2026-12-13 10:28 UTC · ответ
 
-This is just the first
+Where are revenue sharing arrangements already an established way of financing production?
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 112  
-https://x.com/Fiskantes/status/2131816702929174844
+Gaming. Gaming studios already balance between equity and royalty investments.
 
-## 2026-12-12 20:16 UTC · цитата
+If AI brings down the cost of production and dominant value accrual for tokens is Hyperliquid model, we could see Web3 gaming make a comeback.
 
-@5dayoldburrito So far ETH is dumping with everything else as a market beta, and stakers are lining up at the exit so idk where is this strength 
+Web3 enables granular capital formation - it makes it easy to finance individual games and distribute their revenues. 
 
-https://t.co/ZpKbxSPu32
+Web3 also aligns incentives. Some multiplayer games suffer from a cold start, and most games need early beta testers, modding community etc.  How about incentivising these activities with a token?
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 53  
-https://x.com/Fiskantes/status/2131845599930753442
+Perhaps the most interesting token in Web3 gaming will be one that players don't have to buy, but earn for being early and contributing to the game and participate on its success.
 
-## 2026-12-12 20:19 UTC · цитата
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 495  
+https://x.com/Fiskantes/status/2132060053653852549
 
-Another angle for the same thesis
+## 2026-12-13 10:32 UTC · ответ
 
-https://t.co/d8iD7C1CqO
+Royalty is simple and I'd argue it's more suitable for unsophisticated retail investors. It doesn't require anyone analysing the companies finances in detail. 
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 781  
-https://x.com/Fiskantes/status/2131846425806020886
+It's easy to imagine a small AI powered studio raising small capital (that would never attract a big serious VC) for its next game by tokenizing a 5% royalty on its in-game sales. 
 
-## 2026-12-12 20:20 UTC · ответ
+E.g. every time someone buys a $20 skin, $1 automatically goes to the token buyback. You only need to reason about how successful the game will be, not what the cost and governance structure is.
 
-@QwQiao https://t.co/Z2PfpswULn
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 975  
+https://x.com/Fiskantes/status/2132061033875329053
 
-❤ 8 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2737  
-https://x.com/Fiskantes/status/2131846560111796272
+## 2026-12-13 10:34 UTC · ответ
 
-## 2026-12-12 20:33 UTC · ответ
+Ofc for this works best when the revenue itself is generated on-chain, allowing the split to be hardcoded into a smart contract.
 
-@andyyy https://t.co/8Xj3Zepjcq
+With traditional distribution channels like Steam or the Epic  Store, you still need a layer of trust and legal agreements to ensure that offchain revenues are accurately reported and the agreed share flows back to token holders.
 
-❤ 11 · 🔁 0 · 💬 1 · цитат 0 · просмотров 634  
-https://x.com/Fiskantes/status/2131849936576843901
+A smart contract can't independently verify and claim off-chain cash flows. A workarounda are doable but not elegant.
 
-## 2026-12-12 20:39 UTC · ответ
+In general I still believe there is something here, and Web3 gaming could be a thing again, with obvious benefits:
 
-@eastdakota @presentlyMihai Do you know what responsible disclosure is?
+The developers raise capital from their fanbase, retain ownership of their studio and IP. Backers get exposure to the commercial success of the game. Early players, testers and modders get rewarded and regular players get to play the game without ever having to touch a token.
 
-❤ 86 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2464  
-https://x.com/Fiskantes/status/2131851378855203032
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 786  
+https://x.com/Fiskantes/status/2132061706260021404
 
-## 2026-12-12 20:41 UTC · ответ
+## 2026-12-13 10:47 UTC · пост
 
-@eastdakota @presentlyMihai Either you don't know or you do and willingly choose to act against this principle
+In discretionary you need 3 things
 
-In both cases public cybersec company with a CEO like you is a comfy short https://t.co/gcmINDGJaH
+1. opinion = variant perception, a view that's differing from market consensus (otherwise it would be priced in and you wouldn't make money  because market frontran you already)...some call it alpha, but I think alpha is more systematic edge, it leads series of variant opinions in time, but decays...you can have a singular variant opinion even without systemic alpha, but not vice versa
 
-❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 608  
-https://x.com/Fiskantes/status/2131851929139425341
+2. gameplan = what you do with the opinion you have, how do you play it, which asset, what instrument, sizing, duration...self explanatory, without gameplan you can turn a good variant opinion into a disaster of a trade (making money vs being right sort of thing)
 
-## 2026-12-12 20:47 UTC · ответ
+3. balls = the least clear aspect, it's the confidence in your opinion and gameplan to follow through without panicking, or on the other end of the spectrum to be able to realise you are wrong and cut losses instead of doubling down on ego...working on your mindset and psychology sounds arcane but it's what differentiates the top 1% from the rest
 
-@ElkimXOC @eastdakota @Cloudflare https://t.co/QJRf0v778i
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 979  
+https://x.com/Fiskantes/status/2132064792131076145
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
-https://x.com/Fiskantes/status/2131853417563963653
+## 2026-12-13 10:48 UTC · ответ
 
-## 2026-12-12 20:50 UTC · цитата
+@0xJermo Gaming is currently a hated industry, hard to raise traditional VC
 
-PSA: ZEC can only be insurance against BTC if enough people think so
+I expand on my thoughts on Web3 gaming comeback here, while fully realising its very contrarian view atm ^^
 
-Similar to BTC can only be money if enough people think so
+https://t.co/DffvRcMPri
 
-Don't hate the player (tbh don't even hate the game)
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 59  
+https://x.com/Fiskantes/status/2132065226644467880
 
-It's mimetism and memetism all the way down in this cold world https://t.co/3uHKHqXbOr
+## 2026-12-13 10:49 UTC · пост
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2413  
-https://x.com/Fiskantes/status/2131854109300908166
+In discretionary you need 3 things
 
-## 2026-12-12 20:59 UTC · цитата
+1. opinion = variant perception, a view that's differing from market consensus (otherwise it would be priced in and you wouldn't make money  because market frontran you already)...some call it alpha, but I think of alpha as more of a systematic edge, it leads to series of variant opinions in time, but decays...you can have a singular variant opinion even without systemic alpha, but not vice versa
 
-https://t.co/i3gkQJ8QqJ https://t.co/USmbkdCRD3
+2. gameplan = what you do with the opinion you have, how do you play it, which asset, what instrument, sizing, duration...self explanatory, without gameplan you can turn a good variant opinion into a disaster of a trade (making money vs being right sort of thing)
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2011  
-https://x.com/Fiskantes/status/2131856476377690393
+3. balls = the least clear aspect, it's the confidence in your opinion and gameplan to follow through without panicking, or on the other end of the spectrum to be able to realise you are wrong and cut losses instead of doubling down on ego...working on your mindset and psychology sounds arcane but it's what differentiates the top 1% from the rest
 
-## 2026-12-12 21:10 UTC · цитата
+❤ 148 · 🔁 21 · 💬 8 · цитат 4 · просмотров 19964  
+https://x.com/Fiskantes/status/2132065427970830777
 
-could just be a coincidence tho https://t.co/b0WjsPUeKa
+## 2026-12-13 10:58 UTC · ответ
 
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1976  
-https://x.com/Fiskantes/status/2131859218126827682
+@GabiGiovanni007 https://t.co/DffvRcMPri
 
-## 2026-12-12 21:17 UTC · цитата
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
+https://x.com/Fiskantes/status/2132067552394375300
 
-This needs to consolidate fast
+## 2026-12-13 11:49 UTC · цитата
 
-We can't run the same BS playbook we did with stablecoins here
+The quantum resistant NFT bubble will be glorious https://t.co/y958TwkxVt
 
-"I didn't mean yUSDTcrv but yUSDCcrv"
+❤ 45 · 🔁 2 · 💬 4 · цитат 0 · просмотров 3814  
+https://x.com/Fiskantes/status/2132080548071829616
 
-"Aahhhhh ok got it, and which network? Mainnet or Optimism?"
+## 2026-12-13 11:50 UTC · ответ
 
-BS playbook all over again https://t.co/7vziWWDxCy
+(I will sell all my jpegs at the top this time, I promise)
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 610  
-https://x.com/Fiskantes/status/2131861051805155718
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 836  
+https://x.com/Fiskantes/status/2132080621254267209
 
-## 2026-12-12 21:18 UTC · цитата
+## 2026-12-13 11:53 UTC · ответ
 
-This needs to consolidate fast
+@neilhar They are the best to ever do it
 
-We can't run the same BS playbook we did with stablecoins here
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
+https://x.com/Fiskantes/status/2132081391844434263
 
-"I didn't mean yUSDTcrv but yUSDCcrv"
+## 2026-12-13 11:57 UTC · пост
 
-"Aahhhhh ok got it, and which network? Mainnet or Optimism?" https://t.co/7vziWWDxCy
+So many people lump all the tech billionaires into one big bucket, like they are all the same billionaire goo 
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1639  
-https://x.com/Fiskantes/status/2131861148085428563
+But take Dario and Elon
 
-## 2026-12-12 21:29 UTC · цитата
+Dario - sells via cybersec fear, AI taking all the jobs, pushes against open models and for more government control
 
-Every doomposter understands that fear sells
+Elon - sells via Mars colonisation, jumping cars and re-industrialisation via robots, pushes against government overspending
 
-Few make it into multibillion USD trade tho https://t.co/0DnBYLFfjl
+Now both of them have good and bad sides, and we can argue Elon just has better PR and they are both the same on the background, but imo thats hard to believe and it's reasonably clear which one is a "lesser evil"
 
-❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2427  
-https://x.com/Fiskantes/status/2131863921774461310
+❤ 44 · 🔁 0 · 💬 7 · цитат 2 · просмотров 16570  
+https://x.com/Fiskantes/status/2132082398275711458
 
-## 2026-12-12 21:38 UTC · ответ
+## 2026-12-13 11:59 UTC · ответ
 
-@fammetaX @JoeHedgedHog wdyt
+@BreakeyLachlan there are many successul pay to win games, but even if thats the case, there are potential unlocks on capital formation side: https://t.co/DffvRcMhBK
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 104  
-https://x.com/Fiskantes/status/2131866278436716966
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 122  
+https://x.com/Fiskantes/status/2132082912505839709
+
+## 2026-12-13 12:01 UTC · ответ
+
+or AI unlocks the ability to create good games to much larger number of people, while disrupting most traditional AAA gaming companies 
+
+And web3 unlocks the capital formation for smaller games  and bold gaming idea that would never raised a VC or pass the sniff test in big studios
+
+https://t.co/g9rtlxeBEU
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
+https://x.com/Fiskantes/status/2132083362256843156
+
+## 2026-12-13 16:58 UTC · ответ
+
+@RealAZKicks More on tokenomics here:
+
+https://t.co/DffvRcMhBK
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 97  
+https://x.com/Fiskantes/status/2132158237638119839
+
+## 2026-12-13 17:02 UTC · ответ
+
+@kennyistyping Hence I also proposed this as one of the web3 gaming token models:
+
+https://t.co/DffvRcMPri
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 96  
+https://x.com/Fiskantes/status/2132159261711192476
+
+## 2026-12-13 17:14 UTC · цитата
+
+Building a game in 2027 without the use of AI will be like building a real estate project and refusing to use excavators and cranes, relying on workers with shovels https://t.co/vaaCAgq7JO
+
+❤ 33 · 🔁 2 · 💬 1 · цитат 0 · просмотров 4277  
+https://x.com/Fiskantes/status/2132162243802309102
+
+## 2026-12-13 19:52 UTC · цитата
+
+Look I couldn't really hold a coat to Terence Tao when it comes to intellectual pursuits but this take is kinda misplaced imo.
+
+Humans are obviously still the intellectual driver behind all the AI discoveries. We are the ones who give the AIs meaning (we prompt them and steer them). As it currently stands, without our active inputs, the AI machines would cease to exist immediately.
+
+They are our tools, not intellectual superiors. 
+
+I guess the tricky part is that we may not even realize when this dynamic flips, but I don't think we are anywhere near yet.
+
+❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2769  
+https://x.com/Fiskantes/status/2132201954759659639
+
+## 2026-12-13 20:15 UTC · цитата
+
+Actually based https://t.co/1XFLSxx8NN
+
+❤ 40 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2685  
+https://x.com/Fiskantes/status/2132207751917158721
+
+## 2026-12-13 20:47 UTC · ответ
+
+@inversebrah share your wisdom, oh smolting of the fridge
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 411  
+https://x.com/Fiskantes/status/2132215815961493524
+
+## 2026-12-13 21:01 UTC · ответ
+
+@inversebrah highly plausible
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 235  
+https://x.com/Fiskantes/status/2132219397838098607
+
+## 2026-12-13 22:24 UTC · ответ
+
+@blknoiz06 even if he is genuinely scared, at the same time he has a messiah complex that only he can save everyone by gaining more power
+
+in other words he is suffering from a main character syndrome which leads to believing his own BS way too much
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 831  
+https://x.com/Fiskantes/status/2132240335124480222
+
+## 2026-12-13 22:34 UTC · ответ
+
+@blknoiz06 Yeah maybe, he is cooked either way, whether he is right or wrong tho
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 345  
+https://x.com/Fiskantes/status/2132242896493367635
+
+## 2026-12-13 22:42 UTC · пост
+
+The less people agree with my takes the better I feel
+
+Need variant opinions to make money
+
+❤ 18 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2307  
+https://x.com/Fiskantes/status/2132244773658603692

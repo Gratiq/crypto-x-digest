@@ -1,47 +1,41 @@
-# @a1lon9 — посты за 2026-12-13
+# @a1lon9 — посты за 2026-12-14
 
 Всего: 4
 
-## 2026-12-12 19:40 UTC · ответ
+## 2026-12-13 16:26 UTC · цитата
 
-@hdegroott @Pumpfun 🫡
+It’s humbling to look back on this screenshot of the daily leaderboard from August, just over 4 months ago, and see how far we’ve come.
 
-❤ 60 · 🔁 2 · 💬 22 · цитат 0 · просмотров 4075  
-https://x.com/a1lon9/status/2131836579425792256
+The best traders are joining the Pumpfun app to get involved with the biggest and most relevant social graph onchain, as well as position themselves for any opportunities that pop up with the fastest & most reliable crosschain trading experience.
 
-## 2026-12-12 19:44 UTC · ответ
+And on top of that, traders are taking advantage of the incentives on the app, like Callout Rewards and trading competitions, which have paid out tens of millions in recent months.
 
-@gumsays very receptive to feedback on the algo!
+Excited to see what this looks like in a raging bull market. I imagine there will be many 6, 7, hopefully 8 figure PNLs (and beyond)!
 
-❤ 51 · 🔁 1 · 💬 24 · цитат 0 · просмотров 4036  
-https://x.com/a1lon9/status/2131837495294005429
+❤ 383 · 🔁 17 · 💬 234 · цитат 12 · просмотров 52571  
+https://x.com/a1lon9/status/2132150163678576794
 
-## 2026-12-12 19:52 UTC · пост
+## 2026-12-13 22:08 UTC · ответ
 
-We just had our biggest day ever for Callout Rewards, with over 5,800 earners!
+@Pumpfun we stay cooking
 
-That wraps up our limited-time $1M/day boost. Starting tomorrow, rewards will return to their baseline of ~$450k+ ($300k from the treasury + Pump interface/platform fees on top)
+❤ 52 · 🔁 0 · 💬 38 · цитат 0 · просмотров 4148  
+https://x.com/a1lon9/status/2132236283565232594
 
-We’ve learned a lot from this promotion, and it definitely won’t be the last one!
+## 2026-12-13 22:12 UTC · ответ
 
-Callout Rewards grow with the Pumpfun app. Most app platform fees fund the Callout Rewards pot, with the rest going to Referral Rewards.
+@yogurt_eth let’s win!
 
-The biggest trading platforms make over 8 figures in revenue a day. Imagine if they gave most of it away to their users!
+❤ 115 · 🔁 3 · 💬 33 · цитат 3 · просмотров 7524  
+https://x.com/a1lon9/status/2132237267905499272
 
-❤ 11 · 🔁 0 · 💬 7 · цитат 2 · просмотров 19695  
-https://x.com/a1lon9/status/2131839708095447288
+## 2026-12-13 22:13 UTC · цитата
 
-## 2026-12-12 19:53 UTC · пост
+Small features like this are great for curating your feed even further
 
-We just had our biggest day ever for Callout Rewards, with over 5,800 earners!
+On top of that, you can block, mute,  &amp; dial your social feed in with filters
 
-That wraps up our limited-time $1M/day boost. Starting tomorrow, rewards will return to their baseline of ~$400k+ ($300k from the treasury + Pump interface/platform fees on top)
+Another W for Pumpfun https://t.co/6avlEgCWio
 
-We’ve learned a lot from this promotion, and it definitely won’t be the last one!
-
-Callout Rewards grow with the Pumpfun app. Most app platform fees fund the Callout Rewards pot, with the rest going to Referral Rewards.
-
-The biggest trading platforms make over 8 figures in revenue a day. Imagine if they gave most of it away to their users!
-
-❤ 605 · 🔁 38 · 💬 293 · цитат 37 · просмотров 50954  
-https://x.com/a1lon9/status/2131839825468887241
+❤ 328 · 🔁 25 · 💬 151 · цитат 11 · просмотров 33856  
+https://x.com/a1lon9/status/2132237493387063685
