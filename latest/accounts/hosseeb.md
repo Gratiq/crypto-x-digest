@@ -1,92 +1,128 @@
-# @hosseeb — посты за 2026-12-14
+# @hosseeb — посты за 2026-12-15
 
-Всего: 9
+Всего: 13
 
-## 2026-12-13 16:42 UTC · цитата
+## 2026-12-14 16:05 UTC · цитата
 
-Much as people don't like to believe it, mean reversion remains undefeated. https://t.co/Z7tEysBoWU
+https://t.co/6D9PhkndQR https://t.co/5h0KEfCVNG
 
-❤ 43 · 🔁 2 · 💬 7 · цитат 0 · просмотров 13198  
-https://x.com/hosseeb/status/2132154113605705776
+❤ 51 · 🔁 4 · 💬 5 · цитат 3 · просмотров 6977  
+https://x.com/hosseeb/status/2132507387588407764
 
-## 2026-12-13 17:32 UTC · цитата
+## 2026-12-14 16:27 UTC · цитата
 
-Crazy how few people actually like the first amendment.
+Believe it or not, "keeping China poor" is not actually part of our foreign policy.
 
-Funding journalism is core to free speech. It's one of the most quintessentially American exercises of free speech imaginable. Yes, that includes by people you don't like.
+We should probably keep it that way. Mercantilism does not have a good track record. https://t.co/Xmg4BJ2ALp
 
-What do you think this country was founded on? The American revolution was a tax revolt led by young (mid-30s), wealthy, articulate land owners. They were the equivalent of the tech billionaires. They were constantly funding partisan journals to instigate their political aims. So the reason why they fought for a maximalist freedom of speech is because themselves depended on it.
+❤ 26 · 🔁 1 · 💬 3 · цитат 0 · просмотров 5257  
+https://x.com/hosseeb/status/2132512918319357993
 
-We have continued that tradition this long, because our society is built on the premise that everyone gets to speak as much as they want, and the remedy for speech you don't like is more speech. If you think Anthropic is full of shit, go fund some journalism pointing that out. (Or collect your X paycheck for doing so.) 
+## 2026-12-14 16:49 UTC · цитата
 
-It's reasonable to object to lack of disclosure (though they did disclose on pieces that were actually funded by Tarbell, as pointed out by @TaylorLorenz). You can even object to the quality of the journalism.
+Interestingly, Dario doesn't want to entertain P(doom) estimates anymore. 
 
-But if your objection is that rich people are supporting journalists to influence American politics, I have devastating news for you about how this country was founded.
+There are some obvious uncharitable readings of why that might be.
 
-❤ 115 · 🔁 7 · 💬 16 · цитат 4 · просмотров 14814  
-https://x.com/hosseeb/status/2132166668248023239
+But the more charitable read on why he'd be suddenly backing off P(doom) estimates: the public is totally innumerate and rounds every probability estimate to 0% or 100%.
 
-## 2026-12-13 17:35 UTC · ответ
+He has a massive public stage now and has to adapt his communication style to a global audience. A 10% P(doom) that doesn't happen--which you're implying is 90% likely--will still mean you're the boy who cried wolf and the public + politicians will punish you and degrade your credibility. Issuing the same warnings without specific probabilities is somehow considered much more reasonable.
 
-@richardartoul Woke up and chose violence
+Probabilities are for experts, not mass communication on TV.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 338  
-https://x.com/hosseeb/status/2132167460250063008
+❤ 47 · 🔁 2 · 💬 5 · цитат 1 · просмотров 8897  
+https://x.com/hosseeb/status/2132518371656884284
 
-## 2026-12-13 17:42 UTC · ответ
+## 2026-12-14 16:52 UTC · ответ
 
-Wrong mental model. 
+I think in an industrial production sense yes, but mercantilism is about a zero-sum philosophy of wealth, not purely WRT industrial production. 
 
-It's because Pangram hasn't fine tuned on Astra 6.3 writing yet given that it was just released. 
+I think rather China views manufacturing and industrial production as their superpower and greatest path to long-term economic heft and geopolitical power. And so far that's been vindicated, but it likely tops out.
 
-Other way around. Detection will continue to be easy so long as people are only using a few models.
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 180  
+https://x.com/hosseeb/status/2132518981261279560
 
-The hardest model to optimize against is one that writes like a human. But most humans suck at writing. So this would be a stupid thing for any commercial AI product to do. As long as the distribution of human writers and AI writers differ (they will forever most likely), AI detectors will be in business.
+## 2026-12-14 17:11 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 196  
-https://x.com/hosseeb/status/2132169257123512657
+@harryhendrix27 @rabois I'd argue power is also positive sum. Mao had more absolute power over China during the Cultural Revolution, but China itself was destitute farmland. King of a small pond. 
 
-## 2026-12-13 19:39 UTC · ответ
+Xi Jinping is not as powerful as Mao was, but he exercises that power over a much more important country.
 
-Donating directly to politicians is not free speech. But publishing yourself (or backing publishers) with respect to a politician is absolutely free speech, and that's why you can legally do it to as much as you want, with unlimited dollars.
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 176  
+https://x.com/hosseeb/status/2132524001717338208
 
-That's why PACs exist as a concept.
+## 2026-12-14 19:39 UTC · цитата
 
-Doesn't mean it actually works. (See Elon's midterm spending.) The academic literature on political spending is very clear: money spent on big elections typically has very little effect on the final outcome (something like logarithmic utility), and people freak out about this disproportionately to its actual measured impact.
+The latency on this looks incredible.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 267  
-https://x.com/hosseeb/status/2132198650407510184
+That said, I'm not totally sure who this is for. I guess if you're eating while using the computer? 
 
-## 2026-12-13 19:41 UTC · ответ
+Voice dictation like Wispr Flow makes sense because the bitrate of speaking is faster than typing. But for navigating a UI? A mouse is already a fast and precise pointer and language is bad at pointing.
 
-@getderb Anthropic is not the government. They are a private company, so they're not giving tax dollars. It's their own money.
+Imagine reading a document: "OK scroll down. No, not that far. Up a little. OK, click the article link. No, not that one. The one on the left. THE LEFT."
 
-(And the government still collected taxes in 1800, they just taxed property + imports + exports. What gets taxed is orthogonal from the legitimacy of taxation.)
+❤ 413 · 🔁 14 · 💬 152 · цитат 15 · просмотров 81800  
+https://x.com/hosseeb/status/2132561240757284964
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 306  
-https://x.com/hosseeb/status/2132199297538220541
+## 2026-12-14 22:08 UTC · ответ
 
-## 2026-12-13 20:41 UTC · ответ
+Tried it out now that it's available on my Codex. It is indeed lightning fast and quite impressive at computer use.
 
-@getderb @grok 1812 Venezuelan disaster relief?
+That said, still feels like it's not making me faster. It's more cognitive load to say what I want it to do than to just click it myself when it comes to browsing the web.
 
-❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 271  
-https://x.com/hosseeb/status/2132214288383398088
+That said, seems great for filling out forms and business automation. Plus it will only get faster. So maybe I will change my mind as it gets smarter.
 
-## 2026-12-13 23:26 UTC · ответ
+Also possible that the UI for the web was not built for this kind of usage, which is why it doesn't feel great. Apps that are ideal for this would probably look quite different than modern web apps. It feels sort of like navigating menus over a phone.
 
-@MattAHay Pretty much everyone is at this point.
+❤ 35 · 🔁 0 · 💬 4 · цитат 0 · просмотров 5193  
+https://x.com/hosseeb/status/2132598727487664330
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 209  
-https://x.com/hosseeb/status/2132255864463790179
+## 2026-12-14 22:12 UTC · ответ
 
-## 2026-12-14 00:00 UTC · цитата
+I suspect the people who are like "this is obviously awesome and I will use it everyday" are spending most of their time in apps that involve a lot of clicking. Not mostly web / email. Like if you're spending a lot of your time clicking through Salesforce panes or using shittily designed enterprise software.
 
-The public also doesn't support free speech, capitalism, or due process for disfavored minorities. 
+That, I agree, this is great for.
 
-Thankfully we live in a constitutional democracy. Fundamental rights don't get relitigated purely because of vibe shifts. 
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5346  
+https://x.com/hosseeb/status/2132599596392325316
 
-And open weight LLMs are as close to technological free speech as it gets.
+## 2026-12-14 22:12 UTC · ответ
 
-❤ 64 · 🔁 5 · 💬 5 · цитат 0 · просмотров 6624  
-https://x.com/hosseeb/status/2132264376677888490
+(Plus amazing for accessibility, etc.)
+
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4582  
+https://x.com/hosseeb/status/2132599686158819409
+
+## 2026-12-14 22:23 UTC · ответ
+
+@loavesandleo Models across the board seem quite robust against prompt injection these days
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 210  
+https://x.com/hosseeb/status/2132602316163609030
+
+## 2026-12-15 00:40 UTC · цитата
+
+This was eye-opening to how Skydive is a gamechanger for apps with complex, multi-step visual UIs (Final Cut, Photoshop, Ableton etc). It collapses 20 clicks into 1 command.
+
+For people who work mostly in text (email, Slack, social media etc) it's not as much of a gamechanger. https://t.co/rZCkO3tHaZ
+
+❤ 145 · 🔁 5 · 💬 12 · цитат 3 · просмотров 29462  
+https://x.com/hosseeb/status/2132636952172351957
+
+## 2026-12-15 02:51 UTC · ответ
+
+@0xGeed I think if you're an email employee and moving faster with this, you should learn keyboard shortcuts.
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 392  
+https://x.com/hosseeb/status/2132669906865041498
+
+## 2026-12-15 03:19 UTC · пост
+
+Is prompt injection basically solved for frontier models at this point?
+
+The benchmarks say 99.8% prompt injection resistance on frontier model. But that would mean that 1 in 500 people are getting prompt injected. If that were true, I feel like I should be hearing about this all the time and yet seems like I never do?
+
+Thoughts?
+
+❤ 25 · 🔁 0 · 💬 18 · цитат 3 · просмотров 3935  
+https://x.com/hosseeb/status/2132676774467408358

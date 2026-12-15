@@ -1,95 +1,179 @@
-# @0xSammy — посты за 2026-12-14
+# @0xSammy — посты за 2026-12-15
 
-Всего: 12
+Всего: 19
 
-## 2026-12-13 10:39 UTC · цитата
+## 2026-12-14 10:18 UTC · ответ
 
-I’m an advocate for crypto rails, but building better ones means understanding tradfi’s strengths AND its flaws
+@waleswoosh Welcome to the color blind club
 
-Two unnamed fintech hacks tell us very little about the relative security of onchain &amp; traditional finance
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 232  
+https://x.com/0xSammy/status/2132420014275698709
 
-By Rob’s account, the fintechs’ systems were compromised, https://t.co/JPS2jPaWoj https://t.co/iq7XaTtEIv
+## 2026-12-14 10:27 UTC · репост
 
-❤ 30 · 🔁 2 · 💬 4 · цитат 0 · просмотров 5510  
-https://x.com/0xSammy/status/2132062951930535945
+RT @xtaohq: Subnets are proving there is real product-market fit for teams building on Bittensor, generating meaningful organic revenue and…
 
-## 2026-12-13 10:40 UTC · ответ
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 3221  
+https://x.com/0xSammy/status/2132422342173450735
 
-@newlightvisuals @OGDfarmer https://t.co/gWxHnkY6T7
+## 2026-12-14 10:28 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 156  
-https://x.com/0xSammy/status/2132063055383339334
+RT @0xSammy: “Team no longer needed"
 
-## 2026-12-13 23:48 UTC · ответ
+That's Const on Affine (SN120) this week, and I think it's the most interesting tokenomics change on…
 
-@punk9059 😂 gotta be doing something right to get that response
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2132422396321673631
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 316  
-https://x.com/0xSammy/status/2132261349514149977
+## 2026-12-14 10:28 UTC · ответ
 
-## 2026-12-14 00:46 UTC · цитата
+@bull_boiy We have a non color blind among us 
 
-Can you read what it says?
+Ggwp
 
-Yes? Pause it, then tell me what it says. https://t.co/N7QBC3ZsZx https://t.co/tvZPs0VITC
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
+https://x.com/0xSammy/status/2132422527779831846
 
-❤ 25 · 🔁 0 · 💬 9 · цитат 0 · просмотров 6037  
-https://x.com/0xSammy/status/2132276064391241994
+## 2026-12-14 10:32 UTC · ответ
 
-## 2026-12-14 00:49 UTC · ответ
+You can’t do that
 
-@DAHHEADBOY Close
+I bridged funds to my Abstract global wallet address on ethereum (not Abstract) and it’s locked there forever
 
-We have a color seer
+$7.5k just sat there being used as a tax write off… unless @0xQuit or some other gigabrain has a solution? I’d give up 50% of the balance as a bounty to recover it
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 181  
-https://x.com/0xSammy/status/2132276731595960375
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 331  
+https://x.com/0xSammy/status/2132423419853418943
 
-## 2026-12-14 00:58 UTC · ответ
+## 2026-12-14 19:53 UTC · репост
 
-@Zagosh There’s a certain irony in that I can’t see any words in the visual 😅
+RT @0xSammy: Bittensor (TAO) subnets recorded $14.1M in onchain buybacks + Gamma payments across January–November
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 161  
-https://x.com/0xSammy/status/2132279148814942698
+~$3.1M came in November…
 
-## 2026-12-14 07:07 UTC · ответ
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2132564620435136823
 
-@gogotalks I can’t even read this one 😂
+## 2026-12-14 20:31 UTC · цитата
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
-https://x.com/0xSammy/status/2132371783340933528
+1,663 trades across 82 tokens and $31.6m in REALIZED profit
 
-## 2026-12-14 07:07 UTC · ответ
+Remove $TRUMP and this wallet was DOWN $430k
 
-@kirkdesoto I wish
+I went back through a couple of wallets @nansen_ai profiled last year and stripped out their biggest winner
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
-https://x.com/0xSammy/status/2132371810574291262
+The second wallet was still up $7.74m, although $6.76m of that came from $PNUT…
 
-## 2026-12-14 07:07 UTC · ответ
+Imo Nansen’s wallet labelling is the best in crypto and it’s what gives their new leaderboard the edge
 
-@Yap452 Close but no cigar
+Having Hyperliquid, fomo and Pump fun all in one place is a nice addition too. Aggregating multiple platforms is a huge enhancement to customer UX
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/0xSammy/status/2132371845513134463
+Given how much time I spend researching crypto x AI, I’m far more interested in identifying wallets that were early to 4 or 5 different AI projects and ACTUALLY realized a profit (unlike the recent Robinhood hype, this highlights both who was early and who sold at the right time)
 
-## 2026-12-14 07:07 UTC · ответ
+Simply follow their profiles on Nansen and you’ll get notified when they make a move, allowing you to see what they’re accumulating next
 
-@esanfarmgirl The trolling of those that cannot see colors continues
+Particularly interesting when multiple independent wallets start accumulating the same low cap
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
-https://x.com/0xSammy/status/2132371948541719038
+If you’d find this sort of analysis useful, let me know in the comments below👇 
 
-## 2026-12-14 07:07 UTC · ответ
+ I’ll spotlight several of the leading wallets and HOW they made their gains
 
-@TaishiroGames14 Damn Daniel, you can see. Got one up on me
+❤ 17 · 🔁 1 · 💬 3 · цитат 0 · просмотров 4478  
+https://x.com/0xSammy/status/2132574261512642915
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
-https://x.com/0xSammy/status/2132372003982049344
+## 2026-12-14 21:42 UTC · ответ
 
-## 2026-12-14 07:08 UTC · ответ
+@piovincenzo_ Idek man, just too much inconsistency on this app
 
-@kuroqnt There is no Claude code mascot 🙃
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 243  
+https://x.com/0xSammy/status/2132592194276274670
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/0xSammy/status/2132372103169212897
+## 2026-12-14 23:14 UTC · репост
+
+RT @InterceptorNews: ⚠️ Hacker claims to be selling JPM Chase Bank user database on BreachForums.
+
+$JPM 
+Dec. 14, 2026.
+
+❤ 0 · 🔁 59 · 💬 0 · цитат 0 · просмотров 2439  
+https://x.com/0xSammy/status/2132615165569122497
+
+## 2026-12-14 23:14 UTC · ответ
+
+@justchloeross @nansen_ai 🤝
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 126  
+https://x.com/0xSammy/status/2132615211597127929
+
+## 2026-12-14 23:15 UTC · ответ
+
+@robbieklages Eventually they’ll catch on
+
+Hopefully before they chase every crypto native out of the country
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 195  
+https://x.com/0xSammy/status/2132615438789956045
+
+## 2026-12-14 23:35 UTC · ответ
+
+@nansen_ai Wallet intelligence levelling up
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 207  
+https://x.com/0xSammy/status/2132620627744108965
+
+## 2026-12-15 01:25 UTC · ответ
+
+@big_duca Seeing the amount of wheel spinning that goes on is shocking 
+
+Don’t get me started on the consulting fluff and chargeable hours
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 233  
+https://x.com/0xSammy/status/2132648160971653466
+
+## 2026-12-15 01:26 UTC · ответ
+
+@RajPatel What’s your secret to living beyond 185?
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 188  
+https://x.com/0xSammy/status/2132648405423788370
+
+## 2026-12-15 01:47 UTC · цитата
+
+I’ve pulled together a spreadsheet of 1,625 hacks and data compromises over the past 6 months 
+
+The scary part is they’re becoming more frequent, and increasingly leveraging enhanced AI capabilities 
+
+Full analysis published tomorrow in my free newsletter (link in bio) https://t.co/BJdw7SHOV0 https://t.co/Q9MEN82nor
+
+❤ 16 · 🔁 2 · 💬 4 · цитат 0 · просмотров 3715  
+https://x.com/0xSammy/status/2132653727274152134
+
+## 2026-12-15 01:48 UTC · ответ
+
+@big_duca They’d hate me as the CFO of a client; those fees would be interrogated like no tomorrow
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 115  
+https://x.com/0xSammy/status/2132654047715054071
+
+## 2026-12-15 01:50 UTC · ответ
+
+@rajgokal Kinda expected now 😅
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 281  
+https://x.com/0xSammy/status/2132654436946424189
+
+## 2026-12-15 01:57 UTC · ответ
+
+@PoodleFi_ I’ll take a look cheers Ser 
+
+I think there’s 3x that in the past month though
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 137  
+https://x.com/0xSammy/status/2132656148998222295
+
+## 2026-12-15 07:26 UTC · ответ
+
+@KobeissiLetter The ghost of Bernie Madoff or Robert Maxwell returned for one last gig?
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 73  
+https://x.com/0xSammy/status/2132739089057112335

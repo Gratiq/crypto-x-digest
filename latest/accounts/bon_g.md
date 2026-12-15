@@ -1,76 +1,68 @@
-# @bon_g — посты за 2026-12-14
+# @bon_g — посты за 2026-12-15
 
 Всего: 9
 
-## 2026-12-13 14:17 UTC · пост
+## 2026-12-14 15:37 UTC · ответ
 
-starting a 7-day challenge on @Pumpfun
+@Pumpfun just buy and call
 
-i’m giving away my entire referral earnings from the next 7 days to ONE person
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 135  
+https://x.com/bon_g/status/2132500190653190610
 
-the prize pool is already at $153.59 and will keep growing over the next 7 days
+## 2026-12-14 17:40 UTC · ответ
 
-how to enter:
+@binance hotd0g https://t.co/gqlc72DWhF
 
-- use code: bon_g
-- trade actively on the pumpfun app
-- one https://t.co/AZpKIdFJb4
+❤ 7 · 🔁 2 · 💬 1 · цитат 0 · просмотров 1686  
+https://x.com/bon_g/status/2132531197267911138
 
-❤ 116 · 🔁 36 · 💬 67 · цитат 1 · просмотров 5005  
-https://x.com/bon_g/status/2132117773006393374
+## 2026-12-14 17:54 UTC · пост
 
-## 2026-12-13 14:20 UTC · ответ
+$ANT hit $128 and all of CT decided to short it like it’s FARTCOIN
 
-https://t.co/DZKopJop7L https://t.co/Sqc6P6J0d8
+❤ 63 · 🔁 5 · 💬 27 · цитат 0 · просмотров 2901  
+https://x.com/bon_g/status/2132534798644326624
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 345  
-https://x.com/bon_g/status/2132118549867233640
+## 2026-12-14 18:03 UTC · ответ
 
-## 2026-12-13 14:25 UTC · ответ
+@TrollFatherX crazy
 
-@Sidi_sig @Pumpfun good luck
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 215  
+https://x.com/bon_g/status/2132537040675778960
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 121  
-https://x.com/bon_g/status/2132119629086511451
+## 2026-12-14 20:56 UTC · пост
 
-## 2026-12-13 14:29 UTC · ответ
+this daily notification hits like crack @Pumpfun https://t.co/W7pqMWPMys
 
-@chats_and_chart @Pumpfun randomly w pickr
+❤ 73 · 🔁 4 · 💬 34 · цитат 0 · просмотров 4701  
+https://x.com/bon_g/status/2132580612158771471
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 97  
-https://x.com/bon_g/status/2132120797892284500
+## 2026-12-14 20:59 UTC · ответ
 
-## 2026-12-13 14:39 UTC · ответ
+@topblaster @Pumpfun deserved! congrats
 
-@frostffoxx @Pumpfun randomly w pickr, good luck!
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 152  
+https://x.com/bon_g/status/2132581292684239280
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 91  
-https://x.com/bon_g/status/2132123197814562885
+## 2026-12-15 00:53 UTC · пост
 
-## 2026-12-14 00:54 UTC · пост
+just checked the charts
 
-dear santa https://t.co/poNDpBLR6O
+wallahi i’m finished
 
-❤ 53 · 🔁 8 · 💬 21 · цитат 0 · просмотров 1096  
-https://x.com/bon_g/status/2132277932555207007
+❤ 72 · 🔁 8 · 💬 26 · цитат 0 · просмотров 1687  
+https://x.com/bon_g/status/2132640196545974335
 
-## 2026-12-14 00:59 UTC · ответ
+## 2026-12-15 01:03 UTC · ответ
 
-@Ieatlarps money
+@leftoversushiii tf is this
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 70  
-https://x.com/bon_g/status/2132279161230356904
+❤ 4 · 🔁 0 · 💬 6 · цитат 0 · просмотров 92  
+https://x.com/bon_g/status/2132642680563740990
 
-## 2026-12-14 01:06 UTC · ответ
+## 2026-12-15 01:04 UTC · ответ
 
-@Stunergold gl
+@Cryptoshi_Calls im tired brother
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/bon_g/status/2132280972196323482
-
-## 2026-12-14 01:06 UTC · ответ
-
-@Cryptoshi_Calls https://t.co/TMWhx7cAre
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 71  
-https://x.com/bon_g/status/2132281117105602586
+❤ 3 · 🔁 0 · 💬 4 · цитат 0 · просмотров 133  
+https://x.com/bon_g/status/2132642887582003595

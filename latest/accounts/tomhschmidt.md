@@ -1,24 +1,26 @@
-# @tomhschmidt — посты за 2026-12-14
+# @tomhschmidt — посты за 2026-12-15
 
 Всего: 3
 
-## 2026-12-13 21:44 UTC · ответ
+## 2026-12-14 08:58 UTC · ответ
 
-@primo_data @ethena just officially launched in the US last week, so … Ethena 😇
+@geoxcoelho 1) this is just god of the gaps for AI (“oh sure it can make hands with five fingers, but it’ll never be able to one-shot a big studio animation!”). Zoom out!
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 257  
-https://x.com/tomhschmidt/status/2132230295172571212
+2) pretty sure there are zillions of other artists who have found ways to use AI to make art!
 
-## 2026-12-13 22:26 UTC · пост
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 103  
+https://x.com/tomhschmidt/status/2132399884741566621
 
-opened up threads for the first time in a while … these people are living in bizarro world https://t.co/4nbugRmtiJ
+## 2026-12-14 11:12 UTC · ответ
 
-❤ 35 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3217  
-https://x.com/tomhschmidt/status/2132240669515399251
+@sfspacesquid let’s fucking swarm on this shit https://t.co/oXxuaBMUWB
 
-## 2026-12-13 22:35 UTC · ответ
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 139  
+https://x.com/tomhschmidt/status/2132433473730498684
 
-“they just can’t get the movement of the elbows quite right!” https://t.co/S43fFA4bC7
+## 2026-12-14 16:36 UTC · ответ
 
-❤ 11 · 🔁 0 · 💬 0 · цитат 0 · просмотров 474  
-https://x.com/tomhschmidt/status/2132242933160030312
+@geoxcoelho sure, my point is that these issues will not exist in a very short amount of time, much in the same way that illustrators barfed on DALL-E. these critiques strike me as pedantic and shortsighted more than insightful.
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
+https://x.com/tomhschmidt/status/2132515185579450614

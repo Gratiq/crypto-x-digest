@@ -1,59 +1,31 @@
-# @CryptoKaleo — посты за 2026-12-14
+# @CryptoKaleo — посты за 2026-12-15
 
-Всего: 6
+Всего: 4
 
-## 2026-12-13 22:31 UTC · ответ
+## 2026-12-14 20:41 UTC · пост
 
-@CryptoSocialsX @BluntCap @gem_insider @Tradinator33 @justdream Hmm 
+GOOD MORNING BULLS https://t.co/b7X6ZzvLmp
 
-Thinking a lot more than 13 weeks
+❤ 103 · 🔁 8 · 💬 37 · цитат 0 · просмотров 15217  
+https://x.com/CryptoKaleo/status/2132576741285622252
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 799  
-https://x.com/CryptoKaleo/status/2132242062649266611
+## 2026-12-14 22:57 UTC · цитата
 
-## 2026-12-13 22:42 UTC · цитата
+20% https://t.co/0N4fTSbbQX https://t.co/ow6Xjpjvdi
 
-I’ve earned $35K in trader rewards on @phantom over the last week.
+❤ 61 · 🔁 0 · 💬 12 · цитат 0 · просмотров 22689  
+https://x.com/CryptoKaleo/status/2132610915153457549
 
-If you haven’t tried trading there &amp; building some type of a social presence yet, you should.
+## 2026-12-14 22:58 UTC · ответ
 
-Still early to build a name on one of the biggest apps in the space.
+Follow me on Phantom ➡️ https://t.co/t1GbmoLkL4
 
-➡️ https://t.co/t1GbmoLSAC https://t.co/BxCPM7gaAk https://t.co/A0PXpbKLzX
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3229  
+https://x.com/CryptoKaleo/status/2132611130186924488
 
-❤ 46 · 🔁 0 · 💬 16 · цитат 0 · просмотров 22238  
-https://x.com/CryptoKaleo/status/2132244836963275048
+## 2026-12-14 23:01 UTC · ответ
 
-## 2026-12-13 22:43 UTC · ответ
+@peterfinekid Ye flipped short
 
-tldr:
-
-Make a trade, share a note, get paid https://t.co/CWjBULtrJw
-
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3080  
-https://x.com/CryptoKaleo/status/2132245026092863673
-
-## 2026-12-14 03:43 UTC · цитата
-
-Wow
-
-How in the world does @eastdakota still have a job? https://t.co/fQteDUAZAq
-
-❤ 143 · 🔁 3 · 💬 13 · цитат 0 · просмотров 20661  
-https://x.com/CryptoKaleo/status/2132320569236300193
-
-## 2026-12-14 03:52 UTC · ответ
-
-@vydamo_ @phantom Haha I did not
-
-It’s saying 4916 trades from other traders were rewarded to me from following my notes posted on my trades
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2819  
-https://x.com/CryptoKaleo/status/2132322913281855759
-
-## 2026-12-14 03:53 UTC · ответ
-
-@vydamo_ @phantom I did do $44M in volume though https://t.co/EtFm3DVv8A
-
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2833  
-https://x.com/CryptoKaleo/status/2132323100406763912
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 499  
+https://x.com/CryptoKaleo/status/2132611861036024007

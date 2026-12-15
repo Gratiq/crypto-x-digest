@@ -1,39 +1,59 @@
-# @ZeMariaMacedo — посты за 2026-12-14
+# @ZeMariaMacedo — посты за 2026-12-15
 
-Всего: 4
+Всего: 6
 
-## 2026-12-13 12:28 UTC · пост
+## 2026-12-14 12:30 UTC · ответ
 
-Prod has to be the most insane talent cluster of all time
+@0xirsintern Good lore. Which co-founder is this referring to?
 
-A student-run, non-profit accelerator for MIT and Harvard kids that spawned Cursor ($60b), Etched ($40b), Mercor ($20b), Decart ($7.5b), Mach ($3.7b) and a bunch of others
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3543  
+https://x.com/ZeMariaMacedo/status/2132453107393048703
 
-Nearly $150b of value creation in 5 years 🤯
+## 2026-12-14 15:51 UTC · цитата
 
-❤ 93 · 🔁 3 · 💬 3 · цитат 4 · просмотров 17845  
-https://x.com/ZeMariaMacedo/status/2132090385824645156
+Nova I might be one of the best debut funds in venture history First cheques into:
 
-## 2026-12-13 12:28 UTC · ответ
+- Instinct (~$50m entry, ~$30b today)
+- Applied Compute ($4.5b exit to Palo Alto Networks)
+- Flapping Airplanes (~$6b latest round)
 
-The hit rate is the craziest part to me. Prod has achieved these outcomes while working with only ~37 teams. For reference, YC funded 3,000+ teams over the same period
+And a bunch of lesser-known bangers. Generational run https://t.co/qdGRZHArW9
 
-❤ 15 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2247  
-https://x.com/ZeMariaMacedo/status/2132090387892220133
+❤ 343 · 🔁 8 · 💬 10 · цитат 16 · просмотров 105565  
+https://x.com/ZeMariaMacedo/status/2132503667798397147
 
-## 2026-12-13 23:18 UTC · ответ
+## 2026-12-14 16:09 UTC · цитата
 
-@DiaperLiquid1 Cursor has been acquired so at least half the value is realised already 
+The best investors reinvent themselves a few times over a career. If they don't, the frontier moves on without them
 
-I think you’ll find all the rest have pretty liquid secondary markets too
+Delphi's been doing exactly that for the past few years and Piers has been a big part of it. His letter is a great account of what it's looked like from the inside, and of what he's seeing at the frontier right now
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 689  
-https://x.com/ZeMariaMacedo/status/2132253812320764144
+One day it'll be looked back on as lore
 
-## 2026-12-13 23:20 UTC · ответ
+❤ 34 · 🔁 4 · 💬 1 · цитат 0 · просмотров 5034  
+https://x.com/ZeMariaMacedo/status/2132508354165559330
 
-@kermankohli @DiaperLiquid1 I mean half of it is Cursor which is realised already. Etched has a pretty liquid secondary market too 
+## 2026-12-14 21:28 UTC · ответ
 
-We’ll see about the others but as of rn I’m pretty sure the VCs in these names feel pretty good about their “fake” bags
+@johnfelix123 GG!
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 51  
-https://x.com/ZeMariaMacedo/status/2132254389175755242
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 260  
+https://x.com/ZeMariaMacedo/status/2132588551455838510
+
+## 2026-12-14 21:57 UTC · репост
+
+RT @Delphi_Digital: Delphi is built to adapt.
+
+The same curiosity that first drew us to crypto is now taking us beyond it.
+
+@PiersKicks ref…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 387  
+https://x.com/ZeMariaMacedo/status/2132595759111610412
+
+## 2026-12-15 00:12 UTC · ответ
+
+@amspector100 Heard awesome things from Carlo and Koko. Loved hearing you and your brother on ILTB. Keep up the awesome work!
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 378  
+https://x.com/ZeMariaMacedo/status/2132629920278773967

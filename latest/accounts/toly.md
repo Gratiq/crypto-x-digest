@@ -1,98 +1,254 @@
-# @toly — посты за 2026-12-14
+# @toly — посты за 2026-12-15
 
-Всего: 13
+Всего: 35
 
-## 2026-12-13 13:19 UTC · пост
+## 2026-12-14 13:35 UTC · пост
 
-Each field has 10-100x less ai progress than the one to its right.  And all the p(doom) is progress on the left half. https://t.co/0brvySdh7b
+I was born to do this:
 
-❤ 111 · 🔁 8 · 💬 3 · цитат 4 · просмотров 34307  
-https://x.com/toly/status/2132103133145006213
+eta? Any bottlenecks?
 
-## 2026-12-13 13:23 UTC · ответ
+❤ 363 · 🔁 20 · 💬 83 · цитат 4 · просмотров 64373  
+https://x.com/toly/status/2132469537752977646
 
-@danrobinson They are drunk
+## 2026-12-14 14:19 UTC · пост
 
-❤ 17 · 🔁 0 · 💬 6 · цитат 0 · просмотров 4028  
-https://x.com/toly/status/2132104091904176350
+Holy smokes, the final boss in lean proofs for svm, full proof pipeline to the bytecode in non trivial elf
 
-## 2026-12-13 13:27 UTC · ответ
+https://t.co/9P6R7TDhcZ
 
-@RepThomasMassie Put qwen4 into the congressional record
+❤ 126 · 🔁 13 · 💬 35 · цитат 3 · просмотров 29467  
+https://x.com/toly/status/2132480533590687912
 
-❤ 25 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3437  
-https://x.com/toly/status/2132105051879682101
+## 2026-12-14 14:26 UTC · пост
 
-## 2026-12-13 13:43 UTC · ответ
+Wild https://t.co/dQa9JbDUUM https://t.co/ttjAK4hmXL
 
-@ganjathang No, it moves at 1/100th of the speed.
+❤ 91 · 🔁 7 · 💬 22 · цитат 1 · просмотров 35968  
+https://x.com/toly/status/2132482484071977251
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2323  
-https://x.com/toly/status/2132109071096639764
+## 2026-12-14 15:19 UTC · цитата
 
-## 2026-12-13 13:52 UTC · цитата
+Build more data centers https://t.co/elHLaQmYC2
 
-Tell your ai to only take actions that are proven in lean to be safe, and tell it to monitor and exit if there is an anomaly. https://t.co/z9w4irRZOT
+❤ 212 · 🔁 34 · 💬 79 · цитат 19 · просмотров 34703  
+https://x.com/toly/status/2132495652529881250
 
-❤ 192 · 🔁 19 · 💬 3 · цитат 4 · просмотров 38889  
-https://x.com/toly/status/2132111502501204333
+## 2026-12-14 15:19 UTC · цитата
 
-## 2026-12-13 13:53 UTC · ответ
+💁‍♂️🦋 https://t.co/pzqBAbRHtQ
 
-@HadickM In USA?
+❤ 143 · 🔁 14 · 💬 25 · цитат 0 · просмотров 23061  
+https://x.com/toly/status/2132495812336980228
 
-❤ 21 · 🔁 0 · 💬 5 · цитат 0 · просмотров 9028  
-https://x.com/toly/status/2132111670168396081
+## 2026-12-14 15:40 UTC · цитата
 
-## 2026-12-13 14:03 UTC · цитата
+👑👑👑 https://t.co/bUbEQ5FxCo
 
-Let’s see it build kdb+ https://t.co/JODuE8VAjK
+❤ 151 · 🔁 10 · 💬 30 · цитат 1 · просмотров 26293  
+https://x.com/toly/status/2132501011852058640
 
-❤ 17 · 🔁 6 · 💬 0 · цитат 0 · просмотров 19464  
-https://x.com/toly/status/2132114268829233573
+## 2026-12-14 18:45 UTC · цитата
 
-## 2026-12-13 14:10 UTC · цитата
+💁‍♂️🦋 https://t.co/MdSuK7FNUY
 
-💯
+❤ 50 · 🔁 3 · 💬 23 · цитат 0 · просмотров 26860  
+https://x.com/toly/status/2132547499240173585
 
-You don’t need mutability for reversibility either.  My clankers proved all the percolator code works over token22 as well as spl-token. 
+## 2026-12-14 18:45 UTC · ответ
 
-So you can ship immutable protocols and have an escape hatch with fine grained controls with your own token22 instance.  All with is immutable code with isolated privileges.
+@chainyoda In this economy?
 
-❤ 102 · 🔁 13 · 💬 2 · цитат 5 · просмотров 31714  
-https://x.com/toly/status/2132115903269773543
+❤ 11 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2666  
+https://x.com/toly/status/2132547532710637764
 
-## 2026-12-13 20:01 UTC · цитата
+## 2026-12-14 18:47 UTC · репост
 
-🧠🧠🧠 https://t.co/b1GKwsBcZ7
+RT @solana: Solana Post-Quantum Update: December 14
 
-❤ 111 · 🔁 10 · 💬 28 · цитат 0 · просмотров 36632  
-https://x.com/toly/status/2132204163090296919
+Solana is unmatched in two kinds of speed: how fast the network runs and how fast Sola…
 
-## 2026-12-14 01:34 UTC · цитата
+❤ 0 · 🔁 294 · 💬 0 · цитат 0 · просмотров 8290  
+https://x.com/toly/status/2132547997003366626
 
-16/17 in the playoffs 🐐🐐🐐 https://t.co/no2ZLR37SR
+## 2026-12-14 19:11 UTC · цитата
 
-❤ 61 · 🔁 2 · 💬 23 · цитат 1 · просмотров 34875  
-https://x.com/toly/status/2132288111019467039
+🤯🤯🤯 https://t.co/9c7Uu40w6o
 
-## 2026-12-14 03:44 UTC · цитата
+❤ 79 · 🔁 5 · 💬 15 · цитат 0 · просмотров 25242  
+https://x.com/toly/status/2132554182054031844
 
-Provable farms https://t.co/yenUZICZcp
+## 2026-12-14 19:13 UTC · репост
 
-❤ 56 · 🔁 5 · 💬 19 · цитат 3 · просмотров 17980  
-https://x.com/toly/status/2132320887781335134
+RT @tulipking: If you're a reasonably creative person with taste and eq above the 50th percentile, at no point should you have been worried…
 
-## 2026-12-14 05:25 UTC · цитата
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 12629  
+https://x.com/toly/status/2132554523818512530
 
-🐐🐐🐐 https://t.co/pbr21mikqU
+## 2026-12-14 19:25 UTC · цитата
 
-❤ 57 · 🔁 6 · 💬 9 · цитат 4 · просмотров 15070  
-https://x.com/toly/status/2132346103924404463
+Woot woot!!! https://t.co/xKlQrismIr
 
-## 2026-12-14 05:25 UTC · цитата
+❤ 91 · 🔁 10 · 💬 19 · цитат 0 · просмотров 21260  
+https://x.com/toly/status/2132557557889904682
 
-🐐🐐🐐 https://t.co/Pw9ppQ0HN8
+## 2026-12-14 20:07 UTC · ответ
 
-❤ 27 · 🔁 1 · 💬 10 · цитат 1 · просмотров 7315  
-https://x.com/toly/status/2132346205284041004
+@SimkinStepan @multisig Wen small sphincs @deanmlittle ?
+
+❤ 9 · 🔁 0 · 💬 6 · цитат 1 · просмотров 2666  
+https://x.com/toly/status/2132568178710782123
+
+## 2026-12-14 20:29 UTC · ответ
+
+@DreggNet Find a contradiction or a gap smart guy
+
+❤ 21 · 🔁 2 · 💬 4 · цитат 1 · просмотров 6272  
+https://x.com/toly/status/2132573594844893649
+
+## 2026-12-14 21:02 UTC · ответ
+
+@DreggNet Woot.  Thank you!  🦞 is gonna get that L6 promo
+
+❤ 32 · 🔁 4 · 💬 6 · цитат 1 · просмотров 2901  
+https://x.com/toly/status/2132582078638325902
+
+## 2026-12-14 21:03 UTC · цитата
+
+🧠🧠🧠 https://t.co/05c77qZi8p
+
+❤ 118 · 🔁 37 · 💬 17 · цитат 8 · просмотров 28153  
+https://x.com/toly/status/2132582255575040399
+
+## 2026-12-14 21:08 UTC · ответ
+
+@DreggNet That game dude yelling at the clanker to make the game suck less is absolutely right.
+
+❤ 15 · 🔁 1 · 💬 2 · цитат 0 · просмотров 4177  
+https://x.com/toly/status/2132583434933649658
+
+## 2026-12-14 21:10 UTC · ответ
+
+@DreggNet I am basically still in my mid wit 2000 line .vimrc stage of prompting.
+
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4043  
+https://x.com/toly/status/2132584089379377399
+
+## 2026-12-14 22:14 UTC · пост
+
+The duo is the worst iPhone designe.  It’s embarrassing to use it in public.  Which is why it’s the best.  I’d rather be bored then hold this iPad mini.
+
+❤ 187 · 🔁 9 · 💬 58 · цитат 4 · просмотров 48815  
+https://x.com/toly/status/2132600261898334648
+
+## 2026-12-14 22:22 UTC · ответ
+
+@ansel_sol Yet I would pay 2x as much for an iPad mini with a keyboard on it.  I want it to be unusable in public.
+
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2357  
+https://x.com/toly/status/2132602107979289081
+
+## 2026-12-14 22:25 UTC · ответ
+
+@deanmlittle @SimkinStepan @multisig Everyone is gonna fight about how and what when the right answer is just charge 10x the base fee for these right now and figure it out in the next 6 months.
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1673  
+https://x.com/toly/status/2132602823091364221
+
+## 2026-12-14 22:27 UTC · цитата
+
+Can someone fit this thing into 96gb? https://t.co/2bWhDOIJ6T
+
+❤ 119 · 🔁 9 · 💬 43 · цитат 1 · просмотров 31066  
+https://x.com/toly/status/2132603332783169720
+
+## 2026-12-14 22:44 UTC · ответ
+
+@Tmac_SOL Which one?
+
+❤ 4 · 🔁 0 · 💬 7 · цитат 1 · просмотров 2394  
+https://x.com/toly/status/2132607781379482094
+
+## 2026-12-14 22:51 UTC · репост
+
+RT @PeterRizun: FPGA-based SHRINCS wallet live on SCHRINCSnet: signs in a fraction of second, doesn't reuse addresses, the stateful counter…
+
+❤ 0 · 🔁 43 · 💬 0 · цитат 0 · просмотров 11505  
+https://x.com/toly/status/2132609381472915557
+
+## 2026-12-15 00:19 UTC · репост
+
+RT @SimkinStepan: BREAKING: @deanmlittle cooked so now we can win forever
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 10198  
+https://x.com/toly/status/2132631512239730793
+
+## 2026-12-15 00:20 UTC · ответ
+
+@Branche_SC We would have balanced the budget if Biden won and gop got congress.  :(
+
+❤ 11 · 🔁 0 · 💬 8 · цитат 0 · просмотров 2150  
+https://x.com/toly/status/2132631794805821826
+
+## 2026-12-15 00:21 UTC · репост
+
+RT @jacksondenka: and just like that--within a matter of days--crypto is achieving what will take the banks several years and billions of d…
+
+❤ 0 · 🔁 75 · 💬 0 · цитат 0 · просмотров 11002  
+https://x.com/toly/status/2132632054932398471
+
+## 2026-12-15 00:57 UTC · ответ
+
+@tulipking It’s a night and day difference.  As big of a jump as last year 4.5
+
+❤ 7 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3077  
+https://x.com/toly/status/2132641208208081171
+
+## 2026-12-15 01:19 UTC · ответ
+
+@tulipking IQ
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1537  
+https://x.com/toly/status/2132646610698182988
+
+## 2026-12-15 02:33 UTC · цитата
+
+All i did was not get in the way, ask them about the tps reports, and let em know about the upcoming hard quarter https://t.co/xASarbdDti https://t.co/QBDiGidw4w
+
+❤ 95 · 🔁 6 · 💬 33 · цитат 2 · просмотров 17790  
+https://x.com/toly/status/2132665418779353123
+
+## 2026-12-15 02:41 UTC · цитата
+
+No one ever said this when they still let me commit into the validation GitHub https://t.co/pjI3vumw70
+
+❤ 56 · 🔁 3 · 💬 15 · цитат 2 · просмотров 21229  
+https://x.com/toly/status/2132667447778099402
+
+## 2026-12-15 02:43 UTC · цитата
+
+You basically need 1 tok/s out of $100 of hardware to compete with neon-flash. https://t.co/2bWhDOIJ6T
+
+❤ 47 · 🔁 5 · 💬 14 · цитат 0 · просмотров 19828  
+https://x.com/toly/status/2132667807754297583
+
+## 2026-12-15 02:56 UTC · ответ
+
+@PospisilAdam @SimkinStepan @multisig @deanmlittle Don’t we get 1m sphincs spends with 3kb sig?
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1219  
+https://x.com/toly/status/2132671214762262624
+
+## 2026-12-15 02:57 UTC · ответ
+
+@inversebrah It’s Frenché
+
+❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1841  
+https://x.com/toly/status/2132671413450666162
+
+## 2026-12-15 03:59 UTC · пост
+
+SI will limit your tps to your chains tps
+
+❤ 93 · 🔁 11 · 💬 36 · цитат 5 · просмотров 21964  
+https://x.com/toly/status/2132686929787539827

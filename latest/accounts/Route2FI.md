@@ -1,56 +1,86 @@
-# @Route2FI — посты за 2026-12-14
+# @Route2FI — посты за 2026-12-15
 
-Всего: 7
+Всего: 8
 
-## 2026-12-13 14:59 UTC · цитата
+## 2026-12-14 07:33 UTC · пост
 
-Interesting what Vitalik describes here. 
+BTC closed last week at $47,500, up about 2.5%. First green weekly candle after 9 red ones in a row.
 
-Anyone know how you can implement a revert transfer today? https://t.co/CkpV1G7wKv
+The only other nine-week losing streak was in 2022, and back then one green week was followed by more red. 
 
-❤ 136 · 🔁 0 · 💬 18 · цитат 0 · просмотров 29556  
-https://x.com/Route2FI/status/2132128242337550440
+But IMO these statistics tell you nothing, what I care about more is the flows. Spot BTC ETFs took in about $570M last week, the first inflow week in a while. So let's hope for a continuation of that this week.
 
-## 2026-12-13 18:12 UTC · ответ
+Let's get the bag, boys.
 
-@A_Leutenegger 👀
+❤ 285 · 🔁 11 · 💬 30 · цитат 2 · просмотров 35087  
+https://x.com/Route2FI/status/2132378324106096854
 
-Can you revert some bad decisions India 1y ago? 😉
+## 2026-12-14 07:34 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 162  
-https://x.com/Route2FI/status/2132176887107494207
+@boldleonidas real?
 
-## 2026-12-13 18:12 UTC · ответ
+❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1648  
+https://x.com/Route2FI/status/2132378660263076004
 
-@drjasper_eth Tell me more?
+## 2026-12-14 08:54 UTC · пост
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 164  
-https://x.com/Route2FI/status/2132176950093599011
+Most of what has improved my life came from taking a risk I was nervous about. Quitting my 9-to-5 job, writing in public, and investing in imaginary coins all felt uncomfortable at first. But if you think about it, it's scarier to end up like everyone else. So if you try something, even if the end result isn't perfect, you're likely to perform better than most people (because they won't do much to change their lives).
 
-## 2026-12-13 22:33 UTC · ответ
+❤ 436 · 🔁 21 · 💬 29 · цитат 0 · просмотров 34252  
+https://x.com/Route2FI/status/2132398735866855725
 
-@A_Leutenegger 😅😌
+## 2026-12-14 09:05 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 97  
-https://x.com/Route2FI/status/2132242533191385113
+@xbt2027 Real
 
-## 2026-12-13 22:33 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
+https://x.com/Route2FI/status/2132401670340677775
 
-@drjasper_eth Appreciate it!
+## 2026-12-14 14:48 UTC · цитата
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/Route2FI/status/2132242585716724178
+The Nansen leaderboard is still the feature I use the most rn.
 
-## 2026-12-14 05:31 UTC · ответ
+Why it's the best one IMO: it tracks top traders across all their wallets onchain. Hyperliquid, FOMO, Pump, all in one place. Most leaderboards only show one platform, so you only see part of how someone actually trades.
 
-@123skely But then you have to trust that third party service, though. But yes, could def work
+These days I am quite interested in the Anthropic trade. As you can see on the leaderboard screenshot there is an overview on Nansen on who is long/short on $ANT. In general I think this should be a massive short going into Q1 next year, just look at the unlock schedule. Ansem, NMTD and Panceramic are already short with size.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 100  
-https://x.com/Route2FI/status/2132347847421133066
+So yeah, basically how I use it:
+-follow a handful of traders I already respect
+-get pinged the second they open or close
+-then decide myself to copy or not
 
-## 2026-12-14 07:14 UTC · ответ
+Try it with my ref link for 10% off fees: https://t.co/2x6PlMjM8l
 
-@123skely personally not technical enough to do that heh
+❤ 270 · 🔁 5 · 💬 4 · цитат 1 · просмотров 28436  
+https://x.com/Route2FI/status/2132488017692561805
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
-https://x.com/Route2FI/status/2132373762469195876
+## 2026-12-14 14:59 UTC · ответ
+
+@nansen_ai Real, king 💪
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 194  
+https://x.com/Route2FI/status/2132490748008505344
+
+## 2026-12-14 17:51 UTC · цитата
+
+My biggest complaint with Polymarket was always execution.
+
+The markets were great, but 1+ second order latency made it hard to treat like a real trading venue.
+
+NEX basically attacks that problem head on:
+
+~200x faster orders
+~180x faster cancels
+10x more capacity
+
+Pretty meaningful upgrade.
+
+❤ 260 · 🔁 0 · 💬 8 · цитат 1 · просмотров 19878  
+https://x.com/Route2FI/status/2132533918846910645
+
+## 2026-12-14 21:06 UTC · ответ
+
+@schmosby_xbt amazing pasta
+
+❤ 28 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2081  
+https://x.com/Route2FI/status/2132582958754312474
