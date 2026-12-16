@@ -1,128 +1,44 @@
-# @hosseeb — посты за 2026-12-15
+# @hosseeb — посты за 2026-12-16
 
-Всего: 13
+Всего: 5
 
-## 2026-12-14 16:05 UTC · цитата
+## 2026-12-15 15:58 UTC · ответ
 
-https://t.co/6D9PhkndQR https://t.co/5h0KEfCVNG
+@DrDoubtPhD I feel like "My Claude got prompt injected and now all of my accounts got drained" would go viral in 10 seconds.
 
-❤ 51 · 🔁 4 · 💬 5 · цитат 3 · просмотров 6977  
-https://x.com/hosseeb/status/2132507387588407764
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 161  
+https://x.com/hosseeb/status/2132867931172409423
 
-## 2026-12-14 16:27 UTC · цитата
+## 2026-12-15 20:01 UTC · пост
 
-Believe it or not, "keeping China poor" is not actually part of our foreign policy.
+Oh, good. https://t.co/fZsV0dY2DA
 
-We should probably keep it that way. Mercantilism does not have a good track record. https://t.co/Xmg4BJ2ALp
+❤ 26 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6417  
+https://x.com/hosseeb/status/2132929068274434114
 
-❤ 26 · 🔁 1 · 💬 3 · цитат 0 · просмотров 5257  
-https://x.com/hosseeb/status/2132512918319357993
+## 2026-12-15 20:16 UTC · цитата
 
-## 2026-12-14 16:49 UTC · цитата
+This take is wrong. AIs are not going to run "the entire search space of profitable digital businesses."
 
-Interestingly, Dario doesn't want to entertain P(doom) estimates anymore. 
+There are very few businesses whose only inputs are intelligence and capital.
 
-There are some obvious uncharitable readings of why that might be.
+Other stuff you need:
 
-But the more charitable read on why he'd be suddenly backing off P(doom) estimates: the public is totally innumerate and rounds every probability estimate to 0% or 100%.
+* Relationships (who will pick up the phone / try your product / invest) https://t.co/EbPR9sln1Y
 
-He has a massive public stage now and has to adapt his communication style to a global audience. A 10% P(doom) that doesn't happen--which you're implying is 90% likely--will still mean you're the boy who cried wolf and the public + politicians will punish you and degrade your credibility. Issuing the same warnings without specific probabilities is somehow considered much more reasonable.
+❤ 53 · 🔁 3 · 💬 8 · цитат 0 · просмотров 7862  
+https://x.com/hosseeb/status/2132932943597453570
 
-Probabilities are for experts, not mass communication on TV.
+## 2026-12-16 00:05 UTC · ответ
 
-❤ 47 · 🔁 2 · 💬 5 · цитат 1 · просмотров 8897  
-https://x.com/hosseeb/status/2132518371656884284
+@dwarkesh_sp I think the main explanatory variable here is just quantity. If more humans could make original music videos, you'd have higher standards for them.
 
-## 2026-12-14 16:52 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 578  
+https://x.com/hosseeb/status/2132990505332228274
 
-I think in an industrial production sense yes, but mercantilism is about a zero-sum philosophy of wealth, not purely WRT industrial production. 
+## 2026-12-16 03:55 UTC · пост
 
-I think rather China views manufacturing and industrial production as their superpower and greatest path to long-term economic heft and geopolitical power. And so far that's been vindicated, but it likely tops out.
+Every major chain says it has a post-quantum plan. Here's the calendar I'm watching to see who ships on time (relevant to our portfolio)👇 https://t.co/8ef5KqQJzo
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 180  
-https://x.com/hosseeb/status/2132518981261279560
-
-## 2026-12-14 17:11 UTC · ответ
-
-@harryhendrix27 @rabois I'd argue power is also positive sum. Mao had more absolute power over China during the Cultural Revolution, but China itself was destitute farmland. King of a small pond. 
-
-Xi Jinping is not as powerful as Mao was, but he exercises that power over a much more important country.
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 176  
-https://x.com/hosseeb/status/2132524001717338208
-
-## 2026-12-14 19:39 UTC · цитата
-
-The latency on this looks incredible.
-
-That said, I'm not totally sure who this is for. I guess if you're eating while using the computer? 
-
-Voice dictation like Wispr Flow makes sense because the bitrate of speaking is faster than typing. But for navigating a UI? A mouse is already a fast and precise pointer and language is bad at pointing.
-
-Imagine reading a document: "OK scroll down. No, not that far. Up a little. OK, click the article link. No, not that one. The one on the left. THE LEFT."
-
-❤ 413 · 🔁 14 · 💬 152 · цитат 15 · просмотров 81800  
-https://x.com/hosseeb/status/2132561240757284964
-
-## 2026-12-14 22:08 UTC · ответ
-
-Tried it out now that it's available on my Codex. It is indeed lightning fast and quite impressive at computer use.
-
-That said, still feels like it's not making me faster. It's more cognitive load to say what I want it to do than to just click it myself when it comes to browsing the web.
-
-That said, seems great for filling out forms and business automation. Plus it will only get faster. So maybe I will change my mind as it gets smarter.
-
-Also possible that the UI for the web was not built for this kind of usage, which is why it doesn't feel great. Apps that are ideal for this would probably look quite different than modern web apps. It feels sort of like navigating menus over a phone.
-
-❤ 35 · 🔁 0 · 💬 4 · цитат 0 · просмотров 5193  
-https://x.com/hosseeb/status/2132598727487664330
-
-## 2026-12-14 22:12 UTC · ответ
-
-I suspect the people who are like "this is obviously awesome and I will use it everyday" are spending most of their time in apps that involve a lot of clicking. Not mostly web / email. Like if you're spending a lot of your time clicking through Salesforce panes or using shittily designed enterprise software.
-
-That, I agree, this is great for.
-
-❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5346  
-https://x.com/hosseeb/status/2132599596392325316
-
-## 2026-12-14 22:12 UTC · ответ
-
-(Plus amazing for accessibility, etc.)
-
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4582  
-https://x.com/hosseeb/status/2132599686158819409
-
-## 2026-12-14 22:23 UTC · ответ
-
-@loavesandleo Models across the board seem quite robust against prompt injection these days
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 210  
-https://x.com/hosseeb/status/2132602316163609030
-
-## 2026-12-15 00:40 UTC · цитата
-
-This was eye-opening to how Skydive is a gamechanger for apps with complex, multi-step visual UIs (Final Cut, Photoshop, Ableton etc). It collapses 20 clicks into 1 command.
-
-For people who work mostly in text (email, Slack, social media etc) it's not as much of a gamechanger. https://t.co/rZCkO3tHaZ
-
-❤ 145 · 🔁 5 · 💬 12 · цитат 3 · просмотров 29462  
-https://x.com/hosseeb/status/2132636952172351957
-
-## 2026-12-15 02:51 UTC · ответ
-
-@0xGeed I think if you're an email employee and moving faster with this, you should learn keyboard shortcuts.
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 392  
-https://x.com/hosseeb/status/2132669906865041498
-
-## 2026-12-15 03:19 UTC · пост
-
-Is prompt injection basically solved for frontier models at this point?
-
-The benchmarks say 99.8% prompt injection resistance on frontier model. But that would mean that 1 in 500 people are getting prompt injected. If that were true, I feel like I should be hearing about this all the time and yet seems like I never do?
-
-Thoughts?
-
-❤ 25 · 🔁 0 · 💬 18 · цитат 3 · просмотров 3935  
-https://x.com/hosseeb/status/2132676774467408358
+❤ 74 · 🔁 4 · 💬 26 · цитат 4 · просмотров 8204  
+https://x.com/hosseeb/status/2133048367219691619

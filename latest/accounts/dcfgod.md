@@ -1,19 +1,37 @@
-# @dcfgod — посты за 2026-12-15
+# @dcfgod — посты за 2026-12-16
 
-Всего: 2
+Всего: 4
 
-## 2026-12-14 20:34 UTC · пост
+## 2026-12-15 19:14 UTC · репост
 
-Ant trading at 2.3T makes OpenAI at 1.3 on hyperliquid seem pretty good
+RT @ItsAlwaysZonny: The little game played between attackers and defenders is entirely different than it was ~1yr ago.
 
-Ik their numbers are worse but astra seems to have hit and the computer use stuff is exciting
+Every adversary has…
 
-❤ 81 · 🔁 0 · 💬 13 · цитат 1 · просмотров 12600  
-https://x.com/dcfgod/status/2132575074184241307
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1316  
+https://x.com/dcfgod/status/2132917177992757617
 
-## 2026-12-14 21:39 UTC · репост
+## 2026-12-15 22:41 UTC · ответ
 
-RT @AleaResearch: https://t.co/tf5izhOhK9
+@Brentsketit a1 mini been using for years and love it
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1196  
-https://x.com/dcfgod/status/2132591303544185039
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 361  
+https://x.com/dcfgod/status/2132969442904531415
+
+## 2026-12-16 01:41 UTC · репост
+
+RT @yq_acc: Ethereum's first PQAI call, in short 🧵
+https://t.co/ihNvXofetx
+
+- Aims: PQ accounts Q1 2027, consensus Q1/Q2
+- Hegotá: EIP-8141…
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1083  
+https://x.com/dcfgod/status/2133014549632876848
+
+## 2026-12-16 02:54 UTC · репост
+
+RT @sshxbt: ANT's market cap has flipped the entire cryptocurrency market cap
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1047  
+https://x.com/dcfgod/status/2133032898341257616

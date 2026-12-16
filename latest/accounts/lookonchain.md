@@ -1,174 +1,197 @@
-# @lookonchain — посты за 2026-12-15
+# @lookonchain — посты за 2026-12-16
 
-Всего: 14
+Всего: 16
 
-## 2026-12-14 07:34 UTC · цитата
+## 2026-12-15 09:48 UTC · пост
 
-Remember the whale who longed $BTC right at the bottom?
+James Wynn(@JamesWynnReal) is now living off referral rewards!
 
-The "$42K BTC Bottom Buyer" is now sitting on $6.47M in profit, still holding a 20x long on 1,479.6 $BTC ($70.14M).
+He has lost $22.09M on #Hyperliquid, and his account now holds just $6.64.
 
-https://t.co/PPbptRyXsV https://t.co/RYGWImbwxZ
+Since returning on Oct 23, he has claimed referral rewards 112 times, totaling $13.1K.
 
-❤ 443 · 🔁 23 · 💬 80 · цитат 9 · просмотров 73777  
-https://x.com/lookonchain/status/2132378743771660389
+Today, he claimed another $255.95. https://t.co/bBKDapVwW7
 
-## 2026-12-14 10:41 UTC · пост
+❤ 581 · 🔁 29 · 💬 115 · цитат 27 · просмотров 125911  
+https://x.com/lookonchain/status/2132774679412924873
 
-A Bitcoin OG wallet just moved all 700 $BTC($32.76M) after over 13 years of dormancy, possibly to #GalaxyDigital to sell.
+## 2026-12-15 10:12 UTC · пост
 
-The wallet received 700 $BTC from #MtGox 13+ years ago when #Bitcoin was trading at $123.
+Arthur Hayes(@CryptoHayes) is buying the tokens he's been shilling — $HYPE, $UNI, and $ENA.
 
-That's a $32.7M profit and a 380x return!
+On-chain data shows that he has already bought $7.58M worth of tokens, including:
 
-https://t.co/DtklwTLxRt https://t.co/bmDYQuuPKY
+75,061 $HYPE ($4.52M) at $60.22
+15.5M $ENA ($1.6M) at $0.103
+381,430 $UNI ($1.46M) at $3.82 https://t.co/7n9J6Xdkmi
 
-❤ 268 · 🔁 19 · 💬 54 · цитат 13 · просмотров 59664  
-https://x.com/lookonchain/status/2132425780168941847
+❤ 165 · 🔁 7 · 💬 36 · цитат 7 · просмотров 55043  
+https://x.com/lookonchain/status/2132780712038473978
 
-## 2026-12-14 13:38 UTC · пост
+## 2026-12-15 10:18 UTC · пост
 
-Dec 14 Update:
+The "Spot-to-20x" Trader sold 29.89 $BTC ($1.33M) on #Hyperliquid and then opened a 20x long on 590.87 $BTC ($26.63M).
+
+He's now up $441K.
+
+Entry price: $44,341.5
+Liquidation price: $42,660.4
+
+https://t.co/p1kCFcuTDB https://t.co/JadeikizGW
+
+❤ 136 · 🔁 4 · 💬 31 · цитат 5 · просмотров 53896  
+https://x.com/lookonchain/status/2132782441513508909
+
+## 2026-12-15 11:22 UTC · пост
+
+ETH whale 0xd4f9 unstaked 8,147 $ETH ($15.82M) a month ago when $ETH was trading at $1,942, but held off on selling.
+
+Now that $ETH has dropped to $1,364, he has deposited 8,646 $ETH ($11.79M) into #Binance to sell.
+
+The whale bought 23,548 $ETH ($76M) at an average price of https://t.co/SPFVevV8Dd
+
+❤ 214 · 🔁 14 · 💬 48 · цитат 4 · просмотров 58398  
+https://x.com/lookonchain/status/2132798515550273946
+
+## 2026-12-15 12:12 UTC · пост
+
+Whales are accumulating $ETH!
+
+5 newly created wallets have withdrawn 14,056 $ETH ($19.5M) from #Binance and #OKX in the past 4 hours.
+
+https://t.co/yiiy6E5dxf
+https://t.co/udpPS2M6no
+https://t.co/ToJQaejCmx
+https://t.co/zNvbducPRt
+https://t.co/XEekiqKIh4 https://t.co/DPsWvCQAEQ
+
+❤ 346 · 🔁 21 · 💬 42 · цитат 9 · просмотров 62482  
+https://x.com/lookonchain/status/2132810966811455994
+
+## 2026-12-15 13:31 UTC · пост
+
+Dec 15 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: -5,737 $BTC(-$268.43M)🔴
-7D NetFlow: +12,393 $BTC(+$579.9M)🟢
+1D NetFlow: -3,481 $BTC(-$159.55M)🔴
+7D NetFlow: +3,795 $BTC(+$173.93M)🟢
 
 #Ethereum ETFs:
-1D NetFlow: -11,150 $ETH(-$16.15M)🔴
-7D NetFlow: +29,899 $ETH(+$43.31M)🟢 https://t.co/t9O0hTz5H6
+1D NetFlow: -2,078 $ETH(-$2.91M)🔴
+7D NetFlow: +13,041 $ETH(+$18.27M)🟢 https://t.co/fud0lbWU0u
 
-❤ 123 · 🔁 12 · 💬 28 · цитат 3 · просмотров 50248  
-https://x.com/lookonchain/status/2132470343554216115
+❤ 90 · 🔁 4 · 💬 15 · цитат 4 · просмотров 45523  
+https://x.com/lookonchain/status/2132830923284676613
 
-## 2026-12-14 13:45 UTC · пост
+## 2026-12-15 14:23 UTC · пост
 
-Dec 7–Dec 13, 2026 #LookonchainWeeklyReport
+A #BitcoinOG wallet (1KVyYV) moved all 1,000 $BTC ($45.67M) after over 15 years of dormancy.
 
-🟢 Overview
-Stablecoin supply grew by $2.47B last week, DEX spot volume fell and perp volume fell, while public companies added 973.0 BTC.
+When this OG received the 1,000 $BTC 15 years ago, #Bitcoin was trading at just $26.
 
-🟢 Stablecoin Market
-The total stablecoin market cap increased by $2.47B.
+That's a 1,733x return!
 
-🟢 Spot & Perps Trading Volume on DEXs
-DEX spot volume fell 48.15% and perp volume fell 43.16% WoW.
+https://t.co/v1pf8B8OBY https://t.co/JBHJXatkxr
 
-🟢 Protocol Revenue
-Protocol revenue fell 21.03% WoW, while Hylo led weekly revenue growth with a 4534% increase.
+❤ 232 · 🔁 11 · 💬 42 · цитат 7 · просмотров 54102  
+https://x.com/lookonchain/status/2132844008246566941
 
-🟢 Last week, 8 companies increased their $BTC holdings by a combined 973.0 $BTC($45.61M).
+## 2026-12-16 01:08 UTC · пост
 
-🟢 Institutional/Whale Activity
-#Strategy bought 500 $BTC($23.44M), and #Bitmine bought 7,578 $ETH($10.99M) last week.
+MetaPlanet deposited another 8,410 $BTC($379M) into #CoinbasePrime over the past 18 hours.
 
-❤ 57 · 🔁 5 · 💬 18 · цитат 2 · просмотров 46710  
-https://x.com/lookonchain/status/2132471981274747378
+https://t.co/ux3OwC0yPi https://t.co/DARaQ6Ujjj
 
-## 2026-12-15 01:15 UTC · пост
+❤ 268 · 🔁 21 · 💬 37 · цитат 7 · просмотров 51121  
+https://x.com/lookonchain/status/2133006255308636617
 
-Arthur Hayes(@CryptoHayes) bought another 16,570 $HYPE($1M) and 186,001 $UNI($707K) in the past 2 hours.
+## 2026-12-16 01:15 UTC · пост
 
-Since Dec 8, he has bought a total of:
+Trump Media deposited another 150 $BTC ($6.67M) into #Binance, bringing its total deposits to 750 $BTC ($35.1M).
 
-50,108 $HYPE ($3.03M) at $60.4
-381,430 $UNI ($1.46M) at $3.82
-10.52M $ENA ($1.1M) at $0.105
+https://t.co/b8FnEmGpPh https://t.co/tY9w9nBkkq
 
-https://t.co/DXKXubxP65 https://t.co/zNBVwSondb
+❤ 185 · 🔁 16 · 💬 22 · цитат 10 · просмотров 47797  
+https://x.com/lookonchain/status/2133008096893263989
 
-❤ 220 · 🔁 16 · 💬 39 · цитат 8 · просмотров 48904  
-https://x.com/lookonchain/status/2132645721795182631
+## 2026-12-16 01:22 UTC · пост
 
-## 2026-12-15 01:34 UTC · пост
+A whale just deposited 6,245 $BTC($281.6M) to #Binance over the past 14 hours.
 
-Aguila Trades (@AguilaTrades) is back in action!
+https://t.co/5bbSXnqpYm https://t.co/tXnEHTUSTL
 
-He opened a 40x long on 1,500 $BTC ($68.34M) at an entry price of $45,468.90.
+❤ 236 · 🔁 21 · 💬 38 · цитат 3 · просмотров 39413  
+https://x.com/lookonchain/status/2133009861508276261
 
-Liquidation price: $44,626.47
+## 2026-12-16 02:14 UTC · пост
 
-https://t.co/3KebVFQ2Rw https://t.co/s20b5Vp3ZW
+This guy could have walked away with $14M+ in profit, but held on for $ETH staking rewards and ended up losing $4M.
 
-❤ 231 · 🔁 10 · 💬 58 · цитат 12 · просмотров 54425  
-https://x.com/lookonchain/status/2132650406639706327
+He bought 5,502 $ETH ($12.12M) at $2,202 in Feb and Mar 2025 and staked them, earning 256 $ETH ($356K) in rewards.
 
-## 2026-12-15 01:48 UTC · пост
+At the peak, he was up over $14M.
 
-Another day of liquidations!
+Just 6 hours ago, he sold all 5,757 $ETH ($8.11M) at a loss of $4M.
 
-Trader 0x7c4b went long on 400 $BTC ($18.07M) and got fully liquidated in just 14 hours, losing $821K.
+https://t.co/CyRYWPfegI
+https://t.co/4tar9AUnQy
+https://t.co/purqoaJjVv
+https://t.co/VTfWfvua36
 
-Trader 0x8119 went long on $BTC twice and got liquidated within hours both times, with a total of 384.24 $BTC ($17.53M) liquidated. https://t.co/V9SY0los2w
+❤ 140 · 🔁 15 · 💬 39 · цитат 4 · просмотров 42355  
+https://x.com/lookonchain/status/2133023041110286414
 
-❤ 103 · 🔁 8 · 💬 33 · цитат 1 · просмотров 38270  
-https://x.com/lookonchain/status/2132654039624249547
+## 2026-12-16 02:35 UTC · пост
 
-## 2026-12-15 02:16 UTC · пост
+A mysterious whale is swapping $BTC for $ETH!
 
-After over 4 years of dormancy, whale 0x6049 spent 7.16M $DAI to buy 4,916 $ETH at $1,456 and then deposited the $ETH into #TornadoCash.
+9 wallets, possibly belonging to the same whale, swapped a total of 516.42 $BTC ($23M) for 16,680 $ETH ($23M) via THORChain over the past 16 hours.
 
-https://t.co/EIloyv1156 https://t.co/u62oFxCXMg
+0x9d4D72E8eB6002C920B1a29a3Ea0029D073Ef381
+0xD97E94cfDA1bdC4D63CB09b6cC10E7a692c06b1b
+0xB9c35904B92F74a988ffD122c25802F259027aA1
+0x4069907f05dD4E4d84c2caeFEb141c86E77BC024
+0xbE4f9c1540904263737a9Ed4D00242aF8D2D701E
+0x337e9D5251dA70c03bdd3dD83f1a51a1E6248625
+0x8371EBab9c5634d8f2AF6B789ae0ae4a06B57815
+0x859f72232D4d7b3FaC798311FE0dF61AfbA23e99
+0x78cb2E6b76E25646D1763B009178B8Fc5A609cBC
 
-❤ 53 · 🔁 2 · 💬 17 · цитат 0 · просмотров 34125  
-https://x.com/lookonchain/status/2132661109178151328
+❤ 183 · 🔁 13 · 💬 50 · цитат 10 · просмотров 41059  
+https://x.com/lookonchain/status/2133028186044907954
 
-## 2026-12-15 02:27 UTC · пост
+## 2026-12-16 02:42 UTC · пост
 
-Trump Media has deposited 150 $BTC ($7M) into #Binance every day for the past 4 days, totaling 600 $BTC ($28.4M).
+Another miner wallet woke up after over 16 years of dormancy, moving 50 $BTC ($2.23M) to 10 new wallets.
 
-https://t.co/b8FnEmGpPh https://t.co/Ud8c4RJJEe
+https://t.co/tKDh0KTdM0 https://t.co/MpMDtw6K7Z
 
-❤ 143 · 🔁 13 · 💬 26 · цитат 5 · просмотров 37370  
-https://x.com/lookonchain/status/2132663868120006896
+❤ 94 · 🔁 5 · 💬 24 · цитат 0 · просмотров 35951  
+https://x.com/lookonchain/status/2133030071116112207
 
-## 2026-12-15 02:31 UTC · пост
+## 2026-12-16 05:16 UTC · пост
 
-MetaPlanet deposited another 1,575 $BTC ($73.72M) into #CoinbasePrime 6 hours ago.
+Galaxy Digital deposited 36,000 $ETH($50.29M) into #OKX and #Bybit 2 hours ago.
 
-https://t.co/ux3OwC0yPi https://t.co/GH1LEfhkil
+https://t.co/ijmy1oypHS https://t.co/c7G1qMuBKA
 
-❤ 166 · 🔁 20 · 💬 34 · цитат 7 · просмотров 45293  
-https://x.com/lookonchain/status/2132664795371581853
+❤ 87 · 🔁 3 · 💬 26 · цитат 3 · просмотров 34596  
+https://x.com/lookonchain/status/2133068685292294627
 
-## 2026-12-15 03:39 UTC · пост
+## 2026-12-16 05:53 UTC · пост
 
-Whale t1KU3M deposited 12,087 $ZEC ($8.6M) into #Binance 16 hours ago.
+In the $100K bet between Arthur Hayes ($HYPE) and Kyle Samani ($SOL), Arthur Hayes is currently in the lead.
 
-https://t.co/wG0yKLC7t5 https://t.co/GyoCqQpkZT
+@CryptoHayes has bought 75,061 $HYPE ($4.52M) at ~$60.22 since Dec 8, while @KyleSamani has deposited 1.17M $SOL ($74.5M) to #FalconX and #Wintermute since Nov 18. https://t.co/Lxsiz7tW7y
 
-❤ 82 · 🔁 3 · 💬 21 · цитат 2 · просмотров 38271  
-https://x.com/lookonchain/status/2132682038604128732
+❤ 108 · 🔁 11 · 💬 32 · цитат 8 · просмотров 39192  
+https://x.com/lookonchain/status/2133078035255681174
 
-## 2026-12-15 04:45 UTC · цитата
+## 2026-12-16 06:58 UTC · пост
 
-The Binance hacker keeps dumping $ETH, having sold another 26,487 $ETH ($38.07M) over the past 24 hours.
+One of Genesis Trading's largest creditors deposited 9,950 $ETH ($14M) into #CoinbasePrime today after over a year of inactivity.
 
-The hacker still holds 158,872 $ETH ($219M).
+The creditor has received a total of 136,705 $ETH ($428.7M) in repayments at an average price of $3,136, with an estimated 37,131 $ETH ($51.6M) yet https://t.co/dfkge3spxW
 
-https://t.co/jKWvcOSJCB
-https://t.co/abnlq2KriR https://t.co/OESrKrljbu
-
-❤ 143 · 🔁 13 · 💬 25 · цитат 5 · просмотров 41495  
-https://x.com/lookonchain/status/2132698506150473868
-
-## 2026-12-15 05:08 UTC · пост
-
-Whale 0xdd6a, who has staked 20.22M $ASTER ($7.68M), is shorting $ETH, $BTC, $SOL, $XRP, and $DOGE with 20x leverage on Aster — all in profit!
-
-The whale has made a total profit of $15.16M, including $14.97M in realized profit and $192K in unrealized profit. https://t.co/kMoSFFTahz
-
-❤ 88 · 🔁 4 · 💬 18 · цитат 1 · просмотров 34403  
-https://x.com/lookonchain/status/2132704240011481398
-
-## 2026-12-15 05:17 UTC · цитата
-
-Gambler 0x0488 closed his long on 850 $BTC ($38.2M) 1 hour ago, losing $2.82M.
-
-He then flipped short on 300 $BTC ($13.43M) with a liquidation price of $46,148.8.
-
-This guy is a true gambler — loses on longs, flips short; loses on shorts, flips long again.
-https://t.co/qaeQSQ268f https://t.co/IINVMJQmTj
-
-❤ 107 · 🔁 5 · 💬 31 · цитат 2 · просмотров 36806  
-https://x.com/lookonchain/status/2132706524971852017
+❤ 47 · 🔁 7 · 💬 12 · цитат 1 · просмотров 24896  
+https://x.com/lookonchain/status/2133094510842568767

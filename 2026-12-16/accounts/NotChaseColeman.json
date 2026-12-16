@@ -1,0 +1,41 @@
+[
+ {
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-16T04:03:59.000Z",
+  "text": "RT @floordotsupply: floor.",
+  "url": "https://x.com/NotChaseColeman/status/2133050482327277906",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 485
+ },
+ {
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "reply",
+  "created_at": "2026-12-16T04:05:26.000Z",
+  "text": "@floordotsupply floor.",
+  "url": "https://x.com/NotChaseColeman/status/2133050843964547258",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 80
+ },
+ {
+  "username": "NotChaseColeman",
+  "username_canon": "NotChaseColeman",
+  "type": "retweet",
+  "created_at": "2026-12-16T05:00:45.000Z",
+  "text": "RT @floordotsupply: a massive change is needed",
+  "url": "https://x.com/NotChaseColeman/status/2133064768147890601",
+  "likes": 0,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 455
+ }
+]

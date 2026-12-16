@@ -1,26 +1,50 @@
-# @tomhschmidt — посты за 2026-12-15
+# @tomhschmidt — посты за 2026-12-16
 
-Всего: 3
+Всего: 6
 
-## 2026-12-14 08:58 UTC · ответ
+## 2026-12-15 16:43 UTC · репост
 
-@geoxcoelho 1) this is just god of the gaps for AI (“oh sure it can make hands with five fingers, but it’ll never be able to one-shot a big studio animation!”). Zoom out!
+RT @andyyy: 2027 prediction:
 
-2) pretty sure there are zillions of other artists who have found ways to use AI to make art!
+Ethena firmly claims the category leader in neobanks by means of being the only vertically integrated, issuer…
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 103  
-https://x.com/tomhschmidt/status/2132399884741566621
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 203  
+https://x.com/tomhschmidt/status/2132879194636071051
 
-## 2026-12-14 11:12 UTC · ответ
+## 2026-12-15 18:52 UTC · пост
 
-@sfspacesquid let’s fucking swarm on this shit https://t.co/oXxuaBMUWB
+and we're calling it ... Anchorthropic https://t.co/2fFw4GVZEL
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 139  
-https://x.com/tomhschmidt/status/2132433473730498684
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1576  
+https://x.com/tomhschmidt/status/2132911805521408333
 
-## 2026-12-14 16:36 UTC · ответ
+## 2026-12-15 18:54 UTC · ответ
 
-@geoxcoelho sure, my point is that these issues will not exist in a very short amount of time, much in the same way that illustrators barfed on DALL-E. these critiques strike me as pedantic and shortsighted more than insightful.
+@FrankieIsLost TP moment
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
-https://x.com/tomhschmidt/status/2132515185579450614
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 206  
+https://x.com/tomhschmidt/status/2132912272624267689
+
+## 2026-12-15 19:43 UTC · пост
+
+"no, everyone *else's* systems are hacked. cloudflare is post-quantum" https://t.co/ZQuUYTfO5c
+
+❤ 42 · 🔁 2 · 💬 2 · цитат 0 · просмотров 2209  
+https://x.com/tomhschmidt/status/2132924574123839838
+
+## 2026-12-15 23:05 UTC · ответ
+
+@TheStalwart 上有天堂
+下有苏杭
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 338  
+https://x.com/tomhschmidt/status/2132975439534542872
+
+## 2026-12-15 23:15 UTC · цитата
+
+who are we? we are bird. we are glass office building.
+
+but don't worry. you can't use cash in the eu anymore, so it doesn't even matter. https://t.co/gsKTrZ0nNV
+
+❤ 58 · 🔁 1 · 💬 8 · цитат 0 · просмотров 4095  
+https://x.com/tomhschmidt/status/2132977886483153150

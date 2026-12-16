@@ -1,12 +1,37 @@
-# @rleshner — посты за 2026-12-15
+# @rleshner — посты за 2026-12-16
 
-Всего: 1
+Всего: 4
 
-## 2026-12-14 21:26 UTC · репост
+## 2026-12-15 12:10 UTC · пост
 
-RT @SuperstateInc: Most onchain assets work like cash: steal the key, and you have the asset.
+Dear @OpenAI @AnthropicAI @GeminiApp it would be great if I could just 👍👎🔥🚀 emoji on a model response instead typing things or talking
 
-Superstate assets work like securities. A tr…
+❤ 34 · 🔁 3 · 💬 13 · цитат 0 · просмотров 19456  
+https://x.com/rleshner/status/2132810630923239429
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 554  
-https://x.com/rleshner/status/2132588011493757028
+## 2026-12-15 15:09 UTC · репост
+
+RT @SuperstateInc: Tokenized shares should do everything a traditional share does, including vote.
+
+Superstate is collaborating with @Broad…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 624  
+https://x.com/rleshner/status/2132855493810909213
+
+## 2026-12-15 16:49 UTC · репост
+
+RT @TheBlockCo: THE BLOCK: Broadridge $BR and Superstate are working to expand onchain proxy voting and shareholder communications for publ…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 540  
+https://x.com/rleshner/status/2132880795886817319
+
+## 2026-12-15 17:01 UTC · репост
+
+RT @SuperstateInc: Superstate now supports @avax.
+
+Institutions are building on Avalanche. Superstate is building with them.
+
+More news on…
+
+❤ 0 · 🔁 34 · 💬 0 · цитат 0 · просмотров 635  
+https://x.com/rleshner/status/2132883817178206270

@@ -1,86 +1,157 @@
-# @Route2FI — посты за 2026-12-15
+# @Route2FI — посты за 2026-12-16
 
-Всего: 8
+Всего: 18
 
-## 2026-12-14 07:33 UTC · пост
+## 2026-12-15 11:10 UTC · цитата
 
-BTC closed last week at $47,500, up about 2.5%. First green weekly candle after 9 red ones in a row.
+One of the weirdest things about this cycle is that many of the companies people most want exposure to are still private.
 
-The only other nine-week losing streak was in 2022, and back then one green week was followed by more red. 
+OpenAI, Stripe, Anduril, Revolut, Perplexity, etc.
 
-But IMO these statistics tell you nothing, what I care about more is the flows. Spot BTC ETFs took in about $570M last week, the first inflow week in a while. So let's hope for a continuation of that this week.
+Normally you just watch them grow for years and hope you get a decent entry whenever they eventually IPO. https://t.co/gDh0Fm8JeK
 
-Let's get the bag, boys.
+❤ 248 · 🔁 1 · 💬 2 · цитат 0 · просмотров 18774  
+https://x.com/Route2FI/status/2132795480157360539
 
-❤ 285 · 🔁 11 · 💬 30 · цитат 2 · просмотров 35087  
-https://x.com/Route2FI/status/2132378324106096854
+## 2026-12-15 11:57 UTC · цитата
 
-## 2026-12-14 07:34 UTC · ответ
+Ngl, this looks cool AF.
 
-@boldleonidas real?
+Skydive lets you operate your computer by talking to ChatGPT.
 
-❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1648  
-https://x.com/Route2FI/status/2132378660263076004
+Let's say you want to quickly see the reaction in TradingView to what happened when Druckenmiller bought $HYPE. In just a second, it will pull up the exact point on any timeframe you want and https://t.co/kfgqZhi6Kg
 
-## 2026-12-14 08:54 UTC · пост
+❤ 156 · 🔁 2 · 💬 13 · цитат 0 · просмотров 21586  
+https://x.com/Route2FI/status/2132807265925186021
 
-Most of what has improved my life came from taking a risk I was nervous about. Quitting my 9-to-5 job, writing in public, and investing in imaginary coins all felt uncomfortable at first. But if you think about it, it's scarier to end up like everyone else. So if you try something, even if the end result isn't perfect, you're likely to perform better than most people (because they won't do much to change their lives).
+## 2026-12-15 12:29 UTC · цитата
 
-❤ 436 · 🔁 21 · 💬 29 · цитат 0 · просмотров 34252  
-https://x.com/Route2FI/status/2132398735866855725
+$GEN is live today.
 
-## 2026-12-14 09:05 UTC · ответ
+GenLayer is building a way to settle disputes between AI agents. As agents start making deals and moving money on their own, something has to decide who's right when they disagree. IMO that's an interesting primitive to own.
 
-@xbt2027 Real
+For context, a few AI x crypto https://t.co/5mWqbBBCN5
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
-https://x.com/Route2FI/status/2132401670340677775
+❤ 240 · 🔁 1 · 💬 5 · цитат 0 · просмотров 14546  
+https://x.com/Route2FI/status/2132815388261921208
 
-## 2026-12-14 14:48 UTC · цитата
+## 2026-12-15 12:32 UTC · ответ
 
-The Nansen leaderboard is still the feature I use the most rn.
+@DefiIgnas wait, you didn't use Vari for trading at all ser? besides the 2k
 
-Why it's the best one IMO: it tracks top traders across all their wallets onchain. Hyperliquid, FOMO, Pump, all in one place. Most leaderboards only show one platform, so you only see part of how someone actually trades.
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 536  
+https://x.com/Route2FI/status/2132816148043276654
 
-These days I am quite interested in the Anthropic trade. As you can see on the leaderboard screenshot there is an overview on Nansen on who is long/short on $ANT. In general I think this should be a massive short going into Q1 next year, just look at the unlock schedule. Ansem, NMTD and Panceramic are already short with size.
+## 2026-12-15 12:36 UTC · ответ
 
-So yeah, basically how I use it:
--follow a handful of traders I already respect
--get pinged the second they open or close
--then decide myself to copy or not
+@DefiIgnas oh, okay :/
 
-Try it with my ref link for 10% off fees: https://t.co/2x6PlMjM8l
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 208  
+https://x.com/Route2FI/status/2132817026410582018
 
-❤ 270 · 🔁 5 · 💬 4 · цитат 1 · просмотров 28436  
-https://x.com/Route2FI/status/2132488017692561805
+## 2026-12-15 12:47 UTC · ответ
 
-## 2026-12-14 14:59 UTC · ответ
+@DefiIgnas nice to get an airdrop anyway then :)
 
-@nansen_ai Real, king 💪
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 245  
+https://x.com/Route2FI/status/2132819799180980246
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 194  
-https://x.com/Route2FI/status/2132490748008505344
+## 2026-12-15 15:42 UTC · пост
 
-## 2026-12-14 17:51 UTC · цитата
+2 months ago we were at 86k. We believed the easy road was ahead of us. Weird how fast things change, tbh.
 
-My biggest complaint with Polymarket was always execution.
+❤ 231 · 🔁 3 · 💬 29 · цитат 1 · просмотров 13665  
+https://x.com/Route2FI/status/2132863754438357101
 
-The markets were great, but 1+ second order latency made it hard to treat like a real trading venue.
+## 2026-12-15 15:45 UTC · ответ
 
-NEX basically attacks that problem head on:
+@impixiecat real man
 
-~200x faster orders
-~180x faster cancels
-10x more capacity
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 306  
+https://x.com/Route2FI/status/2132864713675677836
 
-Pretty meaningful upgrade.
+## 2026-12-15 15:45 UTC · ответ
 
-❤ 260 · 🔁 0 · 💬 8 · цитат 1 · просмотров 19878  
-https://x.com/Route2FI/status/2132533918846910645
+@insomniac988 yeep
 
-## 2026-12-14 21:06 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 296  
+https://x.com/Route2FI/status/2132864747645354112
 
-@schmosby_xbt amazing pasta
+## 2026-12-15 15:46 UTC · ответ
 
-❤ 28 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2081  
-https://x.com/Route2FI/status/2132582958754312474
+@unceenc changing my mind every other day hah. hbu?
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 296  
+https://x.com/Route2FI/status/2132864805350355373
+
+## 2026-12-15 17:29 UTC · цитата
+
+Kraken Launch has only run three token sales so far: YieldBasis, https://t.co/NellOXMNj7 and Squid. Teneo is the 4th.
+
+Terms:
+-$40M FDV, ~$2.5M raise
+-100% unlocked at TGE (Q1 2027)
+-merit-based allocation, KYC required, not guaranteed
+
+Presale is now live on Kraken for 72h: https://t.co/07B0vbWGXc
+
+Teneo is a network of real devices that gives AI agents and businesses access to live public web data. It’s already live, with 100M+ customer requests since April, 130K+ daily active devices and paying B2B customers.
+
+❤ 267 · 🔁 2 · 💬 8 · цитат 0 · просмотров 17915  
+https://x.com/Route2FI/status/2132890698017919277
+
+## 2026-12-15 22:42 UTC · ответ
+
+@grebby yes, bro :(
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 171  
+https://x.com/Route2FI/status/2132969526249574682
+
+## 2026-12-15 23:05 UTC · пост
+
+Two ways to think about making it:
+
+1) A big number in your account (net worth)
+2) Choosing how you spend every single day (control over your life)
+
+The latter you don't necessarily need to be financially free to do. If you have a job that you love, and that earns you enough to
+
+❤ 198 · 🔁 1 · 💬 9 · цитат 2 · просмотров 17751  
+https://x.com/Route2FI/status/2132975405791420897
+
+## 2026-12-15 23:12 UTC · ответ
+
+@hooeem looking forward
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 330  
+https://x.com/Route2FI/status/2132977166820483165
+
+## 2026-12-15 23:17 UTC · ответ
+
+@insomniac988 🫡
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 202  
+https://x.com/Route2FI/status/2132978359424495680
+
+## 2026-12-15 23:19 UTC · ответ
+
+@hooeem yep, epic story
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 290  
+https://x.com/Route2FI/status/2132978918512574608
+
+## 2026-12-15 23:21 UTC · ответ
+
+@hooeem definitely!
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
+https://x.com/Route2FI/status/2132979305714176474
+
+## 2026-12-15 23:21 UTC · цитата
+
+Up to 100X leverage with 15-minute liquidation protection. 
+
+You can try the testnet here: https://t.co/WeSdmXAIdU https://t.co/A7PXEXmFFE
+
+❤ 195 · 🔁 0 · 💬 1 · цитат 0 · просмотров 12887  
+https://x.com/Route2FI/status/2132979478934544519

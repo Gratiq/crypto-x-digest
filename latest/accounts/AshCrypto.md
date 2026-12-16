@@ -1,187 +1,199 @@
-# @AshCrypto — посты за 2026-12-15
+# @AshCrypto — посты за 2026-12-16
 
 Всего: 19
 
-## 2026-12-14 08:11 UTC · пост
+## 2026-12-15 07:59 UTC · цитата
 
-A Bitcoin OG moved 3,901 $BTC for the first time in 6 years.
+We are cooked. https://t.co/6RyfPs5gy0 https://t.co/dg56ercq5l
 
-He turned $35.77 million into $185.85 million by simply holding it.
+❤ 1511 · 🔁 104 · 💬 247 · цитат 29 · просмотров 145867  
+https://x.com/AshCrypto/status/2132747302985175101
 
-Sometimes, doing nothing is the best strategy. https://t.co/9stMGz2gqo
+## 2026-12-15 09:17 UTC · пост
 
-❤ 871 · 🔁 69 · 💬 134 · цитат 12 · просмотров 83076  
-https://x.com/AshCrypto/status/2132387908569161957
+BREAKING: BNB Chain has launched Devnet-3 to test quantum-safe transactions using existing wallet addresses.
 
-## 2026-12-14 09:31 UTC · пост
+$BNB is getting quantum-ready. https://t.co/V8UUfVTQbF
 
-US Dollar Index is almost at its 4-year resistance trendline.
+❤ 1352 · 🔁 130 · 💬 145 · цитат 14 · просмотров 81622  
+https://x.com/AshCrypto/status/2132767049017667661
 
-A rejection from here will start the next crypto bull run.
+## 2026-12-15 10:39 UTC · пост
 
-A breakout and it's over for our bags. https://t.co/hxFHKtApYn
+🚨Saylor’s $MSTR breaks below $60 for the first time in nearly 3 years. https://t.co/J3cS4Viyaa
 
-❤ 1021 · 🔁 122 · 💬 111 · цитат 10 · просмотров 85847  
-https://x.com/AshCrypto/status/2132408249454645497
+❤ 1313 · 🔁 94 · 💬 120 · цитат 12 · просмотров 95759  
+https://x.com/AshCrypto/status/2132787502608179668
 
-## 2026-12-14 11:06 UTC · пост
+## 2026-12-15 11:34 UTC · пост
 
-BITCOIN IS ABOUT TO BREAKOUT. https://t.co/QlrvrGIpml
+In 2024 and 2025, I used to pray for dips to buy more.
 
-❤ 1679 · 🔁 156 · 💬 260 · цитат 16 · просмотров 113362  
-https://x.com/AshCrypto/status/2132432141263003921
+I won't do that ever again.
 
-## 2026-12-14 12:58 UTC · пост
+❤ 1169 · 🔁 64 · 💬 123 · цитат 5 · просмотров 84276  
+https://x.com/AshCrypto/status/2132801414326104206
 
-BREAKING: 🇺🇸 Michael Saylor's Strategy has bought $23.4 Million worth of Bitcoin.
+## 2026-12-15 13:30 UTC · пост
 
-Saylor is buying non-stop! https://t.co/i1i0gQ27Hg
+BREAKING:
 
-❤ 1741 · 🔁 144 · 💬 162 · цитат 15 · просмотров 77890  
-https://x.com/AshCrypto/status/2132460139508539484
+🇺🇸 US PPI came in at 5.7%
 
-## 2026-12-14 13:36 UTC · пост
+Expectations: 5.9%
 
-BREAKING: Tom Lee's BitMine bought $11 MILLION worth of $ETH, bringing its total holdings to $8.87 BILLION.
+Lowest level in 3 months. https://t.co/sSCiecD04c
 
-He is loading up for the bull run. https://t.co/EesPqpcS6d
+❤ 2650 · 🔁 260 · 💬 126 · цитат 23 · просмотров 188475  
+https://x.com/AshCrypto/status/2132830723421978939
 
-❤ 1771 · 🔁 126 · 💬 109 · цитат 10 · просмотров 86813  
-https://x.com/AshCrypto/status/2132469691126026675
+## 2026-12-15 13:38 UTC · цитата
 
-## 2026-12-14 14:17 UTC · пост
+🚨 MARKETS JUST GOT THEIR FIRST BIG RELIEF THIS MONTH
 
-BREAKING: Ethereum has launched a testnet for quantum-safe transactions, with a mainnet launch in Q1 2027. https://t.co/De92brQLuV
+US PPI data was released, and it showed signs of cooling inflation.
 
-❤ 3304 · 🔁 304 · 💬 169 · цитат 47 · просмотров 113031  
-https://x.com/AshCrypto/status/2132480158007513166
+PPI YoY came in at 5.7% vs. 5.9% expected, while Core PPI came in at 4.9% vs. 5.1% expected.
 
-## 2026-12-14 15:36 UTC · пост
+After last week's hot Core CPI print, the odds of a January rate hike surged above 70%.
 
-Trading crypto doesn't always need to involve three different apps and multiple transfers.
+But after today's print, the Fed might rethink consecutive rate hikes.
 
-With @MetaMask, you can now trade Hyperliquid perps directly from your wallet, use any EVM token to fund your trades in a single tap and keep your funds self-custodial.
+Also, oil prices are dropping, and it'll put more downward pressure on inflation.
 
-Pretty much
+Now, the market needs some signs of a worsening job market, and the January rate hike could be cancelled.
 
-❤ 183 · 🔁 16 · 💬 29 · цитат 0 · просмотров 55847  
-https://x.com/AshCrypto/status/2132500031622004768
+❤ 838 · 🔁 93 · 💬 89 · цитат 8 · просмотров 87144  
+https://x.com/AshCrypto/status/2132832656769397126
 
-## 2026-12-14 15:36 UTC · ответ
+## 2026-12-15 14:01 UTC · пост
 
-Join MetaMask:
+BREAKING: 🇺🇸 There is now a 77% chance the Fed hikes rates by 25 bps in January, per Kalshi. https://t.co/FKUvQbWA3c
 
-https://t.co/UVg4QQe01T
+❤ 807 · 🔁 52 · 💬 69 · цитат 7 · просмотров 81962  
+https://x.com/AshCrypto/status/2132838344153588181
 
-❤ 15 · 🔁 1 · 💬 2 · цитат 0 · просмотров 9411  
-https://x.com/AshCrypto/status/2132500093328933158
+## 2026-12-15 15:09 UTC · репост
 
-## 2026-12-14 16:29 UTC · пост
+RT @MetaMask: One million dollars in $mUSD is now up for grabs.
 
-🚨 BITCOIN JUST CLOSED ITS FIRST GREEN WEEK THIS Q4.
+Want a share? 
 
-BTC gained 2.5% last week and is now sitting around its 400W MA.
+Here's your chance. Terms apply.
 
-Bitcoin is currently down 63% from its ATH and could trade sideways between $39K and $60K in the coming weeks.
+⤵️ https://t.co/ObOYOynk…
 
-Currently, the resistance is at $51K and $55K, https://t.co/TbxVUfM3ye
+❤ 0 · 🔁 51 · 💬 0 · цитат 0 · просмотров 35254  
+https://x.com/AshCrypto/status/2132855593626968247
 
-❤ 515 · 🔁 69 · 💬 55 · цитат 6 · просмотров 59254  
-https://x.com/AshCrypto/status/2132513440896082024
+## 2026-12-15 15:19 UTC · пост
 
-## 2026-12-14 17:01 UTC · пост
+$650 Billion wiped out from the US stock market in just 40 minutes.
 
-🩸MASSIVE CRASH:
+Thankyou, Mr. President! https://t.co/IJowxO0r6i
 
-Over $1 Trillion wiped out from the US stock market in just 2 hours. https://t.co/9At13IjZsS
+❤ 1740 · 🔁 218 · 💬 194 · цитат 41 · просмотров 88895  
+https://x.com/AshCrypto/status/2132858172729905468
 
-❤ 2209 · 🔁 326 · 💬 209 · цитат 39 · просмотров 157158  
-https://x.com/AshCrypto/status/2132521492415950902
+## 2026-12-15 16:39 UTC · пост
 
-## 2026-12-14 18:13 UTC · пост
+BREAKING: 🇺🇸 The SEC has approved an ETF that brings 500 US stocks into crypto wallets.
 
-2018 and 2022 both gave us a Christmas bottom, followed by massive bull runs.
+This could bring millions of stock investors into crypto. https://t.co/D4ig28kuYz
 
-Manifesting the same pattern this time. https://t.co/B7hn3ByZkf
+❤ 3868 · 🔁 505 · 💬 153 · цитат 25 · просмотров 154250  
+https://x.com/AshCrypto/status/2132878326758805921
 
-❤ 1304 · 🔁 145 · 💬 116 · цитат 17 · просмотров 94063  
-https://x.com/AshCrypto/status/2132539414941176309
+## 2026-12-15 17:20 UTC · пост
 
-## 2026-12-14 19:27 UTC · пост
+BITCOIN IS HEADING TOWARDS ITS WORST Q4 IN HISTORY. https://t.co/KJUOBMypVE
 
-BREAKING: 🇺🇸 The CFTC meets tomorrow on tokenization and 24/7 trading for US futures.
+❤ 940 · 🔁 110 · 💬 111 · цитат 12 · просмотров 79851  
+https://x.com/AshCrypto/status/2132888420502356277
 
-Bullish 🚀
+## 2026-12-15 18:18 UTC · пост
 
-❤ 1310 · 🔁 110 · 💬 52 · цитат 3 · просмотров 83600  
-https://x.com/AshCrypto/status/2132558121600188805
+2026 has rekt everyone.
 
-## 2026-12-14 20:52 UTC · пост
+Cash holders got rekt in Q1.
+Stock holders are losing money in Q4.
+Precious metals got fucked in Q2 and Q3.
+Bond holders suffered in Q3.
+Real Estate people are getting rekt now.
+Oil traders are losing money now.
 
-2 weeks ago, everyone was FUDing about Bitcoin security.
+And crypto guys got banged the entire year.
 
-Since then:
+❤ 822 · 🔁 76 · 💬 85 · цитат 5 · просмотров 72939  
+https://x.com/AshCrypto/status/2132903056710795746
 
-- Major apps have faced disruptions.
-- People are unable to access their pension funds.
-- Government agencies have faced cyberattacks.
+## 2026-12-15 18:34 UTC · ответ
 
-And Bitcoin is still running as usual.
+@BullTheoryio @MetaMask good stuff
 
-❤ 659 · 🔁 54 · 💬 44 · цитат 2 · просмотров 64259  
-https://x.com/AshCrypto/status/2132579429847290124
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2553  
+https://x.com/AshCrypto/status/2132907231180099595
 
-## 2026-12-14 21:31 UTC · пост
+## 2026-12-15 19:21 UTC · пост
 
-BREAKING: Solana has successfully tested a quantum-proof network at 18,000 transactions per second.
+ALTCOINS ARE BACK AT LEVELS WHERE PREVIOUS BEAR MARKETS ENDED.
 
-Mainnet goes live with it by March 31, 2027.
+The altcoin market cap (excluding the top 10) has lost 70% from its peak, with another 13% drop this month.
 
-BULLISH FOR $SOL https://t.co/euE21gz8mO
+Fear &amp; Greed just hit the lowest level in its history.
 
-❤ 2391 · 🔁 231 · 💬 116 · цитат 19 · просмотров 95736  
-https://x.com/AshCrypto/status/2132589329990217924
+- Dec 2018: Alts bottomed and went up over 50x into https://t.co/ZrJm6HpKAg
 
-## 2026-12-14 22:35 UTC · пост
+❤ 815 · 🔁 83 · 💬 76 · цитат 4 · просмотров 77992  
+https://x.com/AshCrypto/status/2132919078054494614
 
-$BTC just dropped below $46,000
+## 2026-12-15 20:21 UTC · пост
 
-$ETH falls below $1,400
+We are still early. https://t.co/wK3nVal1yW
 
-$140 Million longs liquidated in just 10 minutes. https://t.co/AC6QVusPjC
+❤ 649 · 🔁 76 · 💬 54 · цитат 7 · просмотров 75768  
+https://x.com/AshCrypto/status/2132934071441338379
 
-❤ 1537 · 🔁 177 · 💬 142 · цитат 17 · просмотров 84869  
-https://x.com/AshCrypto/status/2132605524239622317
+## 2026-12-15 21:58 UTC · пост
 
-## 2026-12-14 23:30 UTC · пост
+🇦🇷 Argentine Peso has CRASHED to a new all-time low.
 
-BREAKING: The Crypto Fear &amp; Greed Index just dropped to 5.
+Anyone with 0.5 ETH is now a MILLIONAIRE in Argentina. https://t.co/Ltbu6Ga7RP
 
-Below levels seen during the FTX collapse, COVID crash, and 2022 bear market bottom. https://t.co/4Zcc43KiXK
+❤ 627 · 🔁 43 · 💬 96 · цитат 13 · просмотров 71175  
+https://x.com/AshCrypto/status/2132958443359113433
 
-❤ 868 · 🔁 69 · 💬 142 · цитат 14 · просмотров 63309  
-https://x.com/AshCrypto/status/2132619145892040980
+## 2026-12-16 01:31 UTC · пост
 
-## 2026-12-15 04:12 UTC · пост
+🚨 ¥25,850,000,000,000 wiped from Japanese stocks as the NIKKEI falls 2.2% https://t.co/Jwb0hluLDv
 
-🚨Bitcoin crashed -$2,700 in the last 12 hours and liquidated $500 million in longs. 
+❤ 345 · 🔁 39 · 💬 47 · цитат 5 · просмотров 45191  
+https://x.com/AshCrypto/status/2133012050658181461
 
-BTC falls below $45,000
-ETH dropped below $1,400. https://t.co/ZllqYTMEY0
+## 2026-12-16 05:04 UTC · пост
 
-❤ 828 · 🔁 73 · 💬 107 · цитат 8 · просмотров 64263  
-https://x.com/AshCrypto/status/2132690154301321721
+BREAKING : 🇺🇸 BlackRock and other ETFs have sold $250.8 million worth of Bitcoin. https://t.co/7UsLxV0kIr
 
-## 2026-12-15 06:26 UTC · пост
+❤ 560 · 🔁 67 · 💬 117 · цитат 12 · просмотров 49316  
+https://x.com/AshCrypto/status/2133065670078419101
 
-BREAKING: 🇺🇸 BlackRock and other ETFs sold $289 Million worth of Bitcoin yesterday. https://t.co/PBxKlypqfx
+## 2026-12-16 07:25 UTC · пост
 
-❤ 339 · 🔁 37 · 💬 58 · цитат 5 · просмотров 40994  
-https://x.com/AshCrypto/status/2132724033703825800
+If you survived:
 
-## 2026-12-15 07:15 UTC · пост
+- Covid Crash
+- China crypto ban
+- Multiple bear markets
+- Luna and UST collapse
+- FTX bankruptcy
+- Fed rate hikes
+- Tariffs crash
+- October 10th flash crash
+- AI and Quantum FUD
+- Saylor selling
+- Brutal Q4 dump
 
-Every day I wake up more broke than I was yesterday. https://t.co/4BZzt6rWGt
+You are now an OG and also homeless.
 
-❤ 183 · 🔁 18 · 💬 43 · цитат 3 · просмотров 26844  
-https://x.com/AshCrypto/status/2132736221713674693
+❤ 127 · 🔁 8 · 💬 32 · цитат 2 · просмотров 24273  
+https://x.com/AshCrypto/status/2133101165898575900

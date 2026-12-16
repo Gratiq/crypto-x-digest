@@ -1,240 +1,279 @@
-# @DefiIgnas — посты за 2026-12-15
+# @DefiIgnas — посты за 2026-12-16
 
-Всего: 21
+Всего: 25
 
-## 2026-12-14 10:18 UTC · ответ
+## 2026-12-15 08:20 UTC · ответ
 
-@basq0x imagine doing TA on TVL chart
+@LefterisJP I feel it in hospitality service a lot. Try luxury hotels in Europe vs Asia. Or take a flight. 
 
-❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 512  
-https://x.com/DefiIgnas/status/2132419854351139218
+We accept mediocrity
 
-## 2026-12-14 10:35 UTC · цитата
+❤ 70 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4134  
+https://x.com/DefiIgnas/status/2132752630858567903
 
-I think portfolio trackers are a good example of what Nicolas says about having no moat for apps.
+## 2026-12-15 09:27 UTC · пост
 
-I used to pay 60 eur/year for Delta.
+BTC was attractive coz mental price target was $250k and possibly $1m by 2030 (Coinbase Brian's target).
 
-Now my own vibe coded portfolio app is 10x better for my needs.
+Now the mental price is previous ATH and potential 2.7x doesn't feel worth the risk.
 
-Like "holding" USDC is example:
+❤ 207 · 🔁 6 · 💬 53 · цитат 0 · просмотров 23049  
+https://x.com/DefiIgnas/status/2132769412000485849
 
-Some sits in wallet, some earns yield in DeFi, Ethena Earn+, some is used for LPing, some I send to crypto cards for spending.
+## 2026-12-15 10:11 UTC · пост
 
-I want to know exactly how much I'm earning on each, how much I spend etc.
+$CAP reached ATH last week. Up 5x since June while BTC is down 25%.
 
-Everyone will have different needs. Delta can't do it! They even list tokens so late
+You'll remember Cap from MegaETH's Mega Mafia before they left it.
 
-So my app:
+Cap is interesting because it fixed one of the biggest incentive misalignments in DeFi lending.
 
-- Calculate my DeFi yield
-- Generate a heatmap of returns
-- Check if my degen trades outperformed holding BTC or USDC
-- Insights give "What if" I held that token tab? (I know I should't have it lol)
-- Update everything via chat or directly via API and onchain data
+Curators earning fees based on TVL are incentivized to attract as much capital as possible while depositors absorb the bad debt.
 
-Best, is I can add any new feature anytime.
+Like on Morpho, curators can keep earning management fees when their depositors get rekt.
 
-As Nicolas says, most companies have no moat: data is all mine and I get personalize it.
+On Cap, if the borrower defaults, the underwriter (who deposits collateral for the borrower) gets rekt first.
 
-TLDR: cancelled Delta subscription.
+So actual skin in the game.
 
-P.s. portfolio numbers are mock up, for obvious reasons.
+V2 coming in January also introduces fixed rate loans, the holy grail in defi.
 
-❤ 217 · 🔁 7 · 💬 53 · цитат 3 · просмотров 26394  
-https://x.com/DefiIgnas/status/2132424320043626598
+But Korea might be the answer for why $CAP is up so much.
 
-## 2026-12-14 10:48 UTC · цитата
+Since the Upbit listing on Aug 6:
 
-CEXs might bail you out if they get hacked. If it's their fault.
+- $CAP pumped from $0.028 to $0.13 (+366%)
+- cUSD supply down from $95M to $52M (-45%)
 
-Like Binance did.
+And Upbit did 12x more volume than Coinbase.
 
-But if your assets are lost on a Ledger or hot wallet, you are rekt. 
+Even trading at kimchi premium of ~1.2%
 
-Still, I'd only trust, Binance, Kraken, Coinbase, and maybe Bybit with long-term holdings.
+The big narrative why Koreans might love it (pls comment if I am wrong) is that Cap partnered with Upbit to bring cUSD to GIWA, Upbit's L2.
 
-Bitstamp might be on the list, but they ask compliance documents for EVERYTHING and don't reply to your requests.
+I imagine it's like Coinbase x Morpho type of integration eventually happening with Upbit.
 
-So self-custody doesn't have this documentation hassle, though.
+Sexy narrative but the fundamentals aren't as sexy.
 
-Sad state of the market.
+According to Defillama 30d metrics:
 
-❤ 194 · 🔁 7 · 💬 49 · цитат 3 · просмотров 21645  
-https://x.com/DefiIgnas/status/2132427450743222316
+- Fees: $353k
+- Protocol revenue: $4.3k
+- Holder revenue: $0
 
-## 2026-12-14 10:54 UTC · ответ
+Tokenomics mentions future buybacks but good luck buying back a $1.3B FDV token with $4.3k monthly revenue.
 
-@0xastorre @Backpack love the product, still needs to run for years to get the Lindy effect for me
+Although 6 months post-TGE is still 6 months pre unlocks.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 492  
-https://x.com/DefiIgnas/status/2132429082533191977
+Only 15.6% circulating.
 
-## 2026-12-14 12:45 UTC · ответ
+$203M mcap vs $1.3B FDV.
 
-@Deebs_DeFi For evm it is easier as you can do mutlisig. But for most chains it is hard
+In June 2027 ~1.08B $CAP (~$141M at today's price) will unlock.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 429  
-https://x.com/DefiIgnas/status/2132456911199142369
+69% of today's circulating supply.
 
-## 2026-12-14 13:19 UTC · ответ
+Gotta give credit to the team for being extremely active almost 6 months post-TGE when many go quiet.
 
-@Pickle_cRypto Probably best yes. But Binance has served me well
+❤ 65 · 🔁 3 · 💬 17 · цитат 0 · просмотров 11030  
+https://x.com/DefiIgnas/status/2132780538192888097
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 241  
-https://x.com/DefiIgnas/status/2132465593953734701
+## 2026-12-15 10:21 UTC · пост
 
-## 2026-12-14 14:05 UTC · ответ
+When I trade perps, I make sure I always get liquidated.
 
-@LefterisJP @SCBuergel well, actually Delta and other apps I tried are only tracking simple stuff. With AI i can track complicated positions onchain, LP profitability, yields etc.
+I earned $5.5k USD from Variational referral fees.
 
-Agree that they won't scale in a sense that I will be the only one using it. but i dont see a need to download another app
+Half I withdrew to wallet, with the other half I traded.
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 199  
-https://x.com/DefiIgnas/status/2132477095184077093
+All of it liquidated lol
 
-## 2026-12-14 14:06 UTC · ответ
+Good, because if I start winning, i might bet addicted and lose more. https://t.co/gDORt53qIw
 
-@Pickle_cRypto recently switched from Bitstamp to Kraken. oh man such a difference. love using kraken
+❤ 131 · 🔁 4 · 💬 33 · цитат 1 · просмотров 12529  
+https://x.com/DefiIgnas/status/2132783060089225667
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 160  
-https://x.com/DefiIgnas/status/2132477207154954361
+## 2026-12-15 10:23 UTC · ответ
 
-## 2026-12-14 14:33 UTC · ответ
+@monosarin time to share my referrals harder
 
-@StaniKulechov So attractive proposal yet i wish for a tiered APYs:
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 315  
+https://x.com/DefiIgnas/status/2132783702908211493
 
-Like up to 100k usdc, 10% APY, up to 250k, 8% and then the rest 6% etc.
+## 2026-12-15 10:29 UTC · ответ
 
-Looking to diversify my yield options now
+@G_Or_well_1984 good lesson: airdrop bad for price lol
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 535  
-https://x.com/DefiIgnas/status/2132484053173444790
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 363  
+https://x.com/DefiIgnas/status/2132785020930863223
 
-## 2026-12-14 16:00 UTC · цитата
+## 2026-12-15 12:35 UTC · ответ
 
-I'm gonna defend Velocity's decision to shut down:
+@Route2FI Of course not. I dont do perps
 
-it was already dead post hack. 
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 413  
+https://x.com/DefiIgnas/status/2132816724097372560
 
-It was doing $10k daily volumes so better to shut down than burn remaining capital. Best would be to return to victims, if anything is left.
+## 2026-12-15 12:42 UTC · ответ
 
-Tether committed $127m support but linked to revenue.
+@Route2FI I got some points early on when they were cheap.
 
-yet there is no revenue!
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 296  
+https://x.com/DefiIgnas/status/2132818478264467875
 
-In general, Solana has so far failed to catch up in perps. Every single of their perp apps are subpar in adoption. 
+## 2026-12-15 13:09 UTC · ответ
 
-Only engine is spot trading.
+@BambouClub Yep, but interestingly KRW outperformed DXY and BTC looks worse https://t.co/CDNRlZbgdR
 
-Extremely sad outcome especially as Drift marketing was good one.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 138  
+https://x.com/DefiIgnas/status/2132825384949629342
 
-❤ 138 · 🔁 2 · 💬 37 · цитат 1 · просмотров 16252  
-https://x.com/DefiIgnas/status/2132506124934885640
+## 2026-12-15 13:31 UTC · ответ
 
-## 2026-12-14 16:16 UTC · ответ
+@EthanDeFi_ Mine is 10%. 
 
-but tbh, it feels they didnt really try hard to make it all back.
+There is only ethena earn + worth the risk
 
-Maybe realized that they cannot. In this case pretended for quite a while.
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 622  
+https://x.com/DefiIgnas/status/2132830875524202562
 
-but who knows. Still hurts for those who lost money
+## 2026-12-15 14:09 UTC · ответ
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1475  
-https://x.com/DefiIgnas/status/2132509926626910298
+@EthenaPay oh man, i am forced once again to shill my referral link
 
-## 2026-12-14 16:28 UTC · пост
+gifts keep gifting
 
-Kraken's $INK airdrop is probably the LEAST farmed major chain in crypto's history.
+https://t.co/jq0yccmo5h
 
-Sentiment so bad.
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1234  
+https://x.com/DefiIgnas/status/2132840572075335963
 
-years ago we would've seen 1m threads on how to farm Ink. 
+## 2026-12-15 14:29 UTC · пост
 
-Airdrop might surprise those 7k users. https://t.co/zYe8zbyVJJ
+7 projects exploited in just about 24 hours!
 
-❤ 389 · 🔁 18 · 💬 60 · цитат 13 · просмотров 44507  
-https://x.com/DefiIgnas/status/2132513002104795156
+- Dymension Hub: $379k in bridged assets drained
 
-## 2026-12-14 16:36 UTC · ответ
+- Lavarage: $262k drained from SOL and USDC pools
 
-@_jhunsaker still, thanks for the airdrop. so wont ever FUD Monad.
+- Omnipair: $165k drained from 26 liquidity pools
 
-The bribe has been accepted
+- Kreatorhood: 827 NFTs stolen (~$80k) via old approvals
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 798  
-https://x.com/DefiIgnas/status/2132514978888315106
+- NiftyConnect: 607 NFTs
 
-## 2026-12-14 16:37 UTC · ответ
+❤ 158 · 🔁 5 · 💬 34 · цитат 5 · просмотров 21612  
+https://x.com/DefiIgnas/status/2132845507609252143
 
-@LouisCooper_ got same lol
+## 2026-12-15 14:33 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 285  
-https://x.com/DefiIgnas/status/2132515323496542238
+@Rahul66671178 :(
 
-## 2026-12-14 16:48 UTC · пост
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 740  
+https://x.com/DefiIgnas/status/2132846397393449300
 
-Biggest red flag is when a team has something to announce every daily pre-TGE and suddenly goes quiet post TGE
+## 2026-12-15 14:47 UTC · ответ
 
-Running @PinkBrains_io we get loads of interest from projects to do KOL marketing just for pre-TGE.
+@0xSammy Yeah, Dario looks, feels, speaks like SBF. The resemblance is uncanny
 
-Usually they want 1 month package that ends with TGE.
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 564  
+https://x.com/DefiIgnas/status/2132850120433733635
 
-In most cases tokens go down. 
+## 2026-12-15 16:42 UTC · ответ
 
-It's like they spent all their money on just TGE. 
+@LouisCooper_ with this market we are going back to the roots uh?
 
-They think post-TGE they will sell tokens to raise cash. 
+i'd like a falafel wrap :(
 
-But when token continues to drop, their budget gets rekt faster.
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 297  
+https://x.com/DefiIgnas/status/2132878866159128810
 
-❤ 64 · 🔁 3 · 💬 22 · цитат 0 · просмотров 8956  
-https://x.com/DefiIgnas/status/2132518220255162388
+## 2026-12-15 16:45 UTC · ответ
 
-## 2026-12-14 17:22 UTC · ответ
+@LouisCooper_ crypto ppl are unemployable
 
-@_jhunsaker @PinkBrains_io Monad is kinda similar tbh loll
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 144  
+https://x.com/DefiIgnas/status/2132879694358081600
 
-went quiet after tge
+## 2026-12-15 16:50 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 346  
-https://x.com/DefiIgnas/status/2132526703318843845
+@Sakrexer losing all funds is how most end up healing from it. until the next salary
 
-## 2026-12-14 17:22 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 527  
+https://x.com/DefiIgnas/status/2132881038565101803
 
-@supersmooth_fi juicy airdrop confirmed?
+## 2026-12-15 16:51 UTC · ответ
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1883  
-https://x.com/DefiIgnas/status/2132526750089490659
+@Sakrexer here is my variational link btw with 12% boost
 
-## 2026-12-14 17:32 UTC · ответ
+https://t.co/Jyiy6hOhD6
 
-@_jhunsaker @PinkBrains_io Well, right now it is the correct strategy. All the effort we do during bear markets will compound into the bull run
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 249  
+https://x.com/DefiIgnas/status/2132881159247876559
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
-https://x.com/DefiIgnas/status/2132529137285734426
+## 2026-12-15 17:04 UTC · ответ
 
-## 2026-12-14 18:14 UTC · ответ
+Still reading but there is a big one I think is flawed:
 
-@_tolks I wish i was paid. 
+"Over the same month, Kalshi and Polymarket handled a record $143 billion in notional volume, about three times their August volume."
 
-@inkonchain pls help me
+Yet only kalshi volumes are up. Polymarket down. We already saw that kalshi is probably doing huge wash trading volumes. 
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 441  
-https://x.com/DefiIgnas/status/2132539691350339640
+And delphi writes "Speculative assets fell with the cycle, but the appetite for speculation held up. This report explains why both are happening at once, and what to do about it."
 
-## 2026-12-14 22:40 UTC · репост
+So I think speculation fell everywhere. Still reading the report as it's probably the best read for 2027 but wonder what i might be missing
 
-RT @DefiIgnas: I think portfolio trackers are a good example of what Nicolas says about having no moat for apps.
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 421  
+https://x.com/DefiIgnas/status/2132884556285890971
 
-I used to pay 60 eur/year…
+## 2026-12-15 17:05 UTC · пост
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/DefiIgnas/status/2132606701040029897
+Kalshi volumes are up only. While Polymarket is stagnating.
 
-## 2026-12-14 23:40 UTC · ответ
+We probably all know what's happening here. https://t.co/FbAnmG1CaP
 
-@Evan_ss6 1 $YFI = 1 BTC
+❤ 105 · 🔁 3 · 💬 35 · цитат 1 · просмотров 12926  
+https://x.com/DefiIgnas/status/2132884844426178765
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 863  
-https://x.com/DefiIgnas/status/2132621848341016804
+## 2026-12-15 17:30 UTC · ответ
+
+Ok, so seems Blockworks panel doesn't include the US version.
+
+Token terminal does and the onchain PM is down while US is up but overall total volumes flat.
+
+Kalshi still up only https://t.co/sOrjROpJOm
+
+❤ 9 · 🔁 0 · 💬 2 · цитат 1 · просмотров 1594  
+https://x.com/DefiIgnas/status/2132891069264314604
+
+## 2026-12-15 18:22 UTC · ответ
+
+@beniduboss adoption
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 426  
+https://x.com/DefiIgnas/status/2132904078707392959
+
+## 2026-12-15 19:39 UTC · ответ
+
+@WazzCrypto No clue
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 410  
+https://x.com/DefiIgnas/status/2132923513229148306
+
+## 2026-12-15 19:43 UTC · цитата
+
+@3xliquidated @redphone we coudl at least make an argument that it is flat 
+
+https://t.co/fubYdqsQXt
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
+https://x.com/DefiIgnas/status/2132924545728442533
+
+## 2026-12-15 22:20 UTC · репост
+
+RT @DefiIgnas: $CAP reached ATH last week. Up 5x since June while BTC is down 25%.
+
+You'll remember Cap from MegaETH's Mega Mafia before th…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/DefiIgnas/status/2132963955266179327

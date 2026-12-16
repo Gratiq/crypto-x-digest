@@ -1,100 +1,58 @@
-# @hansolar21 — посты за 2026-12-15
+# @hansolar21 — посты за 2026-12-16
 
-Всего: 12
+Всего: 7
 
-## 2026-12-14 08:07 UTC · репост
+## 2026-12-15 07:43 UTC · цитата
 
-RT @punk2498_: $7.79b in 7 days
+skydive is robotics
+astra 6.2 is robotics
+fable 5.2 is roboitcs
+JEPA is robotics
 
-binance's qqq perp did $3.24b
+It seems people really want ai to solve robotics https://t.co/cZJDyrw0VL
 
-hl + kalshi + lighter combined: $4.60b
+❤ 30 · 🔁 2 · 💬 6 · цитат 0 · просмотров 4694  
+https://x.com/hansolar21/status/2132743412164296948
 
-@variational_io is mercilessly domi…
+## 2026-12-16 00:29 UTC · ответ
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 1205  
-https://x.com/hansolar21/status/2132387017040257044
+@jords very cool https://t.co/fIum0sckhe
 
-## 2026-12-14 08:52 UTC · цитата
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
+https://x.com/hansolar21/status/2132996465685618988
 
-52 korean companies have had data leaks this year.
+## 2026-12-16 01:42 UTC · цитата
 
-Kim Jongun basically knows more about me than the south korean government by this point 🥲 https://t.co/pWJ4DPVe1G
+Q : What is the next trillion dollar company?
+A : Physical AI, Robotics https://t.co/cLRUdarKeu
 
-❤ 52 · 🔁 1 · 💬 3 · цитат 1 · просмотров 4924  
-https://x.com/hansolar21/status/2132398409864859739
+❤ 36 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3123  
+https://x.com/hansolar21/status/2133014930953797726
 
-## 2026-12-14 10:32 UTC · цитата
+## 2026-12-16 03:11 UTC · цитата
 
-@ifindsauce And Michael Howell
-https://t.co/by5ckPj35y
+Think its about time for a bounce https://t.co/jtmhB11djv
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 640  
-https://x.com/hansolar21/status/2132423432088482018
+❤ 50 · 🔁 4 · 💬 6 · цитат 0 · просмотров 6184  
+https://x.com/hansolar21/status/2133037381393772831
 
-## 2026-12-14 11:25 UTC · цитата
+## 2026-12-16 06:37 UTC · ответ
 
-Can't lose with pocket $VAR https://t.co/1HfGyKAl4q
+@CryptoMadbad 👀
 
-❤ 54 · 🔁 2 · 💬 4 · цитат 0 · просмотров 4023  
-https://x.com/hansolar21/status/2132436881082380637
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
+https://x.com/hansolar21/status/2133089157362942449
 
-## 2026-12-15 03:28 UTC · ответ
+## 2026-12-16 07:18 UTC · ответ
 
-@Wild_Randomness 🥲
+Misread the OP adding hedges back 😭
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 321  
-https://x.com/hansolar21/status/2132679237593378858
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 199  
+https://x.com/hansolar21/status/2133099419650392435
 
-## 2026-12-15 04:01 UTC · цитата
+## 2026-12-16 07:19 UTC · ответ
 
-Wow. Big week in robotics incoming.
-JEPA breakthrough by a Chinese student https://t.co/09XN4bdFSR
+@cp0xdotcom @variational_io crazy stuff 🤯
 
-❤ 23 · 🔁 2 · 💬 6 · цитат 0 · просмотров 3547  
-https://x.com/hansolar21/status/2132687404008169624
-
-## 2026-12-15 04:10 UTC · цитата
-
-https://t.co/pRObvfUuJE https://t.co/0hMeGf39zP
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 413  
-https://x.com/hansolar21/status/2132689607787782250
-
-## 2026-12-15 04:37 UTC · ответ
-
-@SystemicStratHL Amazing stuff!
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 174  
-https://x.com/hansolar21/status/2132696545187479735
-
-## 2026-12-15 04:40 UTC · ответ
-
-@fejau_inc Long robotics / short ai infra?
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 265  
-https://x.com/hansolar21/status/2132697186458882307
-
-## 2026-12-15 04:54 UTC · цитата
-
-Market impact ideas
-https://t.co/EZQkev1Mlp
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 441  
-https://x.com/hansolar21/status/2132700719694369018
-
-## 2026-12-15 05:36 UTC · репост
-
-RT @variational_io: Today, we're starting the Omni API rollout on mainnet.
-
-The top 100 addresses by points held have had their addresses w…
-
-❤ 0 · 🔁 69 · 💬 0 · цитат 0 · просмотров 688  
-https://x.com/hansolar21/status/2132711389915742234
-
-## 2026-12-15 05:41 UTC · ответ
-
-Long UNITREE / Short NVDA up 132% over the past two months https://t.co/5xCci9LyaH
-
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 514  
-https://x.com/hansolar21/status/2132712696563028250
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
+https://x.com/hansolar21/status/2133099759871386020

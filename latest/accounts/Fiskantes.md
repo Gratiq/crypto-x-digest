@@ -1,107 +1,176 @@
-# @Fiskantes — посты за 2026-12-15
+# @Fiskantes — посты за 2026-12-16
 
-Всего: 14
+Всего: 23
 
-## 2026-12-14 10:38 UTC · цитата
+## 2026-12-15 07:47 UTC · репост
 
-psss, it's because only burgers got insider notice from AI and cybersec bros to sell their bags https://t.co/6JM8bgbnF4 https://t.co/ecXsQ96kEQ
+RT @VitalikButerin: @0xPeter brah, zkapi is using ethereum
 
-❤ 12 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2310  
-https://x.com/Fiskantes/status/2132424893446967379
+maybe you should use a local qwen4:35b rewriter proxy to augment your mockery w…
 
-## 2026-12-14 13:40 UTC · цитата
+❤ 0 · 🔁 140 · 💬 0 · цитат 0 · просмотров 408  
+https://x.com/Fiskantes/status/2132744251553280460
 
-If you wonder why ZEC is underperforming despite being quantum ready this is why
+## 2026-12-15 07:47 UTC · цитата
 
-Mert pivoted into gaming development https://t.co/E3nqLXfl48
+WTF Happened in 2025? https://t.co/NjZQ5Kz0wO
 
-❤ 32 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4687  
-https://x.com/Fiskantes/status/2132470743514677725
+❤ 68 · 🔁 1 · 💬 32 · цитат 2 · просмотров 17520  
+https://x.com/Fiskantes/status/2132744445783138685
 
-## 2026-12-14 14:11 UTC · пост
+## 2026-12-15 09:24 UTC · ответ
 
-ETH looks good in 2027 https://t.co/OfT7mLQwUy
+@Davidson_august "God is dead. God remains dead. And we have killed him. How shall we comfort ourselves, the murderers of all murderers? What was holiest and mightiest of all that the world has yet owned has bled to death under our knives: who will wipe this blood off us?"
 
-❤ 58 · 🔁 3 · 💬 3 · цитат 1 · просмотров 4165  
-https://x.com/Fiskantes/status/2132478558279012751
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 607  
+https://x.com/Fiskantes/status/2132768773425742273
 
-## 2026-12-14 19:03 UTC · цитата
+## 2026-12-15 09:25 UTC · ответ
 
-The charity bros are gonna eat https://t.co/VvqyHIn1GJ
+@Davidson_august (Will flip long at 70)
 
-❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 8357  
-https://x.com/Fiskantes/status/2132552022868062673
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 587  
+https://x.com/Fiskantes/status/2132768886840005089
 
-## 2026-12-14 19:05 UTC · цитата
+## 2026-12-15 09:26 UTC · цитата
 
-Maybe it's so cheap because those profits don't actually belong to shareholders https://t.co/zP60y2xaGP
+Post Quantum Ethereum fixes this https://t.co/pmr5wt2yFV
 
-❤ 21 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3707  
-https://x.com/Fiskantes/status/2132552505758454034
+❤ 18 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2983  
+https://x.com/Fiskantes/status/2132769322225258619
 
-## 2026-12-14 20:53 UTC · репост
+## 2026-12-15 09:31 UTC · ответ
 
-RT @pactfinance: Americans work 365 days a year, but the rails that move their paychecks shut down for 114 of them.
+@blknoiz06 whats the logic behind it? intuitively sounds weird
 
-$13.6 trillion in annu…
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 879  
+https://x.com/Fiskantes/status/2132770404523720875
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 569  
-https://x.com/Fiskantes/status/2132579801085223216
+## 2026-12-15 10:33 UTC · ответ
 
-## 2026-12-14 21:03 UTC · цитата
+@Davidson_august Its actually very Aryan thinking, iykyk
 
-A guy who bashes his jawline with a hammer to make it more rectangular has uncannily good points about stuff https://t.co/ML1tQY89tn
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
+https://x.com/Fiskantes/status/2132786117455782011
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2502  
-https://x.com/Fiskantes/status/2132582320314237321
+## 2026-12-15 11:05 UTC · ответ
 
-## 2026-12-14 21:03 UTC · цитата
+@mzeller Going out, bringing money home and having a latina baddie who can spend it is way out of reality for GTAs target audience...you could almost call it a fantasy genre
 
-https://t.co/AaRePtNUzr
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 458  
+https://x.com/Fiskantes/status/2132794276216225887
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1130  
-https://x.com/Fiskantes/status/2132582383488573483
+## 2026-12-15 11:07 UTC · цитата
 
-## 2026-12-14 21:06 UTC · ответ
+Americans: how do we pace the frontier without losing edge?
+Chinese: how do we leverage our robotics and manufacturing advantage?
+Europoors: What kind of bird we should have on our banknotes?
 
-@0xKewpiebbt https://t.co/jlNVkhI5ha
+Never beating the allegations lmao https://t.co/ai9sy2llQJ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
-https://x.com/Fiskantes/status/2132582965062324712
+❤ 26 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2927  
+https://x.com/Fiskantes/status/2132794665502179621
 
-## 2026-12-14 22:30 UTC · ответ
+## 2026-12-15 12:28 UTC · ответ
 
-@notthreadguy https://t.co/B0jWXgnOaw
+@dcbuilder undervalued based on which metric?
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 298  
-https://x.com/Fiskantes/status/2132604256460943556
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1660  
+https://x.com/Fiskantes/status/2132814990994534658
 
-## 2026-12-14 22:39 UTC · цитата
+## 2026-12-15 12:28 UTC · цитата
 
-Too obvious
+@dcbuilder ok nvm, someone else already caught you with this one :-D
 
-Short more https://t.co/UaaI4BQ8LZ
+https://t.co/r6QS3eanoz
 
-❤ 8 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2884  
-https://x.com/Fiskantes/status/2132606530843255254
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 861  
+https://x.com/Fiskantes/status/2132815131293659341
 
-## 2026-12-14 23:13 UTC · ответ
+## 2026-12-15 12:30 UTC · ответ
 
-@Davidson_august Short more at 150
+@Galois_Capital p(zoo)
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 88  
-https://x.com/Fiskantes/status/2132614973474193844
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 253  
+https://x.com/Fiskantes/status/2132815536819978733
 
-## 2026-12-14 23:24 UTC · пост
+## 2026-12-15 12:32 UTC · ответ
 
-Can you guys capitulate already so we can move on
+@grok @orrdavid @InvestSpecial @grok what did warren publicly say about taxation and him paying taxes during his life?
 
-❤ 52 · 🔁 1 · 💬 4 · цитат 1 · просмотров 3711  
-https://x.com/Fiskantes/status/2132617733682704488
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
+https://x.com/Fiskantes/status/2132816052308341245
 
-## 2026-12-15 07:18 UTC · ответ
+## 2026-12-15 12:52 UTC · цитата
 
-@0xairtx @AzFlin Fortunately I am also positioned in Aftermath so I can offset my web3 gaming losses with the massive success it will be 🔥
+@WazzCrypto like this one?
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 25  
-https://x.com/Fiskantes/status/2132737069222969680
+https://t.co/aznba31mYv
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 124  
+https://x.com/Fiskantes/status/2132821106029629574
+
+## 2026-12-15 12:56 UTC · ответ
+
+@WazzCrypto Things already are ridiculous, parody merely points it out
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 105  
+https://x.com/Fiskantes/status/2132822001907822603
+
+## 2026-12-15 13:00 UTC · цитата
+
+Correlation or causation? https://t.co/J96EM9N18E
+
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2539  
+https://x.com/Fiskantes/status/2132823017894101434
+
+## 2026-12-15 21:08 UTC · цитата
+
+ANT employees will need all the money they can get to build their AI psychosis fortresses and bunkers
+
+Fortunately hundreds of billions USD worth of shares are going to be unlocked by Q2 2027, so with a bit of luck they won't be too late to insulate themselves from the Terminator https://t.co/l4q36C2tw2 https://t.co/FFn77ovCD6
+
+❤ 22 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2780  
+https://x.com/Fiskantes/status/2132945846912295398
+
+## 2026-12-15 21:10 UTC · цитата
+
+Astra 6.3 with Skydive and Google Neon (even the free browser version) are all quality products currently outmatching Claude, I am sure Anthropic sits on a next iteration that's again ahead but ultimately it's a red queens race...on demand intelligence will be commoditised https://t.co/SaFAN2JknQ
+
+❤ 12 · 🔁 2 · 💬 2 · цитат 0 · просмотров 3301  
+https://x.com/Fiskantes/status/2132946432000954673
+
+## 2026-12-15 21:14 UTC · цитата
+
+Claude, write me a sensational vaguepost about Anthropic and AI for every day from now until the end of ANT unlocks https://t.co/vaVdlIqoCQ
+
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2144  
+https://x.com/Fiskantes/status/2132947403724505330
+
+## 2026-12-15 22:24 UTC · ответ
+
+@Davidson_august Its a flow trade, nothing more nothing less
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 78  
+https://x.com/Fiskantes/status/2132965137225306513
+
+## 2026-12-15 22:34 UTC · ответ
+
+@0xsmac what if I told you where we are going, none of the work will be checked and understood by a human, Neo
+
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 986  
+https://x.com/Fiskantes/status/2132967543035846730
+
+## 2026-12-15 22:35 UTC · цитата
+
+@0xsmac https://t.co/sgMLH6Wbz0
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 927  
+https://x.com/Fiskantes/status/2132967824494579876
+
+## 2026-12-15 22:53 UTC · репост
+
+RT @Trail_Cams: https://t.co/SuHgs67iJY
+
+❤ 0 · 🔁 4393 · 💬 0 · цитат 0 · просмотров 559  
+https://x.com/Fiskantes/status/2132972317730812164
