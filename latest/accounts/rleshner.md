@@ -1,37 +1,19 @@
-# @rleshner — посты за 2026-12-16
+# @rleshner — посты за 2026-12-17
 
-Всего: 4
+Всего: 2
 
-## 2026-12-15 12:10 UTC · пост
+## 2026-12-16 12:32 UTC · репост
 
-Dear @OpenAI @AnthropicAI @GeminiApp it would be great if I could just 👍👎🔥🚀 emoji on a model response instead typing things or talking
+RT @itokenize: Building an Earn product?
 
-❤ 34 · 🔁 3 · 💬 13 · цитат 0 · просмотров 19456  
-https://x.com/rleshner/status/2132810630923239429
+Reminder that there's a $100m structured credit product from @ApolloGlobal, a trillion dollar ass…
 
-## 2026-12-15 15:09 UTC · репост
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 719  
+https://x.com/rleshner/status/2133178337740963984
 
-RT @SuperstateInc: Tokenized shares should do everything a traditional share does, including vote.
+## 2026-12-16 20:22 UTC · ответ
 
-Superstate is collaborating with @Broad…
+@teddyfuse 100%, it’s a list of one
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 624  
-https://x.com/rleshner/status/2132855493810909213
-
-## 2026-12-15 16:49 UTC · репост
-
-RT @TheBlockCo: THE BLOCK: Broadridge $BR and Superstate are working to expand onchain proxy voting and shareholder communications for publ…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 540  
-https://x.com/rleshner/status/2132880795886817319
-
-## 2026-12-15 17:01 UTC · репост
-
-RT @SuperstateInc: Superstate now supports @avax.
-
-Institutions are building on Avalanche. Superstate is building with them.
-
-More news on…
-
-❤ 0 · 🔁 34 · 💬 0 · цитат 0 · просмотров 635  
-https://x.com/rleshner/status/2132883817178206270
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 257  
+https://x.com/rleshner/status/2133296841555120343

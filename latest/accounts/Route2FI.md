@@ -1,157 +1,115 @@
-# @Route2FI — посты за 2026-12-16
+# @Route2FI — посты за 2026-12-17
 
-Всего: 18
+Всего: 15
 
-## 2026-12-15 11:10 UTC · цитата
+## 2026-12-16 11:23 UTC · пост
 
-One of the weirdest things about this cycle is that many of the companies people most want exposure to are still private.
+What's a narrative you think people are sleeping on rn?
 
-OpenAI, Stripe, Anduril, Revolut, Perplexity, etc.
+❤ 100 · 🔁 1 · 💬 70 · цитат 2 · просмотров 23055  
+https://x.com/Route2FI/status/2133161017878474979
 
-Normally you just watch them grow for years and hope you get a decent entry whenever they eventually IPO. https://t.co/gDh0Fm8JeK
+## 2026-12-16 11:27 UTC · ответ
 
-❤ 248 · 🔁 1 · 💬 2 · цитат 0 · просмотров 18774  
-https://x.com/Route2FI/status/2132795480157360539
+@Damicale_s 🥲
 
-## 2026-12-15 11:57 UTC · цитата
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 455  
+https://x.com/Route2FI/status/2133162025576718433
 
-Ngl, this looks cool AF.
+## 2026-12-16 11:27 UTC · ответ
 
-Skydive lets you operate your computer by talking to ChatGPT.
+@filbef what is that?
 
-Let's say you want to quickly see the reaction in TradingView to what happened when Druckenmiller bought $HYPE. In just a second, it will pull up the exact point on any timeframe you want and https://t.co/kfgqZhi6Kg
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 437  
+https://x.com/Route2FI/status/2133162075593777305
 
-❤ 156 · 🔁 2 · 💬 13 · цитат 0 · просмотров 21586  
-https://x.com/Route2FI/status/2132807265925186021
+## 2026-12-16 11:39 UTC · ответ
 
-## 2026-12-15 12:29 UTC · цитата
+@0x_Reverie 🥲
 
-$GEN is live today.
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 590  
+https://x.com/Route2FI/status/2133165001590386909
 
-GenLayer is building a way to settle disputes between AI agents. As agents start making deals and moving money on their own, something has to decide who's right when they disagree. IMO that's an interesting primitive to own.
+## 2026-12-16 12:24 UTC · ответ
 
-For context, a few AI x crypto https://t.co/5mWqbBBCN5
+@DefiIgnas crazy that it is like that....but real
 
-❤ 240 · 🔁 1 · 💬 5 · цитат 0 · просмотров 14546  
-https://x.com/Route2FI/status/2132815388261921208
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 586  
+https://x.com/Route2FI/status/2133176451155542406
 
-## 2026-12-15 12:32 UTC · ответ
+## 2026-12-16 13:13 UTC · ответ
 
-@DefiIgnas wait, you didn't use Vari for trading at all ser? besides the 2k
+@MrCampbell Kraken based?
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 536  
-https://x.com/Route2FI/status/2132816148043276654
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 473  
+https://x.com/Route2FI/status/2133188894434664836
 
-## 2026-12-15 12:36 UTC · ответ
+## 2026-12-16 13:14 UTC · ответ
 
-@DefiIgnas oh, okay :/
+@Timccopeland Like what? Hyperliquid etc?
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 208  
-https://x.com/Route2FI/status/2132817026410582018
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 345  
+https://x.com/Route2FI/status/2133188959064797436
 
-## 2026-12-15 12:47 UTC · ответ
+## 2026-12-16 13:14 UTC · ответ
 
-@DefiIgnas nice to get an airdrop anyway then :)
+@ThePumponomics Amazing product stack really
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 245  
-https://x.com/Route2FI/status/2132819799180980246
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 449  
+https://x.com/Route2FI/status/2133189020322533656
 
-## 2026-12-15 15:42 UTC · пост
+## 2026-12-16 13:37 UTC · ответ
 
-2 months ago we were at 86k. We believed the easy road was ahead of us. Weird how fast things change, tbh.
+@Timccopeland How is NEAR doing in that sense?
 
-❤ 231 · 🔁 3 · 💬 29 · цитат 1 · просмотров 13665  
-https://x.com/Route2FI/status/2132863754438357101
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 152  
+https://x.com/Route2FI/status/2133194829907509591
 
-## 2026-12-15 15:45 UTC · ответ
+## 2026-12-16 13:38 UTC · ответ
 
-@impixiecat real man
+@tulipking Because they’re taking it in 6 months? 😉
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 306  
-https://x.com/Route2FI/status/2132864713675677836
+❤ 5 · 🔁 0 · 💬 3 · цитат 0 · просмотров 570  
+https://x.com/Route2FI/status/2133194953664651326
 
-## 2026-12-15 15:45 UTC · ответ
+## 2026-12-16 14:12 UTC · ответ
 
-@insomniac988 yeep
+@Timccopeland 👀
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 296  
-https://x.com/Route2FI/status/2132864747645354112
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 113  
+https://x.com/Route2FI/status/2133203739703943432
 
-## 2026-12-15 15:46 UTC · ответ
+## 2026-12-16 15:26 UTC · пост
 
-@unceenc changing my mind every other day hah. hbu?
+Looks like $BTC is heading back to retest the 41k low, tbh. https://t.co/HUd0K7mwAl
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 296  
-https://x.com/Route2FI/status/2132864805350355373
+❤ 90 · 🔁 2 · 💬 17 · цитат 0 · просмотров 9337  
+https://x.com/Route2FI/status/2133222249595555891
 
-## 2026-12-15 17:29 UTC · цитата
+## 2026-12-16 15:30 UTC · ответ
 
-Kraken Launch has only run three token sales so far: YieldBasis, https://t.co/NellOXMNj7 and Squid. Teneo is the 4th.
+@unceenc 🥲
 
-Terms:
--$40M FDV, ~$2.5M raise
--100% unlocked at TGE (Q1 2027)
--merit-based allocation, KYC required, not guaranteed
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 186  
+https://x.com/Route2FI/status/2133223224301461764
 
-Presale is now live on Kraken for 72h: https://t.co/07B0vbWGXc
+## 2026-12-16 16:39 UTC · ответ
 
-Teneo is a network of real devices that gives AI agents and businesses access to live public web data. It’s already live, with 100M+ customer requests since April, 130K+ daily active devices and paying B2B customers.
+@Loopify Dollar
 
-❤ 267 · 🔁 2 · 💬 8 · цитат 0 · просмотров 17915  
-https://x.com/Route2FI/status/2132890698017919277
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 376  
+https://x.com/Route2FI/status/2133240572026700209
 
-## 2026-12-15 22:42 UTC · ответ
+## 2026-12-16 16:45 UTC · пост
 
-@grebby yes, bro :(
+Just got the Plasma One Platinum metal card (feels super smooth ngl).
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 171  
-https://x.com/Route2FI/status/2132969526249574682
+What you get with it:
+-up to 3% cashback
+-0% FX fees everywhere, no cap
+-unlimited Priority Pass lounges (1,900+)
+-$500/yr in AI credit for tools like ChatGPT and Claude
+-up to $600/yr back on flights with https://t.co/SzEX8pVwL2
 
-## 2026-12-15 23:05 UTC · пост
-
-Two ways to think about making it:
-
-1) A big number in your account (net worth)
-2) Choosing how you spend every single day (control over your life)
-
-The latter you don't necessarily need to be financially free to do. If you have a job that you love, and that earns you enough to
-
-❤ 198 · 🔁 1 · 💬 9 · цитат 2 · просмотров 17751  
-https://x.com/Route2FI/status/2132975405791420897
-
-## 2026-12-15 23:12 UTC · ответ
-
-@hooeem looking forward
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 330  
-https://x.com/Route2FI/status/2132977166820483165
-
-## 2026-12-15 23:17 UTC · ответ
-
-@insomniac988 🫡
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 202  
-https://x.com/Route2FI/status/2132978359424495680
-
-## 2026-12-15 23:19 UTC · ответ
-
-@hooeem yep, epic story
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 290  
-https://x.com/Route2FI/status/2132978918512574608
-
-## 2026-12-15 23:21 UTC · ответ
-
-@hooeem definitely!
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
-https://x.com/Route2FI/status/2132979305714176474
-
-## 2026-12-15 23:21 UTC · цитата
-
-Up to 100X leverage with 15-minute liquidation protection. 
-
-You can try the testnet here: https://t.co/WeSdmXAIdU https://t.co/A7PXEXmFFE
-
-❤ 195 · 🔁 0 · 💬 1 · цитат 0 · просмотров 12887  
-https://x.com/Route2FI/status/2132979478934544519
+❤ 472 · 🔁 1 · 💬 4 · цитат 0 · просмотров 16909  
+https://x.com/Route2FI/status/2133242162741440564

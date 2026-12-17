@@ -1,218 +1,156 @@
-# @JamesWynnReal — посты за 2026-12-16
+# @JamesWynnReal — посты за 2026-12-17
 
-Всего: 25
+Всего: 21
 
-## 2026-12-15 16:17 UTC · ответ
+## 2026-12-16 09:49 UTC · репост
 
-@_bolivian Shit happens
+RT @bubblemaps: These KOLs are repeatedly paid by one source
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1533  
-https://x.com/JamesWynnReal/status/2132872694924534082
+Investigation ongoing https://t.co/G5qHZLhAmk
 
-## 2026-12-15 16:18 UTC · ответ
+❤ 0 · 🔁 358 · 💬 0 · цитат 0 · просмотров 13592  
+https://x.com/JamesWynnReal/status/2133137382476042268
 
-@RorSyns 💯
+## 2026-12-16 11:13 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1322  
-https://x.com/JamesWynnReal/status/2132872944913465355
+@daniel_wwf Germany Germany ey
 
-## 2026-12-15 16:44 UTC · пост
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3367  
+https://x.com/JamesWynnReal/status/2133158541926256953
 
-Serious question,
- 
-How are YOU doing?
+## 2026-12-16 11:14 UTC · цитата
 
-❤ 115 · 🔁 6 · 💬 90 · цитат 3 · просмотров 25436  
-https://x.com/JamesWynnReal/status/2132879578616258606
+Reeeetards. https://t.co/YSIJVrId7A
 
-## 2026-12-15 17:26 UTC · цитата
+❤ 14 · 🔁 1 · 💬 5 · цитат 1 · просмотров 23390  
+https://x.com/JamesWynnReal/status/2133158742934130818
 
-I’am infinitely famous because people play into my hands and come and post about me because:
- 
-1. It gets them views.
- 
-I’m going to create me own cabal. It will be open and public, but to be in you’ll need some kind of influence or intelligence.
- 
-Take Cupsey for example and the HPD cabal. Yeah, something like that
+## 2026-12-16 11:14 UTC · ответ
 
-❤ 27 · 🔁 1 · 💬 26 · цитат 0 · просмотров 21740  
-https://x.com/JamesWynnReal/status/2132890134458798447
+@vstarbanks lol
 
-## 2026-12-15 17:27 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2633  
+https://x.com/JamesWynnReal/status/2133158809380213173
 
-@PumpfunEco @blknoiz06 Sick
+## 2026-12-16 11:14 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1036  
-https://x.com/JamesWynnReal/status/2132890215555764485
+@ChrisCas5 I wish
 
-## 2026-12-15 17:27 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2349  
+https://x.com/JamesWynnReal/status/2133158859367960793
 
-@PumpfunEco @blknoiz06 4 callouts, avg 25k each, sick!
+## 2026-12-16 11:15 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1103  
-https://x.com/JamesWynnReal/status/2132890331754750164
+@DFdev777 Zzz you have no idea
 
-## 2026-12-15 17:32 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2611  
+https://x.com/JamesWynnReal/status/2133159042910708044
 
-@Gozman702 What’s amazing about AJ in this particular fight is the amount of faints he did before executing the finish. Completely toying with him and in control
+## 2026-12-16 11:15 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 963  
-https://x.com/JamesWynnReal/status/2132891535868072169
+@flyhiiy 50k shitter would be a good day.
 
-## 2026-12-15 17:33 UTC · ответ
+❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2847  
+https://x.com/JamesWynnReal/status/2133159145717334059
 
-@Gozman702 AJ owned it and when the pussy Kubrat turned his back AJ did he liver
+## 2026-12-16 16:05 UTC · пост
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 983  
-https://x.com/JamesWynnReal/status/2132891820216705421
+Tommy free didn’t expect that
 
-## 2026-12-15 17:37 UTC · репост
+❤ 31 · 🔁 0 · 💬 6 · цитат 0 · просмотров 19508  
+https://x.com/JamesWynnReal/status/2133231999901167723
 
-RT @lookonchain: James Wynn(@JamesWynnReal) is now living off referral rewards!
+## 2026-12-16 16:06 UTC · репост
 
-He has lost $22.09M on #Hyperliquid, and his account now h…
+RT @elonmusk: @TRobinsonNewEra Good for you
 
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 9983  
-https://x.com/JamesWynnReal/status/2132892730791727551
+❤ 0 · 🔁 575 · 💬 0 · цитат 0 · просмотров 6224  
+https://x.com/JamesWynnReal/status/2133232384007180701
 
-## 2026-12-15 17:40 UTC · цитата
+## 2026-12-16 16:12 UTC · пост
 
-Since October 23rd he has claimed $13,100 in *referral rewards* keyword being referral.
- 
-In less than 2 months, this being, James Wynn has made thirteen thousand and one hundred dollars in referral rewards.
- 
-Averaging approximately $300 a day in *referral rewards*.
-  
-I’d hate to be this guy!
+We have to do something magnificent to  overcome this drought in meme coins
 
-❤ 23 · 🔁 0 · 💬 6 · цитат 0 · просмотров 19910  
-https://x.com/JamesWynnReal/status/2132893611662750067
+❤ 43 · 🔁 2 · 💬 18 · цитат 0 · просмотров 19579  
+https://x.com/JamesWynnReal/status/2133233794438275422
 
-## 2026-12-15 17:45 UTC · ответ
+## 2026-12-16 16:18 UTC · ответ
 
-@OrangeManBad059 🙏
+@jakepaul Ha, true tbh
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1140  
-https://x.com/JamesWynnReal/status/2132894845840875816
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1066  
+https://x.com/JamesWynnReal/status/2133235384264048891
 
-## 2026-12-15 17:46 UTC · ответ
+## 2026-12-16 16:19 UTC · цитата
 
-@0xS0langel Best comment dm me your wallet and I’ll send you 1000 dollars
+And that’s why I have a mouth https://t.co/BujuZrLces
 
-❤ 4 · 🔁 0 · 💬 3 · цитат 3 · просмотров 1265  
-https://x.com/JamesWynnReal/status/2132895052842377688
+❤ 45 · 🔁 4 · 💬 6 · цитат 0 · просмотров 18650  
+https://x.com/JamesWynnReal/status/2133235644537389529
 
-## 2026-12-15 17:49 UTC · ответ
+## 2026-12-16 16:21 UTC · ответ
 
-@Mattikus179889 Tough times brother, same as you.
+@theRealKiyosaki How to we prep Dr Rob
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1123  
-https://x.com/JamesWynnReal/status/2132895871864082583
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1501  
+https://x.com/JamesWynnReal/status/2133236012021334260
 
-## 2026-12-15 18:01 UTC · пост
+## 2026-12-16 16:21 UTC · ответ
 
-This Is Not Fine
- 
-Markets are crashing. Inflation is rising. The world is burning. Everyone says it’s fine.
- 
-It’s not fine. $NOTFINE https://t.co/3kZjDGI1cz
+@Channel4News The fact your begin the article as “far right activist” anyway I’ll proceed to watch
 
-❤ 19 · 🔁 3 · 💬 10 · цитат 3 · просмотров 20147  
-https://x.com/JamesWynnReal/status/2132898756739957138
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1385  
+https://x.com/JamesWynnReal/status/2133236205768904738
 
-## 2026-12-15 18:18 UTC · ответ
+## 2026-12-16 16:29 UTC · ответ
 
-C8g1sehayv2v5HwpVW7X6z8HAbLuHtksVsa3b5pDpump
+@DougPolkVids Your a legend Mr Upswing
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2275  
-https://x.com/JamesWynnReal/status/2132903233215676790
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1181  
+https://x.com/JamesWynnReal/status/2133238181176946822
 
-## 2026-12-15 18:20 UTC · цитата
+## 2026-12-16 16:30 UTC · цитата
 
-CA IS THIS:
- 
-C8g1sehayv2v5HwpVW7X6z8HAbLuHtksVsa3b5pDpump https://t.co/U2LiwUCLuM
+Btw he ‘harassed’ then after they doxxed his kids address https://t.co/91pUydJsPK
 
-❤ 13 · 🔁 1 · 💬 7 · цитат 1 · просмотров 16829  
-https://x.com/JamesWynnReal/status/2132903599227470210
+❤ 17 · 🔁 1 · 💬 7 · цитат 0 · просмотров 20038  
+https://x.com/JamesWynnReal/status/2133238414455803958
 
-## 2026-12-15 18:28 UTC · пост
+## 2026-12-16 19:21 UTC · пост
 
-https://t.co/SZnFMWQaVO
+I said a global economic reset was underway
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 1 · просмотров 18430  
-https://x.com/JamesWynnReal/status/2132905570223132785
+❤ 157 · 🔁 9 · 💬 16 · цитат 0 · просмотров 23711  
+https://x.com/JamesWynnReal/status/2133281485830652047
 
-## 2026-12-15 18:28 UTC · цитата
+## 2026-12-16 19:28 UTC · репост
 
-Real one https://t.co/Ou6GrCotKs
+RT @JamesWynnReal: I was right all along.
 
-❤ 8 · 🔁 0 · 💬 5 · цитат 1 · просмотров 16448  
-https://x.com/JamesWynnReal/status/2132905622974922814
+Several months ago, when Bitcoin was trading in the $120Ks, I publicly called the top at approxi…
 
-## 2026-12-15 18:28 UTC · ответ
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2133283058065568158
 
-@Crypto_Alch Shit happens
+## 2026-12-16 19:45 UTC · репост
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 994  
-https://x.com/JamesWynnReal/status/2132905688947204479
+RT @RorSyns: I have a bad feeling that 2026 is going to be the last “normal” year. 
 
-## 2026-12-15 18:30 UTC · пост
+Somethings up.
 
-Official logo:
- 
-Official name: This Is Not Fine
- 
-Official Ticker: NOTFINE
- 
-Official CA:
- 
-https://t.co/SZnFMWQaVO
- 
-D49cQRDrzeQjPaLzJnswz74c2uGJn9En6M3zbcpJpump
- 
-Developer / creative @JamesWynnReal https://t.co/atL1Ap3kW3
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 10588  
+https://x.com/JamesWynnReal/status/2133287428022739265
 
-❤ 13 · 🔁 0 · 💬 9 · цитат 2 · просмотров 18715  
-https://x.com/JamesWynnReal/status/2132906274350379234
+## 2026-12-16 19:46 UTC · пост
 
-## 2026-12-15 18:49 UTC · пост
+I hope you’ve all listen to me. I’m going off grid for next few years
 
-I was right all along.
+❤ 252 · 🔁 2 · 💬 103 · цитат 3 · просмотров 58618  
+https://x.com/JamesWynnReal/status/2133287741840638296
 
-Several months ago, when Bitcoin was trading in the $120Ks, I publicly called the top at approximately $126K.
+## 2026-12-17 07:15 UTC · пост
 
-I’m not here to blow smoke up my own fucking arse, but I called it almost to the thousand dollars. And at the time, I was publicly ridiculed for
+https://t.co/gpLDoMkFEE
 
-❤ 173 · 🔁 7 · 💬 87 · цитат 0 · просмотров 56708  
-https://x.com/JamesWynnReal/status/2132910847920160935
-
-## 2026-12-16 06:12 UTC · пост
-
-Thank fuck I invested tens of millions in real estate without that i’d be broke AF and playing GTA
-
-❤ 58 · 🔁 2 · 💬 18 · цитат 2 · просмотров 16540  
-https://x.com/JamesWynnReal/status/2133082888086433861
-
-## 2026-12-16 06:47 UTC · пост
-
-Now you tell me https://t.co/a1F2oRuGus
-
-❤ 19 · 🔁 1 · 💬 12 · цитат 0 · просмотров 11903  
-https://x.com/JamesWynnReal/status/2133091680530411756
-
-## 2026-12-16 06:48 UTC · ответ
-
-@bubblemaps Major investigation I hope, they do multiple heists per day CRAAAAAZY all calling each other coins out, no way is the gov not coming down on them
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 793  
-https://x.com/JamesWynnReal/status/2133092003130876188
-
-## 2026-12-16 06:50 UTC · пост
-
-Food, water, guns, land, self sufficient, brotherhood, dogs, 
- 
-All we need right?
-
-❤ 22 · 🔁 2 · 💬 17 · цитат 1 · просмотров 11046  
-https://x.com/JamesWynnReal/status/2133092379284344964
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 8293  
+https://x.com/JamesWynnReal/status/2133460997138702744

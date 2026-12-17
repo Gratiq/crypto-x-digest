@@ -1,50 +1,44 @@
-# @tomhschmidt — посты за 2026-12-16
+# @tomhschmidt — посты за 2026-12-17
 
-Всего: 6
+Всего: 5
 
-## 2026-12-15 16:43 UTC · репост
+## 2026-12-16 16:17 UTC · репост
 
-RT @andyyy: 2027 prediction:
+RT @prjctCTRL: Meet Project CTRL: Research and advocacy for open technologies that support individual autonomy and privacy. 
 
-Ethena firmly claims the category leader in neobanks by means of being the only vertically integrated, issuer…
+https://t.co/…
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 203  
-https://x.com/tomhschmidt/status/2132879194636071051
+❤ 0 · 🔁 78 · 💬 0 · цитат 0 · просмотров 226  
+https://x.com/tomhschmidt/status/2133235035952283667
 
-## 2026-12-15 18:52 UTC · пост
+## 2026-12-16 16:48 UTC · репост
 
-and we're calling it ... Anchorthropic https://t.co/2fFw4GVZEL
+RT @grayai: Gray is live.
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1576  
-https://x.com/tomhschmidt/status/2132911805521408333
+A free market for inference, built on Purified Intelligence.
 
-## 2026-12-15 18:54 UTC · ответ
+Get access: https://t.co/nJJS1SzeIa https://t.co/b…
 
-@FrankieIsLost TP moment
+❤ 0 · 🔁 38 · 💬 0 · цитат 0 · просмотров 214  
+https://x.com/tomhschmidt/status/2133242792377811046
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 206  
-https://x.com/tomhschmidt/status/2132912272624267689
+## 2026-12-16 21:00 UTC · пост
 
-## 2026-12-15 19:43 UTC · пост
+i just got a push notification from @coinbase and this video started playing when i opened the app?? https://t.co/plTNLIhNxU
 
-"no, everyone *else's* systems are hacked. cloudflare is post-quantum" https://t.co/ZQuUYTfO5c
+❤ 36 · 🔁 0 · 💬 10 · цитат 2 · просмотров 5739  
+https://x.com/tomhschmidt/status/2133306305049710906
 
-❤ 42 · 🔁 2 · 💬 2 · цитат 0 · просмотров 2209  
-https://x.com/tomhschmidt/status/2132924574123839838
+## 2026-12-16 23:35 UTC · ответ
 
-## 2026-12-15 23:05 UTC · ответ
+@MeganNyvold @coinbase 100% real
 
-@TheStalwart 上有天堂
-下有苏杭
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 219  
+https://x.com/tomhschmidt/status/2133345190790467656
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 338  
-https://x.com/tomhschmidt/status/2132975439534542872
+## 2026-12-17 00:42 UTC · ответ
 
-## 2026-12-15 23:15 UTC · цитата
+@thePalenimbus @coinbase This is 100% real!!!
 
-who are we? we are bird. we are glass office building.
-
-but don't worry. you can't use cash in the eu anymore, so it doesn't even matter. https://t.co/gsKTrZ0nNV
-
-❤ 58 · 🔁 1 · 💬 8 · цитат 0 · просмотров 4095  
-https://x.com/tomhschmidt/status/2132977886483153150
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 128  
+https://x.com/tomhschmidt/status/2133362165205877165

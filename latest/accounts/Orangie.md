@@ -1,114 +1,92 @@
-# @Orangie — посты за 2026-12-16
+# @Orangie — посты за 2026-12-17
 
-Всего: 15
+Всего: 12
 
-## 2026-12-15 18:49 UTC · пост
+## 2026-12-16 09:58 UTC · ответ
 
-did my first ever skiing today haha 
+@HADeveloper_ @TonyChanBuilds @bot @bot is this possible? Need group chats with my friends and agents
 
-such a fun sport, need to do more lessons 😭⛷️🇳🇴 https://t.co/X5oES6Krek
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1062  
+https://x.com/orangie/status/2133139804090933478
 
-❤ 305 · 🔁 5 · 💬 87 · цитат 5 · просмотров 49482  
-https://x.com/orangie/status/2132910995630895605
+## 2026-12-16 10:00 UTC · ответ
 
-## 2026-12-15 19:02 UTC · ответ
+@ericzakariasson @build @bot slack-like notifications / activity center
+iOS group chats
 
-@stoevent This is motion
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1259  
+https://x.com/orangie/status/2133140216764654052
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1612  
-https://x.com/orangie/status/2132914152847097877
+## 2026-12-16 19:38 UTC · ответ
 
-## 2026-12-15 21:20 UTC · ответ
+@minafahmi @sandbar @hokira @trueventures @adjacent @upfrontvc @betaworks @KindredVentures @collabfund probably one of the best products of all time
 
-@memespaymyrent 👍🏼
+❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1476  
+https://x.com/orangie/status/2133285560668295651
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1169  
-https://x.com/orangie/status/2132948938831626297
+## 2026-12-16 20:26 UTC · ответ
 
-## 2026-12-15 21:22 UTC · ответ
+@metacinderella @fomo @wassie need
 
-@yogurt_eth Oslo Norway
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1077  
+https://x.com/orangie/status/2133297708060291323
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1508  
-https://x.com/orangie/status/2132949405758062990
+## 2026-12-16 20:30 UTC · пост
 
-## 2026-12-15 21:55 UTC · ответ
+just landed from my flight &amp; it seems a new champion has been crowned 
 
-@FabianoSolana tuff
+🐐 @kv4rl https://t.co/ZwBVww7DCv
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 987  
-https://x.com/orangie/status/2132957865413365786
+❤ 182 · 🔁 6 · 💬 44 · цитат 0 · просмотров 25880  
+https://x.com/orangie/status/2133298644476440861
 
-## 2026-12-16 03:43 UTC · цитата
+## 2026-12-16 20:36 UTC · ответ
 
-in my head I looked like this… 
+@ILOSTITALLONSOL @kv4rl top 1 million
 
-fuck https://t.co/OyLmPQykoG https://t.co/SnyZkkR9IB
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1308  
+https://x.com/orangie/status/2133300374329008465
 
-❤ 75 · 🔁 2 · 💬 14 · цитат 1 · просмотров 16826  
-https://x.com/orangie/status/2133045291737632994
+## 2026-12-16 21:28 UTC · ответ
 
-## 2026-12-16 03:46 UTC · пост
+@savemejrus Same
 
-went dog sledding + chasing the northern lights  
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1304  
+https://x.com/orangie/status/2133313338759098788
 
-that’s a wrap to my first ever winter holiday, so much fun 🎁 https://t.co/C05RaAsg71
+## 2026-12-17 01:59 UTC · пост
 
-❤ 179 · 🔁 4 · 💬 24 · цитат 0 · просмотров 11388  
-https://x.com/orangie/status/2133046131659583532
+3am &amp; just finished watching…. 
 
-## 2026-12-16 03:47 UTC · ответ
+👀🔥 https://t.co/7Tc1i4emqg
 
-@chartmaxing no ski montages just yet
+❤ 113 · 🔁 2 · 💬 39 · цитат 2 · просмотров 14181  
+https://x.com/orangie/status/2133381492655235076
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 583  
-https://x.com/orangie/status/2133046258491089067
+## 2026-12-17 02:03 UTC · ответ
 
-## 2026-12-16 03:56 UTC · ответ
+@letjaybuild i just watched it in deira city centre
 
-@borntoplease I’m not trolling when I sat on the sled they deadass looked back at me like ayo 😭✌🏻
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1047  
+https://x.com/orangie/status/2133382562688934197
 
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 604  
-https://x.com/orangie/status/2133048655355560185
+## 2026-12-17 02:04 UTC · ответ
 
-## 2026-12-16 03:57 UTC · ответ
+@heis_mxnuel good way to reset the storyline i think!
 
-@xcad3z send fees to ur moms house
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 920  
+https://x.com/orangie/status/2133382785813393545
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 584  
-https://x.com/orangie/status/2133048904086069354
+## 2026-12-17 06:32 UTC · пост
 
-## 2026-12-16 03:59 UTC · ответ
+https://t.co/Tu8ZLOFKyX
 
-@swaagsol Wow
+❤ 39 · 🔁 2 · 💬 17 · цитат 2 · просмотров 6589  
+https://x.com/orangie/status/2133450273544888609
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 536  
-https://x.com/orangie/status/2133049445512331613
+## 2026-12-17 06:50 UTC · ответ
 
-## 2026-12-16 04:00 UTC · ответ
+@OnlyTerp 👀🔥
 
-@mileshighclubb 💀💀
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 488  
-https://x.com/orangie/status/2133049646415331439
-
-## 2026-12-16 04:04 UTC · ответ
-
-@xcad3z dude 💀
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 525  
-https://x.com/orangie/status/2133050731267809636
-
-## 2026-12-16 06:20 UTC · ответ
-
-@savemejrus @swaagsol WHAT
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 445  
-https://x.com/orangie/status/2133084836717908193
-
-## 2026-12-16 07:16 UTC · ответ
-
-@alexxsedlak I just filled this entire test to get prompted with my data being collected! &gt;.&lt;
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 282  
-https://x.com/orangie/status/2133099041508806828
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 403  
+https://x.com/orangie/status/2133454857852084301

@@ -1,30 +1,31 @@
-# @CryptoInsightsX — посты за 2026-12-16
+# @CryptoInsightsX — посты за 2026-12-17
 
 Всего: 2
 
-## 2026-12-15 13:31 UTC · цитата
+## 2026-12-16 13:43 UTC · цитата
 
-Hottest #Memecoins last 24h🔥🔥🔥
+Trending Tokens on 𝕏 last 24h 📊💎
 
-$MEME @memecoin
-$NEET @neet_sol
-solana:Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump @chillguycto
-solana:J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump @wouldmemecoin
-jager-hunter:native @jager_BSC https://t.co/Op4dZ0Hfs3 https://t.co/PI3wCjMWmJ
+$JELLYJELLY
+ape-and-pepe:native @apepeofficial
+ethereum:0xcf0c122c6b73ff809c693db761e7baebe62b6a2e @FLOKI
+solana:9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump @FartCoinOfSOL
+$SKYAI @SKYAIpro
+$AGENC @a_g_e_n_c https://t.co/frzc83qrea https://t.co/bQsPCuBxKV
 
-❤ 17 · 🔁 5 · 💬 8 · цитат 0 · просмотров 859  
-https://x.com/CryptoInsightsX/status/2132830917618188795
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 438  
+https://x.com/CryptoInsightsX/status/2133196346601656476
 
-## 2026-12-16 06:25 UTC · цитата
+## 2026-12-17 06:09 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Dec 16, 2026
+Dec 17, 2026
 
- #BTC price trades around $44K 
+ #BTC price trades around $45K 
  
-In the past 24 hours, 98,652 traders(51.2% Long) liquidated. Total liquidations were $407.61M.
+In the past 24 hours, 106,143 traders(58.9% Long) liquidated. Total liquidations were $560.12M.
 
-#CryptoNews #Crypto bitcoin:native https://t.co/uQxMNKTgA9 https://t.co/NtIQy7R2sr
+#CryptoNews #Crypto bitcoin:native https://t.co/0I1RJSj4L2 https://t.co/ik3qyNyjPO
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 103  
-https://x.com/CryptoInsightsX/status/2133086050327404923
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 79  
+https://x.com/CryptoInsightsX/status/2133444355675639885

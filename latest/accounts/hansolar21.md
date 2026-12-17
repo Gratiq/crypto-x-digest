@@ -1,58 +1,30 @@
-# @hansolar21 — посты за 2026-12-16
+# @hansolar21 — посты за 2026-12-17
 
-Всего: 7
+Всего: 3
 
-## 2026-12-15 07:43 UTC · цитата
+## 2026-12-16 21:57 UTC · цитата
 
-skydive is robotics
-astra 6.2 is robotics
-fable 5.2 is roboitcs
-JEPA is robotics
+finance bros : ok, how we gonna corner the ai token market? https://t.co/DxHw3Wg7mf
 
-It seems people really want ai to solve robotics https://t.co/cZJDyrw0VL
+❤ 21 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2815  
+https://x.com/hansolar21/status/2133320610348736564
 
-❤ 30 · 🔁 2 · 💬 6 · цитат 0 · просмотров 4694  
-https://x.com/hansolar21/status/2132743412164296948
+## 2026-12-17 00:48 UTC · ответ
 
-## 2026-12-16 00:29 UTC · ответ
+For broad exposure, I think passive robotics ETFs are a good starting point.
+$KOID – Humanoids & physical AI
+$ROBO – Global robotics & automation
+$BOTZ – Established robotics & AI companies
 
-@jords very cool https://t.co/fIum0sckhe
+Personally, I find the most interesting opportunities further up the supply chain, particularly among Japanese and Korean component manufacturers.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
-https://x.com/hansolar21/status/2132996465685618988
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 142  
+https://x.com/hansolar21/status/2133363792717447573
 
-## 2026-12-16 01:42 UTC · цитата
+## 2026-12-17 01:38 UTC · ответ
 
-Q : What is the next trillion dollar company?
-A : Physical AI, Robotics https://t.co/cLRUdarKeu
+@0xBaseee More beta 😘
+Also better potential to sell to US markets than China
 
-❤ 36 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3123  
-https://x.com/hansolar21/status/2133014930953797726
-
-## 2026-12-16 03:11 UTC · цитата
-
-Think its about time for a bounce https://t.co/jtmhB11djv
-
-❤ 50 · 🔁 4 · 💬 6 · цитат 0 · просмотров 6184  
-https://x.com/hansolar21/status/2133037381393772831
-
-## 2026-12-16 06:37 UTC · ответ
-
-@CryptoMadbad 👀
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
-https://x.com/hansolar21/status/2133089157362942449
-
-## 2026-12-16 07:18 UTC · ответ
-
-Misread the OP adding hedges back 😭
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 199  
-https://x.com/hansolar21/status/2133099419650392435
-
-## 2026-12-16 07:19 UTC · ответ
-
-@cp0xdotcom @variational_io crazy stuff 🤯
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/hansolar21/status/2133099759871386020
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
+https://x.com/hansolar21/status/2133376368499188165

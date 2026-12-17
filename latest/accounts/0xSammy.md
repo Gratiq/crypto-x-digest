@@ -1,337 +1,343 @@
-# @0xSammy — посты за 2026-12-16
+# @0xSammy — посты за 2026-12-17
 
 Всего: 42
 
-## 2026-12-15 10:55 UTC · ответ
+## 2026-12-16 08:03 UTC · ответ
 
-@ElatedTate 🤝
+@notthreadguy Ggwp
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 134  
-https://x.com/0xSammy/status/2132791664070840644
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 276  
+https://x.com/0xSammy/status/2133110692710690970
 
-## 2026-12-15 10:55 UTC · ответ
+## 2026-12-16 08:22 UTC · репост
 
-@0xAdmired Thanks for the subscribe
+RT @0xSammy: The college system as it stands is going to zero
 
-Yeah it’s wild
+I feel sorry for those who’ve racked up 6-figs of debt to be told that there…
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 138  
-https://x.com/0xSammy/status/2132791752851677341
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2133115628722520150
 
-## 2026-12-15 13:55 UTC · ответ
+## 2026-12-16 08:25 UTC · ответ
 
-Newsletter will go live on Wednesday.
+@ishanr07 It’s focused on the cost of education becoming prohibitive through traditional university routes 
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 623  
-https://x.com/0xSammy/status/2132836894954406069
+All you get is a certificate at the end of it + a potentially valuable network
 
-## 2026-12-15 14:04 UTC · цитата
+Outside of that you can simply learn more on the job or using AI w/o racking up the debt 
 
-Imagine your AI agent hires another agent to write a research report
+If I were
 
-The supplier says it’s finished, but your agent says the sources don’t support the findings
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 202  
+https://x.com/0xSammy/status/2133116233771790429
 
-Who decides whether the job’s been done?
+## 2026-12-16 08:27 UTC · репост
 
-That’s the problem @GenLayer is building for... think a court system for https://t.co/AlVDTGEYDV https://t.co/husUdnb8W1
+RT @vgalvan_hl: Best Bittensor report I've read this year, by Khala x @SubnetSummerTAO. They separate what teams claim from what you can ac…
 
-❤ 21 · 🔁 3 · 💬 7 · цитат 0 · просмотров 4719  
-https://x.com/0xSammy/status/2132839266162020709
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2985  
+https://x.com/0xSammy/status/2133116770458451976
 
-## 2026-12-15 14:09 UTC · ответ
+## 2026-12-16 08:27 UTC · репост
 
-@CrypSaf @GenLayer yeah genuine team with good vision so im intrigued to see how many agents adopt this for solving disputes
+RT @Stitch3_ai: subnet buybacks hit 15% of net new TAO in November, more than three times the 4.6% average for the rest of the year, per @K…
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 134  
-https://x.com/0xSammy/status/2132840438705148263
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 3167  
+https://x.com/0xSammy/status/2133116875513176319
 
-## 2026-12-15 14:10 UTC · ответ
+## 2026-12-16 11:24 UTC · ответ
 
-@Maziiiarkrm @GenLayer swarms unlocked
+@rjpdl_ Why would they?
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 127  
-https://x.com/0xSammy/status/2132840771027976519
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 161  
+https://x.com/0xSammy/status/2133161272271393175
 
-## 2026-12-15 14:11 UTC · цитата
+## 2026-12-16 11:39 UTC · ответ
 
-Struggling to keep up as that projected hacks bar for december is being filled with actuals:
+@bull_boiy @KhalaResearch It would be a big venture with data security regs + cyber threats
 
-https://t.co/aA0XEMAlSN
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 148  
+https://x.com/0xSammy/status/2133165105852387806
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 574  
-https://x.com/0xSammy/status/2132840994509041952
+## 2026-12-16 11:40 UTC · ответ
 
-## 2026-12-15 14:15 UTC · цитата
+@zackvoell 😂
 
-History tends not to repeat, but it certainly rhymes
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 211  
+https://x.com/0xSammy/status/2133165293480636573
 
-People will be saying their were obvious signs when they look back with their "2020" perfect vision https://t.co/N2DQO4pI6b https://t.co/JstYoe6y1x
+## 2026-12-16 11:40 UTC · ответ
 
-❤ 54 · 🔁 2 · 💬 6 · цитат 1 · просмотров 9698  
-https://x.com/0xSammy/status/2132841990769566162
+@Intelligence_ai Now we just need to do a fake number before we type the actual one
 
-## 2026-12-15 14:16 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 657  
+https://x.com/0xSammy/status/2133165430814446045
 
-@lordyonx @GenLayer mainly AI agents; the default judicial system to solving their trillions of disputes
+## 2026-12-16 12:18 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 130  
-https://x.com/0xSammy/status/2132842161884258447
+@kai_xbt It’s not manipulation
 
-## 2026-12-15 14:56 UTC · ответ
+It’s because that M2 is going into AI over crypto… not rocket science
 
-@DefiIgnas I don’t think the pure AI folk are seeing this coming 
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 352  
+https://x.com/0xSammy/status/2133175027407208703
 
-Sad part is that Dario has hands on tools far more powerful than SBF did
+## 2026-12-16 12:20 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 274  
-https://x.com/0xSammy/status/2132852220903174178
+RT @mert: gonna frontrun this before there's panic: there now seems to be a published algorithm for elliptic curves 
 
-## 2026-12-15 14:56 UTC · репост
+however, it seems to…
 
-RT @sallubroz: funny how everything looks obvious after it happens.
+❤ 0 · 🔁 127 · 💬 0 · цитат 0 · просмотров 2689  
+https://x.com/0xSammy/status/2133175391947043167
 
-but when you're actually living through it, nobody knows how things wi…
+## 2026-12-16 12:21 UTC · цитата
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2961  
-https://x.com/0xSammy/status/2132852287718719685
+Learn agency, charisma, stamina &amp; resilience instead: https://t.co/RlGi6Cqmcg
 
-## 2026-12-15 15:39 UTC · ответ
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 574  
+https://x.com/0xSammy/status/2133175747468529732
 
-@CrypSaf @GenLayer Win
+## 2026-12-16 12:37 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 186  
-https://x.com/0xSammy/status/2132863243286962655
+@justchloeross 100%
 
-## 2026-12-15 15:43 UTC · ответ
+kash missed this one off so i added, imo picking yourself up and persevering is one of the most valuable traits
 
-@rasmr_eth Depends on the tax year end cut off and whether that receipt is income or gain 
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 152  
+https://x.com/0xSammy/status/2133179736536797462
 
-If only it were that simple
+## 2026-12-16 13:20 UTC · цитата
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 256  
-https://x.com/0xSammy/status/2132864129983807865
+I mapped 6 months of hacks + data compromises into one spreadsheet
 
-## 2026-12-15 18:12 UTC · ответ
+1,646 organisation records across 76 countries + territories, with details + links to the sources
 
-@dev0xx_ That and Forbes 30 under 30
+DWP, Hargreaves Lansdown, Ryanair, Trezor… and unfortunately so many more
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 136  
-https://x.com/0xSammy/status/2132901585219166430
+The detail that stuck with me was how https://t.co/tzQF4EgR5N https://t.co/mfKj77eunL
 
-## 2026-12-15 18:12 UTC · ответ
+❤ 56 · 🔁 7 · 💬 11 · цитат 3 · просмотров 7874  
+https://x.com/0xSammy/status/2133190578942648684
 
-@GrammarWarriorx Mhm
+## 2026-12-16 13:28 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
-https://x.com/0xSammy/status/2132901612419231974
+@goon_crypto Yeah I do unfortunately
 
-## 2026-12-15 18:39 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
+https://x.com/0xSammy/status/2133192441721168058
 
-@valueandtime Cause people’s disposable income is dissipating as cost of living goes up
+## 2026-12-16 13:28 UTC · ответ
 
-Choosing between drugs and having the heating on or food this week is savage
+@haitzu Cheers baws
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 928  
-https://x.com/0xSammy/status/2132908423968886956
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 184  
+https://x.com/0xSammy/status/2133192515792912422
 
-## 2026-12-15 18:40 UTC · ответ
+## 2026-12-16 13:40 UTC · ответ
 
-@PixBuilds Ayeeee
+@tradesgiving Probably only going to get more wild
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
-https://x.com/0xSammy/status/2132908690332057828
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 155  
+https://x.com/0xSammy/status/2133195666419786216
 
-## 2026-12-15 18:42 UTC · ответ
+## 2026-12-16 13:41 UTC · репост
 
-@StarPlatinum_ You been done dirty there squire
+RT @Maziiiarkrm: trezor's shipping partner just leaked 103,964 orders from 2021
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 177  
-https://x.com/0xSammy/status/2132909261462384754
+orders that trezor's own policy said should have been dele…
 
-## 2026-12-15 18:44 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3099  
+https://x.com/0xSammy/status/2133195749324165377
 
-@KaitoStudio_ Mum I made it https://t.co/2ULIwD9Iis
+## 2026-12-16 13:41 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 186  
-https://x.com/0xSammy/status/2132909676438376505
+@chai_lens Most are in the last 2 months also
 
-## 2026-12-15 18:57 UTC · цитата
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 166  
+https://x.com/0xSammy/status/2133195848754626877
 
-Billion dollar idea:
+## 2026-12-16 14:08 UTC · ответ
 
-Create a customer data marketplace where the customers can just list their own details and get paid? 
+@rjpdl_ what then happens to everyone prior who paid off their loans? surely it's unfair to penalize them?
 
-Let’s be real, we are gonna have zero control over this in a year, so let’s cut out the middlemen. https://t.co/j8vvcGgcNm
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 135  
+https://x.com/0xSammy/status/2133202615177482465
 
-❤ 29 · 🔁 2 · 💬 12 · цитат 1 · просмотров 6060  
-https://x.com/0xSammy/status/2132913021987270679
+## 2026-12-16 14:10 UTC · ответ
 
-## 2026-12-15 18:58 UTC · репост
+@PolitlcsUK if a household is unable to pay for electricity, how can you prove it makes use of the BBC service offerings?
 
-RT @0xSammy: Imagine your AI agent hires another agent to write a research report
+c'mon guys this is one of the most redacted things i've seen; you're making a mockery of the UK
 
-The supplier says it’s finished, but your agent says the…
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 508  
+https://x.com/0xSammy/status/2133203152073601471
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2132913159727874276
+## 2026-12-16 15:12 UTC · ответ
 
-## 2026-12-15 19:00 UTC · ответ
+@boredHirshy @Evan_ss6 New lows and bottoms in!
 
-Still can’t believe this was a thing not too long ago
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
+https://x.com/0xSammy/status/2133218644427698196
 
-We gave our data to the public for free with the yellow pages and were happy https://t.co/MHY21EbAkW
+## 2026-12-16 16:43 UTC · ответ
 
-❤ 3 · 🔁 1 · 💬 0 · цитат 0 · просмотров 500  
-https://x.com/0xSammy/status/2132913656920756708
+@inversebrah It’ll get rebranded as “Netherleave”
 
-## 2026-12-15 19:00 UTC · репост
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 181  
+https://x.com/0xSammy/status/2133241585382908321
 
-RT @sallubroz: why should companies be the only ones making money from our data?
+## 2026-12-16 16:45 UTC · ответ
 
-if my personal data has value, I should be able to decide…
+@BBCNews Saves the rich £30/yr at the expense of the poor being out of pocket £100/yr
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2727  
-https://x.com/0xSammy/status/2132913729763168465
+Top job lads, new slogan:
 
-## 2026-12-15 19:04 UTC · цитата
+“Take from the poor, give to the rich”
 
-The college system as it stands is going to zero
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 233  
+https://x.com/0xSammy/status/2133242207641444812
 
-I feel sorry for those who’ve racked up 6-figs of debt to be told that there’s no jobs on the other side 
+## 2026-12-16 16:46 UTC · ответ
 
-If I were a fresh undergrad today I’d be trialling every AI tool possible + sell my knowledge to boomers https://t.co/nxLXN1wbJ3
+@trunks_dev Amen
 
-❤ 416 · 🔁 21 · 💬 16 · цитат 3 · просмотров 14750  
-https://x.com/0xSammy/status/2132914699251355806
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 104  
+https://x.com/0xSammy/status/2133242276222562592
 
-## 2026-12-15 19:07 UTC · ответ
+## 2026-12-16 17:06 UTC · ответ
 
-@AccrueReturns £1k max fine or pay £180
+@Nick_Researcher The new fundraise is crime
 
-Decent r/r
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 132  
+https://x.com/0xSammy/status/2133247379847721396
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 413  
-https://x.com/0xSammy/status/2132915584077565980
+## 2026-12-16 17:37 UTC · ответ
 
-## 2026-12-15 19:10 UTC · репост
+@intern Good old “efficient market hypothesis”
 
-RT @DAHHEADBOY: this is crazy, ai is going to take my job when i graduate ☠️
+One of the few finance concepts I enjoyed reading about back then
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2736  
-https://x.com/0xSammy/status/2132916158290710657
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 514  
+https://x.com/0xSammy/status/2133255204770292188
 
-## 2026-12-15 19:12 UTC · ответ
+## 2026-12-16 17:39 UTC · ответ
 
-@Sejan71 😂
+@theapplianceg Surely this kinda safety has been baked in already to the latest microwaves
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 532  
-https://x.com/0xSammy/status/2132916675037040914
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 583  
+https://x.com/0xSammy/status/2133255821396152409
 
-## 2026-12-15 19:13 UTC · ответ
+## 2026-12-16 17:41 UTC · репост
 
-@DrNickA Better than just being added to a wrench list and not be able to afford the hospital bill 😅
+RT @The_Infamous_T8: 🥲🥲
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 180  
-https://x.com/0xSammy/status/2132917054394994689
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2709  
+https://x.com/0xSammy/status/2133256141534867930
 
-## 2026-12-15 19:27 UTC · ответ
+## 2026-12-16 17:42 UTC · репост
 
-@0xaya1 But soon we will have the Harry Potter talking hat and we don’t pay 50 bands for the privilege and waste 3 years 😂
+RT @sallubroz: what concerns me most is how much personal data companies continue to hold even when they no longer need it.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 310  
-https://x.com/0xSammy/status/2132920448140861595
+i think deleti…
 
-## 2026-12-15 19:27 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2704  
+https://x.com/0xSammy/status/2133256554526986517
 
-@R2D2zen And it’s the dumbest it’ll ever be today
+## 2026-12-16 17:42 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 414  
-https://x.com/0xSammy/status/2132920549106221304
+@sallubroz 🤝
 
-## 2026-12-15 19:28 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
+https://x.com/0xSammy/status/2133256586088861945
 
-@Rahim_mahtab Can’t beat em, join em 
+## 2026-12-16 17:46 UTC · ответ
 
-Sell your data and buy a coffee
+@OGDfarmer If other countries follow suit it’s gonna result in movement of global labour coming to a standstill 
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 156  
-https://x.com/0xSammy/status/2132920636356137319
+Or just straight up non compliance; they need to work with the high net worth more closely imo rather than hit them with the stick all the time
 
-## 2026-12-15 20:17 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 556  
+https://x.com/0xSammy/status/2133257514057711693
 
-@RodolfoPozoA i suspect better at managing humans, than humans
+## 2026-12-16 17:48 UTC · ответ
 
-our new overlords
+@Pentosh1 😂😂😭
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 403  
-https://x.com/0xSammy/status/2132933143149568339
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 972  
+https://x.com/0xSammy/status/2133258065059225704
 
-## 2026-12-15 20:18 UTC · ответ
+## 2026-12-16 18:38 UTC · ответ
 
-@ustyianskyi possibly, in the short term
+@Cbb0fe Thoughts on where the next edge will be? 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 315  
-https://x.com/0xSammy/status/2132933238855520637
+Surely it’s gotta be leveraging these various AI tools for other opportunities
 
-## 2026-12-15 20:18 UTC · ответ
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1013  
+https://x.com/0xSammy/status/2133270477804093891
 
-@captainPURU oh interesting, data marketplace?
+## 2026-12-16 18:52 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 162  
-https://x.com/0xSammy/status/2132933292575842539
+@Loopify It’s up, if you turn it upside down
 
-## 2026-12-15 20:21 UTC · ответ
+Or short the down to make the p&amp;l up 🙂
 
-@PolitlcsUK they gonna refund those who paid it already then?
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 183  
+https://x.com/0xSammy/status/2133274090718855530
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 743  
-https://x.com/0xSammy/status/2132933998636826941
+## 2026-12-16 19:16 UTC · ответ
 
-## 2026-12-15 20:22 UTC · ответ
+@big_duca Even then you may not be covered
 
-@GBPolitcs if he announces it live on BBC, nobody will know about the new mandated fee
+With exclusion clauses etc
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 824  
-https://x.com/0xSammy/status/2132934266711597232
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 321  
+https://x.com/0xSammy/status/2133280086467998151
 
-## 2026-12-15 20:44 UTC · ответ
+## 2026-12-16 19:18 UTC · ответ
 
-@ChudCrentis Imagine the syllabus
+@OGDfarmer Yeah it won’t work I agree 
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 244  
-https://x.com/0xSammy/status/2132939852811211030
+The big boys will lawyer up and squirrel funds out through loopholes - they won’t be able to enforce it
 
-## 2026-12-15 20:49 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 187  
+https://x.com/0xSammy/status/2133280573321843154
 
-@bellx_crypto No doubt the robots take the plumbing jobs soon
+## 2026-12-16 20:28 UTC · репост
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 226  
-https://x.com/0xSammy/status/2132941261472440744
+RT @0xSammy: I mapped 6 months of hacks + data compromises into one spreadsheet
 
-## 2026-12-15 21:17 UTC · ответ
+1,646 organisation records across 76 countries + territori…
 
-@dev0xx_ 😅
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2133298335377219914
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
-https://x.com/0xSammy/status/2132948083667579117
+## 2026-12-16 20:46 UTC · ответ
 
-## 2026-12-15 21:20 UTC · ответ
+@Carlitoswa_y Interestingly if you go to the pubs that sell it, they explicitly offer his beer
 
-@Vest @AwakenTax Huge
+Most of the time say oh yes I’ll give it a whirl… I think he has some incentive clause for selling x pints that are likely more attractive rebates than the likes of Heineken
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 255  
-https://x.com/0xSammy/status/2132948916832477541
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 209  
+https://x.com/0xSammy/status/2133302740118024292
 
-## 2026-12-15 21:54 UTC · ответ
+## 2026-12-16 21:00 UTC · цитата
 
-@jarltook You got a cellphone in the slammer?
+The end of “Tulip mania” has come to pass https://t.co/7gTgRLsvGH
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 200  
-https://x.com/0xSammy/status/2132957410902053002
+❤ 33 · 🔁 2 · 💬 8 · цитат 0 · просмотров 1954  
+https://x.com/0xSammy/status/2133306257511764301
 
-## 2026-12-15 23:21 UTC · ответ
+## 2026-12-16 21:01 UTC · ответ
 
-@RecedingHare Why don’t we get paid for that info
+@Carlitoswa_y Idk I just went with an estrella https://t.co/litsXpjMvV
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 120  
-https://x.com/0xSammy/status/2132979399935013024
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 141  
+https://x.com/0xSammy/status/2133306540136247745
+
+## 2026-12-16 21:04 UTC · ответ
+
+Direct link below: https://t.co/iIYbpaUqZz
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 446  
+https://x.com/0xSammy/status/2133307291671949339

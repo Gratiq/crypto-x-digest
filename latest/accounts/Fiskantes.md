@@ -1,176 +1,149 @@
-# @Fiskantes — посты за 2026-12-16
+# @Fiskantes — посты за 2026-12-17
 
-Всего: 23
+Всего: 18
 
-## 2026-12-15 07:47 UTC · репост
+## 2026-12-16 16:28 UTC · ответ
 
-RT @VitalikButerin: @0xPeter brah, zkapi is using ethereum
+@Davidson_august Yeah you may very well be right, if I am wrong and ANT won't meaningfully dip despite bad macro + unlock sellers my sizing won't kill me, shorts are always tricky.
 
-maybe you should use a local qwen4:35b rewriter proxy to augment your mockery w…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 61  
+https://x.com/Fiskantes/status/2133237788959203406
 
-❤ 0 · 🔁 140 · 💬 0 · цитат 0 · просмотров 408  
-https://x.com/Fiskantes/status/2132744251553280460
+## 2026-12-16 16:29 UTC · цитата
 
-## 2026-12-15 07:47 UTC · цитата
+"Just HODL, stack sats and buy the dip"
 
-WTF Happened in 2025? https://t.co/NjZQ5Kz0wO
+- A bitcoiner from 2011 era https://t.co/bqOHW6HubS
 
-❤ 68 · 🔁 1 · 💬 32 · цитат 2 · просмотров 17520  
-https://x.com/Fiskantes/status/2132744445783138685
+❤ 14 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2742  
+https://x.com/Fiskantes/status/2133238170657649097
 
-## 2026-12-15 09:24 UTC · ответ
+## 2026-12-16 16:49 UTC · ответ
 
-@Davidson_august "God is dead. God remains dead. And we have killed him. How shall we comfort ourselves, the murderers of all murderers? What was holiest and mightiest of all that the world has yet owned has bled to death under our knives: who will wipe this blood off us?"
+@ThinkingUSD long ETH+SOL, short BTC 
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 607  
-https://x.com/Fiskantes/status/2132768773425742273
+70% of time these will simply correlate together, but 25% of time ETH and SOL execute their PQAI roadmap while Bitcoin' Satoshi coins dilemma escalates into drama and it underperforms in 2027...I give 5% odds BTC has an idiosyncratic overperformance run
 
-## 2026-12-15 09:25 UTC · ответ
+❤ 25 · 🔁 1 · 💬 7 · цитат 0 · просмотров 3040  
+https://x.com/Fiskantes/status/2133243125254561902
 
-@Davidson_august (Will flip long at 70)
+## 2026-12-16 16:55 UTC · репост
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 587  
-https://x.com/Fiskantes/status/2132768886840005089
+RT @aleabitoreddit: $GOOGL just unveiled Gemini Titanium today for cyberdefense. 
 
-## 2026-12-15 09:26 UTC · цитата
+Think we'll see a lot more domain specific frontier mode…
 
-Post Quantum Ethereum fixes this https://t.co/pmr5wt2yFV
+❤ 0 · 🔁 54 · 💬 0 · цитат 0 · просмотров 597  
+https://x.com/Fiskantes/status/2133244577439949005
 
-❤ 18 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2983  
-https://x.com/Fiskantes/status/2132769322225258619
+## 2026-12-16 17:04 UTC · ответ
 
-## 2026-12-15 09:31 UTC · ответ
+@Frediscurious @ThinkingUSD Yeah, tricky to find something thats totally out of touch...
 
-@blknoiz06 whats the logic behind it? intuitively sounds weird
+maybe long ZRO - thats quite hated and dumped to hell but their ATLAS mainnet launch was a silent success (silent because it went well but nobody talked about it, new got drowned in bad market sentiment and AI
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 879  
-https://x.com/Fiskantes/status/2132770404523720875
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 231  
+https://x.com/Fiskantes/status/2133246828954997123
 
-## 2026-12-15 10:33 UTC · ответ
+## 2026-12-16 17:35 UTC · ответ
 
-@Davidson_august Its actually very Aryan thinking, iykyk
+@AvocadoTrador @ThinkingUSD HYPE is great asset but super consensus rn
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
-https://x.com/Fiskantes/status/2132786117455782011
+short SOL also, SOL is quite hated on my feed
 
-## 2026-12-15 11:05 UTC · ответ
+but idk, the point is not to find the most non consensus trade but best on risk:reward
 
-@mzeller Going out, bringing money home and having a latina baddie who can spend it is way out of reality for GTAs target audience...you could almost call it a fantasy genre
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 106  
+https://x.com/Fiskantes/status/2133254765006180730
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 458  
-https://x.com/Fiskantes/status/2132794276216225887
+## 2026-12-16 17:59 UTC · репост
 
-## 2026-12-15 11:07 UTC · цитата
+RT @pactfinance: Getting paid on any day of the week is only half of it. 
 
-Americans: how do we pace the frontier without losing edge?
-Chinese: how do we leverage our robotics and manufacturing advantage?
-Europoors: What kind of bird we should have on our banknotes?
+The other half is being able to spend that pay wherever you are.…
 
-Never beating the allegations lmao https://t.co/ai9sy2llQJ
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 598  
+https://x.com/Fiskantes/status/2133260771727450252
 
-❤ 26 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2927  
-https://x.com/Fiskantes/status/2132794665502179621
+## 2026-12-16 20:12 UTC · репост
 
-## 2026-12-15 12:28 UTC · ответ
+RT @LayerZero_Core: Across the industry, we’re seeing a growing conflation of incremental improvements in cryptographic security with end-t…
 
-@dcbuilder undervalued based on which metric?
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 513  
+https://x.com/Fiskantes/status/2133294299752349910
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1660  
-https://x.com/Fiskantes/status/2132814990994534658
+## 2026-12-16 20:23 UTC · ответ
 
-## 2026-12-15 12:28 UTC · цитата
+@PaccinoSonny @ThinkingUSD Yeah I consider your take to be consensus and bet against it
 
-@dcbuilder ok nvm, someone else already caught you with this one :-D
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 82  
+https://x.com/Fiskantes/status/2133296993091125676
 
-https://t.co/r6QS3eanoz
+## 2026-12-16 20:23 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 861  
-https://x.com/Fiskantes/status/2132815131293659341
+@notkongming @ThinkingUSD imo the consensus is that BTC.D goes up like in past bear markets
 
-## 2026-12-15 12:30 UTC · ответ
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 85  
+https://x.com/Fiskantes/status/2133297059197509783
 
-@Galois_Capital p(zoo)
+## 2026-12-16 20:24 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 253  
-https://x.com/Fiskantes/status/2132815536819978733
+@PaccinoSonny @ThinkingUSD the further into the past you go the less relevant the data are
 
-## 2026-12-15 12:32 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
+https://x.com/Fiskantes/status/2133297229280747765
 
-@grok @orrdavid @InvestSpecial @grok what did warren publicly say about taxation and him paying taxes during his life?
+## 2026-12-16 20:25 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
-https://x.com/Fiskantes/status/2132816052308341245
+@nunniabuzzzz @ThinkingUSD ETH is the non consensus part tho
 
-## 2026-12-15 12:52 UTC · цитата
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 55  
+https://x.com/Fiskantes/status/2133297395886666119
 
-@WazzCrypto like this one?
+## 2026-12-16 20:25 UTC · репост
 
-https://t.co/aznba31mYv
+RT @randgroup: ⚠️ $ANT has 3 billion shares unlocking in a single day next spring
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 124  
-https://x.com/Fiskantes/status/2132821106029629574
+That's almost three times the entire IPO float, dumped o…
 
-## 2026-12-15 12:56 UTC · ответ
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 574  
+https://x.com/Fiskantes/status/2133297597263548740
 
-@WazzCrypto Things already are ridiculous, parody merely points it out
+## 2026-12-16 20:58 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 105  
-https://x.com/Fiskantes/status/2132822001907822603
+@CL207 Just describe what you want normally and ask the AI to design the best prompt https://t.co/J1BbAofJBX
 
-## 2026-12-15 13:00 UTC · цитата
+❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1116  
+https://x.com/Fiskantes/status/2133305888815378655
 
-Correlation or causation? https://t.co/J96EM9N18E
+## 2026-12-16 21:58 UTC · цитата
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2539  
-https://x.com/Fiskantes/status/2132823017894101434
+I remember times when Dogecoin would pump 20% on this news https://t.co/Wzo9DZsxfI
 
-## 2026-12-15 21:08 UTC · цитата
+❤ 24 · 🔁 2 · 💬 0 · цитат 1 · просмотров 2692  
+https://x.com/Fiskantes/status/2133320868281331934
 
-ANT employees will need all the money they can get to build their AI psychosis fortresses and bunkers
+## 2026-12-16 22:01 UTC · репост
 
-Fortunately hundreds of billions USD worth of shares are going to be unlocked by Q2 2027, so with a bit of luck they won't be too late to insulate themselves from the Terminator https://t.co/l4q36C2tw2 https://t.co/FFn77ovCD6
+RT @liquidtrading: JUST IN: Anthropic ($ANT) is now worth more than Meta ($META).
 
-❤ 22 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2780  
-https://x.com/Fiskantes/status/2132945846912295398
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 543  
+https://x.com/Fiskantes/status/2133321587428377069
 
-## 2026-12-15 21:10 UTC · цитата
+## 2026-12-16 22:02 UTC · цитата
 
-Astra 6.3 with Skydive and Google Neon (even the free browser version) are all quality products currently outmatching Claude, I am sure Anthropic sits on a next iteration that's again ahead but ultimately it's a red queens race...on demand intelligence will be commoditised https://t.co/SaFAN2JknQ
+He wouldn't be much of a "crypto president" without launching a few projects of his own, would he https://t.co/h6MgZZW3CE
 
-❤ 12 · 🔁 2 · 💬 2 · цитат 0 · просмотров 3301  
-https://x.com/Fiskantes/status/2132946432000954673
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1836  
+https://x.com/Fiskantes/status/2133321820610928769
 
-## 2026-12-15 21:14 UTC · цитата
+## 2026-12-16 22:50 UTC · репост
 
-Claude, write me a sensational vaguepost about Anthropic and AI for every day from now until the end of ANT unlocks https://t.co/vaVdlIqoCQ
+RT @mert: big!
 
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2144  
-https://x.com/Fiskantes/status/2132947403724505330
+solana is now shipping post-quantum consensus safety by Q1 instead of by end of 2027
 
-## 2026-12-15 22:24 UTC · ответ
+combined with asset safety in q1, thi…
 
-@Davidson_august Its a flow trade, nothing more nothing less
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 78  
-https://x.com/Fiskantes/status/2132965137225306513
-
-## 2026-12-15 22:34 UTC · ответ
-
-@0xsmac what if I told you where we are going, none of the work will be checked and understood by a human, Neo
-
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 986  
-https://x.com/Fiskantes/status/2132967543035846730
-
-## 2026-12-15 22:35 UTC · цитата
-
-@0xsmac https://t.co/sgMLH6Wbz0
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 927  
-https://x.com/Fiskantes/status/2132967824494579876
-
-## 2026-12-15 22:53 UTC · репост
-
-RT @Trail_Cams: https://t.co/SuHgs67iJY
-
-❤ 0 · 🔁 4393 · 💬 0 · цитат 0 · просмотров 559  
-https://x.com/Fiskantes/status/2132972317730812164
+❤ 0 · 🔁 157 · 💬 0 · цитат 0 · просмотров 482  
+https://x.com/Fiskantes/status/2133333979436888443

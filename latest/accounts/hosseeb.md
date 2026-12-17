@@ -1,44 +1,73 @@
-# @hosseeb — посты за 2026-12-16
+# @hosseeb — посты за 2026-12-17
 
-Всего: 5
+Всего: 9
 
-## 2026-12-15 15:58 UTC · ответ
+## 2026-12-16 17:09 UTC · цитата
 
-@DrDoubtPhD I feel like "My Claude got prompt injected and now all of my accounts got drained" would go viral in 10 seconds.
+Came on Crypto in America to discuss what I got wrong in 2026 (BTC @ 150K lol), and my predictions for what's in store looking into 2027, in prices, regulation, and the PQ transition 👇 https://t.co/wa9ynHFZ3P
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 161  
-https://x.com/hosseeb/status/2132867931172409423
+❤ 52 · 🔁 10 · 💬 11 · цитат 1 · просмотров 13726  
+https://x.com/hosseeb/status/2133248101922345164
 
-## 2026-12-15 20:01 UTC · пост
+## 2026-12-16 17:14 UTC · ответ
 
-Oh, good. https://t.co/fZsV0dY2DA
+@EleanorTerrett got my ass beat 🫡
 
-❤ 26 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6417  
-https://x.com/hosseeb/status/2132929068274434114
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 235  
+https://x.com/hosseeb/status/2133249458385383874
 
-## 2026-12-15 20:16 UTC · цитата
+## 2026-12-16 17:19 UTC · ответ
 
-This take is wrong. AIs are not going to run "the entire search space of profitable digital businesses."
+@vielside2007 @EleanorTerrett lol, love you too
 
-There are very few businesses whose only inputs are intelligence and capital.
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 125  
+https://x.com/hosseeb/status/2133250581867397148
 
-Other stuff you need:
+## 2026-12-16 17:32 UTC · пост
 
-* Relationships (who will pick up the phone / try your product / invest) https://t.co/EbPR9sln1Y
+Reminder that if you use the default settings (as opposed to Max), the top model intelligence rankings shift quite a bit.
 
-❤ 53 · 🔁 3 · 💬 8 · цитат 0 · просмотров 7862  
-https://x.com/hosseeb/status/2132932943597453570
+On default thinking, Opus 5.5 now ranks #6 on AA Intelligence Index, while Neon becomes #2. https://t.co/vbq9RhOhVo
 
-## 2026-12-16 00:05 UTC · ответ
+❤ 50 · 🔁 3 · 💬 4 · цитат 0 · просмотров 13107  
+https://x.com/hosseeb/status/2133254011788968007
 
-@dwarkesh_sp I think the main explanatory variable here is just quantity. If more humans could make original music videos, you'd have higher standards for them.
+## 2026-12-16 17:57 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 578  
-https://x.com/hosseeb/status/2132990505332228274
+@em I think it means that you can't modify the thinking level via API, not that it's not a thinking model.
 
-## 2026-12-16 03:55 UTC · пост
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 256  
+https://x.com/hosseeb/status/2133260349029978478
 
-Every major chain says it has a post-quantum plan. Here's the calendar I'm watching to see who ships on time (relevant to our portfolio)👇 https://t.co/8ef5KqQJzo
+## 2026-12-16 19:10 UTC · пост
 
-❤ 74 · 🔁 4 · 💬 26 · цитат 4 · просмотров 8204  
-https://x.com/hosseeb/status/2133048367219691619
+Every major chain now says it has a post-quantum plan.   
+
+Updated my post-quantum calendar with more detail. Here's what I'm watching to see who ships on time 👇 https://t.co/8HUU4BzZBC
+
+❤ 186 · 🔁 23 · 💬 57 · цитат 7 · просмотров 30982  
+https://x.com/hosseeb/status/2133278689349832812
+
+## 2026-12-16 20:21 UTC · ответ
+
+@matthuang @grok what's Tempo's PQ timeline
+
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2786  
+https://x.com/hosseeb/status/2133296479569854516
+
+## 2026-12-16 20:23 UTC · ответ
+
+@toly Consensus? I thought Q1 was just PQ recovery keys?
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1764  
+https://x.com/hosseeb/status/2133296864762192233
+
+## 2026-12-16 20:56 UTC · репост
+
+RT @_patrickogrady: commonware PQ* now in main (and stupid fast via commonware-simd 🐇):
+
+* ML-KEM key encapsulation
+* ML-DSA, FN-DSA, SLH-D…
+
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 1426  
+https://x.com/hosseeb/status/2133305255911989279

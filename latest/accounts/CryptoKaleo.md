@@ -1,19 +1,17 @@
-# @CryptoKaleo — посты за 2026-12-16
+# @CryptoKaleo — посты за 2026-12-17
 
 Всего: 2
 
-## 2026-12-15 22:39 UTC · цитата
+## 2026-12-16 18:48 UTC · пост
 
-Welcome to the era of Dynamic Weird Machine Programming https://t.co/SbB0EKkkjQ
+GOOD MORNING BULLS
 
-❤ 16 · 🔁 0 · 💬 3 · цитат 0 · просмотров 14879  
-https://x.com/CryptoKaleo/status/2132968695936737718
+❤ 120 · 🔁 4 · 💬 44 · цитат 0 · просмотров 16718  
+https://x.com/CryptoKaleo/status/2133272959347232980
 
-## 2026-12-15 23:38 UTC · цитата
+## 2026-12-16 18:49 UTC · репост
 
-Wouldn’t be surprised if we get one last leg down with this + the OpenAI post about Dynamic Weird Machine Programming.
+RT @adam3us: of today's crop of AI elliptic curve papers: again the parameters are giga galactic, not of practical use, cross over above 20…
 
-The sooner the Bitcoin community reaches consensus on Quantum, the sooner the noise from these type of headlines doesn’t matter. https://t.co/0T0P4TgE5E
-
-❤ 90 · 🔁 0 · 💬 25 · цитат 0 · просмотров 25407  
-https://x.com/CryptoKaleo/status/2132983629492240385
+❤ 0 · 🔁 228 · 💬 0 · цитат 0 · просмотров 9137  
+https://x.com/CryptoKaleo/status/2133273240479092784

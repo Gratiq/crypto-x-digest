@@ -1,202 +1,199 @@
-# @DegenerateNews — посты за 2026-12-16
+# @DegenerateNews — посты за 2026-12-17
 
-Всего: 25
+Всего: 24
 
-## 2026-12-15 10:51 UTC · пост
+## 2026-12-16 11:40 UTC · пост
 
-🇫🇷 NEW: FRENCH CENTRAL BANK @banquedefrance AND POST-TRADE FIRM @EuroclearGroup LAUNCH INFRASTRUCTURE TO TOKENISE NEU CP IN A €300B MARKET - FIRST ISSUANCES SET FOR THIS WEEK
+🚨 BREAKING: $HYPE HITS NEW ALL-TIME HIGH AGAINST $SOL https://t.co/8RvnLtmXbz
 
-NEU CP means Negotiable European Commercial Paper, debt that matures in up to one year https://t.co/Q1IqOcF6XU
+❤ 129 · 🔁 5 · 💬 13 · цитат 1 · просмотров 21467  
+https://x.com/DegenerateNews/status/2133165296202436668
 
-❤ 32 · 🔁 2 · 💬 5 · цитат 1 · просмотров 17458  
-https://x.com/DegenerateNews/status/2132790586763608513
+## 2026-12-16 11:41 UTC · пост
 
-## 2026-12-15 10:53 UTC · пост
+🚨 BREAKING: $HYPE HITS NEW ALL-TIME HIGH AGAINST $ETH https://t.co/cAk7X9OzBg
 
-🇦🇺 NEW: @okx AUSTRALIA SAYS IT EXPANDED ITS AUSTRALIAN FINANCIAL SERVICES LICENCE TO COVER SECURITIES, TOKENISED INVESTMENT PRODUCTS, STABLECOIN PAYMENTS AND CUSTODY
+❤ 107 · 🔁 4 · 💬 6 · цитат 3 · просмотров 18769  
+https://x.com/DegenerateNews/status/2133165647320518674
 
-An Australian Financial Services Licence is issued by ASIC to authorise financial services https://t.co/YA8hlb2ykh
+## 2026-12-16 11:42 UTC · пост
 
-❤ 49 · 🔁 3 · 💬 8 · цитат 1 · просмотров 19053  
-https://x.com/DegenerateNews/status/2132791156677194105
+🚨 BREAKING: $HYPE HITS NEW ALL-TIME HIGH AGAINST $BTC https://t.co/ELRyNMEHgh
 
-## 2026-12-15 11:01 UTC · пост
+❤ 165 · 🔁 15 · 💬 13 · цитат 3 · просмотров 21895  
+https://x.com/DegenerateNews/status/2133165969749029059
 
-🛡️ NEW: HARDWARE WALLET MAKER @Ledger RELEASES A TECHNICAL REPORT ON THE BITCOIN TAPROOT FLAW - A BIAS IN SIGNATURE NONCES MEANT ENOUGH PUBLIC SIGNATURES COULD REVEAL A PRIVATE KEY
+## 2026-12-16 13:18 UTC · пост
 
-A nonce is a one-time random value used to make a signature https://t.co/pOZdyTBOKC
+🚨 BREAKING: @coinbase IS ROLLING OUT TOKENS BACKED BY 11 @BlackRock ISHARES ETFS ON COINBASE'S BLOCKCHAIN @base
 
-❤ 36 · 🔁 2 · 💬 5 · цитат 0 · просмотров 18056  
-https://x.com/DegenerateNews/status/2132793154424525251
+Each token is backed by an ETF share held with a regulated custodian, not a share of the fund itself
 
-## 2026-12-15 11:18 UTC · пост
+The tokens exclude U.S. persons https://t.co/iErhoKQBzz
 
-NEW: CONFIDENTIALITY PROTOCOL @zama LAUNCHES CONFIDENTIAL TOKENS ON BNB SMART CHAIN TESTNET - EXPANDING BEYOND ETHEREUM - MAINNET IS PLANNED FOR 2027 https://t.co/fJo7x4U3dy
+❤ 98 · 🔁 16 · 💬 16 · цитат 1 · просмотров 21003  
+https://x.com/DegenerateNews/status/2133190100322586771
 
-❤ 48 · 🔁 5 · 💬 3 · цитат 3 · просмотров 17633  
-https://x.com/DegenerateNews/status/2132797434720026678
+## 2026-12-16 13:41 UTC · пост
 
-## 2026-12-15 11:20 UTC · пост
+🚨 NEW: @DriftFDN SAYS RECOVERY IS STILL ONGOING - $7.20M FROZEN, INCLUDING 3.36M $USDC - SEPARATE FROM @VelocityDEX'S WIND DOWN
 
-NEW: @TrustWallet REBRANDS https://t.co/7wCQnNKoZF
+Drift lost $295.4M in a North Korea-connected April hack, then rebranded as Velocity, which announced its Dec 31 shutdown on Dec 14 https://t.co/voIYvIo1dn
 
-❤ 63 · 🔁 0 · 💬 4 · цитат 1 · просмотров 19453  
-https://x.com/DegenerateNews/status/2132797834122645909
+❤ 36 · 🔁 1 · 💬 5 · цитат 2 · просмотров 18942  
+https://x.com/DegenerateNews/status/2133195849970647399
 
-## 2026-12-15 11:22 UTC · пост
+## 2026-12-16 14:01 UTC · пост
 
-🚨 NEW: SOLANA LENDING PROTOCOL @Lavaragexyz SAYS THE ATTACKER IN ITS DEC 14 EXPLOIT BRIDGED THE STOLEN FUNDS FROM SOLANA TO ETHEREUM AND MOVED MOST OF THEM THROUGH TORNADO CASH
+NEW: BITCOIN CORE CONTRIBUTOR @TheBlueMatt SAYS THERE ISN'T "ANY IMMEDIATE CAUSE FOR BITCOINERS TO PANIC" - DEVELOPERS ARE WRITING THE FIX
 
-Tornado Cash is a mixer that obscures where crypto came from https://t.co/m6T8SA5nZ7
+MOST LIKELY OUTCOME IS "MIGRATE MY COINS" IN EARLY 2027 https://t.co/1AWNAfryrk
 
-❤ 44 · 🔁 2 · 💬 11 · цитат 1 · просмотров 21771  
-https://x.com/DegenerateNews/status/2132798415348346892
+❤ 74 · 🔁 9 · 💬 24 · цитат 4 · просмотров 19806  
+https://x.com/DegenerateNews/status/2133200753322041419
 
-## 2026-12-15 12:19 UTC · пост
+## 2026-12-16 14:59 UTC · пост
 
-🚨 NEW: LEVERAGED TOKEN PROTOCOL @BounceTech WARNS PROTOCOLS BRIDGING FUNDS BETWEEN HYPEREVM AND HYPERCORE TO REVIEW THEIR CONTRACTS - IT ADDED A ~5 SECOND SETTLEMENT FREEZE AFTER EVERY BRIDGE, CITING CHANGING HYPERLIQUID SETTLEMENT TIMES https://t.co/4g9Lgoskki
+📉 NEW: $NEAR FALLS TO $2.168 - ITS LOWEST PRICE SINCE SEPTEMBER 5 - DOWN 6.32% IN 24 HOURS https://t.co/ATWAsfrV3x
 
-❤ 75 · 🔁 5 · 💬 12 · цитат 3 · просмотров 23947  
-https://x.com/DegenerateNews/status/2132812910967890163
+❤ 46 · 🔁 2 · 💬 8 · цитат 0 · просмотров 16648  
+https://x.com/DegenerateNews/status/2133215354512154698
 
-## 2026-12-15 12:57 UTC · пост
+## 2026-12-16 15:11 UTC · пост
 
-🚨 BREAKING: $HYPE HITS A NEW ALL-TIME HIGH AGAINST $SOL https://t.co/E8nV1Eq3oy
+NEW: GRAM FOUNDATION PRESIDENT @steveyun_ton SAYS "POST QUANTUM WALLETS ON TON" - TON CORE CO-FOUNDER @anatoly_makosov's WALLET SHOWS A POST-QUANTUM KEY
 
-❤ 395 · 🔁 22 · 💬 30 · цитат 9 · просмотров 33643  
-https://x.com/DegenerateNews/status/2132822304224931990
+TON's post-quantum backup standard, TEP-911, was merged today https://t.co/LPXGjnU4kT
 
-## 2026-12-15 14:09 UTC · пост
+❤ 53 · 🔁 0 · 💬 5 · цитат 1 · просмотров 17084  
+https://x.com/DegenerateNews/status/2133218528517828806
 
-🚨 NEW: @chainlink BRINGS STOCK EXCHANGE @NYSE'S REAL-TIME DATA ONCHAIN - COVERING $30T+ IN U.S. STOCKS AND ETFS
+## 2026-12-16 15:21 UTC · пост
 
-Chainlink DataLink is Chainlink's service for publishing institutional market data onchain https://t.co/U4fbDyEsp0
+NEW: HYPERLIQUID MOBILE APP @DexariApp IS WINDING DOWN - USER FUNDS ARE NOT AFFECTED
 
-❤ 86 · 🔁 8 · 💬 11 · цитат 2 · просмотров 18295  
-https://x.com/DegenerateNews/status/2132840566346183035
+THE APP STAYS LIVE SO USERS CAN MOVE ASSETS OR EXPORT THEIR KEYS
 
-## 2026-12-15 14:16 UTC · пост
+Dexari raised a $2.3M seed in May 2025, led by Prelude and co-led by Lemniscap https://t.co/5bYgE5w9KN
 
-NEW: FIRST BUY ON SOUTH KOREAN CRYPTO EXCHANGE @Official_Upbit'S $BNB/ $USDT PAIR PAID 51,997 $USDT PER $BNB - ABOUT 120X UPBIT'S LISTED PRICE
+❤ 59 · 🔁 1 · 💬 7 · цитат 0 · просмотров 19573  
+https://x.com/DegenerateNews/status/2133220983351947446
 
-That buy paid 24,272 $USDT at 08:12 UTC, 4 hours after $BNB trading opened. Later trades printed at 5,900 and 92.49 $USDT https://t.co/kiHJqLnVw9
+## 2026-12-16 15:42 UTC · пост
 
-❤ 24 · 🔁 1 · 💬 8 · цитат 0 · просмотров 17143  
-https://x.com/DegenerateNews/status/2132842305380040810
+NEW: SOLANA CLIENT DEVELOPER @anza_xyz RAN TWO MORE POST-QUANTUM SCHEMES ON ITS AGAVE PROTOTYPE CLUSTER - 21K TPS WITH ML-DSA-44 AND 11K TPS WITH SLH-DSA-128S
 
-## 2026-12-15 14:47 UTC · пост
+Solana is targeting March 31, 2027 for post-quantum asset security on mainnet https://t.co/cu53VfxjjV
 
-🚨 NEW: @coinbase ADDS $XRP-INR, $SUI-INR, $NEAR-INR, $HYPE-INR AND $DOGE-INR FOR USERS BASED IN INDIA https://t.co/jIQuTSs90D
+❤ 67 · 🔁 4 · 💬 5 · цитат 0 · просмотров 15836  
+https://x.com/DegenerateNews/status/2133226311329976466
 
-❤ 50 · 🔁 0 · 💬 5 · цитат 0 · просмотров 17381  
-https://x.com/DegenerateNews/status/2132850141304418409
+## 2026-12-16 15:47 UTC · пост
 
-## 2026-12-15 15:17 UTC · пост
+🚨 BREAKING $BTC DROPS BELOW $43K https://t.co/po94ELPSUP
 
-📉 NEW: $ZEC FALLS TO $604.27 - ITS LOWEST PRICE SINCE AUGUST 21 - DOWN 14.49% IN 24 HOURS
+❤ 112 · 🔁 7 · 💬 16 · цитат 5 · просмотров 19299  
+https://x.com/DegenerateNews/status/2133227589275987996
 
-$ZEC IS DOWN 64.11% FROM ITS SEPTEMBER 26 HIGH OF $1,683.55 https://t.co/yrwIOAkt85
+## 2026-12-16 16:13 UTC · пост
 
-❤ 92 · 🔁 3 · 💬 9 · цитат 2 · просмотров 19374  
-https://x.com/DegenerateNews/status/2132857695761834153
+🚨 NEW: $ZEC FALLS TO $597.96 - ITS LOWEST PRICE SINCE AUGUST 21 https://t.co/j3afnq2rIP
 
-## 2026-12-15 15:23 UTC · пост
+❤ 103 · 🔁 7 · 💬 20 · цитат 6 · просмотров 18131  
+https://x.com/DegenerateNews/status/2133234126425555198
 
-📉 NEW: $NEAR FALLS TO $2.249 - ITS LOWEST PRICE SINCE SEPTEMBER 6 - DOWN 9.72% IN 24 HOURS https://t.co/rUFBnwqTKD
+## 2026-12-16 16:14 UTC · пост
 
-❤ 71 · 🔁 6 · 💬 8 · цитат 1 · просмотров 18623  
-https://x.com/DegenerateNews/status/2132859006242758907
+🚨 BREAKING: $HYPE HITS NEW ALL-TIME HIGH AGAINST $ETH - AGAIN https://t.co/jzZnxXBMMa
 
-## 2026-12-15 16:26 UTC · пост
+❤ 94 · 🔁 6 · 💬 8 · цитат 1 · просмотров 16547  
+https://x.com/DegenerateNews/status/2133234251156115942
 
-NEW: SEC STAFF ISSUED A NO-ACTION LETTER FOR WISDOMTREE'S 500 DIGITAL ETF
+## 2026-12-16 16:50 UTC · пост
 
-TOKENIZED SHARES WOULD BE THE SAME CLASS AS ITS TRADITIONAL SHARES AND COULD TRADE ON CERTAIN TOKENIZED SECURITIES VENUES
+🚨 BREAKING: $SOL DROPS TO ITS LOWEST PRICE SINCE NOVEMBER 22, 2023 https://t.co/CTgpQdnq0v
 
-A no-action letter is staff relief, not Commission approval. https://t.co/Z7NkpzESfS
+❤ 196 · 🔁 20 · 💬 25 · цитат 12 · просмотров 28694  
+https://x.com/DegenerateNews/status/2133243455719563514
 
-❤ 35 · 🔁 1 · 💬 8 · цитат 0 · просмотров 16317  
-https://x.com/DegenerateNews/status/2132875054329536892
+## 2026-12-16 17:42 UTC · пост
 
-## 2026-12-15 16:43 UTC · пост
+NEW: SOLANA CO-FOUNDER @toly SAYS $BTC "IS SAFE NO MATTER WHAT" IF @EspressoSys' PQSB WORKS - "AND IT SEEMS LIKE IT DOES"
 
-NEW: TRUMP SAYS "THE UNITED STATES TOTALLY REJECTS ANY ATTEMPT TO CONSTRUCT A GLOBALIST REGIME TO RESTRICT OR OVERREGULATE SUPER INTELLIGENCE" https://t.co/AtzN5nH19e
+PQSB is Espresso's system of post-quantum vaults, meant to protect coins on Bitcoin, Ethereum, Solana and other chains from future quantum computers https://t.co/gklYaR5CzY
 
-❤ 63 · 🔁 5 · 💬 6 · цитат 0 · просмотров 18927  
-https://x.com/DegenerateNews/status/2132879104546427231
+❤ 78 · 🔁 4 · 💬 13 · цитат 2 · просмотров 18763  
+https://x.com/DegenerateNews/status/2133256385605325259
 
-## 2026-12-15 17:20 UTC · пост
+## 2026-12-16 18:22 UTC · пост
 
-🚨 BREAKING: @coinbase ANNOUNCES STOCK PERPS ARE NOW LIVE IN THE US - 57 PERPETUAL FUTURES ON US-LISTED STOCKS AND ETFS - THEY TRADE 24/5 AND NEVER EXPIRE https://t.co/hbn4BBwWcs
+NEW: HYPURR #28 SELLS FOR 3,000 $HYPE ($186.5K) - THE HIGHEST HYPURR SALE IN 30 DAYS
 
-❤ 113 · 🔁 10 · 💬 10 · цитат 3 · просмотров 19907  
-https://x.com/DegenerateNews/status/2132888632784719920
+THE SELLER BOUGHT IT FOR 6,666 WRAPPED $HYPE ($325K) IN OCTOBER 2025 https://t.co/Bzfy5R1lNJ
 
-## 2026-12-15 18:19 UTC · пост
+❤ 81 · 🔁 4 · 💬 7 · цитат 3 · просмотров 18418  
+https://x.com/DegenerateNews/status/2133266531308155306
 
-🚨 BREAKING: $HYPE HITS A NEW ALL-TIME HIGH AGAINST $BTC https://t.co/cKOxg4WCKH
+## 2026-12-16 18:41 UTC · пост
 
-❤ 193 · 🔁 7 · 💬 6 · цитат 3 · просмотров 19551  
-https://x.com/DegenerateNews/status/2132903399179813208
+📉 BREAKING: @saylor'S @Strategy UNREALIZED LOSS ON ITS $BTC HOLDINGS SURPASSES $28 BILLION https://t.co/mVnhw5dhFe
 
-## 2026-12-15 18:23 UTC · пост
+❤ 183 · 🔁 17 · 💬 27 · цитат 6 · просмотров 26036  
+https://x.com/DegenerateNews/status/2133271390803616105
 
-🚨 BREAKING: $HYPE HITS A NEW ALL-TIME HIGH AGAINST $SOL - AGAIN https://t.co/hg9ZEiSQIY
+## 2026-12-16 19:04 UTC · пост
 
-❤ 170 · 🔁 6 · 💬 17 · цитат 2 · просмотров 20232  
-https://x.com/DegenerateNews/status/2132904331535843666
+🚨 BREAKING: @Bybit_Official SAYS ITS CARD PROCESSOR THREDD WAS BREACHED - EXPOSING NAMES, EMAILS AND CARD SHIPPING ADDRESSES OF BYBIT CARD USERS https://t.co/6Wh2wrlkj9
 
-## 2026-12-15 18:28 UTC · пост
+❤ 360 · 🔁 39 · 💬 40 · цитат 19 · просмотров 53458  
+https://x.com/DegenerateNews/status/2133277219455926352
 
-NEW: @CoinbaseWallet MAKES LIMIT ORDERS ON @solana LIVE
+## 2026-12-16 19:28 UTC · пост
 
-USERS CAN LIMIT BUY OR SELL, PICK A PRICE AND EXPIRY, AND CANCEL ANYTIME - ON MOBILE AND DESKTOP https://t.co/ifDY9LqBl8
+🚨 NEW: @inkfndhq SAYS ITS $INK TOKEN WILL LAUNCH IN Q1 2027 - WITH 50% GOING TO THE ECOSYSTEM AND 3% TO A PUBLIC SALE
 
-❤ 58 · 🔁 7 · 💬 13 · цитат 1 · просмотров 16995  
-https://x.com/DegenerateNews/status/2132905580125983035
+$INK WILL HAVE A FIXED SUPPLY OF 1 BILLION TOKENS
 
-## 2026-12-15 18:51 UTC · пост
+Ink is a layer 2 network on Ethereum, built by the team behind @krakenfx https://t.co/v9dv6OuCAZ
 
-📉 NEW: TOTAL NFT MARKET CAP DROPS TO LOWEST LEVEL SINCE AUGUST 2021 https://t.co/qtusoDqPYn
+❤ 245 · 🔁 24 · 💬 27 · цитат 5 · просмотров 28544  
+https://x.com/DegenerateNews/status/2133283164114325660
 
-❤ 156 · 🔁 10 · 💬 26 · цитат 19 · просмотров 26158  
-https://x.com/DegenerateNews/status/2132911541964165500
+## 2026-12-16 20:06 UTC · пост
 
-## 2026-12-15 19:18 UTC · пост
+🚨 NEW: SECURITY GROUP @BTCconsortium SAYS A "LARGELY AI-GENERATED" TSINGHUA PAPER CLAIMING A NEW ALGORITHM AGAINST $BTC'S CRYPTOGRAPHY IS "VERY FAR FROM A PRACTICAL ATTACK" https://t.co/OOIZGTJ3dk
 
-🇺🇸 NEW: OCC COMPTROLLER GOULD, ASKED ABOUT $USD1'S DEPEG, SAYS IT "HAD SUFFICIENT RESERVES AT ALL TIMES TO REDEEM DOLLAR FOR DOLLAR" https://t.co/uPxPquRewK
+❤ 72 · 🔁 6 · 💬 14 · цитат 2 · просмотров 17695  
+https://x.com/DegenerateNews/status/2133292734463320186
 
-❤ 32 · 🔁 3 · 💬 11 · цитат 2 · просмотров 21703  
-https://x.com/DegenerateNews/status/2132918295204634924
+## 2026-12-16 20:42 UTC · пост
 
-## 2026-12-15 20:15 UTC · пост
+🚨 NEW: @XMoney NOW AVAILABLE TO ALL U.S. USERS https://t.co/LmZwd8MG8o
 
-🚨 BREAKING: $HYPE HITS NEW ALL-TIME HIGH AGAINST $ETH https://t.co/LDzhj61Xly
+❤ 75 · 🔁 6 · 💬 10 · цитат 2 · просмотров 17791  
+https://x.com/DegenerateNews/status/2133301757136822513
 
-❤ 146 · 🔁 10 · 💬 8 · цитат 4 · просмотров 21662  
-https://x.com/DegenerateNews/status/2132932572669984769
+## 2026-12-16 21:28 UTC · пост
 
-## 2026-12-16 00:18 UTC · пост
+🇺🇸 NEW: SEC STAFF SAY PERMISSIONLESS CRYPTO LENDING POOLS "DO NOT INVOLVE THE OFFER AND SALE OF SECURITIES" - SO LENDERS AND BORROWERS DON'T NEED TO REGISTER https://t.co/mUBc38c7kx
 
-🚨 BREAKING: JENSEN HUANG ADMITTED SEX WITH MORE FOREIGN WOMEN - NYT https://t.co/vpO423vu99
+❤ 804 · 🔁 116 · 💬 28 · цитат 37 · просмотров 65027  
+https://x.com/DegenerateNews/status/2133313253250113639
 
-❤ 172 · 🔁 7 · 💬 42 · цитат 35 · просмотров 46629  
-https://x.com/DegenerateNews/status/2132993839967436891
+## 2026-12-16 22:37 UTC · пост
 
-## 2026-12-16 02:01 UTC · пост
+NEW: BITGO SAYS $WBTC CUSTODIAN BIT GLOBAL MOVED OVER 115,000 $BTC ($5.06B+) TO NEW ADDRESSES WHOSE PUBLIC KEYS "HAVE YET TO BE REVEALED ONCHAIN" - TO REDUCE QUANTUM COMPUTING RISK https://t.co/YoYDLPcaMo
 
-🐋 NEW: TRUMP MEDIA-LINKED WALLET DEPOSITED ANOTHER 150 $BTC ($6.65M) TO @binance
+❤ 41 · 🔁 3 · 💬 7 · цитат 0 · просмотров 15535  
+https://x.com/DegenerateNews/status/2133330641177677900
 
-ITS 5-DAY DEPOSITS TO BINANCE NOW TOTAL 750 $BTC ($35.03M AT DEPOSIT TIME) https://t.co/Yexo3ldIZK
+## 2026-12-17 01:39 UTC · пост
 
-❤ 59 · 🔁 4 · 💬 8 · цитат 1 · просмотров 14947  
-https://x.com/DegenerateNews/status/2133019623616631052
+🐋 NEW: SOMEONE FLIPS SHORT TO A $19.75M 20X LONG ON @HyperliquidX-BASED @tradexyz'S $XYZ100 PERP AT $26,330 - TAKING A $72K LOSS ON THE SHORT
 
-## 2026-12-16 05:39 UTC · пост
+$XYZ100 tracks 100 large non-financial US-listed stocks, tech-heavy
 
-🔥 NEW: @CryptoHayes TELLS @KyleSamani "I SEE YOU DUMPING SOL, THAT MEANS YOU WILL HAVE NO PROBLEM DONATING $100K TO MY CHARITY OF CHOICE WHEN HYPE OUTPERFORMS SOL BY YEAR END”
+The wallet is up $5M+ in 30 days on Hyperliquid perps https://t.co/T0SrP0Thx7
 
-It comes after their June 1 $100k charity bet. The loser donates to the winner's charity https://t.co/HzFHHBpfsd
-
-❤ 38 · 🔁 2 · 💬 9 · цитат 0 · просмотров 12529  
-https://x.com/DegenerateNews/status/2133074564749963501
+❤ 61 · 🔁 4 · 💬 6 · цитат 0 · просмотров 13595  
+https://x.com/DegenerateNews/status/2133376574950875577

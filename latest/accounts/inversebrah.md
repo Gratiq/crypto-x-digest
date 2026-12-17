@@ -1,512 +1,439 @@
-# @inversebrah — посты за 2026-12-16
+# @inversebrah — посты за 2026-12-17
 
-Всего: 68
+Всего: 56
 
-## 2026-12-15 07:56 UTC · цитата
+## 2026-12-16 08:09 UTC · репост
 
-trunp ^.^ https://t.co/YXvjgFT2E5
+RT @inversebrah: discuss
 
-❤ 45 · 🔁 1 · 💬 2 · цитат 0 · просмотров 7695  
-https://x.com/inversebrah/status/2132746607007609234
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/inversebrah/status/2133112259207704741
 
-## 2026-12-15 08:05 UTC · ответ
+## 2026-12-16 08:13 UTC · репост
 
-@smolsnip potentially :3
+RT @CryptoCronkite: @inversebrah another JUST IN 2 year old news
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 511  
-https://x.com/inversebrah/status/2132748945030013296
+the government is reportedly encouraging people to buy Eth to discourage…
 
-## 2026-12-15 08:11 UTC · цитата
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2601  
+https://x.com/inversebrah/status/2133113318621724932
 
-fyi https://t.co/QSDcggupZy
+## 2026-12-16 08:30 UTC · репост
 
-❤ 100 · 🔁 2 · 💬 6 · цитат 0 · просмотров 11790  
-https://x.com/inversebrah/status/2132750496746352894
+RT @thedefivillain: The lion doesn't concern himself with quantum threats. https://t.co/URUqWbuCCS
 
-## 2026-12-15 08:34 UTC · репост
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 2293  
+https://x.com/inversebrah/status/2133117646787011056
 
-RT @uncledoomer: if youve never wiped out 3 billion dollars of a company's value by tweeting im not interested in hearing your opinion http…
+## 2026-12-16 08:32 UTC · репост
 
-❤ 0 · 🔁 3622 · 💬 0 · цитат 0 · просмотров 2548  
-https://x.com/inversebrah/status/2132756130715619644
+RT @avgcryptoguy: @inversebrah Ik discussieer je kale glibberige kontje, stinkende slootkikker
 
-## 2026-12-15 08:35 UTC · пост
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2632  
+https://x.com/inversebrah/status/2133118046386438537
 
-brah https://t.co/5QfXuill5E
+## 2026-12-16 09:19 UTC · репост
 
-❤ 269 · 🔁 7 · 💬 27 · цитат 1 · просмотров 15887  
-https://x.com/inversebrah/status/2132756366876090606
+RT @Taobrah: lil shid we luv u
 
-## 2026-12-15 08:42 UTC · ответ
+we dont
 
-@0xMerp @TradFiHater @Mick_Kirkland based iwo
+go away
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 752  
-https://x.com/inversebrah/status/2132758062444478770
+please dont 
 
-## 2026-12-15 10:48 UTC · репост
+erebody blowin smoke 
 
-RT @Nostradumbass23: Discuss iwo 
+but the lil shid is us
 
-Smolting evil or beautiful
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2352  
+https://x.com/inversebrah/status/2133129956490424379
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2695  
-https://x.com/inversebrah/status/2132790016669851651
+## 2026-12-16 09:19 UTC · репост
 
-## 2026-12-15 12:45 UTC · цитата
+RT @Marcello_695: I thought I'd skip it again this year since we already have AI that does it better for everyone, but maybe someone will w…
 
-changing consumer habits? https://t.co/ajyPBSYe6m
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 2442  
+https://x.com/inversebrah/status/2133129997388763622
 
-❤ 39 · 🔁 0 · 💬 9 · цитат 0 · просмотров 8778  
-https://x.com/inversebrah/status/2132819211131277774
+## 2026-12-16 09:23 UTC · репост
 
-## 2026-12-15 20:54 UTC · репост
+RT @andrewjiang: Time for the shuffled numpad just for passcodes 
 
-RT @wassie: shoutout to everyone keeping it gangsta
+Works for our hardware wallets, absolutely necessary now https://t.co/w2…
 
-#wassie #smolting #goldaengdance #subwaydance #cryptomeme #3danimation #nighttrain #ci…
+❤ 0 · 🔁 435 · 💬 0 · цитат 0 · просмотров 2471  
+https://x.com/inversebrah/status/2133130832395321832
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 2131  
-https://x.com/inversebrah/status/2132942380726944144
+## 2026-12-16 09:27 UTC · пост
 
-## 2026-12-15 21:26 UTC · цитата
+bangers &gt;_&lt;
 
-nice ^-^ https://t.co/iPKHCROPyN
+https://t.co/5KNpLzQz5F
 
-❤ 42 · 🔁 0 · 💬 2 · цитат 0 · просмотров 8917  
-https://x.com/inversebrah/status/2132950395177890016
+❤ 33 · 🔁 1 · 💬 2 · цитат 1 · просмотров 7393  
+https://x.com/inversebrah/status/2133131978069487816
 
-## 2026-12-15 21:27 UTC · ответ
+## 2026-12-16 15:02 UTC · цитата
 
-@satsdart effortlessly ratioing smolting WOW
+quotes and replies
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 716  
-https://x.com/inversebrah/status/2132950617371123802
+also discuss :3 https://t.co/wDNgnYQYBR
 
-## 2026-12-15 21:27 UTC · пост
+❤ 38 · 🔁 2 · 💬 13 · цитат 1 · просмотров 9708  
+https://x.com/inversebrah/status/2133216076452258098
 
-now we here https://t.co/qWOniDtpzF
+## 2026-12-16 20:13 UTC · репост
 
-❤ 50 · 🔁 3 · 💬 10 · цитат 1 · просмотров 8389  
-https://x.com/inversebrah/status/2132950735461797976
+RT @_wayland: The growth in robotics borders on the absurd. In November alone, robotics companies raised more than $4 billion.
 
-## 2026-12-15 21:41 UTC · пост
+Perhaps eve…
 
-https://t.co/v9d1gdvD5Z
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 2127  
+https://x.com/inversebrah/status/2133294430975390169
 
-❤ 17 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3678  
-https://x.com/inversebrah/status/2132954234501165290
+## 2026-12-16 20:16 UTC · репост
 
-## 2026-12-15 21:41 UTC · репост
+RT @inversebrah: quotes and replies
 
-RT @MonkeyCharts: everyone always asks me what i want for christmas and i never know
+also discuss :3
 
-what are we asking for fellas?
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/inversebrah/status/2133295304183333117
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1879  
-https://x.com/inversebrah/status/2132954266772140406
+## 2026-12-16 20:21 UTC · пост
 
-## 2026-12-15 21:43 UTC · репост
+in other news https://t.co/8mnFHkPznX
 
-RT @prestonjbyrne: UK: we are confident the Americans will agree to strangle their AI industry in the crib because we asked politely and wi…
+❤ 152 · 🔁 1 · 💬 26 · цитат 1 · просмотров 19374  
+https://x.com/inversebrah/status/2133296354134831172
 
-❤ 0 · 🔁 100 · 💬 0 · цитат 0 · просмотров 2045  
-https://x.com/inversebrah/status/2132954675679055992
+## 2026-12-16 20:43 UTC · пост
 
-## 2026-12-15 21:53 UTC · цитата
+pipl being pragmatic https://t.co/LmJv9N2dZg
 
-todays snapshot https://t.co/TxE8QWM6LQ https://t.co/Dm1KvkMs3d
+❤ 90 · 🔁 2 · 💬 9 · цитат 0 · просмотров 7858  
+https://x.com/inversebrah/status/2133301890561519654
 
-❤ 160 · 🔁 5 · 💬 3 · цитат 0 · просмотров 6043  
-https://x.com/inversebrah/status/2132957245424181690
+## 2026-12-16 20:55 UTC · ответ
 
-## 2026-12-15 22:04 UTC · цитата
+@OriginalTrades @Polymarket RIDICULOUS
 
-heres ur tl cleanse :3 https://t.co/kkp7Tp2ljD
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 191  
+https://x.com/inversebrah/status/2133304951833338270
 
-❤ 109 · 🔁 2 · 💬 3 · цитат 0 · просмотров 8168  
-https://x.com/inversebrah/status/2132959887650939249
+## 2026-12-16 20:56 UTC · цитата
 
-## 2026-12-15 22:04 UTC · репост
+quotes and replies https://t.co/XNNxV87A2J
 
-RT @Jeremybtc: Remember when $PNUT used to trade at $2.4 BILLION market cap? 
+❤ 59 · 🔁 0 · 💬 6 · цитат 0 · просмотров 9199  
+https://x.com/inversebrah/status/2133305192682844627
 
-We had it so good back then https://t.co/pqJPiCEAtx
+## 2026-12-16 22:13 UTC · репост
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 1876  
-https://x.com/inversebrah/status/2132960045453443271
+RT @avgcryptoguy: bittex, netanyahu and wintermute as soon as you even look at the buy button https://t.co/nrU2orZNA2
 
-## 2026-12-15 22:09 UTC · цитата
+❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 1945  
+https://x.com/inversebrah/status/2133324599907737927
 
-https://t.co/nT8UnQCXHs https://t.co/MBx5qchu2x
+## 2026-12-16 22:13 UTC · репост
 
-❤ 68 · 🔁 4 · 💬 4 · цитат 0 · просмотров 3079  
-https://x.com/inversebrah/status/2132961238867128725
+RT @awawat: https://t.co/8PZAgFfkBX
 
-## 2026-12-15 22:19 UTC · цитата
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 1729  
+https://x.com/inversebrah/status/2133324671005454626
 
-hes lore
+## 2026-12-16 22:22 UTC · пост
 
-grows? https://t.co/I4OUePyORf https://t.co/pTqMAPOYWV
+algo tl snippet https://t.co/GyT9679plX
 
-❤ 29 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4189  
-https://x.com/inversebrah/status/2132963751938895981
+❤ 11 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3701  
+https://x.com/inversebrah/status/2133326922243547218
 
-## 2026-12-15 22:21 UTC · ответ
+## 2026-12-16 22:23 UTC · цитата
 
-@GrindingPoet not necessarily
+https://t.co/0HVc6dsXEr https://t.co/0axXZB9gn7
 
-mebbe its describing a series of actions thru tiem :3
+❤ 46 · 🔁 2 · 💬 4 · цитат 0 · просмотров 6681  
+https://x.com/inversebrah/status/2133327056461062596
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 387  
-https://x.com/inversebrah/status/2132964380329529831
+## 2026-12-16 22:26 UTC · цитата
 
-## 2026-12-15 22:26 UTC · пост
+COME ON NOW WTF D:&lt; https://t.co/4vA1ukYzq0
 
-man (on man) https://t.co/7hZQcpuFzi
+❤ 185 · 🔁 6 · 💬 22 · цитат 2 · просмотров 12407  
+https://x.com/inversebrah/status/2133327811540918642
 
-❤ 48 · 🔁 3 · 💬 3 · цитат 0 · просмотров 6194  
-https://x.com/inversebrah/status/2132965530369949864
+## 2026-12-16 22:29 UTC · репост
 
-## 2026-12-15 22:26 UTC · репост
+RT @chang_defi: Canada is basically a MrBeast video
 
-RT @discosinferno: How it looks to normies when you tag @inversebrah  https://t.co/7vxwXUmlCt
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1907  
+https://x.com/inversebrah/status/2133328671788482610
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1951  
-https://x.com/inversebrah/status/2132965621763887394
+## 2026-12-16 22:31 UTC · цитата
 
-## 2026-12-15 22:30 UTC · цитата
+dats enuf for mebbe a cocktail unbrella? wtf https://t.co/XaiA5dBDEU
 
-wats the concern https://t.co/I6MM1kzBsa https://t.co/6hbJ2xRopL
+❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3141  
+https://x.com/inversebrah/status/2133329304859893788
 
-❤ 37 · 🔁 0 · 💬 2 · цитат 1 · просмотров 5290  
-https://x.com/inversebrah/status/2132966598092996645
+## 2026-12-16 22:37 UTC · репост
 
-## 2026-12-15 22:34 UTC · цитата
+RT @DegenerateNews: 🇺🇸 NEW: SEC STAFF SAY PERMISSIONLESS CRYPTO LENDING POOLS "DO NOT INVOLVE THE OFFER AND SALE OF SECURITIES" - SO LENDER…
 
-. https://t.co/dpoFcvvtqk https://t.co/bPlyJ12OQF
+❤ 0 · 🔁 116 · 💬 0 · цитат 0 · просмотров 1635  
+https://x.com/inversebrah/status/2133330657007022310
 
-❤ 79 · 🔁 3 · 💬 6 · цитат 0 · просмотров 8297  
-https://x.com/inversebrah/status/2132967531950563418
+## 2026-12-16 22:37 UTC · репост
 
-## 2026-12-15 22:38 UTC · репост
-
-RT @inversebrah: fyi
+RT @Fiskantes: I remember times when Dogecoin would pump 20% on this news
 
 ❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/inversebrah/status/2132968475622797568
+https://x.com/inversebrah/status/2133330684597117130
 
-## 2026-12-15 22:43 UTC · цитата
+## 2026-12-16 22:41 UTC · пост
 
-discuss https://t.co/Vijw6izurl
+tl be liek https://t.co/269OdnOo1G
 
-❤ 46 · 🔁 0 · 💬 11 · цитат 0 · просмотров 8264  
-https://x.com/inversebrah/status/2132969701844079008
+❤ 16 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4550  
+https://x.com/inversebrah/status/2133331724247699675
 
-## 2026-12-15 23:01 UTC · цитата
+## 2026-12-16 22:44 UTC · пост
 
-debate https://t.co/epk6CtrS0n https://t.co/QTBqBEN97q
+https://t.co/6vy4qK3jhy
 
-❤ 31 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2274  
-https://x.com/inversebrah/status/2132974232082514353
+❤ 43 · 🔁 3 · 💬 3 · цитат 0 · просмотров 2627  
+https://x.com/inversebrah/status/2133332341409939705
 
-## 2026-12-15 23:15 UTC · цитата
+## 2026-12-16 22:52 UTC · репост
 
-banger https://t.co/kX02pzKWc4
+RT @CryptoParadyme: @inversebrah i wish this flavor of smol was the CT mascot instead of lil shid
 
-❤ 32 · 🔁 2 · 💬 5 · цитат 0 · просмотров 3843  
-https://x.com/inversebrah/status/2132977755788914981
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1890  
+https://x.com/inversebrah/status/2133334419691938174
 
-## 2026-12-15 23:21 UTC · пост
+## 2026-12-16 23:04 UTC · репост
 
-dere https://t.co/t4MCMeajDV
+RT @_wayland: Neuralink. On Wayland.
 
-❤ 75 · 🔁 0 · 💬 7 · цитат 0 · просмотров 9964  
-https://x.com/inversebrah/status/2132979361817178483
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1820  
+https://x.com/inversebrah/status/2133337411208061422
 
-## 2026-12-15 23:22 UTC · репост
-
-RT @SCHIZO_FREQ: I was forced to parent this bird for a while after a storm exploded its nest and launched it into our window https://t.co/…
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 1875  
-https://x.com/inversebrah/status/2132979553916309891
-
-## 2026-12-15 23:27 UTC · цитата
-
-quotes and replies https://t.co/ejspneUeGn
-
-❤ 35 · 🔁 0 · 💬 1 · цитат 0 · просмотров 11896  
-https://x.com/inversebrah/status/2132980851554292072
-
-## 2026-12-15 23:28 UTC · пост
-
-hes names https://t.co/psuQYnOjGg
-
-❤ 64 · 🔁 2 · 💬 5 · цитат 0 · просмотров 5680  
-https://x.com/inversebrah/status/2132981026385224060
-
-## 2026-12-15 23:30 UTC · пост
-
-tl snippet 
-
-late q4 2026 https://t.co/3d03DEdx9i
-
-❤ 13 · 🔁 1 · 💬 4 · цитат 0 · просмотров 4254  
-https://x.com/inversebrah/status/2132981742311223705
-
-## 2026-12-15 23:37 UTC · репост
-
-RT @tempst0: Letting ur winners ride: immediate retrace in straight line, utter destruction and humiliation for ur family
-
-Closing winner f…
-
-❤ 0 · 🔁 230 · 💬 0 · цитат 0 · просмотров 1906  
-https://x.com/inversebrah/status/2132983311479996627
-
-## 2026-12-15 23:41 UTC · репост
-
-RT @0xMerp: just realized that the tg scammers stopped impersonating people because we all ran out of money 😭
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 1889  
-https://x.com/inversebrah/status/2132984331635396803
-
-## 2026-12-15 23:43 UTC · цитата
-
-https://t.co/VR1JQExZ6h https://t.co/VEVltrd0hZ
-
-❤ 27 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2107  
-https://x.com/inversebrah/status/2132985012287074543
-
-## 2026-12-15 23:55 UTC · цитата
-
-https://t.co/NkOddcjXgD https://t.co/eJE8mSEPYJ
-
-❤ 21 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2165  
-https://x.com/inversebrah/status/2132987864258687304
-
-## 2026-12-15 23:56 UTC · цитата
-
-art https://t.co/FYmKFfDpHF
-
-❤ 47 · 🔁 0 · 💬 1 · цитат 0 · просмотров 12835  
-https://x.com/inversebrah/status/2132988296699764907
-
-## 2026-12-16 00:04 UTC · репост
-
-RT @mert: gonna frontrun this before there's panic: there now seems to be a published algorithm for elliptic curves 
-
-however, it seems to…
-
-❤ 0 · 🔁 90 · 💬 0 · цитат 0 · просмотров 1467  
-https://x.com/inversebrah/status/2132990105141047453
-
-## 2026-12-16 00:08 UTC · цитата
-
-💀💀💀 https://t.co/BBw1z9ayyA
-
-❤ 42 · 🔁 0 · 💬 3 · цитат 0 · просмотров 8133  
-https://x.com/inversebrah/status/2132991331345809637
-
-## 2026-12-16 00:09 UTC · репост
-
-RT @cryptodude999: $NVDA Quarterly candle. https://t.co/YFf8kwZSwQ
-
-❤ 0 · 🔁 60 · 💬 0 · цитат 0 · просмотров 1814  
-https://x.com/inversebrah/status/2132991561625678139
-
-## 2026-12-16 00:13 UTC · цитата
-
-https://t.co/1PXPZ5Kio9 https://t.co/LCpmXOnkZ1
-
-❤ 28 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3952  
-https://x.com/inversebrah/status/2132992412943519908
-
-## 2026-12-16 00:14 UTC · пост
-
-algo https://t.co/ObNvsGf6vg
-
-❤ 20 · 🔁 0 · 💬 4 · цитат 0 · просмотров 4884  
-https://x.com/inversebrah/status/2132992773854990633
-
-## 2026-12-16 00:16 UTC · репост
-
-RT @stogolp: what is the best movie u watched in 2026!
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1579  
-https://x.com/inversebrah/status/2132993128835805675
-
-## 2026-12-16 00:16 UTC · репост
-
-RT @smolsnip: Tried sacrificing lil shid for green candles but it keeps spawning bacc 
-
-Wat do https://t.co/TkCTsDsyyi
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1686  
-https://x.com/inversebrah/status/2132993161656168719
-
-## 2026-12-16 00:18 UTC · пост
-
-smolchaining dis
-
-for dose who
-
-call it callout rewards https://t.co/K9egMsI3T2
-
-❤ 39 · 🔁 1 · 💬 2 · цитат 0 · просмотров 5675  
-https://x.com/inversebrah/status/2132993636577210610
-
-## 2026-12-16 00:19 UTC · репост
-
-RT @uncledoomer: so many people are going to prison
-
-❤ 0 · 🔁 4571 · 💬 0 · цитат 0 · просмотров 1808  
-https://x.com/inversebrah/status/2132993973803536825
-
-## 2026-12-16 00:29 UTC · цитата
-
-https://t.co/QaQfh7KpHn https://t.co/D0IzDUJRxJ
-
-❤ 124 · 🔁 6 · 💬 7 · цитат 0 · просмотров 3915  
-https://x.com/inversebrah/status/2132996377512984657
-
-## 2026-12-16 00:34 UTC · цитата
-
-stretchy lookin ass dog https://t.co/O5Vo7Tnbkg https://t.co/4vWxNLAx0z
-
-❤ 23 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4719  
-https://x.com/inversebrah/status/2132997635929719235
-
-## 2026-12-16 02:14 UTC · репост
-
-RT @nftDEEDJACK: Time to clean the TL with this adorable survivor from human beings.
-
-Remember the kitten who been kicked many times before…
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1726  
-https://x.com/inversebrah/status/2133022841247523178
-
-## 2026-12-16 02:14 UTC · ответ
-
-@tittyrespecter ^-^
-
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 483  
-https://x.com/inversebrah/status/2133022887737283068
-
-## 2026-12-16 02:14 UTC · репост
-
-RT @nftDEEDJACK: NEW PINNED📌
-
-Hello I am Jack a solo animal rescuer. Been on CT for years now but still learning.
-Every year as so you know…
-
-❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 1752  
-https://x.com/inversebrah/status/2133022927276982765
-
-## 2026-12-16 02:29 UTC · пост
-
-😏 https://t.co/uxHuHqpp0b
-
-❤ 34 · 🔁 2 · 💬 2 · цитат 0 · просмотров 4576  
-https://x.com/inversebrah/status/2133026719036850381
-
-## 2026-12-16 03:27 UTC · репост
+## 2026-12-16 23:04 UTC · репост
 
 RT @_wayland: Neuralink is now live on Wayland, open to verified accredited investors under Rule 506(c) https://t.co/bVFV1u6hsP
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 1647  
-https://x.com/inversebrah/status/2133041195760996565
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 1987  
+https://x.com/inversebrah/status/2133337523233718446
 
-## 2026-12-16 03:27 UTC · репост
+## 2026-12-16 23:12 UTC · цитата
 
-RT @0xMerp: i should say that i'm actually a co founder at Wayland, the only reason i haven't mentioned anything is because i feel like a L…
+do pipl hate ant dis much https://t.co/4w4077Ymh6 https://t.co/2nRVG3D2UT
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 1583  
-https://x.com/inversebrah/status/2133041273342980261
+❤ 100 · 🔁 3 · 💬 11 · цитат 0 · просмотров 6906  
+https://x.com/inversebrah/status/2133339525422502116
 
-## 2026-12-16 03:27 UTC · ответ
+## 2026-12-16 23:15 UTC · цитата
 
-@0xMerp @Mick_Kirkland *purrs*
+u can just do tings https://t.co/f9ZPf0TVdG
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 319  
-https://x.com/inversebrah/status/2133041364887900608
+❤ 35 · 🔁 0 · 💬 1 · цитат 0 · просмотров 5089  
+https://x.com/inversebrah/status/2133340143440523369
 
-## 2026-12-16 03:30 UTC · репост
+## 2026-12-16 23:27 UTC · цитата
 
-RT @inversebrah: brah https://t.co/5QfXuill5E
+discuss https://t.co/HlkTYSZoVG
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/inversebrah/status/2133041938580549926
+❤ 40 · 🔁 0 · 💬 15 · цитат 0 · просмотров 5507  
+https://x.com/inversebrah/status/2133343162639032648
 
-## 2026-12-16 03:31 UTC · ответ
+## 2026-12-16 23:30 UTC · цитата
 
-@DinoTbd @hellojintao *does*
+the only way
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 141  
-https://x.com/inversebrah/status/2133042245477568773
+ull be able to fite skynet 
 
-## 2026-12-16 03:34 UTC · цитата
+fyi https://t.co/WlmJBHRU9u https://t.co/7aI3icU3H1
 
-ai is unsafe
+❤ 50 · 🔁 6 · 💬 5 · цитат 0 · просмотров 5208  
+https://x.com/inversebrah/status/2133344163068510638
 
-and nothing can fix it 
+## 2026-12-16 23:31 UTC · ответ
 
-\(*-*)/ https://t.co/h2XKuBjgPI
+@roobzey been dere done dat
 
-❤ 31 · 🔁 1 · 💬 5 · цитат 0 · просмотров 5212  
-https://x.com/inversebrah/status/2133042993624211782
+wouldnt recommend tbw https://t.co/8rEJlvHd9V
 
-## 2026-12-16 03:36 UTC · ответ
+❤ 13 · 🔁 0 · 💬 3 · цитат 0 · просмотров 326  
+https://x.com/inversebrah/status/2133344328441598189
 
-@BigTrout300 its not nighttiem everywhere fyi
+## 2026-12-16 23:32 UTC · репост
 
-❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1094  
-https://x.com/inversebrah/status/2133043658283012145
+RT @ItsElanaGold: Neuralink might be the most undervalued startup in the world.
 
-## 2026-12-16 03:38 UTC · репост
+Their last round of funding was at a $9.65B valuation.
 
-RT @inversebrah: listen and share :3 https://t.co/Wix2AzdRgZ
+Th…
 
-❤ 0 · 🔁 81 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/inversebrah/status/2133044094796709999
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 1967  
+https://x.com/inversebrah/status/2133344492694774102
 
-## 2026-12-16 03:38 UTC · репост
+## 2026-12-16 23:42 UTC · пост
 
-RT @MonkeyCharts: w****e coded
+dere https://t.co/9aaa4VItsg
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1569  
-https://x.com/inversebrah/status/2133044178829648286
+❤ 90 · 🔁 4 · 💬 3 · цитат 0 · просмотров 7919  
+https://x.com/inversebrah/status/2133346937428431180
 
-## 2026-12-16 03:39 UTC · репост
+## 2026-12-16 23:56 UTC · цитата
 
-RT @MonkeyCharts: pov you did not hire @wassie studios
+2 weeks to go https://t.co/M2UbJEiJVS
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1533  
-https://x.com/inversebrah/status/2133044407431803005
+❤ 15 · 🔁 1 · 💬 4 · цитат 0 · просмотров 5650  
+https://x.com/inversebrah/status/2133350551320658194
 
-## 2026-12-16 03:40 UTC · репост
+## 2026-12-16 23:58 UTC · цитата
 
-RT @TMCD4444: @tempst0 https://t.co/7w1muPlOYZ
+cursed by dere language 
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1666  
-https://x.com/inversebrah/status/2133044562524549438
+and now dis.
 
-## 2026-12-16 07:18 UTC · репост
+discuss https://t.co/HDepJ6IlcE
 
-RT @CryptoParadyme: finally some delusional copium i can get behind
+❤ 106 · 🔁 6 · 💬 21 · цитат 1 · просмотров 5116  
+https://x.com/inversebrah/status/2133351094751518942
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 1183  
-https://x.com/inversebrah/status/2133099321801539637
+## 2026-12-17 00:00 UTC · ответ
 
-## 2026-12-16 07:25 UTC · репост
+@notsofast getting dere
 
-RT @mikethree: Absolute state of the trenches right now i’m crine https://t.co/kYdKg8xsqt
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 359  
+https://x.com/inversebrah/status/2133351500802113592
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1152  
-https://x.com/inversebrah/status/2133101174865928360
+## 2026-12-17 00:00 UTC · цитата
 
-## 2026-12-16 07:27 UTC · ответ
+IMAJIN ALL DIS
 
-@LomahCrypto deff ears be liek https://t.co/AJJEf1nhR3
+LIVE STREAMED
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 243  
-https://x.com/inversebrah/status/2133101602571759699
+8K
+
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA https://t.co/PTI663Vk2n
+
+❤ 33 · 🔁 2 · 💬 3 · цитат 0 · просмотров 5116  
+https://x.com/inversebrah/status/2133351712392143085
+
+## 2026-12-17 00:01 UTC · ответ
+
+@GlitchyMagic_ smolting perishes every couple of days
+
+itd be a waste iwo
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 189  
+https://x.com/inversebrah/status/2133351843388706862
+
+## 2026-12-17 00:34 UTC · цитата
+
+a sick chainsmoker lion rolled in garbage https://t.co/L1XWdpEhfW https://t.co/U4vLcJMQSx
+
+❤ 27 · 🔁 2 · 💬 5 · цитат 0 · просмотров 4259  
+https://x.com/inversebrah/status/2133360183896375548
+
+## 2026-12-17 00:35 UTC · цитата
+
+https://t.co/BmWiNpi9K2 https://t.co/WI6b1gJ3Qa
+
+❤ 36 · 🔁 3 · 💬 2 · цитат 0 · просмотров 3932  
+https://x.com/inversebrah/status/2133360499983372784
+
+## 2026-12-17 00:36 UTC · репост
+
+RT @magicponzitoken: @_wayland @inversebrah I'm on it https://t.co/7LdG9kR3CL
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1871  
+https://x.com/inversebrah/status/2133360529188303351
+
+## 2026-12-17 00:48 UTC · пост
+
+bookstuffers on nance spot be liek https://t.co/31xEfrLZ8M
+
+❤ 19 · 🔁 0 · 💬 4 · цитат 0 · просмотров 4975  
+https://x.com/inversebrah/status/2133363715408097346
+
+## 2026-12-17 01:33 UTC · репост
+
+RT @frizzaud: @CryptoTaxSucks @inversebrah Is that because Dutch sounds froktarded
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1863  
+https://x.com/inversebrah/status/2133375040523792715
+
+## 2026-12-17 04:36 UTC · пост
+
+._ . https://t.co/STsJQxzqwg
+
+❤ 149 · 🔁 2 · 💬 14 · цитат 0 · просмотров 10393  
+https://x.com/inversebrah/status/2133421139066343806
+
+## 2026-12-17 04:37 UTC · пост
+
+fkn BANGER https://t.co/DscYo2Nqi7
+
+❤ 116 · 🔁 13 · 💬 2 · цитат 0 · просмотров 4952  
+https://x.com/inversebrah/status/2133421313113125342
+
+## 2026-12-17 06:37 UTC · пост
+
+state https://t.co/bJcQ3E8yUK
+
+❤ 15 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2785  
+https://x.com/inversebrah/status/2133451603277652354
+
+## 2026-12-17 06:38 UTC · репост
+
+RT @inversebrah: COME ON NOW WTF D:&lt;
+
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/inversebrah/status/2133451669275070649
+
+## 2026-12-17 06:43 UTC · репост
+
+RT @Evan_ss6: You made a lot in crypto, and exited at a good price/performed pretty well throughout the bear market. What % of your prior m…
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1112  
+https://x.com/inversebrah/status/2133453002573058517
+
+## 2026-12-17 06:43 UTC · репост
+
+RT @Rainmaker1973: Look at that smile... Bro has no enemies https://t.co/jnP0oQ8XKN
+
+❤ 0 · 🔁 218 · 💬 0 · цитат 0 · просмотров 1401  
+https://x.com/inversebrah/status/2133453099398488491
+
+## 2026-12-17 07:02 UTC · репост
+
+RT @sentdefender: Speaking to reporters earlier while leaving the Capitol Building in Washington, Rep. Tim Burchett (R-TN) says that Presid…
+
+❤ 0 · 🔁 412 · 💬 0 · цитат 0 · просмотров 1226  
+https://x.com/inversebrah/status/2133457695185219980
+
+## 2026-12-17 07:06 UTC · цитата
+
+https://t.co/eGlAqKUmsn https://t.co/XjyeSfhdhY
+
+❤ 12 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2182  
+https://x.com/inversebrah/status/2133458699880739220
+
+## 2026-12-17 07:14 UTC · репост
+
+RT @mochains: bittex everytime price goes down https://t.co/APO5ksvoIa
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1155  
+https://x.com/inversebrah/status/2133460874094690325
+
+## 2026-12-17 07:30 UTC · репост
+
+RT @neuralink: Alex used to build with his hands. Now, after suffering a spinal cord injury, he uses his Neuralink implant to build using o…
+
+❤ 0 · 🔁 1068 · 💬 0 · цитат 0 · просмотров 978  
+https://x.com/inversebrah/status/2133464758166962230
