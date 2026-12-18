@@ -1,44 +1,78 @@
-# @tomhschmidt — посты за 2026-12-17
+# @tomhschmidt — посты за 2026-12-18
 
-Всего: 5
+Всего: 10
 
-## 2026-12-16 16:17 UTC · репост
+## 2026-12-17 14:39 UTC · цитата
 
-RT @prjctCTRL: Meet Project CTRL: Research and advocacy for open technologies that support individual autonomy and privacy. 
+kind of disappointed my china shock footwork remix never took off https://t.co/Uv8q5bkdwW https://t.co/Rsyz09L3E4
 
-https://t.co/…
+❤ 29 · 🔁 3 · 💬 10 · цитат 0 · просмотров 8528  
+https://x.com/tomhschmidt/status/2133572675196846274
 
-❤ 0 · 🔁 78 · 💬 0 · цитат 0 · просмотров 226  
-https://x.com/tomhschmidt/status/2133235035952283667
+## 2026-12-17 14:41 UTC · ответ
 
-## 2026-12-16 16:48 UTC · репост
+AI haters be like “it just can’t get the 808 tom tom triplet rolls exactly right!”
 
-RT @grayai: Gray is live.
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 273  
+https://x.com/tomhschmidt/status/2133573341374242843
 
-A free market for inference, built on Purified Intelligence.
+## 2026-12-17 15:30 UTC · ответ
 
-Get access: https://t.co/nJJS1SzeIa https://t.co/b…
+@TheStalwart they clearly spent a lot of time on maxxing out Jukebench for 6.3!
 
-❤ 0 · 🔁 38 · 💬 0 · цитат 0 · просмотров 214  
-https://x.com/tomhschmidt/status/2133242792377811046
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 92  
+https://x.com/tomhschmidt/status/2133585564163338645
 
-## 2026-12-16 21:00 UTC · пост
+## 2026-12-17 15:32 UTC · ответ
 
-i just got a push notification from @coinbase and this video started playing when i opened the app?? https://t.co/plTNLIhNxU
+waiting for @raihan_ to wake up and see this
 
-❤ 36 · 🔁 0 · 💬 10 · цитат 2 · просмотров 5739  
-https://x.com/tomhschmidt/status/2133306305049710906
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 253  
+https://x.com/tomhschmidt/status/2133586056767574161
 
-## 2026-12-16 23:35 UTC · ответ
+## 2026-12-17 17:30 UTC · ответ
 
-@MeganNyvold @coinbase 100% real
+@0xphilgood RIP
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 219  
-https://x.com/tomhschmidt/status/2133345190790467656
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 41  
+https://x.com/tomhschmidt/status/2133615748505596208
 
-## 2026-12-17 00:42 UTC · ответ
+## 2026-12-17 17:57 UTC · ответ
 
-@thePalenimbus @coinbase This is 100% real!!!
+@chadfowler real chad shit!!!
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 128  
-https://x.com/tomhschmidt/status/2133362165205877165
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 142  
+https://x.com/tomhschmidt/status/2133622605844267211
+
+## 2026-12-17 22:11 UTC · репост
+
+RT @_choppingblock: 200+ episodes
+ 5 years
+ 5.6M+ downloads
+...and a lot of gray hairs  
+
+...but we're glad you're with us on the Chopping…
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 197  
+https://x.com/tomhschmidt/status/2133686612739469810
+
+## 2026-12-17 23:56 UTC · ответ
+
+@arcticinstincts And we’re calling it the American East India Matchmaking Company
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 533  
+https://x.com/tomhschmidt/status/2133712900741017641
+
+## 2026-12-18 04:02 UTC · ответ
+
+@katiewav https://t.co/hQjr9usaUy
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 147  
+https://x.com/tomhschmidt/status/2133774984644640889
+
+## 2026-12-18 04:03 UTC · ответ
+
+@hyp_e this is why they pay her the big bucks!!!
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 341  
+https://x.com/tomhschmidt/status/2133775233328857511

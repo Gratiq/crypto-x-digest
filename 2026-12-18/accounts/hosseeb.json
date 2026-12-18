@@ -1,0 +1,93 @@
+[
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-17T14:40:33.000Z",
+  "text": "RT @avax: Introducing Quill, Avalanche’s post-quantum signing solution.\n\nThe same @safe accounts securing billions in onchain assets can ad…",
+  "url": "https://x.com/hosseeb/status/2133573065170993579",
+  "likes": 0,
+  "retweets": 244,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1535
+ },
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "reply",
+  "created_at": "2026-12-17T16:49:28.000Z",
+  "text": "@VeniceAI @brynary @chadfowler what a chad\n\nfowler",
+  "url": "https://x.com/hosseeb/status/2133605510641557755",
+  "likes": 7,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 805
+ },
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-17T16:52:44.000Z",
+  "text": "RT @Austin_Federa: DoubleZero is now a licensed market data distributor for the largest exchange in crypto. \n\nTraders can now subscribe and…",
+  "url": "https://x.com/hosseeb/status/2133606329663312327",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1476
+ },
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-17T18:38:17.000Z",
+  "text": "RT @el33th4xor: One of the more interesting problems in post-quantum cryptography is how to secure the enormous amount of capital already s…",
+  "url": "https://x.com/hosseeb/status/2133632893528514653",
+  "likes": 0,
+  "retweets": 101,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1393
+ },
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "retweet",
+  "created_at": "2026-12-17T19:20:19.000Z",
+  "text": "RT @ivanbogatyy: I fine-tuned a 2B Qwen to tell exactly which CPU, GPU or TPU it's running on — purely from tiny rounding differences in it…",
+  "url": "https://x.com/hosseeb/status/2133643471387058344",
+  "likes": 0,
+  "retweets": 5,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1401
+ },
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-17T19:22:22.000Z",
+  "text": "&gt; TFW your LLM inspects rounding errors in its activations to snitch on you for using unlicensed GPUs https://t.co/EQ2r7Z2uF5",
+  "url": "https://x.com/hosseeb/status/2133643989001900046",
+  "likes": 5,
+  "retweets": 1,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3262
+ },
+ {
+  "username": "hosseeb",
+  "username_canon": "hosseeb",
+  "type": "quote",
+  "created_at": "2026-12-17T23:08:43.000Z",
+  "text": "Damn, I was just a boy https://t.co/I6f8j6XhHT",
+  "url": "https://x.com/hosseeb/status/2133700948778500455",
+  "likes": 49,
+  "retweets": 1,
+  "replies": 6,
+  "quotes": 0,
+  "impressions": 11091
+ }
+]

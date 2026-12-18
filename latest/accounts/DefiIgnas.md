@@ -1,54 +1,91 @@
-# @DefiIgnas — посты за 2026-12-17
+# @DefiIgnas — посты за 2026-12-18
 
-Всего: 5
+Всего: 8
 
-## 2026-12-16 10:27 UTC · пост
+## 2026-12-17 11:07 UTC · ответ
 
-I bet you wish for a Christmas rally. 
+@FabianoSolana Justin Bieber never bought his NFT. It was a marketing trick https://t.co/mfh2isSISD
 
-We might get one: 7 out of 10 times BTC pumped from dec 15 to 25.
+❤ 5 · 🔁 1 · 💬 2 · цитат 0 · просмотров 533  
+https://x.com/DefiIgnas/status/2133519470945517602
 
-But then went sideways until dec 31st
+## 2026-12-17 11:31 UTC · пост
 
-Good news: high chance we pump after the new years as tax harvesting is done and investors buy bag their bags.
+My current favorite crypto products:
 
-This is what I plan to do.
+- @fluidkey : generate new deposit addy for each deposit. Don't need CEXs for 'privacy' anymore
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3675  
-https://x.com/DefiIgnas/status/2133146868980797567
+- @revertfinance: finding best LP yields onchain. For tokenized stocks, LPying is still sexy.
 
-## 2026-12-16 10:27 UTC · пост
+- Kraken Pro: Man, moving from outdated Bitstamp to Kraken was such an upgrade. EUR withdrawals come in your name, liquid, can connect Ledger directly to CEX etc.
 
-I bet you wish for a Christmas rally. 
+- Ethena Pay: Got VIP with 5% cashback, 6% APY on balance and 12% in Earn+. Etherfi is 2nd best to me.
 
-We might get one: 7 out of 10 times BTC pumped from dec 15 to 25.
+- Backpack CEX: Best iPhone price widget on screen lol
 
-But then went sideways until dec 31st
+- Variational: Occasional perp gambling but love following tradfi markets, earning from referrals and excited for $VAR TGE
 
-Good news: high chance we pump after the new years as tax harvesting is done and investors buy back their bags.
+- Kamino & Fluid: Multiply vaults. Kamino for LST SOL, and Fluid for wBTC, LST ETHs and stables.
 
-This is what I plan to do.
+- Near intents: Seriously, how nice to swap every coin on everychain with just a passkey?
 
-❤ 85 · 🔁 2 · 💬 28 · цитат 1 · просмотров 11103  
-https://x.com/DefiIgnas/status/2133147059423203636
+- Trezor Safe 7: I'm still hardware wallet maxi. Premium feeling, great haptics. Fast interface
 
-## 2026-12-16 10:35 UTC · ответ
+ - Ledger Stax: Best looking HW on the market. Premium feel but ink screen is annoyingly slow for my taste.
 
-@U__anderson I read Lyn Alden and Delphi digital reports and just one thing can save us: money printing
+*** Ledger still best with Rabby and EVMs. Both wallets have room to improve their mobile/PC software.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 274  
-https://x.com/DefiIgnas/status/2133149028858613818
+- Defillama: no words needed why
 
-## 2026-12-16 11:09 UTC · ответ
+---
 
-@NDIDI_GRAM how much worse can it get?
+To be fair, I've more passive in trying new apps than in the past. 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
-https://x.com/DefiIgnas/status/2133157578377211912
+Everything feels so fragile and vulnerable to hacks.
 
-## 2026-12-16 11:59 UTC · ответ
+But looking for
 
-@Route2FI US treasuries: being flat is a new up.
+❤ 237 · 🔁 11 · 💬 59 · цитат 1 · просмотров 17671  
+https://x.com/DefiIgnas/status/2133525403176202540
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1131  
-https://x.com/DefiIgnas/status/2133170229526122691
+## 2026-12-17 11:37 UTC · ответ
+
+@thejanitorct @fluidkey @revertfinance yeah it is not 100% private. but good enough
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 291  
+https://x.com/DefiIgnas/status/2133526890845462799
+
+## 2026-12-17 13:08 UTC · ответ
+
+@bjnpck @fluidkey @revertfinance @nymis_privacy I tried! Smooth sir
+
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 263  
+https://x.com/DefiIgnas/status/2133549802898305230
+
+## 2026-12-17 14:10 UTC · ответ
+
+@bebop_dex @0xJermo @fluidkey @revertfinance Exploring it. UI is sick
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 165  
+https://x.com/DefiIgnas/status/2133565552870510606
+
+## 2026-12-17 14:54 UTC · цитата
+
+The Christmas rally starts now https://t.co/i5BDAFRuDS
+
+❤ 44 · 🔁 2 · 💬 12 · цитат 0 · просмотров 5102  
+https://x.com/DefiIgnas/status/2133576668107129307
+
+## 2026-12-17 19:13 UTC · ответ
+
+@bjnpck @fluidkey @revertfinance @nymis_privacy Yes. But i dont hold assets there. Transfer mostly
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 193  
+https://x.com/DefiIgnas/status/2133641807904862499
+
+## 2026-12-17 20:01 UTC · ответ
+
+@wronguser000 damn, i always get rekt so bad
+
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2188  
+https://x.com/DefiIgnas/status/2133653955431252108

@@ -1,120 +1,151 @@
-# @lookonchain — посты за 2026-12-17
+# @lookonchain — посты за 2026-12-18
 
-Всего: 10
+Всего: 12
 
-## 2026-12-16 07:37 UTC · пост
+## 2026-12-17 09:04 UTC · пост
 
-The number of new accounts on #TRON surged 29.92% to 265,941 yesterday.
+After 7 $NVDA longs with a 57% win rate and a total loss of $3.3M, trader 0xc8b5 went long on $NVDA for the 8th time today.
 
-https://t.co/XiUwOjOwEs https://t.co/R3okufCXb4
+He opened a 2x long on 179,324 $NVDA ($22.57M) and is now up $583K.
 
-❤ 70 · 🔁 5 · 💬 20 · цитат 6 · просмотров 67198  
-https://x.com/lookonchain/status/2133104266860748950
+https://t.co/wzbPHEuKIs https://t.co/m8u99DJx5D
 
-## 2026-12-16 07:58 UTC · пост
+❤ 107 · 🔁 5 · 💬 36 · цитат 0 · просмотров 47693  
+https://x.com/lookonchain/status/2133488585760526530
 
-General Gordon James (@General6316) is buying $SOL!
+## 2026-12-17 09:55 UTC · пост
 
-He deposited 10.37M $USDC into Hyperliquid 10 hours ago to buy $SOL.
+Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M.
 
-So far, he has bought 63,588 $SOL ($3.49M) at $54.86 and has 6.88M $USDC left.
+He has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M.
 
-https://t.co/EsFKY6r1AL https://t.co/rDvKtV2UFQ
+https://t.co/3bsA3ABfiK https://t.co/9BEkTAOrLS
 
-❤ 222 · 🔁 13 · 💬 29 · цитат 3 · просмотров 65085  
-https://x.com/lookonchain/status/2133109395194339762
+❤ 280 · 🔁 17 · 💬 51 · цитат 10 · просмотров 68562  
+https://x.com/lookonchain/status/2133501232589467945
 
-## 2026-12-16 08:19 UTC · пост
+## 2026-12-17 14:17 UTC · пост
 
-This "$88 ANT bottom buyer" went long on 1,992.31 ANTUSD1 ($267K) on @Aster_DEX near the bottom at an entry price of $88.1.
-
-He's now up $91.6K, with a 137.15% return!
-
-https://t.co/zn1YBKltQP https://t.co/VIxJoI2y59
-
-❤ 137 · 🔁 6 · 💬 30 · цитат 2 · просмотров 54063  
-https://x.com/lookonchain/status/2133114903577915534
-
-## 2026-12-16 12:43 UTC · пост
-
-Strategy's wallets moved 26,967 $BTC ($1.18B) 3 hours ago.
-
-https://t.co/bgZyNCEqBn https://t.co/98fOaQakBi
-
-❤ 1522 · 🔁 154 · 💬 205 · цитат 136 · просмотров 338308  
-https://x.com/lookonchain/status/2133181230552387630
-
-## 2026-12-16 13:16 UTC · пост
-
-Trader 0xcf90, who made $15.76M in profit from two $BTC shorts, is now shorting $BTC for the third time.
-
-He opened a short on 572.2 $BTC ($25.17M) 1 hour ago at an entry price of $43,770.
-
-https://t.co/YKtgxyiq8y https://t.co/gFGqnXmEvb
-
-❤ 199 · 🔁 16 · 💬 42 · цитат 0 · просмотров 57010  
-https://x.com/lookonchain/status/2133189554735812732
-
-## 2026-12-16 13:48 UTC · пост
-
-Dec 16 Update:
+Dec 17 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: -8,271 $BTC(-$363.12M)🔴
-7D NetFlow: -7,334 $BTC(-$322M)🔴
+1D NetFlow: -2,737 $BTC(-$124.84M)🔴
+7D NetFlow: -17,102 $BTC(-$780.13M)🔴
 
 #Ethereum ETFs:
-1D NetFlow: -16,449 $ETH(-$22.6M)🔴
-7D NetFlow: -6,104 $ETH(-$8.39M)🔴 https://t.co/EuYqD7jZZq
+1D NetFlow: +30 $ETH(+$42.78K)🟢
+7D NetFlow: -5,595 $ETH(-$8.06M)🔴 https://t.co/sawvKAN1cP
 
-❤ 135 · 🔁 7 · 💬 34 · цитат 4 · просмотров 48737  
-https://x.com/lookonchain/status/2133197457253347588
+❤ 99 · 🔁 4 · 💬 34 · цитат 2 · просмотров 44401  
+https://x.com/lookonchain/status/2133567259687940376
 
-## 2026-12-16 16:00 UTC · пост
+## 2026-12-18 01:18 UTC · пост
 
-As the market drops, DeFi whale 0xc70a has been liquidated for another 27,680 $ETH ($37.24M).
+Whales are accumulating $BTC!
 
-In December alone, this whale has had a staggering 143,308 $ETH ($193.5M) liquidated!
+https://t.co/wuSCMAj2Es (Matrixport) withdrew 2,888 $BTC ($130.5M) from #Binance over the past 24 hours.
 
-He still has 43,411 $ETH ($57.27M) on Aave.
+3 newly created wallets withdrew a total of 1,986 $BTC ($90M) from #Binance.
 
-New liquidation price: $1,283.21. https://t.co/npYQXMNbJM
+https://t.co/I8c2z8Ixgu
+https://t.co/XkV2uQR1JS
+https://t.co/HHdlUINIJZ
+https://t.co/WV0LWifhaI
 
-❤ 197 · 🔁 15 · 💬 35 · цитат 7 · просмотров 52292  
-https://x.com/lookonchain/status/2133230881292918998
+❤ 157 · 🔁 12 · 💬 28 · цитат 2 · просмотров 45698  
+https://x.com/lookonchain/status/2133733547827695666
 
-## 2026-12-17 01:47 UTC · пост
+## 2026-12-18 01:35 UTC · пост
 
-Whales appear to be dumping $BTC!
+A newly created wallet, 0x4d28, received 18,500 $ETH ($27.56M) from #BitGo 4 hours ago.
 
-FalconX deposited 2,163 $BTC ($92.88M) into #Binance over the past 9 hours.
+Is Tom Lee(@fundstrat) buying $ETH again?
 
-Whale bc1qhp deposited 2,240 $BTC ($98.2M) into #Binance and https://t.co/FUQwk2sVRk over the past 24 hours.
+https://t.co/eLux5REdPU https://t.co/iBkgHpNEPb
 
-https://t.co/22rDq2Hrmv
-https://t.co/Gcjs156I9d https://t.co/0lZ1HvGsJO
+❤ 135 · 🔁 6 · 💬 19 · цитат 0 · просмотров 34472  
+https://x.com/lookonchain/status/2133737959363055996
 
-❤ 239 · 🔁 12 · 💬 48 · цитат 11 · просмотров 41572  
-https://x.com/lookonchain/status/2133378634698412450
+## 2026-12-18 01:54 UTC · пост
 
-## 2026-12-17 02:48 UTC · пост
+Buying 29,189 $ETH ($138.7M) at $4,752 only to sell at $1,416 — what a painful trade!
 
-The "82K-longBTC" trader is now down $22.33M on his 600 $BTC ($26.9M) long — and still hasn't cut it.
+Whale 0x6DC4 bought 29,189 $ETH ($138.7M) at $4,752 over a year ago and held until now.
 
-He won his previous two $BTC longs, making $9M+ in profit.
+Over the past 20 hours, he deposited 12,143 $ETH ($17.19M) into #CoinbasePrime at $1,416 and still holds 17,046 $ETH ($24.78M).
 
-But on his third long at $82,098, #Bitcoin started crashing, leaving him stuck near the top.
+Total loss: $96.7M (-70%).
 
-https://t.co/8l58UXYytV https://t.co/uAeruchiej
+https://t.co/1z8IbIGaaL
 
-❤ 167 · 🔁 6 · 💬 64 · цитат 8 · просмотров 45637  
-https://x.com/lookonchain/status/2133393849066410039
+❤ 224 · 🔁 14 · 💬 51 · цитат 10 · просмотров 46866  
+https://x.com/lookonchain/status/2133742560502034435
 
-## 2026-12-17 04:55 UTC · пост
+## 2026-12-18 02:14 UTC · цитата
 
-The Official Trump Meme Team transferred 62M $TRUMP($48.3M) to Bitgo Custody wallet in the past 3 weeks.
+The "$47.4M Profit Trader" 0x15a4 is back with a different wallet.
 
-https://t.co/gayhdrY7fy https://t.co/P0ReT31H3y
+He went short on 10,000 $ETH ($14.43M) at an entry price of $1,495.17 and is already up another $524K.
 
-❤ 106 · 🔁 6 · 💬 25 · цитат 2 · просмотров 33721  
-https://x.com/lookonchain/status/2133425941305229626
+https://t.co/VXRVnbUngb
+https://t.co/7jpsTsGOA9 https://t.co/y26ARd4TLE
+
+❤ 88 · 🔁 5 · 💬 18 · цитат 4 · просмотров 33231  
+https://x.com/lookonchain/status/2133747792518721881
+
+## 2026-12-18 02:34 UTC · пост
+
+Two newly created wallets just received 740,102 $HYPE ($46.52M) from #FalconX.
+
+https://t.co/c6GajMSsjS
+https://t.co/IM5qp2nQ9x https://t.co/Fo0dDNO7y8
+
+❤ 96 · 🔁 2 · 💬 23 · цитат 1 · просмотров 35920  
+https://x.com/lookonchain/status/2133752825163530249
+
+## 2026-12-18 03:28 UTC · пост
+
+AguilaTrades(@AguilaTrades) just got partially liquidated!
+
+In less than 8 hours, he has lost 3 trades in a row, with a total loss of $1.74M.
+
+https://t.co/l3dqKwnjgf https://t.co/6Vp0H7bAL7
+
+❤ 67 · 🔁 1 · 💬 28 · цитат 4 · просмотров 33988  
+https://x.com/lookonchain/status/2133766351256990075
+
+## 2026-12-18 03:46 UTC · цитата
+
+Whales keep accumulating $BTC!
+
+These 3 newly created wallets withdrew a total of 4,986 $BTC ($223M) from #Binance over the past 16 hours.
+https://t.co/hdPqaHdPll https://t.co/fR14nPxDiz
+
+❤ 183 · 🔁 18 · 💬 35 · цитат 6 · просмотров 36610  
+https://x.com/lookonchain/status/2133770799186383026
+
+## 2026-12-18 05:05 UTC · пост
+
+A mystery $ETH buyer has spent $32M across 10 wallets to buy 22,661 $ETH at an average price of $1,412 over the past 3 days.
+
+https://t.co/gTQVZaod3z https://t.co/yfs8X70Fuu
+
+❤ 164 · 🔁 9 · 💬 33 · цитат 2 · просмотров 33797  
+https://x.com/lookonchain/status/2133790794792501635
+
+## 2026-12-18 05:41 UTC · пост
+
+This whale made $13M shorting $ANT(Anthropic) on Hyperliquid — and has now given almost all of it back.
+
+When $ANT dropped to ~$80 after the IPO, the whale's profit peaked at $13.01M.
+
+Since Dec 9, the whale has shorted another 160,407 $ANT($19.8M) at $120–$127.
+
+But $ANT kept rising to $137.85, and the 295,404 $ANT($40.7M) short is now down $7.39M.
+
+Total profit has shrunk to $1.44M.
+
+https://t.co/hM4nMF3FgC
+
+❤ 87 · 🔁 4 · 💬 32 · цитат 4 · просмотров 33037  
+https://x.com/lookonchain/status/2133799814232248328

@@ -1,19 +1,30 @@
-# @rleshner — посты за 2026-12-17
+# @rleshner — посты за 2026-12-18
 
-Всего: 2
+Всего: 3
 
-## 2026-12-16 12:32 UTC · репост
+## 2026-12-17 19:39 UTC · репост
 
-RT @itokenize: Building an Earn product?
+RT @SuperstateInc: Shareholder votes shouldn't be an afterthought when companies tokenize shares.
 
-Reminder that there's a $100m structured credit product from @ApolloGlobal, a trillion dollar ass…
+With Superstate + @Broadridge, proxy vot…
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 719  
-https://x.com/rleshner/status/2133178337740963984
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 584  
+https://x.com/rleshner/status/2133648244857032782
 
-## 2026-12-16 20:22 UTC · ответ
+## 2026-12-17 23:12 UTC · ответ
 
-@teddyfuse 100%, it’s a list of one
+@_choppingblock Wow five years with four friends is EPIC!!
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 257  
-https://x.com/rleshner/status/2133296841555120343
+Also, you can really watch me put on the pounds and then work it off, what a journey!
+
+❤ 24 · 🔁 2 · 💬 2 · цитат 0 · просмотров 4939  
+https://x.com/rleshner/status/2133702021765112167
+
+## 2026-12-17 23:13 UTC · репост
+
+RT @rleshner: @_choppingblock Wow five years with four friends is EPIC!!
+
+Also, you can really watch me put on the pounds and then work it…
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/rleshner/status/2133702047140807151

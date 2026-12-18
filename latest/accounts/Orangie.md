@@ -1,92 +1,68 @@
-# @Orangie — посты за 2026-12-17
+# @Orangie — посты за 2026-12-18
 
-Всего: 12
+Всего: 7
 
-## 2026-12-16 09:58 UTC · ответ
+## 2026-12-17 12:22 UTC · ответ
 
-@HADeveloper_ @TonyChanBuilds @bot @bot is this possible? Need group chats with my friends and agents
+@0xPerth_ can I come visit
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1062  
-https://x.com/orangie/status/2133139804090933478
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1577  
+https://x.com/orangie/status/2133538371876348293
 
-## 2026-12-16 10:00 UTC · ответ
+## 2026-12-17 21:18 UTC · ответ
 
-@ericzakariasson @build @bot slack-like notifications / activity center
-iOS group chats
+@malikonchain There is btw lol. Same playbook applies everywhere
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1259  
-https://x.com/orangie/status/2133140216764654052
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 972  
+https://x.com/orangie/status/2133673256213430547
 
-## 2026-12-16 19:38 UTC · ответ
+## 2026-12-17 21:27 UTC · ответ
 
-@minafahmi @sandbar @hokira @trueventures @adjacent @upfrontvc @betaworks @KindredVentures @collabfund probably one of the best products of all time
+@rokcit @malikonchain 🎥🎬
 
-❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1476  
-https://x.com/orangie/status/2133285560668295651
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 809  
+https://x.com/orangie/status/2133675514250645527
 
-## 2026-12-16 20:26 UTC · ответ
+## 2026-12-17 21:53 UTC · цитата
 
-@metacinderella @fomo @wassie need
+this guy has a coaching business &amp; trades on the side. 
 
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1077  
-https://x.com/orangie/status/2133297708060291323
+he was anon until he had an idea he could get more clients by trading in public. 
 
-## 2026-12-16 20:30 UTC · пост
+so he built a following on fomo &amp; climbed to the top 100 leaderboard. 
 
-just landed from my flight &amp; it seems a new champion has been crowned 
+day in the life of @coachpaul 
 
-🐐 @kv4rl https://t.co/ZwBVww7DCv
+live now: https://t.co/6B2vL0Uvnl https://t.co/nXHiNBWIkH https://t.co/YTSvqFlZOH
 
-❤ 182 · 🔁 6 · 💬 44 · цитат 0 · просмотров 25880  
-https://x.com/orangie/status/2133298644476440861
+❤ 22 · 🔁 0 · 💬 15 · цитат 1 · просмотров 9254  
+https://x.com/orangie/status/2133682047264882813
 
-## 2026-12-16 20:36 UTC · ответ
+## 2026-12-17 21:59 UTC · цитата
 
-@ILOSTITALLONSOL @kv4rl top 1 million
+this guy has a coaching business &amp; trades on the side. 
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1308  
-https://x.com/orangie/status/2133300374329008465
+he was anon until he had an idea he could get more clients by trading in public. 
 
-## 2026-12-16 21:28 UTC · ответ
+so he built a following on fomo &amp; climbed to the top 100 leaderboard. 
 
-@savemejrus Same
+day in the life of @coachpauI
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1304  
-https://x.com/orangie/status/2133313338759098788
+live now: https://t.co/6B2vL0Uvnl https://t.co/yaubLDumbD https://t.co/YTSvqFlZOH
 
-## 2026-12-17 01:59 UTC · пост
+❤ 100 · 🔁 3 · 💬 37 · цитат 8 · просмотров 15061  
+https://x.com/orangie/status/2133683482677391507
 
-3am &amp; just finished watching…. 
+## 2026-12-17 22:09 UTC · ответ
 
-👀🔥 https://t.co/7Tc1i4emqg
+@monadbull one of us https://t.co/S3n1ElHV5u
 
-❤ 113 · 🔁 2 · 💬 39 · цитат 2 · просмотров 14181  
-https://x.com/orangie/status/2133381492655235076
+❤ 8 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1121  
+https://x.com/orangie/status/2133686024585019707
 
-## 2026-12-17 02:03 UTC · ответ
+## 2026-12-18 05:59 UTC · ответ
 
-@letjaybuild i just watched it in deira city centre
+@0xPerth_ does this mean
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1047  
-https://x.com/orangie/status/2133382562688934197
-
-## 2026-12-17 02:04 UTC · ответ
-
-@heis_mxnuel good way to reset the storyline i think!
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 920  
-https://x.com/orangie/status/2133382785813393545
-
-## 2026-12-17 06:32 UTC · пост
-
-https://t.co/Tu8ZLOFKyX
-
-❤ 39 · 🔁 2 · 💬 17 · цитат 2 · просмотров 6589  
-https://x.com/orangie/status/2133450273544888609
-
-## 2026-12-17 06:50 UTC · ответ
-
-@OnlyTerp 👀🔥
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 403  
-https://x.com/orangie/status/2133454857852084301
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 866  
+https://x.com/orangie/status/2133804209300771029

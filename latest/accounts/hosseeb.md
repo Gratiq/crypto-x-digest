@@ -1,73 +1,58 @@
-# @hosseeb — посты за 2026-12-17
+# @hosseeb — посты за 2026-12-18
 
-Всего: 9
+Всего: 7
 
-## 2026-12-16 17:09 UTC · цитата
+## 2026-12-17 14:40 UTC · репост
 
-Came on Crypto in America to discuss what I got wrong in 2026 (BTC @ 150K lol), and my predictions for what's in store looking into 2027, in prices, regulation, and the PQ transition 👇 https://t.co/wa9ynHFZ3P
+RT @avax: Introducing Quill, Avalanche’s post-quantum signing solution.
 
-❤ 52 · 🔁 10 · 💬 11 · цитат 1 · просмотров 13726  
-https://x.com/hosseeb/status/2133248101922345164
+The same @safe accounts securing billions in onchain assets can ad…
 
-## 2026-12-16 17:14 UTC · ответ
+❤ 0 · 🔁 244 · 💬 0 · цитат 0 · просмотров 1535  
+https://x.com/hosseeb/status/2133573065170993579
 
-@EleanorTerrett got my ass beat 🫡
+## 2026-12-17 16:49 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 235  
-https://x.com/hosseeb/status/2133249458385383874
+@VeniceAI @brynary @chadfowler what a chad
 
-## 2026-12-16 17:19 UTC · ответ
+fowler
 
-@vielside2007 @EleanorTerrett lol, love you too
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 805  
+https://x.com/hosseeb/status/2133605510641557755
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 125  
-https://x.com/hosseeb/status/2133250581867397148
+## 2026-12-17 16:52 UTC · репост
 
-## 2026-12-16 17:32 UTC · пост
+RT @Austin_Federa: DoubleZero is now a licensed market data distributor for the largest exchange in crypto. 
 
-Reminder that if you use the default settings (as opposed to Max), the top model intelligence rankings shift quite a bit.
+Traders can now subscribe and…
 
-On default thinking, Opus 5.5 now ranks #6 on AA Intelligence Index, while Neon becomes #2. https://t.co/vbq9RhOhVo
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 1476  
+https://x.com/hosseeb/status/2133606329663312327
 
-❤ 50 · 🔁 3 · 💬 4 · цитат 0 · просмотров 13107  
-https://x.com/hosseeb/status/2133254011788968007
+## 2026-12-17 18:38 UTC · репост
 
-## 2026-12-16 17:57 UTC · ответ
+RT @el33th4xor: One of the more interesting problems in post-quantum cryptography is how to secure the enormous amount of capital already s…
 
-@em I think it means that you can't modify the thinking level via API, not that it's not a thinking model.
+❤ 0 · 🔁 101 · 💬 0 · цитат 0 · просмотров 1393  
+https://x.com/hosseeb/status/2133632893528514653
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 256  
-https://x.com/hosseeb/status/2133260349029978478
+## 2026-12-17 19:20 UTC · репост
 
-## 2026-12-16 19:10 UTC · пост
+RT @ivanbogatyy: I fine-tuned a 2B Qwen to tell exactly which CPU, GPU or TPU it's running on — purely from tiny rounding differences in it…
 
-Every major chain now says it has a post-quantum plan.   
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1401  
+https://x.com/hosseeb/status/2133643471387058344
 
-Updated my post-quantum calendar with more detail. Here's what I'm watching to see who ships on time 👇 https://t.co/8HUU4BzZBC
+## 2026-12-17 19:22 UTC · цитата
 
-❤ 186 · 🔁 23 · 💬 57 · цитат 7 · просмотров 30982  
-https://x.com/hosseeb/status/2133278689349832812
+&gt; TFW your LLM inspects rounding errors in its activations to snitch on you for using unlicensed GPUs https://t.co/EQ2r7Z2uF5
 
-## 2026-12-16 20:21 UTC · ответ
+❤ 5 · 🔁 1 · 💬 1 · цитат 0 · просмотров 3262  
+https://x.com/hosseeb/status/2133643989001900046
 
-@matthuang @grok what's Tempo's PQ timeline
+## 2026-12-17 23:08 UTC · цитата
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2786  
-https://x.com/hosseeb/status/2133296479569854516
+Damn, I was just a boy https://t.co/I6f8j6XhHT
 
-## 2026-12-16 20:23 UTC · ответ
-
-@toly Consensus? I thought Q1 was just PQ recovery keys?
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1764  
-https://x.com/hosseeb/status/2133296864762192233
-
-## 2026-12-16 20:56 UTC · репост
-
-RT @_patrickogrady: commonware PQ* now in main (and stupid fast via commonware-simd 🐇):
-
-* ML-KEM key encapsulation
-* ML-DSA, FN-DSA, SLH-D…
-
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 1426  
-https://x.com/hosseeb/status/2133305255911989279
+❤ 49 · 🔁 1 · 💬 6 · цитат 0 · просмотров 11091  
+https://x.com/hosseeb/status/2133700948778500455

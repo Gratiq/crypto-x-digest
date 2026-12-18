@@ -1,19 +1,10 @@
-# @lmrankhan — посты за 2026-12-17
+# @lmrankhan — посты за 2026-12-18
 
-Всего: 2
+Всего: 1
 
-## 2026-12-17 02:48 UTC · ответ
+## 2026-12-18 01:09 UTC · репост
 
-@lou3ee @NotionHQ congrats!
+RT @eladgil: So much is happening in AI. Some random musings, many probably wrong https://t.co/gwmKv0RS2r
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
-https://x.com/lmrankhan/status/2133393972571836888
-
-## 2026-12-17 03:17 UTC · цитата
-
-Have had the chance to work with Louie over the past few months. Incredible talent with exceptional creative foresight. 
-
-Will likely be one of the leading filmmakers in tech. https://t.co/rwikoKC7ZJ
-
-❤ 18 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1789  
-https://x.com/lmrankhan/status/2133401195393790357
+❤ 0 · 🔁 519 · 💬 0 · цитат 0 · просмотров 580  
+https://x.com/lmrankhan/status/2133731222748848412

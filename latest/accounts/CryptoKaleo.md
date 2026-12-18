@@ -1,17 +1,19 @@
-# @CryptoKaleo — посты за 2026-12-17
+# @CryptoKaleo — посты за 2026-12-18
 
 Всего: 2
 
-## 2026-12-16 18:48 UTC · пост
+## 2026-12-17 17:05 UTC · пост
 
-GOOD MORNING BULLS
+GOD CANDLE SZN IS COMING
 
-❤ 120 · 🔁 4 · 💬 44 · цитат 0 · просмотров 16718  
-https://x.com/CryptoKaleo/status/2133272959347232980
+❤ 626 · 🔁 29 · 💬 73 · цитат 1 · просмотров 28928  
+https://x.com/CryptoKaleo/status/2133609600062476748
 
-## 2026-12-16 18:49 UTC · репост
+## 2026-12-17 17:16 UTC · цитата
 
-RT @adam3us: of today's crop of AI elliptic curve papers: again the parameters are giga galactic, not of practical use, cross over above 20…
+Awesome explainer for $SUI post quantum signatures.
 
-❤ 0 · 🔁 228 · 💬 0 · цитат 0 · просмотров 9137  
-https://x.com/CryptoKaleo/status/2133273240479092784
+Bullish. https://t.co/bPW5sZMkeq
+
+❤ 105 · 🔁 17 · 💬 12 · цитат 0 · просмотров 16335  
+https://x.com/CryptoKaleo/status/2133612405330477095

@@ -1,149 +1,82 @@
-# @Fiskantes — посты за 2026-12-17
+# @Fiskantes — посты за 2026-12-18
 
-Всего: 18
+Всего: 9
 
-## 2026-12-16 16:28 UTC · ответ
+## 2026-12-17 10:39 UTC · репост
 
-@Davidson_august Yeah you may very well be right, if I am wrong and ANT won't meaningfully dip despite bad macro + unlock sellers my sizing won't kill me, shorts are always tricky.
+RT @mert: zcash has now officially shipped post quantum signatures!
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 61  
-https://x.com/Fiskantes/status/2133237788959203406
+faster than any financial institution
 
-## 2026-12-16 16:29 UTC · цитата
+incredible work
 
-"Just HODL, stack sats and buy the dip"
+let's win
 
-- A bitcoiner from 2011 era https://t.co/bqOHW6HubS
+❤ 0 · 🔁 142 · 💬 0 · цитат 0 · просмотров 559  
+https://x.com/Fiskantes/status/2133512316163592192
 
-❤ 14 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2742  
-https://x.com/Fiskantes/status/2133238170657649097
+## 2026-12-17 16:15 UTC · ответ
 
-## 2026-12-16 16:49 UTC · ответ
+@tttttxttttttt @ThinkingUSD We are long ZEC for the long run and I think it can be a great SoV asset competing with BTC on the margins for crypto ideologically tuned flows and narrative
 
-@ThinkingUSD long ETH+SOL, short BTC 
+But it was overbought and overshilled by absolutely everyone on the timeline, and now even though they are early to
 
-70% of time these will simply correlate together, but 25% of time ETH and SOL execute their PQAI roadmap while Bitcoin' Satoshi coins dilemma escalates into drama and it underperforms in 2027...I give 5% odds BTC has an idiosyncratic overperformance run
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 106  
+https://x.com/Fiskantes/status/2133597022414315946
 
-❤ 25 · 🔁 1 · 💬 7 · цитат 0 · просмотров 3040  
-https://x.com/Fiskantes/status/2133243125254561902
+## 2026-12-17 16:18 UTC · цитата
 
-## 2026-12-16 16:55 UTC · репост
+"Nobody ever got fired for buying IBM" sort of vibes https://t.co/kMSbZswYMG
 
-RT @aleabitoreddit: $GOOGL just unveiled Gemini Titanium today for cyberdefense. 
+❤ 14 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2603  
+https://x.com/Fiskantes/status/2133597684971745610
 
-Think we'll see a lot more domain specific frontier mode…
+## 2026-12-17 18:57 UTC · ответ
 
-❤ 0 · 🔁 54 · 💬 0 · цитат 0 · просмотров 597  
-https://x.com/Fiskantes/status/2133244577439949005
+@John95281655 Yea, otoh its not about who a random crypto degen trusts, its about a decision matrix of a corpo guy who fears for his career
 
-## 2026-12-16 17:04 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
+https://x.com/Fiskantes/status/2133637651853173232
 
-@Frediscurious @ThinkingUSD Yeah, tricky to find something thats totally out of touch...
+## 2026-12-17 19:26 UTC · репост
 
-maybe long ZRO - thats quite hated and dumped to hell but their ATLAS mainnet launch was a silent success (silent because it went well but nobody talked about it, new got drowned in bad market sentiment and AI
+RT @dcfgod: Actually the craziest thing about this is that 1.8T is wrong, it's actually about $2.44 trillion fully diluted at $135.60 (135.…
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 231  
-https://x.com/Fiskantes/status/2133246828954997123
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 409  
+https://x.com/Fiskantes/status/2133645091634024835
 
-## 2026-12-16 17:35 UTC · ответ
+## 2026-12-17 19:27 UTC · репост
 
-@AvocadoTrador @ThinkingUSD HYPE is great asset but super consensus rn
+RT @solana: UPDATE: Solana is now going post-quantum in February 2027, a month earlier than previous guidance.
 
-short SOL also, SOL is quite hated on my feed
+Solana core developers at A…
 
-but idk, the point is not to find the most non consensus trade but best on risk:reward
+❤ 0 · 🔁 564 · 💬 0 · цитат 0 · просмотров 496  
+https://x.com/Fiskantes/status/2133645343195885571
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 106  
-https://x.com/Fiskantes/status/2133254765006180730
+## 2026-12-17 20:40 UTC · ответ
 
-## 2026-12-16 17:59 UTC · репост
+Token issuance is definitely a real cost, but I'd say the reason market doesn't give flack to projects who use it while it gives flack to Lido isn't that it doesn't understand this.
 
-RT @pactfinance: Getting paid on any day of the week is only half of it. 
+The reason is, that while the other projects mentioned have a growth story and justify their costs with it, while Lido is spending like a growth startup but instead of growing its merely defending its legacy staking business, 
 
-The other half is being able to spend that pay wherever you are.…
+(ok ok now there is lending, there was this foray into AI infra and bunch of other stuff but nothing really groundbreaking so far)
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 598  
-https://x.com/Fiskantes/status/2133260771727450252
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 738  
+https://x.com/Fiskantes/status/2133663631396999544
 
-## 2026-12-16 20:12 UTC · репост
+## 2026-12-17 20:42 UTC · ответ
 
-RT @LayerZero_Core: Across the industry, we’re seeing a growing conflation of incremental improvements in cryptographic security with end-t…
+@hasufl = While your post was educative on the token issuance being a cost, it misses the mark when it comes to understanding why such high spend is considered wasteful
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 513  
-https://x.com/Fiskantes/status/2133294299752349910
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 494  
+https://x.com/Fiskantes/status/2133664155227807995
 
-## 2026-12-16 20:23 UTC · ответ
+## 2026-12-17 22:18 UTC · репост
 
-@PaccinoSonny @ThinkingUSD Yeah I consider your take to be consensus and bet against it
+RT @DegenMack: We've been heads down prepping for our most exciting year yet
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 82  
-https://x.com/Fiskantes/status/2133296993091125676
+Our new tokenization platform is being audited, with signific…
 
-## 2026-12-16 20:23 UTC · ответ
-
-@notkongming @ThinkingUSD imo the consensus is that BTC.D goes up like in past bear markets
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 85  
-https://x.com/Fiskantes/status/2133297059197509783
-
-## 2026-12-16 20:24 UTC · ответ
-
-@PaccinoSonny @ThinkingUSD the further into the past you go the less relevant the data are
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
-https://x.com/Fiskantes/status/2133297229280747765
-
-## 2026-12-16 20:25 UTC · ответ
-
-@nunniabuzzzz @ThinkingUSD ETH is the non consensus part tho
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 55  
-https://x.com/Fiskantes/status/2133297395886666119
-
-## 2026-12-16 20:25 UTC · репост
-
-RT @randgroup: ⚠️ $ANT has 3 billion shares unlocking in a single day next spring
-
-That's almost three times the entire IPO float, dumped o…
-
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 574  
-https://x.com/Fiskantes/status/2133297597263548740
-
-## 2026-12-16 20:58 UTC · ответ
-
-@CL207 Just describe what you want normally and ask the AI to design the best prompt https://t.co/J1BbAofJBX
-
-❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1116  
-https://x.com/Fiskantes/status/2133305888815378655
-
-## 2026-12-16 21:58 UTC · цитата
-
-I remember times when Dogecoin would pump 20% on this news https://t.co/Wzo9DZsxfI
-
-❤ 24 · 🔁 2 · 💬 0 · цитат 1 · просмотров 2692  
-https://x.com/Fiskantes/status/2133320868281331934
-
-## 2026-12-16 22:01 UTC · репост
-
-RT @liquidtrading: JUST IN: Anthropic ($ANT) is now worth more than Meta ($META).
-
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 543  
-https://x.com/Fiskantes/status/2133321587428377069
-
-## 2026-12-16 22:02 UTC · цитата
-
-He wouldn't be much of a "crypto president" without launching a few projects of his own, would he https://t.co/h6MgZZW3CE
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1836  
-https://x.com/Fiskantes/status/2133321820610928769
-
-## 2026-12-16 22:50 UTC · репост
-
-RT @mert: big!
-
-solana is now shipping post-quantum consensus safety by Q1 instead of by end of 2027
-
-combined with asset safety in q1, thi…
-
-❤ 0 · 🔁 157 · 💬 0 · цитат 0 · просмотров 482  
-https://x.com/Fiskantes/status/2133333979436888443
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 554  
+https://x.com/Fiskantes/status/2133688384669319175

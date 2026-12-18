@@ -1,237 +1,353 @@
-# @toly — посты за 2026-12-17
+# @toly — посты за 2026-12-18
 
-Всего: 30
+Всего: 47
 
-## 2026-12-16 14:42 UTC · ответ
+## 2026-12-17 07:40 UTC · ответ
 
-@DreggNet Every morning i wake up and see an ocean of slop.  😭😭😭
+@KoenRijpstra So Netherlands could be airdropped into bankruptcy?
 
-❤ 25 · 🔁 1 · 💬 16 · цитат 0 · просмотров 3563  
-https://x.com/toly/status/2133211223789551916
+❤ 77 · 🔁 1 · 💬 10 · цитат 2 · просмотров 8091  
+https://x.com/toly/status/2133467442479321288
 
-## 2026-12-16 15:26 UTC · цитата
+## 2026-12-17 11:29 UTC · ответ
 
-🥩🥩🥩 https://t.co/38LOm1k4Jp
+@Aadjee_jungle @KoenRijpstra Airdrop the prime minster
 
-❤ 143 · 🔁 8 · 💬 10 · цитат 3 · просмотров 23303  
-https://x.com/toly/status/2133222189537092006
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2073  
+https://x.com/toly/status/2133524907317399972
 
-## 2026-12-16 16:15 UTC · репост
+## 2026-12-17 11:34 UTC · цитата
 
-RT @cromatoforo: now live 
+🚂🚂🚂 https://t.co/SaVu2ueMgi
 
-https://t.co/Nh8qjBc5qc
+❤ 82 · 🔁 10 · 💬 17 · цитат 2 · просмотров 29304  
+https://x.com/toly/status/2133526327689183626
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 13449  
-https://x.com/toly/status/2133234664860942817
+## 2026-12-17 11:38 UTC · ответ
 
-## 2026-12-16 16:42 UTC · репост
+@hasufl It’s an expense but also an equal gain to stakers. So basically nets to zero.
 
-RT @MidTermDev: What is proven does not need to be trusted.
+❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2815  
+https://x.com/toly/status/2133527209700680122
 
-The future is trustless.
+## 2026-12-17 12:35 UTC · цитата
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 12536  
-https://x.com/toly/status/2133241356713853149
+👑👑👑 https://t.co/Aw1RNcfVM3
 
-## 2026-12-16 16:43 UTC · цитата
+❤ 107 · 🔁 15 · 💬 26 · цитат 3 · просмотров 30042  
+https://x.com/toly/status/2133541535581155652
 
-Enhance https://t.co/tD1DEGbVpU
+## 2026-12-17 12:53 UTC · репост
 
-❤ 50 · 🔁 3 · 💬 12 · цитат 1 · просмотров 22591  
-https://x.com/toly/status/2133241722348204220
+RT @mikemaccana: Here's everything I did in Solana this year. https://t.co/i1XoOgte4v
 
-## 2026-12-16 17:04 UTC · цитата
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 14483  
+https://x.com/toly/status/2133546030696382774
 
-If P = NP, tps would be higher, because the only thing that would work would be pre-sharing 1 time pads between all the validators https://t.co/38LOm1kCyX
+## 2026-12-17 13:11 UTC · цитата
 
-❤ 87 · 🔁 7 · 💬 21 · цитат 3 · просмотров 23354  
-https://x.com/toly/status/2133246978607972606
+🧠🧠🧠 https://t.co/PGNQEdIHZR
 
-## 2026-12-16 17:09 UTC · цитата
+❤ 167 · 🔁 4 · 💬 41 · цитат 5 · просмотров 36854  
+https://x.com/toly/status/2133550633567580562
 
-Insane tek https://t.co/AUo8cBCaY5
+## 2026-12-17 15:13 UTC · цитата
 
-❤ 116 · 🔁 17 · 💬 26 · цитат 3 · просмотров 26343  
-https://x.com/toly/status/2133248116140761301
+🧠🧠🧠 https://t.co/Vr1QLFV5tJ
 
-## 2026-12-16 17:11 UTC · цитата
+❤ 115 · 🔁 17 · 💬 18 · цитат 3 · просмотров 11822  
+https://x.com/toly/status/2133581367053324348
 
-If PQSB works, and it seems like it does, then btc is safe no matter what.  
+## 2026-12-17 15:19 UTC · ответ
 
-In the worst case attacker will move the coins into a pqsb address and all the bitcoins will eventually become pqc. https://t.co/24KlAkFRX8
+@nic_carter What’s wrong with pqsb?
 
-❤ 133 · 🔁 15 · 💬 21 · цитат 5 · просмотров 28425  
-https://x.com/toly/status/2133248575391838293
+❤ 12 · 🔁 0 · 💬 7 · цитат 0 · просмотров 3457  
+https://x.com/toly/status/2133582872791675180
 
-## 2026-12-16 17:36 UTC · ответ
+## 2026-12-17 15:30 UTC · ответ
 
-@danrobinson Meta/alphabet are aligned with the most milquetoast model that maximize advertisement revenue from 8b people.
+@dwr It’s the worst iPad and the worst phone. Which makes it great.
 
-❤ 10 · 🔁 1 · 💬 2 · цитат 0 · просмотров 2534  
-https://x.com/toly/status/2133254894022803567
+❤ 24 · 🔁 1 · 💬 2 · цитат 0 · просмотров 4261  
+https://x.com/toly/status/2133585746691035332
 
-## 2026-12-16 18:46 UTC · ответ
+## 2026-12-17 16:26 UTC · цитата
 
-@zelimir__ Hashing doesn’t work anymore
+🚂🚂🚂 https://t.co/1eYDx5JmeM
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1817  
-https://x.com/toly/status/2133272623530332219
+❤ 157 · 🔁 13 · 💬 41 · цитат 0 · просмотров 34169  
+https://x.com/toly/status/2133599687165010356
 
-## 2026-12-16 18:59 UTC · репост
+## 2026-12-17 16:50 UTC · ответ
 
-RT @SeanPinnock: Today I'm excited to announce the launch of the Talos Engine.
+@lex_node Did they give economic security a AAA rating?
 
-A game engine built in Rust specifically for vibe coding ga…
+❤ 9 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2363  
+https://x.com/toly/status/2133605764468232201
 
-❤ 0 · 🔁 1246 · 💬 0 · цитат 0 · просмотров 12600  
-https://x.com/toly/status/2133275932269965486
+## 2026-12-17 16:52 UTC · цитата
 
-## 2026-12-16 19:14 UTC · цитата
+❤️❤️❤️ https://t.co/0joOfblWVV
 
-OH: https://t.co/QzfjSNKuH0
+❤ 262 · 🔁 13 · 💬 40 · цитат 1 · просмотров 38429  
+https://x.com/toly/status/2133606272276852779
 
-❤ 51 · 🔁 6 · 💬 25 · цитат 2 · просмотров 28037  
-https://x.com/toly/status/2133279497969623066
+## 2026-12-17 16:52 UTC · цитата
 
-## 2026-12-16 19:15 UTC · ответ
+🚂🚂🚂 https://t.co/KnSODYkeqA
 
-@hosseeb Solana should have pqc finality/safety by q1 🤞
+❤ 48 · 🔁 5 · 💬 5 · цитат 0 · просмотров 7126  
+https://x.com/toly/status/2133606392976326886
 
-❤ 34 · 🔁 2 · 💬 5 · цитат 0 · просмотров 4472  
-https://x.com/toly/status/2133279925289304411
+## 2026-12-17 16:54 UTC · цитата
 
-## 2026-12-16 19:24 UTC · пост
+📱📱📱 https://t.co/mlJhrOBpC5
 
-🤯🤯🤯I just received 0.0375 $ANT from Iqram Magdon-Ismail "merry Christmas!"
-#JellyJelly #Crypto
+❤ 116 · 🔁 15 · 💬 18 · цитат 3 · просмотров 20634  
+https://x.com/toly/status/2133606666746946006
 
-❤ 197 · 🔁 21 · 💬 64 · цитат 7 · просмотров 50412  
-https://x.com/toly/status/2133282066989240650
+## 2026-12-17 17:04 UTC · ответ
 
-## 2026-12-16 19:43 UTC · репост
+@SashaSpiegelman @bw_solana It’s disclosed in the blog post, as per NAFTA disclosure guidelines, that you failed to “properly disclose” violating section 7.4.b.iv.  Who is running your disclosure department, Johnson? He’s failed his disclosure license test for the last 3 years.
 
-RT @TugboyFresh: Is the Age of the Ideas Guy finally upon us?
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1828  
+https://x.com/toly/status/2133609296042799349
 
-❤ 0 · 🔁 127 · 💬 0 · цитат 0 · просмотров 11774  
-https://x.com/toly/status/2133287036727537997
+## 2026-12-17 17:06 UTC · ответ
 
-## 2026-12-16 19:44 UTC · репост
+@ZeroBlocks_sol @KoenRijpstra Yes Prime Minister dot fun
 
-RT @sundeep: https://t.co/uaVpJTeDqT
+❤ 8 · 🔁 1 · 💬 2 · цитат 2 · просмотров 9660  
+https://x.com/toly/status/2133609763644817876
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 12251  
-https://x.com/toly/status/2133287182387327271
+## 2026-12-17 17:08 UTC · цитата
 
-## 2026-12-16 20:00 UTC · цитата
+🤯🤯🤯 https://t.co/W9kjwICCtH
 
-👑👑👑 https://t.co/2EJEEQoOEf
+❤ 62 · 🔁 4 · 💬 14 · цитат 2 · просмотров 33689  
+https://x.com/toly/status/2133610283390365772
 
-❤ 47 · 🔁 6 · 💬 14 · цитат 0 · просмотров 23305  
-https://x.com/toly/status/2133291127499354328
+## 2026-12-17 17:10 UTC · цитата
 
-## 2026-12-16 21:32 UTC · цитата
+In this economy? https://t.co/wkLZZMr4eq
 
-MLDSA is so hot right now https://t.co/o14ga7kW62
+❤ 185 · 🔁 13 · 💬 23 · цитат 1 · просмотров 30001  
+https://x.com/toly/status/2133610912854761477
 
-❤ 36 · 🔁 3 · 💬 12 · цитат 1 · просмотров 19181  
-https://x.com/toly/status/2133314454834049509
+## 2026-12-17 17:12 UTC · ответ
 
-## 2026-12-16 22:20 UTC · ответ
+@nic_carter Attacker will move the non pqc coins into a pqc wallet.  Or whoever buys them will.  As soon as it’s possible to secure it the damage is transitory. You should still yell at core to ship something gas efficient.
 
-Consensus safety == a pqc finalized block cannot be reverted even if ECC is broken, but the chain liveness depends on ECC.  So you aren’t guaranteed that the chain will keep producing PQC finalized blocks if ECC is broken.  ECC busted leads to an outage in this setup.  This seems pretty easy to ship for q1.  
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3755  
+https://x.com/toly/status/2133611336013947381
 
-Liveness is harder, and real time liveness for the fast path is the final boss, ECC supremacy attacker can’t dos the network indefinitely.
+## 2026-12-17 17:15 UTC · цитата
 
-❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5225  
-https://x.com/toly/status/2133326321702813895
+🎄🎄🎄 https://t.co/cxW18t99LN
 
-## 2026-12-16 22:22 UTC · ответ
+❤ 76 · 🔁 6 · 💬 15 · цитат 1 · просмотров 20003  
+https://x.com/toly/status/2133612152388981108
 
-@hosseeb PQC consensus safety 
+## 2026-12-17 17:22 UTC · цитата
 
-https://t.co/B1qlzc80be
+Would this be clear 1st amendment protected political speech? 
 
-❤ 89 · 🔁 16 · 💬 17 · цитат 9 · просмотров 15516  
-https://x.com/toly/status/2133327012391759924
+Get a 11+ multisig bridge between X and YesPrimeMinister dot fun.  Let anyone launch a coin whose supply is 99.9% is locked and claimed by a tweet from a socialist trying to pass a wealth tax, with a two day claim https://t.co/OFXLTQ70L8
 
-## 2026-12-16 22:22 UTC · репост
+❤ 33 · 🔁 3 · 💬 15 · цитат 1 · просмотров 20611  
+https://x.com/toly/status/2133613819918520518
 
-RT @toly: @hosseeb PQC consensus safety 
+## 2026-12-17 17:30 UTC · ответ
 
-https://t.co/B1qlzc80be
+@nic_carter Once the whales move, and all that’s left is dust to crack, the fees to move the dust will approach ~= value of the dust - cost to crack it.  It’s gonna fund the security budget.  🌽 will survive.
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/toly/status/2133327046621233368
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3566  
+https://x.com/toly/status/2133615797327352072
 
-## 2026-12-16 22:49 UTC · репост
+## 2026-12-17 17:52 UTC · пост
 
-RT @bw_solana: might be something 👀 
-definitely not nothing
+📱📱📱 https://t.co/YCQOdva8Wa
 
-https://t.co/7Mek0ez3Ui
+❤ 73 · 🔁 5 · 💬 35 · цитат 3 · просмотров 34316  
+https://x.com/toly/status/2133621427689648616
 
-❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 11778  
-https://x.com/toly/status/2133333739597942951
+## 2026-12-17 18:03 UTC · цитата
 
-## 2026-12-16 23:05 UTC · цитата
+👑👑👑 https://t.co/DkFPuYlFrg
 
-Our quantum https://t.co/nNzzyfOkux
+❤ 24 · 🔁 2 · 💬 9 · цитат 1 · просмотров 22080  
+https://x.com/toly/status/2133624090741309904
 
-❤ 71 · 🔁 7 · 💬 20 · цитат 2 · просмотров 25333  
-https://x.com/toly/status/2133337672231903635
+## 2026-12-17 18:14 UTC · репост
 
-## 2026-12-16 23:14 UTC · репост
+RT @chrischang43: creating a Solana Config account is permissionless, so someone planted an XSS payload on several validators
 
-RT @mert: big!
+PSA: verify…
 
-solana is now shipping post-quantum consensus safety by Q1 instead of by end of 2027
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 12157  
+https://x.com/toly/status/2133626947297218603
 
-combined with asset safety in q1, thi…
+## 2026-12-17 18:21 UTC · репост
 
-❤ 0 · 🔁 157 · 💬 0 · цитат 0 · просмотров 9022  
-https://x.com/toly/status/2133340022245921127
+RT @mattytay: 1791: Separation of church from state
 
-## 2026-12-16 23:23 UTC · цитата
+2009: Separation of money from state
 
-🚂🚂🚂 https://t.co/UVUWuVgoBE
+2024: Separation of SoV from layer 1
 
-❤ 52 · 🔁 4 · 💬 11 · цитат 0 · просмотров 24628  
-https://x.com/toly/status/2133342337363247538
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 11976  
+https://x.com/toly/status/2133628721777258737
 
-## 2026-12-16 23:36 UTC · цитата
+## 2026-12-17 18:27 UTC · репост
 
-🤯🤯🤯 https://t.co/A1ULi1XKyh
+RT @accretion_xyz: We've reviewed the new implemented measures for Hylo which include a fix for the exploit and a new volume limiting mecha…
 
-❤ 79 · 🔁 7 · 💬 20 · цитат 0 · просмотров 20472  
-https://x.com/toly/status/2133345621960761638
+❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 12311  
+https://x.com/toly/status/2133630273397088419
 
-## 2026-12-17 03:08 UTC · ответ
+## 2026-12-17 18:30 UTC · ответ
 
-@PospisilAdam @hosseeb Yes
+@joesomehow 3+ Multisig should be asynchronous.  You only need two signers to make ux of key rotation cleaner with a 2/2
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1587  
-https://x.com/toly/status/2133398844352405993
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1727  
+https://x.com/toly/status/2133630966971486684
 
-## 2026-12-17 06:10 UTC · цитата
+## 2026-12-17 18:31 UTC · цитата
 
-🇺🇸🇺🇸🇺🇸 https://t.co/3cbbiz22NQ
+👑👑👑 https://t.co/6b5K4nKbK2
 
-❤ 78 · 🔁 5 · 💬 15 · цитат 1 · просмотров 12960  
-https://x.com/toly/status/2133444668830736533
+❤ 106 · 🔁 8 · 💬 14 · цитат 0 · просмотров 10880  
+https://x.com/toly/status/2133631223990014166
 
-## 2026-12-17 06:53 UTC · ответ
+## 2026-12-17 18:34 UTC · цитата
 
-@SashaSpiegelman @bw_solana You omitted that it was disclosed deep in the technical blog from your tweet making a non-disclosure claim.
+👑👑👑 https://t.co/g97wACQfdP
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 896  
-https://x.com/toly/status/2133455615460507880
+❤ 66 · 🔁 6 · 💬 12 · цитат 2 · просмотров 7977  
+https://x.com/toly/status/2133631899449053217
 
-## 2026-12-17 07:09 UTC · репост
+## 2026-12-17 18:35 UTC · репост
 
-RT @armaniferrante: Spent time on the hill with the @SolanaInstitute, talking all things cryptography, AI, and finance.
+RT @xStocksFi: @toly stay private. raise globally on solana.
 
-While crypto marke…
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 11788  
+https://x.com/toly/status/2133632279172067812
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 6721  
-https://x.com/toly/status/2133459595968258344
+## 2026-12-17 18:36 UTC · ответ
+
+@therealchaseeb 🤞🤞🤞
+
+❤ 4 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2058  
+https://x.com/toly/status/2133632380665725012
+
+## 2026-12-17 18:42 UTC · репост
+
+RT @sol_nxxn: Solana is DOWN BAD
+
+This year it has dropped 55% ❌
+
+But here's what happened on Solana in 2026:
+- Solana surpassed $5B in tok…
+
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 12016  
+https://x.com/toly/status/2133633985721065518
+
+## 2026-12-17 18:47 UTC · репост
+
+RT @buffalu__: solana
+
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 12902  
+https://x.com/toly/status/2133635246122021213
+
+## 2026-12-17 19:28 UTC · ответ
+
+@financialblade @hosseeb @anza_xyz ECC breaking to the point that an attacker can crack 20% of stake keys under 10 minutes is the liveness risk.  Nodes can rotate their keys basically as they use them.  
+
+It’s not a practical liveness risk.
+
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1831  
+https://x.com/toly/status/2133645577594523843
+
+## 2026-12-17 19:36 UTC · цитата
+
+I hope one of my kids takes me up on instead of going a university, spend it on GPUs with friends and find and disprove all the scientific slop out there from the university you wanted to go while chasing powder and barrels 🏂🏄‍♂️ https://t.co/IXNAljjd2r
+
+❤ 126 · 🔁 10 · 💬 26 · цитат 0 · просмотров 27799  
+https://x.com/toly/status/2133647592726958371
+
+## 2026-12-17 23:15 UTC · пост
+
+Weird af.  Neon started adding this to the bottom of the conversation.  We are cooked, aren’t we 
+
+子ども https://t.co/bGbxu6cVPa
+
+❤ 100 · 🔁 3 · 💬 39 · цитат 5 · просмотров 36867  
+https://x.com/toly/status/2133702568136290702
+
+## 2026-12-17 23:15 UTC · ответ
+
+@ErikVoorhees Call them user-aligned
+
+❤ 16 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2205  
+https://x.com/toly/status/2133702759455322475
+
+## 2026-12-17 23:20 UTC · репост
+
+RT @bw_solana: https://t.co/vSvPM11Pzl
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 10258  
+https://x.com/toly/status/2133703991771246648
+
+## 2026-12-17 23:21 UTC · цитата
+
+There could be quantums the size of gorillas in there. https://t.co/wYsaM987WS
+
+❤ 28 · 🔁 2 · 💬 17 · цитат 0 · просмотров 27728  
+https://x.com/toly/status/2133704092883222739
+
+## 2026-12-17 23:25 UTC · репост
+
+RT @cavemanloverboy: two ml-dsa-44 vanity signers
+
+🤝
+
+https://t.co/zNscq4OOBm https://t.co/wVGoQd530u
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 10286  
+https://x.com/toly/status/2133705057719955863
+
+## 2026-12-17 23:25 UTC · цитата
+
+😱😱😱 https://t.co/baTXLGqGwe
+
+❤ 44 · 🔁 2 · 💬 18 · цитат 2 · просмотров 20727  
+https://x.com/toly/status/2133705179929444571
+
+## 2026-12-17 23:35 UTC · ответ
+
+@Zodomo @lex_node Let’s see that proof that shows that slashing uniquely defends against a fault.
+
+❤ 2 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1684  
+https://x.com/toly/status/2133707569177010582
+
+## 2026-12-18 01:42 UTC · ответ
+
+@DreggNet @solanalabs Vote transactions are back 🤣
+
+❤ 13 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2216  
+https://x.com/toly/status/2133739747751362830
+
+## 2026-12-18 03:14 UTC · ответ
+
+@dcc_crypto 🤖🤖🤖
+
+❤ 7 · 🔁 0 · 💬 6 · цитат 0 · просмотров 1741  
+https://x.com/toly/status/2133762872253821034
+
+## 2026-12-18 03:35 UTC · цитата
+
+❤️❤️❤️ https://t.co/xxm8Uo6Ycx
+
+❤ 202 · 🔁 40 · 💬 30 · цитат 9 · просмотров 24053  
+https://x.com/toly/status/2133768052626128911
