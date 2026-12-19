@@ -1,28 +1,17 @@
-# @ZeMariaMacedo — посты за 2026-12-18
+# @ZeMariaMacedo — посты за 2026-12-19
 
-Всего: 3
+Всего: 2
 
-## 2026-12-17 18:05 UTC · цитата
+## 2026-12-18 12:38 UTC · ответ
 
-The only thing you need to read to prep you for the next year in AI 
+@schmosby_xbt yes. Highest yield, highest cashback, smoothest UX among crypto neobanks
 
-Delphi research absolutely cooking rn https://t.co/CYLEnVB8mf
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 343  
+https://x.com/ZeMariaMacedo/status/2133904683781525717
 
-❤ 21 · 🔁 2 · 💬 1 · цитат 0 · просмотров 3550  
-https://x.com/ZeMariaMacedo/status/2133624610650517609
+## 2026-12-18 13:04 UTC · пост
 
-## 2026-12-17 23:39 UTC · пост
+To "Jamie" on Ethena Pay: I accidentally sent you $1000, pls send them back and I'll pay you a bounty and give you my love and respect
 
-Buying some crypto again for the first time in a long while 
-
-Feels good
-
-❤ 43 · 🔁 0 · 💬 5 · цитат 0 · просмотров 3243  
-https://x.com/ZeMariaMacedo/status/2133708670818984115
-
-## 2026-12-17 23:41 UTC · ответ
-
-@AriDavidPaul Strongly agree, except I think the golden period started in ~mid 2025 when it was apparent what Claude Code would become
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 242  
-https://x.com/ZeMariaMacedo/status/2133709321167073707
+❤ 43 · 🔁 0 · 💬 8 · цитат 0 · просмотров 8684  
+https://x.com/ZeMariaMacedo/status/2133911225369330083

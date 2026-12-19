@@ -1,0 +1,93 @@
+[
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "original",
+  "created_at": "2026-12-18T13:44:56.000Z",
+  "text": "13000+ rare diseases. about 4 in 5 have no approved drug that treats the cause. so i built https://t.co/vgF9dXX8Hf, a free map of existing drugs that could be repurposed for each one of these rare diseases.\n\nhow it works:\n\n- ai read 1,360,000+ papers on pubmed and joined up 25 databases including fda, clinicaltrials dot gov, orphanet, omim, open targets, chembl and more. over 2,000+ hours of compute.\n\nfor each disease, ai pulled out the drugs that worked in past case reports (rare diseases rarely get large trials). it then found new candidates: drugs that worked in biologically similar diseases, share a root cause or pathway, hit the same target or gene, or have a side-effect profile like one that already worked.\n\n- these are then ranked by a machine learning model that predicts their probability of working subsequently.\n\n- 194,000+ checks followed, with ai playing a skeptical rare-disease clinician to flag implausible and harmful ideas.\n\nnot medical advice! but i hope people living with rare diseases find a lead here worth taking to their specialist",
+  "url": "https://x.com/QwQiao/status/2133921457566572544",
+  "likes": 248,
+  "retweets": 19,
+  "replies": 23,
+  "quotes": 2,
+  "impressions": 17258
+ },
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-18T14:01:01.000Z",
+  "text": "@Agzt_111 i wasn’t thinking about monogenic or clean targets, just wanted to start with something relatively niche. but the idea of drug repurposing can be extended to all diseases with no approved drugs.",
+  "url": "https://x.com/QwQiao/status/2133925507049910588",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 419
+ },
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-18T14:13:43.000Z",
+  "text": "@Agzt_111 “if you target specific symptom domains rather than diagnoses per se”\n\nah yea this is a great idea to pursue next. my project assumes a diagnosis has been made. but there’s a ton of cases where there’s only symptoms but no diagnosis or misdiagnosis.\n\nthanks!",
+  "url": "https://x.com/QwQiao/status/2133928700005712197",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 0,
+  "quotes": 1,
+  "impressions": 430
+ },
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "quote",
+  "created_at": "2026-12-18T14:18:42.000Z",
+  "text": "@0xmagawa rip, but ill try to expand the universe of diseases / symptoms https://t.co/SlSoKNbUOE",
+  "url": "https://x.com/QwQiao/status/2133929953234215059",
+  "likes": 1,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 370
+ },
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-18T14:55:22.000Z",
+  "text": "@cryptoklotz friend of mine just did something like this. dumped medical record and the relevant rarecombos page into chatgpt and asked if there’s anything worth trying. (answer was yes)",
+  "url": "https://x.com/QwQiao/status/2133939183727296926",
+  "likes": 4,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 652
+ },
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-18T15:09:29.000Z",
+  "text": "@richroeiii ah yea, while doing this project i actually signed up for uptodate and tried to get some inspiration from it. but the terms of service make it clear i can’t take any data from it. so i can only rely on open source dbs.",
+  "url": "https://x.com/QwQiao/status/2133942737019773119",
+  "likes": 2,
+  "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 425
+ },
+ {
+  "username": "QwQiao",
+  "username_canon": "QwQiao",
+  "type": "reply",
+  "created_at": "2026-12-18T21:16:06.000Z",
+  "text": "@sheklemec ok im going to extend this to all known diseases. rip my token bill next year",
+  "url": "https://x.com/QwQiao/status/2134034997937889419",
+  "likes": 2,
+  "retweets": 1,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 293
+ }
+]

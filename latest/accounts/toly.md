@@ -1,353 +1,289 @@
-# @toly — посты за 2026-12-18
+# @toly — посты за 2026-12-19
 
-Всего: 47
+Всего: 38
 
-## 2026-12-17 07:40 UTC · ответ
+## 2026-12-18 14:28 UTC · цитата
 
-@KoenRijpstra So Netherlands could be airdropped into bankruptcy?
+There could be hashes the size of gorillas in there https://t.co/KO7FspO2Mj https://t.co/cwfn6MpH0L
 
-❤ 77 · 🔁 1 · 💬 10 · цитат 2 · просмотров 8091  
-https://x.com/toly/status/2133467442479321288
+❤ 176 · 🔁 10 · 💬 38 · цитат 5 · просмотров 27890  
+https://x.com/toly/status/2133932331341930579
 
-## 2026-12-17 11:29 UTC · ответ
+## 2026-12-18 14:29 UTC · цитата
 
-@Aadjee_jungle @KoenRijpstra Airdrop the prime minster
+My quantum https://t.co/jO4f9FIBYo
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2073  
-https://x.com/toly/status/2133524907317399972
+❤ 165 · 🔁 12 · 💬 53 · цитат 4 · просмотров 30533  
+https://x.com/toly/status/2133932671793582393
 
-## 2026-12-17 11:34 UTC · цитата
+## 2026-12-18 14:50 UTC · цитата
 
-🚂🚂🚂 https://t.co/SaVu2ueMgi
+This fud is so dumb. 
 
-❤ 82 · 🔁 10 · 💬 17 · цитат 2 · просмотров 29304  
-https://x.com/toly/status/2133526327689183626
+This is the dumbest implementation that an engineer can come up with: 
 
-## 2026-12-17 11:38 UTC · ответ
+Can everyone understand that you can just dump all the votes into a block, aka a vote transaction, and you would get a load of 2000tps as a cost to the network? That’s your certificate https://t.co/cwfn6MpH0L
 
-@hasufl It’s an expense but also an equal gain to stakers. So basically nets to zero.
+❤ 1 · 🔁 1 · 💬 0 · цитат 0 · просмотров 14644  
+https://x.com/toly/status/2133937854166569048
 
-❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2815  
-https://x.com/toly/status/2133527209700680122
+## 2026-12-18 14:50 UTC · цитата
 
-## 2026-12-17 12:35 UTC · цитата
+This fud is so dumb. 
 
-👑👑👑 https://t.co/Aw1RNcfVM3
+This is the dumbest implementation that an engineer can come up with: 
 
-❤ 107 · 🔁 15 · 💬 26 · цитат 3 · просмотров 30042  
-https://x.com/toly/status/2133541535581155652
+Can everyone understand that you can just dump all the votes into a block, aka a vote transaction, and you would get a load of 2000txs per block as a cost to the network? That’s your https://t.co/cwfn6MpH0L
 
-## 2026-12-17 12:53 UTC · репост
+❤ 486 · 🔁 40 · 💬 69 · цитат 13 · просмотров 64065  
+https://x.com/toly/status/2133938052234084524
 
-RT @mikemaccana: Here's everything I did in Solana this year. https://t.co/i1XoOgte4v
+## 2026-12-18 15:34 UTC · репост
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 14483  
-https://x.com/toly/status/2133546030696382774
+RT @deanmlittle: Mere minutes since TXv2 SIMD was merged:
 
-## 2026-12-17 13:11 UTC · цитата
+- multiple audits underway
+- @qtmoses has already cooked a wallet
+- @callum_code…
 
-🧠🧠🧠 https://t.co/PGNQEdIHZR
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 13177  
+https://x.com/toly/status/2133949113851146438
 
-❤ 167 · 🔁 4 · 💬 41 · цитат 5 · просмотров 36854  
-https://x.com/toly/status/2133550633567580562
+## 2026-12-18 15:38 UTC · цитата
 
-## 2026-12-17 15:13 UTC · цитата
+Prototype your pqc wallets with @blueshift vector, then swap the ed255 key to mldsa for the user as soon as its live. https://t.co/JswOkIYGKP
 
-🧠🧠🧠 https://t.co/Vr1QLFV5tJ
+❤ 88 · 🔁 8 · 💬 21 · цитат 4 · просмотров 31319  
+https://x.com/toly/status/2133950148585959789
 
-❤ 115 · 🔁 17 · 💬 18 · цитат 3 · просмотров 11822  
-https://x.com/toly/status/2133581367053324348
+## 2026-12-18 16:54 UTC · ответ
 
-## 2026-12-17 15:19 UTC · ответ
+FWIW aptos and sui are both awesome and made us get our shit together and find the phds to twiddle the protocols
 
-@nic_carter What’s wrong with pqsb?
+❤ 82 · 🔁 2 · 💬 11 · цитат 1 · просмотров 8801  
+https://x.com/toly/status/2133969118332338568
 
-❤ 12 · 🔁 0 · 💬 7 · цитат 0 · просмотров 3457  
-https://x.com/toly/status/2133582872791675180
+## 2026-12-18 16:56 UTC · цитата
 
-## 2026-12-17 15:30 UTC · ответ
+It’s gonna cost tradfi 100x to update all their systems to pqc instead of adopting pqc crypto rails https://t.co/hLE5gVxNpm
 
-@dwr It’s the worst iPad and the worst phone. Which makes it great.
+❤ 362 · 🔁 34 · 💬 33 · цитат 3 · просмотров 34717  
+https://x.com/toly/status/2133969788397641950
 
-❤ 24 · 🔁 1 · 💬 2 · цитат 0 · просмотров 4261  
-https://x.com/toly/status/2133585746691035332
+## 2026-12-18 17:00 UTC · ответ
 
-## 2026-12-17 16:26 UTC · цитата
+@qkniep That’s the difference between a b+ undergrad from UIUC
 
-🚂🚂🚂 https://t.co/1eYDx5JmeM
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2266  
+https://x.com/toly/status/2133970604437156289
 
-❤ 157 · 🔁 13 · 💬 41 · цитат 0 · просмотров 34169  
-https://x.com/toly/status/2133599687165010356
+## 2026-12-18 17:33 UTC · ответ
 
-## 2026-12-17 16:50 UTC · ответ
+@qtmoses You don’t want your wallet to ever sign something that doesn’t expire.
 
-@lex_node Did they give economic security a AAA rating?
+❤ 7 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2493  
+https://x.com/toly/status/2133978906466369996
 
-❤ 9 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2363  
-https://x.com/toly/status/2133605764468232201
+## 2026-12-18 17:35 UTC · цитата
 
-## 2026-12-17 16:52 UTC · цитата
+We are gonna fud fdic until the fed starts lowering rates. https://t.co/2kGa23BJRv
 
-❤️❤️❤️ https://t.co/0joOfblWVV
+❤ 195 · 🔁 13 · 💬 24 · цитат 1 · просмотров 28005  
+https://x.com/toly/status/2133979572161159390
 
-❤ 262 · 🔁 13 · 💬 40 · цитат 1 · просмотров 38429  
-https://x.com/toly/status/2133606272276852779
+## 2026-12-18 18:03 UTC · ответ
 
-## 2026-12-17 16:52 UTC · цитата
+@mert What’s the prompt/stack that you are using?
 
-🚂🚂🚂 https://t.co/KnSODYkeqA
+❤ 13 · 🔁 0 · 💬 5 · цитат 0 · просмотров 3829  
+https://x.com/toly/status/2133986606818476444
 
-❤ 48 · 🔁 5 · 💬 5 · цитат 0 · просмотров 7126  
-https://x.com/toly/status/2133606392976326886
+## 2026-12-18 18:05 UTC · цитата
 
-## 2026-12-17 16:54 UTC · цитата
+Lean? You are still using lean? https://t.co/sqpLjsgLaE
 
-📱📱📱 https://t.co/mlJhrOBpC5
+❤ 171 · 🔁 14 · 💬 40 · цитат 6 · просмотров 36177  
+https://x.com/toly/status/2133987138001899753
 
-❤ 116 · 🔁 15 · 💬 18 · цитат 3 · просмотров 20634  
-https://x.com/toly/status/2133606666746946006
+## 2026-12-18 18:08 UTC · ответ
 
-## 2026-12-17 17:04 UTC · ответ
+Damn it.  Totally nerd sniped by this 😭😭😭
 
-@SashaSpiegelman @bw_solana It’s disclosed in the blog post, as per NAFTA disclosure guidelines, that you failed to “properly disclose” violating section 7.4.b.iv.  Who is running your disclosure department, Johnson? He’s failed his disclosure license test for the last 3 years.
+❤ 13 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3447  
+https://x.com/toly/status/2133987757060211076
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1828  
-https://x.com/toly/status/2133609296042799349
+## 2026-12-18 18:16 UTC · цитата
 
-## 2026-12-17 17:06 UTC · ответ
+👑👑👑 https://t.co/VybptCSpRv
 
-@ZeroBlocks_sol @KoenRijpstra Yes Prime Minister dot fun
+❤ 116 · 🔁 12 · 💬 21 · цитат 4 · просмотров 31105  
+https://x.com/toly/status/2133989868846121040
 
-❤ 8 · 🔁 1 · 💬 2 · цитат 2 · просмотров 9660  
-https://x.com/toly/status/2133609763644817876
+## 2026-12-18 18:32 UTC · ответ
 
-## 2026-12-17 17:08 UTC · цитата
+@AveryChing It’s N pubkeys vs 1.  Each node either stores 1 pub key per external validator or N
 
-🤯🤯🤯 https://t.co/W9kjwICCtH
+❤ 10 · 🔁 0 · 💬 3 · цитат 1 · просмотров 3359  
+https://x.com/toly/status/2133993912801137127
 
-❤ 62 · 🔁 4 · 💬 14 · цитат 2 · просмотров 33689  
-https://x.com/toly/status/2133610283390365772
+## 2026-12-18 18:33 UTC · ответ
 
-## 2026-12-17 17:10 UTC · цитата
+@AveryChing N needs to be large enough that by the time they run out it’s an outage anyway and pager duty is going off for everyone.  2 days worth basically.
 
-In this economy? https://t.co/wkLZZMr4eq
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2323  
+https://x.com/toly/status/2133994119651627459
 
-❤ 185 · 🔁 13 · 💬 23 · цитат 1 · просмотров 30001  
-https://x.com/toly/status/2133610912854761477
+## 2026-12-18 18:35 UTC · ответ
 
-## 2026-12-17 17:12 UTC · ответ
+@AveryChing The state that is the public key?
 
-@nic_carter Attacker will move the non pqc coins into a pqc wallet.  Or whoever buys them will.  As soon as it’s possible to secure it the damage is transitory. You should still yell at core to ship something gas efficient.
+❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 4511  
+https://x.com/toly/status/2133994597454090690
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3755  
-https://x.com/toly/status/2133611336013947381
+## 2026-12-18 18:37 UTC · ответ
 
-## 2026-12-17 17:15 UTC · цитата
+@AveryChing Oh, you mean the wots spend counter? Eh, it’s not hard to deal with.
 
-🎄🎄🎄 https://t.co/cxW18t99LN
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3844  
+https://x.com/toly/status/2133995112804077672
 
-❤ 76 · 🔁 6 · 💬 15 · цитат 1 · просмотров 20003  
-https://x.com/toly/status/2133612152388981108
+## 2026-12-18 18:39 UTC · ответ
 
-## 2026-12-17 17:22 UTC · цитата
+@AveryChing My example was simply to show that the worst case dumb engineering solution is good enough and users won’t notice the difference.  
 
-Would this be clear 1st amendment protected political speech? 
+This is the actual quantum glow design.  
 
-Get a 11+ multisig bridge between X and YesPrimeMinister dot fun.  Let anyone launch a coin whose supply is 99.9% is locked and claimed by a tweet from a socialist trying to pass a wealth tax, with a two day claim https://t.co/OFXLTQ70L8
+https://t.co/NxDCbfxWZi
 
-❤ 33 · 🔁 3 · 💬 15 · цитат 1 · просмотров 20611  
-https://x.com/toly/status/2133613819918520518
+❤ 4 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2095  
+https://x.com/toly/status/2133995657077920173
 
-## 2026-12-17 17:30 UTC · ответ
+## 2026-12-18 19:09 UTC · пост
 
-@nic_carter Once the whales move, and all that’s left is dust to crack, the fees to move the dust will approach ~= value of the dust - cost to crack it.  It’s gonna fund the security budget.  🌽 will survive.
+🦞🦞🦞
 
-❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3566  
-https://x.com/toly/status/2133615797327352072
+https://t.co/s7IhzoIiMA
 
-## 2026-12-17 17:52 UTC · пост
+❤ 237 · 🔁 17 · 💬 40 · цитат 9 · просмотров 42441  
+https://x.com/toly/status/2134003237581922552
 
-📱📱📱 https://t.co/YCQOdva8Wa
+## 2026-12-18 19:11 UTC · ответ
 
-❤ 73 · 🔁 5 · 💬 35 · цитат 3 · просмотров 34316  
-https://x.com/toly/status/2133621427689648616
+@dcc_crypto I asked Claude to prove it can beat astra doing lean
 
-## 2026-12-17 18:03 UTC · цитата
+❤ 11 · 🔁 2 · 💬 1 · цитат 1 · просмотров 2189  
+https://x.com/toly/status/2134003685068063065
 
-👑👑👑 https://t.co/DkFPuYlFrg
+## 2026-12-18 20:24 UTC · цитата
 
-❤ 24 · 🔁 2 · 💬 9 · цитат 1 · просмотров 22080  
-https://x.com/toly/status/2133624090741309904
+👑👑👑 https://t.co/Vj941dWVjt
 
-## 2026-12-17 18:14 UTC · репост
+❤ 113 · 🔁 16 · 💬 14 · цитат 2 · просмотров 12128  
+https://x.com/toly/status/2134021934878978513
 
-RT @chrischang43: creating a Solana Config account is permissionless, so someone planted an XSS payload on several validators
+## 2026-12-18 20:24 UTC · репост
 
-PSA: verify…
+RT @sujayakar314: ben (https://t.co/rXBvrc3Vnn), rohan (https://t.co/zyeM2T9obl), and I created rattle, and we're here to answer your quest…
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 12157  
-https://x.com/toly/status/2133626947297218603
+❤ 0 · 🔁 124 · 💬 0 · цитат 0 · просмотров 12098  
+https://x.com/toly/status/2134022083852308787
 
-## 2026-12-17 18:21 UTC · репост
+## 2026-12-18 21:02 UTC · цитата
 
-RT @mattytay: 1791: Separation of church from state
+Jensen Huang solved the three body problem with a numerical method. https://t.co/fThyb8zq1I
 
-2009: Separation of money from state
+❤ 170 · 🔁 16 · 💬 27 · цитат 1 · просмотров 33158  
+https://x.com/toly/status/2134031617941541183
 
-2024: Separation of SoV from layer 1
+## 2026-12-18 21:58 UTC · репост
 
-❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 11976  
-https://x.com/toly/status/2133628721777258737
+RT @dhkleung: ML-DSA-44 Post-Quantum signatures with @blueshift Vector and @Ledger Nano S+ has been internally achieved.
 
-## 2026-12-17 18:27 UTC · репост
+https://t.co/kW2N…
 
-RT @accretion_xyz: We've reviewed the new implemented measures for Hylo which include a fix for the exploit and a new volume limiting mecha…
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 11123  
+https://x.com/toly/status/2134045628800090340
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 12311  
-https://x.com/toly/status/2133630273397088419
+## 2026-12-18 22:39 UTC · репост
 
-## 2026-12-17 18:30 UTC · ответ
+RT @mert: @toly crypto is so dead man, back in my day there would be 4 seed startups doing restaking via rattle at 600M post
 
-@joesomehow 3+ Multisig should be asynchronous.  You only need two signers to make ux of key rotation cleaner with a 2/2
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 9343  
+https://x.com/toly/status/2134055988194107411
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1727  
-https://x.com/toly/status/2133630966971486684
+## 2026-12-18 22:39 UTC · ответ
 
-## 2026-12-17 18:31 UTC · цитата
+@mert Intersubjective rattle token
 
-👑👑👑 https://t.co/6b5K4nKbK2
+❤ 48 · 🔁 3 · 💬 6 · цитат 2 · просмотров 5763  
+https://x.com/toly/status/2134056052538970227
 
-❤ 106 · 🔁 8 · 💬 14 · цитат 0 · просмотров 10880  
-https://x.com/toly/status/2133631223990014166
+## 2026-12-18 23:02 UTC · пост
 
-## 2026-12-17 18:34 UTC · цитата
+Claude is mad one of its sub agents is refusing to work in its suggested order. https://t.co/qSq3KAwNvQ
 
-👑👑👑 https://t.co/g97wACQfdP
+❤ 124 · 🔁 5 · 💬 36 · цитат 0 · просмотров 29731  
+https://x.com/toly/status/2134061711170912349
 
-❤ 66 · 🔁 6 · 💬 12 · цитат 2 · просмотров 7977  
-https://x.com/toly/status/2133631899449053217
+## 2026-12-19 01:31 UTC · репост
 
-## 2026-12-17 18:35 UTC · репост
+RT @Kvothe_Web3: rattlesnake: a Solana sBPF interpreter, written in @AnthropicAI's Rattle, with a machine-checked proof that it matches a f…
 
-RT @xStocksFi: @toly stay private. raise globally on solana.
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 9933  
+https://x.com/toly/status/2134099387387417065
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 11788  
-https://x.com/toly/status/2133632279172067812
+## 2026-12-19 01:32 UTC · ответ
 
-## 2026-12-17 18:36 UTC · ответ
+@Kvothe_Web3 @AnthropicAI Dope
 
-@therealchaseeb 🤞🤞🤞
+❤ 36 · 🔁 1 · 💬 10 · цитат 0 · просмотров 3549  
+https://x.com/toly/status/2134099535647609343
 
-❤ 4 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2058  
-https://x.com/toly/status/2133632380665725012
+## 2026-12-19 01:36 UTC · пост
 
-## 2026-12-17 18:42 UTC · репост
+Claude is getting really snippy with each other.  The only job left is high EQ HR for agents https://t.co/87eRYDZdJA
 
-RT @sol_nxxn: Solana is DOWN BAD
+❤ 79 · 🔁 5 · 💬 27 · цитат 1 · просмотров 23510  
+https://x.com/toly/status/2134100416782852541
 
-This year it has dropped 55% ❌
+## 2026-12-19 04:17 UTC · ответ
 
-But here's what happened on Solana in 2026:
-- Solana surpassed $5B in tok…
+@lvboudre That’s the normal process of how anything gets done anywhere.  You need to hustle to get by in from people.  Just ask @deanmlittle
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 12016  
-https://x.com/toly/status/2133633985721065518
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1238  
+https://x.com/toly/status/2134141063875133638
 
-## 2026-12-17 18:47 UTC · репост
+## 2026-12-19 05:20 UTC · репост
 
-RT @buffalu__: solana
+RT @Kvothe_Web3: Building a formally verified JIT for Solana's sBPF in Rattle. Phase one is done: ALU ops, jumps and 64-bit loads compile s…
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 12902  
-https://x.com/toly/status/2133635246122021213
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 8242  
+https://x.com/toly/status/2134156868612395133
 
-## 2026-12-17 19:28 UTC · ответ
+## 2026-12-19 05:22 UTC · ответ
 
-@financialblade @hosseeb @anza_xyz ECC breaking to the point that an attacker can crack 20% of stake keys under 10 minutes is the liveness risk.  Nodes can rotate their keys basically as they use them.  
+@Kvothe_Web3 They glaze the benchmarks.  I thought mine was 2x faster than agave until Alessandro ran it against mainnet and it was complete garbage.  Tell it to run against real blocks and compare
 
-It’s not a practical liveness risk.
+❤ 14 · 🔁 2 · 💬 4 · цитат 0 · просмотров 1849  
+https://x.com/toly/status/2134157280002404755
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1831  
-https://x.com/toly/status/2133645577594523843
+## 2026-12-19 05:23 UTC · ответ
 
-## 2026-12-17 19:36 UTC · цитата
+@dj_d_sol Antt is the cool piece
 
-I hope one of my kids takes me up on instead of going a university, spend it on GPUs with friends and find and disprove all the scientific slop out there from the university you wanted to go while chasing powder and barrels 🏂🏄‍♂️ https://t.co/IXNAljjd2r
+❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1441  
+https://x.com/toly/status/2134157764050190403
 
-❤ 126 · 🔁 10 · 💬 26 · цитат 0 · просмотров 27799  
-https://x.com/toly/status/2133647592726958371
+## 2026-12-19 05:24 UTC · цитата
 
-## 2026-12-17 23:15 UTC · пост
+👑👑👑 https://t.co/WfE6yLsjcL
 
-Weird af.  Neon started adding this to the bottom of the conversation.  We are cooked, aren’t we 
+❤ 80 · 🔁 23 · 💬 11 · цитат 6 · просмотров 16472  
+https://x.com/toly/status/2134157881708880129
 
-子ども https://t.co/bGbxu6cVPa
+## 2026-12-19 05:26 UTC · цитата
 
-❤ 100 · 🔁 3 · 💬 39 · цитат 5 · просмотров 36867  
-https://x.com/toly/status/2133702568136290702
+👑👑👑 https://t.co/MQMbPN6Zg7
 
-## 2026-12-17 23:15 UTC · ответ
-
-@ErikVoorhees Call them user-aligned
-
-❤ 16 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2205  
-https://x.com/toly/status/2133702759455322475
-
-## 2026-12-17 23:20 UTC · репост
-
-RT @bw_solana: https://t.co/vSvPM11Pzl
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 10258  
-https://x.com/toly/status/2133703991771246648
-
-## 2026-12-17 23:21 UTC · цитата
-
-There could be quantums the size of gorillas in there. https://t.co/wYsaM987WS
-
-❤ 28 · 🔁 2 · 💬 17 · цитат 0 · просмотров 27728  
-https://x.com/toly/status/2133704092883222739
-
-## 2026-12-17 23:25 UTC · репост
-
-RT @cavemanloverboy: two ml-dsa-44 vanity signers
-
-🤝
-
-https://t.co/zNscq4OOBm https://t.co/wVGoQd530u
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 10286  
-https://x.com/toly/status/2133705057719955863
-
-## 2026-12-17 23:25 UTC · цитата
-
-😱😱😱 https://t.co/baTXLGqGwe
-
-❤ 44 · 🔁 2 · 💬 18 · цитат 2 · просмотров 20727  
-https://x.com/toly/status/2133705179929444571
-
-## 2026-12-17 23:35 UTC · ответ
-
-@Zodomo @lex_node Let’s see that proof that shows that slashing uniquely defends against a fault.
-
-❤ 2 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1684  
-https://x.com/toly/status/2133707569177010582
-
-## 2026-12-18 01:42 UTC · ответ
-
-@DreggNet @solanalabs Vote transactions are back 🤣
-
-❤ 13 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2216  
-https://x.com/toly/status/2133739747751362830
-
-## 2026-12-18 03:14 UTC · ответ
-
-@dcc_crypto 🤖🤖🤖
-
-❤ 7 · 🔁 0 · 💬 6 · цитат 0 · просмотров 1741  
-https://x.com/toly/status/2133762872253821034
-
-## 2026-12-18 03:35 UTC · цитата
-
-❤️❤️❤️ https://t.co/xxm8Uo6Ycx
-
-❤ 202 · 🔁 40 · 💬 30 · цитат 9 · просмотров 24053  
-https://x.com/toly/status/2133768052626128911
+❤ 112 · 🔁 17 · 💬 35 · цитат 5 · просмотров 13866  
+https://x.com/toly/status/2134158333762478315

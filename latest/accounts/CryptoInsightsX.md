@@ -1,36 +1,17 @@
-# @CryptoInsightsX — посты за 2026-12-18
+# @CryptoInsightsX — посты за 2026-12-19
 
-Всего: 2
+Всего: 1
 
-## 2026-12-17 13:52 UTC · цитата
-
-Hottest #Memecoins last 24h🔥🔥
-
-notcoin:native @notcoin
-$BONER @bonercoinlong
-$AI @ArtificiallyInu
-$ANSEMCAT @TheAnsemCat
-dogs-2:native @realDogsHouse
-tutorial:native @tutorialtoken
-$WOJAK @wojakcto
-$ELON @DogelonMars
-solana:HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump @bertcoincto
-$APE @ApesHaveFun
-#Memecoin #memecoin1000x
-
-❤ 3 · 🔁 2 · 💬 0 · цитат 0 · просмотров 349  
-https://x.com/CryptoInsightsX/status/2133560866557903318
-
-## 2026-12-18 06:29 UTC · цитата
+## 2026-12-19 06:26 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Dec 18, 2026
+Dec 19, 2026
 
- #BTC price trades around $45K 
+ #BTC price trades around $46K 
 
-In the past 24 hours, 88,180 traders(58.4% Short) liquidated. Total liquidations were $503.22M.
+In the past 24 hours, 89,931 traders(78.5% Short) liquidated. Total liquidations were $538.88M.
+ 
+#CryptoNews #Crypto $BTC https://t.co/GUp5Vk3qgm https://t.co/dXbQmGboZH
 
-#CryptoNews #Crypto bitcoin:native https://t.co/vqoZtvGhRk https://t.co/bq3rx8aSz5
-
-❤ 3 · 🔁 2 · 💬 0 · цитат 0 · просмотров 103  
-https://x.com/CryptoInsightsX/status/2133811760327225792
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 88  
+https://x.com/CryptoInsightsX/status/2134173562403692792

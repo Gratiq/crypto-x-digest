@@ -1,0 +1,155 @@
+# @DegenerateNews — посты за 2026-12-19
+
+Всего: 18
+
+## 2026-12-18 08:50 UTC · пост
+
+🇰🇷 NEW: SEOUL HIGH COURT UPHOLDS 4-YEAR PRISON TERM AND ~$166,700 FORFEITURE FOR INFLUENCER "ETHERFATHER" OVER @solana @Pumpfun MEMECOIN RUG PULL
+
+THE MEMECOIN SURGED 1,001X IN 26 HOURS BEFORE CRASHING IN FEB 2025 - WITH ~$673,000 IN LOSSES https://t.co/YCGgPUYIF7
+
+❤ 208 · 🔁 29 · 💬 33 · цитат 26 · просмотров 51311  
+https://x.com/DegenerateNews/status/2133847272852988223
+
+## 2026-12-18 09:39 UTC · пост
+
+🇦🇪 NEW: @bitget SECURES FULL VASP LICENCE FROM DUBAI'S VARA - PLANNING SPOT AND UP TO 5X MARGIN FOR ELIGIBLE UAE RESIDENTS
+
+VARA'S PUBLIC REGISTER SHOWS VL/26/12/003 WAS ISSUED DEC 16 FOR RETAIL, QUALIFIED AND INSTITUTIONAL INVESTORS https://t.co/pIXn6ciwlo
+
+❤ 36 · 🔁 7 · 💬 6 · цитат 0 · просмотров 17953  
+https://x.com/DegenerateNews/status/2133859796973428929
+
+## 2026-12-18 10:50 UTC · пост
+
+🚨 NEW: HARDWARE WALLET MAKER @Ledger WARNS NAMES, EMAILS AND ORDER DETAILS MAY BE EXPOSED AFTER REVIEWS VENDOR @Yotpo BREACH - DEVICES AND RECOVERY PHRASES NOT AT RISK https://t.co/szdCoJsJfq
+
+❤ 90 · 🔁 3 · 💬 17 · цитат 9 · просмотров 24631  
+https://x.com/DegenerateNews/status/2133877490468958541
+
+## 2026-12-18 12:38 UTC · пост
+
+🔥 NEW: @worldlibertyfi CEO @ZachWitkoff CALLS TRON FOUNDER @justinsuntron "A SERIAL LIAR" AFTER SUN WARNED $USD1 IS "NOT SAFE"
+
+HE SAYS IT IS 1-1 BACKED BY US TREASURIES AND CASH EQUIVALENTS - AND TRON SAW MORE $USDT FREEZES THAN ANY OTHER NETWORK https://t.co/KLbojYag6k
+
+❤ 27 · 🔁 2 · 💬 12 · цитат 0 · просмотров 19392  
+https://x.com/DegenerateNews/status/2133904740694245784
+
+## 2026-12-18 13:08 UTC · пост
+
+🚨 NEW: @RunnerXBT HAS BEEN SUSPENDED ON X https://t.co/RfbnFOCP0p
+
+❤ 180 · 🔁 5 · 💬 37 · цитат 5 · просмотров 32249  
+https://x.com/DegenerateNews/status/2133912381461835820
+
+## 2026-12-18 14:58 UTC · пост
+
+‼️ NEW: @HyperliquidX ASSET LAYER @unitxyz TO END SUPPORT FOR LAYER 1 @monad'S $MON - DEPOSITS HALT DEC 22 AT 02:30 UTC AND WITHDRAWALS CLOSE JAN 29, 2027
+
+UNIT ENABLED DAY-ONE SPOT TRADING FOR THE TOKEN ON HYPERLIQUID WHEN MONAD'S MAINNET WENT LIVE IN NOV 2025 https://t.co/mW2b4umd1p
+
+❤ 130 · 🔁 7 · 💬 17 · цитат 12 · просмотров 27143  
+https://x.com/DegenerateNews/status/2133940011745620080
+
+## 2026-12-18 15:17 UTC · пост
+
+🔥 NEW: @solana CO-FOUNDER @toly CALLS @AptosLabs CEO @AveryChing'S HASH-BASED MIGRATION "FUD" "SO DUMB" AFTER HE SAID SOLANA WON'T "SURVIVE" - CITING 20 MB/S PER VALIDATOR
+
+Hash-based signatures replace elliptic curves to resist quantum computer attacks https://t.co/cv8pzo3cXD
+
+❤ 105 · 🔁 10 · 💬 25 · цитат 3 · просмотров 25399  
+https://x.com/DegenerateNews/status/2133944709558968753
+
+## 2026-12-18 15:27 UTC · цитата
+
+NEW: @tether AI PLATFORM @qvac LAUNCHES QVAC GRID - AN OPEN-SOURCE ENGINE IT SAYS IS THE FASTEST FOR NVIDIA GPUS AT UP TO 2.6X SGLANG ON DEEPSEEK V4.1 FLASH
+
+QVAC runs AI on user-controlled devices; Grid adds dedicated GPUs, with confidential computing next https://t.co/NFjCdsgcfp https://t.co/XR9P1EuDFt
+
+❤ 16 · 🔁 1 · 💬 2 · цитат 0 · просмотров 15635  
+https://x.com/DegenerateNews/status/2133947378894070007
+
+## 2026-12-18 15:53 UTC · пост
+
+🚨 NEW: SWEDISH POLICE ARE WARNING CITIZENS THAT PEOPLE IN LEAKED WALLET MAKER @Ledger DATA HAVE BEEN TARGETED BY CRIMINAL ACTS - PER @CasaHODL CO-FOUNDER @lopp
+
+THEIR DEC. 17 NOTICE CITED ~20 SUSPECTED CRYPTO ROBBERY CASES SINCE AUGUST AND 60+ ARRESTS https://t.co/WFFQEAqO22
+
+❤ 97 · 🔁 6 · 💬 5 · цитат 2 · просмотров 23512  
+https://x.com/DegenerateNews/status/2133953847362023809
+
+## 2026-12-18 16:43 UTC · пост
+
+🚨 NEW: @coinbase CONFIRMS AN INCIDENT AT ID VERIFICATION PROVIDER @AU10TIXLimited INVOLVED "SOME COINBASE CUSTOMER DATA" - HALTS USE AND SAYS FUNDS ARE SECURE, NO SSNS OR LOGINS ACCESSED
+
+IT FOLLOWS AN OCT. 28 CONTACT EXPOSURE AT ANALYTICS VENDOR @Amplitude_HQ https://t.co/cuy6IMjMrm
+
+❤ 51 · 🔁 7 · 💬 4 · цитат 2 · просмотров 19432  
+https://x.com/DegenerateNews/status/2133966322027692060
+
+## 2026-12-18 19:11 UTC · пост
+
+‼️ NEW: $GALA NUKES ~20% https://t.co/yocdqoDksf
+
+❤ 98 · 🔁 9 · 💬 23 · цитат 3 · просмотров 23550  
+https://x.com/DegenerateNews/status/2134003603006271730
+
+## 2026-12-18 19:47 UTC · пост
+
+NEW: ART FOUNDATION @nodefnd CALLS ORIGINAL 2017 CONTRACT ARTIFACTS OF NFT COLLECTION @cryptopunks "PREPUNKS" - SAYING "THEY ARE NOT CRYPTOPUNKS" AND BARRING USE OF ITS NAME, ARTWORK AND BRANDING TO MARKET THEM
+
+NODE ACQUIRED THE IP FROM @yugalabs IN MAY 2025 https://t.co/IwZ0wxiclh
+
+❤ 42 · 🔁 5 · 💬 17 · цитат 0 · просмотров 16589  
+https://x.com/DegenerateNews/status/2134012734584881575
+
+## 2026-12-18 19:52 UTC · пост
+
+🇺🇸 NEW: THE IRS EXEMPTS NON-U.S. INVESTORS FROM THE 30% WITHHOLDING TAX ON CRYPTO STAKING REWARDS UNDER NOTICE 2027-4 - TREATING THEM AS FOREIGN-SOURCE INCOME UNTIL CONGRESS ACTS https://t.co/2CcgOYLaHK
+
+❤ 86 · 🔁 10 · 💬 9 · цитат 1 · просмотров 20191  
+https://x.com/DegenerateNews/status/2134013873418273241
+
+## 2026-12-18 22:26 UTC · пост
+
+💥 BREAKING: @HyperliquidX-BASED @tradexyz'S @AnthropicAI $ANT PERP HITS ITS OPEN INTEREST CAP
+
+IT LEADS ALL HIP-3 MARKETS AND RANKS 4TH ON HYPERLIQUID AT $812.3M OI - BEHIND $BTC ($2.22B), $HYPE ($1.23B) AND $ETH ($1.20B) https://t.co/2tjFsQ9rv3
+
+❤ 113 · 🔁 12 · 💬 16 · цитат 0 · просмотров 16550  
+https://x.com/DegenerateNews/status/2134052589818069287
+
+## 2026-12-18 22:33 UTC · пост
+
+📈 NEW: @AnthropicAI ($ANT) SURPASSES $2 TRILLION IN MARKET CAP AT $2.072T - 2.25X $BTC'S $921.41B
+
+SHARES CLOSED AT A RECORD $155.07 (+12.78%) AHEAD OF MONDAY'S NASDAQ-100 ENTRY, UP 87% FROM ITS $83 IPO PRICE https://t.co/kelMGmBj61
+
+❤ 40 · 🔁 2 · 💬 4 · цитат 0 · просмотров 14235  
+https://x.com/DegenerateNews/status/2134054538751660324
+
+## 2026-12-18 23:22 UTC · пост
+
+🇺🇸 BREAKING: U.S. REGULATOR @SECGov RESCINDS THE 2005 TRADE-THROUGH RULE FOR STOCKS
+
+THE RELEASE SAYS IT MAY CUT TRANSITION COSTS FOR TOKENIZED SECURITIES VENUES EXPANDING PAST THE INNOVATION EXEMPTION, AND FIRMS COULD MORE READILY COMBINE ORDER BOOKS WITH AMMS https://t.co/3gHr2UErqZ
+
+❤ 66 · 🔁 11 · 💬 4 · цитат 2 · просмотров 15166  
+https://x.com/DegenerateNews/status/2134066686173311367
+
+## 2026-12-19 00:01 UTC · пост
+
+NEW: @HyperliquidX-BASED @tradexyz'S $ANT PERP OPEN INTEREST CAP HAS BEEN RAISED FROM $900M TO $1.25B
+
+THE ANTHROPIC MARKET HOLDS $805M IN OI - FOURTH LARGEST ON HYPERLIQUID BEHIND $BTC, $HYPE AND $ETH https://t.co/ExvpWYAHpP
+
+❤ 64 · 🔁 3 · 💬 13 · цитат 1 · просмотров 14313  
+https://x.com/DegenerateNews/status/2134076665261396156
+
+## 2026-12-19 00:44 UTC · пост
+
+🚨 NEW: $PEPE NOW MAKES UP 9.93% OF THE ENTIRE MEMECOIN MARKET CAP - ITS HIGHEST SHARE SINCE JULY 2024 https://t.co/ietpi8cb7d
+
+❤ 400 · 🔁 55 · 💬 42 · цитат 18 · просмотров 26119  
+https://x.com/DegenerateNews/status/2134087449861378086

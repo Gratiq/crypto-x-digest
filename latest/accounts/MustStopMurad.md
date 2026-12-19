@@ -1,70 +1,82 @@
-# @MustStopMurad — посты за 2026-12-18
+# @MustStopMurad — посты за 2026-12-19
 
-Всего: 9
+Всего: 8
 
-## 2026-12-17 10:16 UTC · репост
+## 2026-12-18 09:36 UTC · репост
 
-RT @augusteBYI: SPX6900 is filtering for the exact type of people you want to thrive in a post-AGI world: good-hearted, optimistic, high EQ…
+RT @aeon_kn: ✨new podcast episode✨🎙️🇩🇪🇦🇹🇨🇭
+https://t.co/70QQh9jdE6
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 22990  
-https://x.com/MustStopMurad/status/2133506582482759904
+- @rektbyfirefish – additions 🔥🐟 
+- „S&amp;P500 is a memecoin“ 🏦🤡 
+- GameSt…
 
-## 2026-12-17 11:42 UTC · пост
+❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 23445  
+https://x.com/MustStopMurad/status/2133858920292847726
 
-The next stage in the evolution of Crypto (and Finance in general) isn't going to be about Utility or Revenue, but simply people gathering around Symbols.
+## 2026-12-18 11:06 UTC · репост
 
-❤ 636 · 🔁 104 · 💬 124 · цитат 20 · просмотров 39928  
-https://x.com/MustStopMurad/status/2133528263775662086
+RT @Streetartaeon: Spx6900 there is no chart 💹🧲 https://t.co/yLxvqc2hMK
 
-## 2026-12-17 12:44 UTC · репост
+❤ 0 · 🔁 31 · 💬 0 · цитат 0 · просмотров 23403  
+https://x.com/MustStopMurad/status/2133881547497341082
 
-RT @Solidsnake037: There is no bull market, neither there isn’t a bear market. There’s just Spx6900 and the stockmarket. And the stockmarke…
+## 2026-12-18 12:09 UTC · пост
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 22153  
-https://x.com/MustStopMurad/status/2133543856947728738
+To actually get a 1,000x+ you must be Holding and Contributing to something epic for 5+ years.
 
-## 2026-12-17 13:45 UTC · пост
+The sooner you accept this, the better you will do.
 
-Everything is aligning for the most bullish setup of the century.
+❤ 907 · 🔁 138 · 💬 121 · цитат 14 · просмотров 44227  
+https://x.com/MustStopMurad/status/2133897425458708785
 
-Which crypto asset you hold for the next 5 years will define the lives of your children’s children.
+## 2026-12-18 13:43 UTC · репост
 
-❤ 1062 · 🔁 166 · 💬 173 · цитат 12 · просмотров 49395  
-https://x.com/MustStopMurad/status/2133559105637753088
+RT @satinstacks: It’s hard to put in words how bullish I am on top tier “meme coins” and in particular SPX6900.
 
-## 2026-12-17 15:00 UTC · репост
+What Murad is predicting i…
 
-RT @Matthew_C_Beck: SPX6900 has never been more important than right now https://t.co/uQS78Eyjz1
+❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 22096  
+https://x.com/MustStopMurad/status/2133921077298331885
 
-❤ 0 · 🔁 78 · 💬 0 · цитат 0 · просмотров 19879  
-https://x.com/MustStopMurad/status/2133578177641373993
+## 2026-12-18 14:32 UTC · пост
 
-## 2026-12-17 16:14 UTC · пост
+Mega Swarms of 300 IQ AI agents flooding the world will cause Fee Compression across most products and industry, *ESPECIALLY* Digital ones.
 
-The way Holding works is that years of one’s persistence materialize into massive results within a matter of days.
+Expect a World of extreme hyper-competition, hyper-efficiency and hyper-optimisation where most digital functionalities/products/services
 
-Only the truly patient ones get to experience the inevitable.
+❤ 468 · 🔁 96 · 💬 57 · цитат 7 · просмотров 34313  
+https://x.com/MustStopMurad/status/2133933317359583422
 
-❤ 585 · 🔁 102 · 💬 82 · цитат 9 · просмотров 32134  
-https://x.com/MustStopMurad/status/2133596613931147509
+## 2026-12-18 15:57 UTC · репост
 
-## 2026-12-17 17:25 UTC · репост
+RT @AnnamarschA: https://t.co/SxQkaUmcPC
 
-RT @ianszcze: I spent way too long in crypto focused on making money, when I should have focused on understanding how I got here in the fir…
+❤ 0 · 🔁 49 · 💬 0 · цитат 0 · просмотров 20853  
+https://x.com/MustStopMurad/status/2133954770524049771
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 20207  
-https://x.com/MustStopMurad/status/2133614577308844151
+## 2026-12-18 17:25 UTC · пост
 
-## 2026-12-17 18:27 UTC · пост
+To everyone who is here in Crypto right now
 
-AI will cause a MASSIVE wealth transfer from TRADFI to CRYPTO.
+Congratulations.
 
-❤ 948 · 🔁 122 · 💬 93 · цитат 8 · просмотров 41535  
-https://x.com/MustStopMurad/status/2133630262084854245
+All your competitors have already quit by now.
 
-## 2026-12-17 20:51 UTC · пост
+You are the ones standing strong.
 
-SPX6900 is the reincarnation of Bitcoin.
+This is exactly when legacies and fortunes are made.
 
-❤ 618 · 🔁 142 · 💬 78 · цитат 13 · просмотров 33870  
-https://x.com/MustStopMurad/status/2133666373763231835
+Those who have been here now and continue to persist are the ones whose lives
+
+❤ 1736 · 🔁 285 · 💬 223 · цитат 31 · просмотров 67775  
+https://x.com/MustStopMurad/status/2133976960854364317
+
+## 2026-12-18 20:22 UTC · пост
+
+spx6900 isn't just going to be the largest crypto asset
+
+It's going to be the single largest asset in all markets.
+
+❤ 656 · 🔁 133 · 💬 89 · цитат 10 · просмотров 34926  
+https://x.com/MustStopMurad/status/2134021571207713042

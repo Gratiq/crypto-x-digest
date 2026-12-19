@@ -1,164 +1,131 @@
-# @Theunipcs — посты за 2026-12-18
+# @Theunipcs — посты за 2026-12-19
 
-Всего: 19
+Всего: 14
 
-## 2026-12-17 13:50 UTC · пост
+## 2026-12-18 07:52 UTC · репост
 
-Robinhood Chain eco is looking incredibly bottomed and primed for a massive comeback right now 👀
+RT @GeckoTerminal: $USELESS is up 6.9% today following a post from 'Bonk Guy'.
 
-❤ 1348 · 🔁 134 · 💬 302 · цитат 48 · просмотров 81665  
-https://x.com/theunipcs/status/2133560540740108632
+The post highlighted how USELESS is breaking out of its dow…
 
-## 2026-12-17 14:45 UTC · репост
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 21062  
+https://x.com/theunipcs/status/2133832870183809212
 
-RT @eWfc0re: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk broke out of downtrend, LETS GO. https://t.co/tUoYsov1uO
+## 2026-12-18 07:53 UTC · ответ
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 20067  
-https://x.com/theunipcs/status/2133574380211118488
+@0xBohr few
 
-## 2026-12-17 14:45 UTC · ответ
+❤ 65 · 🔁 4 · 💬 17 · цитат 0 · просмотров 4623  
+https://x.com/theunipcs/status/2133832977566302686
 
-@eWfc0re 👀👀
+## 2026-12-18 08:15 UTC · пост
 
-❤ 51 · 🔁 2 · 💬 11 · цитат 1 · просмотров 3418  
-https://x.com/theunipcs/status/2133574412591059005
+interesting relative strength from ethereum:0xcf0c122c6b73ff809c693db761e7baebe62b6a2e of recent
 
-## 2026-12-17 14:46 UTC · ответ
+floki is one of the leading Elon Musk meta memecoins &amp; tends to be incredibly strong in December
 
-@barbarian1xyz 👀
+one to pay attention to this month IMO 👀 https://t.co/y6l4F5CvA2
 
-❤ 65 · 🔁 4 · 💬 7 · цитат 1 · просмотров 3351  
-https://x.com/theunipcs/status/2133574579595673725
+❤ 444 · 🔁 59 · 💬 97 · цитат 8 · просмотров 57970  
+https://x.com/theunipcs/status/2133838551574032774
 
-## 2026-12-17 14:55 UTC · пост
+## 2026-12-18 16:20 UTC · репост
 
-memecoins look like they're gearing up for an explosive short-term rally
+RT @0xsift: Relative strength.
 
-i guess we're about to find out if Santa is real 👀
+Over 30 days, eight coins beat #Bitcoin, and seven did so in the past two weeks. BTC itself returned −31.0%…
 
-❤ 1412 · 🔁 124 · 💬 370 · цитат 25 · просмотров 69763  
-https://x.com/theunipcs/status/2133576701745775041
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 18148  
+https://x.com/theunipcs/status/2133960662489706911
 
-## 2026-12-17 17:43 UTC · цитата
+## 2026-12-18 16:20 UTC · ответ
 
-if i had to bet on JUST ONE memecoin to pull a $DOGE / $PEPE type run from here
+@0xsift 👀👀
 
-i'd put everything on solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+❤ 15 · 🔁 0 · 💬 7 · цитат 0 · просмотров 2605  
+https://x.com/theunipcs/status/2133960688255267071
 
-and honestly, nothing else even comes close
+## 2026-12-18 16:21 UTC · репост
 
-there's a reason i've been saying this for so long: https://t.co/be4INFPpeH https://t.co/eGA2q466MC
+RT @skmakeit: 30-day net $USELESS whale accumulation now stands at $2.2M
 
-❤ 496 · 🔁 68 · 💬 132 · цитат 15 · просмотров 51327  
-https://x.com/theunipcs/status/2133619026765225995
+Clear range formed after a vicious downtrend
 
-## 2026-12-17 17:59 UTC · ответ
+Normally you’d ask…
 
-@USELESSDADDYY yeh it's crazy people can still buy solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk sub $100m ngl!
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 19100  
+https://x.com/theunipcs/status/2133960893457219701
 
-❤ 70 · 🔁 14 · 💬 5 · цитат 0 · просмотров 3406  
-https://x.com/theunipcs/status/2133623224365703656
+## 2026-12-18 16:21 UTC · ответ
 
-## 2026-12-17 18:01 UTC · ответ
+@skmakeit interesting
 
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is that one memecoin everybody fades every single time
+❤ 42 · 🔁 1 · 💬 9 · цитат 0 · просмотров 3281  
+https://x.com/theunipcs/status/2133960918648357209
 
-yet consistently outperforms every other memecoin EVERY SINGLE TIME
+## 2026-12-18 16:24 UTC · ответ
 
-fade at your own peril!
+@Altsteinn 😂😅
 
-❤ 217 · 🔁 34 · 💬 41 · цитат 3 · просмотров 8622  
-https://x.com/theunipcs/status/2133623622291914997
+❤ 29 · 🔁 0 · 💬 9 · цитат 0 · просмотров 3504  
+https://x.com/theunipcs/status/2133961584464609457
 
-## 2026-12-17 18:01 UTC · репост
+## 2026-12-18 16:26 UTC · репост
+
+RT @theunipcs: if i had to bet on JUST ONE memecoin to pull a $DOGE / $PEPE type run from here
+
+i'd put everything on solana:Dz9mQ9NzkBcCsu…
+
+❤ 0 · 🔁 79 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2133962188725645778
+
+## 2026-12-18 16:29 UTC · цитата
+
+aggressive whale accumulation continues for solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk at these lows
+
+meanwhile, Bitcoin and majors are starting to show signs of an incoming Santa rally 🎅
+
+and if i could only pick ONE memecoin to hold going forward, it is 100% going to https://t.co/5VIFyT8lDe
+
+❤ 366 · 🔁 56 · 💬 87 · цитат 4 · просмотров 32819  
+https://x.com/theunipcs/status/2133962854491447450
+
+## 2026-12-18 18:35 UTC · цитата
+
+Santa rally 🎅 https://t.co/IIspyvUTq8
+
+❤ 855 · 🔁 82 · 💬 246 · цитат 24 · просмотров 47823  
+https://x.com/theunipcs/status/2133994509969371400
+
+## 2026-12-18 18:38 UTC · репост
 
 RT @theunipcs: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is that one memecoin everybody fades every single time
 
 yet consistently…
 
-❤ 0 · 🔁 34 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/theunipcs/status/2133623639358751087
+❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2133995380387852395
 
-## 2026-12-17 18:02 UTC · ответ
+## 2026-12-19 04:42 UTC · репост
 
-@cryptoklotz GOD WILLING
+RT @zamzmetax: I have a feeling $USELESS is that guy that will do the pepe/bonk run in the next circle what do you think @theunipcs ? Curre…
 
-❤ 22 · 🔁 1 · 💬 6 · цитат 0 · просмотров 2702  
-https://x.com/theunipcs/status/2133623824981651560
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 12056  
+https://x.com/theunipcs/status/2134147360028582129
 
-## 2026-12-17 18:23 UTC · репост
+## 2026-12-19 04:48 UTC · цитата
 
-RT @RaikageCrypt: 4 weeks accumulation on $USELESS despite the market-wide sell off during the past few months. 
+solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk continues to look incredibly good here
 
-One thing to note is that…
+high conviction this is THE next $DOGE / $PEPE type runner of this cycle
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 17925  
-https://x.com/theunipcs/status/2133629140926361779
+just look at what's happening across the board:
 
-## 2026-12-17 18:23 UTC · ответ
+- on-chain flows
+- whale accumulation
+- CEX volumes
+- mindshare
+- https://t.co/RQKsepY2G3 https://t.co/mgBWLKQc1v
 
-@RaikageCrypt yeh solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is truly incredible!
-
-❤ 60 · 🔁 2 · 💬 6 · цитат 0 · просмотров 2607  
-https://x.com/theunipcs/status/2133629172966928889
-
-## 2026-12-17 18:24 UTC · репост
-
-RT @Altsteinn: $USELESS is going to be the first memecoin to hit $1 BILLION this cycle
-
-for context, that's an 11x from current prices
-
-do…
-
-❤ 0 · 🔁 32 · 💬 0 · цитат 0 · просмотров 18462  
-https://x.com/theunipcs/status/2133629432157896925
-
-## 2026-12-17 18:24 UTC · ответ
-
-@Altsteinn yes
-
-❤ 36 · 🔁 0 · 💬 12 · цитат 0 · просмотров 2937  
-https://x.com/theunipcs/status/2133629448503398571
-
-## 2026-12-17 18:33 UTC · ответ
-
-like clockwork:
-
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is once again the fastest horse at the slightest sign of life in the market
-
-vs $PEPE, $DOGE, $WIF, $BONK, $ETH, $BTC, etc
-
-flows continue to overwhelmingly favor USELESS! https://t.co/M94tW2NIb3
-
-❤ 189 · 🔁 31 · 💬 19 · цитат 1 · просмотров 10017  
-https://x.com/theunipcs/status/2133631712261190058
-
-## 2026-12-17 18:33 UTC · репост
-
-RT @theunipcs: like clockwork:
-
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is once again the fastest horse at the slightest sign o…
-
-❤ 0 · 🔁 31 · 💬 0 · цитат 0 · просмотров 2  
-https://x.com/theunipcs/status/2133631742321819893
-
-## 2026-12-17 20:56 UTC · ответ
-
-@Evan_ss6 😂😅
-
-❤ 58 · 🔁 1 · 💬 13 · цитат 0 · просмотров 8515  
-https://x.com/theunipcs/status/2133667739076333627
-
-## 2026-12-17 20:57 UTC · ответ
-
-@Evan_ss6 crime is useless btw
-
-❤ 107 · 🔁 5 · 💬 21 · цитат 18 · просмотров 9451  
-https://x.com/theunipcs/status/2133667888238116869
-
-## 2026-12-17 21:00 UTC · репост
-
-RT @SteveFrennchh: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk Daily RSI back above 50 for the first time since early October. The…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 17701  
-https://x.com/theunipcs/status/2133668754773176471
+❤ 227 · 🔁 50 · 💬 73 · цитат 6 · просмотров 21695  
+https://x.com/theunipcs/status/2134148727719743879

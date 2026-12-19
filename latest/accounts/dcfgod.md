@@ -1,58 +1,42 @@
-# @dcfgod — посты за 2026-12-18
+# @dcfgod — посты за 2026-12-19
 
-Всего: 7
+Всего: 5
 
-## 2026-12-17 14:48 UTC · цитата
+## 2026-12-18 19:39 UTC · репост
 
-I am extremely confident that Ethereum will not just become quantum and AI-safe very soon, but also that we are greatly accelerating features that will give increases in functionality that we can look back on and actually call "ethereum 3.0" in the same way the Merge was 2.0 https://t.co/Y7Iu5rZG4L
+RT @sjdedic: ETH will be the Zcash of 2027. 
 
-❤ 263 · 🔁 6 · 💬 13 · цитат 3 · просмотров 10411  
-https://x.com/dcfgod/status/2133575187107049513
+written off for years, then all of a sudden the best performing major in the industry.
 
-## 2026-12-17 17:55 UTC · пост
+❤ 0 · 🔁 54 · 💬 0 · цитат 0 · просмотров 1210  
+https://x.com/dcfgod/status/2134010680940605483
 
-So the ant vest hit and price went up? lmaooooo
+## 2026-12-18 22:18 UTC · цитата
 
-❤ 41 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5415  
-https://x.com/dcfgod/status/2133622246639813002
+Imagine if all you monkeys bought ant puts instead of shorting the perp with leverage
 
-## 2026-12-17 17:59 UTC · цитата
+You’d still get the leverage and when the unlocks do finally hit you wouldn’t be liquidated https://t.co/8Z8aI5kzfd
 
-Actually the craziest thing about this is that 1.8T is wrong, it's actually about $2.44 trillion fully diluted at $135.60 (135.6 × ~18.0B shares) https://t.co/buNeHfDbTM
+❤ 45 · 🔁 0 · 💬 8 · цитат 0 · просмотров 5471  
+https://x.com/dcfgod/status/2134050794458829152
 
-❤ 251 · 🔁 3 · 💬 15 · цитат 0 · просмотров 15082  
-https://x.com/dcfgod/status/2133623114361909447
+## 2026-12-18 22:55 UTC · ответ
 
-## 2026-12-17 20:16 UTC · цитата
+@0xGeeGee Even on rfq? @nickforster
 
-Key to life enjoyment is being right side until you make it then hard pivoting to left side with no regrets https://t.co/bA96XFmecg
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 392  
+https://x.com/dcfgod/status/2134060015736824161
 
-❤ 84 · 🔁 2 · 💬 6 · цитат 0 · просмотров 7906  
-https://x.com/dcfgod/status/2133657617411330072
+## 2026-12-19 01:13 UTC · ответ
 
-## 2026-12-17 20:17 UTC · ответ
+@fundstrat Take it to 10% Tommy
 
-Except the health part
+❤ 19 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1119  
+https://x.com/dcfgod/status/2134094797694734775
 
-❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 657  
-https://x.com/dcfgod/status/2133657761770811639
+## 2026-12-19 01:24 UTC · пост
 
-## 2026-12-17 20:42 UTC · репост
+We need a you can see everything but with do kwon
 
-RT @binji_x: Let me clarify. TLDR: There is no need to panic. 
-
-Today’s headlines got this from yesterday's @ethereuminsti panel, but the "…
-
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 1225  
-https://x.com/dcfgod/status/2133664034239209583
-
-## 2026-12-18 02:45 UTC · ответ
-
-@FesCrypto Same I’m really trying to get better at this 
-
-But the time to pivot isn’t at 1400 eth sadly 
-
-It was 6 months ago
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
-https://x.com/dcfgod/status/2133755393105084686
+❤ 37 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3266  
+https://x.com/dcfgod/status/2134097575628484938
