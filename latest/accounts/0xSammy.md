@@ -1,211 +1,150 @@
-# @0xSammy — посты за 2026-12-19
+# @0xSammy — посты за 2026-12-20
 
-Всего: 26
+Всего: 19
 
-## 2026-12-18 10:43 UTC · ответ
+## 2026-12-19 11:37 UTC · ответ
 
-@andrewmoh Yes it would
+@andreguettler Yeah lmao
 
-But it would give an income to those who aren’t able to so they can survive + they have a choice to use it 
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 177  
+https://x.com/0xSammy/status/2134251870835159082
 
-An equal start point
+## 2026-12-19 11:38 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 150  
-https://x.com/0xSammy/status/2133875821857415492
+@rektdiomedes Yeah need those alarm systems and smoke bombs installed
 
-## 2026-12-18 14:00 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 245  
+https://x.com/0xSammy/status/2134252019447742692
 
-@DancingEddie_ Gz boss
+## 2026-12-19 16:51 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 197  
-https://x.com/0xSammy/status/2133925424212390105
+@WatcherGuru So it achieved its mission in 16 minutes then spun its wheels for 104?
 
-## 2026-12-18 14:01 UTC · репост
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 776  
+https://x.com/0xSammy/status/2134330759909449809
 
-RT @shawmakesmagic: You’re only as secure as your poorest backend dev https://t.co/Vf7nsc2chy
+## 2026-12-19 17:19 UTC · цитата
 
-❤ 0 · 🔁 170 · 💬 0 · цитат 0 · просмотров 2625  
-https://x.com/0xSammy/status/2133925546161561968
+If you’re going to read anything this weekend, read this
 
-## 2026-12-18 14:01 UTC · ответ
+Elad Gil nails the real AI moment: capabilities are compounding exponentially while understanding & adoption stay linear
 
-@Defi_Warhol Wild
+This splits the world into the 99% using chatbots, the 1% going AI-native, and the tiny group inside the labs already living in the future
 
-❤ 59 · 🔁 0 · 💬 5 · цитат 0 · просмотров 12540  
-https://x.com/0xSammy/status/2133925651107471808
+❤ 58 · 🔁 5 · 💬 15 · цитат 0 · просмотров 7910  
+https://x.com/0xSammy/status/2134337834316165305
 
-## 2026-12-18 14:01 UTC · ответ
+## 2026-12-19 18:27 UTC · ответ
 
-@wronguser000 Teach me young padewan
+@0xslit https://t.co/5VOGfmT0sB
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 282  
-https://x.com/0xSammy/status/2133925749929427228
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 171  
+https://x.com/0xSammy/status/2134354966588358879
 
-## 2026-12-18 14:04 UTC · ответ
+## 2026-12-19 18:27 UTC · ответ
 
-@soby0x You’re leaving your children a liability 
+@T0kyo_Fresh @useodall TLDR?
 
-There are levels to this 😭
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 171  
+https://x.com/0xSammy/status/2134355036197306512
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 249  
-https://x.com/0xSammy/status/2133926463309303926
+## 2026-12-19 20:15 UTC · ответ
 
-## 2026-12-18 14:16 UTC · пост
+@notthreadguy Or an abacus
 
-This is Absoloutly insane! 
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 408  
+https://x.com/0xSammy/status/2134382020801273933
 
-A simple photo of your house key now compromises the security of your home
+## 2026-12-19 21:34 UTC · ответ
 
-I thought cyber threats were the main concern, but this transitions to the physical world too https://t.co/0ZGGDhYRw1
+@AlexOnchain It’s something you hate, then it becomes habit and you just gulp for the lads
 
-❤ 35 · 🔁 2 · 💬 21 · цитат 2 · просмотров 6430  
-https://x.com/0xSammy/status/2133929457543192756
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 562  
+https://x.com/0xSammy/status/2134402024720461900
 
-## 2026-12-18 14:16 UTC · ответ
+## 2026-12-19 21:38 UTC · цитата
 
-@skalskip92 This is wild
+AGI has solved the bain of man’s life. https://t.co/FCgZ9xOv7H https://t.co/MfsTlzsTUZ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 204  
-https://x.com/0xSammy/status/2133929500975239500
+❤ 28 · 🔁 3 · 💬 3 · цитат 3 · просмотров 11737  
+https://x.com/0xSammy/status/2134403091051024426
 
-## 2026-12-18 14:20 UTC · ответ
+## 2026-12-19 21:39 UTC · цитата
 
-@Cbb0fe Do you need to remain under $1m for the 12% or is it $120k on that $1m then less on the balance over?
+@noclipepe Take.
+My.
+Money. https://t.co/nIQwmAoJTu https://t.co/GGL22qeJVg
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 492  
-https://x.com/0xSammy/status/2133930487655923849
+❤ 21 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2612  
+https://x.com/0xSammy/status/2134403312523092296
 
-## 2026-12-18 14:21 UTC · ответ
+## 2026-12-19 21:41 UTC · ответ
 
-@KSimback Probably volume over quality
+@0x_aster Couldn’t someone just harvest all the encrypted data on the device and decrypt later though? 
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 233  
-https://x.com/0xSammy/status/2133930770968224246
+Surely not storing at all is optimal?
 
-## 2026-12-18 14:31 UTC · репост
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 399  
+https://x.com/0xSammy/status/2134403677498863950
 
-RT @sallubroz: this is actually concerning.
+## 2026-12-19 22:28 UTC · ответ
 
-imagine buying a new house, posting a picture of your keys out of excitement and unknowingly p…
+@iMithrandir_ Honestly underrated low hanging fruit
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 2919  
-https://x.com/0xSammy/status/2133933248392683879
+Pun intended
 
-## 2026-12-18 14:35 UTC · репост
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 194  
+https://x.com/0xSammy/status/2134415607957205120
 
-RT @DAHHEADBOY: when do we get one that can complete my crypto wallet seed phrase? https://t.co/jCO8yoGEGq
+## 2026-12-19 22:28 UTC · ответ
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 3069  
-https://x.com/0xSammy/status/2133934295362466227
+@0xWassie 😂
 
-## 2026-12-18 14:37 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 215  
+https://x.com/0xSammy/status/2134415641469718592
 
-@AlexFinn I don’t think your average person is going to be able to dump $26k into a local model 
+## 2026-12-19 22:29 UTC · ответ
 
-Surely they’re just use a VPN / Tor and an open model?
+@AryanBundles Yo @DancingEddie_
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 230  
-https://x.com/0xSammy/status/2133934775949762988
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 340  
+https://x.com/0xSammy/status/2134415834130853951
 
-## 2026-12-18 14:38 UTC · ответ
+## 2026-12-20 01:44 UTC · репост
 
-@0xNairolf Surely they add the paid partner disclosure 😂
+RT @NeelNanda5: I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI…
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 333  
-https://x.com/0xSammy/status/2133934943202086999
+❤ 0 · 🔁 15127 · 💬 0 · цитат 0 · просмотров 2319  
+https://x.com/0xSammy/status/2134464947828515050
 
-## 2026-12-18 14:42 UTC · ответ
+## 2026-12-20 01:58 UTC · ответ
 
-@bricexeth Have to walk around with a fake key as a distraction
+@rektdiomedes Yeah there’ll be some acceleration of medical discoveries 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 165  
-https://x.com/0xSammy/status/2133935893652160817
+Stuff like penicillin was a huge step forward for longevity + I suspect we’ll find the next iteration of that, but on steroids (excuse the pun)
 
-## 2026-12-18 14:42 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 176  
+https://x.com/0xSammy/status/2134468342060822818
 
-@chai_lens Cost to forge?
+## 2026-12-20 01:58 UTC · репост
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 165  
-https://x.com/0xSammy/status/2133935932495511956
+RT @0xSammy: If you’re going to read anything this weekend, read this
 
-## 2026-12-18 14:42 UTC · ответ
+Elad Gil nails the real AI moment: capabilities are compounding expo…
 
-@Scaevola_XI Indeed
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2134468515029799334
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
-https://x.com/0xSammy/status/2133935951760208285
+## 2026-12-20 02:14 UTC · ответ
 
-## 2026-12-18 14:42 UTC · ответ
+@CDIC_CA I’m sure this is just a coincidence on timing, right?
 
-@DAHHEADBOY Damn Daniel indeed
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 448  
+https://x.com/0xSammy/status/2134472460275786209
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
-https://x.com/0xSammy/status/2133935979857666059
+## 2026-12-20 05:31 UTC · репост
 
-## 2026-12-18 14:44 UTC · ответ
+RT @ccshark64: 🤣🤣🤣
 
-Spin up your own company and work for yourself
-
-Treat it as if you were in a typical job, but you get to choose your clients, hours 
-
-Plus being a CPA you can just do your own books - fun to learn full end to end of running a business (unless you’ve done already and just fancy some time off)
-
-But imo need a raison d’etre
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 594  
-https://x.com/0xSammy/status/2133936562165457341
-
-## 2026-12-18 14:46 UTC · ответ
-
-@0x_Osprey @Apple Laughable at this stage
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 579  
-https://x.com/0xSammy/status/2133936998062723523
-
-## 2026-12-18 15:04 UTC · ответ
-
-@Frenzie @Mio_Mind @Defi_Warhol I think it depends on the time window
-
-If it’s capturing around one of the largest fines then poss true
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 168  
-https://x.com/0xSammy/status/2133941409963008311
-
-## 2026-12-18 15:14 UTC · ответ
-
-@R2D2zen Not even out of hand
-
-Out of two hands now
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
-https://x.com/0xSammy/status/2133944117700747550
-
-## 2026-12-18 15:30 UTC · ответ
-
-@TrustlessState Nice little tax harvest when you need it
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 291  
-https://x.com/0xSammy/status/2133947934714798438
-
-## 2026-12-18 16:06 UTC · ответ
-
-@Kalshi HMRC?
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 525  
-https://x.com/0xSammy/status/2133957104071270432
-
-## 2026-12-19 01:27 UTC · ответ
-
-@lokithebird Ikr
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 114  
-https://x.com/0xSammy/status/2134098174784733396
-
-## 2026-12-19 02:49 UTC · ответ
-
-@Xeer Precisely my thoughts 
-
-Jokes on those who embrace the physical world
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
-https://x.com/0xSammy/status/2134118860198752681
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1857  
+https://x.com/0xSammy/status/2134522005814718839

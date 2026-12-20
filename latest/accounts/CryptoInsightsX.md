@@ -1,17 +1,17 @@
-# @CryptoInsightsX — посты за 2026-12-19
+# @CryptoInsightsX — посты за 2026-12-20
 
 Всего: 1
 
-## 2026-12-19 06:26 UTC · цитата
+## 2026-12-20 06:30 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Dec 19, 2026
+Dec 20, 2026
 
  #BTC price trades around $46K 
-
-In the past 24 hours, 89,931 traders(78.5% Short) liquidated. Total liquidations were $538.88M.
  
-#CryptoNews #Crypto $BTC https://t.co/GUp5Vk3qgm https://t.co/dXbQmGboZH
+In the past 24 hours, 50,709 traders(59.5% Long) liquidated. Total liquidations were $143.94M
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 88  
-https://x.com/CryptoInsightsX/status/2134173562403692792
+#CryptoNews #Crypto bitcoin:native https://t.co/A2BSum84GW https://t.co/zLEpSZ9Nt6
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 70  
+https://x.com/CryptoInsightsX/status/2134536943145037863

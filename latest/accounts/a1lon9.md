@@ -1,69 +1,80 @@
-# @a1lon9 — посты за 2026-12-19
+# @a1lon9 — посты за 2026-12-20
 
-Всего: 8
+Всего: 9
 
-## 2026-12-18 15:57 UTC · цитата
+## 2026-12-19 12:09 UTC · ответ
 
-I just downloaded the pump fun mobile app and I’ve not stopped crying because I genuinely can’t believe this is what my life could have felt like this whole time. For the first time ever I feel calm and regulated. I don’t feel in fight or flight and my brain doesn’t feel like chaos. Wow.
+@cozypront @Pumpfun shalom
 
-❤ 648 · 🔁 33 · 💬 326 · цитат 67 · просмотров 70109  
-https://x.com/a1lon9/status/2133954709740535821
+❤ 89 · 🔁 1 · 💬 65 · цитат 0 · просмотров 5890  
+https://x.com/a1lon9/status/2134259715106279828
 
-## 2026-12-18 15:57 UTC · ответ
+## 2026-12-19 12:09 UTC · репост
 
-@pepeDRT 👏🏻
+RT @cozypront: Just joined @Pumpfun 
 
-❤ 81 · 🔁 1 · 💬 22 · цитат 0 · просмотров 5850  
-https://x.com/a1lon9/status/2133954762030915952
+Will be doing a $20k → $200k trading challenge 
 
-## 2026-12-18 18:57 UTC · репост
+Follow me on the app to see my trades
 
-RT @PumpfunEco: Volume traded on perps via Pumpfun 
+https://t.co/…
 
-October: $162M
-November: $1.76B
-December so far: $2.13B
+❤ 0 · 🔁 68 · 💬 0 · цитат 0 · просмотров 19803  
+https://x.com/a1lon9/status/2134259721880436946
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 15524  
-https://x.com/a1lon9/status/2134000003144421782
+## 2026-12-19 15:11 UTC · репост
 
-## 2026-12-18 18:57 UTC · репост
+RT @Chairman_DN: Pumpfun spends millions directly rewarding its users.
 
-RT @json1444: Qwerty, top 10 all-time trader, says Callout Rewards are the best game to play right now.
+They spend millions on advertising and bringing new users into the…
 
-Trader incentives at this scale ha…
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 17795  
+https://x.com/a1lon9/status/2134305508676796648
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 17084  
-https://x.com/a1lon9/status/2134000130856776140
+## 2026-12-19 15:13 UTC · ответ
 
-## 2026-12-18 20:02 UTC · репост
+@Chairman_DN @clavicular mogged
 
-RT @Pumpfun: Of the top 25 open perps positions on $ANT via Pumpfun, @Mudo9453 is the only trader who’s long. https://t.co/0rBiKY9I2X
+❤ 186 · 🔁 7 · 💬 42 · цитат 3 · просмотров 13487  
+https://x.com/a1lon9/status/2134306105920524654
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 10239  
-https://x.com/a1lon9/status/2134016360263077937
+## 2026-12-19 15:13 UTC · репост
 
-## 2026-12-18 20:05 UTC · ответ
+RT @Chairman_DN: Clavicular made $9,000 in a month from X creator rewards.
 
-@Pumpfun @Mudo9453 A situation worth monitoring.
+I'm pulling nearly 30x that from Pumpfun in what I consider a s…
 
-❤ 45 · 🔁 2 · 💬 22 · цитат 0 · просмотров 5244  
-https://x.com/a1lon9/status/2134017146418290838
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 19032  
+https://x.com/a1lon9/status/2134306117547356303
 
-## 2026-12-18 20:24 UTC · репост
+## 2026-12-19 17:48 UTC · пост
 
-RT @unaboysweb3: I've never seen a competition this fierce.
+Pretty insane to watch @Cupseyy and @sernimazaki swap first place 28 times during the $1M Christmas Comp, AND they're both up over $110,000 each...
 
-For once, CUPSEY has a worthy opponent.
+These competitions really serve as a reminder of who's really got it like that
 
-It's like Messi and Cristiano Ronaldo…
+❤ 489 · 🔁 25 · 💬 343 · цитат 22 · просмотров 70651  
+https://x.com/a1lon9/status/2134345222871994635
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 16799  
-https://x.com/a1lon9/status/2134021980261335199
+## 2026-12-19 19:19 UTC · репост
 
-## 2026-12-18 20:24 UTC · ответ
+RT @Pumpfun: New: Bulk import up to 1,000 tracked wallets at once &amp; get alerts when they trade.
 
-@unaboysweb3 next week is gonna be a movie
+More insights, more edge, more winning. On…
 
-❤ 122 · 🔁 6 · 💬 49 · цитат 2 · просмотров 7400  
-https://x.com/a1lon9/status/2134022002164011407
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 9966  
+https://x.com/a1lon9/status/2134367927243878442
+
+## 2026-12-19 19:19 UTC · ответ
+
+@Pumpfun nice!
+
+❤ 39 · 🔁 3 · 💬 12 · цитат 0 · просмотров 4437  
+https://x.com/a1lon9/status/2134367941361828134
+
+## 2026-12-19 19:19 UTC · цитата
+
+Huge point of friction addressed for terminal traders who needed far more insights on the go without needing to manually label every wallet they're tracking! https://t.co/48ukMe5lmL
+
+❤ 253 · 🔁 15 · 💬 142 · цитат 5 · просмотров 33007  
+https://x.com/a1lon9/status/2134368011679326324

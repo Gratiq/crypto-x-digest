@@ -1,42 +1,35 @@
-# @dcfgod — посты за 2026-12-19
+# @dcfgod — посты за 2026-12-20
 
-Всего: 5
+Всего: 4
 
-## 2026-12-18 19:39 UTC · репост
+## 2026-12-19 22:03 UTC · ответ
 
-RT @sjdedic: ETH will be the Zcash of 2027. 
+@andyyy $USDE DAT 👌
 
-written off for years, then all of a sudden the best performing major in the industry.
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 609  
+https://x.com/dcfgod/status/2134409243193479658
 
-❤ 0 · 🔁 54 · 💬 0 · цитат 0 · просмотров 1210  
-https://x.com/dcfgod/status/2134010680940605483
+## 2026-12-19 23:39 UTC · ответ
 
-## 2026-12-18 22:18 UTC · цитата
+@AltcoinSherpa https://t.co/TgVXuo0QEF
 
-Imagine if all you monkeys bought ant puts instead of shorting the perp with leverage
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 229  
+https://x.com/dcfgod/status/2134433378325963105
 
-You’d still get the leverage and when the unlocks do finally hit you wouldn’t be liquidated https://t.co/8Z8aI5kzfd
+## 2026-12-20 01:17 UTC · репост
 
-❤ 45 · 🔁 0 · 💬 8 · цитат 0 · просмотров 5471  
-https://x.com/dcfgod/status/2134050794458829152
+RT @Paymentscan: MILESTONE: @ether_fi card spend passed $1.3B all-time on Thursday.
 
-## 2026-12-18 22:55 UTC · ответ
+$90.8M of it came in the first 17 days of December. ht…
 
-@0xGeeGee Even on rfq? @nickforster
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1093  
+https://x.com/dcfgod/status/2134458178704441736
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 392  
-https://x.com/dcfgod/status/2134060015736824161
+## 2026-12-20 03:56 UTC · репост
 
-## 2026-12-19 01:13 UTC · ответ
+RT @munchPRMR: ATH for both premium &amp; notional on the @dreaming monthly 
 
-@fundstrat Take it to 10% Tommy
+Much higher in 2027 https://t.co/oBdVrhgmZ0
 
-❤ 19 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1119  
-https://x.com/dcfgod/status/2134094797694734775
-
-## 2026-12-19 01:24 UTC · пост
-
-We need a you can see everything but with do kwon
-
-❤ 37 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3266  
-https://x.com/dcfgod/status/2134097575628484938
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 956  
+https://x.com/dcfgod/status/2134498096981926128

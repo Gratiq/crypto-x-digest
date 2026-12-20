@@ -1,17 +1,24 @@
-# @Orangie — посты за 2026-12-19
+# @Orangie — посты за 2026-12-20
 
-Всего: 2
+Всего: 3
 
-## 2026-12-18 11:43 UTC · ответ
+## 2026-12-19 07:39 UTC · ответ
 
-@0xPerth_ @SuperteamGEO motion
+@Clark10x why is their pay different based on where ya live
 
-❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1227  
-https://x.com/orangie/status/2133890950451925126
+❤ 14 · 🔁 0 · 💬 9 · цитат 0 · просмотров 5283  
+https://x.com/orangie/status/2134191920981422230
 
-## 2026-12-19 02:48 UTC · ответ
+## 2026-12-19 10:11 UTC · ответ
 
-@bystevenr 👀
+@levelsio I’m long offices
 
-❤ 12 · 🔁 0 · 💬 1 · цитат 0 · просмотров 919  
-https://x.com/orangie/status/2134118718288626013
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1446  
+https://x.com/orangie/status/2134230029500334272
+
+## 2026-12-20 06:32 UTC · ответ
+
+@OnlyTerp @DiceyObijai imma download Roblox for the first time in years again ig
+
+❤ 5 · 🔁 0 · 💬 3 · цитат 0 · просмотров 723  
+https://x.com/orangie/status/2134537285832204649

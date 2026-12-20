@@ -1,56 +1,49 @@
-# @zeuuss_01 — посты за 2026-12-19
+# @zeuuss_01 — посты за 2026-12-20
 
-Всего: 5
+Всего: 4
 
-## 2026-12-18 13:40 UTC · репост
+## 2026-12-19 14:16 UTC · репост
 
-RT @higgsfield: Seedance 2.6 is live on Higgsfield.
+RT @higgsfield: Introducing Anime Studio.
 
-The most capable video generation model from ByteDance is here.
+Build your anime world: design characters, shape the story, direct each scene.
 
-&gt; High-dynamic action…
+&gt; Up to 45 sec i…
 
-❤ 0 · 🔁 370 · 💬 0 · цитат 0 · просмотров 646  
-https://x.com/zeuuss_01/status/2133920368704573575
+❤ 0 · 🔁 632 · 💬 0 · цитат 0 · просмотров 696  
+https://x.com/zeuuss_01/status/2134291861955076296
 
-## 2026-12-18 19:28 UTC · репост
+## 2026-12-19 14:18 UTC · ответ
 
-RT @adilinthewild: Someone just sent me a ZEPHYR spin-off short drama starring ME.
+@higgsfield Can't wait to build my own anime world 😍
 
-...and it might be the craziest Seedance 2.6 pipeline I…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 849  
+https://x.com/zeuuss_01/status/2134292165350265305
 
-❤ 0 · 🔁 359 · 💬 0 · цитат 0 · просмотров 615  
-https://x.com/zeuuss_01/status/2134007912334786709
+## 2026-12-20 01:47 UTC · репост
 
-## 2026-12-18 21:12 UTC · репост
+RT @higgsfield_ai: This is the most INSANE anime we've created with the Anime Studio.
 
-RT @higgsfield_ai: Arena Zero 2 is our first short film made on Seedance 2.6.
+Here's how we did it: https://t.co/9GyDbNjN5y
 
-We spent 7,314,632 credits across 39,934 generations.
+❤ 0 · 🔁 146 · 💬 0 · цитат 0 · просмотров 476  
+https://x.com/zeuuss_01/status/2134465662047428703
 
-Claud…
+## 2026-12-20 03:56 UTC · цитата
 
-❤ 0 · 🔁 335 · 💬 0 · цитат 0 · просмотров 565  
-https://x.com/zeuuss_01/status/2134034088981844109
+this 3D "how it works" format is a F**CKING GOLDMINE 🤯
 
-## 2026-12-18 21:14 UTC · ответ
-
-@higgsfield_ai Insane work 🤯
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 247  
-https://x.com/zeuuss_01/status/2134034497460932858
-
-## 2026-12-18 22:42 UTC · цитата
-
-1.1B views just by animating how gears work 🤯
-
-→ 1.3M+ subscribers
-→ top short alone: 144M views
-→ 6 shorts over 45M views each
+→ this exact video: 7.4M views
+→ another one: 4M views
+→ simple 3D explainers, no face, no voice actor
 
 GPT-6.3 Astra can now recreate this format with $0 spent on video generation.
 
-people sell courses on this. here's the entire workflow for FREE. https://t.co/5zNyzIWA5i https://t.co/5NYFFsboJa
+get the exact prompts, scripts & 3d files for FREE here: https://t.co/kqTlhafRvy
 
-❤ 33 · 🔁 4 · 💬 0 · цитат 0 · просмотров 3205  
-https://x.com/zeuuss_01/status/2134056825150419168
+people sell courses on this lmao.
+
+go print views before everyone catches on
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 621  
+https://x.com/zeuuss_01/status/2134498128086593813

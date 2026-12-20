@@ -1,0 +1,33 @@
+# @DegenerateNews — посты за 2026-12-20
+
+Всего: 4
+
+## 2026-12-19 07:48 UTC · пост
+
+ICYMI: SIX LINKED WALLETS DEPOSITED 1.93M $HYPE (~$127.53M) INTO @HyperliquidX STAKING AT THE EXACT SAME SECOND - NONE DELEGATED TO A VALIDATOR YET https://t.co/6ecmvnG4Lk
+
+❤ 165 · 🔁 11 · 💬 18 · цитат 4 · просмотров 26158  
+https://x.com/DegenerateNews/status/2134194135414263817
+
+## 2026-12-19 11:24 UTC · пост
+
+NEW: @veloprotocol SUSPENDS CROSS-CHAIN BRIDGE AFTER ~829.2M VELO MOVED WITHOUT AUTHORIZATION FROM A PARTNER'S STELLAR ACCOUNT https://t.co/RO1Ibbro6q
+
+❤ 81 · 🔁 10 · 💬 14 · цитат 4 · просмотров 22919  
+https://x.com/DegenerateNews/status/2134248377638412670
+
+## 2026-12-19 17:42 UTC · пост
+
+📊 NEW: @fomo USERS ARE ~92.4% SHORT ANTHROPIC ($ANT) PERP ON @HyperliquidX - $6.8M SHORT VS $560.4K LONG https://t.co/WwxWZKLbep
+
+❤ 159 · 🔁 14 · 💬 36 · цитат 15 · просмотров 29099  
+https://x.com/DegenerateNews/status/2134343581301174590
+
+## 2026-12-20 01:29 UTC · пост
+
+NEW: PRIVACY PROTOCOL @Zcash ADDS A DRAFT SOFT-FORK PROPOSAL TO ITS ZIPS REPO TO FREEZE SHIELDED POOLS IF ELLIPTIC-CURVE ATTACKS BECOME IMMINENT
+
+NO FREEZE HEIGHT IS SET ON ANY NETWORK, AND WHICH KEYS WOULD SIGN AN ANNOUNCEMENT REMAINS UNRESOLVED https://t.co/1VFionYQ7d
+
+❤ 53 · 🔁 5 · 💬 13 · цитат 1 · просмотров 15692  
+https://x.com/DegenerateNews/status/2134461063496106466

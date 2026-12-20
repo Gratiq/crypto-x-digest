@@ -1,131 +1,272 @@
-# @Theunipcs — посты за 2026-12-19
+# @Theunipcs — посты за 2026-12-20
 
-Всего: 14
+Всего: 22
 
-## 2026-12-18 07:52 UTC · репост
+## 2026-12-19 09:32 UTC · ответ
 
-RT @GeckoTerminal: $USELESS is up 6.9% today following a post from 'Bonk Guy'.
+@seyong 👀👀
 
-The post highlighted how USELESS is breaking out of its dow…
+❤ 43 · 🔁 1 · 💬 22 · цитат 0 · просмотров 3359  
+https://x.com/theunipcs/status/2134220205723435376
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 21062  
-https://x.com/theunipcs/status/2133832870183809212
+## 2026-12-19 09:38 UTC · цитата
 
-## 2026-12-18 07:53 UTC · ответ
+$MARSCOIN remains one of the most asymmetric opportunities in crypto right now
 
-@0xBohr few
+there is literally no other memecoin with this level of narrative confluence:
 
-❤ 65 · 🔁 4 · 💬 17 · цитат 0 · просмотров 4623  
-https://x.com/theunipcs/status/2133832977566302686
+- Elon Musk — the world's richest man
+- @cz_binance — crypto's richest man
+- $SPCX — the world's biggest space company
+- Binance spot + perps listings, alongside several other major CEXs
 
-## 2026-12-18 08:15 UTC · пост
+and that's not even the full picture...
 
-interesting relative strength from ethereum:0xcf0c122c6b73ff809c693db761e7baebe62b6a2e of recent
+MARSCOIN is currently the world's biggest stock-paired meme token, positioning it as the clear leader of arguably the hottest new development in memecoins in YEARS
 
-floki is one of the leading Elon Musk meta memecoins &amp; tends to be incredibly strong in December
+you're looking at a memecoin with multiple powerful narratives converging at once, major CEX distribution and an entirely new category to lead
 
-one to pay attention to this month IMO 👀 https://t.co/y6l4F5CvA2
+$MARSCOIN is still very early here
 
-❤ 444 · 🔁 59 · 💬 97 · цитат 8 · просмотров 57970  
-https://x.com/theunipcs/status/2133838551574032774
+this thing is going to go turbo parabolic when the market catches on
 
-## 2026-12-18 16:20 UTC · репост
+fading this could prove to be an incredibly expensive mistake 👀
 
-RT @0xsift: Relative strength.
+❤ 381 · 🔁 59 · 💬 90 · цитат 7 · просмотров 63103  
+https://x.com/theunipcs/status/2134221898934292829
 
-Over 30 days, eight coins beat #Bitcoin, and seven did so in the past two weeks. BTC itself returned −31.0%…
+## 2026-12-19 12:51 UTC · цитата
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 18148  
-https://x.com/theunipcs/status/2133960662489706911
+it's hard to imagine a scenario in which Robinhood chain doesn't go crazy if $BTC keeps trending up from here
 
-## 2026-12-18 16:20 UTC · ответ
+the RH ecosystem has already outperformed almost everything else on just a relatively small move up
 
-@0xsift 👀👀
+imagine what happens when market momentum really kicks in
 
-❤ 15 · 🔁 0 · 💬 7 · цитат 0 · просмотров 2605  
-https://x.com/theunipcs/status/2133960688255267071
+and within the entire ecosystem, there is simply no stronger play than $PONS
 
-## 2026-12-18 16:21 UTC · репост
+controls 80–90% of Robinhood Chain launchpad market share
 
-RT @skmakeit: 30-day net $USELESS whale accumulation now stands at $2.2M
+already demonstrated it can go from $20M to $900M in just two weeks (a few months ago)
 
-Clear range formed after a vicious downtrend
+did that when it had a considerably smaller market share
 
-Normally you’d ask…
+now imagine what happens with a recovering market, accelerating Robinhood Chain growth, and PONS dominating an even larger share of the ecosystem
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 19100  
-https://x.com/theunipcs/status/2133960893457219701
+seriously, what do you think happens from here?
 
-## 2026-12-18 16:21 UTC · ответ
+SO MUCH HIGHER IMO
 
-@skmakeit interesting
+fading this could end up being a very expensive mistake!
 
-❤ 42 · 🔁 1 · 💬 9 · цитат 0 · просмотров 3281  
-https://x.com/theunipcs/status/2133960918648357209
+❤ 519 · 🔁 65 · 💬 149 · цитат 9 · просмотров 57447  
+https://x.com/theunipcs/status/2134270302884331524
 
-## 2026-12-18 16:24 UTC · ответ
+## 2026-12-19 12:53 UTC · ответ
 
-@Altsteinn 😂😅
+@kungfu_bnb i think i've been following you since last month
 
-❤ 29 · 🔁 0 · 💬 9 · цитат 0 · просмотров 3504  
-https://x.com/theunipcs/status/2133961584464609457
+you just discovered it today 😅
 
-## 2026-12-18 16:26 UTC · репост
+❤ 196 · 🔁 3 · 💬 57 · цитат 0 · просмотров 10036  
+https://x.com/theunipcs/status/2134270830255407309
 
-RT @theunipcs: if i had to bet on JUST ONE memecoin to pull a $DOGE / $PEPE type run from here
+## 2026-12-19 14:28 UTC · ответ
 
-i'd put everything on solana:Dz9mQ9NzkBcCsu…
+@Langerius 😂😅
 
-❤ 0 · 🔁 79 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/theunipcs/status/2133962188725645778
+❤ 12 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2426  
+https://x.com/theunipcs/status/2134294762253631941
 
-## 2026-12-18 16:29 UTC · цитата
+## 2026-12-19 14:28 UTC · ответ
 
-aggressive whale accumulation continues for solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk at these lows
+slowly but surely...
 
-meanwhile, Bitcoin and majors are starting to show signs of an incoming Santa rally 🎅
+$USELESSS once again acting as the fastest horse 👀 https://t.co/mEcdmVWOG5
 
-and if i could only pick ONE memecoin to hold going forward, it is 100% going to https://t.co/5VIFyT8lDe
+❤ 280 · 🔁 45 · 💬 59 · цитат 7 · просмотров 13667  
+https://x.com/theunipcs/status/2134294807715443157
 
-❤ 366 · 🔁 56 · 💬 87 · цитат 4 · просмотров 32819  
-https://x.com/theunipcs/status/2133962854491447450
+## 2026-12-19 14:28 UTC · репост
 
-## 2026-12-18 18:35 UTC · цитата
+RT @theunipcs: slowly but surely...
 
-Santa rally 🎅 https://t.co/IIspyvUTq8
+$USELESSS once again acting as the fastest horse 👀 https://t.co/mEcdmVWOG5
 
-❤ 855 · 🔁 82 · 💬 246 · цитат 24 · просмотров 47823  
-https://x.com/theunipcs/status/2133994509969371400
+❤ 0 · 🔁 45 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2134294896064258197
 
-## 2026-12-18 18:38 UTC · репост
+## 2026-12-19 14:37 UTC · ответ
 
-RT @theunipcs: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is that one memecoin everybody fades every single time
+@ThePumponomics yeh just buy solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk spot and chill for the next 6 - 12 months
 
-yet consistently…
+probably does 10x at the barest minimum
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/theunipcs/status/2133995380387852395
+❤ 204 · 🔁 17 · 💬 23 · цитат 1 · просмотров 9164  
+https://x.com/theunipcs/status/2134297052301386237
 
-## 2026-12-19 04:42 UTC · репост
+## 2026-12-19 15:12 UTC · ответ
 
-RT @zamzmetax: I have a feeling $USELESS is that guy that will do the pepe/bonk run in the next circle what do you think @theunipcs ? Curre…
+@ThePumponomics ❤️‍🔥🫡
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 12056  
-https://x.com/theunipcs/status/2134147360028582129
+❤ 20 · 🔁 0 · 💬 5 · цитат 1 · просмотров 3162  
+https://x.com/theunipcs/status/2134305927708692830
 
-## 2026-12-19 04:48 UTC · цитата
+## 2026-12-19 16:08 UTC · цитата
 
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk continues to look incredibly good here
+many people ask why i'm so confident that solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk will be the next $DOGE / $PEPE type runner
 
-high conviction this is THE next $DOGE / $PEPE type runner of this cycle
+i've published hundreds of posts explaining the various reasons over the years:
 
-just look at what's happening across the board:
+- historical performance
+- whale flows
+- consistently strong volume
+- consistently high mindshare
+- cult-like community
+- easy accessibility across several top CEXs
+- etc
 
-- on-chain flows
-- whale accumulation
-- CEX volumes
-- mindshare
-- https://t.co/RQKsepY2G3 https://t.co/mgBWLKQc1v
+but perhaps one of the biggest reasons is its consistently asymmetric relative strength against $BTC compared to practically every other memecoin in existence
 
-❤ 227 · 🔁 50 · 💬 73 · цитат 6 · просмотров 21695  
-https://x.com/theunipcs/status/2134148727719743879
+don't take my word for it, just look at the attached USELESS vs BTC chart (you can take a look at that of literally every other established memecoin and compare btw!)
+
+it has consistently made new ATHs against Bitcoin over time
+
+in fact, it made several new ATHs against BTC in September, approximately 1.5 YEARS after its launch
+
+and this happened in the middle of a bear market, while practically every other established memecoin from the same era was still downtrending
+
+this is an incredibly rare phenomenon in this space
+
+now it's bouncing again, starting to uptrend against BTC and looking increasingly primed for another parabolic move
+
+you could argue that once is a fluke
+
+you could argue that twice is manipulation
+
+but when something keeps happening over and over again, it's probably time to acknowledge what the market is telling you
+
+this industry isn't lacking memecoins that have reached crazy valuations
+
+many have gone on to reach billions in market cap
+
+the problem is that most go parabolic once and then proceed to downtrend indefinitely
+
+solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk, on the other hand, keeps reversing every downtrend aggressively at the slightest opportunity and consistently making new ATHs vs $BTC
+
+and it's been doing this for almost TWO YEARS now
+
+through some of the worst market conditions imaginable for crypto
+
+now seriously, what do you think happens when the broader market finally catches a meaningful tailwind?
+
+i know i've probably become somewhat of a meme myself because of how long my solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk essays tend to be
+
+but i've genuinely never had this much conviction in a cryptocurrency, perhaps ever
+
+there's simply too much going on here for me to stop talking about it
+
+i have zero doubts that crazy season is coming at some point
+
+and when it does, i think solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is going to surprise an awful lot of people with just how aggressively it moves
+
+fading this could end up being a very expensive decision IMO
+
+❤ 526 · 🔁 84 · 💬 124 · цитат 15 · просмотров 46499  
+https://x.com/theunipcs/status/2134320077293887703
+
+## 2026-12-19 16:52 UTC · ответ
+
+@Langerius higher
+
+❤ 31 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2724  
+https://x.com/theunipcs/status/2134331076894236843
+
+## 2026-12-19 17:11 UTC · ответ
+
+@Divin3Justic3 few
+
+❤ 22 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2757  
+https://x.com/theunipcs/status/2134335782097752238
+
+## 2026-12-19 17:19 UTC · ответ
+
+@Langerius much higher
+
+❤ 61 · 🔁 3 · 💬 11 · цитат 0 · просмотров 3906  
+https://x.com/theunipcs/status/2134337723599102358
+
+## 2026-12-19 17:21 UTC · репост
+
+RT @theunipcs: GOD is cool.
+
+you know?
+
+❤ 0 · 🔁 251 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2134338437427646545
+
+## 2026-12-19 17:30 UTC · репост
+
+RT @lordmuzxn: Dogecoin started as a joke and became a billion-dollar cultural phenomenon.
+
+What if $USELESS is next?
+
+The market has alrea…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 18090  
+https://x.com/theunipcs/status/2134340639026221250
+
+## 2026-12-19 17:30 UTC · ответ
+
+@lordmuzxn yes
+
+❤ 18 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2330  
+https://x.com/theunipcs/status/2134340648795009400
+
+## 2026-12-19 17:31 UTC · репост
+
+RT @beracap: I have built a pretty big bag of solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk - I was waiting for it to flip certain le…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 18825  
+https://x.com/theunipcs/status/2134340949387960553
+
+## 2026-12-19 17:32 UTC · ответ
+
+@beracap ❤️‍🔥🫡🙏
+
+❤ 65 · 🔁 0 · 💬 15 · цитат 1 · просмотров 4003  
+https://x.com/theunipcs/status/2134340990358175799
+
+## 2026-12-19 21:53 UTC · репост
+
+RT @theunipcs: memecoins look like they're gearing up for an explosive short-term rally
+
+i guess we're about to find out if Santa is real 👀
+
+❤ 0 · 🔁 147 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/theunipcs/status/2134406806323486747
+
+## 2026-12-19 21:54 UTC · репост
+
+RT @roroCLB: USELESS in straight beast mode
+
+imagine trying to be funny on twitter hating on unipcs and missing it for the third time
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 17402  
+https://x.com/theunipcs/status/2134407069860343954
+
+## 2026-12-19 21:55 UTC · цитата
+
+@roroCLB yeh
+
+https://t.co/0jWw8ob3BB
+
+❤ 94 · 🔁 5 · 💬 30 · цитат 0 · просмотров 4205  
+https://x.com/theunipcs/status/2134407202219647059
+
+## 2026-12-19 22:02 UTC · репост
+
+RT @RaikageCrypt: $USELESS breakout above 100m resistance!! This breakout is confirmed on the 4H with volume and from here, I expect $USELE…
+
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 17532  
+https://x.com/theunipcs/status/2134409103950897308

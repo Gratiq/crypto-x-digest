@@ -1,112 +1,190 @@
-# @frankdegods — посты за 2026-12-19
+# @frankdegods — посты за 2026-12-20
 
-Всего: 15
+Всего: 25
 
-## 2026-12-18 21:05 UTC · пост
+## 2026-12-19 15:31 UTC · репост
 
-just let it go 😭 https://t.co/wsVRfgBNMk
+RT @0xsmac: https://t.co/zdb4OQUhJs
 
-❤ 244 · 🔁 12 · 💬 47 · цитат 0 · просмотров 26778  
-https://x.com/frankdegods/status/2134032437110055154
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 11678  
+https://x.com/frankdegods/status/2134310771534500280
 
-## 2026-12-18 21:13 UTC · репост
+## 2026-12-19 17:06 UTC · пост
 
-RT @404flipped: theyre actually taking CT out back here guys stop shorting lmfaooooo https://t.co/F4qon2YA7J
+next breakthrough chinese model will be more popular than opus, astra, and neon
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 9416  
-https://x.com/frankdegods/status/2134034387998249186
+❤ 364 · 🔁 11 · 💬 75 · цитат 2 · просмотров 30882  
+https://x.com/frankdegods/status/2134334631352701261
 
-## 2026-12-18 22:30 UTC · пост
+## 2026-12-19 17:08 UTC · репост
 
-china could do the funniest thing pretty soon
+RT @dreaming: Money never sleeps. Neither should markets.
 
-❤ 239 · 🔁 5 · 💬 75 · цитат 1 · просмотров 30162  
-https://x.com/frankdegods/status/2134053640327356630
+Trade $QQQ options 24/7, 365 days a year on Dream. https://t.co/7irjGt1Eu8
 
-## 2026-12-18 22:46 UTC · пост
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 11131  
+https://x.com/frankdegods/status/2134334971791937675
 
-it's still over, i just can't prove it
+## 2026-12-19 17:08 UTC · ответ
 
-❤ 384 · 🔁 12 · 💬 99 · цитат 5 · просмотров 33712  
-https://x.com/frankdegods/status/2134057840746914080
+@dreaming clean
 
-## 2026-12-18 23:00 UTC · пост
+❤ 30 · 🔁 2 · 💬 8 · цитат 0 · просмотров 4148  
+https://x.com/frankdegods/status/2134335012501701005
 
-all these random hacks remind me of the random covid cases popping up until the big one 🤷‍♂️
+## 2026-12-19 17:09 UTC · ответ
 
-❤ 621 · 🔁 28 · 💬 112 · цитат 7 · просмотров 40567  
-https://x.com/frankdegods/status/2134061205086249437
+@kidponga @tradexyz simply a masterclass and a joy to watch
 
-## 2026-12-18 23:24 UTC · репост
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1496  
+https://x.com/frankdegods/status/2134335445089517797
 
-RT @gucciprayers: Fuck yeah bro, For You page. Bitcoin chart to zero, kimchi fit pic, get a job nigga, rasmr clips, viral max pain hypothet…
+## 2026-12-19 17:34 UTC · цитата
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 9352  
-https://x.com/frankdegods/status/2134067214273708155
+what a beautiful metaphor https://t.co/cGiATe6gpO
 
-## 2026-12-18 23:41 UTC · ответ
+❤ 175 · 🔁 3 · 💬 21 · цитат 1 · просмотров 39452  
+https://x.com/frankdegods/status/2134341640970199372
 
-@rectalglizzy nah quite the opposite tbh!
+## 2026-12-19 17:36 UTC · ответ
 
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1884  
-https://x.com/frankdegods/status/2134071652652613759
+@hexumlite motivating 🔥🔥
 
-## 2026-12-19 00:29 UTC · пост
+❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2676  
+https://x.com/frankdegods/status/2134342150632661298
 
-onchain rn reminds me of nft’s post-blur
+## 2026-12-19 17:45 UTC · ответ
 
-don’t know
+@villagebythexyz stat sig correlation when i make tiktoks &amp; markets bottom
 
-❤ 612 · 🔁 13 · 💬 126 · цитат 5 · просмотров 49609  
-https://x.com/frankdegods/status/2134083599477707102
+❤ 23 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2299  
+https://x.com/frankdegods/status/2134344415535620362
 
-## 2026-12-19 00:32 UTC · ответ
+## 2026-12-20 00:34 UTC · пост
 
-@wronguser000 artificial liquidity incentives make it hard to ever play without them again
+nothing more interesting in the world of ai right now than abliterated models
 
-❤ 38 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4678  
-https://x.com/frankdegods/status/2134084332054835434
+everything else is just corposlop
 
-## 2026-12-19 00:48 UTC · пост
+❤ 212 · 🔁 4 · 💬 44 · цитат 1 · просмотров 23548  
+https://x.com/frankdegods/status/2134447203397550349
 
-"why would you put money on your 2nd best idea?"
+## 2026-12-20 00:36 UTC · пост
 
-bro my only idea is nio 😭
+abliterated models made me reinstall openclaw
 
-❤ 275 · 🔁 16 · 💬 68 · цитат 3 · просмотров 23934  
-https://x.com/frankdegods/status/2134088409782354138
+genuinely excited about this shit again
 
-## 2026-12-19 01:04 UTC · ответ
+❤ 247 · 🔁 6 · 💬 65 · цитат 1 · просмотров 32012  
+https://x.com/frankdegods/status/2134447823223439422
 
-@mushmoonz not a bad take
+## 2026-12-20 00:39 UTC · ответ
 
-❤ 31 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3789  
-https://x.com/frankdegods/status/2134092379942740420
+@somewheresy i guess im just used to openclaw maybe need to try hermes
 
-## 2026-12-19 01:47 UTC · ответ
+❤ 15 · 🔁 0 · 💬 6 · цитат 0 · просмотров 2168  
+https://x.com/frankdegods/status/2134448540667826467
 
-@zuqaquz @ComeUpKhan @kimchi1x @changefomo change is my goat 😭
+## 2026-12-20 00:39 UTC · ответ
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1017  
-https://x.com/frankdegods/status/2134103277776073119
+@NowMiri i just been using venice's abliterated large one
 
-## 2026-12-19 01:48 UTC · пост
+❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2029  
+https://x.com/frankdegods/status/2134448689234198893
 
-price up everyone a philosopher
+## 2026-12-20 00:51 UTC · пост
 
-❤ 341 · 🔁 14 · 💬 69 · цитат 2 · просмотров 20187  
-https://x.com/frankdegods/status/2134103460853284989
+worst case if i lose on some trades ill just get my abliterated model to hack some private keys
 
-## 2026-12-19 04:38 UTC · ответ
+❤ 247 · 🔁 4 · 💬 48 · цитат 3 · просмотров 24058  
+https://x.com/frankdegods/status/2134451576844714150
 
-@based16z 2024
+## 2026-12-20 01:07 UTC · ответ
 
-❤ 10 · 🔁 0 · 💬 8 · цитат 0 · просмотров 1566  
-https://x.com/frankdegods/status/2134146450947027232
+@chrisgrx_ give full list!
 
-## 2026-12-19 05:41 UTC · ответ
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1353  
+https://x.com/frankdegods/status/2134455724163948864
 
-@Loopify might? 😭😭 brother
+## 2026-12-20 03:37 UTC · цитата
 
-❤ 18 · 🔁 0 · 💬 7 · цитат 0 · просмотров 1760  
-https://x.com/frankdegods/status/2134162141426925871
+inevitable there will be open weight models by start of 2027 that are on par with Opus 5.5 https://t.co/TVje5hP12I
+
+❤ 110 · 🔁 2 · 💬 34 · цитат 2 · просмотров 14677  
+https://x.com/frankdegods/status/2134493472434610474
+
+## 2026-12-20 03:43 UTC · ответ
+
+@JonahBlake hoping for a hundy roll tbh
+
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1117  
+https://x.com/frankdegods/status/2134494999689810295
+
+## 2026-12-20 03:51 UTC · ответ
+
+@JonahBlake by tomorrow obviously!
+
+❤ 4 · 🔁 0 · 💬 4 · цитат 0 · просмотров 840  
+https://x.com/frankdegods/status/2134496918218936756
+
+## 2026-12-20 04:08 UTC · репост
+
+RT @ErikVoorhees: https://t.co/AJd6y3By3V
+
+❤ 0 · 🔁 70 · 💬 0 · цитат 0 · просмотров 6944  
+https://x.com/frankdegods/status/2134501079668965701
+
+## 2026-12-20 05:03 UTC · репост
+
+RT @richwgalvin: Venice onchain burns imply run-rate revenue of ~$270m (30-day) and ~$300m (7-day) - vs. the $200m Erik posted on 24 Nov. C…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 6924  
+https://x.com/frankdegods/status/2134515031173967928
+
+## 2026-12-20 06:21 UTC · пост
+
+i think gatekeeping intelligence will be a losing effort by the big labs
+
+ai is probably overvalued until it’s mostly free
+
+frontier labs do have value but it’s to serve &amp; protect america, anything beyond that i dont really think theres lasting business value
+
+❤ 118 · 🔁 6 · 💬 28 · цитат 3 · просмотров 11318  
+https://x.com/frankdegods/status/2134534585396715719
+
+## 2026-12-20 06:29 UTC · репост
+
+RT @frankdegods: after all these hacks you should throw out the idea that any of us will ever get access to the true frontier models
+
+❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/frankdegods/status/2134536597949301100
+
+## 2026-12-20 06:32 UTC · репост
+
+RT @frankdegods: worst part of this nuke for my fellow ai bros
+
+in the past you could look forward to new models that would blow minds and…
+
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/frankdegods/status/2134537504275533932
+
+## 2026-12-20 06:38 UTC · ответ
+
+@LacosteTN26 long term it’s kinda nvidia &amp; semis again. a lot can change, but i think venice has a growing moat as the most popular connector between users &amp; uncensored models. one of the few liquid assets that benefits from scary catalysts like the next china model
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 681  
+https://x.com/frankdegods/status/2134539005845016659
+
+## 2026-12-20 06:41 UTC · ответ
+
+@blingmimic i mean this is everyone’s main bull case for ant, but yeah probably def priced in!
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 615  
+https://x.com/frankdegods/status/2134539692469109153
+
+## 2026-12-20 06:57 UTC · репост
+
+RT @frankdegods: @OnlyTerp brother they made regulations months ago saying every new model needs review before being released to the public…
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/frankdegods/status/2134543596636328428

@@ -1,55 +1,55 @@
-# @santiagoroel — посты за 2026-12-19
+# @santiagoroel — посты за 2026-12-20
 
-Всего: 5
+Всего: 6
 
-## 2026-12-18 14:34 UTC · пост
+## 2026-12-19 11:46 UTC · репост
 
-"The issue is not which horse in the race is the most likely winner, but which horse or horses are offering odds that exceed their actual chances of victory. Under this mindset, everything but the odds fades from view. There is no such thing as 'liking' a horse to win a race, only an attractive discrepancy between his chances and his price." - Steven Crist
+RT @vladtenev: I'd like more kids to learn the word shareholder by being one.
 
-❤ 18 · 🔁 3 · 💬 3 · цитат 0 · просмотров 4085  
-https://x.com/santiagoroel/status/2133933882189766841
+❤ 0 · 🔁 453 · 💬 0 · цитат 0 · просмотров 1281  
+https://x.com/santiagoroel/status/2134253924786004406
 
-## 2026-12-18 18:02 UTC · репост
+## 2026-12-19 13:00 UTC · пост
 
-RT @theempirepod: NEW ROUNDUP with @apruden08 on on the race to upgrade crypto
+Buffett leaving very little of his wealth to his kids contradicts how he invested at Berkshire. His whole career was backing great managers with total trust and autonomy. I'm not saying he didn't raise his kids well, I don't know. But if he did, why not give them the $160B to
 
-We cover:
-– AI (not quantum) is the real threat
-– Should we…
+❤ 147 · 🔁 9 · 💬 43 · цитат 4 · просмотров 21200  
+https://x.com/santiagoroel/status/2134272690819092599
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1137  
-https://x.com/santiagoroel/status/2133986335526404315
+## 2026-12-19 13:10 UTC · ответ
 
-## 2026-12-18 21:21 UTC · пост
+Friend: "If I leave all my money to my kids, is that going to ruin their ambition?"
 
-Speed = how fast you move
-Velocity = speed + direction 
+Munger: "Of course it will, but you have to do it anyway."
 
-Tools like AI can give you speed, not necessarily velocity
+Friend: "Why?"
 
-Those with a clear sense of direction, accelerate much faster with it
+Munger: "Because if you don't, they'll hate you."
 
-Age is a state of mind but there’s a prime window right now for people in their mid-20s to 50s that can combine earned experience & judgement with the tech savviness and agility to capture most of the AI benefits
+❤ 14 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1412  
+https://x.com/santiagoroel/status/2134275174321017068
 
-AI without judgement may give you speed but not velocity 
-And accelerating without velocity can make you run in circles
+## 2026-12-19 14:28 UTC · репост
 
-❤ 51 · 🔁 6 · 💬 6 · цитат 1 · просмотров 4522  
-https://x.com/santiagoroel/status/2134036409107218570
+RT @wise_chimp: "The moment insults upset you or praise pleases you, you are still a slave."
 
-## 2026-12-18 21:48 UTC · ответ
+- Marcus Aurelius
 
-@JJVALDES1 es posible 
-Cuando invierto en startups (todo en crypto es parte del startup bucket) tengo muy presente la posibilidad de pérdida total y así construyó mi portafolio 
+❤ 0 · 🔁 107 · 💬 0 · цитат 0 · просмотров 1357  
+https://x.com/santiagoroel/status/2134294893258523130
 
-Saludos
+## 2026-12-19 14:40 UTC · репост
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 59  
-https://x.com/santiagoroel/status/2134043219021463778
+RT @BillyMericano: White privilege, UK, 1979
 
-## 2026-12-18 21:49 UTC · ответ
+Fred Dibnah, a 41-year-old steeplejack, demolished a 245 ft chimney by hand, brick by brick,…
 
-@ProofofBrain_ Anything is possible
+❤ 0 · 🔁 220 · 💬 0 · цитат 0 · просмотров 1374  
+https://x.com/santiagoroel/status/2134297949282980077
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 66  
-https://x.com/santiagoroel/status/2134043282560983094
+## 2026-12-19 16:07 UTC · ответ
+
+@jchervinsky The end of the beginning you mean, right? Right?
+
+❤ 20 · 🔁 0 · 💬 1 · цитат 0 · просмотров 5699  
+https://x.com/santiagoroel/status/2134319816538558711
