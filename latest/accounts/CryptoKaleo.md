@@ -1,67 +1,50 @@
-# @CryptoKaleo — посты за 2026-12-20
+# @CryptoKaleo — посты за 2026-12-21
 
-Всего: 6
+Всего: 5
 
-## 2026-12-19 17:10 UTC · пост
+## 2026-12-20 22:43 UTC · цитата
 
-GOOD MORNING BULLS
+SATOSHI IS ALIVE https://t.co/ib5mxCOvNI
 
-Took a few days off last week to catch up on some stuff irl for the holidays
+❤ 385 · 🔁 4 · 💬 49 · цитат 3 · просмотров 64036  
+https://x.com/CryptoKaleo/status/2134781775016558894
 
-Had to make a comeback before the Santa Rally starts
+## 2026-12-20 23:40 UTC · ответ
 
-You’ve been given a generational opportunity to invest in an industry that will define both the future of cybersecurity and
+@seedphrase Haha sir if I wanted out I’d get out
 
-❤ 138 · 🔁 9 · 💬 43 · цитат 1 · просмотров 21372  
-https://x.com/CryptoKaleo/status/2134335668327211397
+Bags aren’t underwater - accumulated in early July and have stacked more since
 
-## 2026-12-19 17:12 UTC · ответ
+Think the Robinhood Chain narrative is real and willing to be patient for it to play out
 
-@cry_ptolover gm sir
+❤ 19 · 🔁 1 · 💬 6 · цитат 0 · просмотров 5325  
+https://x.com/CryptoKaleo/status/2134796059066966417
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 501  
-https://x.com/CryptoKaleo/status/2134336139997896726
+## 2026-12-20 23:53 UTC · ответ
 
-## 2026-12-19 17:12 UTC · ответ
+@seedphrase Also fwiw the buys have primarily just been a reuse of fomo fees which is what I’ve said from day one on there.
 
-@eric0Xyoung 🤝🤔🐈
+Like anything else could always be wrong on the thesis but still believe in a bull market the chain rips, so have no issue sitting on a high upside bet and being
 
-❤ 2 · 🔁 1 · 💬 2 · цитат 0 · просмотров 576  
-https://x.com/CryptoKaleo/status/2134336187091587315
+❤ 7 · 🔁 1 · 💬 1 · цитат 0 · просмотров 3183  
+https://x.com/CryptoKaleo/status/2134799428359983226
 
-## 2026-12-19 22:51 UTC · цитата
+## 2026-12-21 00:03 UTC · ответ
 
-#Bitcoin / $BTC 
+@FactorOrigin @seedphrase Have had plenty of larger buys that don’t come from ref fees as well lol e.g. $11K on Phantom last week, just the majority of the dots on that chart are from fees.
 
-Believe in the Santa rally. https://t.co/SEX8UjeZbk https://t.co/yWzIctjFMm
+Said I’d put them toward buying, so I have.
 
-❤ 228 · 🔁 6 · 💬 34 · цитат 0 · просмотров 23265  
-https://x.com/CryptoKaleo/status/2134421291491025133
+Find it funny people on this app like to give people who do what they
 
-## 2026-12-19 23:06 UTC · цитата
+❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 449  
+https://x.com/CryptoKaleo/status/2134801774653452610
 
-FYI - Phantom is still basically giving away money with their bonus rewards pool each day.
+## 2026-12-21 00:11 UTC · ответ
 
-From what I’ve seen, it’s directly related to:
+@FactorOrigin @seedphrase Haha maybe so! We’ll see.
 
-- Relative Open Interest (position size x time)
-- Volume
-- Sharing Trade notes on positions
+Either way gl with whatever you’ve been stacking my man, and hope you have a Merry Christmas
 
-Perps are obviously the easiest way to hit higher numbers for higher rewards. The same rewards are open to literally anyone who trades on their platform.
-
-tldr, if you’re actively trading and haven’t tried it yet, you’re leaving money on the table ➡️ https://t.co/oBG0YuPIsC
-
-❤ 41 · 🔁 2 · 💬 13 · цитат 1 · просмотров 16710  
-https://x.com/CryptoKaleo/status/2134425291082575875
-
-## 2026-12-19 23:19 UTC · пост
-
-robinhood:0x7fe995a80075df3dc8ae11a9b82c7fe4202cd87f 
-
-Robinhood Chain szn round 3 is starting but you wouldn’t bullieve it.
-
-Thinking this sends to new all time highs again soon. https://t.co/Imznouy3Kd
-
-❤ 88 · 🔁 9 · 💬 27 · цитат 0 · просмотров 15683  
-https://x.com/CryptoKaleo/status/2134428397505827247
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 410  
+https://x.com/CryptoKaleo/status/2134803943104598325

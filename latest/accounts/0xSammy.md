@@ -1,150 +1,184 @@
-# @0xSammy — посты за 2026-12-20
+# @0xSammy — посты за 2026-12-21
 
-Всего: 19
+Всего: 23
 
-## 2026-12-19 11:37 UTC · ответ
+## 2026-12-20 14:22 UTC · ответ
 
-@andreguettler Yeah lmao
+Despite him investing in a bunch of AI entities included in the article, there’s still a lot of value in here
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 177  
-https://x.com/0xSammy/status/2134251870835159082
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 575  
+https://x.com/0xSammy/status/2134655607948882417
 
-## 2026-12-19 11:38 UTC · ответ
+## 2026-12-20 17:14 UTC · ответ
 
-@rektdiomedes Yeah need those alarm systems and smoke bombs installed
+@AzFlin I was gold miner of the crafting guild back in the day
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 245  
-https://x.com/0xSammy/status/2134252019447742692
+Log in, sell to my buyer, buy tube pick and equipment, repeat
 
-## 2026-12-19 16:51 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 302  
+https://x.com/0xSammy/status/2134699046803534240
 
-@WatcherGuru So it achieved its mission in 16 minutes then spun its wheels for 104?
+## 2026-12-20 20:45 UTC · цитата
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 776  
-https://x.com/0xSammy/status/2134330759909449809
+This would be an absolute god send if Satoshi’s coins move
 
-## 2026-12-19 17:19 UTC · цитата
+Literally zero overhang remaining with a final band aid ripped off and resume upwards trajectory https://t.co/R5QD5UnT3X
 
-If you’re going to read anything this weekend, read this
+❤ 67 · 🔁 0 · 💬 19 · цитат 2 · просмотров 10735  
+https://x.com/0xSammy/status/2134752043705516044
 
-Elad Gil nails the real AI moment: capabilities are compounding exponentially while understanding & adoption stay linear
+## 2026-12-20 21:01 UTC · цитата
 
-This splits the world into the 99% using chatbots, the 1% going AI-native, and the tiny group inside the labs already living in the future
+The largest RWA protocols ethereum:0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3 has nuked 11% today on the recent legal drama 
 
-❤ 58 · 🔁 5 · 💬 15 · цитат 0 · просмотров 7910  
-https://x.com/0xSammy/status/2134337834316165305
+This all follows the sudden death of Nathan Allman (the Ondo founder) in May
 
-## 2026-12-19 18:27 UTC · ответ
+Pretty wild news; a major court ruled against Ondo’s leadership on Friday https://t.co/hMvZ6ZEnfm https://t.co/dnxoohHSfV
 
-@0xslit https://t.co/5VOGfmT0sB
+❤ 34 · 🔁 0 · 💬 6 · цитат 0 · просмотров 6981  
+https://x.com/0xSammy/status/2134756213661282783
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 171  
-https://x.com/0xSammy/status/2134354966588358879
+## 2026-12-20 21:02 UTC · ответ
 
-## 2026-12-19 18:27 UTC · ответ
+@StarPlatinum_ Yeah this and quantum surely the final band aid
 
-@T0kyo_Fresh @useodall TLDR?
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 315  
+https://x.com/0xSammy/status/2134756350198460735
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 171  
-https://x.com/0xSammy/status/2134355036197306512
+## 2026-12-20 21:02 UTC · ответ
 
-## 2026-12-19 20:15 UTC · ответ
+@thegaboeth Bit of both 
 
-@notthreadguy Or an abacus
+Plus enjoying Christmas
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 408  
-https://x.com/0xSammy/status/2134382020801273933
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 286  
+https://x.com/0xSammy/status/2134756458294120697
 
-## 2026-12-19 21:34 UTC · ответ
+## 2026-12-20 21:04 UTC · цитата
 
-@AlexOnchain It’s something you hate, then it becomes habit and you just gulp for the lads
+Not sure why my quote post didn’t work, but here’s more context: https://t.co/dnxoohIq5t
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 562  
-https://x.com/0xSammy/status/2134402024720461900
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 670  
+https://x.com/0xSammy/status/2134756735651078443
 
-## 2026-12-19 21:38 UTC · цитата
+## 2026-12-20 21:05 UTC · ответ
 
-AGI has solved the bain of man’s life. https://t.co/FCgZ9xOv7H https://t.co/MfsTlzsTUZ
+@coinbureau This is actually pretty interesting
 
-❤ 28 · 🔁 3 · 💬 3 · цитат 3 · просмотров 11737  
-https://x.com/0xSammy/status/2134403091051024426
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 534  
+https://x.com/0xSammy/status/2134757025611731401
 
-## 2026-12-19 21:39 UTC · цитата
+## 2026-12-20 21:06 UTC · ответ
 
-@noclipepe Take.
-My.
-Money. https://t.co/nIQwmAoJTu https://t.co/GGL22qeJVg
+@123skely I think CoinBase would shit themselves if he did that
 
-❤ 21 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2612  
-https://x.com/0xSammy/status/2134403312523092296
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 338  
+https://x.com/0xSammy/status/2134757311776461148
 
-## 2026-12-19 21:41 UTC · ответ
+## 2026-12-20 21:06 UTC · ответ
 
-@0x_aster Couldn’t someone just harvest all the encrypted data on the device and decrypt later though? 
+@FF_V12 We can hope 😂
 
-Surely not storing at all is optimal?
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 328  
+https://x.com/0xSammy/status/2134757388909773014
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 399  
-https://x.com/0xSammy/status/2134403677498863950
+## 2026-12-20 21:07 UTC · ответ
 
-## 2026-12-19 22:28 UTC · ответ
+@Legendaryy Good for medical recipients to be informed 
 
-@iMithrandir_ Honestly underrated low hanging fruit
+Bad if they stop consulting professionals 
 
-Pun intended
+Medical professionals using AI is the new superpower, not to be replaced imo
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 194  
-https://x.com/0xSammy/status/2134415607957205120
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
+https://x.com/0xSammy/status/2134757716413575366
 
-## 2026-12-19 22:28 UTC · ответ
+## 2026-12-20 21:08 UTC · репост
 
-@0xWassie 😂
+RT @elonmusk: @BillAckman @X You can still see them when you tap in the post. 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 215  
-https://x.com/0xSammy/status/2134415641469718592
+If you didn’t like this, you really won’t like when take al…
 
-## 2026-12-19 22:29 UTC · ответ
+❤ 0 · 🔁 1417 · 💬 0 · цитат 0 · просмотров 1733  
+https://x.com/0xSammy/status/2134757805731069973
 
-@AryanBundles Yo @DancingEddie_
+## 2026-12-20 21:08 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 340  
-https://x.com/0xSammy/status/2134415834130853951
+@wronguser000 He’s diamond handed for long enough 
 
-## 2026-12-20 01:44 UTC · репост
+Let him take his ps
 
-RT @NeelNanda5: I resigned from Google today. I ran the interpretability team for 3 years. I don’t think the field is on track to solve AI…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 988  
+https://x.com/0xSammy/status/2134757943681724449
 
-❤ 0 · 🔁 15127 · 💬 0 · цитат 0 · просмотров 2319  
-https://x.com/0xSammy/status/2134464947828515050
+## 2026-12-20 21:10 UTC · ответ
 
-## 2026-12-20 01:58 UTC · ответ
+@piovincenzo_ @elonmusk @BillAckman @X I’m kinda digging it
 
-@rektdiomedes Yeah there’ll be some acceleration of medical discoveries 
+Post, then log off and just post without a care for vanity metrics
 
-Stuff like penicillin was a huge step forward for longevity + I suspect we’ll find the next iteration of that, but on steroids (excuse the pun)
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 170  
+https://x.com/0xSammy/status/2134758257726009584
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 176  
-https://x.com/0xSammy/status/2134468342060822818
+## 2026-12-20 21:14 UTC · ответ
 
-## 2026-12-20 01:58 UTC · репост
+@rushicrypto Imagine when the ads are gambling
 
-RT @0xSammy: If you’re going to read anything this weekend, read this
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 386  
+https://x.com/0xSammy/status/2134759358391374292
 
-Elad Gil nails the real AI moment: capabilities are compounding expo…
+## 2026-12-20 22:07 UTC · репост
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2134468515029799334
+RT @btchydra187: People assume Satoshi didn’t give his seed to Adam or some combo of the early contributors, I operate under the assumption…
 
-## 2026-12-20 02:14 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2752  
+https://x.com/0xSammy/status/2134772767803261256
 
-@CDIC_CA I’m sure this is just a coincidence on timing, right?
+## 2026-12-20 22:07 UTC · ответ
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 448  
-https://x.com/0xSammy/status/2134472460275786209
+@VexaWeb3 Savage
 
-## 2026-12-20 05:31 UTC · репост
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 173  
+https://x.com/0xSammy/status/2134772796215476554
 
-RT @ccshark64: 🤣🤣🤣
+## 2026-12-20 22:58 UTC · ответ
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1857  
-https://x.com/0xSammy/status/2134522005814718839
+@coinsletter Decades
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 194  
+https://x.com/0xSammy/status/2134785578264571962
+
+## 2026-12-20 22:58 UTC · ответ
+
+@0xCardiE Probably back and forth to toy with the public
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 185  
+https://x.com/0xSammy/status/2134785632987939279
+
+## 2026-12-20 23:03 UTC · ответ
+
+@Jeremybtc We will al be posting into the abyss and feeling liberated in the process
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 318  
+https://x.com/0xSammy/status/2134786826518839710
+
+## 2026-12-20 23:30 UTC · ответ
+
+@Picolas_Caged You reckon it’ll completely undermine the entire asset?
+
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 356  
+https://x.com/0xSammy/status/2134793590324744209
+
+## 2026-12-21 01:10 UTC · ответ
+
+@DanielFellow @Picolas_Caged I don’t disagree
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 135  
+https://x.com/0xSammy/status/2134818787534799140
+
+## 2026-12-21 02:02 UTC · ответ
+
+@JefferyCrypt Could be savage
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
+https://x.com/0xSammy/status/2134831933607600430

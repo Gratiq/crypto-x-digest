@@ -2,14 +2,40 @@
  {
   "username": "LucaNetz",
   "username_canon": "LucaNetz",
-  "type": "reply",
-  "created_at": "2026-12-19T14:16:42.000Z",
-  "text": "@Mecanic04139975 @PenguJuiceCo Wow this looks epic!",
-  "url": "https://x.com/LucaNetz/status/2134291837972332823",
-  "likes": 10,
-  "retweets": 0,
+  "type": "retweet",
+  "created_at": "2026-12-20T16:25:23.000Z",
+  "text": "RT @treowx: Ripped a few packs today! Like 48 of them haha! \n\nThese are some of my favs. https://t.co/Zhm2nluFXu",
+  "url": "https://x.com/LucaNetz/status/2134686610402988248",
+  "likes": 0,
+  "retweets": 4,
   "replies": 0,
   "quotes": 0,
-  "impressions": 515
+  "impressions": 3672
+ },
+ {
+  "username": "LucaNetz",
+  "username_canon": "LucaNetz",
+  "type": "quote",
+  "created_at": "2026-12-20T16:26:24.000Z",
+  "text": "Happy Birthday @LilPudgys https://t.co/IbTnDHSNvp",
+  "url": "https://x.com/LucaNetz/status/2134686867601658115",
+  "likes": 337,
+  "retweets": 23,
+  "replies": 44,
+  "quotes": 1,
+  "impressions": 8786
+ },
+ {
+  "username": "LucaNetz",
+  "username_canon": "LucaNetz",
+  "type": "quote",
+  "created_at": "2026-12-20T16:30:59.000Z",
+  "text": "Just got mine yesterday. They’re great 🐧 https://t.co/tgT3Qy5kUp",
+  "url": "https://x.com/LucaNetz/status/2134688019860836744",
+  "likes": 172,
+  "retweets": 11,
+  "replies": 17,
+  "quotes": 0,
+  "impressions": 7044
  }
 ]

@@ -1,190 +1,400 @@
-# @frankdegods — посты за 2026-12-20
+# @frankdegods — посты за 2026-12-21
 
-Всего: 25
+Всего: 49
 
-## 2026-12-19 15:31 UTC · репост
+## 2026-12-20 08:04 UTC · репост
 
-RT @0xsmac: https://t.co/zdb4OQUhJs
+RT @datarade: Opensea Revenue:   
 
-❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 11678  
-https://x.com/frankdegods/status/2134310771534500280
+January 2022: $387M 
+November 2023: $1.9M
+December 2026: $0.2M
 
-## 2026-12-19 17:06 UTC · пост
+❤ 0 · 🔁 70 · 💬 0 · цитат 0 · просмотров 12504  
+https://x.com/frankdegods/status/2134560635761614871
 
-next breakthrough chinese model will be more popular than opus, astra, and neon
+## 2026-12-20 13:36 UTC · пост
 
-❤ 364 · 🔁 11 · 💬 75 · цитат 2 · просмотров 30882  
-https://x.com/frankdegods/status/2134334631352701261
+it’s not insane for tech to reach a good enough plateau and have incremental progress
 
-## 2026-12-19 17:08 UTC · репост
+after a while all you really can do with the iphone is better battery + camera
 
-RT @dreaming: Money never sleeps. Neither should markets.
+same for macbooks and desktop computers?
 
-Trade $QQQ options 24/7, 365 days a year on Dream. https://t.co/7irjGt1Eu8
+so the idea that ~opus 5.5 is local maxima is not insane
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 11131  
-https://x.com/frankdegods/status/2134334971791937675
+❤ 238 · 🔁 3 · 💬 66 · цитат 3 · просмотров 33829  
+https://x.com/frankdegods/status/2134643992872501701
 
-## 2026-12-19 17:08 UTC · ответ
+## 2026-12-20 13:40 UTC · пост
 
-@dreaming clean
+openai should open source chatgpt-4o
 
-❤ 30 · 🔁 2 · 💬 8 · цитат 0 · просмотров 4148  
-https://x.com/frankdegods/status/2134335012501701005
+❤ 218 · 🔁 11 · 💬 36 · цитат 5 · просмотров 26025  
+https://x.com/frankdegods/status/2134645178812260409
 
-## 2026-12-19 17:09 UTC · ответ
+## 2026-12-20 13:46 UTC · ответ
 
-@kidponga @tradexyz simply a masterclass and a joy to watch
+@Haikutrading less permabear, more just weighing what the fed does above evrything else
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1496  
-https://x.com/frankdegods/status/2134335445089517797
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1849  
+https://x.com/frankdegods/status/2134646674421408092
 
-## 2026-12-19 17:34 UTC · цитата
+## 2026-12-20 13:47 UTC · ответ
 
-what a beautiful metaphor https://t.co/cGiATe6gpO
+@finitopotatoes yeah but the cybersecurity risk + hacks create a rough ceiling for what’s considered safe, public frontier model?
 
-❤ 175 · 🔁 3 · 💬 21 · цитат 1 · просмотров 39452  
-https://x.com/frankdegods/status/2134341640970199372
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2117  
+https://x.com/frankdegods/status/2134646996246155344
 
-## 2026-12-19 17:36 UTC · ответ
+## 2026-12-20 14:00 UTC · ответ
 
-@hexumlite motivating 🔥🔥
+@WillManidis @grok what's a credence good?
 
-❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2676  
-https://x.com/frankdegods/status/2134342150632661298
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3830  
+https://x.com/frankdegods/status/2134650126669131843
 
-## 2026-12-19 17:45 UTC · ответ
+## 2026-12-20 14:02 UTC · пост
 
-@villagebythexyz stat sig correlation when i make tiktoks &amp; markets bottom
+news? lol
 
-❤ 23 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2299  
-https://x.com/frankdegods/status/2134344415535620362
+❤ 245 · 🔁 1 · 💬 87 · цитат 12 · просмотров 43564  
+https://x.com/frankdegods/status/2134650771358777448
 
-## 2026-12-20 00:34 UTC · пост
+## 2026-12-20 14:24 UTC · пост
 
-nothing more interesting in the world of ai right now than abliterated models
+it's not that the frontier labs are good/evil
 
-everything else is just corposlop
+it's just clear that civilians won't be the core customer for frontier intelligence. 
 
-❤ 212 · 🔁 4 · 💬 44 · цитат 1 · просмотров 23548  
-https://x.com/frankdegods/status/2134447203397550349
+so personally, im just trying to cut back the attention i give their products. they're good... but do the frontier models even have alpha? 
 
-## 2026-12-20 00:36 UTC · пост
+they could help you find alpha... sure. but intrinsically, i don't think the models themselves create edge.
 
-abliterated models made me reinstall openclaw
+the cheap diffusion of intelligence will change the world, much more than the frontier.
 
-genuinely excited about this shit again
+❤ 196 · 🔁 5 · 💬 48 · цитат 1 · просмотров 25422  
+https://x.com/frankdegods/status/2134656128353030539
 
-❤ 247 · 🔁 6 · 💬 65 · цитат 1 · просмотров 32012  
-https://x.com/frankdegods/status/2134447823223439422
+## 2026-12-20 15:08 UTC · репост
 
-## 2026-12-20 00:39 UTC · ответ
+RT @saylor: https://t.co/gEzuYX32mD
 
-@somewheresy i guess im just used to openclaw maybe need to try hermes
+❤ 0 · 🔁 1112 · 💬 0 · цитат 0 · просмотров 9920  
+https://x.com/frankdegods/status/2134667198002032738
 
-❤ 15 · 🔁 0 · 💬 6 · цитат 0 · просмотров 2168  
-https://x.com/frankdegods/status/2134448540667826467
+## 2026-12-20 15:08 UTC · ответ
 
-## 2026-12-20 00:39 UTC · ответ
+@saylor more posts like this please
 
-@NowMiri i just been using venice's abliterated large one
+❤ 249 · 🔁 0 · 💬 10 · цитат 0 · просмотров 16318  
+https://x.com/frankdegods/status/2134667303027667033
 
-❤ 14 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2029  
-https://x.com/frankdegods/status/2134448689234198893
+## 2026-12-20 15:59 UTC · пост
 
-## 2026-12-20 00:51 UTC · пост
+probably my hottest take is that these models are not a source of intelligence 
 
-worst case if i lose on some trades ill just get my abliterated model to hack some private keys
+i want to stop relying on them entirely for intelligent decision making and focus more on treating llms as fiverr employees 
 
-❤ 247 · 🔁 4 · 💬 48 · цитат 3 · просмотров 24058  
-https://x.com/frankdegods/status/2134451576844714150
+think it’s the correct way to treat the tech vs “labs will solve all my problems”
 
-## 2026-12-20 01:07 UTC · ответ
+❤ 896 · 🔁 17 · 💬 116 · цитат 16 · просмотров 63646  
+https://x.com/frankdegods/status/2134680157524722122
 
-@chrisgrx_ give full list!
+## 2026-12-20 16:04 UTC · ответ
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1353  
-https://x.com/frankdegods/status/2134455724163948864
+@osf_rekt its definitely the contrast to this view https://t.co/LcjWBEbetH
 
-## 2026-12-20 03:37 UTC · цитата
+❤ 16 · 🔁 0 · 💬 4 · цитат 0 · просмотров 4278  
+https://x.com/frankdegods/status/2134681297825980470
 
-inevitable there will be open weight models by start of 2027 that are on par with Opus 5.5 https://t.co/TVje5hP12I
+## 2026-12-20 16:23 UTC · пост
 
-❤ 110 · 🔁 2 · 💬 34 · цитат 2 · просмотров 14677  
-https://x.com/frankdegods/status/2134493472434610474
+whats more rare?
 
-## 2026-12-20 03:43 UTC · ответ
+guy who makes good ai code? 
 
-@JonahBlake hoping for a hundy roll tbh
+or guy who makes good ai slop videos?
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1117  
-https://x.com/frankdegods/status/2134494999689810295
+❤ 244 · 🔁 2 · 💬 100 · цитат 5 · просмотров 27829  
+https://x.com/frankdegods/status/2134686200501838214
 
-## 2026-12-20 03:51 UTC · ответ
+## 2026-12-20 17:45 UTC · цитата
 
-@JonahBlake by tomorrow obviously!
+https://t.co/kR7AO9mWGa https://t.co/A03sOtk9z9
 
-❤ 4 · 🔁 0 · 💬 4 · цитат 0 · просмотров 840  
-https://x.com/frankdegods/status/2134496918218936756
+❤ 100 · 🔁 3 · 💬 20 · цитат 0 · просмотров 21457  
+https://x.com/frankdegods/status/2134706786271699247
 
-## 2026-12-20 04:08 UTC · репост
+## 2026-12-20 17:50 UTC · ответ
 
-RT @ErikVoorhees: https://t.co/AJd6y3By3V
+@punk9059 maybe the loudest, idk about best ❤️😂
 
-❤ 0 · 🔁 70 · 💬 0 · цитат 0 · просмотров 6944  
-https://x.com/frankdegods/status/2134501079668965701
+❤ 25 · 🔁 1 · 💬 8 · цитат 0 · просмотров 2596  
+https://x.com/frankdegods/status/2134708015408336931
 
-## 2026-12-20 05:03 UTC · репост
+## 2026-12-20 17:51 UTC · ответ
 
-RT @richwgalvin: Venice onchain burns imply run-rate revenue of ~$270m (30-day) and ~$300m (7-day) - vs. the $200m Erik posted on 24 Nov. C…
+@0xAbstracti no takes. just find i personally rarely use fable.
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 6924  
-https://x.com/frankdegods/status/2134515031173967928
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1276  
+https://x.com/frankdegods/status/2134708312184651960
 
-## 2026-12-20 06:21 UTC · пост
+## 2026-12-20 17:59 UTC · пост
 
-i think gatekeeping intelligence will be a losing effort by the big labs
+its one of these things like maybe im just dumb but what’s more likely:
 
-ai is probably overvalued until it’s mostly free
+your app needs one more feature that only frontier model enables?
 
-frontier labs do have value but it’s to serve &amp; protect america, anything beyond that i dont really think theres lasting business value
+your app needs 100x the marketing?
 
-❤ 118 · 🔁 6 · 💬 28 · цитат 3 · просмотров 11318  
-https://x.com/frankdegods/status/2134534585396715719
+❤ 152 · 🔁 3 · 💬 55 · цитат 3 · просмотров 21866  
+https://x.com/frankdegods/status/2134710181405532351
 
-## 2026-12-20 06:29 UTC · репост
+## 2026-12-20 18:00 UTC · ответ
 
-RT @frankdegods: after all these hacks you should throw out the idea that any of us will ever get access to the true frontier models
+@kv4rl cold take: hypergambling is directly coorelated to monetary policy
 
-❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/frankdegods/status/2134536597949301100
+❤ 42 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3432  
+https://x.com/frankdegods/status/2134710483064070238
 
-## 2026-12-20 06:32 UTC · репост
+## 2026-12-20 18:01 UTC · ответ
 
-RT @frankdegods: worst part of this nuke for my fellow ai bros
+@HansonBirringer real &amp; true
 
-in the past you could look forward to new models that would blow minds and…
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1579  
+https://x.com/frankdegods/status/2134710721334386869
 
-❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/frankdegods/status/2134537504275533932
+## 2026-12-20 18:07 UTC · ответ
 
-## 2026-12-20 06:38 UTC · ответ
+@anildelphi very true
 
-@LacosteTN26 long term it’s kinda nvidia &amp; semis again. a lot can change, but i think venice has a growing moat as the most popular connector between users &amp; uncensored models. one of the few liquid assets that benefits from scary catalysts like the next china model
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1279  
+https://x.com/frankdegods/status/2134712429581853054
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 681  
-https://x.com/frankdegods/status/2134539005845016659
+## 2026-12-20 20:38 UTC · пост
 
-## 2026-12-20 06:41 UTC · ответ
+crypto twitter's strain of autism is uniquely contagious
 
-@blingmimic i mean this is everyone’s main bull case for ant, but yeah probably def priced in!
+❤ 232 · 🔁 6 · 💬 54 · цитат 3 · просмотров 21269  
+https://x.com/frankdegods/status/2134750347533197332
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 615  
-https://x.com/frankdegods/status/2134539692469109153
+## 2026-12-20 21:10 UTC · пост
 
-## 2026-12-20 06:57 UTC · репост
+? https://t.co/YMtJm95Xjb
 
-RT @frankdegods: @OnlyTerp brother they made regulations months ago saying every new model needs review before being released to the public…
+❤ 199 · 🔁 2 · 💬 43 · цитат 2 · просмотров 35929  
+https://x.com/frankdegods/status/2134758415205601539
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1  
-https://x.com/frankdegods/status/2134543596636328428
+## 2026-12-20 21:33 UTC · ответ
+
+@notthreadguy red dead before gta 6 in 2026
+
+brother is lost
+
+❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1628  
+https://x.com/frankdegods/status/2134764149343178805
+
+## 2026-12-20 21:40 UTC · репост
+
+RT @martin_casado: This blog is a good bear case for "RSI":
+
+tl;dr
+- ideas are getting harder to find
+- progress sped up due to increase in…
+
+❤ 0 · 🔁 42 · 💬 0 · цитат 0 · просмотров 10179  
+https://x.com/frankdegods/status/2134765894731530612
+
+## 2026-12-20 21:47 UTC · ответ
+
+@AviSchiffmann yeah. 
+
+the anti ai guys need to wake up and buy a wearable companion that listens to your conversations and texts you throughout the day.
+
+❤ 21 · 🔁 0 · 💬 8 · цитат 0 · просмотров 2073  
+https://x.com/frankdegods/status/2134767620268113968
+
+## 2026-12-20 21:51 UTC · цитата
+
+people inside tech have no idea how fast ai is moving either? https://t.co/dDY06pWAmT
+
+❤ 186 · 🔁 7 · 💬 35 · цитат 1 · просмотров 18573  
+https://x.com/frankdegods/status/2134768590632976523
+
+## 2026-12-20 21:53 UTC · пост
+
+i just know the anthropic chart + leopold essay must be hitting so hard in SF right now because genuinely what are all these tweets
+
+you’d think that material stuff launched this week but it’s literally just more blogs
+
+❤ 111 · 🔁 3 · 💬 21 · цитат 0 · просмотров 20881  
+https://x.com/frankdegods/status/2134769295271858375
+
+## 2026-12-20 22:00 UTC · ответ
+
+@JonahBlake im not even bearish short term i think it makes sense to be long until a frontier chinese model comes out
+
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1480  
+https://x.com/frankdegods/status/2134770967343726661
+
+## 2026-12-20 22:01 UTC · ответ
+
+@GalleonCrypto @blockgraze nah should just stick with claude
+
+but if ur budget is 12k/mo on claude then you can just do that in api credits no?
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1023  
+https://x.com/frankdegods/status/2134771258843595156
+
+## 2026-12-20 22:03 UTC · пост
+
+if ur china you probably wait for ANT 200+ or something before going hiroshima &amp; nagasaki on our economy with open weight models
+
+❤ 291 · 🔁 8 · 💬 24 · цитат 4 · просмотров 31695  
+https://x.com/frankdegods/status/2134771704362611167
+
+## 2026-12-20 22:07 UTC · ответ
+
+@martin_casado yeah but leopold said its going to the moon 🚀
+
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2556  
+https://x.com/frankdegods/status/2134772739013480677
+
+## 2026-12-20 22:09 UTC · ответ
+
+@2kPrio you already know it bro
+
+❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2635  
+https://x.com/frankdegods/status/2134773181659463842
+
+## 2026-12-20 22:12 UTC · цитата
+
+clav has better grasp on bitcoin’s future than this guy https://t.co/5ZuXM7LCcw
+
+❤ 206 · 🔁 0 · 💬 43 · цитат 0 · просмотров 27873  
+https://x.com/frankdegods/status/2134773969311900021
+
+## 2026-12-20 22:16 UTC · ответ
+
+@0xMensa just brutal to watch. its ok adam &amp; the oldheads only real power with btc is threatening to sell, which they wont. so just old &amp; irrelevant. 
+
+saylor seems to be back to leading and that’s fine with me.
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1737  
+https://x.com/frankdegods/status/2134775057792827881
+
+## 2026-12-20 22:21 UTC · ответ
+
+@rosinski_samuel well im thinking like GLM or Kimi first then Deepseek like 1-2 punch but yeah could go either way
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1912  
+https://x.com/frankdegods/status/2134776203890262280
+
+## 2026-12-20 22:54 UTC · пост
+
+if wall street really fucks with leopold's thesis then bottom is already in?
+
+if all the llm's that told everyone to short ANT because of unlocks were correct, then top is already in?
+
+good luck 🤞
+
+❤ 150 · 🔁 0 · 💬 22 · цитат 0 · просмотров 23048  
+https://x.com/frankdegods/status/2134784422683480452
+
+## 2026-12-20 22:56 UTC · ответ
+
+@dametime_tradez adam back is a larp and a chud
+
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1661  
+https://x.com/frankdegods/status/2134784978663940339
+
+## 2026-12-20 23:05 UTC · пост
+
+the leopold method is very tuff. 
+
+he basically says "everything will go up and to the right and there will be no breaks. get positioned or you'll die." for 180 pages straight. 
+
+if enough people agree then you end up having a bull market i guess
+
+❤ 300 · 🔁 10 · 💬 32 · цитат 3 · просмотров 26492  
+https://x.com/frankdegods/status/2134787330317721705
+
+## 2026-12-20 23:08 UTC · ответ
+
+(im long ant &amp; vvv)
+
+❤ 52 · 🔁 2 · 💬 10 · цитат 1 · просмотров 4924  
+https://x.com/frankdegods/status/2134788112807301458
+
+## 2026-12-20 23:17 UTC · ответ
+
+@skiddymb it's not even about the shorts or longs tbh, it's just that the bullcase is quite grandiose and it's hard to invalidate or disprove. all the stuff leopold basically describes.
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1135  
+https://x.com/frankdegods/status/2134790337772290460
+
+## 2026-12-20 23:45 UTC · пост
+
+situational awareness son or commanding heights daughter?
+
+❤ 141 · 🔁 19 · 💬 93 · цитат 0 · просмотров 17445  
+https://x.com/frankdegods/status/2134797404654202961
+
+## 2026-12-20 23:53 UTC · ответ
+
+@retired420 no he is not.
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1335  
+https://x.com/frankdegods/status/2134799432730165254
+
+## 2026-12-21 01:02 UTC · репост
+
+RT @SoskaKyle: "Robust Labor Market" is the TradFi's current version of our crypto "Relative Strength"
+
+https://t.co/Vrdhg3FOeb
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 8657  
+https://x.com/frankdegods/status/2134816724365250680
+
+## 2026-12-21 03:34 UTC · цитата
+
+ok i mean that's pretty cool https://t.co/Po4H6a8X9X
+
+❤ 188 · 🔁 1 · 💬 33 · цитат 0 · просмотров 32368  
+https://x.com/frankdegods/status/2134854980079399300
+
+## 2026-12-21 04:17 UTC · ответ
+
+@architectrade sup lol
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 757  
+https://x.com/frankdegods/status/2134865750317842446
+
+## 2026-12-21 05:11 UTC · пост
+
+problem with shorting ant is your counterparties read leopold’s essay and believes anthropic will use RSI to take over every industry on the planet in a straight line up
+
+❤ 117 · 🔁 4 · 💬 30 · цитат 1 · просмотров 14076  
+https://x.com/frankdegods/status/2134879295722205369
+
+## 2026-12-21 05:12 UTC · пост
+
+i don’t think ive ever caught a bottom in my life
+
+❤ 141 · 🔁 3 · 💬 87 · цитат 3 · просмотров 17385  
+https://x.com/frankdegods/status/2134879597674303711
+
+## 2026-12-21 05:18 UTC · репост
+
+RT @kidponga: Venice is now doing ~$500k a day from credit sales (5% of this is programmatically burned). To put it into perspective, that…
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 6625  
+https://x.com/frankdegods/status/2134881057317269851
+
+## 2026-12-21 05:18 UTC · ответ
+
+@kidponga obviously will ATH the day the next wave of open models come out
+
+❤ 7 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1121  
+https://x.com/frankdegods/status/2134881139496223039

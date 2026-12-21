@@ -1,21 +1,19 @@
-# @QwQiao — посты за 2026-12-20
+# @QwQiao — посты за 2026-12-21
 
 Всего: 2
 
-## 2026-12-19 15:21 UTC · пост
+## 2026-12-20 11:40 UTC · пост
 
-buffett said many years ago that his children will inherit “enough to do anything, not enough to do nothing”.
+i've been instinctively skeptical of dario since day one and i finally figured out why: i had seen him before. he was sbf.
 
-$20m to each child is both reasonable and consistent with the above. sudden wealth syndrome is real — the personal and societal distortion is enormous watching ur net
+- dario and sbf both came out of ea/rationalist world with a highly quantitative background. smart guys who did the ev math and concluded they should
 
-❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3467  
-https://x.com/QwQiao/status/2134308094779761066
+❤ 3623 · 🔁 400 · 💬 157 · цитат 50 · просмотров 180950  
+https://x.com/QwQiao/status/2134614853788528939
 
-## 2026-12-19 15:24 UTC · пост
+## 2026-12-20 12:35 UTC · ответ
 
-buffett said many years ago that his children will inherit “enough to do anything, not enough to do nothing”.
+i walk back on the last line. the diff is not that dario hasn’t got caught, but that he holds a technology orders of mag more powerful than anything sbf had and his blast radius is all of humanity not just his own user base.
 
-$20m to each child is both reasonable and consistent with the above. sudden wealth syndrome is real — the personal and societal distortion is enormous watching ur net
-
-❤ 136 · 🔁 4 · 💬 37 · цитат 4 · просмотров 20807  
-https://x.com/QwQiao/status/2134308978632896517
+❤ 205 · 🔁 3 · 💬 4 · цитат 1 · просмотров 10818  
+https://x.com/QwQiao/status/2134628715380297996

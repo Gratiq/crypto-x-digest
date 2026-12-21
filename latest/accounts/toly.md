@@ -1,473 +1,241 @@
-# @toly — посты за 2026-12-20
+# @toly — посты за 2026-12-21
 
-Всего: 57
+Всего: 31
 
-## 2026-12-19 12:56 UTC · ответ
+## 2026-12-20 11:41 UTC · цитата
 
-@dj_d_sol I haven’t been able to yet prove it’s cleaner then lean
+🤯🤯🤯 https://t.co/Y13UNvQRwy
 
-❤ 19 · 🔁 0 · 💬 6 · цитат 2 · просмотров 5448  
-https://x.com/toly/status/2134271621410222419
+❤ 130 · 🔁 20 · 💬 0 · цитат 7 · просмотров 44716  
+https://x.com/toly/status/2134615209755173063
 
-## 2026-12-19 12:59 UTC · репост
+## 2026-12-20 11:42 UTC · цитата
 
-RT @nykdotdev: Stress-tested Transaction v2 + ML-DSA-44 on live edgenet this morning to find the actual limits.
+🚂🚂🚂 https://t.co/YsIYP2hIF9
 
-A few things I ran into:
--…
+❤ 75 · 🔁 10 · 💬 1 · цитат 2 · просмотров 26993  
+https://x.com/toly/status/2134615336402178403
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 14840  
-https://x.com/toly/status/2134272382441587060
+## 2026-12-20 12:01 UTC · репост
 
-## 2026-12-19 13:04 UTC · ответ
+RT @Kvothe_Web3: Building Rattlesnake with Astra 6.3 Ultra and Fable 5.2 Ultra Code, I’ve noticed something weird. Astra’s faster, but Fabl…
 
-@lvboudre @deanmlittle You can easily be the decider if you can convince validators to take your code instead of or along with Anza’s. 
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 14842  
+https://x.com/toly/status/2134620138725069150
 
-The only way that happens is if your ideas aren’t terrible.  
+## 2026-12-20 12:02 UTC · ответ
 
-Anza and fd and blueshift and mithril earned their reputation by repeatedly shipping code to validators
+Rattle could be faster than rust, Its just the agents suck at performance.  You really need to yell at them to do better.  
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2145  
-https://x.com/toly/status/2134273780570816652
+I think a full client that is AI built that can stay on tip and automatically add SIMDs would be awesome.  
 
-## 2026-12-19 13:17 UTC · пост
+3 human clients split 80% of the stake, N AI clients in different proving systems split the 20%.  And we’ll never have a critical network bug
 
-Zeno’s Task Scheduler: 
-  
-  The rules agents should follow:
+❤ 48 · 🔁 6 · 💬 11 · цитат 3 · просмотров 6627  
+https://x.com/toly/status/2134620564836982865
 
-  1. Estimate every task in agent-hours, and write it down before starting. Anything under about 30 minutes, just do it.
+## 2026-12-20 12:18 UTC · цитата
 
-  2. Bisect anything over about 2 hours:
-     - Half 1 is a real, used simplifying lemma or abstraction that makes the rest easy, never a stub. If there's no natural simplifier, Half 1 is instead the
-       riskiest piece, as a spike that lands as a real lemma.
-     - Half 2 is the rest.
+🚂🚂🚂 https://t.co/Lg4Xh9z0sz
 
-  3. Half 1 lands first: pushed the moment it passes the checks, before touching Half 2.
+❤ 331 · 🔁 31 · 💬 37 · цитат 4 · просмотров 24797  
+https://x.com/toly/status/2134624364968706142
 
-  4. Recurse:
-     - re-estimate Half 2 once Half 1 is on main, and bisect it again if it's still big;
-     - if Half 1 overruns, bisect Half 1.
+## 2026-12-20 13:03 UTC · ответ
 
-  5. Checkpoints, not cancellation: at each budget boundary, the agent's own watchdog pushes whatever is green and re-estimates. Nothing is discarded.
+@0xdoug That’s a v2 issue
 
-  6. A log, ZTS.md, in each repo: each task, the first estimate, the split, actual time and lines per half, and the re-estimate after Half 1. That gives a predicted-versus-actual record, seeded with today's calibration: about 2x low for new frameworks, about 0.5–1x for threading an existing pattern.
+❤ 18 · 🔁 1 · 💬 1 · цитат 0 · просмотров 3343  
+https://x.com/toly/status/2134635681154789537
 
-❤ 90 · 🔁 7 · 💬 34 · цитат 3 · просмотров 34122  
-https://x.com/toly/status/2134276855868084713
+## 2026-12-20 13:05 UTC · ответ
 
-## 2026-12-19 13:27 UTC · ответ
+@Kvothe_Web3 A ton if it’s machine proven; the audit surface becomes the declaration and the implementation and the proofs are basically the sudoku inbetween.  
 
-@lvboudre @deanmlittle Then you you can build totally externally directly to devs without waiting for the client teams at all.
+Two separate provers are unlikely to make the same mistake.
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2075  
-https://x.com/toly/status/2134279374736437550
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2369  
+https://x.com/toly/status/2134636258462978395
 
-## 2026-12-19 13:29 UTC · ответ
+## 2026-12-20 13:21 UTC · ответ
 
-@lvboudre @deanmlittle What’s the actual blocker? Is there a gh issue somewhere? Or are you just venting?
+Actual wealth that lifts people out of poverty comes form entrepreneurship. 
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2101  
-https://x.com/toly/status/2134279902870618117
+If they wanted to feed the poor they should have invested for the last 20 years into improving crop yields and shipping, so today there would be more additional food to ship at a lower cost around the world.  
 
-## 2026-12-19 13:31 UTC · пост
+That takes risk, and its hard af.  19/20 of those efforts will fail. There is nothing to celebrate with buffets kids avoiding the risk of failure.
 
-🤖🤖🤖
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2244  
+https://x.com/toly/status/2134640272898408901
 
-❤ 355 · 🔁 30 · 💬 8 · цитат 23 · просмотров 66115  
-https://x.com/toly/status/2134280481512562726
+## 2026-12-20 13:24 UTC · репост
 
-## 2026-12-19 13:34 UTC · ответ
+RT @boldleonidas: https://t.co/GeS9viJ1by
 
-@lvboudre @deanmlittle Because high tps writes are hard, so it’s the highest priority problem that gets solved first and constrains everything else.  It’s 2000x more important to get writes right and as efficient as possible then reads.
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 14686  
+https://x.com/toly/status/2134641177785978984
 
-❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2033  
-https://x.com/toly/status/2134281321174511832
+## 2026-12-20 13:32 UTC · репост
 
-## 2026-12-19 13:37 UTC · ответ
+RT @bndrw88: We just killed Blender.
 
-@lvboudre @deanmlittle That’s an opportunity for you to solve it.  You can re index the data in the perfect way you think devs need it and sell it to them.
+Meet Bob. A 1.35mb 3D engine for Agents that's faster than Blender and Sculta at scripted modeling.…
 
-❤ 2 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2118  
-https://x.com/toly/status/2134281932615852163
+❤ 0 · 🔁 622 · 💬 0 · цитат 0 · просмотров 15518  
+https://x.com/toly/status/2134643099922202736
 
-## 2026-12-19 13:44 UTC · репост
+## 2026-12-20 14:30 UTC · репост
 
-RT @nykdotdev: spent a few days on solana edgenet testing post-quantum txs. 2 ML-DSA-44 signers fit in 8 kB, 3 don't (11,495 B). air-gapped…
+RT @0xSrMessi: I built a programming language for Solana with Astra 6.3 in just over 30 hours.
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 13411  
-https://x.com/toly/status/2134283813438243068
+It outperformed all nine competing implemen…
 
-## 2026-12-19 13:45 UTC · репост
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 14410  
+https://x.com/toly/status/2134657789364736439
 
-RT @fede_intern: Rattle by Anthropic is very similar to Concrete but I still believe Concrete is superior. I will try to finish Concrete as…
+## 2026-12-20 14:31 UTC · цитата
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 14375  
-https://x.com/toly/status/2134283863576973640
+🚂🚂🚂 https://t.co/GSB0yqmrwA
 
-## 2026-12-19 13:51 UTC · репост
+❤ 121 · 🔁 17 · 💬 2 · цитат 3 · просмотров 48894  
+https://x.com/toly/status/2134657838454817198
 
-RT @nykdotdev: Moved a full Solana wallet to post-quantum keys in one transaction on edgenet.
+## 2026-12-20 14:31 UTC · цитата
 
-1 SOL, an SPL token and a Token-2022 token w…
+Build more data centers https://t.co/y0J1Vlix8h
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 14727  
-https://x.com/toly/status/2134285470616215591
+❤ 263 · 🔁 10 · 💬 3 · цитат 7 · просмотров 58798  
+https://x.com/toly/status/2134658014686949519
 
-## 2026-12-19 13:51 UTC · ответ
+## 2026-12-20 16:19 UTC · репост
 
-@nykdotdev If it compressed we’d be in trouble
+RT @nykdotdev: Checked all 75 Solana protocols, wallets, and SDKs tracked on the Solana PQ Readiness Index today.
 
-❤ 12 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3211  
-https://x.com/toly/status/2134285540145164364
+Scoreboard status:
+- 0 o…
 
-## 2026-12-19 14:25 UTC · репост
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 14121  
+https://x.com/toly/status/2134685175359606844
 
-RT @nykdotdev: Ran a second round of live Transaction v2 + ML-DSA-44 tests on Solana edgenet (SPL Token, Token-2022, Durable Nonces, cross-…
+## 2026-12-20 16:20 UTC · ответ
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 14759  
-https://x.com/toly/status/2134294017538150705
+@nykdotdev 🐐🐐🐐
 
-## 2026-12-19 14:26 UTC · ответ
+❤ 26 · 🔁 2 · 💬 4 · цитат 3 · просмотров 3586  
+https://x.com/toly/status/2134685334420275365
 
-@nykdotdev Everything will be a pda eventually
+## 2026-12-20 16:22 UTC · цитата
 
-❤ 12 · 🔁 2 · 💬 5 · цитат 1 · просмотров 3017  
-https://x.com/toly/status/2134294372414095824
+Idea guy century https://t.co/9TCtiXbfn9
 
-## 2026-12-19 14:35 UTC · ответ
+❤ 321 · 🔁 13 · 💬 4 · цитат 6 · просмотров 65968  
+https://x.com/toly/status/2134685968573833556
 
-@alexandr_wang 👑👑👑
+## 2026-12-20 16:24 UTC · цитата
 
-❤ 6 · 🔁 0 · 💬 5 · цитат 1 · просмотров 3022  
-https://x.com/toly/status/2134296475517804682
+Build more data centers https://t.co/VKDzRlSdz2
 
-## 2026-12-19 14:55 UTC · цитата
+❤ 101 · 🔁 5 · 💬 2 · цитат 6 · просмотров 20024  
+https://x.com/toly/status/2134686390768242913
 
-Rumor has it that quantum transactions can only go up https://t.co/MZlpcA1aqc
+## 2026-12-20 16:26 UTC · ответ
 
-❤ 210 · 🔁 18 · 💬 56 · цитат 10 · просмотров 32450  
-https://x.com/toly/status/2134301684398690360
+@cavemanloverboy U can decrease priority without any simd
 
-## 2026-12-19 15:20 UTC · пост
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2730  
+https://x.com/toly/status/2134687008224379237
 
-Antt is pretty cool but so far hasn’t been able to deslopify proofs any better than lean.  There might be an opportunity to basically write your own language in antt, but I think if it works you can basically rewrite the same thing in lean.  🦀🦀🦀
+## 2026-12-20 16:27 UTC · ответ
 
-❤ 196 · 🔁 21 · 💬 47 · цитат 5 · просмотров 49856  
-https://x.com/toly/status/2134307968816738306
+@SolanaCompass Schedulers will pack the most profitable blocks.  The base fee doesn’t need to reflect the labor theory of value.
 
-## 2026-12-19 15:22 UTC · цитата
+❤ 19 · 🔁 2 · 💬 6 · цитат 0 · просмотров 3298  
+https://x.com/toly/status/2134687149106909678
 
-Look at what they’ve done to my little embedded system https://t.co/6TkTn7vIzt
+## 2026-12-20 17:23 UTC · репост
 
-❤ 117 · 🔁 8 · 💬 34 · цитат 0 · просмотров 36499  
-https://x.com/toly/status/2134308401979310417
+RT @0xSrMessi: AI is amazing. 
 
-## 2026-12-19 15:23 UTC · ответ
+I can dedicate myself full-time to a digital wallet, a new programming language, PQ txs on Solana, a MOBA t…
 
-@LuvMyScotchNeat Your business is gonna be S. O. L. While the bank investigates and you wont be able to make payroll.
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 13993  
+https://x.com/toly/status/2134701203200364759
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2089  
-https://x.com/toly/status/2134308674789409046
+## 2026-12-20 17:34 UTC · цитата
 
-## 2026-12-19 17:37 UTC · ответ
+Open dump all your Claude traces somewhere so OSS models can train on them. https://t.co/wTPSxtrVRp
 
-@nykdotdev Yea.  Jacob will need to yell at them.  I think we should only do it for vector addresses though. So machines can use the dumb addresses for perf.
+❤ 196 · 🔁 11 · 💬 3 · цитат 5 · просмотров 37893  
+https://x.com/toly/status/2134704076453744806
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2028  
-https://x.com/toly/status/2134342394648912181
+## 2026-12-20 17:41 UTC · репост
 
-## 2026-12-19 18:32 UTC · репост
+RT @superalesha: I put a neural net INSIDE a font! Yes, this is a real .otf file, it analyzes movie reviews as you type and when you type =…
 
-RT @nykdotdev: Compared post-quantum Solana today (Devnet 4.5.0 TxV1 + Blueshift SBPF ML-DSA-44) vs native TxV2 tomorrow (Edgenet 5.0.0-alp…
+❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 13817  
+https://x.com/toly/status/2134705734608937379
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11967  
-https://x.com/toly/status/2134356274116702643
+## 2026-12-20 17:41 UTC · ответ
 
-## 2026-12-19 18:33 UTC · репост
+@superalesha Doom in postscript?
 
-RT @nykdotdev: Every wallet, explorer, and indexer reading tx.transaction.signatures[0] as the transaction ID breaks on Solana TxV2.
+❤ 20 · 🔁 1 · 💬 5 · цитат 0 · просмотров 2991  
+https://x.com/toly/status/2134705874790932486
 
-Testi…
+## 2026-12-20 18:33 UTC · цитата
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 11996  
-https://x.com/toly/status/2134356342131601465
+🚂🚂🚂 https://t.co/4t2prd2ybz
 
-## 2026-12-19 18:34 UTC · репост
+❤ 62 · 🔁 6 · 💬 0 · цитат 4 · просмотров 23117  
+https://x.com/toly/status/2134718751862145501
 
-RT @nykdotdev: Spent Saturday stress-testing TxV2 and ML-DSA-44 on live edgenet, then turned the findings into an open-source migration CLI…
+## 2026-12-20 18:36 UTC · цитата
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11565  
-https://x.com/toly/status/2134356637020463527
+🤯🤯🤯 https://t.co/88D8OfJYUi
 
-## 2026-12-19 18:34 UTC · репост
+❤ 73 · 🔁 6 · 💬 2 · цитат 2 · просмотров 30245  
+https://x.com/toly/status/2134719670318235652
 
-RT @callum_codes: Try v2 and 8kb transactions today!
+## 2026-12-20 22:20 UTC · цитата
 
-`pnpm add @solana/kit@experimental`
+🚂🚂🚂 https://t.co/D8023KIhwU
 
-Point it at https://t.co/0MxdmNmvOO
+❤ 57 · 🔁 10 · 💬 1 · цитат 3 · просмотров 21731  
+https://x.com/toly/status/2134775922364645769
 
-Check this…
+## 2026-12-21 01:25 UTC · репост
 
-❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 12139  
-https://x.com/toly/status/2134356700400632004
+RT @Kvothe_Web3: 12 hours into our live research on Rattlesnake.
 
-## 2026-12-19 18:35 UTC · цитата
+One of our most interesting findings so far came from analyzing 3.78 mill…
 
-We are proving everything with every prover https://t.co/4i6whM6t22 https://t.co/FrTKEfTjef
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 9732  
+https://x.com/toly/status/2134822531215585564
 
-❤ 131 · 🔁 23 · 💬 2 · цитат 9 · просмотров 26316  
-https://x.com/toly/status/2134356907267907811
+## 2026-12-21 01:26 UTC · цитата
 
-## 2026-12-19 18:35 UTC · цитата
+🚂🚂🚂 https://t.co/TrakziL3PC
 
-💯💯💯 https://t.co/7LLnviyeGM
+❤ 47 · 🔁 5 · 💬 2 · цитат 0 · просмотров 21998  
+https://x.com/toly/status/2134822699168149622
 
-❤ 121 · 🔁 5 · 💬 1 · цитат 1 · просмотров 38051  
-https://x.com/toly/status/2134356993678946566
+## 2026-12-21 01:26 UTC · цитата
 
-## 2026-12-19 18:35 UTC · цитата
+🚂🚂🚂 https://t.co/SQHxKXkOmB
 
-💯💯💯 https://t.co/pICYkSVeXj
+❤ 82 · 🔁 4 · 💬 0 · цитат 0 · просмотров 34244  
+https://x.com/toly/status/2134822814817665101
 
-❤ 119 · 🔁 6 · 💬 2 · цитат 2 · просмотров 32797  
-https://x.com/toly/status/2134357051606475049
+## 2026-12-21 02:22 UTC · цитата
 
-## 2026-12-19 18:47 UTC · репост
+😂👑🐐 https://t.co/LMw1fBMbsQ
 
-RT @Leo_Elory: I asked Astra 6.3 to build me a downhill snowboarding game
+❤ 240 · 🔁 46 · 💬 3 · цитат 16 · просмотров 32586  
+https://x.com/toly/status/2134836821217669425
 
-12 hours of work
+## 2026-12-21 02:23 UTC · ответ
 
-No game engine just code
+@0xSrMessi Don’t trust any prs, clean room locally with your clanker. I tell it to assume all subs are dprk
 
-Runs in the browser…
-
-❤ 0 · 🔁 304 · 💬 0 · цитат 0 · просмотров 13251  
-https://x.com/toly/status/2134360111196110862
-
-## 2026-12-20 00:23 UTC · репост
-
-RT @nykdotdev: Ran wave 13 of the post-quantum tests on Solana edgenet (5.0.0-alpha.2). 48/48 txs confirmed
-
-1 ML-DSA-44 signer fits 62 uni…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 9943  
-https://x.com/toly/status/2134444659762250014
-
-## 2026-12-20 00:24 UTC · цитата
-
-👑👑👑 https://t.co/rysiCKJbUf
-
-❤ 51 · 🔁 6 · 💬 1 · цитат 0 · просмотров 26499  
-https://x.com/toly/status/2134444865492865402
-
-## 2026-12-20 02:15 UTC · ответ
-
-Rattle is amazing! Keep shipping!  It would be awesome to see antt lifted into native rust once you guys nail everything down.
-
-I’ve been on quest to figure out how to get the models to generate a smart contract I could trust.  It’s been pretty hard to even specify what that means to Claude to the point that it could answer it, assuming it makes no mistakes.  
-
-What i’ve gotten to is telling Claude to control my wallet, and only sign transactions and put funds at risk where it can formally verify that there is no smart contract risk.  Telling the agent, hey build this thing make no mistakes, just doesn’t quite work yet.  So the wallet agent files a bunch of issues, and the dev agent fixes them.
-
-So this adversarial QA process nets out to something that i cant find any bugs in, but i can’t trust the output because its 500k lines of lean proofs that are very very dumb.  Implementation is ~10k, so it’s actually pretty amazing what it can accomplish.
-
-I am trying to now get it to minimize the audit surface of the implementation + proofs.  So small set of declarations that tell the wallet it’s safe + impl, and the pile of machine check proofs that a human never has to look at.
-
-❤ 13 · 🔁 0 · 💬 4 · цитат 2 · просмотров 2043  
-https://x.com/toly/status/2134472816607346807
-
-## 2026-12-20 02:19 UTC · репост
-
-RT @dreamsin_3d: top temporal scientists have created the fastest svm ever designed by a factor of 3 
-
-more cus per block
-more cus per tran…
-
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 9200  
-https://x.com/toly/status/2134473709239107821
-
-## 2026-12-20 02:21 UTC · репост
-
-RT @josephdelong: https://t.co/acEUep7y93
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 9085  
-https://x.com/toly/status/2134474183237304763
-
-## 2026-12-20 02:25 UTC · репост
-
-RT @Kvothe_Web3: I’m taking my time with rattlesnake because there’s a question I want to answer before shipping a product.
-
-Can we use Rat…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 9102  
-https://x.com/toly/status/2134475311383457851
-
-## 2026-12-20 02:26 UTC · цитата
-
-Build more data centers https://t.co/IEr9Yk8nzD
-
-❤ 338 · 🔁 19 · 💬 57 · цитат 8 · просмотров 33224  
-https://x.com/toly/status/2134475554342715795
-
-## 2026-12-20 02:27 UTC · репост
-
-RT @MidTermDev: More so bullish on the product than the programming language. duh.
-
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 8930  
-https://x.com/toly/status/2134475836967518297
-
-## 2026-12-20 02:30 UTC · репост
-
-RT @lux8net: Tested Solana v2 txs on edgenet with @solana/kit experimental: a post-quantum ML-DSA-44 + Ed25519 signed tx (4 KB) confirmed i…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 8475  
-https://x.com/toly/status/2134476570714902664
-
-## 2026-12-20 02:31 UTC · репост
-
-RT @nykdotdev: Ran a bounded live burst and wire-ceiling test on Solana Edgenet (5.0.0-alpha.2). Two numbers stood out for post-quantum TxV…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 9109  
-https://x.com/toly/status/2134476667431301238
-
-## 2026-12-20 02:32 UTC · ответ
-
-@udiWertheimer Because they want to have the state mandate this for everyone, including oss
-
-❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1954  
-https://x.com/toly/status/2134476887506452892
-
-## 2026-12-20 02:36 UTC · цитата
-
-🤯🤯🤯 https://t.co/ssOw4njc08
-
-❤ 111 · 🔁 20 · 💬 1 · цитат 4 · просмотров 26393  
-https://x.com/toly/status/2134478013551329327
-
-## 2026-12-20 02:47 UTC · репост
-
-RT @nykdotdev: Built and deployed a FIPS 204 ML-DSA-44 verifier inside an SBPF v3 smart contract live on Solana Edgenet (5.0.0-alpha.2) to…
-
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 8501  
-https://x.com/toly/status/2134480819255451648
-
-## 2026-12-20 02:48 UTC · репост
-
-RT @subhdotsol: moved 10 sol on @solana devnet using a post quantum signature.
-
-the vault has no private key. instead, our program verifies…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 8992  
-https://x.com/toly/status/2134481019613118849
-
-## 2026-12-20 02:52 UTC · цитата
-
-🚂🚂🚂 https://t.co/a1v5j64viO
-
-❤ 45 · 🔁 9 · 💬 1 · цитат 1 · просмотров 17232  
-https://x.com/toly/status/2134482091735908356
-
-## 2026-12-20 02:53 UTC · репост
-
-RT @0xSrMessi: Been testing TxV2 on Solana's post quantum Edgenet today.
-
-Got two independent ML-DSA-44 signers into a single transaction.…
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 7904  
-https://x.com/toly/status/2134482202453016654
-
-## 2026-12-20 02:53 UTC · репост
-
-RT @abhineet_baghel: rewrote my old rust solana arb bot in pinocchio and rattle - 
-
-router cost for a 2-leg arb:
-Rust - 9,686 CU
-Rattle - 6…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 8804  
-https://x.com/toly/status/2134482292097909178
-
-## 2026-12-20 02:58 UTC · цитата
-
-A 3 year old with a handful of sand could rek this thing in 15 seconds https://t.co/jGRgtsalBr
-
-❤ 134 · 🔁 3 · 💬 3 · цитат 0 · просмотров 37001  
-https://x.com/toly/status/2134483469875269723
-
-## 2026-12-20 03:26 UTC · цитата
-
-🚂🚂🚂 https://t.co/1NvKGfH2j7
-
-❤ 84 · 🔁 7 · 💬 1 · цитат 3 · просмотров 8710  
-https://x.com/toly/status/2134490486618702066
-
-## 2026-12-20 03:44 UTC · ответ
-
-@andrewfenton @mattyryze It’s really a crazy coincidence that his kids happen to be the most qualified altruists on the planet. https://t.co/XUE1AtlYEt
-
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1394  
-https://x.com/toly/status/2134495049459396729
-
-## 2026-12-20 04:24 UTC · репост
-
-RT @nykdotdev: On live Edgenet PQ (`apfitzge/agave` 5.0.0-alpha.2), it takes 0.041 SOL to starve 86.9% of a Solana block's compute.
-
-4,138…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 8772  
-https://x.com/toly/status/2134505293363188109
-
-## 2026-12-20 04:27 UTC · ответ
-
-@andrewfenton @mattyryze He didn’t hire them to earn it, because they would obviously be bad at it.  He hired them to give it away, because any idiot will do.  
-
-The wealth isn’t the dollars or the shares.  It’s the actual goods and services produced by labor at a profit.  That’s the hard part.
-
-❤ 5 · 🔁 0 · 💬 1 · цитат 1 · просмотров 3545  
-https://x.com/toly/status/2134505857652244599
-
-## 2026-12-20 04:27 UTC · цитата
-
-@mattyryze @andrewfenton https://t.co/kVCPBLy0Z2 https://t.co/5KlW49YIbD
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1164  
-https://x.com/toly/status/2134505956411363675
-
-## 2026-12-20 04:35 UTC · цитата
-
-Recursively maximize shareholder value https://t.co/fyuNAJ41X6
-
-❤ 66 · 🔁 3 · 💬 15 · цитат 0 · просмотров 16100  
-https://x.com/toly/status/2134508006012539117
-
-## 2026-12-20 04:36 UTC · ответ
-
-@santiagoroel He didn’t hire his kids to earn it because they would obviously be bad at it, he hired them to give it away because any idiot can give money away.
-
-❤ 14 · 🔁 1 · 💬 6 · цитат 1 · просмотров 2142  
-https://x.com/toly/status/2134508181250531458
-
-## 2026-12-20 04:43 UTC · ответ
-
-lol.  It’s incredible that the most effective charity people just happened to be his kids.  What an incredible coincidence.  Like the odds of LeBron and Bronny playing on the lakers.  
-
-He didn’t hire them to earn it because they would be bad at it, he hired them to give it away because any idiot can give money away.
-
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1230  
-https://x.com/toly/status/2134509904480346574
-
-## 2026-12-20 04:52 UTC · ответ
-
-@sujayakar314 @bertcmiller Claude is pretty good at getting the intent of what I want from a users perspective, if we kind of go through the Socratic method/20 questions.  Especially if a similar product already exists, you can get it to make the implementation pretty close to right.
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1132  
-https://x.com/toly/status/2134512169341600188
-
-## 2026-12-20 05:03 UTC · ответ
-
-@andrewfenton @mattyryze I am not that cynical in real life.  Entrepreneurship is what gives us any chance to make the world richer, and 19/20 fail at it.  So even if his kids totally spend it on the wrong things it’s mostly a wash and not a big deal.
-
-❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3339  
-https://x.com/toly/status/2134514915855810859
+❤ 34 · 🔁 3 · 💬 10 · цитат 2 · просмотров 4017  
+https://x.com/toly/status/2134837031872475191

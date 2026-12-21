@@ -1,19 +1,10 @@
-# @andrewtalksdefi — посты за 2026-12-20
+# @andrewtalksdefi — посты за 2026-12-21
 
-Всего: 2
+Всего: 1
 
-## 2026-12-19 07:46 UTC · репост
+## 2026-12-20 08:29 UTC · ответ
 
-RT @andrewtalksdefi: Excited to explore what's next for exchanges as part of #LBankMutuals.
+@MrPraetorian @AlphaX_DEX Gm Jimmy, have a great day
 
-The program is backed by a $1M Creator Fund an…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/andrewtalksdefi/status/2134193674770907184
-
-## 2026-12-19 07:46 UTC · ответ
-
-@Lhzzr Gm Lhzr
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 25  
-https://x.com/andrewtalksdefi/status/2134193750670762493
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
+https://x.com/andrewtalksdefi/status/2134566807306457377

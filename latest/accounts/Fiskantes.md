@@ -1,79 +1,149 @@
-# @Fiskantes — посты за 2026-12-20
+# @Fiskantes — посты за 2026-12-21
 
-Всего: 10
+Всего: 18
 
-## 2026-12-19 07:57 UTC · репост
+## 2026-12-20 07:48 UTC · ответ
 
-RT @ASvanevik: if FTX had held onto its Anthropic shares, it would have been worth $69 BILLION today.
+@0xG00gly That's my point 1)
 
-even the VCs who invested at the top…
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 438  
+https://x.com/Fiskantes/status/2134556542485836157
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 607  
-https://x.com/Fiskantes/status/2134196444558930367
+## 2026-12-20 07:50 UTC · ответ
 
-## 2026-12-19 21:57 UTC · цитата
+@neildecrypt @goodalexander Ironic is it
 
-Finally a real tangible value unlock from AI https://t.co/vEdl2RvMVL
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 99  
+https://x.com/Fiskantes/status/2134557059404484917
 
-❤ 35 · 🔁 1 · 💬 2 · цитат 0 · просмотров 5244  
-https://x.com/Fiskantes/status/2134407886327411145
+## 2026-12-20 08:54 UTC · пост
 
-## 2026-12-19 22:29 UTC · репост
+Pro tip: as a europoor you can actually use your "right to be forgotten" and GDPR against frontier lab companies and legally demand they delete all the data they stored about you
 
-RT @alexwg: Get the Singularity another gigawatt. https://t.co/xLsztTyhhO
+❤ 131 · 🔁 4 · 💬 10 · цитат 0 · просмотров 12167  
+https://x.com/Fiskantes/status/2134573019573989778
 
-❤ 0 · 🔁 190 · 💬 0 · цитат 0 · просмотров 538  
-https://x.com/Fiskantes/status/2134415729600467128
+## 2026-12-20 09:01 UTC · ответ
 
-## 2026-12-19 22:53 UTC · пост
+@toly If I needed to wait 2 minutes for it to unfold every time I wanna watch something I would rek it myself, no sand needed
 
-This was a fun adventure...kudos to Cloudflare for recovering this fast from the CT psyop campaign tho https://t.co/soE3zJ1zSQ
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 690  
+https://x.com/Fiskantes/status/2134574929542775141
 
-❤ 11 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2491  
-https://x.com/Fiskantes/status/2134421921114517651
+## 2026-12-20 09:02 UTC · ответ
 
-## 2026-12-19 22:54 UTC · репост
+@fabianstelzer probably not, likely only works for data that are tied to your identity...still, that's a lot!
 
-RT @KyleSamani: @betashop Claude will reverse in 2027
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 746  
+https://x.com/Fiskantes/status/2134575124410143053
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 442  
-https://x.com/Fiskantes/status/2134422103034101838
+## 2026-12-20 16:53 UTC · репост
 
-## 2026-12-19 22:56 UTC · пост
+RT @NVIDIAAI: Trying to restrict research confuses us. https://t.co/ff2GYvvuUv
 
-Which cohort of companies are 1. uniquely vulnerable to AI cybersec threats 2. not capable defending efficiently (either because they lack budget or tech skills or both?
+❤ 0 · 🔁 8201 · 💬 0 · цитат 0 · просмотров 605  
+https://x.com/Fiskantes/status/2134693636558446995
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2118  
-https://x.com/Fiskantes/status/2134422683039269083
+## 2026-12-20 16:53 UTC · репост
 
-## 2026-12-19 23:35 UTC · пост
+RT @chaaai: Same energy! https://t.co/Eg5Od2v5Q4
 
-Tbh I can't think of many reasons for tokenising US stocks:
+❤ 0 · 🔁 200 · 💬 0 · цитат 0 · просмотров 624  
+https://x.com/Fiskantes/status/2134693644963594485
 
-1. reg arbitrage - exporting US stocks to the RoW, same what Tether did with dollar / t-bills
+## 2026-12-20 16:53 UTC · репост
 
-2. composability - unclear what the unlock is, most people simply want to hold and trade stocks, but maybe there is some 10x
+RT @beffjezos: This is the same thinly-veiled strategy Anthropic is employing now
 
-❤ 30 · 🔁 0 · 💬 25 · цитат 1 · просмотров 6444  
-https://x.com/Fiskantes/status/2134432395587907671
+The reason you can't trust EAs is because their moral fr…
 
-## 2026-12-19 23:37 UTC · репост
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 650  
+https://x.com/Fiskantes/status/2134693704552108290
 
-RT @dummerspast39: Developers just dropped a new "MIT + NO CLAUDE" software license. OpenAI, Google and everyone else on earth still get th…
+## 2026-12-20 17:01 UTC · цитата
 
-❤ 0 · 🔁 1004 · 💬 0 · цитат 0 · просмотров 524  
-https://x.com/Fiskantes/status/2134433060590698765
+I genuinely thought SamA will be SBF, but it's Dario
 
-## 2026-12-19 23:42 UTC · пост
+                E.A.       Curly Hair  Reg Captue   Sam
+SBF:         ✅               ✅                        ✅            ✅          
+SamA:     ❌                 ❌                     ❔              ✅
+Dario:        ✅ https://t.co/qOeE5gN2CS
 
-It seems Dario is the "Antichrist" Thiel kept droning about
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 724  
+https://x.com/Fiskantes/status/2134695661333332176
 
-❤ 71 · 🔁 1 · 💬 6 · цитат 0 · просмотров 6849  
-https://x.com/Fiskantes/status/2134434306831364419
+## 2026-12-20 17:02 UTC · цитата
 
-## 2026-12-19 23:49 UTC · ответ
+E.A.       Curly Hair  Reg Captue   Sam
+SBF:         ✅               ✅                         ✅            ✅          
+SamA:     ❌                 ❌                     ❔              ✅
+Dario:        ✅               ✅                       ✅             ❌ https://t.co/qOeE5gN2CS
 
-@goodalexander ANTichristHROPIC
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 643  
+https://x.com/Fiskantes/status/2134695853780607378
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 509  
-https://x.com/Fiskantes/status/2134435992576934232
+## 2026-12-20 17:02 UTC · цитата
+
+E.A.       Curly Hair  Reg Captue   Sam
+SBF:         ✅               ✅                         ✅            ✅          
+SamA:     ❌                 ❌                     ❔              ✅
+Dario:        ✅               ✅                       ✅             ❌ https://t.co/qOeE5gN2CS
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
+https://x.com/Fiskantes/status/2134695910709903661
+
+## 2026-12-20 17:03 UTC · цитата
+
+.....           E.A.   I    Curly Hair I Reg Captue  I Sam
+SBF:           ✅                 ✅                      ✅               ✅          
+SamA:       ❌                 ❌                     ❔                ✅
+Dario:        ✅                   ✅ https://t.co/qOeE5gN2CS
+
+❤ 20 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4009  
+https://x.com/Fiskantes/status/2134696130411634884
+
+## 2026-12-20 17:03 UTC · ответ
+
+2y ago I thought SamA will be SBF but it's Dario
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 769  
+https://x.com/Fiskantes/status/2134696292840607880
+
+## 2026-12-20 17:10 UTC · репост
+
+RT @peterrhague: Perfect. No Notes.
+
+This has been an absolute and deserved PR disaster for Anthropic.  https://t.co/ezuOSKSxA5
+
+❤ 0 · 🔁 2301 · 💬 0 · цитат 0 · просмотров 653  
+https://x.com/Fiskantes/status/2134697879822282839
+
+## 2026-12-20 17:12 UTC · пост
+
+Great dashboard by @willdepue 
+
+https://t.co/YxGQZtPGFZ
+
+❤ 52 · 🔁 3 · 💬 2 · цитат 1 · просмотров 7893  
+https://x.com/Fiskantes/status/2134698436876218847
+
+## 2026-12-20 20:53 UTC · цитата
+
+If satoshi moves the coins, it will be crazy, but definitely not clearly bullish, unless he unequivocally proofs his identity, many people will believe satoshi's wallets were compromised rather than he was raised from the dead https://t.co/E5ggn7AzTG
+
+❤ 46 · 🔁 0 · 💬 12 · цитат 0 · просмотров 4566  
+https://x.com/Fiskantes/status/2134753959957172674
+
+## 2026-12-20 21:32 UTC · пост
+
+"I know it’s been forever in AI time, but if you remember the Mythos won’t be released to you stuff it was the same strategy then. It’s an amazing strategy for pumping your stock. But in reality when you see past the FUD, the Mythos that everyone was up in arms over is now
+
+❤ 22 · 🔁 0 · 💬 2 · цитат 1 · просмотров 4901  
+https://x.com/Fiskantes/status/2134763839728320782
+
+## 2026-12-20 21:35 UTC · репост
+
+RT @scifried: Syd Mead’s concept art for Blade Runner (1982) https://t.co/srgGiSEWaT
+
+❤ 0 · 🔁 163 · 💬 0 · цитат 0 · просмотров 619  
+https://x.com/Fiskantes/status/2134764677301490159
