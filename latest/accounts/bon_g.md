@@ -1,56 +1,43 @@
-# @bon_g — посты за 2026-12-21
+# @bon_g — посты за 2026-12-22
 
-Всего: 7
+Всего: 4
 
-## 2026-12-20 16:57 UTC · пост
+## 2026-12-21 13:47 UTC · пост
 
-bro’s been shorting $ANT since $120 and turned into a philosopher after it dropped from $159 to $150
+i like solana:HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump here bought some yesterday
 
-❤ 128 · 🔁 9 · 💬 29 · цитат 1 · просмотров 4851  
-https://x.com/bon_g/status/2134694664452161753
+they’ve been putting out great content and getting solid engagement. hit 17k followers in 2 weeks, their memes are already being posted everywhere and a lot of people are using them as pfps
 
-## 2026-12-20 19:15 UTC · ответ
+haven’t tweeted about a meme in a while, but the effort they’re putting in and the content they’re creating are worth paying attention to
 
-@eviszen bro
+memes don’t get talked about on the TL like they used to
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 343  
-https://x.com/bon_g/status/2134729491687612622
+let’s bring that culture back
 
-## 2026-12-20 19:23 UTC · цитата
+❤ 62 · 🔁 6 · 💬 27 · цитат 0 · просмотров 1552  
+https://x.com/bon_g/status/2135009186652021197
 
-congrats! @SagardZz 
+## 2026-12-21 13:58 UTC · ответ
 
-$240 from my pumpfun referral rewards is all yours, check your wallet
+@Ieatlarps higher https://t.co/xlTj3THSOE
 
-more to come 🤝 https://t.co/zRPAe5GsrS https://t.co/HHHQUHsEIH
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 92  
+https://x.com/bon_g/status/2135012076041175108
 
-❤ 62 · 🔁 3 · 💬 30 · цитат 0 · просмотров 4331  
-https://x.com/bon_g/status/2134731338720670033
+## 2026-12-21 23:45 UTC · пост
 
-## 2026-12-20 19:27 UTC · ответ
+Inter to win the Supercoppa Italiana
 
-@chats_and_chart @SagardZz soon
+Inter are lifting the trophy at San Siro
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 110  
-https://x.com/bon_g/status/2134732457211768886
+Forza Inter! 🔵⚫️ https://t.co/OEswZHxX6J
 
-## 2026-12-20 19:40 UTC · ответ
+❤ 46 · 🔁 3 · 💬 22 · цитат 0 · просмотров 4225  
+https://x.com/bon_g/status/2135159865433637073
 
-@merakore lmaoo
+## 2026-12-21 23:46 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
-https://x.com/bon_g/status/2134735696086683695
+@grod_gg yess
 
-## 2026-12-20 20:39 UTC · ответ
-
-@WatcherGuru 1) what?
-
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 445  
-https://x.com/bon_g/status/2134750567893209516
-
-## 2026-12-20 21:27 UTC · ответ
-
-@SagardZz 🫡🫡
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 96  
-https://x.com/bon_g/status/2134762572364587300
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 100  
+https://x.com/bon_g/status/2135160089803698456

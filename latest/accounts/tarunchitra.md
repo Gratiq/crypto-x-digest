@@ -1,32 +1,17 @@
-# @tarunchitra — посты за 2026-12-21
+# @tarunchitra — посты за 2026-12-22
 
-Всего: 4
+Всего: 2
 
-## 2026-12-20 19:49 UTC · цитата
+## 2026-12-21 23:52 UTC · репост
 
-There is something unimaginably beautiful about the “god object” of math being an abstraction of a humble messaging passing algorithm from information theory that can also be viewed as an object in physics (quantum and GR), computational complexity, and yes, even bird flocking https://t.co/Yf3WmrDMch
+RT @willdepue: a Hugging Face &lt;&gt; NVIDIA merge will increase competition with frontier AI labs and will be great for the space. with due res…
 
-❤ 329 · 🔁 27 · 💬 9 · цитат 2 · просмотров 17506  
-https://x.com/tarunchitra/status/2134737916148752647
+❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 364  
+https://x.com/tarunchitra/status/2135161525019279635
 
-## 2026-12-20 19:55 UTC · репост
+## 2026-12-22 04:54 UTC · репост
 
-RT @csaez_math: The proof of (a particular case of) Tate conjecture seems quite remarkable.
-They cook a computational problem about exchang…
+RT @pinkfloydie: We now know the value of the universal exponent for asymptotic tensor rank! It is 2/sqrt 3. https://t.co/wHdArNjELH
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 421  
-https://x.com/tarunchitra/status/2134739562236891577
-
-## 2026-12-20 19:58 UTC · репост
-
-RT @NicolayUmanets: @nihilunbounded Arithmetic tensor geometry is the triangle inequality plus electrification of the whole country.
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 419  
-https://x.com/tarunchitra/status/2134740212106531159
-
-## 2026-12-20 20:05 UTC · репост
-
-RT @TimSweeneyEpic: We're officially in the era of Recursive Self Satirization.
-
-❤ 0 · 🔁 171 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/tarunchitra/status/2134742059265503644
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 272  
+https://x.com/tarunchitra/status/2135237634045960585

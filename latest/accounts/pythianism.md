@@ -1,10 +1,14 @@
-# @pythianism — посты за 2026-12-21
+# @pythianism — посты за 2026-12-22
 
 Всего: 1
 
-## 2026-12-20 18:55 UTC · пост
+## 2026-12-21 17:18 UTC · репост
 
-The real problem is you are letting Tim Chalamet spike your cortisol
+RT @jonahcader: If you could design a new molecule or material in seconds, where would the bottleneck shift?
 
-❤ 144 · 🔁 5 · 💬 13 · цитат 1 · просмотров 8651  
-https://x.com/pythianism/status/2134724351488626775
+To the real world.
+
+Even if d…
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 801  
+https://x.com/pythianism/status/2135062335840747871

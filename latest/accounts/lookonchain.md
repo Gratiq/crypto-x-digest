@@ -1,79 +1,121 @@
-# @lookonchain — посты за 2026-12-21
+# @lookonchain — посты за 2026-12-22
 
-Всего: 7
+Всего: 11
 
-## 2026-12-21 01:29 UTC · пост
+## 2026-12-21 07:37 UTC · пост
 
-An #EthereumOG woke up after over 6 years of dormancy and moved 100,000 $ETH ($152M) to 20 new wallets 8 hours ago.
+Whale 0x4382 just redeemed 20,155 $ETH($30.6M) from #Lido and deposited it into #Bitget.
 
-This OG spent $31.6K in the Ethereum ICO to buy 102,000 $ETH ($155M now) at $0.31 and has never sold any.
+https://t.co/6z8JP5E4Lz https://t.co/gWGjlYe8C7
 
-That's a nearly 4,900x return!
+❤ 146 · 🔁 7 · 💬 39 · цитат 3 · просмотров 49946  
+https://x.com/lookonchain/status/2134916251248189649
 
-https://t.co/SXdXQGXy6W
-https://t.co/p3tiAMEtCL
+## 2026-12-21 08:05 UTC · пост
 
-❤ 228 · 🔁 14 · 💬 45 · цитат 9 · просмотров 42550  
-https://x.com/lookonchain/status/2134823623760502905
+A mysterious whale is swapping large amounts of $BTC for $ETH!
 
-## 2026-12-21 01:34 UTC · пост
+Over the past 27 days, this whale has swapped a total of 3,504 $BTC ($160.9M now) for 114,745 $ETH ($174.4M now) at an average ETH/BTC rate of 0.03054.
 
-Garrett (@GarrettBullish) withdrew 200M $USDT from #Binance 7 hours ago.
+https://t.co/m3wub2LCia https://t.co/ktaoOVrJFw
 
-https://t.co/0phdGXBMxZ https://t.co/32gCmleEHi
+❤ 630 · 🔁 75 · 💬 87 · цитат 28 · просмотров 77425  
+https://x.com/lookonchain/status/2134923116837286234
 
-❤ 181 · 🔁 5 · 💬 25 · цитат 6 · просмотров 50583  
-https://x.com/lookonchain/status/2134824817090351564
+## 2026-12-21 13:26 UTC · пост
 
-## 2026-12-21 02:23 UTC · пост
+Michael Saylor (@saylor)'s @Strategy bought another 1,500 $BTC ($68.33M) at $45,551 last week.
 
-Whale 0xAb14 has moved out 4,962 $ETH ($7.76M), 335,514 $UNI ($1.5M), 10,646 $AAVE ($1.02M), 46,764 $AVAX ($288K), and 123,847 $MORPHO ($206K) and is now dumping them.
+Strategy now holds 855,000 $BTC ($38.45B) at an average price of $75,340 and is currently down $25.96B (-40.3%). https://t.co/iMQcwUBCoV
 
-https://t.co/9tmBIlaO7n https://t.co/9BbGJuDA0B
+❤ 223 · 🔁 11 · 💬 42 · цитат 9 · просмотров 65067  
+https://x.com/lookonchain/status/2135003855008244007
 
-❤ 136 · 🔁 7 · 💬 35 · цитат 1 · просмотров 39252  
-https://x.com/lookonchain/status/2134837173388210575
+## 2026-12-21 14:27 UTC · пост
 
-## 2026-12-21 04:50 UTC · цитата
+Dec 21 Update:
 
-AguilaTrades (@AguilaTrades) got liquidated 4 more times and now has only $4,571 left in his account.
+#Bitcoin ETFs:
+1D NetFlow: +140 $BTC(+$6.32M)🟢
+7D NetFlow: -19,700 $BTC(-$886.25M)🔴
 
-AguilaTrades has become the next "Machi Big Brother"!
-https://t.co/KYArEibww1 https://t.co/tXH3hlvTfQ
+#Ethereum ETFs:
+1D NetFlow: +22,384 $ETH(+$33.19M)🟢
+7D NetFlow: +27,668 $ETH(+$41.03M)🟢 https://t.co/AHzUeGsLn8
 
-❤ 92 · 🔁 6 · 💬 24 · цитат 2 · просмотров 31256  
-https://x.com/lookonchain/status/2134874230542205214
+❤ 86 · 🔁 5 · 💬 25 · цитат 2 · просмотров 43847  
+https://x.com/lookonchain/status/2135019435866075442
 
-## 2026-12-21 04:51 UTC · пост
+## 2026-12-21 14:36 UTC · пост
 
-A $UNI whale who previously bought 1.31M $UNI ($14.83M) at an average price of $11.32 is now down over $9M (-61%).
+Dec 14–Dec 20, 2026 #LookonchainWeeklyReport
 
-But he bought another 19,999 $UNI ($89.6K) 10 hours ago.
+🟢 Overview
+Stablecoin supply fell by $1.95B last week, DEX spot volume edged up and perp volume edged up, while public companies shed 4,404 BTC.
 
-https://t.co/0jv2zGMa3v https://t.co/A1tV0ZzLmD
+🟢 Stablecoin Market
+The total stablecoin market cap decreased by $1.95B.
 
-❤ 85 · 🔁 5 · 💬 28 · цитат 2 · просмотров 31996  
-https://x.com/lookonchain/status/2134874400600297929
+🟢 Spot &amp; https://t.co/SjrKoJoDJQ
 
-## 2026-12-21 05:17 UTC · цитата
+❤ 60 · 🔁 4 · 💬 19 · цитат 0 · просмотров 43537  
+https://x.com/lookonchain/status/2135021561283551574
 
-pension-usdt.eth is poised for another legendary winning streak!
+## 2026-12-22 01:53 UTC · цитата
 
-He just closed his $BTC long, making another $808K and marking his 4th straight win.
+pension-usdt.eth closed his 10,000 $ANT ($1.5M) short at $140.1, making another $248K.
 
-Current positions:
-Short 400 $XYZ100 ($11.16M)
-Short 10,000 $ANT ($1.5M)
-https://t.co/r51VkqFNkr https://t.co/f5uyb2QZzd
+He has now won 5 straight trades!
+https://t.co/jUBFjsAVeJ https://t.co/ddFZ4xJMgm
 
-❤ 75 · 🔁 7 · 💬 33 · цитат 1 · просмотров 34092  
-https://x.com/lookonchain/status/2134881029689372846
+❤ 68 · 🔁 1 · 💬 18 · цитат 1 · просмотров 33612  
+https://x.com/lookonchain/status/2135191970981335167
 
-## 2026-12-21 06:14 UTC · пост
+## 2026-12-22 02:00 UTC · пост
 
-A whale went 3x long on 73,942 $TQQQ ($4.05M) on @Aster_DEX and is now up $607K (+44.96%).
+A newly created wallet (0x61AB) just withdrew 5,433 $ETH ($8.03M) from #OKX.
 
-https://t.co/omgbPCPGfX https://t.co/CZkNZ04owj
+https://t.co/ChBtm1loc6 https://t.co/slqfaL8EbL
 
-❤ 39 · 🔁 3 · 💬 19 · цитат 0 · просмотров 28791  
-https://x.com/lookonchain/status/2134895141806919902
+❤ 98 · 🔁 4 · 💬 21 · цитат 2 · просмотров 32758  
+https://x.com/lookonchain/status/2135193783503663351
+
+## 2026-12-22 02:20 UTC · пост
+
+Two wallets dumped 4,963 $ETH ($7.36M) and 4,426 $stETH ($6.47M) 5 hours ago.
+
+https://t.co/Pl89HiJoqg
+https://t.co/hBHHpnCDmX https://t.co/ioFauWS18u
+
+❤ 81 · 🔁 0 · 💬 23 · цитат 1 · просмотров 34434  
+https://x.com/lookonchain/status/2135198798133772583
+
+## 2026-12-22 03:01 UTC · пост
+
+This "$1,250 ZEC Buyer" bought 25,002 $ZEC ($31.26M) at an average price of $1,250 a month ago and sold them at $643 12 hours ago.
+
+He lost $15.18M in just over a month!
+
+https://t.co/VCkhBSmRa3 https://t.co/GyX3P6Wj6M
+
+❤ 250 · 🔁 16 · 💬 57 · цитат 12 · просмотров 50221  
+https://x.com/lookonchain/status/2135208982147195309
+
+## 2026-12-22 03:10 UTC · пост
+
+A whale has deposited 28,000 $ZEC ($18.43M) into #Binance over the past 2 days.
+
+https://t.co/9zrdKakDFN https://t.co/8EL215bAA2
+
+❤ 96 · 🔁 6 · 💬 25 · цитат 2 · просмотров 38384  
+https://x.com/lookonchain/status/2135211364478324951
+
+## 2026-12-22 04:06 UTC · пост
+
+A whale deposited 540,000 $SOL($30.9M) to #Binance, #OKX, #Coinbase, and #Bybit over the past 14 hours.
+
+https://t.co/1YDMfDoMhp
+https://t.co/W03UKxWBZs https://t.co/XV7UuMsT2e
+
+❤ 113 · 🔁 5 · 💬 44 · цитат 2 · просмотров 35605  
+https://x.com/lookonchain/status/2135225489015136633

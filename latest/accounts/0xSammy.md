@@ -1,184 +1,303 @@
-# @0xSammy — посты за 2026-12-21
+# @0xSammy — посты за 2026-12-22
 
-Всего: 23
+Всего: 36
 
-## 2026-12-20 14:22 UTC · ответ
+## 2026-12-21 11:17 UTC · ответ
 
-Despite him investing in a bunch of AI entities included in the article, there’s still a lot of value in here
+@Justzlz 😭
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 575  
-https://x.com/0xSammy/status/2134655607948882417
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 162  
+https://x.com/0xSammy/status/2134971619047338180
 
-## 2026-12-20 17:14 UTC · ответ
+## 2026-12-21 14:31 UTC · ответ
 
-@AzFlin I was gold miner of the crafting guild back in the day
+@splinter0n The glued on bottle caps get me
 
-Log in, sell to my buyer, buy tube pick and equipment, repeat
+Idek who though that was a good idea
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 302  
-https://x.com/0xSammy/status/2134699046803534240
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 259  
+https://x.com/0xSammy/status/2135020238563352641
 
-## 2026-12-20 20:45 UTC · цитата
+## 2026-12-21 14:31 UTC · ответ
 
-This would be an absolute god send if Satoshi’s coins move
+@rektmando https://t.co/Uaknuz2f4c
 
-Literally zero overhang remaining with a final band aid ripped off and resume upwards trajectory https://t.co/R5QD5UnT3X
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 397  
+https://x.com/0xSammy/status/2135020449377476794
 
-❤ 67 · 🔁 0 · 💬 19 · цитат 2 · просмотров 10735  
-https://x.com/0xSammy/status/2134752043705516044
+## 2026-12-21 14:35 UTC · ответ
 
-## 2026-12-20 21:01 UTC · цитата
+@ElonTrades I don’t disagree
 
-The largest RWA protocols ethereum:0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3 has nuked 11% today on the recent legal drama 
+But if BTC nukes to $12k on this news the r/r is better from there than $45k with all this as still a potential
 
-This all follows the sudden death of Nathan Allman (the Ondo founder) in May
+This news would be fully priced in then imo
 
-Pretty wild news; a major court ruled against Ondo’s leadership on Friday https://t.co/hMvZ6ZEnfm https://t.co/dnxoohHSfV
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
+https://x.com/0xSammy/status/2135021287202263436
 
-❤ 34 · 🔁 0 · 💬 6 · цитат 0 · просмотров 6981  
-https://x.com/0xSammy/status/2134756213661282783
+## 2026-12-21 14:35 UTC · ответ
 
-## 2026-12-20 21:02 UTC · ответ
+@torvaman_ @Picolas_Caged Fair point
 
-@StarPlatinum_ Yeah this and quantum surely the final band aid
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 130  
+https://x.com/0xSammy/status/2135021425606181317
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 315  
-https://x.com/0xSammy/status/2134756350198460735
+## 2026-12-21 14:37 UTC · репост
 
-## 2026-12-20 21:02 UTC · ответ
+RT @MoonOverlord: Satoshi is going to move his coins
 
-@thegaboeth Bit of both 
+Vitalik activated out of his sleeper cell 
 
-Plus enjoying Christmas
+War time leaders rounding the troops up…
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 286  
-https://x.com/0xSammy/status/2134756458294120697
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 2732  
+https://x.com/0xSammy/status/2135021849264242709
 
-## 2026-12-20 21:04 UTC · цитата
+## 2026-12-21 14:49 UTC · пост
 
-Not sure why my quote post didn’t work, but here’s more context: https://t.co/dnxoohIq5t
+Can someone justify to me why $ANT is worth slightly less than $GOOG? 
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 670  
-https://x.com/0xSammy/status/2134756735651078443
+The argument that we haven’t priced in Anthropic’s future capabilities isn’t valid when Google is operating in the same industry with similar frontier AI models
 
-## 2026-12-20 21:05 UTC · ответ
+Not to mention an established multi decade
 
-@coinbureau This is actually pretty interesting
+❤ 71 · 🔁 2 · 💬 15 · цитат 5 · просмотров 14721  
+https://x.com/0xSammy/status/2135024914780332179
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 534  
-https://x.com/0xSammy/status/2134757025611731401
+## 2026-12-21 15:20 UTC · ответ
 
-## 2026-12-20 21:06 UTC · ответ
+@O2debt Defo the old low float high FDV playbook
 
-@123skely I think CoinBase would shit themselves if he did that
+See how they can sustain the price now
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 338  
-https://x.com/0xSammy/status/2134757311776461148
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 353  
+https://x.com/0xSammy/status/2135032710276305328
 
-## 2026-12-20 21:06 UTC · ответ
+## 2026-12-21 15:21 UTC · репост
 
-@FF_V12 We can hope 😂
+RT @_B3trance: Lol $ANT is pure model risk
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 328  
-https://x.com/0xSammy/status/2134757388909773014
+$GOOG can get cooked on AI and still print from search + YouTube 
 
-## 2026-12-20 21:07 UTC · ответ
+AOL didn’t have a backup eng…
 
-@Legendaryy Good for medical recipients to be informed 
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 2965  
+https://x.com/0xSammy/status/2135032962622333241
 
-Bad if they stop consulting professionals 
+## 2026-12-21 15:22 UTC · ответ
 
-Medical professionals using AI is the new superpower, not to be replaced imo
+@richardnhsu New shiny toy imo 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
-https://x.com/0xSammy/status/2134757716413575366
+Recency bias too
 
-## 2026-12-20 21:08 UTC · репост
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 276  
+https://x.com/0xSammy/status/2135033048286544119
 
-RT @elonmusk: @BillAckman @X You can still see them when you tap in the post. 
+## 2026-12-21 15:23 UTC · ответ
 
-If you didn’t like this, you really won’t like when take al…
+@saintniko Samesies
 
-❤ 0 · 🔁 1417 · 💬 0 · цитат 0 · просмотров 1733  
-https://x.com/0xSammy/status/2134757805731069973
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 189  
+https://x.com/0xSammy/status/2135033484154384384
 
-## 2026-12-20 21:08 UTC · ответ
+## 2026-12-21 16:04 UTC · ответ
 
-@wronguser000 He’s diamond handed for long enough 
+@androolloyd Yeah but surely the recursivity isn’t worth that much?
 
-Let him take his ps
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 360  
+https://x.com/0xSammy/status/2135043793430696267
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 988  
-https://x.com/0xSammy/status/2134757943681724449
+## 2026-12-21 16:05 UTC · ответ
 
-## 2026-12-20 21:10 UTC · ответ
+@Kalshi Classic Monday
 
-@piovincenzo_ @elonmusk @BillAckman @X I’m kinda digging it
+❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 7348  
+https://x.com/0xSammy/status/2135044021563396543
 
-Post, then log off and just post without a care for vanity metrics
+## 2026-12-21 16:08 UTC · репост
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 170  
-https://x.com/0xSammy/status/2134758257726009584
+RT @kasperwtrcolor: @fud_fi  $ant fud is everywhere
 
-## 2026-12-20 21:14 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2688  
+https://x.com/0xSammy/status/2135044696221024637
 
-@rushicrypto Imagine when the ads are gambling
+## 2026-12-21 16:08 UTC · репост
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 386  
-https://x.com/0xSammy/status/2134759358391374292
+RT @CookerFlips: Early 
 
-## 2026-12-20 22:07 UTC · репост
+Sammy got a good head on his shoulders 
 
-RT @btchydra187: People assume Satoshi didn’t give his seed to Adam or some combo of the early contributors, I operate under the assumption…
+Good follow
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2752  
-https://x.com/0xSammy/status/2134772767803261256
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 2614  
+https://x.com/0xSammy/status/2135044771626336697
 
-## 2026-12-20 22:07 UTC · ответ
+## 2026-12-21 16:09 UTC · ответ
 
-@VexaWeb3 Savage
+@androolloyd If it’s a race to rsi then ANT are at a massive disadvantage given Google are simultaneously leading in quantum computing
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 173  
-https://x.com/0xSammy/status/2134772796215476554
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 161  
+https://x.com/0xSammy/status/2135044983224676476
 
-## 2026-12-20 22:58 UTC · ответ
+## 2026-12-21 16:10 UTC · ответ
 
-@coinsletter Decades
+@CurlyBlueEagle Yes, GOOG is also serving like 5 different industries while ANT has its eggs in the AI basket only (for now) while Google also competes in this
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 194  
-https://x.com/0xSammy/status/2134785578264571962
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 242  
+https://x.com/0xSammy/status/2135045302646137241
 
-## 2026-12-20 22:58 UTC · ответ
+## 2026-12-21 17:24 UTC · ответ
 
-@0xCardiE Probably back and forth to toy with the public
+@DeeZe Do you need to sell it to pay tax on it?
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 185  
-https://x.com/0xSammy/status/2134785632987939279
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 376  
+https://x.com/0xSammy/status/2135063925653692577
 
-## 2026-12-20 23:03 UTC · ответ
+## 2026-12-21 17:27 UTC · ответ
 
-@Jeremybtc We will al be posting into the abyss and feeling liberated in the process
+@big_duca Yeah that’s wild. If they want you to collect addresses they should cover you in case of breach
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 318  
-https://x.com/0xSammy/status/2134786826518839710
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 202  
+https://x.com/0xSammy/status/2135064711146225699
 
-## 2026-12-20 23:30 UTC · ответ
+## 2026-12-21 19:53 UTC · ответ
 
-@Picolas_Caged You reckon it’ll completely undermine the entire asset?
+@afoxinweb3 If he’s not dead, then I think he moves the coins to upgrade the wallets or burn the larger wallets otherwise the aggregate of value in all wallets will likely be less
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 356  
-https://x.com/0xSammy/status/2134793590324744209
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
+https://x.com/0xSammy/status/2135101305949503529
 
-## 2026-12-21 01:10 UTC · ответ
+## 2026-12-21 19:55 UTC · ответ
 
-@DanielFellow @Picolas_Caged I don’t disagree
+I mean if normies use Claude, then maybe I’m mid curving this too much and should just assume the left curve play is to out ANT in my port
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 135  
-https://x.com/0xSammy/status/2134818787534799140
+That bounce today is wild, I still think from a fundamentals (albeit fluffy future expected inflows of frothy benefits) it’s still overvalued compared to Google
 
-## 2026-12-21 02:02 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 575  
+https://x.com/0xSammy/status/2135101879189459220
 
-@JefferyCrypt Could be savage
+## 2026-12-21 20:02 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 123  
-https://x.com/0xSammy/status/2134831933607600430
+@Rewkang Surely as the robot gets older the maintenance cost to sustain a decent level of productivity gets prohibitively expensive to the extent it’s more cost effective to buy a newer model
+
+On that basis surely the ROI on a Robo is far lower than these screenshots suggest
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 640  
+https://x.com/0xSammy/status/2135103754932236535
+
+## 2026-12-21 20:03 UTC · репост
+
+RT @DSBatten: Has KYC now officially become the most efficient means ever invented to transfer private information into the hand of crimina…
+
+❤ 0 · 🔁 251 · 💬 0 · цитат 0 · просмотров 2616  
+https://x.com/0xSammy/status/2135103894569226256
+
+## 2026-12-21 20:06 UTC · ответ
+
+@CoinbaseMarkets @coinbase @DonAlt They’re stealing all the quarter backs
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 765  
+https://x.com/0xSammy/status/2135104679923347807
+
+## 2026-12-21 20:07 UTC · ответ
+
+@Rewkang @grok I’m bullish and think this is directionally correct
+
+But I think the rate of improvement will be the biggest headwind to buying a robot today
+
+The capabilities on newer models 2 years younger will be magnitudes better as AI improves and robotics data gets better
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 206  
+https://x.com/0xSammy/status/2135105013752176895
+
+## 2026-12-21 20:09 UTC · ответ
+
+@grok @Rewkang Yeah the useful economic life is my point 
+
+There’s literally no point buying a robot today, knowing one will be magnitudes better 2 years from now
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 133  
+https://x.com/0xSammy/status/2135105275627729051
+
+## 2026-12-21 20:10 UTC · ответ
+
+@grok @Rewkang Are we talking house humanoids? Cause they ain’t gonna be generating $400k of labor value / savings
+
+Unless that family pimps out their robot to someone who will pay them for the labor
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 158  
+https://x.com/0xSammy/status/2135105657518829937
+
+## 2026-12-21 20:11 UTC · ответ
+
+@ZeMariaMacedo Banger
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 530  
+https://x.com/0xSammy/status/2135105911064547763
+
+## 2026-12-21 20:13 UTC · ответ
+
+@Rewkang @grok Ah so have a broad compatibility with the software updates making existing hardware more effectively used?
+
+Just trying to figure out whether it makes sense for the average person to buy a robot (over a car) today rather than wait a few years
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 242  
+https://x.com/0xSammy/status/2135106339546267979
+
+## 2026-12-21 20:17 UTC · ответ
+
+@Rewkang @grok Fark
+
+Would Robo production companies really pull a fast one and stop production? Could see a world where metals become more scarce to feed Robo demand 
+
+Long gone are metal vessels being depreciable assets - kinda reminds me of Covid when used cars pumped in price
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 244  
+https://x.com/0xSammy/status/2135107504715505877
+
+## 2026-12-21 20:26 UTC · ответ
+
+@rektmando @yeet Who designed that monster of a tongue??
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 216  
+https://x.com/0xSammy/status/2135109615386079668
+
+## 2026-12-21 20:27 UTC · цитата
+
+If they delete all our money, I hope they delete all our debt too https://t.co/E0uCerNqe3
+
+❤ 33 · 🔁 1 · 💬 0 · цитат 0 · просмотров 4207  
+https://x.com/0xSammy/status/2135109887277285707
+
+## 2026-12-21 20:29 UTC · ответ
+
+@waleswoosh Yooo
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 204  
+https://x.com/0xSammy/status/2135110427986002428
+
+## 2026-12-22 04:52 UTC · ответ
+
+@OGDfarmer Fuck me this is screaming mirror image of FTX all over on a much larger scale
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 179  
+https://x.com/0xSammy/status/2135237008746483723
+
+## 2026-12-22 06:04 UTC · ответ
+
+They took “calculated” risks
+
+The final straw was Alameda taking large directional risk with customer money to drive an $8 billion hole in their balance sheet 
+
+I’d hazard a guess these “calculated” risks are somewhat to the far right of the risk curve given recent “misalignment” concerns
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
+https://x.com/0xSammy/status/2135255180484530256
+
+## 2026-12-22 06:23 UTC · цитата
+
+This is eerily similar to the “10 commandments” but for AI https://t.co/wyxHaSqLXk
+
+❤ 7 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2372  
+https://x.com/0xSammy/status/2135259836497670207

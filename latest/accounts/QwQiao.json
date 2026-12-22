@@ -3,26 +3,26 @@
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "original",
-  "created_at": "2026-12-20T11:40:15.000Z",
-  "text": "i've been instinctively skeptical of dario since day one and i finally figured out why: i had seen him before. he was sbf.\n\n- dario and sbf both came out of ea/rationalist world with a highly quantitative background. smart guys who did the ev math and concluded they should",
-  "url": "https://x.com/QwQiao/status/2134614853788528939",
-  "likes": 3623,
-  "retweets": 400,
-  "replies": 157,
-  "quotes": 50,
-  "impressions": 180950
+  "created_at": "2026-12-21T11:37:32.000Z",
+  "text": "the other day i told my ai: \"go find quant strategies. don't stop until i tell you to.\" no instructions on markets, frequency, pitfalls to avoid, etc. completely open-ended.\n\n2 days later i was in awe. it had run 40+ hours nonstop, backtested dozens of strategies across hundreds of markets, done proper in-sample/out-of-sample treatment, and explicitly avoided lookahead bias and the other usual traps.\n\nand most importantly it found 2 strategies that seem to work. \"seem\" because i haven't verified everything yet, but they're v similar to what i ran in production a decade ago as a quant.\n\nand mind you, most of the good datasets are gated, not freely accessible on the internet. so what this experiment could do was very limited.\n\nbut the key realization is markets are about to get extremely efficient, short term at least. \n\ntop trading firms are already buying their own chips and have a country of top quants in a data center. their agent swarms will quickly exhaust the alphas in the market. in my experiment the ai did what i used to be able to do in maybe 1-2 orders of magnitude less time.\n\nat the same time every motivated quant-minded retail trader on the planet is able to do this too. they won’t be able to compete with the professionals in markets that matter to the latter because scale matters a lot in this game. but they’ll quickly exhaust the alphas in other places like smaller/illiquid markets and/or lower frequency stuff.\n\nso i expect short term trading to get exponentially more competitive and difficult for retail. that is if u don’t do this full time and know how to run massive agent swarms.\n\nmaybe the only moat left is to have the patience and humility to just buy and hold s&p500 and call it a day.",
+  "url": "https://x.com/QwQiao/status/2134976559782015143",
+  "likes": 475,
+  "retweets": 26,
+  "replies": 66,
+  "quotes": 11,
+  "impressions": 52538
  },
  {
   "username": "QwQiao",
   "username_canon": "QwQiao",
   "type": "reply",
-  "created_at": "2026-12-20T12:35:19.000Z",
-  "text": "i walk back on the last line. the diff is not that dario hasn’t got caught, but that he holds a technology orders of mag more powerful than anything sbf had and his blast radius is all of humanity not just his own user base.",
-  "url": "https://x.com/QwQiao/status/2134628715380297996",
-  "likes": 205,
-  "retweets": 3,
-  "replies": 4,
+  "created_at": "2026-12-21T11:53:14.000Z",
+  "text": "if u understand a particular industry better than 99% market participants and have a relatively long time horizon (a few months at least), u might be ok\n\nif u r able to assess situations from first principles that has never or has rarely happened in history, u might be ok\n\nif all u do is charts, u r fucked",
+  "url": "https://x.com/QwQiao/status/2134980509742633036",
+  "likes": 76,
+  "retweets": 5,
+  "replies": 5,
   "quotes": 1,
-  "impressions": 10818
+  "impressions": 5053
  }
 ]

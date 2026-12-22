@@ -1,82 +1,86 @@
-# @MustStopMurad — посты за 2026-12-21
+# @MustStopMurad — посты за 2026-12-22
 
-Всего: 8
+Всего: 9
 
-## 2026-12-20 10:09 UTC · репост
+## 2026-12-21 10:30 UTC · репост
 
-RT @Vadimme53293584: I still can’t believe how early we are to #SPX6900. This will all feel like accumulation. I truly believe spx will rea…
+RT @InnerCapital89: Breaking:  SPX6900 Barcelona Pre-Meetup announcement: March 5th-7th 2027
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 23960  
-https://x.com/MustStopMurad/status/2134591922534576174
+Main day: Saturday, March 6. Most people arri…
 
-## 2026-12-20 12:38 UTC · пост
+❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 23339  
+https://x.com/MustStopMurad/status/2134959747866804422
 
-Crypto’s greatest innovation wasn’t a technological one, it was a social one.
+## 2026-12-21 12:40 UTC · пост
 
-If you truly understand this, you will realize that Top Tier Memecoins will outperform everything.
+Patience is your biggest edge.
 
-❤ 873 · 🔁 130 · 💬 166 · цитат 17 · просмотров 46377  
-https://x.com/MustStopMurad/status/2134629538231464029
+❤ 1374 · 🔁 177 · 💬 176 · цитат 28 · просмотров 53015  
+https://x.com/MustStopMurad/status/2134992392126365847
 
-## 2026-12-20 13:50 UTC · репост
+## 2026-12-21 13:48 UTC · репост
 
-RT @leongaban: Austin SPX crew - PLOGing &amp; HODLing
-@ilyaeon_alt @devibrule @TaylorScardough @THEIDEASPILL @moonshotqueen @GrillapeTRW @andr…
+RT @realthigh: Flipping the stock market is the greatest idea of all time and the only reason people reject it is because it threatens the…
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 23841  
-https://x.com/MustStopMurad/status/2134647680903106598
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 22618  
+https://x.com/MustStopMurad/status/2135009540592537776
 
-## 2026-12-20 15:02 UTC · пост
+## 2026-12-21 14:35 UTC · пост
 
-AI will benefit the assets that represent the ‘Human Community, Trust and Belonging' more than anything else, and of course these assets will be Crypto assets.
+All crypto assets have been memecoins all along, deriving most of their value from community and belief.
 
-Because this is one of the very few things that AI cannot automate, by definition
+Once you understand this, the logical conclusion is to join the most hardcore “memecoin” community and Hold it until Trillions.
 
-Crypto assets are by their nature much more community-driven and participatory compared to TradFi assets.
+❤ 937 · 🔁 142 · 💬 174 · цитат 23 · просмотров 44560  
+https://x.com/MustStopMurad/status/2135021413828325438
 
-Of all Crypto assets, the non-utility, non-revenue ones will benefit the most because AI will disrupt all the utility/revenue moats a thousands times over.
+## 2026-12-21 15:39 UTC · репост
 
-The Crypto assets that will benefit the most from AI will be those whose value is purely community, mission based and is thus indisruptible by constant technological advancements of AI.
+RT @GhostOfTanzCho: This isn’t early 2020.
 
-As surprising as it may sound, AI will benefit the Top Tier Memecoins with die-hard communities more than almost any other asset.
+You can’t just buy BTC or ETH at bear market prices, and expect a quick generational return.
 
-❤ 431 · 🔁 80 · 💬 94 · цитат 7 · просмотров 36564  
-https://x.com/MustStopMurad/status/2134665792167772449
+I…
 
-## 2026-12-20 16:14 UTC · репост
+❤ 0 · 🔁 53 · 💬 0 · цитат 0 · просмотров 21557  
+https://x.com/MustStopMurad/status/2135037413873619164
 
-RT @aeon1414: Gmaeons, 
+## 2026-12-21 16:39 UTC · репост
 
-Join us today at the volleyball practice to talk about SPX6900 Barcelona - May 8th, 2027.
+RT @TracerVibe: BOOKED. I'M COMING. 🛫💹🧲
 
-I’ve set up a donation…
+SPX6900 Barcelona - May 8th, 2027 https://t.co/0UZyfpZk9W
 
-❤ 0 · 🔁 56 · 💬 0 · цитат 0 · просмотров 21098  
-https://x.com/MustStopMurad/status/2134683842866807200
+❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 21159  
+https://x.com/MustStopMurad/status/2135052549954621937
 
-## 2026-12-20 17:38 UTC · пост
+## 2026-12-21 17:41 UTC · пост
 
-We are on the precipice of the single biggest Bull Run in Crypto history.
+If the world knew how serious the holders of certain crypto assets are, these assets would already be worth Trillions.
 
-I hope you are prepared.
+Mark my words, the world will find out soon enough.
 
-Because the whole world will be watching.
+We are lucky to be able to watch the whole thing unfold right before our eyes.
 
-❤ 1874 · 🔁 232 · 💬 227 · цитат 30 · просмотров 66168  
-https://x.com/MustStopMurad/status/2134704898864222222
+❤ 809 · 🔁 135 · 💬 117 · цитат 11 · просмотров 37201  
+https://x.com/MustStopMurad/status/2135068227965538804
 
-## 2026-12-20 19:01 UTC · пост
+## 2026-12-21 18:57 UTC · репост
 
-https://t.co/1yTTMf5WhG
+RT @aeon1414: Thank you to all the aeons who have already donated to the SPX6900 Barcelona 2027 event 🙏❤️
 
-❤ 227 · 🔁 95 · 💬 50 · цитат 4 · просмотров 29188  
-https://x.com/MustStopMurad/status/2134725877233562000
+In less than 24h, we've raised o…
 
-## 2026-12-20 20:46 UTC · пост
+❤ 0 · 🔁 48 · 💬 0 · цитат 0 · просмотров 20256  
+https://x.com/MustStopMurad/status/2135087376645161253
 
-SPX6900 will be the first “memecoin” to go above $100 Billion.
+## 2026-12-21 20:36 UTC · пост
 
-SPX6900 will be the first “memecoin” to go above $1 Trillion.
+Only visionaries understood BTC in 2011
 
-❤ 747 · 🔁 141 · 💬 96 · цитат 11 · просмотров 48652  
-https://x.com/MustStopMurad/status/2134752388594663552
+Only visionaries understand SPX6900 in 2026
+
+credit: @STPC_Pro @Cryptic_Mang https://t.co/IP4rmer6gf
+
+❤ 507 · 🔁 142 · 💬 68 · цитат 13 · просмотров 30143  
+https://x.com/MustStopMurad/status/2135112216944783782

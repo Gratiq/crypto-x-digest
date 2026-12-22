@@ -1,53 +1,113 @@
-# @Orangie — посты за 2026-12-21
+# @Orangie — посты за 2026-12-22
 
-Всего: 6
+Всего: 14
 
-## 2026-12-20 08:31 UTC · пост
+## 2026-12-21 08:38 UTC · ответ
 
-i had a random fresh grok bot created when i woke up, none of my bots knew where it came from etc. 
+@HalibutCrypto cooked like 30 lol
 
-messaged SpaceX support &amp; they don’t know either / cant check 
+❤ 2 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1483  
+https://x.com/orangie/status/2134931559207837818
 
-has anyone has this happen to them using @bot ? https://t.co/xDhXqEhZIF
+## 2026-12-21 08:39 UTC · ответ
 
-❤ 226 · 🔁 6 · 💬 78 · цитат 10 · просмотров 71767  
-https://x.com/orangie/status/2134567461735522331
+@HalibutCrypto 🤞🏻🤞🏻
 
-## 2026-12-20 08:34 UTC · ответ
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1223  
+https://x.com/orangie/status/2134931727919595734
 
-@0xPerth_ @bot sounds scary
+## 2026-12-21 09:17 UTC · пост
 
-❤ 12 · 🔁 0 · 💬 1 · цитат 0 · просмотров 5568  
-https://x.com/orangie/status/2134568014670672139
+i believe there will be a market to hire people to vibe code for you 
 
-## 2026-12-20 12:06 UTC · ответ
+a good idea can still take multiple hours to even see concept A 
 
-@Gabrielesm1 @bot nothing happened? just a bug?
+&amp; I’ve personally spent days on ideas that never make it to the light of day, so the r/r isn’t there atm
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3803  
-https://x.com/orangie/status/2134621510858056117
+but would love to pay someone to
 
-## 2026-12-21 02:16 UTC · ответ
+❤ 228 · 🔁 2 · 💬 85 · цитат 4 · просмотров 26280  
+https://x.com/orangie/status/2134941329427956123
 
-@MarsHomestead glad to know not just me lol
+## 2026-12-21 11:57 UTC · ответ
 
-❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1349  
-https://x.com/orangie/status/2134835325168226585
+@0xRiver8 this quite literally looks like one of them
 
-## 2026-12-21 02:45 UTC · ответ
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1367  
+https://x.com/orangie/status/2134981657371480106
 
-SpaceX support replied 
+## 2026-12-21 12:27 UTC · ответ
 
-known bug
+@LacyHimself love this from u dude
 
-phew 😅 https://t.co/5i07MN2Poe
+❤ 16 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5631  
+https://x.com/orangie/status/2134989252203266211
 
-❤ 8 · 🔁 0 · 💬 6 · цитат 0 · просмотров 1420  
-https://x.com/orangie/status/2134842627745050979
+## 2026-12-21 12:29 UTC · пост
 
-## 2026-12-21 06:16 UTC · пост
+living in the most exciting time ever to be the youngest you’ve ever been
 
-wow longest sleep in the last 3 years of my life since I started wearing a Whoop lol https://t.co/DDlrHFmIvb
+❤ 422 · 🔁 14 · 💬 58 · цитат 2 · просмотров 23918  
+https://x.com/orangie/status/2134989534991675439
 
-❤ 64 · 🔁 3 · 💬 21 · цитат 1 · просмотров 8452  
-https://x.com/orangie/status/2134895848052211783
+## 2026-12-21 13:31 UTC · цитата
+
+1 prompted explanation video https://t.co/GY0oep4Jqr https://t.co/VSOGn7EEE4
+
+❤ 55 · 🔁 2 · 💬 12 · цитат 0 · просмотров 15082  
+https://x.com/orangie/status/2135005137295048707
+
+## 2026-12-21 17:23 UTC · репост
+
+RT @fomo: New features on fomo:
+
+Spot SL/TP:
+Set stop loss and take profit orders for your spot positions
+
+Chart TA:
+Add indicators and dra…
+
+❤ 0 · 🔁 62 · 💬 0 · цитат 0 · просмотров 7971  
+https://x.com/orangie/status/2135063549252931704
+
+## 2026-12-21 17:23 UTC · ответ
+
+@fomo skydive, set some limit orders.
+
+❤ 33 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2315  
+https://x.com/orangie/status/2135063601501384945
+
+## 2026-12-21 17:25 UTC · пост
+
+403 hours in the trenches 👀 https://t.co/lxvYmBTrMa
+
+❤ 146 · 🔁 9 · 💬 61 · цитат 3 · просмотров 22090  
+https://x.com/orangie/status/2135064187378524321
+
+## 2026-12-21 17:53 UTC · ответ
+
+@Zakidge man.
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1021  
+https://x.com/orangie/status/2135071279854313967
+
+## 2026-12-21 18:03 UTC · ответ
+
+@CalebSol real
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1118  
+https://x.com/orangie/status/2135073801625075823
+
+## 2026-12-21 18:13 UTC · ответ
+
+@ianlapham what’s on Wednesday
+
+❤ 1 · 🔁 1 · 💬 1 · цитат 0 · просмотров 1074  
+https://x.com/orangie/status/2135076167237718161
+
+## 2026-12-21 18:22 UTC · ответ
+
+@lynk0x in the home, update your app
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1189  
+https://x.com/orangie/status/2135078559517749677
