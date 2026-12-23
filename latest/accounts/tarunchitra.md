@@ -1,17 +1,17 @@
-# @tarunchitra — посты за 2026-12-22
+# @tarunchitra — посты за 2026-12-23
 
 Всего: 2
 
-## 2026-12-21 23:52 UTC · репост
+## 2026-12-22 11:26 UTC · репост
 
-RT @willdepue: a Hugging Face &lt;&gt; NVIDIA merge will increase competition with frontier AI labs and will be great for the space. with due res…
+RT @_onionesque: You joke about IBM Bob, but the  climate would've been much healthier had there been serious contenders in the space with banal goals (like better quarterly earnings). Banality entails legibility. With grand goals, your currency is fear, hostile disruption, radical uncertainty.
 
-❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 364  
-https://x.com/tarunchitra/status/2135161525019279635
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 473  
+https://x.com/tarunchitra/status/2135336208368795987
 
-## 2026-12-22 04:54 UTC · репост
+## 2026-12-22 21:38 UTC · репост
 
-RT @pinkfloydie: We now know the value of the universal exponent for asymptotic tensor rank! It is 2/sqrt 3. https://t.co/wHdArNjELH
+RT @malleshpai: Everyone's talking about Mechanism Design for Model Alignment. Since the MDMA substack was taken, I figured I'd write about it here in my spare time. More soon! https://t.co/hNT67eyFw3
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 272  
-https://x.com/tarunchitra/status/2135237634045960585
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 359  
+https://x.com/tarunchitra/status/2135490112641487197

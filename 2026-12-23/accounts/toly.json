@@ -1,0 +1,80 @@
+[
+ {
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-22T16:11:52.000Z",
+  "text": "RT @nykdotdev: A STARK proof session on @solana could finalize as STATUS_VERIFIED while its committed hash chain still had unread chunks left behind.\n\nAuditing @blueshift's starkraft on-chain verifier (curated by @deanmlittle), I found 3 state-machine gaps in program/src/processor:\n- Finalize https://t.co/E9r3dyRG3A https://t.co/SYZWeB0D8d",
+  "url": "https://x.com/toly/status/2135407987737169977",
+  "likes": 0,
+  "retweets": 8,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 13419
+ },
+ {
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-22T19:13:29.000Z",
+  "text": "RT @y2kappa: Welcome to the new normal\n\nAny guy from his mom's basement can now spawn an agent swarm targeting your entire surface 24/7\n\nSome Kamino stats from the last 7 days:\n•  74M requests blocked at the edge\n•  ~50k exploit probes across 54 countries\n•  Confirmed ARTEX fleets ramping https://t.co/Pj4MlVNvuH",
+  "url": "https://x.com/toly/status/2135453690689716453",
+  "likes": 0,
+  "retweets": 35,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 12427
+ },
+ {
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-22T19:15:54.000Z",
+  "text": "RT @solana: Quantum made easy with @brimigs https://t.co/j1DVAawxeW",
+  "url": "https://x.com/toly/status/2135454297643176338",
+  "likes": 0,
+  "retweets": 29,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 8196
+ },
+ {
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "retweet",
+  "created_at": "2026-12-23T00:14:54.000Z",
+  "text": "RT @boxmining: Opus 5.6 Recreation of a game I made in 2015 - I fed it a recording of a playthrough of the original game and it built this with a single prompt. The original was built by a team of 30 people over 3 years. Now it's done in 3 hours.... https://t.co/TbHBxfXZiB",
+  "url": "https://x.com/toly/status/2135529545705075077",
+  "likes": 0,
+  "retweets": 3,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 9992
+ },
+ {
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-23T00:15:51.000Z",
+  "text": "TowerBFT remains an unsolved millennium prize https://t.co/19d9EA5Htq",
+  "url": "https://x.com/toly/status/2135529783920636375",
+  "likes": 82,
+  "retweets": 11,
+  "replies": 1,
+  "quotes": 2,
+  "impressions": 29664
+ },
+ {
+  "username": "toly",
+  "username_canon": "toly",
+  "type": "quote",
+  "created_at": "2026-12-23T00:19:50.000Z",
+  "text": "Quantum glow up https://t.co/7zSogZyZVw",
+  "url": "https://x.com/toly/status/2135530787672031403",
+  "likes": 246,
+  "retweets": 20,
+  "replies": 46,
+  "quotes": 2,
+  "impressions": 27043
+ }
+]

@@ -1,184 +1,164 @@
-# @AshCrypto — посты за 2026-12-22
+# @AshCrypto — посты за 2026-12-23
 
-Всего: 17
+Всего: 19
 
-## 2026-12-21 08:28 UTC · пост
+## 2026-12-22 07:31 UTC · пост
 
-ETH/BTC just made its highest weekly close in 11 months.
+🚨 IF YOU HOLD CRYPTO AND USE AN APPLE DEVICE, READ THIS.
 
-Good for Altcoins. https://t.co/bmcLZMqpDE
+Apple just fixed serious security flaws that could allow hackers to access sensitive data on your device.
 
-❤ 1292 · 🔁 156 · 💬 132 · цитат 7 · просмотров 74704  
-https://x.com/AshCrypto/status/2134928926002823320
+Apple says one of these flaws may have already been used in an "extremely sophisticated attack" targeting users on versions older than iOS 27.3.
 
-## 2026-12-21 10:45 UTC · пост
+If you use an iPhone, iPad or Mac to access your crypto wallets or exchanges, update to version 27.3.1 or the latest version available.
 
-Is Satoshi about to dump his $50 Billion in Bitcoin?
+Go to Settings > General > Software Update and turn on automatic updates.
 
-There are only 3 things a move from his wallet after 18 years could mean.
+Also, NEVER store your wallet seed phrases in notes or screenshots.
 
-1. He moves his BTC to make it quantum-safe.
+We've already lost enough money in this bear market. Getting hacked is the last thing any of us needs right now.
 
-The market could panic at first, but once people realise he's protecting his BTC, not selling, it could https://t.co/enfe2eNhDh
+❤ 926 · 🔁 103 · 💬 70 · цитат 8 · просмотров 146763  
+https://x.com/AshCrypto/status/2135276945357377844
 
-❤ 1217 · 🔁 145 · 💬 169 · цитат 9 · просмотров 145448  
-https://x.com/AshCrypto/status/2134963478050041906
+## 2026-12-22 08:00 UTC · пост
 
-## 2026-12-21 11:35 UTC · пост
+BIG BITCOIN BREAKOUT IS LOADING https://t.co/8JdELylIta
 
-A whale is going all-in on Ethereum.
+❤ 1393 · 🔁 129 · 💬 203 · цитат 17 · просмотров 87278  
+https://x.com/AshCrypto/status/2135284242334761012
 
-He has sold $160 Million in BTC to buy $170 Million worth of ETH.
+## 2026-12-22 09:19 UTC · пост
 
-Smart money knows Ethereum will soon become quantum proof. https://t.co/4RTZ4uCtmA
+BREAKING: 🇺🇸 Fed to inject $4,199,000,000 into the economy today. https://t.co/Na1SMgH3gb
 
-❤ 1325 · 🔁 140 · 💬 89 · цитат 14 · просмотров 79246  
-https://x.com/AshCrypto/status/2134975929936146883
+❤ 1804 · 🔁 159 · 💬 157 · цитат 26 · просмотров 111382  
+https://x.com/AshCrypto/status/2135304209331552614
 
-## 2026-12-21 11:44 UTC · пост
+## 2026-12-22 10:39 UTC · пост
 
-Bitcoin dropped below $45,000 and ETH fell below $1,500 as the market panics over rumours that Satoshi could move his BTC. https://t.co/aOz5QNZhOi
+This kind of Altcoin breakout has led to massive Altseasons in the past.
 
-❤ 1892 · 🔁 173 · 💬 254 · цитат 25 · просмотров 129682  
-https://x.com/AshCrypto/status/2134978430148182130
+The next 3 years will be interesting. https://t.co/VDDpCtCA45
 
-## 2026-12-21 12:54 UTC · пост
+❤ 1131 · 🔁 117 · 💬 106 · цитат 11 · просмотров 79726  
+https://x.com/AshCrypto/status/2135324431157502101
 
-BREAKING: Adam Back, who exchanged emails with Satoshi, says Satoshi moving his BTC would be positive for Bitcoin.
+## 2026-12-22 11:45 UTC · пост
 
-"Moving coins to a new address type does not imply selling." https://t.co/ugH7Kc6BFN
+In the last 3 trading days, Spot ETFs have bought $118.91 million worth of $ETH.
 
-❤ 1773 · 🔁 121 · 💬 129 · цитат 18 · просмотров 118958  
-https://x.com/AshCrypto/status/2134996023932301513
+Meanwhile, $BTC ETFs saw $293.51 million in outflows during the same period.
 
-## 2026-12-21 13:02 UTC · пост
+Big money is betting on Ethereum 3.0. https://t.co/Ddfxz8MgRM
 
-BREAKING: 🇺🇸 Michael Saylor's Strategy has bought another $68.3 Million worth of Bitcoin.
+❤ 701 · 🔁 89 · 💬 100 · цитат 7 · просмотров 68416  
+https://x.com/AshCrypto/status/2135340925975191836
 
-Fearless as always. https://t.co/YDS7jKUvw0
+## 2026-12-22 13:20 UTC · пост
 
-❤ 1248 · 🔁 89 · 💬 110 · цитат 5 · просмотров 66611  
-https://x.com/AshCrypto/status/2134997905786470747
+I've been trying to retire my parents with crypto for so long that they're about to retire on their own now.
 
-## 2026-12-21 13:44 UTC · пост
+❤ 1894 · 🔁 120 · 💬 143 · цитат 8 · просмотров 96622  
+https://x.com/AshCrypto/status/2135364807285256621
 
-BREAKING: Tom Lee’s BitMine has bought another $9.7 million worth of $ETH, bringing its holdings to 5% of Ethereum’s total supply.
+## 2026-12-22 13:57 UTC · пост
 
-They have officially hit their ETH accumulation target. https://t.co/68zdJKKDsF
+BREAKING: BitMine, Coinbase, BNY and Kraken are working together to help make Ethereum quantum-safe.
 
-❤ 1620 · 🔁 123 · 💬 75 · цитат 13 · просмотров 84291  
-https://x.com/AshCrypto/status/2135008417626603867
+BULLISH FOR $ETH 🚀️ https://t.co/OTrCTTFfop
 
-## 2026-12-21 14:37 UTC · пост
+❤ 1969 · 🔁 172 · 💬 75 · цитат 5 · просмотров 75654  
+https://x.com/AshCrypto/status/2135374207425167815
 
-$600 Billion added to the US stock market at open as Santa rally continues. https://t.co/04VgNGqUzV
+## 2026-12-22 14:45 UTC · пост
 
-❤ 1106 · 🔁 104 · 💬 89 · цитат 12 · просмотров 68101  
-https://x.com/AshCrypto/status/2135021776648487054
+$520 Billion wiped out from the US stock market in the first 10 minutes of trading.
 
-## 2026-12-21 15:08 UTC · пост
+Pray for your crypto bags. https://t.co/VUCLnO1sYG
 
-BREAKING: 92% of Bitcoin on Coinbase is now quantum-safe, with 100% targeted by Jan 19, 2027. https://t.co/PTC3eqORKG
+❤ 654 · 🔁 60 · 💬 85 · цитат 4 · просмотров 67936  
+https://x.com/AshCrypto/status/2135386328183566343
 
-❤ 4821 · 🔁 437 · 💬 157 · цитат 27 · просмотров 137812  
-https://x.com/AshCrypto/status/2135029555740160059
+## 2026-12-22 15:25 UTC · пост
 
-## 2026-12-21 15:55 UTC · пост
+BULLISH: Vitalik says a future Ethereum upgrade could let you make multiple wallets quantum-safe at once without revealing they're all yours. https://t.co/f8jeM6ihtu
 
-This is not a Bitcoin or Memecoin chart.
+❤ 1077 · 🔁 87 · 💬 69 · цитат 6 · просмотров 66662  
+https://x.com/AshCrypto/status/2135396245359538651
 
-This is Anthropic, a $2 Trillion company that has crashed -11% today.
+## 2026-12-22 16:15 UTC · пост
 
-And they say only crypto is volatile. https://t.co/q9LSdeD6tu
+Bitcoin is about to close its third red 6-month candle in a row for the first time in 11 years.
 
-❤ 1073 · 🔁 93 · 💬 95 · цитат 13 · просмотров 80529  
-https://x.com/AshCrypto/status/2135041459095220257
+The last time this happened, Bitcoin went on a massive rally that lasted two years. https://t.co/voXynjoWMd
 
-## 2026-12-21 16:53 UTC · пост
+❤ 1861 · 🔁 230 · 💬 147 · цитат 27 · просмотров 100282  
+https://x.com/AshCrypto/status/2135408869673480478
 
-BREAKING: There’s now a 30% chance that Satoshi will move Bitcoin in the next 12 months. https://t.co/g2KwDpxsw6
+## 2026-12-22 18:34 UTC · пост
 
-❤ 903 · 🔁 59 · 💬 121 · цитат 14 · просмотров 91346  
-https://x.com/AshCrypto/status/2135055948024881587
+AltSeason Index has hit 88, its highest level since September 2025.
 
-## 2026-12-21 17:26 UTC · пост
+Is Altseason in the room with us now? https://t.co/ecsUGd3yrR
 
-Bitcoin dominance had its lowest weekly close in 29 months.
+❤ 997 · 🔁 96 · 💬 121 · цитат 12 · просмотров 87275  
+https://x.com/AshCrypto/status/2135443936504435198
 
-Altcoin dominance had its highest weekly close in 21 months.
+## 2026-12-22 19:14 UTC · пост
 
-Alts are holding exceptionally well compared to Bitcoin. https://t.co/miJ3dY83vb
+BREAKING: 🇺🇸 US Treasury just bought back $6 Billion of its own debt, making a total of $38.8 Billion this month. https://t.co/pfyJKb1KxR
 
-❤ 891 · 🔁 94 · 💬 102 · цитат 10 · просмотров 70134  
-https://x.com/AshCrypto/status/2135064488835772456
+❤ 843 · 🔁 74 · 💬 63 · цитат 16 · просмотров 59135  
+https://x.com/AshCrypto/status/2135453947746037854
 
-## 2026-12-21 18:45 UTC · репост
+## 2026-12-22 19:31 UTC · пост
 
-RT @BullTheoryio: DEMAND FOR PURE SPECULATION IN CRYPTO IS DYING.
+BREAKING: 🇺🇸 The CFTC says it is building clear rules for crypto, perpetual futures and prediction markets in the US.
 
-It shows how quickly the crypto market is maturing.
+Crypto will get Clarity 🚀
 
-Memecoins are the c…
+❤ 1027 · 🔁 86 · 💬 30 · цитат 3 · просмотров 64145  
+https://x.com/AshCrypto/status/2135458129684881875
 
-❤ 0 · 🔁 79 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/AshCrypto/status/2135084239678828740
+## 2026-12-22 19:58 UTC · пост
 
-## 2026-12-21 18:45 UTC · ответ
+BREAKING: Anthropic has published research notes proposing a post-quantum upgrade for Bitcoin. https://t.co/XtCz1dQHng
 
-@BullTheoryio Crazy market.
+❤ 2806 · 🔁 256 · 💬 98 · цитат 30 · просмотров 133932  
+https://x.com/AshCrypto/status/2135465036738953496
 
-❤ 15 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3232  
-https://x.com/AshCrypto/status/2135084289310310429
+## 2026-12-22 20:11 UTC · пост
 
-## 2026-12-21 19:15 UTC · пост
+$ZEC is pumping after Anthropic called it the most advanced tech in crypto and proposed a quantum-safe upgrade. https://t.co/wsXt4nhwEF
 
-US stock market has added $5 Trillion in just 4 trading days, and the Bitcoin chart looks like this.
+❤ 1041 · 🔁 79 · 💬 76 · цитат 11 · просмотров 89791  
+https://x.com/AshCrypto/status/2135468206215307670
 
-How the hell does this make sense? https://t.co/n5O3Ackc27
+## 2026-12-22 20:33 UTC · пост
 
-❤ 877 · 🔁 74 · 💬 157 · цитат 10 · просмотров 77088  
-https://x.com/AshCrypto/status/2135091829758632204
+Bitcoin is back above $46,000 after Anthropic published a way to protect it from quantum attacks https://t.co/gu6Bm1GWg1
 
-## 2026-12-21 20:59 UTC · пост
+❤ 1239 · 🔁 102 · 💬 54 · цитат 9 · просмотров 76750  
+https://x.com/AshCrypto/status/2135473818764468541
 
-ONDO Finance story is getting insane.
+## 2026-12-22 20:59 UTC · пост
 
-Ondo's founder Nathan Allman was just 32 when he passed away in May, leaving behind a $1.1 billion fortune without a signed will.
+Bitcoin pumped $2,000 and broke $47,000 after Anthropic published research on making Bitcoin safe from quantum attacks. https://t.co/XG4P1HrMK1
 
-He was also the only person on Ondo's board.
+❤ 2456 · 🔁 262 · 💬 140 · цитат 21 · просмотров 96817  
+https://x.com/AshCrypto/status/2135480391670931486
 
-So when Ian De Bode took over as CEO, Nathan's mother questioned who had actually approved his appointment.
+## 2026-12-22 22:00 UTC · пост
 
-She later sued him, alleging that he had started arranging an $11 million compensation package for himself within a week of her son's death.
+SANTA RALLY HAS STARTED. https://t.co/8rRpNyA3HK
 
-In July, she voted alongside her daughter to remove him and appointed herself CEO.
+❤ 2867 · 🔁 227 · 💬 195 · цитат 19 · просмотров 93638  
+https://x.com/AshCrypto/status/2135495700373021157
 
-Last Friday, a Delaware court upheld her appointment, although De Bode remains acting CEO under an earlier court order.
+## 2026-12-23 05:03 UTC · пост
 
-While all this was happening, the family's financial situation was getting increasingly complicated.
+BREAKING: 🇺🇸 BlackRock and other ETFs sold $77.4 million worth of Bitcoin and $32.5 million worth of Ethereum. https://t.co/MWUdkyx6SK
 
-Kathleen reportedly borrowed $10 million from the Ondo Foundation, partly to renovate a $14.5 million mansion.
-
-And now, Nathan's estate could face hundreds of millions in taxes by February 2027.
-
-The problem is that much of his wealth was tied up in $ONDO.
-
-When Nathan died, ONDO was trading at $0.44. Today, it's around $0.157, down over 64%.
-
-Selling enough tokens to cover the taxes could push the price down even further.
-
-And there's another 1.94 billion ONDO scheduled to unlock on January 18.
-
-The next two months could be some of the most important in Ondo's history.
-
-❤ 1187 · 🔁 104 · 💬 99 · цитат 17 · просмотров 189775  
-https://x.com/AshCrypto/status/2135118009236598799
-
-## 2026-12-22 05:07 UTC · пост
-
-BREAKING: 🇺🇸 BlackRock and other ETFs sold $216.7 Million worth of Bitcoin yesterday.
-
-ETFs have recorded $7.76 BILLION in net outflows so far in 2026. https://t.co/Ts7atgleFU
-
-❤ 453 · 🔁 38 · 💬 86 · цитат 9 · просмотров 44425  
-https://x.com/AshCrypto/status/2135240903770169606
+❤ 485 · 🔁 46 · 💬 100 · цитат 8 · просмотров 46238  
+https://x.com/AshCrypto/status/2135602285829059064

@@ -1,457 +1,167 @@
-# @zeuuss_01 — посты за 2026-12-22
+# @zeuuss_01 — посты за 2026-12-23
 
-Всего: 51
+Всего: 15
 
-## 2026-12-21 14:54 UTC · ответ
+## 2026-12-22 14:41 UTC · репост
 
-@higgsfield Ada wrote the first program. 
+RT @higgsfield_ai: We connected Higgsfield MCP to Claude Opus 5.6 and recreated a Tokyo train station in 3D.
 
-Higgsfield turned it into cinema. 
+Opus built the entire environment in Blender through code and converted images of 29 passengers into 3D models.
 
-Beautiful work 👏
+A study in how far LLMs can push photorealistic 3D reconstruction. https://t.co/gSSDl4YF2S https://t.co/HozY99ITJi
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3887  
-https://x.com/zeuuss_01/status/2135026131900514409
+❤ 0 · 🔁 323 · 💬 0 · цитат 0 · просмотров 624  
+https://x.com/zeuuss_01/status/2135385151182102568
 
-## 2026-12-21 15:30 UTC · ответ
+## 2026-12-22 14:54 UTC · репост
 
-@higgsfield_ai @OpenAI Even the wireframe deserves an Oscar 🤯
+RT @higgsfield_ai: We gave Claude Opus 5.6 + Higgsfield MCP a photograph of San Francisco from 1915.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 204  
-https://x.com/zeuuss_01/status/2135035206482399700
+Using archival photographs and the original site plan, it reconstructed the entire Jewel City in Blender.
 
-## 2026-12-21 15:30 UTC · репост
+A look at Claude Opus 5.6's capabilities in large-scale 3D reconstruction. https://t.co/mh4AVHVlzv https://t.co/HozY99ITJi
 
-RT @axultan: GPT-Ada + Higgsfield Plugin is SOTA in creative engineering. It one-shotted this underwater hair simulation with 72,000 indivi…
+❤ 0 · 🔁 286 · 💬 0 · цитат 0 · просмотров 627  
+https://x.com/zeuuss_01/status/2135388486769217804
 
-❤ 0 · 🔁 349 · 💬 0 · цитат 0 · просмотров 528  
-https://x.com/zeuuss_01/status/2135035292704788911
+## 2026-12-22 16:44 UTC · репост
 
-## 2026-12-21 15:31 UTC · репост
+RT @madmadhere: I wanted to test how good Claude Opus 5.6 actually is at spatial reasoning
 
-RT @madmadhere: Higgsfield GPT-Ada one-shotted this in 30 minutes.   
+so I gave it 6 archival photographs and a floor plan from 1964
 
-Assets made in Higgsfield, 3D modeling in Blender and Houdini, final…
+it reconstructed Frank Lloyd Wright’s Pope-Leighey House in 3D, even matching the camera angles of the original photographs
 
-❤ 0 · 🔁 343 · 💬 0 · цитат 0 · просмотров 582  
-https://x.com/zeuuss_01/status/2135035347293888845
+made with https://t.co/BawNU5JJ75 https://t.co/qN0Q85Celh
 
-## 2026-12-21 15:32 UTC · ответ
+❤ 0 · 🔁 256 · 💬 0 · цитат 0 · просмотров 558  
+https://x.com/zeuuss_01/status/2135416192923824227
 
-@axultan Hair and water are the two hardest things in CG
+## 2026-12-22 17:41 UTC · репост
 
-You one-shotted both 🤯🔥
+RT @higgsfield_ai: We asked GPT-Ada to recreate a real-world environment as an interactive 3D game.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
-https://x.com/zeuuss_01/status/2135035717365702715
+We filmed our office on a phone &gt; GPT-Ada reconstructed the space in Blender &gt; imported it into Unreal Engine and built a POV game around it.
 
-## 2026-12-21 15:33 UTC · ответ
+All it took was a phone camera and a model capable of https://t.co/QSUw9k031b https://t.co/ybeFHlCFC0
 
-@madmadhere @OpenAI Michael Bay just asked for the prompt 🤯🔥
+❤ 0 · 🔁 300 · 💬 0 · цитат 0 · просмотров 627  
+https://x.com/zeuuss_01/status/2135430589784203685
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 202  
-https://x.com/zeuuss_01/status/2135035993892004195
+## 2026-12-22 18:40 UTC · репост
 
-## 2026-12-21 15:49 UTC · репост
+RT @adilinthewild: This is what happens when you give GPT-Ada access to Higgsfield Plugin and Houdini
 
-RT @adilinthewild: Higgsfield GPT-Ada. 4 hours of work
+The fact that Ada can handle creature rigging, fluid dynamics and destruction physics is still wild to me https://t.co/yJHYdtM9Sw https://t.co/IuZCz3GpsA
 
-Higgsfield Plugin + Blender + Unreal Engine
+❤ 0 · 🔁 288 · 💬 0 · цитат 0 · просмотров 630  
+https://x.com/zeuuss_01/status/2135445414035779956
 
-@higgsfield creative engineers had ear…
+## 2026-12-22 18:49 UTC · репост
 
-❤ 0 · 🔁 457 · 💬 0 · цитат 0 · просмотров 520  
-https://x.com/zeuuss_01/status/2135040084286021692
+RT @higgsfield_ai: GPT-Ada + Higgsfield Plugin is getting ridiculously good at VFX
 
-## 2026-12-21 15:50 UTC · репост
+Ada handled the VFX pipeline, from character rigging in Blender to procedural shading in Houdini
 
-RT @aytyen: Higgsfield GPT-Ada can reconstruct handwriting from hand movements  
+try the Higgsfield Plugin in ChatGPT https://t.co/NSIO6H2zBq https://t.co/ybeFHlCFC0
 
-I hid the paper from the camera and let it capture only m…
+❤ 0 · 🔁 280 · 💬 0 · цитат 0 · просмотров 643  
+https://x.com/zeuuss_01/status/2135447716775838164
 
-❤ 0 · 🔁 359 · 💬 0 · цитат 0 · просмотров 589  
-https://x.com/zeuuss_01/status/2135040125214359778
+## 2026-12-22 20:40 UTC · репост
 
-## 2026-12-21 15:54 UTC · репост
+RT @axultan: I ran the same code-to-video prompt through Claude Opus 5.6 and 5 other LLMs using Higgsfield MCP
 
-RT @higgsfield_ai: Higgsfield’s creative engineers accessed GPT-Ada through @openai Voyager program. This is what the model does in 40 minu…
+seeing these results side by side makes me incredibly optimistic about the future of creative engineering https://t.co/UHlESPSJAE https://t.co/LdvQIJN8k5
 
-❤ 0 · 🔁 382 · 💬 0 · цитат 0 · просмотров 580  
-https://x.com/zeuuss_01/status/2135041267201610005
+❤ 0 · 🔁 273 · 💬 0 · цитат 0 · просмотров 473  
+https://x.com/zeuuss_01/status/2135475685112107450
 
-## 2026-12-21 16:24 UTC · репост
+## 2026-12-22 20:41 UTC · репост
 
-RT @thewahkeen: We spent over 40B tokens testing GPT-Ada with Higgsfield creative engineers.
+RT @axultan: I directed an entire product commercial from chat using Claude Opus 5.6 and Higgsfield MCP
 
-One of many cool new use cases is that it ide…
+Opus wrote the code for every stage of the Cinema 4D production, from lens geometry to liquid metal simulations and camera movements
 
-❤ 0 · 🔁 341 · 💬 0 · цитат 0 · просмотров 513  
-https://x.com/zeuuss_01/status/2135048760375775470
+all 580 frames across 18 shots were rendered in https://t.co/3TO8F9gcJe https://t.co/LdvQIJN8k5
 
-## 2026-12-21 16:24 UTC · репост
+❤ 0 · 🔁 274 · 💬 0 · цитат 0 · просмотров 437  
+https://x.com/zeuuss_01/status/2135475735758610540
 
-RT @higgsfield_ai: Higgsfield creative engineering team spent over 40 billion tokens testing GPT-Ada.
+## 2026-12-22 20:41 UTC · репост
 
-This is what the model can do fully…
+RT @adilinthewild: Claude Opus 5.6 might be my favorite LLM for 3D animation
 
-❤ 0 · 🔁 367 · 💬 0 · цитат 0 · просмотров 478  
-https://x.com/zeuuss_01/status/2135048795473748047
+Opus built all 4 scenes in Blender using code, with textures and an HDRI generated via Higgsfield MCP
 
-## 2026-12-21 16:24 UTC · репост
+All 720 frames were rendered in Cycles on Higgsfield GPUs https://t.co/C75gKq26af https://t.co/umClFG79Dr
 
-RT @higgsfield_ai: Higgsfield creative engineering team one-shotted this open-world action game with GPT-Ada.
+❤ 0 · 🔁 267 · 💬 0 · цитат 0 · просмотров 445  
+https://x.com/zeuuss_01/status/2135475794365358541
 
-Unreal Engine + Higgsfield P…
+## 2026-12-22 20:41 UTC · репост
 
-❤ 0 · 🔁 437 · 💬 0 · цитат 0 · просмотров 504  
-https://x.com/zeuuss_01/status/2135048834463998291
+RT @madmadhere: I connected Higgsfield MCP to Claude Opus 5.6 and made two 20 cm porcelain warriors fight on a tea table
 
-## 2026-12-21 16:26 UTC · ответ
+I used Houdini and custom Python code for the fracture effects, then rendered all 824 frames in 4K with Blender Cycles on Higgsfield GPUs: https://t.co/0572ALLCck https://t.co/qN0Q85Celh
 
-@adilinthewild @higgsfield @OpenAI I was looking for the "Press Start" button 🤯🔥
+❤ 0 · 🔁 271 · 💬 0 · цитат 0 · просмотров 438  
+https://x.com/zeuuss_01/status/2135475829052244027
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1097  
-https://x.com/zeuuss_01/status/2135049255542989267
+## 2026-12-22 20:41 UTC · репост
 
-## 2026-12-21 16:27 UTC · ответ
+RT @higgsfield_ai: Claude Opus 5.6’s physics simulation capabilities are insane.
 
-@aytyen @OpenAI Now point it at my doctor's hand..
+Opus reconstructed real landscapes in 3D, modeled household objects in code and simulated their interactions.
 
-Humanity needs answers 😭 
+The entire film took under 5 hours to make, including the final 4K render in Blender Cycles on Higgsfield https://t.co/MV7Vqw2Ztm https://t.co/HozY99ITJi
 
-Unreal work 🤯🔥
+❤ 0 · 🔁 265 · 💬 0 · цитат 0 · просмотров 504  
+https://x.com/zeuuss_01/status/2135475865349951531
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 180  
-https://x.com/zeuuss_01/status/2135049641314177218
+## 2026-12-22 20:50 UTC · репост
 
-## 2026-12-21 16:30 UTC · ответ
+RT @adilinthewild: Claude Opus 5.6 made this entire 12-min anime about Einstein FULLY AUTONOMOUSLY with Higgsfield Anime Studio.
 
-@higgsfield_ai @OpenAI Pause it on any frame and you've got a movie poster 🤯🔥
+The whole thing cost me around $35 and took around 2 hours to make.
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 433  
-https://x.com/zeuuss_01/status/2135050317993492792
+Through Higgsfield MCP, Opus generated 45-second sequences in Anime Studio, stitched them together https://t.co/rsN4A3T2pf https://t.co/umClFG79Dr
 
-## 2026-12-21 16:31 UTC · ответ
+❤ 0 · 🔁 293 · 💬 0 · цитат 0 · просмотров 500  
+https://x.com/zeuuss_01/status/2135478141648769065
 
-@thewahkeen Beethoven composed without hearing. 
+## 2026-12-22 21:09 UTC · репост
 
-Now AI hears without sound..
+RT @madmadhere: Claude Opus 5.6 + Higgsfield MCP + Blender = an absurd level of physical detail https://t.co/G8iAxKF9zq https://t.co/qN0Q85Celh
 
-Goosebumps 🤯🔥
+❤ 0 · 🔁 96 · 💬 0 · цитат 0 · просмотров 525  
+https://x.com/zeuuss_01/status/2135482822445904051
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 217  
-https://x.com/zeuuss_01/status/2135050612614242445
+## 2026-12-22 23:39 UTC · репост
 
-## 2026-12-21 16:33 UTC · ответ
+RT @higgsfield_ai: We asked Claude Opus 5.6 + Higgsfield MCP to create a hospital drama with the worst possible combination of characters.
 
-@higgsfield_ai The end of the world" is now a function call ☄️
+The group hug alone required 295,366 simulated points. https://t.co/ZxKh4jh9ln https://t.co/HozY99ITJi
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 273  
-https://x.com/zeuuss_01/status/2135050966466535838
+❤ 0 · 🔁 91 · 💬 0 · цитат 0 · просмотров 495  
+https://x.com/zeuuss_01/status/2135520561967288553
 
-## 2026-12-21 16:34 UTC · ответ
+## 2026-12-23 00:25 UTC · цитата
 
-@higgsfield_ai Rockstar: 13 years. Higgsfield: one prompt 🔥🤯
+f**k z@ck d films..
 
-❤ 23 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3991  
-https://x.com/zeuuss_01/status/2135051251737858401
+this format grew a page to 125K followers with just 27 posts and it's STILL pulling views.
 
-## 2026-12-21 16:34 UTC · репост
+→ 1.1M+ views across just 6 reels
+→ 275K views on a single reel
 
-RT @higgsfield_ai: GPT-Ada + Higgsfield Anime Studio + Unreal Engine = AAA anime game.
+GPT-6.3 Astra can now recreate this format with $0 spent on video generation.
 
-First we generated an anime with @higgsfield Anime…
+get the exact prompts, scripts & 3d files for FREE here: https://t.co/kqTlhafRvy
 
-❤ 0 · 🔁 374 · 💬 0 · цитат 0 · просмотров 562  
-https://x.com/zeuuss_01/status/2135051345019412695
+people sell courses on this lmao.
 
-## 2026-12-21 16:36 UTC · ответ
+go print views before everyone catches on
 
-@higgsfield_ai @higgsfield Anime fans wait years for season 2.
-
-You built the whole game in 7 hours. 
-
-Insane work 🔥
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
-https://x.com/zeuuss_01/status/2135051868464390343
-
-## 2026-12-21 16:44 UTC · цитата
-
-25M views on one UGC video. real creator, real numbers
-
-the wild part? you can rebuild all of it with Claude &amp; Higgsfield. 
-
-this creator doesn't exist
-
-free kit: https://t.co/p80Z9M1jWP
-
-thank me later
-
-want more viral UGC formats to recreate? https://t.co/etSXXvrjCo https://t.co/xGIavL6dqJ
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 770  
-https://x.com/zeuuss_01/status/2135053706588725389
-
-## 2026-12-21 16:52 UTC · репост
-
-RT @axultan: our creative engineering team at @higgsfield spent over 40 BILLION tokens testing GPT-Ada
-
-it's the highest-rated LLM on Higgs…
-
-❤ 0 · 🔁 343 · 💬 0 · цитат 0 · просмотров 574  
-https://x.com/zeuuss_01/status/2135055929620283827
-
-## 2026-12-21 16:53 UTC · ответ
-
-@axultan @higgsfield This is the first smart glasses demo that made me actually want smart glasses 🤯
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 280  
-https://x.com/zeuuss_01/status/2135056152698532174
-
-## 2026-12-21 17:17 UTC · репост
-
-RT @adilinthewild: I spent 1 Billion tokens and 7 hours to one-shot this with GPT-Ada, Higgsfield, and Blender
-
-The complexity of this anim…
-
-❤ 0 · 🔁 353 · 💬 0 · цитат 0 · просмотров 579  
-https://x.com/zeuuss_01/status/2135062116260626774
-
-## 2026-12-21 17:21 UTC · ответ
-
-@adilinthewild I'd watch two hours of this. 
-
-In a cinema. 
-
-With popcorn 🍿
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 340  
-https://x.com/zeuuss_01/status/2135063201603596570
-
-## 2026-12-21 17:41 UTC · репост
-
-RT @madmadhere: here's where some of the 40,000,000,000 tokens our creative engineers at @higgsfield burned through testing GPT-Ada went
-
-w…
-
-❤ 0 · 🔁 326 · 💬 0 · цитат 0 · просмотров 607  
-https://x.com/zeuuss_01/status/2135068202870718772
-
-## 2026-12-21 17:43 UTC · ответ
-
-@madmadhere @higgsfield Luck just got a progress bar 🎲🤯
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 241  
-https://x.com/zeuuss_01/status/2135068587278664091
-
-## 2026-12-21 18:33 UTC · репост
-
-RT @higgsfield_ai: We're happy to be one of the first partners of @OpenAI in Voyager.
-
-Millions of creative engineers build on Higgsfield,…
-
-❤ 0 · 🔁 313 · 💬 0 · цитат 0 · просмотров 501  
-https://x.com/zeuuss_01/status/2135081201182404870
-
-## 2026-12-21 18:33 UTC · репост
-
-RT @higgsfield_ai: GPT-Ada + Higgsfield Plugin reverse-engineered Van Gogh's painting technique.
-
-&gt; Analyzed color and brightness across 37…
-
-❤ 0 · 🔁 324 · 💬 0 · цитат 0 · просмотров 485  
-https://x.com/zeuuss_01/status/2135081248519290913
-
-## 2026-12-21 18:33 UTC · репост
-
-RT @higgsfield_ai: GPT-Ada + Higgsfield GPU created this entire cinematic sequence in pure code.
-
-This is a new benchmark for code-based 3D…
-
-❤ 0 · 🔁 340 · 💬 0 · цитат 0 · просмотров 477  
-https://x.com/zeuuss_01/status/2135081282484736466
-
-## 2026-12-21 18:33 UTC · репост
-
-RT @higgsfield_ai: GPT-Ada + Higgsfield Plugin recreated the ancient Library of Alexandria in Blender.
-
-The library was destroyed in 48 BC,…
-
-❤ 0 · 🔁 334 · 💬 0 · цитат 0 · просмотров 455  
-https://x.com/zeuuss_01/status/2135081316077166936
-
-## 2026-12-21 18:49 UTC · репост
-
-RT @higgsfield_ai: This is what GPT-Ada can do with Higgsfield Plugin in just 10 minutes.
-
-The entire 4K VFX shot took 3 iterations using T…
-
-❤ 0 · 🔁 334 · 💬 0 · цитат 0 · просмотров 591  
-https://x.com/zeuuss_01/status/2135085192188424439
-
-## 2026-12-21 18:51 UTC · ответ
-
-@higgsfield_ai 10 minutes to hold a galaxy between your fingers 🤯🌌
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 41  
-https://x.com/zeuuss_01/status/2135085862430101628
-
-## 2026-12-21 21:23 UTC · репост
-
-RT @higgsfield: Meet Higgsfield x Claude Opus 5.6 for Meta Ads.
-
-Powered by Muse Video 2, Claude takes your product and generates high-conv…
-
-❤ 0 · 🔁 367 · 💬 0 · цитат 0 · просмотров 513  
-https://x.com/zeuuss_01/status/2135124031351214181
-
-## 2026-12-21 21:42 UTC · репост
-
-RT @higgsfield_ai: Claude Opus 5.6 + Higgsfield MCP + Blender + Unreal Engine = AAA-level open-world game
-
-&gt; Connected Higgsfield MCP to Cl…
-
-❤ 0 · 🔁 485 · 💬 0 · цитат 0 · просмотров 476  
-https://x.com/zeuuss_01/status/2135128849218437410
-
-## 2026-12-21 21:44 UTC · ответ
-
-@higgsfield_ai This looks unreal. 
-
-Insane work 🔥
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1258  
-https://x.com/zeuuss_01/status/2135129264966000796
-
-## 2026-12-21 22:00 UTC · репост
-
-RT @adilinthewild: I spent 151 million tokens and 6 hours making this demolition game with Claude Opus 5.6, Higgsfield MCP, Blender, and Un…
-
-❤ 0 · 🔁 301 · 💬 0 · цитат 0 · просмотров 491  
-https://x.com/zeuuss_01/status/2135133408410165657
-
-## 2026-12-21 22:03 UTC · ответ
-
-@adilinthewild 6 hours?? 
-
-This looks like years of work 🤯🔥
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 42  
-https://x.com/zeuuss_01/status/2135134151950959044
-
-## 2026-12-21 22:18 UTC · репост
-
-RT @higgsfield_ai: Claude Opus 5.6 one-shotted this 10-minute Romeo and Juliet anime episode with Higgsfield Anime Studio. https://t.co/ueL…
-
-❤ 0 · 🔁 338 · 💬 0 · цитат 0 · просмотров 414  
-https://x.com/zeuuss_01/status/2135137802362700037
-
-## 2026-12-21 22:18 UTC · репост
-
-RT @madmadhere: Claude Opus 5.6 one-shotted this 12th century Chinese scroll in 3D with Higgsfield MCP
-
-Here's what it did
-&gt;Generated every…
-
-❤ 0 · 🔁 301 · 💬 0 · цитат 0 · просмотров 412  
-https://x.com/zeuuss_01/status/2135137831865692424
-
-## 2026-12-21 22:18 UTC · репост
-
-RT @higgsfield_ai: Claude Opus 5.6 recreated the construction of the Eiffel Tower entirely in code with Higgsfield MCP.
-
-It wrote the tower…
-
-❤ 0 · 🔁 308 · 💬 0 · цитат 0 · просмотров 432  
-https://x.com/zeuuss_01/status/2135137866749550669
-
-## 2026-12-21 22:19 UTC · репост
-
-RT @higgsfield_ai: Claude Opus 5.6 + Higgsfield recreated New York’s original Penn Station, demolished 60 years ago.
-
-We gave it only archi…
-
-❤ 0 · 🔁 286 · 💬 0 · цитат 0 · просмотров 396  
-https://x.com/zeuuss_01/status/2135138027965956256
-
-## 2026-12-21 22:19 UTC · репост
-
-RT @higgsfield_ai: Meet GPT-Ada.
-
-GPT-Ada is ranked #1 on Higgsfield Arena in LLM (Code to Video).
-
-The first in a new class of OpenAI's mo…
-
-❤ 0 · 🔁 345 · 💬 0 · цитат 0 · просмотров 402  
-https://x.com/zeuuss_01/status/2135138065622438139
-
-## 2026-12-21 22:19 UTC · репост
-
-RT @axultan: I wanted to see how far we can push Claude Opus 5.6 to build an AAA-level game
-
-we spent 148 MILLION tokens at @higgsfield bui…
-
-❤ 0 · 🔁 395 · 💬 0 · цитат 0 · просмотров 523  
-https://x.com/zeuuss_01/status/2135138126188495354
-
-## 2026-12-21 22:55 UTC · репост
-
-RT @madmadhere: Claude Opus 5.6 one-shotted this insane snowboarding game with Higgsfield MCP
-
-Honestly the snow is what gets me. 12 millio…
-
-❤ 0 · 🔁 281 · 💬 0 · цитат 0 · просмотров 528  
-https://x.com/zeuuss_01/status/2135147182546415939
-
-## 2026-12-21 23:05 UTC · репост
-
-RT @higgsfield_ai: This is what's possible in just 4 hours with Claude Opus 5.6 and Higgsfield MCP.
-
-A full-scale naval combat game with dy…
-
-❤ 0 · 🔁 283 · 💬 0 · цитат 0 · просмотров 482  
-https://x.com/zeuuss_01/status/2135149727847174328
-
-## 2026-12-21 23:07 UTC · ответ
-
-@higgsfield_ai Pirates of the Caribbean took 5 movies. 
-
-You built the whole sea battle in 4 hours. 
-
-Amazing work 🔥
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/zeuuss_01/status/2135150135298675135
-
-## 2026-12-21 23:18 UTC · репост
-
-RT @higgsfield_ai: Claude Opus 5.6 + Blender + Python + Higgsfield MCP, 8 hours from prompt to gameplay https://t.co/qyy73Txx3w
-
-❤ 0 · 🔁 292 · 💬 0 · цитат 0 · просмотров 514  
-https://x.com/zeuuss_01/status/2135152950859231271
-
-## 2026-12-21 23:20 UTC · ответ
-
-@higgsfield_ai Somewhere a game studio is rewriting its 5-year roadmap 👀 
-
-Incredible work 🤯🔥
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 46  
-https://x.com/zeuuss_01/status/2135153560463822870
-
-## 2026-12-21 23:37 UTC · репост
-
-RT @higgsfield_ai: We asked Claude Opus 5.6 to build the most ambitious racing game it could with a single prompt.
-
-“Build me an open-world…
-
-❤ 0 · 🔁 350 · 💬 0 · цитат 0 · просмотров 417  
-https://x.com/zeuuss_01/status/2135157817640124691
-
-## 2026-12-21 23:37 UTC · репост
-
-RT @adilinthewild: Claude Opus 5.6 built an entire runner game using 142 MILLION tokens with Higgsfield MCP https://t.co/QgytbxDqTh
-
-❤ 0 · 🔁 295 · 💬 0 · цитат 0 · просмотров 497  
-https://x.com/zeuuss_01/status/2135157850250830018
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 613  
+https://x.com/zeuuss_01/status/2135532173021118508

@@ -1,43 +1,74 @@
-# @bon_g — посты за 2026-12-22
+# @bon_g — посты за 2026-12-23
 
-Всего: 4
+Всего: 9
 
-## 2026-12-21 13:47 UTC · пост
+## 2026-12-22 13:39 UTC · цитата
 
-i like solana:HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump here bought some yesterday
+417k likes so far
 
-they’ve been putting out great content and getting solid engagement. hit 17k followers in 2 weeks, their memes are already being posted everywhere and a lot of people are using them as pfps
+$bun coded https://t.co/pHwul4Gxt3
 
-haven’t tweeted about a meme in a while, but the effort they’re putting in and the content they’re creating are worth paying attention to
+❤ 82 · 🔁 5 · 💬 27 · цитат 0 · просмотров 2610  
+https://x.com/bon_g/status/2135369695083499893
 
-memes don’t get talked about on the TL like they used to
+## 2026-12-22 13:40 UTC · ответ
 
-let’s bring that culture back
+@Pumpfun @Polymarket holly 🔥
 
-❤ 62 · 🔁 6 · 💬 27 · цитат 0 · просмотров 1552  
-https://x.com/bon_g/status/2135009186652021197
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
+https://x.com/bon_g/status/2135369875476406617
 
-## 2026-12-21 13:58 UTC · ответ
+## 2026-12-22 14:11 UTC · ответ
 
-@Ieatlarps higher https://t.co/xlTj3THSOE
+@bangersxpt giga virality
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 92  
-https://x.com/bon_g/status/2135012076041175108
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/bon_g/status/2135377786856751408
 
-## 2026-12-21 23:45 UTC · пост
+## 2026-12-22 19:35 UTC · репост
 
-Inter to win the Supercoppa Italiana
+RT @bangersxpt: https://t.co/G2N0d7HCKR
 
-Inter are lifting the trophy at San Siro
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 471  
+https://x.com/bon_g/status/2135459141535617050
 
-Forza Inter! 🔵⚫️ https://t.co/OEswZHxX6J
+## 2026-12-22 20:35 UTC · пост
 
-❤ 46 · 🔁 3 · 💬 22 · цитат 0 · просмотров 4225  
-https://x.com/bon_g/status/2135159865433637073
+longed $STRK on @Pumpfun mobile over dinner right after Anthropic dropped a post quantum $ZEC research note
 
-## 2026-12-21 23:46 UTC · ответ
+%40 and $1.2k profit in 5 minutes
 
-@grod_gg yess
+honestly the fastest and smoothest mobile app for trading perps right now https://t.co/qiskhSQPRz
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 100  
-https://x.com/bon_g/status/2135160089803698456
+❤ 54 · 🔁 1 · 💬 22 · цитат 0 · просмотров 6623  
+https://x.com/bon_g/status/2135474380167627219
+
+## 2026-12-22 20:38 UTC · ответ
+
+@Sol_dium @Pumpfun the best one
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 112  
+https://x.com/bon_g/status/2135475163508715568
+
+## 2026-12-22 21:24 UTC · ответ
+
+@Pumpfun wow
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 86  
+https://x.com/bon_g/status/2135486649702220238
+
+## 2026-12-22 22:19 UTC · ответ
+
+@GiggleAcademy maxmaxmax
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 242  
+https://x.com/bon_g/status/2135500581699735931
+
+## 2026-12-22 23:08 UTC · ответ
+
+@a1lon9 “If you're an active caller and you post high quality content in your callouts, you deserve MORE rewards, not less.”
+
+w update!
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 346  
+https://x.com/bon_g/status/2135512800055448035

@@ -1,25 +1,12 @@
-# @lmrankhan — посты за 2026-12-22
+# @lmrankhan — посты за 2026-12-23
 
-Всего: 2
+Всего: 1
 
-## 2026-12-21 16:18 UTC · репост
+## 2026-12-22 20:09 UTC · пост
 
-RT @freeportmarkets: Options are live on Freeport.
+My general take is that the big AI labs acquiring Trail of Bits and Zellic is primarily a play to secure and monetize crypto.
 
-Trade them at 2pm on a Tuesday. Or 2am on a Sunday.
+Eventually, I expect the labs to monitor onchain rails in perpetuity, collecting a small toll in exchange for securing the network. Over time, they’ll
 
-And you don't have to buy 100 at a…
-
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 735  
-https://x.com/lmrankhan/status/2135047354768060602
-
-## 2026-12-21 16:56 UTC · репост
-
-RT @buffkithq: Introducing buffkit:
-
-Your agentic studio for building ambitious games.
-
-Public beta is live today. Come build with us! http…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 772  
-https://x.com/lmrankhan/status/2135056852391965178
+❤ 194 · 🔁 10 · 💬 18 · цитат 5 · просмотров 17215  
+https://x.com/lmrankhan/status/2135467850286374927

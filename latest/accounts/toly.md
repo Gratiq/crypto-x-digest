@@ -1,117 +1,55 @@
-# @toly — посты за 2026-12-22
+# @toly — посты за 2026-12-23
 
-Всего: 16
+Всего: 6
 
-## 2026-12-21 15:02 UTC · репост
+## 2026-12-22 16:11 UTC · репост
 
-RT @nykdotdev: Benchmarked @blueshift's `solana-falcon512` v0.2.1 against ML-DSA-44 on Solana SBF (mollusk-svm 0.15.1) and live Edgenet (5.…
+RT @nykdotdev: A STARK proof session on @solana could finalize as STATUS_VERIFIED while its committed hash chain still had unread chunks left behind.
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 13691  
-https://x.com/toly/status/2135028214837969012
+Auditing @blueshift's starkraft on-chain verifier (curated by @deanmlittle), I found 3 state-machine gaps in program/src/processor:
+- Finalize https://t.co/E9r3dyRG3A https://t.co/SYZWeB0D8d
 
-## 2026-12-21 15:07 UTC · пост
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 13419  
+https://x.com/toly/status/2135407987737169977
 
-Woot! I think I’ve finally turned the bend with lean slop proofs.  
+## 2026-12-22 19:13 UTC · репост
 
-It built a DSL, kind of like anchor, but for the prover.  So the audit surface can be minimal.  Impl + Declarations are tiny, while machine verified proofs that humans don’t need to look at can be churned out by
+RT @y2kappa: Welcome to the new normal
 
-❤ 215 · 🔁 29 · 💬 4 · цитат 21 · просмотров 47653  
-https://x.com/toly/status/2135029517014229257
+Any guy from his mom's basement can now spawn an agent swarm targeting your entire surface 24/7
 
-## 2026-12-21 16:24 UTC · цитата
+Some Kamino stats from the last 7 days:
+•  74M requests blocked at the edge
+•  ~50k exploit probes across 54 countries
+•  Confirmed ARTEX fleets ramping https://t.co/Pj4MlVNvuH
 
-🧠🧠🧠 https://t.co/JPPczRNQvj
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 12427  
+https://x.com/toly/status/2135453690689716453
 
-❤ 102 · 🔁 11 · 💬 1 · цитат 1 · просмотров 27306  
-https://x.com/toly/status/2135048885366301157
+## 2026-12-22 19:15 UTC · репост
 
-## 2026-12-21 16:26 UTC · цитата
+RT @solana: Quantum made easy with @brimigs https://t.co/j1DVAawxeW
 
-🧠🧠🧠 https://t.co/6vmjUp4hoJ
+❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 8196  
+https://x.com/toly/status/2135454297643176338
 
-❤ 73 · 🔁 9 · 💬 1 · цитат 2 · просмотров 24470  
-https://x.com/toly/status/2135049222206742549
+## 2026-12-23 00:14 UTC · репост
 
-## 2026-12-21 16:28 UTC · ответ
+RT @boxmining: Opus 5.6 Recreation of a game I made in 2015 - I fed it a recording of a playthrough of the original game and it built this with a single prompt. The original was built by a team of 30 people over 3 years. Now it's done in 3 hours.... https://t.co/TbHBxfXZiB
 
-@nykdotdev @qkniep and @TheWattenhofer have a hash based sig scheme that’s much faster to verify.
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 9992  
+https://x.com/toly/status/2135529545705075077
 
-❤ 8 · 🔁 0 · 💬 3 · цитат 1 · просмотров 2473  
-https://x.com/toly/status/2135049750693220575
+## 2026-12-23 00:15 UTC · цитата
 
-## 2026-12-21 16:31 UTC · ответ
+TowerBFT remains an unsolved millennium prize https://t.co/19d9EA5Htq
 
-@7LayerMagik lol
+❤ 82 · 🔁 11 · 💬 1 · цитат 2 · просмотров 29664  
+https://x.com/toly/status/2135529783920636375
 
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2848  
-https://x.com/toly/status/2135050444154266031
+## 2026-12-23 00:19 UTC · цитата
 
-## 2026-12-21 18:58 UTC · ответ
+Quantum glow up https://t.co/7zSogZyZVw
 
-@nykdotdev Why not just make these vector addresses, assuming ed25519 is dead, pokos for that address basically reassigns it to vector.
-
-❤ 10 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2764  
-https://x.com/toly/status/2135087611740049567
-
-## 2026-12-21 19:28 UTC · ответ
-
-@nykdotdev I am saying design invoke signed to do this for reassigned ed255, since ed255 is dead there is no possibility of collision in that case.
-
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4401  
-https://x.com/toly/status/2135095121050059135
-
-## 2026-12-21 19:31 UTC · ответ
-
-@nykdotdev Then pda bump can be 0 for everything by default.
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4330  
-https://x.com/toly/status/2135095739604939060
-
-## 2026-12-21 20:35 UTC · ответ
-
-@jacobvcreech @cavemanloverboy I think u just want antt decls, not all of rattle.  You can probably one shot this into rust now.
-
-❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2416  
-https://x.com/toly/status/2135111954486473131
-
-## 2026-12-21 20:37 UTC · цитата
-
-U are still on astra?!?! https://t.co/y0q1LI7tJx
-
-❤ 217 · 🔁 5 · 💬 12 · цитат 2 · просмотров 47595  
-https://x.com/toly/status/2135112323572670811
-
-## 2026-12-21 20:38 UTC · цитата
-
-🤯🤯🤯 https://t.co/TC15zqVSPA
-
-❤ 68 · 🔁 3 · 💬 0 · цитат 0 · просмотров 30293  
-https://x.com/toly/status/2135112587507650798
-
-## 2026-12-21 20:40 UTC · цитата
-
-Idea guy decade https://t.co/2zZEyPw4q2
-
-❤ 629 · 🔁 27 · 💬 4 · цитат 2 · просмотров 55018  
-https://x.com/toly/status/2135113232755085734
-
-## 2026-12-21 22:30 UTC · репост
-
-RT @nykdotdev: Agave PR #106 just merged, raising TPU and TPU-forward QUIC streams from 4 KiB to 8 KiB for SIMD-0742. I benchmarked the exa…
-
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11632  
-https://x.com/toly/status/2135140811021152407
-
-## 2026-12-21 23:42 UTC · цитата
-
-🤯🤯🤯 https://t.co/nr3Mu8nTvX
-
-❤ 70 · 🔁 6 · 💬 0 · цитат 2 · просмотров 26490  
-https://x.com/toly/status/2135159063948525609
-
-## 2026-12-22 00:36 UTC · цитата
-
-Modelstan https://t.co/oGMtXu2JwD https://t.co/uZomy7pp4o
-
-❤ 70 · 🔁 3 · 💬 1 · цитат 5 · просмотров 21116  
-https://x.com/toly/status/2135172594932580774
+❤ 246 · 🔁 20 · 💬 46 · цитат 2 · просмотров 27043  
+https://x.com/toly/status/2135530787672031403

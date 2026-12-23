@@ -1,53 +1,38 @@
-# @hansolar21 — посты за 2026-12-22
+# @hansolar21 — посты за 2026-12-23
 
-Всего: 7
+Всего: 5
 
-## 2026-12-21 09:08 UTC · цитата
+## 2026-12-22 13:19 UTC · цитата
 
-Lets make sure to send the satoshi coins to 0x000000000000000000000000000000000000dEaD https://t.co/7UqaPHlHPO
+Variational going institutional https://t.co/gP3GvSkg1L
 
-❤ 45 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4263  
-https://x.com/hansolar21/status/2134938953858089187
+❤ 191 · 🔁 7 · 💬 21 · цитат 0 · просмотров 5909  
+https://x.com/hansolar21/status/2135364677609926895
 
-## 2026-12-21 09:13 UTC · ответ
+## 2026-12-22 14:52 UTC · ответ
 
-@Sellingvol Maybe we should be reading the bible instead 😁
+@magonia_B @variational_lvs 레츠꼬!!!
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 933  
-https://x.com/hansolar21/status/2134940333817647284
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 228  
+https://x.com/hansolar21/status/2135387944919978204
 
-## 2026-12-21 10:33 UTC · пост
+## 2026-12-23 01:06 UTC · ответ
 
-If you're shorting here, just know who your company is 👀 https://t.co/06HXgxx6tC
+@RWAMEMETHEBULL @Bridge34__ @flapdotsh @flap_eco Thanks for the invite yesterday!
 
-❤ 142 · 🔁 5 · 💬 13 · цитат 0 · просмотров 19795  
-https://x.com/hansolar21/status/2134960496721924192
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 133  
+https://x.com/hansolar21/status/2135542474504613946
 
-## 2026-12-21 10:42 UTC · цитата
+## 2026-12-23 01:54 UTC · пост
 
-@zephyr_z9 The Korean robotics rotation started 1 week earlier
-https://t.co/lv4ovk8VW8 https://t.co/g1KEQ4npFZ
+Good food in Seoul and even better stories about AI agents gone rogue. https://t.co/qK8SYG4vPp
 
-❤ 6 · 🔁 1 · 💬 0 · цитат 0 · просмотров 854  
-https://x.com/hansolar21/status/2134962644197269509
+❤ 33 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3304  
+https://x.com/hansolar21/status/2135554657359671499
 
-## 2026-12-21 10:49 UTC · ответ
+## 2026-12-23 04:05 UTC · ответ
 
-@marketsxx Profitable traders seem to be holding their positions, while unprofitable guys looking like they're aggressively shorting.
+@cp0xdotcom @variational_io https://t.co/bHkekTKN6J
 
-❤ 8 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1473  
-https://x.com/hansolar21/status/2134964379489882149
-
-## 2026-12-21 16:26 UTC · ответ
-
-@doodlely213 https://t.co/KF0eeHY9y6
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 397  
-https://x.com/hansolar21/status/2135049237624975755
-
-## 2026-12-21 22:43 UTC · ответ
-
-@0xAmol @marketsxx Im looking at changes, not the absolute ratios
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 87  
-https://x.com/hansolar21/status/2135144127964869010
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
+https://x.com/hansolar21/status/2135587659661840647

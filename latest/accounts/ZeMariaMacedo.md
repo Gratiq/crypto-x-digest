@@ -1,61 +1,36 @@
-# @ZeMariaMacedo — посты за 2026-12-22
+# @ZeMariaMacedo — посты за 2026-12-23
 
-Всего: 8
+Всего: 3
 
-## 2026-12-21 16:41 UTC · пост
+## 2026-12-22 09:01 UTC · ответ
 
-My main Portuguese bank, Caixa, is down due to a cyberattack
+@keplrwallet I found one of my old wallets got swept on 9 Nov but it looks like it all went to neutron1ng0kmvd2rz7mzh9x6227n8mqc43whn58vvul44 which is one of the recovery wallets
 
-Wishing the hackers the best of luck getting any money out. Hope they have a Portuguese phone number, a physical card reader, a matrix card and a free Tuesday morning to visit their local branch
+What do I need to do on my side to get this recovered?
 
-❤ 4083 · 🔁 189 · 💬 79 · цитат 33 · просмотров 161486  
-https://x.com/ZeMariaMacedo/status/2135053044706312299
+Thank you 🙏
 
-## 2026-12-21 16:41 UTC · ответ
+❤ 12 · 🔁 2 · 💬 9 · цитат 2 · просмотров 5737  
+https://x.com/ZeMariaMacedo/status/2135299596079558862
 
-The beauty of Portuguese banking is that even if someone steals your identity, they still can't access your money. The problem is neither can you.
+## 2026-12-22 22:12 UTC · цитата
 
-❤ 573 · 🔁 15 · 💬 5 · цитат 2 · просмотров 19329  
-https://x.com/ZeMariaMacedo/status/2135053127992619313
+Buying more crypto 
 
-## 2026-12-21 19:55 UTC · ответ
+Feels great https://t.co/dxDZyZ99O2
 
-@Grantblocmates the mortgage rates are the reason i put up with everything else
+❤ 14 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2099  
+https://x.com/ZeMariaMacedo/status/2135498833581035892
 
-❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 6107  
-https://x.com/ZeMariaMacedo/status/2135101813804208551
+## 2026-12-22 22:36 UTC · цитата
 
-## 2026-12-22 00:10 UTC · ответ
+Who would you rather have guarding your money?
 
-@cryptrus https://t.co/1iPmiyp4rm
+a) the most cracked cryptographers on earth + Claude, building in the open
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 975  
-https://x.com/ZeMariaMacedo/status/2135166029806633050
+b) the IT guy at Caixa Geral de Depósitos
 
-## 2026-12-22 00:10 UTC · ответ
+Just like that, AI goes from crypto's biggest FUD to its bull case https://t.co/cP3mKXQ3QD
 
-@huvoliveira é preciso rir para n chorar
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 425  
-https://x.com/ZeMariaMacedo/status/2135166092662460465
-
-## 2026-12-22 00:10 UTC · ответ
-
-@miguelnabais metes debaixo da cama?
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 561  
-https://x.com/ZeMariaMacedo/status/2135166169640325361
-
-## 2026-12-22 00:11 UTC · ответ
-
-@dmihal https://t.co/HH8GL23KYu
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1026  
-https://x.com/ZeMariaMacedo/status/2135166274426540540
-
-## 2026-12-22 00:11 UTC · ответ
-
-@ZacariahHeim cheap mortgages
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 493  
-https://x.com/ZeMariaMacedo/status/2135166353376165977
+❤ 52 · 🔁 2 · 💬 3 · цитат 0 · просмотров 3834  
+https://x.com/ZeMariaMacedo/status/2135504889384194474

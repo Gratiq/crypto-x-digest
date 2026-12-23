@@ -1,291 +1,174 @@
-# @frankdegods — посты за 2026-12-22
+# @frankdegods — посты за 2026-12-23
 
-Всего: 35
+Всего: 23
 
-## 2026-12-21 08:59 UTC · пост
+## 2026-12-22 14:40 UTC · репост
 
-if adam back is satoshi then btc should just go to zero? 
+RT @zerohedge: Why the market no longer makes sense: in 2026, for the first time, quant funds manage more AUM than fundamental funds. It's all just momentum and factors https://t.co/Vv9lkyz4eJ
 
-all the theories that point to him don’t hold up. all his communications recently are quite lame and uninspiring.
+❤ 0 · 🔁 170 · 💬 0 · цитат 0 · просмотров 10962  
+https://x.com/frankdegods/status/2135384921136922670
 
-he’s not satoshi and his tweet is the gayest chud cringe shit ive ever seen
+## 2026-12-22 15:34 UTC · репост
 
-❤ 480 · 🔁 10 · 💬 61 · цитат 3 · просмотров 44136  
-https://x.com/frankdegods/status/2134936811830943951
+RT @akshaybd: ok so the future is basically military AI (frontier, unrestricted), elite/enterprise AI (pay a lot for models with commercial sophistication but security restrictions) and consumer AI (slop)
 
-## 2026-12-21 09:06 UTC · ответ
+median iq of society will drop off a cliff https://t.co/KeY3v28MoJ
 
-like he speaks like a fedora maximalist and has used this line of logic before, just so cringe https://t.co/r2WXQvPpac
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11488  
+https://x.com/frankdegods/status/2135398667070689374
 
-❤ 23 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4070  
-https://x.com/frankdegods/status/2134938583102586899
+## 2026-12-22 15:45 UTC · пост
 
-## 2026-12-21 09:06 UTC · ответ
+if i close the tab, it can't hurt me
 
-@Sabrx0 its not him, if it is, its just over g
+❤ 288 · 🔁 7 · 💬 89 · цитат 1 · просмотров 24573  
+https://x.com/frankdegods/status/2135401409780531207
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1796  
-https://x.com/frankdegods/status/2134938658918596882
+## 2026-12-22 16:26 UTC · цитата
 
-## 2026-12-21 09:18 UTC · цитата
+gulp
 
-zero weight in anything this guy says
+https://t.co/QXKjYA892n
 
-he’s been using this rhetoric for years https://t.co/FkoGS4Tqm1 https://t.co/5ZuXM7Ma24
+❤ 8 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2221  
+https://x.com/frankdegods/status/2135411653143630263
 
-❤ 156 · 🔁 10 · 💬 29 · цитат 1 · просмотров 32948  
-https://x.com/frankdegods/status/2134941563587547167
+## 2026-12-22 16:33 UTC · ответ
 
-## 2026-12-21 09:19 UTC · ответ
+@0xuberM how is it different than what already is the case
 
-@0xNasta occam’s razor overwhelmingly point to dead
+❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1398  
+https://x.com/frankdegods/status/2135413328331579893
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2021  
-https://x.com/frankdegods/status/2134941734891085946
+## 2026-12-22 17:34 UTC · ответ
 
-## 2026-12-21 09:20 UTC · ответ
+@oldbooksguy damn gg
 
-@signalnotyap a large % of btc value comes from satoshi’s posting aura
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1673  
+https://x.com/frankdegods/status/2135428749487174060
 
-❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2006  
-https://x.com/frankdegods/status/2134941950440612046
+## 2026-12-22 19:00 UTC · ответ
 
-## 2026-12-21 09:22 UTC · ответ
+@Tradermayne im sure with opus 5.7, you could get it back! ;)
 
-@sharkguytries its not odd he tweeted, its disappointing people still take his mumblings seriously
+❤ 34 · 🔁 0 · 💬 3 · цитат 0 · просмотров 8769  
+https://x.com/frankdegods/status/2135450348319834470
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1846  
-https://x.com/frankdegods/status/2134942517636522370
+## 2026-12-22 20:43 UTC · цитата
 
-## 2026-12-21 09:24 UTC · ответ
+hey @OpenAI, @xai, @GoogleDeepMind 
 
-@Deestar no he’s not
+time to share your findings next https://t.co/VvxGutPbpd
 
-❤ 11 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1977  
-https://x.com/frankdegods/status/2134943116000104910
+❤ 292 · 🔁 12 · 💬 27 · цитат 2 · просмотров 26843  
+https://x.com/frankdegods/status/2135476449016422648
 
-## 2026-12-21 09:33 UTC · пост
+## 2026-12-22 20:54 UTC · цитата
 
-You can tell Adam Back is not Satoshi simply by his aura.
+chills... 🥶 https://t.co/nGDZsY7z6F
 
-Bitcoin’s original value can be directly attributed to Satoshi’s aura, purely by how he posted.
+❤ 179 · 🔁 3 · 💬 23 · цитат 0 · просмотров 26293  
+https://x.com/frankdegods/status/2135479086009209118
 
-Adam’s aura has green flies. Poop-like in some sense. So, no way it could be him.
+## 2026-12-22 21:09 UTC · репост
 
-❤ 8 · 🔁 0 · 💬 3 · цитат 0 · просмотров 13066  
-https://x.com/frankdegods/status/2134945256483221817
+RT @goodalexander: the solution to all the problems AI causes is always more AI
 
-## 2026-12-21 09:34 UTC · пост
+❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 9112  
+https://x.com/frankdegods/status/2135482937500139653
 
-You can tell Adam Back is not Satoshi by his aura.
+## 2026-12-22 21:54 UTC · репост
 
-Bitcoin’s original value can be directly attributed to Satoshi’s aura, purely from how he posted.
+RT @based16z: Let’s fuck up some fund managers EOY https://t.co/P0puz0CHdJ
 
-Adam’s aura has green flies. Poop-like in some sense. So, no way it could be him.
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 8613  
+https://x.com/frankdegods/status/2135494277677592591
 
-❤ 802 · 🔁 11 · 💬 141 · цитат 12 · просмотров 57109  
-https://x.com/frankdegods/status/2134945478391353846
+## 2026-12-22 21:55 UTC · ответ
 
-## 2026-12-21 09:34 UTC · ответ
+@OpenAI post your cryptography findings or just admit anthropic is better
 
-@sanjfomojis i know. it’s not him. can’t say much more.
+❤ 103 · 🔁 3 · 💬 8 · цитат 0 · просмотров 4879  
+https://x.com/frankdegods/status/2135494471894569115
 
-❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1698  
-https://x.com/frankdegods/status/2134945569705722119
+## 2026-12-22 22:57 UTC · репост
 
-## 2026-12-21 09:39 UTC · ответ
+RT @tempst0: For anyone trying to figure out Anthropic's notes on BTC, we actually broke down the same proposal in our crypto year ahead report
 
-@citadelwolff Old and irresponsible.
+It's a soft fork that adds one new address type. U move ur coins once and spend like normal with a bigger elliptic curve key, and if curves ever https://t.co/WsLaoh2vX2
 
-❤ 15 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2709  
-https://x.com/frankdegods/status/2134946943235235962
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 9104  
+https://x.com/frankdegods/status/2135510121128083850
 
-## 2026-12-21 09:44 UTC · ответ
+## 2026-12-22 23:02 UTC · пост
 
-@riskmaxxing He’s been saying this whole “just because coins haven’t moved doesn’t mean he’s dead” thing for years. Nothing new was communicated today.
+Claude Duet is slowly becoming the best AI app in the world. No bias, just calling it like I see it.
 
-❤ 30 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3148  
-https://x.com/frankdegods/status/2134948166705271180
+❤ 542 · 🔁 15 · 💬 89 · цитат 4 · просмотров 60310  
+https://x.com/frankdegods/status/2135511362256158761
 
-## 2026-12-21 10:11 UTC · ответ
+## 2026-12-22 23:10 UTC · ответ
 
-@JohannMarkov len &amp; hal
+@panduhxprezz Well now I can continue all my Claude Code stuff in there + it has computer use so basically can consolidate and use it for everything.
 
-❤ 17 · 🔁 0 · 💬 7 · цитат 1 · просмотров 2566  
-https://x.com/frankdegods/status/2134954936303570953
+❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3522  
+https://x.com/frankdegods/status/2135513324519583945
 
-## 2026-12-21 12:27 UTC · ответ
+## 2026-12-22 23:12 UTC · ответ
 
-@LacyHimself think of a better name than jarvis
+@Topo_G You're 100% right and I could basically never cancel my GrokBot subscription because of the X access. Still, I feel like Duet is basically getting goated at everything else.
 
-❤ 34 · 🔁 0 · 💬 13 · цитат 0 · просмотров 8849  
-https://x.com/frankdegods/status/2134989218946621802
+❤ 14 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4871  
+https://x.com/frankdegods/status/2135513736014123045
 
-## 2026-12-21 12:29 UTC · ответ
+## 2026-12-23 00:01 UTC · цитата
 
-@AlchemistTheOG i like it 😂
+looking forward to see how anthropic, openai, gemini, and xai contribute to these discussions https://t.co/9MCEMGFHIX
 
-❤ 37 · 🔁 0 · 💬 13 · цитат 0 · просмотров 2725  
-https://x.com/frankdegods/status/2134989623990636957
+❤ 105 · 🔁 6 · 💬 32 · цитат 1 · просмотров 19624  
+https://x.com/frankdegods/status/2135526128710533624
 
-## 2026-12-21 13:04 UTC · цитата
+## 2026-12-23 00:05 UTC · репост
 
-Most of the bear cases are still unanswered. I think the biggest ones are:
+RT @Sleepysolcap: Btc going back to 64k~ is going to reignite consumer confidence and delay the recession fwiw.
 
--Are we overbuilding for AI?
--Will AI hack cryptography?
--Are semis/memory already topped?
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 8905  
+https://x.com/frankdegods/status/2135527117358301382
 
-However, for the first time in a while credible bull stories are finding their footing. 
+## 2026-12-23 00:44 UTC · репост
 
-Personally, I think Leopold’s November essay planted the seeds for all this.
+RT @stogolp: Anthropic's new AI research says Zcash "runs perhaps the most sophisticated cryptography ever deployed."
 
--race to recursive self improvement
--ANT price discovery
--Skydive growing
--impending Chinese models
--battle against guardrails (open/abliterated models)
--cybersecurity category growth
--biology as the next major lab focus
--post quantum cryptography being safer than banks
+Bonk guy: https://t.co/JCs0PI8eHd
 
-Stories like this spark debates about upside. People are discussing potential winners and losers again instead of debating how bad everything will be.
+❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 8764  
+https://x.com/frankdegods/status/2135536877155541396
 
-So, that’s a nice change of pace! 
+## 2026-12-23 01:14 UTC · пост
 
-Monitoring & reporting what I see as it happens, hope we can hit some chunky moves to close out 26 and all thru next year
+everyone still cares way too much :/
 
-❤ 215 · 🔁 8 · 💬 33 · цитат 0 · просмотров 27791  
-https://x.com/frankdegods/status/2134998477944107353
+❤ 243 · 🔁 1 · 💬 59 · цитат 2 · просмотров 23024  
+https://x.com/frankdegods/status/2135544597623480673
 
-## 2026-12-21 13:16 UTC · ответ
+## 2026-12-23 01:24 UTC · ответ
 
-@blockgraze have you tried instinct?
+@gr3gor14n i hope it doesn't work but...
 
-❤ 12 · 🔁 1 · 💬 9 · цитат 0 · просмотров 6341  
-https://x.com/frankdegods/status/2135001354569671096
+❤ 19 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2388  
+https://x.com/frankdegods/status/2135547165745312102
 
-## 2026-12-21 13:17 UTC · ответ
+## 2026-12-23 02:10 UTC · ответ
 
-@blockgraze stuff like higgsfield makes sense too
+@andyyy hi andy
 
-❤ 10 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3010  
-https://x.com/frankdegods/status/2135001657817903346
+❤ 10 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1399  
+https://x.com/frankdegods/status/2135558721262559510
 
-## 2026-12-21 13:20 UTC · ответ
+## 2026-12-23 02:11 UTC · пост
 
-@noahrshinn @amazon nice. congrats
+Jensen candle (0 relation to crypto) was 5x bigger than this
 
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3099  
-https://x.com/frankdegods/status/2135002460846797299
-
-## 2026-12-21 14:56 UTC · пост
-
-everytime i try to be bullish the universe punishes me
-
-❤ 414 · 🔁 7 · 💬 114 · цитат 5 · просмотров 27476  
-https://x.com/frankdegods/status/2135026747083223373
-
-## 2026-12-21 15:01 UTC · ответ
-
-@Veazzrlep skillmaxxing
-
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1546  
-https://x.com/frankdegods/status/2135027823891132629
-
-## 2026-12-21 15:04 UTC · репост
-
-RT @0xVantaa: OpenAI gives your biggest competitor early access to a model you can’t use, how comfortable are you building your entire busi…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 11276  
-https://x.com/frankdegods/status/2135028705722618205
-
-## 2026-12-21 15:42 UTC · пост
-
-yeah idk
-
-❤ 146 · 🔁 2 · 💬 64 · цитат 2 · просмотров 21994  
-https://x.com/frankdegods/status/2135038121758900694
-
-## 2026-12-21 15:53 UTC · репост
-
-RT @citadelwolff: LMAOO https://t.co/ppygCZYJfW
-
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 11144  
-https://x.com/frankdegods/status/2135041069691838519
-
-## 2026-12-21 16:35 UTC · репост
-
-RT @rbthreek: Are we ready to talk about how btc has closed below 50k every single day but one since GCR tweeted and called it the value zo…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 11084  
-https://x.com/frankdegods/status/2135051473008615898
-
-## 2026-12-21 19:17 UTC · ответ
-
-@SoskaKyle would that include price going down too?
-
-❤ 13 · 🔁 0 · 💬 4 · цитат 0 · просмотров 5553  
-https://x.com/frankdegods/status/2135092299709530258
-
-## 2026-12-21 21:28 UTC · пост
-
-asked opus 5.6 to make a video on if $ant can still moon https://t.co/jNvekTRCNm
-
-❤ 15 · 🔁 1 · 💬 3 · цитат 0 · просмотров 11178  
-https://x.com/frankdegods/status/2135125274757091464
-
-## 2026-12-21 21:30 UTC · пост
-
-asked opus 5.6 if $ant can still moon https://t.co/masDJasJGH
-
-❤ 137 · 🔁 4 · 💬 30 · цитат 0 · просмотров 21373  
-https://x.com/frankdegods/status/2135125812655558732
-
-## 2026-12-21 22:33 UTC · ответ
-
-@Evan_ss6 bentley continental prob
-
-❤ 7 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3257  
-https://x.com/frankdegods/status/2135141731721158675
-
-## 2026-12-21 22:42 UTC · ответ
-
-@Evan_ss6 2027 gonna be lit then!
-
-❤ 12 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1513  
-https://x.com/frankdegods/status/2135144022565933178
-
-## 2026-12-21 22:48 UTC · ответ
-
-@JoyceanNoia yeah its definitely instantly my favorite model
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1129  
-https://x.com/frankdegods/status/2135145308640198831
-
-## 2026-12-21 23:13 UTC · цитата
-
-the fact that Opus has mixed reviews on launch day is why it'll be the most loved model Anthropic has put out.
-
-whenever people glaze new launches unanimously on day one, the hype is always short lived. it's a universal rule.
-
-i've been jaded by new models for a while but within a few hours it's clear Opus (and Sonnet) 5.6 are objectively *fresh* models. Feels fun.
-
-❤ 115 · 🔁 1 · 💬 29 · цитат 0 · просмотров 19382  
-https://x.com/frankdegods/status/2135151628525220281
-
-## 2026-12-22 00:35 UTC · ответ
-
-@WillManidis Amen
-
-❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1650  
-https://x.com/frankdegods/status/2135172361582465516
-
-## 2026-12-22 00:38 UTC · пост
-
-honest question: could they just run their internal models all day on pumping the $ant stock?
-
-how would super intelligence approach that eval?
-
-❤ 121 · 🔁 0 · 💬 41 · цитат 3 · просмотров 23395  
-https://x.com/frankdegods/status/2135173104657940591
+❤ 265 · 🔁 2 · 💬 31 · цитат 2 · просмотров 25229  
+https://x.com/frankdegods/status/2135558920533889093

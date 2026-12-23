@@ -1,215 +1,170 @@
-# @blknoiz06 — посты за 2026-12-22
+# @blknoiz06 — посты за 2026-12-23
 
-Всего: 27
+Всего: 19
 
-## 2026-12-21 09:16 UTC · ответ
+## 2026-12-22 07:48 UTC · ответ
 
-@papertrade_xyz can you guys add spcx also
+@notthreadguy @jlppfeffer @jlppfeffer please!
 
-❤ 71 · 🔁 2 · 💬 22 · цитат 1 · просмотров 12435  
-https://x.com/blknoiz06/status/2134941185797988423
+❤ 22 · 🔁 0 · 💬 15 · цитат 0 · просмотров 7449  
+https://x.com/blknoiz06/status/2135281367361736750
 
-## 2026-12-21 10:05 UTC · репост
+## 2026-12-22 18:24 UTC · репост
 
-RT @AkadoSang: Hyperliquid https://t.co/Zl8LYloE2p
+RT @ScottWu46: guys, AI safety is the #1 problem that humanity needs to solve right now.
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 39141  
-https://x.com/blknoiz06/status/2134953339859173500
+and i believe we can solve it, but we're going to need meaningful intervention and coordination to get there.
 
-## 2026-12-21 10:16 UTC · репост
+i'm sure this still sounds far-fetched to some of you, but i hope that me putting this out there as someone who's not a doomer/EA type is meaningful to convince even one skeptic to reconsider. almost every major researcher & tech leader that i talk to is saying the same in private.
 
-RT @citrini: Our fourth annual installment of our year-end trades is live. Every year it gets predictably longer. 
+i don't claim to have all the answers on what the right policies, guardrails, or model development schedules are, but we'll need to be able to discuss this openly and assume good faith. of course different players have their own incentives but honestly there is too much cynicism in the conversation and most folks just want to see the technology be a force for good. the first step in solving the problem is recognizing that we have one.
 
-Linear growth is nice f…
+❤ 0 · 🔁 578 · 💬 0 · цитат 0 · просмотров 36993  
+https://x.com/blknoiz06/status/2135441269790785824
 
-❤ 0 · 🔁 56 · 💬 0 · цитат 0 · просмотров 39970  
-https://x.com/blknoiz06/status/2134956061941706886
+## 2026-12-22 19:32 UTC · репост
 
-## 2026-12-21 11:29 UTC · пост
+RT @brexton: The biggest problem that most founders face right now is that they're not dreaming big enough or that they're not ambitious enough when we're all staring down the barrel of an exponential technology (AGI/RSI/etc)
 
-i think what separates good traders from great ones is how much money they're able to keep over time
+There's this subtle undercurrent where we've subconsciously https://t.co/kjKL6g8e56
 
-making money in favorable market conditions is easy. having a repeatable process, preserving capital during bad years and consistently compounding is what matters https://t.co/uO6zfwzT0V
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 36017  
+https://x.com/blknoiz06/status/2135458449676791923
 
-❤ 544 · 🔁 44 · 💬 177 · цитат 11 · просмотров 78133  
-https://x.com/blknoiz06/status/2134974524328403172
+## 2026-12-22 21:52 UTC · репост
 
-## 2026-12-21 20:08 UTC · репост
+RT @LeviGMI: Threadguy says Anthropic just picked crypto's side in the war for cryptography
 
-RT @AnthropicAI: Claude Opus 5.6 and Sonnet 5.6 are here:
+"Anthropic comes out and they say, 'We are now working on behalf of the cryptocurrency industry. We are auditing potential upgrades for Bitcoin. We are auditing potential upgrades for Zcash. We have https://t.co/f59cC5mnsf https://t.co/HzCnxjdJY2
 
-❤ 0 · 🔁 1208 · 💬 0 · цитат 0 · просмотров 31703  
-https://x.com/blknoiz06/status/2135105100452598143
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 32457  
+https://x.com/blknoiz06/status/2135493777347297735
 
-## 2026-12-21 20:08 UTC · репост
+## 2026-12-22 22:43 UTC · репост
 
-RT @claudeai: Opus 5.6 is a substantial improvement on Opus 5.5, particularly in vision and spatial awareness.
+RT @brimigs: More quantum chats. I want everyone to understand exactly how all of this works.
 
-Sonnet 5.6 also shows great…
+This one breaks down signatures, the part Solana is changing ⤵️ https://t.co/3UTlTEH6v5
 
-❤ 0 · 🔁 799 · 💬 0 · цитат 0 · просмотров 33911  
-https://x.com/blknoiz06/status/2135105235949699205
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 31463  
+https://x.com/blknoiz06/status/2135506619882524888
 
-## 2026-12-21 20:40 UTC · репост
+## 2026-12-23 00:19 UTC · репост
 
-RT @jlppfeffer: Thank you to everyone who has engaged with my post from Thursday on investing in ASI v AGI. 
+RT @Evan_ss6: Dario’s Pump Fun callout rewards could save the AI trade
 
-There were a number of though…
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 25378  
+https://x.com/blknoiz06/status/2135530826649784353
 
-❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 31399  
-https://x.com/blknoiz06/status/2135113155860910376
+## 2026-12-23 00:20 UTC · репост
 
-## 2026-12-21 20:40 UTC · репост
+RT @a1lon9: We’re updating the “Selective Caller” boost for Callout Rewards.
 
-RT @jlppfeffer: A little over a year ago, I tweeted with the reflection that we were living a massive and irreversible wealth shift between…
+Previously, the boost went to users who made fewer than 10 callouts per week. The thinking was that users making fewer callouts meant their callouts were more likely to be higher quality.
 
-❤ 0 · 🔁 55 · 💬 0 · цитат 0 · просмотров 31009  
-https://x.com/blknoiz06/status/2135113190031987121
+The problem was that this https://t.co/gaWZbkEKtw
 
-## 2026-12-21 20:40 UTC · репост
+❤ 0 · 🔁 68 · 💬 0 · цитат 0 · просмотров 22513  
+https://x.com/blknoiz06/status/2135530838897111393
 
-RT @jlppfeffer: Q: Some of you think the Singularity implies such abundance that we will go post-economic, so you ask, why bother investing…
+## 2026-12-23 01:10 UTC · ответ
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 30935  
-https://x.com/blknoiz06/status/2135113214471942467
+@controlcthenv why
 
-## 2026-12-21 20:40 UTC · репост
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3700  
+https://x.com/blknoiz06/status/2135543520538849631
 
-RT @jlppfeffer: Q: Why do I think recursive self-improvement (RSI) leads to sustainable value creation and capture and a winner-takes-most/…
+## 2026-12-23 01:29 UTC · репост
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 30849  
-https://x.com/blknoiz06/status/2135113235741171747
+RT @MikeIppolito_: I know it's been a tough year, but let's not throw the baby out with the bath water.
 
-## 2026-12-21 20:40 UTC · репост
+2027's gonna be great I can feel it in me bones. https://t.co/d7VuB5uTtM
 
-RT @jlppfeffer: Q: Why do I think ANT is currently the front runner?
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 25563  
+https://x.com/blknoiz06/status/2135548224224260388
 
-A: 
+## 2026-12-23 02:29 UTC · ответ
 
-Anthropic: 
-- seems currently to be ahead of competitors in auto…
+wish i had a more thoroughly researched take but it seems to me that we are entering an age of abundance where superintelligence is easily accessible to the average man, if the trends of ai getting increasingly competent and increasingly cheap continue then it should follow that humans should be able to utilize these agents to be a lot more efficient at their jobs, if the workforce collectively becomes a lot more efficient and productive then that should translate into better margins for businesses and cheaper cost of services for every individual, doesn't necessarily have to mean that everyone is going to be out of a job and unemployment will skyrocket just because we have smarter tools to use to do our jobs now, my most optimistic take is that this actually helps with bringing inflation down, & we improve quality of life for everyone from the bottom up
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 30569  
-https://x.com/blknoiz06/status/2135113268653879520
+❤ 63 · 🔁 3 · 💬 17 · цитат 2 · просмотров 9183  
+https://x.com/blknoiz06/status/2135563342076858769
 
-## 2026-12-21 20:40 UTC · репост
+## 2026-12-23 02:45 UTC · репост
 
-RT @jlppfeffer: Q: There were a cluster of questions along the following lines to which I’ll provide a common response:
-- Change in the phy…
+RT @TheStalwart: TAKING A CHAINSAW TO OPEN HEART SURGERY
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 30974  
-https://x.com/blknoiz06/status/2135113313134452793
+In the newsletter, I wrote about my worries that Congress is completely losing the plot on two of the most important policy spheres of the moment: Thoughtfully regulating AI, and managing our relationship with China productively. https://t.co/FUgJlc4wnJ
 
-## 2026-12-21 20:41 UTC · репост
+❤ 0 · 🔁 103 · 💬 0 · цитат 0 · просмотров 23634  
+https://x.com/blknoiz06/status/2135567498636300500
 
-RT @jlppfeffer: Q: What do I think about Bitcoin and gold?
+## 2026-12-23 02:50 UTC · репост
 
-A: My concern with gold is that the element is abundant on Earth and in the sol…
+RT @shauseth: what if the future is just unbelievably cool. what then
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 33858  
-https://x.com/blknoiz06/status/2135113372387447219
+❤ 0 · 🔁 33 · 💬 0 · цитат 0 · просмотров 25076  
+https://x.com/blknoiz06/status/2135568809729671308
 
-## 2026-12-21 20:49 UTC · репост
+## 2026-12-23 03:16 UTC · ответ
 
-RT @dezgoldie: I’ve always wanted a quiet life. 70M liquid. A Montana compound. Unlimited compute. Two seats on the floor at the Garden. Fr…
+@Arrow_USD @heavyboolin1 why fire the employees if the company is making more money tho
 
-❤ 0 · 🔁 111 · 💬 0 · цитат 0 · просмотров 34055  
-https://x.com/blknoiz06/status/2135115486002286896
+❤ 8 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3106  
+https://x.com/blknoiz06/status/2135575222732415235
 
-## 2026-12-21 20:49 UTC · ответ
+## 2026-12-23 03:18 UTC · репост
 
-@dezgoldie a private chef who deeply understands McDonalds hash browns is the most important part
+RT @MomentumKevin: Someone needs to create an application that allows people to wager $ against others on an agreed upon timeframe 
 
-❤ 88 · 🔁 2 · 💬 19 · цитат 0 · просмотров 10993  
-https://x.com/blknoiz06/status/2135115574275362817
+Whoever generates a higher ROE in that period takes the pot
 
-## 2026-12-21 21:26 UTC · репост
+I'd put my money against virtually anyone on this application on a no slippage no fee format with leverage
 
-RT @SpaceX: Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 23509  
+https://x.com/blknoiz06/status/2135575689793315237
 
-❤ 0 · 🔁 10578 · 💬 0 · цитат 0 · просмотров 27854  
-https://x.com/blknoiz06/status/2135124703065059669
+## 2026-12-23 03:19 UTC · ответ
 
-## 2026-12-21 21:26 UTC · репост
+@MomentumKevin hunger games, papertrade edition
 
-RT @SpaceX: Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are…
+❤ 19 · 🔁 0 · 💬 13 · цитат 0 · просмотров 4955  
+https://x.com/blknoiz06/status/2135575886862651493
 
-❤ 0 · 🔁 682 · 💬 0 · цитат 0 · просмотров 29457  
-https://x.com/blknoiz06/status/2135124742277357865
+## 2026-12-23 03:32 UTC · репост
 
-## 2026-12-21 21:28 UTC · репост
+RT @saprmarks: Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.
 
-RT @SoskaKyle: BTC perps should start to trade with a steep negative funding as basis traders start to position for a fork.
+When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.
 
-If BTC forks a…
+As you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 33096  
-https://x.com/blknoiz06/status/2135125368222994502
+Putting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors.
 
-## 2026-12-21 22:20 UTC · ответ
+❤ 0 · 🔁 1206 · 💬 0 · цитат 0 · просмотров 23890  
+https://x.com/blknoiz06/status/2135579175784173790
 
-@Evan_ss6 toyota camry
+## 2026-12-23 03:38 UTC · ответ
 
-❤ 140 · 🔁 8 · 💬 45 · цитат 4 · просмотров 12287  
-https://x.com/blknoiz06/status/2135138467684249992
+@insane_analyst nice
 
-## 2026-12-21 22:32 UTC · репост
+❤ 25 · 🔁 1 · 💬 8 · цитат 0 · просмотров 4431  
+https://x.com/blknoiz06/status/2135580713382822142
 
-RT @SpaceX: Starship is now in a long coast phase around Earth. Teams will monitor Starship’s systems as it orbits Earth for the next ~21 h…
+## 2026-12-23 03:59 UTC · репост
 
-❤ 0 · 🔁 1091 · 💬 0 · цитат 0 · просмотров 31605  
-https://x.com/blknoiz06/status/2135141393698029879
+RT @palis: Scrolling X with the algo chalk full of AI posts really makes you realize that the gains in AI intelligence has not increased any gains in human intelligence
 
-## 2026-12-21 23:10 UTC · репост
+You’re not competing with Opus, you’re competing with these other monkeys bashing rocks against Opus. You’re going to be alright
 
-RT @elonmusk: What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthr…
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 22905  
+https://x.com/blknoiz06/status/2135586075523658060
 
-❤ 0 · 🔁 5017 · 💬 0 · цитат 0 · просмотров 14812  
-https://x.com/blknoiz06/status/2135150824590655618
+## 2026-12-23 05:06 UTC · репост
 
-## 2026-12-21 23:10 UTC · репост
+RT @poof_eth: Why do you think capitalism will not make up new fake jobs after the automation of intellectual / affective labor?
 
-RT @HyperliquidNews: 🚨 $ANT HAS FLIPPED ETHEREUM IN 24H VOLUME ON HYPERLIQUID.
+You realize the entire modern work force is itself an invention in response to post-automation industrialization right?
 
-ANT: $699,180,915
-ETH: $630,811,360
-
-ONLY BTC HAS TRADED MO…
-
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 30451  
-https://x.com/blknoiz06/status/2135150908296355846
-
-## 2026-12-22 00:14 UTC · ответ
-
-@0xKNL__ @0xMentalIllness wdym
-
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3992  
-https://x.com/blknoiz06/status/2135167086423060700
-
-## 2026-12-22 02:37 UTC · ответ
-
-@benjitaylor its good!
-
-❤ 32 · 🔁 0 · 💬 12 · цитат 0 · просмотров 5279  
-https://x.com/blknoiz06/status/2135202935189504240
-
-## 2026-12-22 03:05 UTC · репост
-
-RT @sershokunin: trade[XYZ] launched its first market on Hyperliquid 381 days ago. Today, we are joining forces with ICE, parent company of…
-
-❤ 0 · 🔁 474 · 💬 0 · цитат 0 · просмотров 22674  
-https://x.com/blknoiz06/status/2135210074113196435
-
-## 2026-12-22 03:08 UTC · репост
-
-RT @WClemente: Enabling kids to benefit from capital appreciation &amp; have a stake in the system from a young age is awesome, allowing access…
-
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 22545  
-https://x.com/blknoiz06/status/2135210836574527911
-
-## 2026-12-22 03:25 UTC · цитата
-
-yea https://t.co/ujWKrgwafs
-
-❤ 144 · 🔁 2 · 💬 60 · цитат 1 · просмотров 41834  
-https://x.com/blknoiz06/status/2135215224139694380
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 23747  
+https://x.com/blknoiz06/status/2135602955751760347

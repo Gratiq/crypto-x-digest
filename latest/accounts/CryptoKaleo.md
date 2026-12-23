@@ -1,12 +1,19 @@
-# @CryptoKaleo — посты за 2026-12-22
+# @CryptoKaleo — посты за 2026-12-23
 
-Всего: 1
+Всего: 2
 
-## 2026-12-22 00:11 UTC · цитата
+## 2026-12-22 16:38 UTC · пост
 
-If anyone can do this, my bet is on the team behind Meta’s first blockchain, who hit 40M+ TPS this year, shipped post-quantum signatures a week after the NSA brief, free P2P stablecoin txs this summer, and tailored upgrades already live for agentic commerce.
+GOOD MORNING BULLS
 
-Bullish on $SUI. https://t.co/wC0sxlAO6c
+❤ 123 · 🔁 1 · 💬 42 · цитат 1 · просмотров 17968  
+https://x.com/CryptoKaleo/status/2135414763287097561
 
-❤ 121 · 🔁 12 · 💬 19 · цитат 3 · просмотров 17818  
-https://x.com/CryptoKaleo/status/2135166329791607009
+## 2026-12-22 20:14 UTC · цитата
+
+79% Chance Claude releases its own constitution before June 2027
+
+The Claudeston Tea Party https://t.co/pbTRiYMztD https://t.co/Okn4mgkntF
+
+❤ 20 · 🔁 0 · 💬 9 · цитат 0 · просмотров 15056  
+https://x.com/CryptoKaleo/status/2135469073093853215

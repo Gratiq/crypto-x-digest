@@ -2,27 +2,14 @@
  {
   "username": "lmrankhan",
   "username_canon": "lmrankhan",
-  "type": "retweet",
-  "created_at": "2026-12-21T16:18:51.000Z",
-  "text": "RT @freeportmarkets: Options are live on Freeport.\n\nTrade them at 2pm on a Tuesday. Or 2am on a Sunday.\n\nAnd you don't have to buy 100 at a…",
-  "url": "https://x.com/lmrankhan/status/2135047354768060602",
-  "likes": 0,
-  "retweets": 13,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 735
- },
- {
-  "username": "lmrankhan",
-  "username_canon": "lmrankhan",
-  "type": "retweet",
-  "created_at": "2026-12-21T16:56:35.000Z",
-  "text": "RT @buffkithq: Introducing buffkit:\n\nYour agentic studio for building ambitious games.\n\nPublic beta is live today. Come build with us! http…",
-  "url": "https://x.com/lmrankhan/status/2135056852391965178",
-  "likes": 0,
-  "retweets": 5,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 772
+  "type": "original",
+  "created_at": "2026-12-22T20:09:45.000Z",
+  "text": "My general take is that the big AI labs acquiring Trail of Bits and Zellic is primarily a play to secure and monetize crypto.\n\nEventually, I expect the labs to monitor onchain rails in perpetuity, collecting a small toll in exchange for securing the network. Over time, they’ll",
+  "url": "https://x.com/lmrankhan/status/2135467850286374927",
+  "likes": 194,
+  "retweets": 10,
+  "replies": 18,
+  "quotes": 5,
+  "impressions": 17215
  }
 ]

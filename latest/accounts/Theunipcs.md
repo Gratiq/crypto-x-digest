@@ -1,267 +1,143 @@
-# @Theunipcs — посты за 2026-12-22
+# @Theunipcs — посты за 2026-12-23
 
-Всего: 21
+Всего: 10
 
-## 2026-12-21 07:46 UTC · цитата
+## 2026-12-22 09:45 UTC · ответ
 
-you might not know this
+@maxbax88 EXACTLY!
 
-but solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is currently the most traded memecoin on:
+i mean what they're currently doing is even bad business for them
 
-• Coinbase (biggest US CEX)
-• Bitvavo (biggest European CEX)
-• Bithumb (second biggest Korean CEX and the only one with a KRW pair)
+they're also shooting themselves in the foot
 
-read that again https://t.co/17KabDKACV
+❤ 51 · 🔁 4 · 💬 16 · цитат 1 · просмотров 4649  
+https://x.com/theunipcs/status/2135310867910803607
 
-❤ 528 · 🔁 66 · 💬 113 · цитат 17 · просмотров 47408  
-https://x.com/theunipcs/status/2134918506038624319
+## 2026-12-22 19:25 UTC · репост
 
-## 2026-12-21 07:54 UTC · ответ
+RT @SunFlowSolana: $USELESS is currently up 50% since whales began aggressive accumulation 
 
-@yogurt_eth yeh it is
+USELESS is still the #1 most accumulated Solana meme for whales
 
-❤ 32 · 🔁 3 · 💬 7 · цитат 0 · просмотров 6357  
-https://x.com/theunipcs/status/2134920310306820244
+It has held this lead for over 30 days
 
-## 2026-12-21 08:46 UTC · репост
+Yesterday whales net bought up an additional $210K despite the pullback
 
-RT @MetaGorgonite: We need more chads like @theunipcs that make holding great again.
+Over the past 30 days https://t.co/0vHJ6Q5HCW
 
-&gt;nov 25 bonk guy said $USELESS was "100% crazily over…
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 18276  
+https://x.com/theunipcs/status/2135456789676064962
 
-❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 20943  
-https://x.com/theunipcs/status/2134933413765529615
+## 2026-12-22 19:25 UTC · ответ
 
-## 2026-12-21 08:46 UTC · ответ
+@SunFlowSolana 👀👀
 
-@MetaGorgonite ❤️‍🔥🙏🫡
+❤ 36 · 🔁 4 · 💬 11 · цитат 0 · просмотров 3004  
+https://x.com/theunipcs/status/2135456832588247101
 
-❤ 40 · 🔁 0 · 💬 9 · цитат 0 · просмотров 3079  
-https://x.com/theunipcs/status/2134933495969718280
+## 2026-12-22 19:32 UTC · цитата
 
-## 2026-12-21 08:59 UTC · репост
+one of the most powerful signals behind solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk has consistently been whale flows
 
-RT @RaikageCrypt: Whenever I come across a post that says ‘bonk guy’ is the reason why $USELESS is skyrocketing, I begin to wonder what hap…
+Sun Flow was one of the few platforms that accurately flagged aggressive whale accumulation ahead of its legendary run from $4m to $460m last year
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 19657  
-https://x.com/theunipcs/status/2134936749499687213
+yes, https://t.co/zqAdaTo5Py
 
-## 2026-12-21 08:59 UTC · ответ
+❤ 327 · 🔁 40 · 💬 60 · цитат 3 · просмотров 31627  
+https://x.com/theunipcs/status/2135458509713981499
 
-@RaikageCrypt preach it sir!
+## 2026-12-22 19:45 UTC · репост
 
-❤ 33 · 🔁 3 · 💬 8 · цитат 0 · просмотров 3090  
-https://x.com/theunipcs/status/2134936764183724112
+RT @BriskcapitalXBT: It’s been a while since my last $USELESS update. So far, it’s playing out as expected. I still think we spend more time in this range before moving higher. We’ve seen this before: weeks of going nowhere, then a few sessions that make the wait look brief. https://t.co/NbiDhGuQRj https://t.co/qoJTcV2ZeJ
 
-## 2026-12-21 08:59 UTC · репост
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 16999  
+https://x.com/theunipcs/status/2135461729714720790
 
-RT @GeckoTerminal: JUST IN: $USELESS wipes out its November losses, reclaiming a $130M market cap amid shilling from KOLs like ‘Bonk Guy’.…
+## 2026-12-22 19:45 UTC · репост
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 19586  
-https://x.com/theunipcs/status/2134936810966978730
+RT @RaikageCrypt: After the breakout from the ~100m range, $USELESS is retesting the broken resistance now turned support. 
 
-## 2026-12-21 09:01 UTC · репост
+Stop looking at the 1m and 15m TF and view the bigger picture. Like I said, except majors including $BTC and $SOL shit the bed, then $USELESS has room to consolidate higher or chop at current levels. 
 
-RT @coingecko: JUST IN: $USELESS memecoin breaks into the top 200 crypto by market cap after pumping 73.3% this week to a $130M market cap.…
+I see a lot of negative reactions to the 70%+ candle last week and that shows how much this coin is hated. Watch out for daily close. 
 
-❤ 0 · 🔁 110 · 💬 0 · цитат 0 · просмотров 18857  
-https://x.com/theunipcs/status/2134937268867715308
+Buying on the retest! ⏳⏳
 
-## 2026-12-21 09:01 UTC · цитата
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 18451  
+https://x.com/theunipcs/status/2135461870387798085
 
-imagine fading solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+## 2026-12-22 20:56 UTC · цитата
 
-imagine fading the next $DOGE / $PEPE type runner
+resume Santa rally? https://t.co/8PgdJAJKS8
 
-imagine fading THE memecoin of the cycle... https://t.co/kHFaBtn5Cb
+❤ 753 · 🔁 64 · 💬 272 · цитат 18 · просмотров 45350  
+https://x.com/theunipcs/status/2135479718488977515
 
-❤ 435 · 🔁 55 · 💬 84 · цитат 9 · просмотров 38895  
-https://x.com/theunipcs/status/2134937403471315305
+## 2026-12-22 21:25 UTC · пост
 
-## 2026-12-21 09:21 UTC · ответ
+i think a LOT of people are grossly underprepared for what solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is about to do 👀
 
-@Arcane_Crypto_ real 😅
+the positioning, whale accumulation, volume and mindshare are all starting to tell the same story
 
-❤ 73 · 🔁 1 · 💬 7 · цитат 1 · просмотров 5883  
-https://x.com/theunipcs/status/2134942422040002588
+don't say you weren't warned
 
-## 2026-12-21 09:23 UTC · репост
+❤ 357 · 🔁 43 · 💬 56 · цитат 2 · просмотров 32507  
+https://x.com/theunipcs/status/2135486851905360138
 
-RT @muffinxbt: $USELESS monthly chart is nuts. I personally haven't seen a more nutty chart than this, that too wen btc is sub 50k?
- Bonkgu…
+## 2026-12-22 21:50 UTC · цитата
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 21615  
-https://x.com/theunipcs/status/2134942876945568093
+only THREE memecoins currently rank in Coinbase's top 50 by 24h trading volume
 
-## 2026-12-21 09:24 UTC · ответ
+(#1 CEX in the US)
 
-@muffinxbt many do not like my memecoin picks
+- $DOGE
+- solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+- $PEPE
 
-or how i trade
+in that order
 
-but i simply trade the data when it comes to memecoins
+now look at Bitvavo
 
-and, thankfully, i've been doing this successfully for at least three cycles now
+(#1 CEX in Europe)
 
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is THE memecoin of the cycle!
+- solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+- $PEPE
+- $DOGE
 
-❤ 133 · 🔁 14 · 💬 22 · цитат 1 · просмотров 5106  
-https://x.com/theunipcs/status/2134943066213761115
+yes, solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is actually leading both DOGE and PEPE in volume there
 
-## 2026-12-21 09:26 UTC · ответ
+now here's where things get REALLY interesting
 
-@RaikageCrypt real 😂😅
+market caps:
 
-❤ 10 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2565  
-https://x.com/theunipcs/status/2134943667114906064
+- $DOGE: $8B
+- $PEPE: $1.7B
+- solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk: $118M
 
-## 2026-12-21 14:30 UTC · цитата
+DOGE is valued at 68x USELESS
 
-let me be blunt:
+PEPE is valued at 14x USELESS
 
-i'm more confident in solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk than i am in $BTC right now
-
-i know an entire army will come for me because i dared question their religion
-
-but that's fine
-
-let's bookmark this post and revisit it in exactly one year
-
-we'll see who was right 👀
-
-❤ 539 · 🔁 64 · 💬 120 · цитат 18 · просмотров 50547  
-https://x.com/theunipcs/status/2135019966000730203
-
-## 2026-12-21 15:49 UTC · ответ
-
-@RaikageCrypt the real run will be solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk breaking out of that triangle 👀
-
-❤ 90 · 🔁 7 · 💬 10 · цитат 0 · просмотров 3666  
-https://x.com/theunipcs/status/2135039986164703393
-
-## 2026-12-21 15:53 UTC · пост
-
-so what's been going on at Bybit lately?
-
-they seem to have fallen off pretty hard, huh? 👀
-
-❤ 494 · 🔁 21 · 💬 105 · цитат 2 · просмотров 79667  
-https://x.com/theunipcs/status/2135041066235748835
-
-## 2026-12-21 18:01 UTC · цитата
-
-one of the most atrocious customer experiences i've ever had with a crypto CEX is with @Bybit_Official
-
-here's what happened:
-
-on December 18, i attempted to withdraw funds from Bybit to my KuCoin wallet
-
-the transaction was rejected
-
-i contacted Bybit customer support to understand what happened and was explicitly advised to try the withdrawal again
-
-minutes later, they emailed me that my account had been CLOSED and that the decision was final
-
-i tried appealing the decision, but Bybit insisted there was absolutely nothing they could do
-
-after doing some digging, i eventually discovered that the EU had sanctioned KuCoin on December 17
-
-something i wasn't even aware of when i attempted the withdrawal
-
-now, here's what makes this whole situation particularly ridiculous:
-
-Bybit sent absolutely no email notifying users that KuCoin had become sanctioned and that attempting to transfer funds there could result in account closure (i checked again while typing this btw, still nothing!)
-
-this happened barely 24 hours after the EU sanctions were announced, and i'm not even sure Bybit had published any official communication about it at the time
-
-Bybit REJECTED the withdrawal in the first place, meaning my funds never even reached KuCoin and no sanctions violation was completed
+despite solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk consistently doing comparable trading volume on major CEXs day in day out
 
 think about that for a second
 
-i've been a Bybit customer for years and transact eight figures annually on their platform
+the market is assigning an enormous valuation premium to DOGE and PEPE despite USELESS demonstrating comparable demand on major exchanges
 
-and apparently, attempting to withdraw funds to a wallet belonging to what was previously a top 10 CEX (which Bybit blocked), barely 24 hours after it became subject to EU sanctions, is enough to get your entire account permanently closed
+that gap is precisely the kind of inefficiency that could create extraordinary upside if the market starts repricing USELESS
 
-no warning
+and this is just ONE of the many reasons i've been saying:
 
-no meaningful explanation
+solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is arguably the most asymmetric memecoin opportunity in crypto right now
 
-no opportunity to rectify the situation
+the potential repricing here is going to catch a LOT of people off guard 👀
 
-just an immediate account closure and a final decision
+❤ 324 · 🔁 60 · 💬 69 · цитат 7 · просмотров 35909  
+https://x.com/theunipcs/status/2135493124768084033
 
-but perhaps the most absurd part is that i actually CONTACTED THEIR CUSTOMER SUPPORT because i was confused about why my withdrawal wasn't going through in the first place
+## 2026-12-22 22:15 UTC · ответ
 
-instead of explaining the newly introduced sanctions, informing me of the implications, and advising me on how to avoid running into compliance issues, THEIR OWN SUPPORT AGENT TOLD ME TO TRY THE WITHDRAWAL AGAIN
+@GiggleAcademy interesting
 
-and then my account was closed minutes later
-
-the irony is almost unbelievable
-
-Bybit is literally the ONLY CEX i've publicly recommended on this platform
-
-i've introduced their brand to millions of people through my viral perps trades and have consistently sent them business over the years
-
-and THIS is how they choose to treat a long-standing customer?
-
-honestly, i've seen some pretty questionable things from crypto exchanges over the years, but this experience with Bybit takes the cake
-
-truly an absolutely atrocious customer experience
-
-❤ 1536 · 🔁 126 · 💬 287 · цитат 37 · просмотров 203443  
-https://x.com/theunipcs/status/2135073255539216701
-
-## 2026-12-21 18:10 UTC · ответ
-
-i also think this rush from CEXs to immediately and aggressively block or suspend accounts belonging to users who send or receive funds from Kucoin is an overreaction
-
-especially considering how little information is out there about the Kucoin sanction
-
-Kucoin has literally ranked as a top 10 CEX for years
-
-in fact it is still a top 10 CEX today according to top crypto data platform CoinMarketCap, five days after the EU sanctions
-
-and a lot of CEXs have systems that automatically block these transactions anyway
-
-so this means you can get anyone banned by sending funds to their CEX wallet from Kucoin or a wallet that has interacted with Kucoin?
-
-what if someone decides to dust the wallet of thousands of Bybit users with funds from Kucoin or from a wallet 'tainted' by Kucoin? what if that is done to @benbybit's wallet?
-
-i could go on
-
-certainly CEXs could approach this in more commonsense ways without violating the sanctions
-
-❤ 160 · 🔁 7 · 💬 22 · цитат 0 · просмотров 20589  
-https://x.com/theunipcs/status/2135075351646662766
-
-## 2026-12-21 18:14 UTC · ответ
-
-@MoEthWhale @Bybit_Official @benbybit yeah, exactly my thoughts 🥲
-
-❤ 50 · 🔁 1 · 💬 0 · цитат 0 · просмотров 11568  
-https://x.com/theunipcs/status/2135076496528277704
-
-## 2026-12-21 18:17 UTC · ответ
-
-@ThePumponomics @Bybit_Official @benbybit they're not really withholding my funds (at least doesn't seem so)
-
-but they're asking me to close my open position and withdraw all funds ASAP for the stupidest of reasons
-
-it's crazy CEXs think it makes sense to treat their users this way
-
-sad!
-
-❤ 68 · 🔁 0 · 💬 10 · цитат 0 · просмотров 12133  
-https://x.com/theunipcs/status/2135077243991015663
-
-## 2026-12-21 20:39 UTC · ответ
-
-@rq_crypto how long would it take for them to realize that that's just stupid?
-
-certainly, someone could just send funds from Kucoin to wallets belonging to all of their top traders and they're locked out
-
-what do they do in that scenario?
-
-❤ 50 · 🔁 2 · 💬 7 · цитат 0 · просмотров 5529  
-https://x.com/theunipcs/status/2135112877660876851
+❤ 89 · 🔁 12 · 💬 21 · цитат 2 · просмотров 6134  
+https://x.com/theunipcs/status/2135499400759943317

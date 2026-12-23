@@ -1,12 +1,17 @@
-# @dcfgod — посты за 2026-12-22
+# @dcfgod — посты за 2026-12-23
 
-Всего: 1
+Всего: 2
 
-## 2026-12-21 18:14 UTC · репост
+## 2026-12-23 00:24 UTC · репост
 
-RT @lookonchain: A mysterious whale is swapping large amounts of $BTC for $ETH!
+RT @nickforster: Derive runs perhaps the most sophisticated $ZEC options market ever deployed https://t.co/E9ZmwHE4wW
 
-Over the past 27 days, this whale has swapped a total of 3…
+❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 1159  
+https://x.com/dcfgod/status/2135531989893837114
 
-❤ 0 · 🔁 75 · 💬 0 · цитат 0 · просмотров 983  
-https://x.com/dcfgod/status/2135076346489602327
+## 2026-12-23 04:36 UTC · репост
+
+RT @derivativemonky: gDerive ;) https://t.co/ghDizzElK6
+
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 950  
+https://x.com/dcfgod/status/2135595422626521432
