@@ -1,38 +1,30 @@
-# @arthur0x — посты за 2026-12-23
+# @arthur0x — посты за 2026-12-24
 
-Всего: 5
+Всего: 3
 
-## 2026-12-22 09:56 UTC · ответ
+## 2026-12-23 11:16 UTC · ответ
 
-@tuzituzi0621 我要，风和的确做到新加坡最大的对冲基金了。
+@wassielawyer Unequivocally yes
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1116  
-https://x.com/arthur0x/status/2135313418098008558
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 904  
+https://x.com/arthur0x/status/2135695975285149723
 
-## 2026-12-22 14:30 UTC · ответ
+## 2026-12-23 11:46 UTC · репост
 
-@fikimacfadden Agree, sometimes it's unbearable even at night
+RT: It’s a perfect inverse correlation.
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2073  
-https://x.com/arthur0x/status/2135382554371137584
+Pay men more, they have more babies.
 
-## 2026-12-22 17:40 UTC · ответ
+Pay women more, they have fewer babies. https://t.co/ce5urA3uxL https://t.co/QuqjWaBQ59
 
-@SalsaTekila Well said and I admire your honesty
+❤ 0 · 🔁 2508 · 💬 0 · цитат 0 · просмотров 2098  
+https://x.com/arthur0x/status/2135703581152198955
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 657  
-https://x.com/arthur0x/status/2135430376978039260
+## 2026-12-24 06:00 UTC · цитата
 
-## 2026-12-23 05:45 UTC · ответ
+"The signs of froth are often indistinguishable from adoption" 
 
-@MoYU_7777 @Grok 这是事实吗？
+I am seeing the same level of confidence from AI bros similar to late 2021 crypto bros. https://t.co/8jQzlG7Q9m
 
-❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1583  
-https://x.com/arthur0x/status/2135612701464515044
-
-## 2026-12-23 06:12 UTC · ответ
-
-@RuneKek Never take leverage once you hit certain level, it's an age old lesson
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 565  
-https://x.com/arthur0x/status/2135619624448225643
+❤ 36 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3342  
+https://x.com/arthur0x/status/2135978895258333421

@@ -1,17 +1,10 @@
-# @dcfgod — посты за 2026-12-23
+# @dcfgod — посты за 2026-12-24
 
-Всего: 2
+Всего: 1
 
-## 2026-12-23 00:24 UTC · репост
+## 2026-12-23 15:46 UTC · пост
 
-RT @nickforster: Derive runs perhaps the most sophisticated $ZEC options market ever deployed https://t.co/E9ZmwHE4wW
+twapper https://t.co/O7IwFUp5Ut
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 1159  
-https://x.com/dcfgod/status/2135531989893837114
-
-## 2026-12-23 04:36 UTC · репост
-
-RT @derivativemonky: gDerive ;) https://t.co/ghDizzElK6
-
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 950  
-https://x.com/dcfgod/status/2135595422626521432
+❤ 38 · 🔁 3 · 💬 4 · цитат 1 · просмотров 10588  
+https://x.com/dcfgod/status/2135763936016548266

@@ -1,38 +1,25 @@
-# @hansolar21 — посты за 2026-12-23
+# @hansolar21 — посты за 2026-12-24
 
-Всего: 5
+Всего: 2
 
-## 2026-12-22 13:19 UTC · цитата
+## 2026-12-24 00:42 UTC · пост
 
-Variational going institutional https://t.co/gP3GvSkg1L
+AI has reached unprecedented levels of intelligence across virtually every domain this year.
 
-❤ 191 · 🔁 7 · 💬 21 · цитат 0 · просмотров 5909  
-https://x.com/hansolar21/status/2135364677609926895
+But markets remain the king of collective intelligence.
 
-## 2026-12-22 14:52 UTC · ответ
+The dataset is the world itself
+The context window is real-time
+Capital determines the weights and
+Price is the output
 
-@magonia_B @variational_lvs 레츠꼬!!!
+❤ 40 · 🔁 1 · 💬 6 · цитат 1 · просмотров 3652  
+https://x.com/hansolar21/status/2135898802519449978
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 228  
-https://x.com/hansolar21/status/2135387944919978204
+## 2026-12-24 05:39 UTC · цитата
 
-## 2026-12-23 01:06 UTC · ответ
+Korean auto-parts supplier NEOOTO hits ATHs
+I hope you're paying attention... https://t.co/8sBan59V6l https://t.co/DYEdqhuPvV
 
-@RWAMEMETHEBULL @Bridge34__ @flapdotsh @flap_eco Thanks for the invite yesterday!
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 133  
-https://x.com/hansolar21/status/2135542474504613946
-
-## 2026-12-23 01:54 UTC · пост
-
-Good food in Seoul and even better stories about AI agents gone rogue. https://t.co/qK8SYG4vPp
-
-❤ 33 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3304  
-https://x.com/hansolar21/status/2135554657359671499
-
-## 2026-12-23 04:05 UTC · ответ
-
-@cp0xdotcom @variational_io https://t.co/bHkekTKN6J
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
-https://x.com/hansolar21/status/2135587659661840647
+❤ 24 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2342  
+https://x.com/hansolar21/status/2135973554051325998

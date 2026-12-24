@@ -1,90 +1,91 @@
-# @MustStopMurad — посты за 2026-12-23
+# @MustStopMurad — посты за 2026-12-24
 
 Всего: 9
 
-## 2026-12-22 10:20 UTC · репост
+## 2026-12-23 10:50 UTC · репост
 
-RT @GoodMor73678328: Je souhaite vivement accroître m⁠⁠⁠es positions en SPX6900.⁠⁠⁠⁠ https://t.co/D6XbBEZsiP
+RT: The full crew will be live tomorrow
+See you then! https://t.co/xQdwoaSoD7
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 22794  
-https://x.com/MustStopMurad/status/2135319619342622884
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 23286  
+https://x.com/MustStopMurad/status/2135689424851574929
 
-## 2026-12-22 11:11 UTC · репост
+## 2026-12-23 11:47 UTC · репост
 
-RT @heartwood__: https://t.co/BcqvQ78YMQ 
+RT: What I observed when I met up with Aeons in DC is that people were instantly intrigued and interested in us. The restaurant itself just gave us free drinks and employees loved us. 
 
-hey, I did this today, have a look, thank you.
+None of us were trying too hard, just having fun. 
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 23670  
-https://x.com/MustStopMurad/status/2135332332387106868
+My hunch is that Spx6900 burgeoning superpower
 
-## 2026-12-22 11:51 UTC · репост
+❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 23218  
+https://x.com/MustStopMurad/status/2135703964712833049
 
-RT @FlipStockMarket: Christmas is five days away, so Cow checked in on the S&amp;P 500 companies responsible for your 401(k).
+## 2026-12-23 13:10 UTC · пост
 
-&gt;Taco Bell launched a mental health service
-&gt;McDonald's dropped the investment of 2026
-&gt;A $1.4T private equity firm entered comedy
+In Crypto, you are not investing in coins, memes or tech.
 
-KYEC #5 (Christmas Special) is live 👇 https://t.co/2wVhxWDgP2
+You are investing in People.
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 23143  
-https://x.com/MustStopMurad/status/2135342582951473542
+Which coin is attracting the most high-integrity, long termist and persistent people?
 
-## 2026-12-22 13:24 UTC · репост
+That is the coin that is going to astronomical heights.
 
-RT @andrewi8899: "We will lose our short life eventually.  
+❤ 955 · 🔁 164 · 💬 196 · цитат 30 · просмотров 55886  
+https://x.com/MustStopMurad/status/2135724849519644903
 
-Might as well be bold, climb a mountain, love someone, and chase a dream."
+## 2026-12-23 14:24 UTC · репост
 
-DCA #spx6900 https://t.co/MMbu7qvkRW
+RT: SPX6900 compresses the trust vector behind an asset to the willpower and persistence of people and memetics
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 22689  
-https://x.com/MustStopMurad/status/2135365854275494010
+this seems orthogonal to every top crypto narrative you've heard over the years
 
-## 2026-12-22 13:51 UTC · пост
+until you wake up and realize that was the driver all along, dressed up as something else https://t.co/WycA1WefXa
 
-Put your heart and soul into everything you do.
+❤ 0 · 🔁 101 · 💬 0 · цитат 0 · просмотров 22558  
+https://x.com/MustStopMurad/status/2135743298199515201
 
-Half assed efforts won’t get you anywhere.
+## 2026-12-23 15:49 UTC · репост
 
-Your every action has the potential to change the world. 
+RT @undy_aeon: https://t.co/bxoUR1O3Qx
 
-Give it your best fucking shot every single time.
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 21503  
+https://x.com/MustStopMurad/status/2135764767990255901
 
-Make it memorable.
+## 2026-12-23 16:20 UTC · репост
 
-❤ 775 · 🔁 131 · 💬 120 · цитат 13 · просмотров 38047  
-https://x.com/MustStopMurad/status/2135372632484896913
+RT: 🔴 WE’RE LIVE: Information Warfare
 
-## 2026-12-22 15:11 UTC · цитата
+Bitcoin fell 26% on an encryption warning, with zero demonstrated quantum attacks,while billions changed hands.  
 
-join spx6900 now. flip the stock market https://t.co/yF2rxZhjOG
+Who actually profits from fear?  Join @realcryptocow, @Matthew_C_Beck, @cryptic_mang, and @ghostoftanzcho live now 👇
 
-❤ 471 · 🔁 78 · 💬 44 · цитат 2 · просмотров 31949  
-https://x.com/MustStopMurad/status/2135392885277405208
+https://t.co/y0iW8xDz8k
 
-## 2026-12-22 17:16 UTC · пост
+❤ 0 · 🔁 36 · 💬 0 · цитат 0 · просмотров 21329  
+https://x.com/MustStopMurad/status/2135772508691271835
 
-If you are here, reading this, at the end of 2026, a time that usually marks the cycle’s bottom…
+## 2026-12-23 17:21 UTC · пост
 
-It means that unlike everyone else who quit at the most important time, you are here and have everything you need to experience life-changing success in the next few years.
+Delusional Bulls Will Win in the End.
 
-❤ 1115 · 🔁 190 · 💬 147 · цитат 18 · просмотров 45994  
-https://x.com/MustStopMurad/status/2135424301452980521
+❤ 1165 · 🔁 160 · 💬 151 · цитат 32 · просмотров 46880  
+https://x.com/MustStopMurad/status/2135787856966848732
 
-## 2026-12-22 18:45 UTC · репост
+## 2026-12-23 19:12 UTC · репост
 
-RT @realcryptocow: Even if it’s only a bit, please consider donating 👇
+RT: I've just sent all the tiny coins I had left from the donations I received.
 
-These are the types of events that set SPX apart and create incredible, longstanding relationships in our wonderful community https://t.co/amL9tPFmSw
+If there's one thing I've truly understood since becoming part of the Cognisphere, it's that we can only win together, collectively. And that means supporting every initiative that has the potential to https://t.co/dVyIuszizW https://t.co/YojDTU69IY
 
-❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 18876  
-https://x.com/MustStopMurad/status/2135446658804805726
+❤ 0 · 🔁 42 · 💬 0 · цитат 0 · просмотров 19731  
+https://x.com/MustStopMurad/status/2135815803970687354
 
-## 2026-12-22 20:57 UTC · пост
+## 2026-12-23 20:36 UTC · пост
 
-I feel like I’m front-running the whole world by buying SPX6900
+Millions of people will join the SPX6900 community over the coming years.
 
-❤ 774 · 🔁 138 · 💬 78 · цитат 15 · просмотров 36918  
-https://x.com/MustStopMurad/status/2135479837296931318
+We will look back at these times as us correctly awaiting the inevitable.
+
+❤ 616 · 🔁 125 · 💬 58 · цитат 7 · просмотров 32839  
+https://x.com/MustStopMurad/status/2135836916419572058

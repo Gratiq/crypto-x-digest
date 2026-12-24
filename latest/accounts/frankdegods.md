@@ -1,174 +1,164 @@
-# @frankdegods — посты за 2026-12-23
+# @frankdegods — посты за 2026-12-24
 
-Всего: 23
+Всего: 22
 
-## 2026-12-22 14:40 UTC · репост
+## 2026-12-23 13:35 UTC · репост
 
-RT @zerohedge: Why the market no longer makes sense: in 2026, for the first time, quant funds manage more AUM than fundamental funds. It's all just momentum and factors https://t.co/Vv9lkyz4eJ
+RT: nobody with taste thinks taste is a moat. half the time you wish you had less of it. shamelessness is a moat. failing repeatedly without becoming self conscious is a moat. taste is more tedious. It causes more of a headache than anything.
 
-❤ 0 · 🔁 170 · 💬 0 · цитат 0 · просмотров 10962  
-https://x.com/frankdegods/status/2135384921136922670
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 11338  
+https://x.com/frankdegods/status/2135730946435367210
 
-## 2026-12-22 15:34 UTC · репост
+## 2026-12-23 13:57 UTC · ответ
 
-RT @akshaybd: ok so the future is basically military AI (frontier, unrestricted), elite/enterprise AI (pay a lot for models with commercial sophistication but security restrictions) and consumer AI (slop)
+@SaddamHodlssein @kyle i do not recommend, i mostly lose with perps + yesterday was a true outlier event
 
-median iq of society will drop off a cliff https://t.co/KeY3v28MoJ
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1205  
+https://x.com/frankdegods/status/2135736518027432386
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 11488  
-https://x.com/frankdegods/status/2135398667070689374
+## 2026-12-23 14:15 UTC · репост
 
-## 2026-12-22 15:45 UTC · пост
+RT @thoughtlesslabs: The biggest ego death right now is people realizing that if they were given infinite knowledge they'd still be mid
 
-if i close the tab, it can't hurt me
+❤ 0 · 🔁 668 · 💬 0 · цитат 0 · просмотров 11529  
+https://x.com/frankdegods/status/2135741031694131331
 
-❤ 288 · 🔁 7 · 💬 89 · цитат 1 · просмотров 24573  
-https://x.com/frankdegods/status/2135401409780531207
+## 2026-12-23 14:23 UTC · репост
 
-## 2026-12-22 16:26 UTC · цитата
+RT @hellojintao: you never have to wonder who is selling with fomo and that shit spams you with frank degods shorting btc every 30 seconds
 
-gulp
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 11281  
+https://x.com/frankdegods/status/2135743040908324872
 
-https://t.co/QXKjYA892n
+## 2026-12-23 14:23 UTC · ответ
 
-❤ 8 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2221  
-https://x.com/frankdegods/status/2135411653143630263
+@hellojintao 😂😂😂
 
-## 2026-12-22 16:33 UTC · ответ
+❤ 18 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1708  
+https://x.com/frankdegods/status/2135743092640674172
 
-@0xuberM how is it different than what already is the case
+## 2026-12-23 15:07 UTC · ответ
 
-❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1398  
-https://x.com/frankdegods/status/2135413328331579893
+@ezcontra hoping anthropic solves it
 
-## 2026-12-22 17:34 UTC · ответ
+❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2655  
+https://x.com/frankdegods/status/2135754055477539278
 
-@oldbooksguy damn gg
+## 2026-12-23 15:24 UTC · ответ
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1673  
-https://x.com/frankdegods/status/2135428749487174060
+@ezcontra 😂
 
-## 2026-12-22 19:00 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1164  
+https://x.com/frankdegods/status/2135758479315042422
 
-@Tradermayne im sure with opus 5.7, you could get it back! ;)
+## 2026-12-23 15:26 UTC · цитата
 
-❤ 34 · 🔁 0 · 💬 3 · цитат 0 · просмотров 8769  
-https://x.com/frankdegods/status/2135450348319834470
+fact that Cardano was mentioned invalidates whole thing https://t.co/I2hEPh6yP8
 
-## 2026-12-22 20:43 UTC · цитата
+❤ 236 · 🔁 7 · 💬 59 · цитат 1 · просмотров 34936  
+https://x.com/frankdegods/status/2135758894567698565
 
-hey @OpenAI, @xai, @GoogleDeepMind 
+## 2026-12-23 16:02 UTC · репост
 
-time to share your findings next https://t.co/VvxGutPbpd
+RT @convexititties: “Dollar rally is running out of steam”
 
-❤ 292 · 🔁 12 · 💬 27 · цитат 2 · просмотров 26843  
-https://x.com/frankdegods/status/2135476449016422648
+Meanwhile: https://t.co/hGfTd0sq4j
 
-## 2026-12-22 20:54 UTC · цитата
+❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 10930  
+https://x.com/frankdegods/status/2135767897125580915
 
-chills... 🥶 https://t.co/nGDZsY7z6F
+## 2026-12-23 21:41 UTC · ответ
 
-❤ 179 · 🔁 3 · 💬 23 · цитат 0 · просмотров 26293  
-https://x.com/frankdegods/status/2135479086009209118
+@sama @Kyrannio Go public before you make the next breakthrough so we can all eat!
 
-## 2026-12-22 21:09 UTC · репост
+❤ 64 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6598  
+https://x.com/frankdegods/status/2135853323429511491
 
-RT @goodalexander: the solution to all the problems AI causes is always more AI
+## 2026-12-23 21:57 UTC · ответ
 
-❤ 0 · 🔁 29 · 💬 0 · цитат 0 · просмотров 9112  
-https://x.com/frankdegods/status/2135482937500139653
+@ChartandStocks @convexititties suddenly?
 
-## 2026-12-22 21:54 UTC · репост
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1159  
+https://x.com/frankdegods/status/2135857298916639066
 
-RT @based16z: Let’s fuck up some fund managers EOY https://t.co/P0puz0CHdJ
+## 2026-12-23 21:57 UTC · ответ
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 8613  
-https://x.com/frankdegods/status/2135494277677592591
+@convexititties is this @marginsmall
 
-## 2026-12-22 21:55 UTC · ответ
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4722  
+https://x.com/frankdegods/status/2135857383276752897
 
-@OpenAI post your cryptography findings or just admit anthropic is better
+## 2026-12-23 22:00 UTC · ответ
 
-❤ 103 · 🔁 3 · 💬 8 · цитат 0 · просмотров 4879  
-https://x.com/frankdegods/status/2135494471894569115
+@citrini wrong. just need Yasmani and a sticky bomb
 
-## 2026-12-22 22:57 UTC · репост
+❤ 44 · 🔁 3 · 💬 11 · цитат 0 · просмотров 10183  
+https://x.com/frankdegods/status/2135858055162277912
 
-RT @tempst0: For anyone trying to figure out Anthropic's notes on BTC, we actually broke down the same proposal in our crypto year ahead report
+## 2026-12-23 22:52 UTC · репост
 
-It's a soft fork that adds one new address type. U move ur coins once and spend like normal with a bigger elliptic curve key, and if curves ever https://t.co/WsLaoh2vX2
+RT @frankdegods: @citrini wrong. just need Yasmani and a sticky bomb
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 9104  
-https://x.com/frankdegods/status/2135510121128083850
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/frankdegods/status/2135871171740774807
 
-## 2026-12-22 23:02 UTC · пост
+## 2026-12-23 23:06 UTC · пост
 
-Claude Duet is slowly becoming the best AI app in the world. No bias, just calling it like I see it.
+life much more fun being long anthropic 😍
 
-❤ 542 · 🔁 15 · 💬 89 · цитат 4 · просмотров 60310  
-https://x.com/frankdegods/status/2135511362256158761
+❤ 320 · 🔁 6 · 💬 73 · цитат 2 · просмотров 23882  
+https://x.com/frankdegods/status/2135874721610899900
 
-## 2026-12-22 23:10 UTC · ответ
+## 2026-12-23 23:12 UTC · ответ
 
-@panduhxprezz Well now I can continue all my Claude Code stuff in there + it has computer use so basically can consolidate and use it for everything.
+@Tradermayne if they made Siri good it would be priced in 
 
-❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 3522  
-https://x.com/frankdegods/status/2135513324519583945
+but because it’s not 
 
-## 2026-12-22 23:12 UTC · ответ
+it’s still a potential catalyst
 
-@Topo_G You're 100% right and I could basically never cancel my GrokBot subscription because of the X access. Still, I feel like Duet is basically getting goated at everything else.
+❤ 15 · 🔁 0 · 💬 3 · цитат 1 · просмотров 3047  
+https://x.com/frankdegods/status/2135876295775138033
 
-❤ 14 · 🔁 0 · 💬 5 · цитат 0 · просмотров 4871  
-https://x.com/frankdegods/status/2135513736014123045
+## 2026-12-23 23:14 UTC · пост
 
-## 2026-12-23 00:01 UTC · цитата
+KRISS, KRISS Vect, bitch I'm swerving in the wind
+Up the stick up out the window shootin' out this bitch
 
-looking forward to see how anthropic, openai, gemini, and xai contribute to these discussions https://t.co/9MCEMGFHIX
+❤ 35 · 🔁 0 · 💬 15 · цитат 0 · просмотров 15386  
+https://x.com/frankdegods/status/2135876854573928910
 
-❤ 105 · 🔁 6 · 💬 32 · цитат 1 · просмотров 19624  
-https://x.com/frankdegods/status/2135526128710533624
+## 2026-12-23 23:15 UTC · ответ
 
-## 2026-12-23 00:05 UTC · репост
+@tootsquared always
 
-RT @Sleepysolcap: Btc going back to 64k~ is going to reignite consumer confidence and delay the recession fwiw.
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1017  
+https://x.com/frankdegods/status/2135877057188135013
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 8905  
-https://x.com/frankdegods/status/2135527117358301382
+## 2026-12-23 23:19 UTC · ответ
 
-## 2026-12-23 00:44 UTC · репост
+@LomahCrypto all of us
 
-RT @stogolp: Anthropic's new AI research says Zcash "runs perhaps the most sophisticated cryptography ever deployed."
+❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1978  
+https://x.com/frankdegods/status/2135877996791976371
 
-Bonk guy: https://t.co/JCs0PI8eHd
+## 2026-12-23 23:26 UTC · ответ
 
-❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 8764  
-https://x.com/frankdegods/status/2135536877155541396
+@based16z latest SALP essay painted the way
 
-## 2026-12-23 01:14 UTC · пост
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1423  
+https://x.com/frankdegods/status/2135879677281775963
 
-everyone still cares way too much :/
+## 2026-12-23 23:30 UTC · пост
 
-❤ 243 · 🔁 1 · 💬 59 · цитат 2 · просмотров 23024  
-https://x.com/frankdegods/status/2135544597623480673
+idc what anyone says, clav is the goat https://t.co/unXqg0YnIp
 
-## 2026-12-23 01:24 UTC · ответ
+❤ 727 · 🔁 40 · 💬 126 · цитат 7 · просмотров 85869  
+https://x.com/frankdegods/status/2135880686271877368
 
-@gr3gor14n i hope it doesn't work but...
+## 2026-12-23 23:32 UTC · ответ
 
-❤ 19 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2388  
-https://x.com/frankdegods/status/2135547165745312102
+@Emmascoh07 he’s the baby goat
 
-## 2026-12-23 02:10 UTC · ответ
-
-@andyyy hi andy
-
-❤ 10 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1399  
-https://x.com/frankdegods/status/2135558721262559510
-
-## 2026-12-23 02:11 UTC · пост
-
-Jensen candle (0 relation to crypto) was 5x bigger than this
-
-❤ 265 · 🔁 2 · 💬 31 · цитат 2 · просмотров 25229  
-https://x.com/frankdegods/status/2135558920533889093
+❤ 23 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4979  
+https://x.com/frankdegods/status/2135881287357653312

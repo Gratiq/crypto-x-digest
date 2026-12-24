@@ -1,17 +1,16 @@
-# @tarunchitra — посты за 2026-12-23
+# @tarunchitra — посты за 2026-12-24
 
-Всего: 2
+Всего: 1
 
-## 2026-12-22 11:26 UTC · репост
+## 2026-12-23 23:02 UTC · репост
 
-RT @_onionesque: You joke about IBM Bob, but the  climate would've been much healthier had there been serious contenders in the space with banal goals (like better quarterly earnings). Banality entails legibility. With grand goals, your currency is fear, hostile disruption, radical uncertainty.
+RT: America will not win the AI race by gatekeeping innovation.
+ 
+The next breakthrough could come from a major lab, a startup, or an independent developer. We should want all of them competing.
+ 
+We won’t stay ahead by putting roadblocks in front of legitimate AI research.
+ 
+That
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 473  
-https://x.com/tarunchitra/status/2135336208368795987
-
-## 2026-12-22 21:38 UTC · репост
-
-RT @malleshpai: Everyone's talking about Mechanism Design for Model Alignment. Since the MDMA substack was taken, I figured I'd write about it here in my spare time. More soon! https://t.co/hNT67eyFw3
-
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 359  
-https://x.com/tarunchitra/status/2135490112641487197
+❤ 0 · 🔁 1160 · 💬 0 · цитат 0 · просмотров 369  
+https://x.com/tarunchitra/status/2135873706341888443

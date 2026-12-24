@@ -1,74 +1,45 @@
-# @bon_g — посты за 2026-12-23
+# @bon_g — посты за 2026-12-24
 
-Всего: 9
+Всего: 6
 
-## 2026-12-22 13:39 UTC · цитата
+## 2026-12-23 12:14 UTC · ответ
 
-417k likes so far
+@eth_cedric this!
 
-$bun coded https://t.co/pHwul4Gxt3
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
+https://x.com/bon_g/status/2135710591323107567
 
-❤ 82 · 🔁 5 · 💬 27 · цитат 0 · просмотров 2610  
-https://x.com/bon_g/status/2135369695083499893
+## 2026-12-23 12:21 UTC · пост
 
-## 2026-12-22 13:40 UTC · ответ
+the biggest problem with the trenches is that you have no idea what you’re buying
 
-@Pumpfun @Polymarket holly 🔥
+❤ 51 · 🔁 3 · 💬 22 · цитат 0 · просмотров 1231  
+https://x.com/bon_g/status/2135712452067090708
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
-https://x.com/bon_g/status/2135369875476406617
+## 2026-12-23 13:54 UTC · ответ
 
-## 2026-12-22 14:11 UTC · ответ
+@0xKaijiXBT losing money on your own strategy &gt;&gt;
 
-@bangersxpt giga virality
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
+https://x.com/bon_g/status/2135735853448044813
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
-https://x.com/bon_g/status/2135377786856751408
+## 2026-12-24 00:13 UTC · пост
 
-## 2026-12-22 19:35 UTC · репост
+yes anthropic definitely topped here bro, $ant $120 top, $125 overpriced bro, short here free money i’m a memecoin trader, $130 absolute top trust me bro, can’t even bridge from eth to eth but short $ant bro, what even is ant, only buy eth, i’m a vibe coder bro $135 top here, $140 generational short all in brother
 
-RT @bangersxpt: https://t.co/G2N0d7HCKR
+❤ 62 · 🔁 3 · 💬 21 · цитат 0 · просмотров 2425  
+https://x.com/bon_g/status/2135891488252764655
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 471  
-https://x.com/bon_g/status/2135459141535617050
+## 2026-12-24 00:30 UTC · ответ
 
-## 2026-12-22 20:35 UTC · пост
+@frankdegods never shorted $ant except for a few quick scalps, is that enough to get in lol
 
-longed $STRK on @Pumpfun mobile over dinner right after Anthropic dropped a post quantum $ZEC research note
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 158  
+https://x.com/bon_g/status/2135895753243427063
 
-%40 and $1.2k profit in 5 minutes
+## 2026-12-24 00:32 UTC · ответ
 
-honestly the fastest and smoothest mobile app for trading perps right now https://t.co/qiskhSQPRz
+@zetaxbt they’re trying to trade it like it’s ponke lol
 
-❤ 54 · 🔁 1 · 💬 22 · цитат 0 · просмотров 6623  
-https://x.com/bon_g/status/2135474380167627219
-
-## 2026-12-22 20:38 UTC · ответ
-
-@Sol_dium @Pumpfun the best one
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 112  
-https://x.com/bon_g/status/2135475163508715568
-
-## 2026-12-22 21:24 UTC · ответ
-
-@Pumpfun wow
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 86  
-https://x.com/bon_g/status/2135486649702220238
-
-## 2026-12-22 22:19 UTC · ответ
-
-@GiggleAcademy maxmaxmax
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 242  
-https://x.com/bon_g/status/2135500581699735931
-
-## 2026-12-22 23:08 UTC · ответ
-
-@a1lon9 “If you're an active caller and you post high quality content in your callouts, you deserve MORE rewards, not less.”
-
-w update!
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 346  
-https://x.com/bon_g/status/2135512800055448035
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 244  
+https://x.com/bon_g/status/2135896405545783572

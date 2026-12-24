@@ -1,24 +1,17 @@
-# @CryptoInsightsX — посты за 2026-12-23
+# @CryptoInsightsX — посты за 2026-12-24
 
-Всего: 2
+Всего: 1
 
-## 2026-12-23 00:59 UTC · ответ
-
-@phamduydong179 @tungrau90 Luôn có cơ hội a ạ, đừng rời bỏ hẳn tt là được
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 10  
-https://x.com/CryptoInsightsX/status/2135540711785378071
-
-## 2026-12-23 05:37 UTC · цитата
+## 2026-12-24 06:35 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Dec 23, 2026
+Dec 24, 2026
 
  #BTC price trades around $47K 
  
-in the past 24 hours, 115,300 traders(64.2% Short) liquidated. Total liquidations were $627.63M.
+In the past 24 hours, 58,409 traders(50.8% Short) liquidated. Total liquidations were $175.45M.
 
-#CryptoNews #Crypto bitcoin:native https://t.co/6x4LDYy9d5 https://t.co/Y7DPRiMaZC
+#CryptoNews #Crypto bitcoin:native https://t.co/orio6IQ21I https://t.co/78nyNuepBv
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 117  
-https://x.com/CryptoInsightsX/status/2135610657802522797
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 65  
+https://x.com/CryptoInsightsX/status/2135987836973384012

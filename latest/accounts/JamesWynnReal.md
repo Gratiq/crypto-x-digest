@@ -1,12 +1,19 @@
-# @JamesWynnReal — посты за 2026-12-23
+# @JamesWynnReal — посты за 2026-12-24
 
-Всего: 1
+Всего: 2
 
-## 2026-12-22 17:12 UTC · пост
+## 2026-12-23 12:54 UTC · пост
 
-Is this the big Christmas runner we’ve all been waiting for?
+Gm gm
+
+❤ 44 · 🔁 2 · 💬 25 · цитат 0 · просмотров 19070  
+https://x.com/JamesWynnReal/status/2135720764821352909
+
+## 2026-12-23 13:08 UTC · пост
+
+It’s $pepe time 
  
-https://t.co/chsJN9myRW https://t.co/nDQmI8pSRm
+https://t.co/RNuypXGrWF https://t.co/ymG1ShE2Jo
 
-❤ 46 · 🔁 3 · 💬 24 · цитат 2 · просмотров 22758  
-https://x.com/JamesWynnReal/status/2135423182379307390
+❤ 113 · 🔁 7 · 💬 17 · цитат 1 · просмотров 19553  
+https://x.com/JamesWynnReal/status/2135724101738037546

@@ -1,12 +1,14 @@
-# @lmrankhan — посты за 2026-12-23
+# @lmrankhan — посты за 2026-12-24
 
 Всего: 1
 
-## 2026-12-22 20:09 UTC · пост
+## 2026-12-23 16:51 UTC · репост
 
-My general take is that the big AI labs acquiring Trail of Bits and Zellic is primarily a play to secure and monetize crypto.
+RT: It is probably time I wrote something understandable.
 
-Eventually, I expect the labs to monitor onchain rails in perpetuity, collecting a small toll in exchange for securing the network. Over time, they’ll
+first, can confirm what @ScottWu46 is saying... right now basically every conversation with people working at frontier labs or people who are frontier lab adjacent is depressing af
 
-❤ 194 · 🔁 10 · 💬 18 · цитат 5 · просмотров 17215  
-https://x.com/lmrankhan/status/2135467850286374927
+the risk of a temporary societal level https://t.co/fwWmTLdZYA
+
+❤ 0 · 🔁 417 · 💬 0 · цитат 0 · просмотров 714  
+https://x.com/lmrankhan/status/2135780421363458264

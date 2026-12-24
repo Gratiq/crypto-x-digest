@@ -1,104 +1,103 @@
-# Ежедневный дайджест крипто-X — 2026-12-23
+# Ежедневный дайджест крипто-X — 2026-12-24
 
-**Статистика (окно 2026-12-22 07:30 UTC — 2026-12-23 07:31 UTC):** проанализировано **44 из 44** аккаунтов (с постами — **36**, без постов — **8**), всего собрано **622** поста (100 оригинальных, 74 цитаты, 335 ответов, 113 репостов), в среднем **14,14** поста на проанализированный аккаунт (**17,28** на активный аккаунт).
+**Статистика (окно 2026-12-23 07:26 UTC — 2026-12-24 07:26 UTC):** проанализировано **44 из 44** аккаунтов (с постами — **36**, без постов — **8**), всего собрано **811** постов (91 оригинальный, 64 цитаты, 516 ответов, 140 репостов), в среднем **18,43** поста на проанализированный аккаунт (**22,53** на активный аккаунт).
 
 ## 1. Общие темы дня
 
-- **Разворот квантового FUD и «Санта-ралли»: постквантовые заметки Anthropic по `$BTC` и `$ZEC`**
-  - Anthropic выложила репозиторий с криптографическими заметками Claude по постквантовому апгрейду `$BTC` и `$ZEC`, назвав Zcash «возможно, самой продвинутой криптографией из когда-либо развёрнутых» ([@AshCrypto](https://x.com/AshCrypto/status/2135465036738953496), [@DegenerateNews](https://x.com/DegenerateNews/status/2135465486158647602)).
-  - Рынок резко развернулся вверх: `$BTC` прибавил более $2 000 и пробил $47 000 ([@AshCrypto](https://x.com/AshCrypto/status/2135480391670931486)), `$ZEC` вырос более чем на 25–30% за пару часов ([@inversebrah](https://x.com/inversebrah/status/2135487207985332251), [@Route2FI](https://x.com/Route2FI/status/2135496260303868079), [@AshCrypto](https://x.com/AshCrypto/status/2135468206215307670)), а суточные ликвидации достигли $627,63M у 115 300 трейдеров — 64,2% пришлось на шорты ([@CryptoInsightsX](https://x.com/CryptoInsightsX/status/2135610657802522797)).
-  - **Различие взглядов:** [@ZeMariaMacedo](https://x.com/ZeMariaMacedo/status/2135504889384194474) назвал это моментом, когда ИИ превращается из главного FUD для крипты в её бычий тезис («сильнейшие криптографы + Claude в открытую против IT-отдела банка»), и [докупил крипту](https://x.com/ZeMariaMacedo/status/2135498833581035892). [@QwQiao](https://x.com/QwQiao/status/2135473945629663656) поддержал интерес к `$ZEC`, а [@frankdegods](https://x.com/frankdegods/status/2135476449016422648) подначил OpenAI, xAI и Google DeepMind [поделиться своими криптографическими наработками](https://x.com/frankdegods/status/2135494471894569115). Напротив, [@inversebrah](https://x.com/inversebrah/status/2135477910622605542) отнёсся скептически, указав на подозрительный тайминг публикаций Anthropic («тишина на сливе, затем бычий инфоповод на лоях»), и [высмеял](https://x.com/inversebrah/status/2135529009786257476) реакцию толпы на упоминания Claude. [@CryptoWendyO](https://x.com/CryptoWendyO/status/2135556000337756630) рада отскоку, но напоминает, что риск похода `$BTC` к $30 000 никуда не делся.
+- **Постквантовая гонка в крипто (XRPL, Hyperliquid, Zcash, Ethereum, Bitcoin)**
+  - Конгрессмены США призвали банки и криптокомпании как можно быстрее перейти на постквантовую защиту ([@AshCrypto](https://x.com/AshCrypto/status/2135648105345483030)). При этом доля квантово-уязвимого `$BTC` за 17 дней снизилась на 22,8% — до 27,9% от предложения ([@AshCrypto](https://x.com/AshCrypto/status/2135669126807056719)).
+  - **Ripple и XRP Ledger Foundation** сдвинули постквантовый переход `$XRP` Ledger с 2028 на 2027 год с голосованием валидаторов к концу Q1 2027 ([@DegenerateNews](https://x.com/DegenerateNews/status/2135788575249822072), [@AshCrypto](https://x.com/AshCrypto/status/2135774016564806044)).
+  - **Hyperliquid** без публичного анонса добавил поддержку HyperEVM в постквантовый пример авторизации SLH-DSA для тестнета на GitHub ([@DegenerateNews](https://x.com/DegenerateNews/status/2135915310175711564)).
+  - **Zcash Foundation** приостановила развёртывание FROST и призвала держателей `$ZEC` на FROST-мультисигах срочно вывести средства: первый постквантовый апгрейд, вероятно, не будет поддерживать эти ключи ([@DegenerateNews](https://x.com/DegenerateNews/status/2135811034577281365)).
+  - **Ethereum Foundation** выпустила ИИ-бенчмарк **ETHBench** (17 моделей, 195 спецификаций протокола, 51 612 проверок; Claude Fable 5.2 решила 40 из 63 сложных задач) для ускорения апгрейдов с целью внедрить постквантовые транзакции к Q1 2027 ([@DegenerateNews](https://x.com/DegenerateNews/status/2135736390004736322), [@AshCrypto](https://x.com/AshCrypto/status/2135789445517648244)).
+  - **Различие взглядов:** Брайан Армстронг (Coinbase) успокаивает рынок, заявляя об отсутствии немедленной квантовой угрозы ([@AshCrypto](https://x.com/AshCrypto/status/2135701551440347419)); [@CryptoKaleo](https://x.com/CryptoKaleo/status/2135873220154700118) считает, что ИИ-доказательства лишь подтверждают надёжность текущего `$BTC` ([пост 2](https://x.com/CryptoKaleo/status/2135783839754510698)); [@toly](https://x.com/toly/status/2135773756622864623) продвигает постквантовый дизайн Quantumglow для Solana ([репост](https://x.com/toly/status/2135773556277641407)), тогда как [@frankdegods](https://x.com/frankdegods/status/2135758894567698565) иронично отмахивается от репозитория Anthropic из-за упоминания Cardano.
 
-- **Институциональная гонка постквантовой защиты: Ethereum, Coinbase, Robinhood, Solana**
-  - Держатель 5% сапплая `$ETH` компания BitMine сформировала постквантовый институциональный альянс для Ethereum совместно с Coinbase, Kraken, BNY и ещё пятью партнёрами ([@AshCrypto](https://x.com/AshCrypto/status/2135374207425167815), [@DegenerateNews](https://x.com/DegenerateNews/status/2135373246908584273)). Виталик Бутерин описал будущий апгрейд Ethereum, позволяющий перевести сразу несколько кошельков на постквантовую защиту без раскрытия их связи между собой ([@AshCrypto](https://x.com/AshCrypto/status/2135396245359538651)).
-  - Robinhood пообещала защитить `$BTC` и `$ETH` в Q1 2027 и перевести 100% активов платформы на квантово-устойчивые стандарты до конца 2027 года ([@DegenerateNews](https://x.com/DegenerateNews/status/2135463448599281681)). Coinbase Wallet начал проверять ранее использованные `$BTC`-адреса и предлагать миграцию на новые Native SegWit адреса; 92% хранимого Coinbase `$BTC` уже защищены ([@DegenerateNews](https://x.com/DegenerateNews/status/2135440105548771690), [@DegenerateNews](https://x.com/DegenerateNews/status/2135357158271447423)).
-  - [@andrewtalksdefi](https://x.com/andrewtalksdefi/status/2135280831836897380) призвал отрасль не дробиться и строить единые open-source решения, а [@toly](https://x.com/toly/status/2135530787672031403) поддержал постквантовую повестку Solana ([репост](https://x.com/toly/status/2135454297643176338)).
+- **Макро-шок в США (PCE + ВВП Q3) и давление на крипторынок**
+  - Инфляция PCE за ноябрь составила 3,8% (ожидалось 3,7%), базовый Core PCE вырос до 3-летнего максимума 3,4%, а ВВП США за Q3 ускорился до +4,3% — максимум за 3 года ([@AshCrypto](https://x.com/AshCrypto/status/2135729710412022266), [@AshCrypto](https://x.com/AshCrypto/status/2135729982156484879), [@CryptoWendyO](https://x.com/CryptoWendyO/status/2135737711676076377), [@rektdiomedes](https://x.com/rektdiomedes/status/2135858936234590423)).
+  - Вероятность повышения ставки ФРС в январе выросла к 86% ([@AshCrypto](https://x.com/AshCrypto/status/2135746276646146516)); `$BTC` уходил ниже $47K и $46K, а `$ETH` приближался к $1 500 ([@AshCrypto](https://x.com/AshCrypto/status/2135732124972089394), [@AshCrypto](https://x.com/AshCrypto/status/2135731866044903580)). Оттоки из спотовых BTC-ETF за день составили -$152,97M (-$633,65M за 7 дней), из ETH-ETF — -$26,26M за день при +$74,6M за неделю ([@lookonchain](https://x.com/lookonchain/status/2135730997614539198)). Суточные ликвидации: $175,45M у 58 409 трейдеров (50,8% шорты), рынок в зоне **EXTREME FEAR** ([@CryptoInsightsX](https://x.com/CryptoInsightsX/status/2135987836973384012)).
+  - **Различие взглядов:** [@AshCrypto](https://x.com/AshCrypto/status/2135733495565631624) оценивает публикацию как негативную и сетует на падение `$BTC` на 49% за год на фоне роста цен на продукты ([пост](https://x.com/AshCrypto/status/2135901908426506503)), но в длинном горизонте сравнивает год промежуточных выборов с лучшими точками входа 2014 и 2018 годов ([пост](https://x.com/AshCrypto/status/2135820253103792141)). [@CryptoWendyO](https://x.com/CryptoWendyO/status/2135737711676076377) подчёркивает спокойную реакцию фьючерсов S&P 500, а [@MustStopMurad](https://x.com/MustStopMurad/status/2135787856966848732) сохраняет бескомпромиссный бычий настрой.
 
-- **Институциональный DeFi и RWA: Circle × Variational на $300M и токенизированный фонд VanEck × Superstate (`$VLTXX`)**
-  - **Circle** выделила $300M на стратегическое партнёрство с perp DEX **Variational** (#3 на DeFiLlama с $68,51B 30-дневного объёма) и перенос Omni на свой L1 **Arc**: по SEC Form 8-K это $100M в раунде Series B и до $200M в институциональное СП ([@DegenerateNews](https://x.com/DegenerateNews/status/2135363520778940570)). [@hansolar21](https://x.com/hansolar21/status/2135364677609926895) отметил институциональный разворот Variational, а [@DefiIgnas](https://x.com/DefiIgnas/status/2135368210748760491) объяснил откат токена после первоначального пампа именно разбивкой сделки на $100M в привилегированные акции и $200M в отдельное СП, при этом [согласившись](https://x.com/DefiIgnas/status/2135371781188006253), что фундаментально новость позитивна.
-  - **VanEck** ($219,1B AUM) совместно с **Superstate** запустила первый публичный токенизированный фонд денежного рынка `$VLTXX` (VAULT) на Ethereum — с ежедневной доходностью, порогом входа от $1 000 и фокусом на резервы стейблкоин-эмитентов и DeFi накануне вступления в силу GENIUS Act 18 января ([@DegenerateNews](https://x.com/DegenerateNews/status/2135369938596507964), [@rleshner](https://x.com/rleshner/status/2135387427116339387)).
+- **Регулирование: финальные правила GENIUS Act (США), закон о крипте в Украине и Китай**
+  - Минфин США утвердил финальные правила по **GENIUS Act** для штатных эмитентов стейблкоинов с объёмом до $10B и 12-месячным safe harbor с 18 января 2027 года — штатные режимы должны зеркалить федеральный запрет на выплату доходности и реипотекацию ([@DegenerateNews](https://x.com/DegenerateNews/status/2135807400305103157), [@AshCrypto](https://x.com/AshCrypto/status/2135833218528227817)).
+  - Президент Украины подписал закон о регулировании и налогообложении крипторынка по модели MiCA с 1 июля 2027 года: ставка 23% на чистую прибыль и льготные 10% для ранее приобретённых активов ([@DegenerateNews](https://x.com/DegenerateNews/status/2135727876418797841), [@AshCrypto](https://x.com/AshCrypto/status/2135721629309411614)).
+  - Китай планирует расширить запрет на майнинг криптовалют ([@AshCrypto](https://x.com/AshCrypto/status/2135750856880619894)).
 
-- **Рои ИИ-агентов в кибератаках vs оптимизм вокруг ИИ**
-  - Сооснователь Kamino раскрыл, что за 7 дней протокол отразил 74M запросов и ~50 тыс. попыток эксплойтов от роёв ИИ-агентов ([@DegenerateNews](https://x.com/DegenerateNews/status/2135419927821680834), репост [@toly](https://x.com/toly/status/2135453690689716453)); Cloudflare зафиксировала рост обращений по киберинцидентам на 3 000% с 1 декабря из-за государственных ИИ-атак ([@DegenerateNews](https://x.com/DegenerateNews/status/2135427671291019672)); Apple экстренно закрыла критические 0-day уязвимости ([@AshCrypto](https://x.com/AshCrypto/status/2135276945357377844)).
-  - В противовес ИИ-думерству [@blknoiz06](https://x.com/blknoiz06/status/2135563342076858769) высказал оптимистичный взгляд: доступный и дешёвый ИИ приведёт не к тотальной безработице, а к росту продуктивности, снижению инфляции и улучшению качества жизни. [@frankdegods](https://x.com/frankdegods/status/2135511362256158761) отметил быстрый прогресс Claude Duet.
-
-- **Потоки ETF и переток капитала из `$BTC` в `$ETH`**
-  - За 22 декабря спотовые BTC-ETF зафиксировали отток -2 237 `$BTC` (-$101,1M; за 7 дней -$834,18M), тогда как ETH-ETF привлекли +20 306 `$ETH` (+$29,72M; за 7 дней +$73,26M) ([@lookonchain](https://x.com/lookonchain/status/2135367303114137818), [@AshCrypto](https://x.com/AshCrypto/status/2135340925975191836)), хотя к утру 23 декабря вышли данные о свежих продажах BlackRock и др. (-$77,4M BTC и -$32,5M ETH) ([@AshCrypto](https://x.com/AshCrypto/status/2135602285829059064)). Крупный кит за месяц обменял уже 3 914 `$BTC` ($177M) на 127 232 `$ETH` ($186M) ([@lookonchain](https://x.com/lookonchain/status/2135364869042159807)), а крупнейший кредитор Genesis за неделю продал ещё 29 850 `$ETH` ($43,53M), удерживая 72 535 `$ETH` ([@lookonchain](https://x.com/lookonchain/status/2135282557545754880)).
+- **ИИ-гонка, безопасность и споры о пузыре**
+  - [@hosseeb](https://x.com/hosseeb/status/2135950253585224128) опубликовал эссе «To Protect Little AI, Restrain Big AI» о том, что риски фронтирного ИИ и всплеск кибератак уже нельзя списывать со счетов, а также репостнул разбор инициативы Конгресса по KYC для скачивания открытых моделей ([пост](https://x.com/hosseeb/status/2135834577818292326)) и релиз ИИ-модели безопасности Arlen ([пост](https://x.com/hosseeb/status/2135861649550766173)).
+  - **Различие взглядов:** [@0xSammy](https://x.com/0xSammy/status/2135870431110316273) скептичен к попыткам тормозить фронтир, поскольку отстающие модели догонят его к Q3 2027 ([пост 2](https://x.com/0xSammy/status/2135679263823286523)); [@tarunchitra](https://x.com/tarunchitra/status/2135873706341888443) репостнул призыв не вводить гейткипинг; [@lmrankhan](https://x.com/lmrankhan/status/2135780421363458264) репостнул мрачные оценки исследователей фронтирных лабораторий. По рынку: [@arthur0x](https://x.com/arthur0x/status/2135978895258333421) сравнивает эйфорию в ИИ с пиком крипто-2021, [@CryptoWendyO](https://x.com/CryptoWendyO/status/2135918390082666920) спорит с Майклом Бьюрри о том, что пузырь уже лопнул, а [@frankdegods](https://x.com/frankdegods/status/2135874721610899900) и [@bon_g](https://x.com/bon_g/status/2135891488252764655) ставят на рост `$ANT` (Anthropic).
 
 ## 2. Горячие темы
 
-- **Вознаграждение Тома Ли в BitMine ($188,08M за FY2026) на фоне убытка по `$ETH`:** согласно отчёту SEC, исполнительный председатель BitMine получил $33M кэш-бонусами и $155,08M акциями, тогда как 6,12M `$ETH` компании стоят $9,28B при себестоимости $20,44B ([@DegenerateNews](https://x.com/DegenerateNews/status/2135504611733570011)).
-- **Крупные сделки на ралли `$ZEC` и движения китов:**
-  - Трейдер заработал $2,56M за 4 часа на лонге 28,1K `$ZEC` ($22M, вход $693 → выход $784) ([@lookonchain](https://x.com/lookonchain/status/2135551631781658977)); Trader Boomer открыл лонг 6 000 `$ZEC` ($4,55M) по $663,75 (+$568K) ([@lookonchain](https://x.com/lookonchain/status/2135547473343213934)); трейдер `0xB400` зашортил 1 920 `$ZEC` с плечом 5x по $780,83 (+$95,8K) ([@lookonchain](https://x.com/lookonchain/status/2135565206575292589)). Незадолго до пампа кто-то зашилдил 2 338,25 `$ZEC` ($1,43M) в пул Ironwood одной транзакцией ([@DegenerateNews](https://x.com/DegenerateNews/status/2135334537584681113)).
-  - **Trump Media** перевела 500 `$BTC` ($24,22M) на Bybit ([@lookonchain](https://x.com/lookonchain/status/2135559855129960578)); **Hut 8** отправила 1 623 `$BTC` ($73,36M) на FalconX ([@lookonchain](https://x.com/lookonchain/status/2135561838612058147)); **FTX/Alameda** перевела 250 000 `$SOL` ($14,84M) в Wintermute ([@lookonchain](https://x.com/lookonchain/status/2135575438571540842)); неизвестный хакер занял $7,34M USDC в Aave и купил 4 700 `$ETH` по $1 562 ([@lookonchain](https://x.com/lookonchain/status/2135570723620171817)).
-- **Регуляторика и макро:** CFTC готовит понятные правила для крипты, перпов и рынков предсказаний в США ([@AshCrypto](https://x.com/AshCrypto/status/2135458129684881875), репост [@pythianism](https://x.com/pythianism/status/2135479806364209319)); французские AMF, Banque de France и Минфин поддержали евро-стейблкоины, токенизированные депозиты и постоянный режим EU DLT Pilot ([@DegenerateNews](https://x.com/DegenerateNews/status/2135362217109266498)); Минфин США выкупил $6B госдолга ($38,8B за месяц), ФРС влила $4,199B ликвидности ([@AshCrypto](https://x.com/AshCrypto/status/2135453947746037854), [@AshCrypto](https://x.com/AshCrypto/status/2135304209331552614)).
-- **Взлом французского банка на $235M и «налог на токены» в Британии:** французский банк потерял $235M из-за уязвимости стороннего IT-провайдера (цитата [@0xSammy](https://x.com/0xSammy/status/2135529122915111100)), а идею Великобритании ввести «налог на ИИ-токены» [@0xSammy](https://x.com/0xSammy/status/2135332539040497849) раскритиковал как дублирование уже существующего НДС на ИИ-подписки.
-- **Признание Руне Кристенсена (`@RuneKek`):** после поста основателя MakerDAO/Sky о потере почти всего состояния [@arthur0x](https://x.com/arthur0x/status/2135619624448225643) напомнил старый урок «никогда не бери плечо, достигнув определённого уровня», а [@DefiIgnas](https://x.com/DefiIgnas/status/2135504766281322956) поддержал его и пожелал возвращения.
+- **Взлом биржи Paribu (~$13,58M):** хакер взломал горячий кошелёк турецкой биржи Paribu и уже обменял большую часть похищенного на 6 719 `$ETH` (~$10,18M) ([@lookonchain](https://x.com/lookonchain/status/2135700360576799028)).
+- **Закрытие Cielo Finance:** популярный мультичейн-трекер кошельков (750K+ пользователей, 23 сети, купивший OdinBot в июле) закрывается 31 декабря; вывод средств и экспорт данных открыты до 20 января 2027 года ([@DegenerateNews](https://x.com/DegenerateNews/status/2135758470507004257)). [@zachxbt](https://x.com/zachxbt/status/2135756537255637274) (534 лайка) и [@Orangie](https://x.com/orangie/status/2135766328929661430) назвали это серьёзной потерей — ZachXBT тестирует замену для переноса своих списков ([ответ](https://x.com/zachxbt/status/2135767005978599656)).
+- **Скандал вокруг бана `@Theunipcs` на Bybit:** самый резонансный пост дня (1 417 лайков, 145 RT, 53 цитаты): после прошлой волны критики Bybit извинилась, признала блокировку ошибкой, пообещала не банить аккаунт и запросила дополнительные документы — но после их отправки всё равно заблокировала аккаунт ([@Theunipcs](https://x.com/theunipcs/status/2135797630106022192), [ответ](https://x.com/theunipcs/status/2135798949780832356), [жалоба P2P-мерчанта](https://x.com/theunipcs/status/2135800293652656302)).
+- **Разоблачение Kalshi:** [@tomhschmidt](https://x.com/tomhschmidt/status/2135790635089383882) раскритиковал Kalshi и СМИ после расследования о том, что распиаренные «сотни малых бизнесов, хеджирующихся на платформе», не соответствовали действительности.
+- **Продажи `$SOL` от Кайла Самани и убыток SOL Strategies (`$STKE`):** кошельки, связанные с Кайлом Самани (`dogeftw.sol`, `kylesamani.sol`), перевели ещё 300 000 `$SOL` ($17,92M) — всего 1,47M `$SOL` ($92,45M) на FalconX и Wintermute с 18 ноября ([@lookonchain](https://x.com/lookonchain/status/2135932878685147623)). Параллельно Solana-DAT компания SOL Strategies (`$STKE`) раскрыла чистый убыток C$102,1M за FY26, дефицит оборотного капитала C$32,7M и урегулированный дефолт по конвертируемым облигациям ([@DegenerateNews](https://x.com/DegenerateNews/status/2135717134290350085)).
+- **Крупные ончейн-сделки и капитуляция китов:**
+  - Трейдер `0x99b8` со 100% винрейтом (29/29 сделок за 3 недели, +$1,78M) открыл 10x лонг на 350 `$BTC` ($16,56M) от $47 841,5 ([@lookonchain](https://x.com/lookonchain/status/2135710621568212992)).
+  - Загадочный кит довёл ротацию `$BTC` → `$ETH` с 24 ноября до 4 408 `$BTC` ($208M) в 142 358 `$ETH` ($218M) ([@lookonchain](https://x.com/lookonchain/status/2135927415792930925)).
+  - Новый кошелёк завёл $5,51M `$USDC` на Hyperliquid и открыл 1x лонг на 2B `$PUMP` ($5,52M) по $0,002756 ([@lookonchain](https://x.com/lookonchain/status/2135914509298741440)).
+  - Кит `bc1qve` продал 2 500 `$BTC` ($117,23M) с убытком -$4,12M спустя 2 недели после покупки по $48 540 ([@lookonchain](https://x.com/lookonchain/status/2135913179872137599)); кит `bc1qu9` вывел ещё 493 `$BTC` ($23,2M) с OKX и держит 6 779 `$BTC` со средней $66 398 (бумажный убыток -$128M) ([@lookonchain](https://x.com/lookonchain/status/2135974669337649192)); свежий кошелёк вывел 392 821 `$UNI` ($1,68M) с FalconX ([@lookonchain](https://x.com/lookonchain/status/2135964427405136180)).
+- **Прочие громкие новости:** председатель Bitmine Том Ли (`@fundstrat`) защищал на CNBC свой пакет вознаграждения $188,08M за FY26 ($33M кэш + $155,08M акциями) ([@DegenerateNews](https://x.com/DegenerateNews/status/2135890648200814878)); банк BGL BNP Paribas в Люксембурге временно отключил сайт и приложение из-за «необычных паттернов доступа» ([@DegenerateNews](https://x.com/DegenerateNews/status/2135722051671392383)); ФБР провело обыск в доме 20-летнего криптотрейдера в Калифорнии по делу о мошенничестве ([@CryptoKaleo](https://x.com/CryptoKaleo/status/2135856516255408151)).
 
 ## 3. Интересное
 
-- **Тезис [@lmrankhan](https://x.com/lmrankhan/status/2135467850286374927) об ИИ-лабораториях в криптобезопасности:** поглощения Trail of Bits и Zellic крупными ИИ-лабами — это ставка на постоянный мониторинг ончейн-рельсов с монетизацией через небольшую комиссию за защиту сетей.
-- **Продуктовые запуски и DeFi-апдейты:**
-  - **1inch** запустила перпы на базе **Hyperliquid** в своём iOS-кошельке (крипта, акции, сырьё, FX) ([@DegenerateNews](https://x.com/DegenerateNews/status/2135365991878021204)).
-  - **Payward (Kraken)** назвала Virgo и Abra первыми частными компаниями для привлечения капитала через **XPO** на Solana (цель >$1B в трёх январских сейлах вне США) ([@DegenerateNews](https://x.com/DegenerateNews/status/2135379401244332485)).
-  - **Jupiter DAO** открыла 5-дневное голосование по сокращению наград `$JUP` Active Staking Rewards вдвое (до 25M в квартал в 2027 году или завершение после Q4), чтобы пресечь шорт-хеджирование перпами ([@DegenerateNews](https://x.com/DegenerateNews/status/2135393412157407683)).
-  - **NEAR Intents** стала первым кроссчейн-платёжным вариантом для **x402** для расчётов ИИ-агентов ([@CryptoWendyO](https://x.com/CryptoWendyO/status/2135345728893702600)); корейская Stage Five подписала MOU с Solana Foundation по стейблкоинам и eSIM для ИИ-агентов ([@DegenerateNews](https://x.com/DegenerateNews/status/2135326736657072171)).
-  - **Pump.fun:** [@a1lon9](https://x.com/a1lon9/status/2135509200466014354) обновил буст «Selective Caller» в Callout Rewards (убрав штраф за частоту качественных коллов) и выделил [14x буст для токенов на Ink](https://x.com/a1lon9/status/2135486648213205048).
-  - **Баг в STARK-верификаторе на Solana:** [@toly](https://x.com/toly/status/2135407987737169977) репостнул отчёт об уязвимости в ончейн-верификаторе `starkraft`, где сессия финализировалась как `STATUS_VERIFIED` при непрочитанных чанках хеш-цепочки.
-- **Тикеры, покупки и заметные коллы:**
-  - **Артур Хейс** докупил ещё 8 237 `$VVV` ($240K); его ранее купленные `$HYPE`, `$ENA` и `$UNI` в плюсе на $850K ([@lookonchain](https://x.com/lookonchain/status/2135594510331912362)).
-  - **`$USELESS`** (`Dz9m...bonk`): [@Theunipcs](https://x.com/theunipcs/status/2135486851905360138) выделяет [агрессивное накопление китами](https://x.com/theunipcs/status/2135458509713981499) и попадание в топ-50 Coinbase по суточному объёму среди мемкоинов наряду с `$DOGE` и `$PEPE` ([пост](https://x.com/theunipcs/status/2135493124768084033)).
-  - **`$PEPE`:** кит купил 416,29B `$PEPE` ($1,67M) вслед за выводом 350B `$PEPE` ($1,44M) с Binance ([@lookonchain](https://x.com/lookonchain/status/2135596888292507765)).
-  - **`$SPX` (SPX6900):** [@MustStopMurad](https://x.com/MustStopMurad/status/2135479837296931318) продолжает докупать и [считает](https://x.com/MustStopMurad/status/2135424301452980521) конец 2026 года вероятным дном цикла.
-  - **Симпатия-трейд на `$STRK`:** [@bon_g](https://x.com/bon_g/status/2135474380167627219) отыграл постквантовую новость Anthropic по Zcash лонгом `$STRK` через мобильный Pump.fun (+40% / +$1,2K за 5 минут).
-  - **Комиссии сетей:** TRON удерживает #1 место с $4,3M недельных комиссий ([@lookonchain](https://x.com/lookonchain/status/2135599192416616576)).
-  - **Напоминание от [@Route2FI](https://x.com/Route2FI/status/2135458681085202492):** «Если тебе приходится листать X в поисках кого-то, кто согласится с твоей сделкой, чтобы в ней остаться — ты уже знаешь, что делать».
+- **Variational (`$VAR` / Omni) × Circle / Arc ($300M):** [@hosseeb](https://x.com/hosseeb/status/2135833115469951392) репостнул анонс стратегического партнёрства Variational и Circle с обязательством на $300M — деривативная платформа Omni переезжает на сеть **Arc**. [@rektdiomedes](https://x.com/rektdiomedes/status/2135858936234590423) отмечает фокус рынка на предстоящем TGE `$VAR` (рынок оценивает шансы TGE до конца 2026 года в 21% — [пост](https://x.com/rektdiomedes/status/2135864691993776614)).
+- **Pump.fun и `$PUMP`:** [@blknoiz06](https://x.com/blknoiz06/status/2135803807775023415) назвал Pump.fun «самым стабильным бизнесом в крипто» — дневная выручка осталась на уровне периода `$BTC` по $90K; [@a1lon9](https://x.com/a1lon9/status/2135773853418680714) сообщил о 80 000+ участниках рождественского турнира на $1M (призы топ-30 — от $10K до $300K), что совпало с крупным лонгом на $5,52M в `$PUMP` на Hyperliquid ([@lookonchain](https://x.com/lookonchain/status/2135914509298741440)).
+- **`$SPCX` (SpaceX) и `$ANT` (Anthropic):** [@blknoiz06](https://x.com/blknoiz06/status/2135755810613383275) считает, что рынок недооценивает `$SPCX` на фоне новостей о закупке чипов Nvidia на ~$250B ([цитата](https://x.com/blknoiz06/status/2135755490001125876)), выделяя ключевыми факторами гигаватты мощностей и темпы Starship ([ответ](https://x.com/blknoiz06/status/2135810493289754761)). [@inversebrah](https://x.com/inversebrah/status/2135860663235006766) отметил равенство цен `$SPCX` и `$ANT` по $154.
+- **Solana SIMD-0674:** предложен черновик ончейн-регистрации локации валидаторов (после Alpenglow) для гео-оптимизированного расписания лидеров и снижения задержек передачи слотов ([@DegenerateNews](https://x.com/DegenerateNews/status/2135665829702218085)).
+- **Мысли об ИИ и рынках:** [@toly](https://x.com/toly/status/2135928848390967439) описал «амнезию Гелл-Манна для агентов» (ИИ кажется гениальным в сложных темах, где у тебя поверхностные знания, и ошибается в базовых вещах твоей экспертизы); [@hansolar21](https://x.com/hansolar21/status/2135898802519449978) считает рынки главным коллективным интеллектом («датасет — весь мир, контекстное окно — реальное время, веса — капитал»); [@Route2FI](https://x.com/Route2FI/status/2135709749484130544) полагает, что индустрии нужно ещё несколько лет на расчистку избытка проектов 2021–2024 гг.
+- **Тикеры, наблюдения и коллы:**
+  - **Nullmask (`$MASK`):** [@Theunipcs](https://x.com/theunipcs/status/2135715939307893083) докупил просадку по privacy-токену (также держит в топ-5 `$USELESS`, `$PONS`, `$MARSCOIN`, `$SI` — [пост](https://x.com/theunipcs/status/2135679869350482115)).
+  - **`@protocol_fx` (`$FXN`):** [@rektdiomedes](https://x.com/rektdiomedes/status/2135918824889217369) разобрал финальную часть трилогии о банковских кризисах и устойчивом децентрализованном долларе ([тезис](https://x.com/rektdiomedes/status/2135923091775631811)).
+  - **`$XRP`:** число кошельков выросло более чем на 1 млн с конца 2025 года до рекордных 8,44 млн, несмотря на просадку цены на 60% за год ([@CryptoWendyO](https://x.com/CryptoWendyO/status/2135707002869371145)).
+  - **Прочее:** [@hansolar21](https://x.com/hansolar21/status/2135973554051325998) отметил обновление ATH у корейского поставщика автокомпонентов NEOOTO; [@JamesWynnReal](https://x.com/JamesWynnReal/status/2135724101738037546) дал короткий колл по `$PEPE`; [@MustStopMurad](https://x.com/MustStopMurad/status/2135724849519644903) повторил тезис об инвестициях в людей и `$SPX` ([пост](https://x.com/MustStopMurad/status/2135836916419572058)); [@blknoiz06](https://x.com/blknoiz06/status/2135712624826515811) поделился списком ресурсов по теханализу.
 
 ---
-Нет постов за окно (8 из 44): @hosseeb, @Fiskantes, @EvgenyGaevoy, @gametheorizing, @LucaNetz, @zachxbt, @0xVonGogh, @AltcoinPsycho.
+Нет постов за окно (8 из 44): @QwQiao, @ZeMariaMacedo, @Fiskantes, @santiagoroel, @EvgenyGaevoy, @gametheorizing, @0xVonGogh, @AltcoinPsycho.
 
 ## Посты по аккаунтам
-- @hosseeb: 0
-- @tomhschmidt: 3
-- @QwQiao: 3
+- @hosseeb: 11
+- @tomhschmidt: 8
+- @QwQiao: 0
 - @lmrankhan: 1
-- @arthur0x: 5
-- @pythianism: 3
-- @ZeMariaMacedo: 3
+- @arthur0x: 3
+- @pythianism: 1
+- @ZeMariaMacedo: 0
 - @Fiskantes: 0
-- @santiagoroel: 3
+- @santiagoroel: 0
 - @EvgenyGaevoy: 0
 - @gametheorizing: 0
-- @tarunchitra: 2
-- @choffstein: 4
-- @toly: 6
-- @a1lon9: 14
-- @rleshner: 12
-- @LucaNetz: 0
-- @hansolar21: 5
-- @DefiIgnas: 4
-- @dcfgod: 2
-- @rektdiomedes: 110
-- @Route2FI: 6
-- @0xSammy: 14
-- @zeuuss_01: 15
-- @CryptoInsightsX: 2
-- @andrewtalksdefi: 94
-- @lookonchain: 14
-- @zachxbt: 0
-- @DegenerateNews: 17
-- @blknoiz06: 19
+- @tarunchitra: 1
+- @choffstein: 1
+- @toly: 12
+- @a1lon9: 12
+- @rleshner: 2
+- @LucaNetz: 4
+- @hansolar21: 2
+- @DefiIgnas: 1
+- @dcfgod: 1
+- @rektdiomedes: 104
+- @Route2FI: 1
+- @0xSammy: 25
+- @zeuuss_01: 5
+- @CryptoInsightsX: 1
+- @andrewtalksdefi: 137
+- @lookonchain: 9
+- @zachxbt: 2
+- @DegenerateNews: 11
+- @blknoiz06: 81
 - @MustStopMurad: 9
-- @Orangie: 5
+- @Orangie: 17
 - @0xVonGogh: 0
-- @Theunipcs: 10
-- @NotChaseColeman: 3
-- @JamesWynnReal: 1
+- @Theunipcs: 70
+- @NotChaseColeman: 1
+- @JamesWynnReal: 2
 - @AltcoinPsycho: 0
-- @AshCrypto: 19
-- @frankdegods: 23
-- @CryptoKaleo: 2
-- @inversebrah: 84
-- @CryptoWendyO: 66
-- @playmatejaylene: 30
-- @bon_g: 9
+- @AshCrypto: 17
+- @frankdegods: 22
+- @CryptoKaleo: 5
+- @inversebrah: 70
+- @CryptoWendyO: 56
+- @playmatejaylene: 100
+- @bon_g: 6
