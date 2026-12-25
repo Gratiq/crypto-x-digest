@@ -1,67 +1,87 @@
-# @zeuuss_01 — посты за 2026-12-24
+# @zeuuss_01 — посты за 2026-12-25
 
-Всего: 5
+Всего: 9
 
-## 2026-12-23 20:37 UTC · репост
+## 2026-12-24 08:36 UTC · репост
 
-RT: No video model was used in this film.
+RT @higgsfield_ai: Claude Opus 5.6 animated thousands of fish in a single continuous shot.
 
-Just Claude Opus 5.6, Higgsfield MCP and Blender. https://t.co/qRjVYfL8Bw https://t.co/HozY99ITJi
+Opus generated 3D assets via Higgsfield MCP and…
 
-❤ 0 · 🔁 121 · 💬 0 · цитат 0 · просмотров 579  
-https://x.com/zeuuss_01/status/2135837103519072363
+❤ 0 · 🔁 118 · 💬 0 · цитат 0 · просмотров 582  
+https://x.com/zeuuss_01/status/2136018091163230585
 
-## 2026-12-23 21:41 UTC · цитата
+## 2026-12-24 08:36 UTC · репост
 
-Claude Opus 5.6 can now ONE-SHOT this 3D style that pulled 11M views 🤯
+RT @higgsfield_ai: Claude Opus 5.6 is scary good at bending 3D space.
 
-One guy made $1,500 in a month with it:
+Opus generated assets via Higgsfield MCP, then synchronized geometry…
 
-→ 230K followers across IG + FB
-→ 4 videos in the first 4 days = almost 2M views
-→ started from 0
+❤ 0 · 🔁 118 · 💬 0 · цитат 0 · просмотров 569  
+https://x.com/zeuuss_01/status/2136018151947309416
 
-You don't need to show your face, own a camera, or have any https://t.co/3xi9Dhb5Od https://t.co/5NYFFsboJa
+## 2026-12-24 08:36 UTC · репост
 
-❤ 55 · 🔁 12 · 💬 2 · цитат 0 · просмотров 5536  
-https://x.com/zeuuss_01/status/2135853201274397015
+RT @higgsfield_ai: Claude Opus 5.6 is getting ridiculously good at cinematic 3D animation.
 
-## 2026-12-23 21:52 UTC · репост
+This entire rally sequence was built with code…
 
-RT: We asked Claude Opus 5.6 to show us the world through an ant’s eyes.
+❤ 0 · 🔁 138 · 💬 0 · цитат 0 · просмотров 674  
+https://x.com/zeuuss_01/status/2136018223422423109
 
-It built the entire world from scratch in Blender, down to the individual hairs on each ant.
+## 2026-12-24 19:55 UTC · репост
 
-9 hours from prompt to final render.
+RT @higgsfield: Meet Higgsfield x Claude Opus 5.6.
 
-Try Opus 5.6 now with Higgsfield MCP. https://t.co/HL0DOupHTn https://t.co/HozY99ITJi
+The most capable Opus model yet, now for CGI and VFX.
 
-❤ 0 · 🔁 116 · 💬 0 · цитат 0 · просмотров 590  
-https://x.com/zeuuss_01/status/2135856135177716071
+&gt; Generate 3D assets
+&gt; Set up ca…
 
-## 2026-12-23 22:12 UTC · репост
+❤ 0 · 🔁 271 · 💬 0 · цитат 0 · просмотров 530  
+https://x.com/zeuuss_01/status/2136189071235932215
 
-RT: Claude Opus 5.6 built the universe in 9 hours.
+## 2026-12-24 19:55 UTC · репост
 
-One continuous shot from a single proton to the cosmic web.
+RT @axultan: I've been testing Claude Opus 5.6 on increasingly complex 3D animation tasks at @higgsfield
 
-Opus generated assets via Higgsfield MCP and coded the entire animation in Blender with Python.
+this time, the challenge was to r…
 
-Zero video generation. https://t.co/t2qPXVj2sf https://t.co/HozY99IlTK
+❤ 0 · 🔁 100 · 💬 0 · цитат 0 · просмотров 508  
+https://x.com/zeuuss_01/status/2136189123262361898
 
-❤ 0 · 🔁 119 · 💬 0 · цитат 0 · просмотров 576  
-https://x.com/zeuuss_01/status/2135861073542562032
+## 2026-12-24 19:55 UTC · репост
 
-## 2026-12-24 00:02 UTC · репост
+RT @higgsfield_ai: POV cycling through San Francisco, made with Claude Opus 5.6 and Higgsfield MCP.
 
-RT: Claude Opus 5.6 can handle an entire 3D animation pipeline from a single prompt.
+772 frames of photorealistic 3D animat…
 
-&gt; Generates assets via Higgsfield MCP
-&gt; Builds complex 3D environments in Blender
-&gt; Simulates physics and animates objects
-&gt; Controls camera movement and rendering
+❤ 0 · 🔁 108 · 💬 0 · цитат 0 · просмотров 618  
+https://x.com/zeuuss_01/status/2136189162399375429
 
-All through natural language. https://t.co/OsSdyf5ffI https://t.co/HozY99ITJi
+## 2026-12-24 20:07 UTC · репост
 
-❤ 0 · 🔁 91 · 💬 0 · цитат 0 · просмотров 475  
-https://x.com/zeuuss_01/status/2135888861091999792
+RT @higgsfield_ai: Claude Opus 5.6 rebuilt Notre-Dame from the ground up using Higgsfield MCP.
+
+A single 3D scene spanning 861 years of arc…
+
+❤ 0 · 🔁 100 · 💬 0 · цитат 0 · просмотров 601  
+https://x.com/zeuuss_01/status/2136192110038491515
+
+## 2026-12-24 21:00 UTC · репост
+
+RT @higgsfield_ai: We put Claude Opus 5.6 to the test with one of the most demanding scenarios in automotive cinematography.
+
+High-speed ve…
+
+❤ 0 · 🔁 113 · 💬 0 · цитат 0 · просмотров 520  
+https://x.com/zeuuss_01/status/2136205272611782977
+
+## 2026-12-24 21:00 UTC · репост
+
+RT @axultan: I think motorsport cinematography is one of the most interesting tests of Claude Opus 5.6's spatial reasoning
+
+we used Higgsfi…
+
+❤ 0 · 🔁 269 · 💬 0 · цитат 0 · просмотров 586  
+https://x.com/zeuuss_01/status/2136205322557812998

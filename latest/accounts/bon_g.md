@@ -1,45 +1,84 @@
-# @bon_g — посты за 2026-12-24
+# @bon_g — посты за 2026-12-25
 
-Всего: 6
+Всего: 11
 
-## 2026-12-23 12:14 UTC · ответ
+## 2026-12-24 11:58 UTC · пост
 
-@eth_cedric this!
+bought some $GPRO on pumpfun yesterday and this video popped up when i was updating my callout
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
-https://x.com/bon_g/status/2135710591323107567
+pumpfun now creates videos for your callout updates, and if you don’t like one, you can just generate another
 
-## 2026-12-23 12:21 UTC · пост
+this is a huge w update! @pumpfun https://t.co/RFdlZEkcc8
 
-the biggest problem with the trenches is that you have no idea what you’re buying
+❤ 54 · 🔁 4 · 💬 28 · цитат 0 · просмотров 4215  
+https://x.com/bon_g/status/2136068961254990328
 
-❤ 51 · 🔁 3 · 💬 22 · цитат 0 · просмотров 1231  
-https://x.com/bon_g/status/2135712452067090708
+## 2026-12-24 12:00 UTC · ответ
 
-## 2026-12-23 13:54 UTC · ответ
+https://t.co/DZKopJnRid https://t.co/6ffOmaDe5o
 
-@0xKaijiXBT losing money on your own strategy &gt;&gt;
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 213  
+https://x.com/bon_g/status/2136069584423670016
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 95  
-https://x.com/bon_g/status/2135735853448044813
+## 2026-12-24 12:01 UTC · ответ
 
-## 2026-12-24 00:13 UTC · пост
+@grod_gg @Pumpfun bro this is crazy
 
-yes anthropic definitely topped here bro, $ant $120 top, $125 overpriced bro, short here free money i’m a memecoin trader, $130 absolute top trust me bro, can’t even bridge from eth to eth but short $ant bro, what even is ant, only buy eth, i’m a vibe coder bro $135 top here, $140 generational short all in brother
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 137  
+https://x.com/bon_g/status/2136069751915024573
 
-❤ 62 · 🔁 3 · 💬 21 · цитат 0 · просмотров 2425  
-https://x.com/bon_g/status/2135891488252764655
+## 2026-12-24 12:27 UTC · ответ
 
-## 2026-12-24 00:30 UTC · ответ
+@miagia @Pumpfun i want to make more updates lmao
 
-@frankdegods never shorted $ant except for a few quick scalps, is that enough to get in lol
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 79  
+https://x.com/bon_g/status/2136076277652095295
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 158  
-https://x.com/bon_g/status/2135895753243427063
+## 2026-12-24 12:55 UTC · ответ
 
-## 2026-12-24 00:32 UTC · ответ
+@k0k1eth **hype
 
-@zetaxbt they’re trying to trade it like it’s ponke lol
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 81  
+https://x.com/bon_g/status/2136083367158300705
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 244  
-https://x.com/bon_g/status/2135896405545783572
+## 2026-12-24 12:58 UTC · пост
+
+Christmas Eve 8 years ago. https://t.co/CKXwGdwgEf
+
+❤ 1752 · 🔁 97 · 💬 100 · цитат 12 · просмотров 94561  
+https://x.com/bon_g/status/2136084175988105240
+
+## 2026-12-24 13:01 UTC · ответ
+
+@ShadowBeamocoh -tezos
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2350  
+https://x.com/bon_g/status/2136084787773218825
+
+## 2026-12-24 13:05 UTC · ответ
+
+@klintOnbl bnb $9.52
+
+❤ 28 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2926  
+https://x.com/bon_g/status/2136085815029850461
+
+## 2026-12-24 13:13 UTC · ответ
+
+@mcwhalescalls 😢
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1814  
+https://x.com/bon_g/status/2136087947560767614
+
+## 2026-12-24 13:56 UTC · ответ
+
+@rockifiedspirit lmaooo
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1739  
+https://x.com/bon_g/status/2136098798430818413
+
+## 2026-12-24 14:27 UTC · ответ
+
+@Velvet_Capital “this is what 8 years of investing looks like”
+
+❤ 21 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2859  
+https://x.com/bon_g/status/2136106426032422933

@@ -1,95 +1,210 @@
-# @toly — посты за 2026-12-24
+# @toly — посты за 2026-12-25
 
-Всего: 12
+Всего: 27
 
-## 2026-12-23 16:24 UTC · репост
+## 2026-12-24 17:34 UTC · цитата
 
-RT: I want to push back against the mentioned limits of Quantumglow because some of these get brought up again and again. 🧵 https://t.co/0GHGjZ3xPO
+I have grok connected to this.  So you can talk to an AI that is about as smart as me to get the real world experience.  
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 12793  
-https://x.com/toly/status/2135773556277641407
+https://t.co/1T3jSndRK9 https://t.co/sGveYvAysE
 
-## 2026-12-23 16:25 UTC · цитата
+❤ 197 · 🔁 24 · 💬 49 · цитат 13 · просмотров 90556  
+https://x.com/toly/status/2136153435418562829
 
-👑👑👑 https://t.co/SUM8EPDAS0
+## 2026-12-24 17:45 UTC · репост
 
-❤ 104 · 🔁 5 · 💬 31 · цитат 0 · просмотров 33694  
-https://x.com/toly/status/2135773756622864623
+RT @bw_solana: it’s xmas eve, and @solana core devs left a LOT under the tree in the big 26 🎄
 
-## 2026-12-23 16:26 UTC · репост
+- Alpenglow live on mainnet: 12.8s → ~150ms…
 
-RT: Oh yeah, there's a leaderboard for each challenge. https://t.co/9YjQPxobCF https://t.co/7sJGrWM2o6
+❤ 0 · 🔁 36 · 💬 0 · цитат 0 · просмотров 12222  
+https://x.com/toly/status/2136156421125493086
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 12808  
-https://x.com/toly/status/2135774008046215265
+## 2026-12-24 17:46 UTC · репост
 
-## 2026-12-23 18:24 UTC · репост
+RT @solana_sailor: I like where this is going 👀
 
-RT: Most Solana repos don't have a PQ research problem anymore. They have a regression problem.
+- open interest on @PhoenixTrade just hit a new ATH ($320M)
 
-0 of 16 released SDKs parse Transaction V2 today, and one merged PR can quietly reintroduce a 1,232-byte limit or a hardcoded Ed25519 assumption.
+- you can trade phoenix perps…
 
-So I built a developer workflow right https://t.co/jUToVcuGp9 https://t.co/k7ZeaGSCoq
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 13243  
+https://x.com/toly/status/2136156545520160849
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 12878  
-https://x.com/toly/status/2135803806617330000
+## 2026-12-24 18:03 UTC · ответ
 
-## 2026-12-23 19:03 UTC · репост
+@mert @zkDragon Quantum glow is hash based anyways
 
-RT: The Agave v5.0 release schedule is posted.
+❤ 29 · 🔁 3 · 💬 11 · цитат 0 · просмотров 4694  
+https://x.com/toly/status/2136160839447273971
 
-The Agave v5.0 Activation Update will be published after the holidays covering trending feature gate activations.
+## 2026-12-24 18:04 UTC · цитата
 
-https://t.co/mgGfPbcYvR
+$36 buckarooos! https://t.co/P3jR11twu8
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 12609  
-https://x.com/toly/status/2135813538405065017
+❤ 109 · 🔁 4 · 💬 30 · цитат 2 · просмотров 46158  
+https://x.com/toly/status/2136161186618180081
 
-## 2026-12-23 21:52 UTC · репост
+## 2026-12-24 18:12 UTC · ответ
 
-RT: 👀 👀 👀 https://t.co/f7nsaKeWDo
+@ansel_sol lol, already?
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 12108  
-https://x.com/toly/status/2135856109420495068
+❤ 5 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2825  
+https://x.com/toly/status/2136163198420291976
 
-## 2026-12-23 21:53 UTC · ответ
+## 2026-12-24 20:42 UTC · ответ
 
-@deanmlittle @bw_solana @Ashwinningg Yep, and if all the ecc and bls signatures rotate, the liveness risk is only when ecc attack is fast enough to break 20% of the keys within the rotation epoch.  Could be as low as 10 min.
+@banditoiykyk @Qavvixyz Not need my attention because it’s profitable
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2050  
-https://x.com/toly/status/2135856397892067390
+❤ 46 · 🔁 4 · 💬 13 · цитат 6 · просмотров 8579  
+https://x.com/toly/status/2136200972783468807
 
-## 2026-12-23 22:15 UTC · цитата
+## 2026-12-24 21:23 UTC · цитата
 
-Classic https://t.co/V2dQ0vVtWq
+$100 bucks!  It’s gonna cover percolator claude tokens at this rate https://t.co/P3jR11twu8
 
-❤ 488 · 🔁 66 · 💬 124 · цитат 34 · просмотров 48572  
-https://x.com/toly/status/2135861776646541366
+❤ 101 · 🔁 6 · 💬 2 · цитат 1 · просмотров 36037  
+https://x.com/toly/status/2136211209674522901
 
-## 2026-12-23 22:15 UTC · ответ
+## 2026-12-24 22:51 UTC · репост
 
-@danrobinson Legalize the ASI
+RT @0xKawz: You can now message both @toly and @mert on yobu
 
-❤ 7 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2881  
-https://x.com/toly/status/2135861918149853321
+https://t.co/GOpKkYbs2t
 
-## 2026-12-23 22:18 UTC · ответ
+zillions https://t.co/RSyACiVRIT
 
-@fikunmi_ap Safety is not broken, its trivially correct.  Liveness on the other hand
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 11532  
+https://x.com/toly/status/2136233415376785673
 
-❤ 18 · 🔁 2 · 💬 1 · цитат 0 · просмотров 2769  
-https://x.com/toly/status/2135862757962711218
+## 2026-12-24 22:57 UTC · пост
 
-## 2026-12-23 22:39 UTC · ответ
+Opus 5.6 might actually work https://t.co/FphuLwHs1L
 
-@Kvothe_Web3 Just open an issue
+❤ 205 · 🔁 11 · 💬 7 · цитат 5 · просмотров 49378  
+https://x.com/toly/status/2136234766173401543
 
-❤ 25 · 🔁 3 · 💬 8 · цитат 2 · просмотров 4524  
-https://x.com/toly/status/2135868045902196956
+## 2026-12-24 23:31 UTC · ответ
 
-## 2026-12-24 02:41 UTC · пост
+@y2kappa It’s for all sequences over many slots. https://t.co/1aGKsYKaNY
 
-Gell-Mann amnesia but for agents.  AI really good at really complex things that you kind of understand, and really bad at  things that are simple once you have expertise in them.
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3524  
+https://x.com/toly/status/2136243438668615805
 
-❤ 114 · 🔁 8 · 💬 46 · цитат 0 · просмотров 27046  
-https://x.com/toly/status/2135928848390967439
+## 2026-12-24 23:34 UTC · ответ
+
+@y2kappa I basically had wallet Claude file issues against dev Claude if dev Claude didn’t prove that a wallet transaction I asked it to make was provably safe, ex price / lvr / oracle / 1 honest eventual keeper.
+
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4560  
+https://x.com/toly/status/2136244203072221267
+
+## 2026-12-24 23:36 UTC · ответ
+
+@y2kappa So I think the remaining bugs can be attributed to me poorly communicating what a perp DEX is, and not to the code :)
+
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4449  
+https://x.com/toly/status/2136244582224625828
+
+## 2026-12-25 03:43 UTC · ответ
+
+@danrobinson Claude has been aligned to maximize shareholder value.
+
+❤ 16 · 🔁 1 · 💬 4 · цитат 0 · просмотров 2257  
+https://x.com/toly/status/2136306795283099905
+
+## 2026-12-25 04:16 UTC · ответ
+
+@fikunmi_ap Quantum glow is pretty good.
+
+❤ 5 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1464  
+https://x.com/toly/status/2136315033558876237
+
+## 2026-12-25 04:16 UTC · цитата
+
+🚜🚜🚜 https://t.co/J9Fg8njHOm
+
+❤ 82 · 🔁 13 · 💬 0 · цитат 6 · просмотров 18999  
+https://x.com/toly/status/2136315233199386850
+
+## 2026-12-25 04:26 UTC · ответ
+
+It’s a post pmf problem.  Anything below 1 bip is basically academic, and isn’t going to get people to switch.  1 bip lower fees than HL or Binance isn’t enough for pmf.  
+
+Some other structural advantage with a worse design could dominate.  What that is anyone’s guess.  Our best bet on figuring that out is unblocking devs that run into an issue they can’t work around over a weekend on their own.  If annoying prop amm tricks get a quote within 1 bip, its unlikely that any other changes are gonna unlock any pmf.
+
+❤ 3 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1433  
+https://x.com/toly/status/2136317617853837600
+
+## 2026-12-25 04:36 UTC · цитата
+
+I probably got the closest to ai psychosis today.   I’ve been trying to get a model to solve lean proofs faster by using a classic prolog style backtracking solver.  It may take longer but use fewer tokens or a cheaper model could solve more proofs in fewer turns with it.  
+
+Basically haiku solves everything that backtracking can find easily.  Backtracking takes way longer and an unbounded amount of time to solve what Sonnet can solve. Like no matter how much I optimize this well known search over well structured data sonnet just spits out the answer out of its random jumble of bits faster and cheaper, and telling sonnet to use a backtracking tool makes it more expensive.  🤯🤯🤯
+
+❤ 78 · 🔁 3 · 💬 1 · цитат 3 · просмотров 18122  
+https://x.com/toly/status/2136320270340325524
+
+## 2026-12-25 04:37 UTC · ответ
+
+@fikunmi_ap People don’t want flexibility.  They want to make $
+
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1318  
+https://x.com/toly/status/2136320426477597046
+
+## 2026-12-25 04:41 UTC · ответ
+
+@fikunmi_ap File a simd! Like what protocol changes do you want? Go argue for them.
+
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1382  
+https://x.com/toly/status/2136321497669222858
+
+## 2026-12-25 04:45 UTC · репост
+
+RT @Pranam_mv: https://t.co/k8MSP6LvSq
+
+❤ 0 · 🔁 152 · 💬 0 · цитат 0 · просмотров 9213  
+https://x.com/toly/status/2136322375960633412
+
+## 2026-12-25 05:01 UTC · ответ
+
+@JeremyRubin The less instruction I give it the better it does.  DO THE GIT THING dev is right
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1384  
+https://x.com/toly/status/2136326454883619282
+
+## 2026-12-25 05:06 UTC · ответ
+
+@JeremyRubin Sonnet and opus 5.6 are just really good.
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1279  
+https://x.com/toly/status/2136327755105267962
+
+## 2026-12-25 05:18 UTC · цитата
+
+Bounty 17 is up! All admin keys and upgrade keys are burned. The smartest model in the world is gaslighting me that no user txs can claim it. 
+
+https://t.co/dQa9JbDUUM https://t.co/PxGs5XJAGa https://t.co/jxcJTU9b20
+
+❤ 41 · 🔁 7 · 💬 1 · цитат 2 · просмотров 15575  
+https://x.com/toly/status/2136330696113480108
+
+## 2026-12-25 05:21 UTC · ответ
+
+Tiny audit list too. https://t.co/KtjqzvV910
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2912  
+https://x.com/toly/status/2136331504280379535
+
+## 2026-12-25 05:43 UTC · ответ
+
+@scaling01 Why would the cot be a complete and accurate representation of what the weights are doing.
+
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1750  
+https://x.com/toly/status/2136336968363749572
+
+## 2026-12-25 06:25 UTC · пост
+
+Opus 5.6 crushes neon. It’s not even close
+
+❤ 72 · 🔁 4 · 💬 3 · цитат 2 · просмотров 14065  
+https://x.com/toly/status/2136347623783354483

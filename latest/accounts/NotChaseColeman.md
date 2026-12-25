@@ -1,12 +1,40 @@
-# @NotChaseColeman — посты за 2026-12-24
+# @NotChaseColeman — посты за 2026-12-25
 
-Всего: 1
+Всего: 5
 
-## 2026-12-23 19:17 UTC · репост
+## 2026-12-24 21:20 UTC · пост
 
-RT: Join the FLOOR Discord community for the latest updates, company &amp; product news, to engage with the team, as well as networking with traders and teams.
+https://t.co/7AcM0rLBym
 
-https://t.co/bVbI38aRep
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 655  
+https://x.com/NotChaseColeman/status/2136210332095782914
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 654  
-https://x.com/NotChaseColeman/status/2135817189622005836
+## 2026-12-24 21:21 UTC · пост
+
+Merry Christmas https://t.co/M0Op9Hmo2P
+
+❤ 11 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1111  
+https://x.com/NotChaseColeman/status/2136210719968215331
+
+## 2026-12-24 22:03 UTC · репост
+
+RT @floordotsupply: Snow falls. The Floor doesn't.
+
+Happy holidays 🎄 https://t.co/y7QepyLor3
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 602  
+https://x.com/NotChaseColeman/status/2136221335177335223
+
+## 2026-12-24 22:03 UTC · ответ
+
+@floordotsupply Merry Christmas
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
+https://x.com/NotChaseColeman/status/2136221362070950137
+
+## 2026-12-24 22:13 UTC · ответ
+
+@_sn_n Faggot.
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 108  
+https://x.com/NotChaseColeman/status/2136223737582125295

@@ -1,19 +1,21 @@
-# @JamesWynnReal — посты за 2026-12-24
+# @JamesWynnReal — посты за 2026-12-25
 
 Всего: 2
 
-## 2026-12-23 12:54 UTC · пост
+## 2026-12-24 09:49 UTC · пост
 
-Gm gm
-
-❤ 44 · 🔁 2 · 💬 25 · цитат 0 · просмотров 19070  
-https://x.com/JamesWynnReal/status/2135720764821352909
-
-## 2026-12-23 13:08 UTC · пост
-
-It’s $pepe time 
+All hail Kek
  
-https://t.co/RNuypXGrWF https://t.co/ymG1ShE2Jo
+https://t.co/RNuypXGrWF https://t.co/L7yxCKNWAx
 
-❤ 113 · 🔁 7 · 💬 17 · цитат 1 · просмотров 19553  
-https://x.com/JamesWynnReal/status/2135724101738037546
+❤ 29 · 🔁 1 · 💬 3 · цитат 0 · просмотров 17764  
+https://x.com/JamesWynnReal/status/2136036621061406776
+
+## 2026-12-24 09:53 UTC · пост
+
+Early bird gets the worm 🪱
+ 
+GM.
+
+❤ 34 · 🔁 0 · 💬 14 · цитат 0 · просмотров 20577  
+https://x.com/JamesWynnReal/status/2136037443073655057

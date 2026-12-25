@@ -1,25 +1,21 @@
-# @hansolar21 — посты за 2026-12-24
+# @hansolar21 — посты за 2026-12-25
 
 Всего: 2
 
-## 2026-12-24 00:42 UTC · пост
+## 2026-12-24 10:25 UTC · пост
 
-AI has reached unprecedented levels of intelligence across virtually every domain this year.
+The few good coins left keep grinding higher.
 
-But markets remain the king of collective intelligence.
+Meanwhile, funding on the shitcoins flips negative at the slightest hint of a bounce.
 
-The dataset is the world itself
-The context window is real-time
-Capital determines the weights and
-Price is the output
+Feels like a lot of people are offsides here...
 
-❤ 40 · 🔁 1 · 💬 6 · цитат 1 · просмотров 3652  
-https://x.com/hansolar21/status/2135898802519449978
+❤ 90 · 🔁 2 · 💬 8 · цитат 0 · просмотров 6885  
+https://x.com/hansolar21/status/2136045673359589436
 
-## 2026-12-24 05:39 UTC · цитата
+## 2026-12-24 22:26 UTC · цитата
 
-Korean auto-parts supplier NEOOTO hits ATHs
-I hope you're paying attention... https://t.co/8sBan59V6l https://t.co/DYEdqhuPvV
+Merry Christmas 🎄 https://t.co/SdVnTzgZQ8
 
-❤ 24 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2342  
-https://x.com/hansolar21/status/2135973554051325998
+❤ 124 · 🔁 2 · 💬 13 · цитат 1 · просмотров 5913  
+https://x.com/hansolar21/status/2136226923005251779

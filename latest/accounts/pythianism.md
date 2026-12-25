@@ -1,10 +1,10 @@
-# @pythianism — посты за 2026-12-24
+# @pythianism — посты за 2026-12-25
 
 Всего: 1
 
-## 2026-12-24 00:07 UTC · репост
+## 2026-12-24 18:36 UTC · репост
 
-RT: Bank of Korea employees shaved their heads in protest against the South Korean government's plan to move the central bank from Seoul to Sejong. https://t.co/B7r7fCnOFT
+RT @TheSiteSupply: "Inspiring the next generation of kids" 😔 https://t.co/mVVNfYoZRh
 
-❤ 0 · 🔁 278 · 💬 0 · цитат 0 · просмотров 687  
-https://x.com/pythianism/status/2135890107437895768
+❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 818  
+https://x.com/pythianism/status/2136169210946711980

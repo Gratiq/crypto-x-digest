@@ -1,10 +1,10 @@
-# @choffstein — посты за 2026-12-24
+# @choffstein — посты за 2026-12-25
 
 Всего: 1
 
-## 2026-12-23 19:49 UTC · пост
+## 2026-12-24 13:09 UTC · ответ
 
-I'm sorry... did @RampCapitalLLC and @dougboneparth add 1mm+ followers each in 2026? https://t.co/PHflMlr6Vq
+@dougboneparth @MagnusMcBlack @NoelSmith @RampCapitalLLC In breaking news, over a million people seem to enjoy being entertained by Douglas.  More at 11.
 
-❤ 27 · 🔁 1 · 💬 3 · цитат 0 · просмотров 13752  
-https://x.com/choffstein/status/2135825128789266686
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 188  
+https://x.com/choffstein/status/2136086913484312697

@@ -1,164 +1,115 @@
-# @frankdegods — посты за 2026-12-24
+# @frankdegods — посты за 2026-12-25
 
-Всего: 22
+Всего: 16
 
-## 2026-12-23 13:35 UTC · репост
+## 2026-12-24 10:12 UTC · пост
 
-RT: nobody with taste thinks taste is a moat. half the time you wish you had less of it. shamelessness is a moat. failing repeatedly without becoming self conscious is a moat. taste is more tedious. It causes more of a headache than anything.
+up or down today? why?
 
-❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 11338  
-https://x.com/frankdegods/status/2135730946435367210
+❤ 216 · 🔁 1 · 💬 144 · цитат 1 · просмотров 27567  
+https://x.com/frankdegods/status/2136042240065556584
 
-## 2026-12-23 13:57 UTC · ответ
+## 2026-12-24 11:08 UTC · ответ
 
-@SaddamHodlssein @kyle i do not recommend, i mostly lose with perps + yesterday was a true outlier event
+@marginsmall reminds me of commanding heights
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1205  
-https://x.com/frankdegods/status/2135736518027432386
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1733  
+https://x.com/frankdegods/status/2136056336349561006
 
-## 2026-12-23 14:15 UTC · репост
+## 2026-12-24 12:40 UTC · пост
 
-RT @thoughtlesslabs: The biggest ego death right now is people realizing that if they were given infinite knowledge they'd still be mid
+https://t.co/agw91MTmPn
 
-❤ 0 · 🔁 668 · 💬 0 · цитат 0 · просмотров 11529  
-https://x.com/frankdegods/status/2135741031694131331
+❤ 139 · 🔁 3 · 💬 22 · цитат 0 · просмотров 21801  
+https://x.com/frankdegods/status/2136079610299220050
 
-## 2026-12-23 14:23 UTC · репост
+## 2026-12-24 12:53 UTC · ответ
 
-RT @hellojintao: you never have to wonder who is selling with fomo and that shit spams you with frank degods shorting btc every 30 seconds
+@JonahBlake which ending did you get
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 11281  
-https://x.com/frankdegods/status/2135743040908324872
+❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 5889  
+https://x.com/frankdegods/status/2136082949208736076
 
-## 2026-12-23 14:23 UTC · ответ
+## 2026-12-24 12:55 UTC · ответ
 
-@hellojintao 😂😂😂
+@osf_rekt avg. 2026 bull thesis 😭
 
-❤ 18 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1708  
-https://x.com/frankdegods/status/2135743092640674172
+❤ 22 · 🔁 0 · 💬 6 · цитат 0 · просмотров 2759  
+https://x.com/frankdegods/status/2136083290130124960
 
-## 2026-12-23 15:07 UTC · ответ
+## 2026-12-24 13:05 UTC · ответ
 
-@ezcontra hoping anthropic solves it
+@DegenPing top ? dont know
 
-❤ 12 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2655  
-https://x.com/frankdegods/status/2135754055477539278
+❤ 21 · 🔁 0 · 💬 11 · цитат 0 · просмотров 3210  
+https://x.com/frankdegods/status/2136085892725182467
 
-## 2026-12-23 15:24 UTC · ответ
+## 2026-12-24 13:08 UTC · цитата
 
-@ezcontra 😂
+now this is a bear post https://t.co/PFE86GS4Em
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1164  
-https://x.com/frankdegods/status/2135758479315042422
+❤ 74 · 🔁 2 · 💬 20 · цитат 0 · просмотров 22739  
+https://x.com/frankdegods/status/2136086499162796323
 
-## 2026-12-23 15:26 UTC · цитата
+## 2026-12-24 16:59 UTC · пост
 
-fact that Cardano was mentioned invalidates whole thing https://t.co/I2hEPh6yP8
+I think I'm just going to switch to options and quit perps going into 2027. It's just completely fried my thinking and for equity perps it's even more annoying because the actual flows of equities clearly move in line with structure of options than random high lev perps
 
-❤ 236 · 🔁 7 · 💬 59 · цитат 1 · просмотров 34936  
-https://x.com/frankdegods/status/2135758894567698565
+❤ 975 · 🔁 21 · 💬 196 · цитат 26 · просмотров 103128  
+https://x.com/frankdegods/status/2136144772998001051
 
-## 2026-12-23 16:02 UTC · репост
+## 2026-12-24 17:00 UTC · ответ
 
-RT @convexititties: “Dollar rally is running out of steam”
+@elliotrades AI can handle that stuff
 
-Meanwhile: https://t.co/hGfTd0sq4j
+❤ 27 · 🔁 0 · 💬 2 · цитат 0 · просмотров 5401  
+https://x.com/frankdegods/status/2136145090644992251
 
-❤ 0 · 🔁 20 · 💬 0 · цитат 0 · просмотров 10930  
-https://x.com/frankdegods/status/2135767897125580915
+## 2026-12-24 17:05 UTC · ответ
 
-## 2026-12-23 21:41 UTC · ответ
+oeraifhjoaeirfjoi;aejiorjef
 
-@sama @Kyrannio Go public before you make the next breakthrough so we can all eat!
+❤ 51 · 🔁 0 · 💬 10 · цитат 1 · просмотров 10146  
+https://x.com/frankdegods/status/2136146156052980180
 
-❤ 64 · 🔁 0 · 💬 2 · цитат 0 · просмотров 6598  
-https://x.com/frankdegods/status/2135853323429511491
+## 2026-12-24 19:17 UTC · пост
 
-## 2026-12-23 21:57 UTC · ответ
+lots of phishing sus impersonators on Telegram, it's almost certainly not me messaging you. be careful.
 
-@ChartandStocks @convexititties suddenly?
+❤ 174 · 🔁 3 · 💬 47 · цитат 2 · просмотров 23689  
+https://x.com/frankdegods/status/2136179550656536960
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1159  
-https://x.com/frankdegods/status/2135857298916639066
+## 2026-12-24 22:56 UTC · пост
 
-## 2026-12-23 21:57 UTC · ответ
+everything will be ok
 
-@convexititties is this @marginsmall
+❤ 522 · 🔁 31 · 💬 139 · цитат 8 · просмотров 25684  
+https://x.com/frankdegods/status/2136234467333112116
 
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4722  
-https://x.com/frankdegods/status/2135857383276752897
+## 2026-12-25 00:40 UTC · репост
 
-## 2026-12-23 22:00 UTC · ответ
+RT @KDTrey5: When JR smith tricked off game 1 in 2018. That was my championship
 
-@citrini wrong. just need Yasmani and a sticky bomb
+❤ 0 · 🔁 17272 · 💬 0 · цитат 0 · просмотров 8575  
+https://x.com/frankdegods/status/2136260720664678629
 
-❤ 44 · 🔁 3 · 💬 11 · цитат 0 · просмотров 10183  
-https://x.com/frankdegods/status/2135858055162277912
+## 2026-12-25 01:15 UTC · ответ
 
-## 2026-12-23 22:52 UTC · репост
+@chiefingza ok bro taking your advice
 
-RT @frankdegods: @citrini wrong. just need Yasmani and a sticky bomb
+❤ 19 · 🔁 1 · 💬 5 · цитат 0 · просмотров 2677  
+https://x.com/frankdegods/status/2136269601268797932
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1  
-https://x.com/frankdegods/status/2135871171740774807
+## 2026-12-25 03:25 UTC · пост
 
-## 2026-12-23 23:06 UTC · пост
+🇺🇸🎅🏻⚡- Reports of a bright red light flying through the sky have been noted along the east coast of the United States, as Santa enters a storm.
 
-life much more fun being long anthropic 😍
+❤ 100 · 🔁 1 · 💬 40 · цитат 0 · просмотров 13827  
+https://x.com/frankdegods/status/2136302203765703097
 
-❤ 320 · 🔁 6 · 💬 73 · цитат 2 · просмотров 23882  
-https://x.com/frankdegods/status/2135874721610899900
+## 2026-12-25 03:25 UTC · пост
 
-## 2026-12-23 23:12 UTC · ответ
+🇺🇸🎅🏻⚡️- BREAKING: Santa has officially been spotted in the United States! He is currently above the Florida Keys.
 
-@Tradermayne if they made Siri good it would be priced in 
-
-but because it’s not 
-
-it’s still a potential catalyst
-
-❤ 15 · 🔁 0 · 💬 3 · цитат 1 · просмотров 3047  
-https://x.com/frankdegods/status/2135876295775138033
-
-## 2026-12-23 23:14 UTC · пост
-
-KRISS, KRISS Vect, bitch I'm swerving in the wind
-Up the stick up out the window shootin' out this bitch
-
-❤ 35 · 🔁 0 · 💬 15 · цитат 0 · просмотров 15386  
-https://x.com/frankdegods/status/2135876854573928910
-
-## 2026-12-23 23:15 UTC · ответ
-
-@tootsquared always
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1017  
-https://x.com/frankdegods/status/2135877057188135013
-
-## 2026-12-23 23:19 UTC · ответ
-
-@LomahCrypto all of us
-
-❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1978  
-https://x.com/frankdegods/status/2135877996791976371
-
-## 2026-12-23 23:26 UTC · ответ
-
-@based16z latest SALP essay painted the way
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1423  
-https://x.com/frankdegods/status/2135879677281775963
-
-## 2026-12-23 23:30 UTC · пост
-
-idc what anyone says, clav is the goat https://t.co/unXqg0YnIp
-
-❤ 727 · 🔁 40 · 💬 126 · цитат 7 · просмотров 85869  
-https://x.com/frankdegods/status/2135880686271877368
-
-## 2026-12-23 23:32 UTC · ответ
-
-@Emmascoh07 he’s the baby goat
-
-❤ 23 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4979  
-https://x.com/frankdegods/status/2135881287357653312
+❤ 258 · 🔁 4 · 💬 51 · цитат 2 · просмотров 19811  
+https://x.com/frankdegods/status/2136302278764003475

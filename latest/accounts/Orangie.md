@@ -1,146 +1,118 @@
-# @Orangie — посты за 2026-12-24
+# @Orangie — посты за 2026-12-25
 
-Всего: 17
+Всего: 15
 
-## 2026-12-23 08:34 UTC · ответ
+## 2026-12-24 11:13 UTC · ответ
 
-@StableRonaldoHQ gas
+@theo even if it were true
 
-❤ 33 · 🔁 0 · 💬 1 · цитат 0 · просмотров 12166  
-https://x.com/orangie/status/2135655234173305184
+i'd be very bullish on vibecoding replacing gambling lmfao
 
-## 2026-12-23 08:55 UTC · пост
+❤ 18 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2542  
+https://x.com/orangie/status/2136057732188778749
 
-my workflow atm
+## 2026-12-24 13:51 UTC · ответ
 
-grok bot: day to day assistant, any tasks, any misc. questions (paired to a @sandbar ring)
+@defyneric @FlexSuperApp i am unc fk
 
-chatgpt: skydive 
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1304  
+https://x.com/orangie/status/2136097454583869753
 
-google: live video &amp; image generation
+## 2026-12-24 14:04 UTC · ответ
 
-claude: edit my youtube videos + most on chain research / coding tasks
+@DodgysDD What camera took these pictures tho
 
-❤ 258 · 🔁 5 · 💬 52 · цитат 1 · просмотров 27234  
-https://x.com/orangie/status/2135660662940422461
+❤ 7 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2669  
+https://x.com/orangie/status/2136100635611103447
 
-## 2026-12-23 08:57 UTC · пост
+## 2026-12-24 16:04 UTC · репост
 
-lets do a little experimenting https://t.co/xv5uw7lwY8
+RT @seyong: sat in a cybercab and that immediately made me want to speculate on solana:TSLAqBbv4CNCnzWFeB7LmydAyEiNMJtve7DYKLpdK4S 
 
-❤ 144 · 🔁 3 · 💬 28 · цитат 0 · просмотров 21309  
-https://x.com/orangie/status/2135661003664969802
+the @C…
 
-## 2026-12-23 09:00 UTC · ответ
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 8422  
+https://x.com/orangie/status/2136130863087939590
 
-@PirzadaWeb3 @sandbar full time creative director / videographer
+## 2026-12-24 16:05 UTC · ответ
 
-youtube team agency (thumbnails, retention work, etc.)
+@minafahmi how did you software update better battery life lmfao
 
-and then like 2 people who assist me in keeping up with random ideas / day to day misc work
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2198  
+https://x.com/orangie/status/2136131061356585033
 
-❤ 11 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1500  
-https://x.com/orangie/status/2135661700787622062
+## 2026-12-24 16:12 UTC · пост
 
-## 2026-12-23 09:25 UTC · ответ
+merry christmas eve!
 
-@Mystical_OX it cools / heats your bed for better body tempature while you sleep pretty much
+and... just saw that fomo shipped external transactions and external holders! https://t.co/8Vex8LLmow
 
-been using eight sleep for a few years so trying a competitor now
+❤ 234 · 🔁 4 · 💬 46 · цитат 2 · просмотров 23195  
+https://x.com/orangie/status/2136132955877871892
 
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1259  
-https://x.com/orangie/status/2135668133356617995
+## 2026-12-24 19:18 UTC · ответ
 
-## 2026-12-23 10:20 UTC · ответ
+@karansolx marvolo mode
 
-@shitpoast @sandbar best one on all except gpt
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1024  
+https://x.com/orangie/status/2136179756014166097
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1378  
-https://x.com/orangie/status/2135681998262050932
+## 2026-12-24 20:07 UTC · ответ
 
-## 2026-12-23 11:07 UTC · пост
+@bfrench @minafahmi you learn something new everyday!
 
-💀 https://t.co/qUJEzCAZwy
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 849  
+https://x.com/orangie/status/2136191942560301196
 
-❤ 625 · 🔁 6 · 💬 47 · цитат 2 · просмотров 68169  
-https://x.com/orangie/status/2135693689007780108
+## 2026-12-24 22:06 UTC · цитата
 
-## 2026-12-23 11:26 UTC · ответ
+devs are devving but also making content https://t.co/IDdphVpYH5
 
-@wyaclever @sandbar I’d prefer to do everything in one place haha
+❤ 75 · 🔁 1 · 💬 18 · цитат 1 · просмотров 12658  
+https://x.com/orangie/status/2136222118811492363
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1470  
-https://x.com/orangie/status/2135698650663891061
+## 2026-12-24 22:15 UTC · ответ
 
-## 2026-12-23 14:20 UTC · пост
+@ianlapham claude make me rich
 
-if you have a kid link the QR code to donate to their Trump Accounts 
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 859  
+https://x.com/orangie/status/2136224255985799356
 
-will send some small donations for holidays 
+## 2026-12-24 23:05 UTC · пост
 
-pretty cool! 🎄❤️ https://t.co/JExdWnYChU
+got a 3d printer for Xmas 🎄 https://t.co/UJrsvIhmpZ
 
-❤ 1016 · 🔁 43 · 💬 2767 · цитат 10 · просмотров 260838  
-https://x.com/orangie/status/2135742433023643699
+❤ 326 · 🔁 6 · 💬 70 · цитат 1 · просмотров 18431  
+https://x.com/orangie/status/2136236808971161728
 
-## 2026-12-23 14:23 UTC · ответ
+## 2026-12-24 23:07 UTC · ответ
 
-@ThePoundCakes aye I also plan on naming my kid Rome (I was born in the city!) 
+@Lootedtm 😂
 
-happy holidays! https://t.co/chKuHnaTTv
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1077  
+https://x.com/orangie/status/2136237386770325533
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 2 · просмотров 1566  
-https://x.com/orangie/status/2135743212547403792
+## 2026-12-24 23:19 UTC · ответ
 
-## 2026-12-23 15:53 UTC · ответ
+@m_franceschetti @a_zatarain 🎄
 
-@renyukong tuff
+❤ 10 · 🔁 1 · 💬 3 · цитат 0 · просмотров 1907  
+https://x.com/orangie/status/2136240295960625575
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1064  
-https://x.com/orangie/status/2135765631756616049
+## 2026-12-25 00:17 UTC · пост
 
-## 2026-12-23 15:55 UTC · цитата
+just posted the vlog about going swimming with orcas on yt!!
 
-one of the best products ever. changed many lives.
+have a great night boys gonna go open gifts in 5 hours
 
-sad day https://t.co/CQyZXohsIz
+hispanic traditions
 
-❤ 152 · 🔁 2 · 💬 33 · цитат 0 · просмотров 32701  
-https://x.com/orangie/status/2135766328929661430
+❤ 70 · 🔁 2 · 💬 25 · цитат 0 · просмотров 9909  
+https://x.com/orangie/status/2136255009205682252
 
-## 2026-12-23 15:56 UTC · ответ
+## 2026-12-25 01:51 UTC · ответ
 
-@swaagsol i will save it.
+@sh0edog H3C bambu
 
-❤ 12 · 🔁 0 · 💬 6 · цитат 0 · просмотров 1838  
-https://x.com/orangie/status/2135766558970388616
-
-## 2026-12-23 15:58 UTC · ответ
-
-@DeadlyPG its an american thing
-
-❤ 97 · 🔁 0 · 💬 8 · цитат 0 · просмотров 15774  
-https://x.com/orangie/status/2135766931688890703
-
-## 2026-12-23 16:06 UTC · ответ
-
-@minafahmi @anomalyco @sandbar when my ring dies i want to be able to continue using dictation through stream keyboard through a wispr flow like feature pls ty
-
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1501  
-https://x.com/orangie/status/2135769011136737651
-
-## 2026-12-23 17:19 UTC · пост
-
-saw a cybercab employee driving the car 
-
-it has a joystick on the screen lol 😂 https://t.co/RZ3il9EjyE
-
-❤ 114 · 🔁 4 · 💬 29 · цитат 1 · просмотров 28500  
-https://x.com/orangie/status/2135787337309180296
-
-## 2026-12-23 19:08 UTC · ответ
-
-@m_franceschetti @clavicular @bryan_johnson probably you
-
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1472  
-https://x.com/orangie/status/2135814805340492022
+❤ 1 · 🔁 0 · 💬 1 · цитат 1 · просмотров 727  
+https://x.com/orangie/status/2136278526756315381

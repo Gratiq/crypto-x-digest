@@ -1,176 +1,160 @@
-# @AshCrypto — посты за 2026-12-24
+# @AshCrypto — посты за 2026-12-25
 
-Всего: 17
+Всего: 15
 
-## 2026-12-23 08:06 UTC · пост
+## 2026-12-24 07:30 UTC · пост
 
-BREAKING: 🇺🇸 US lawmakers are urging banks and crypto firms to go quantum-safe as soon as possible, saying failure is not an option. https://t.co/1DkQ8SgCXc
+BREAKING: 🇷🇺 Russia's largest bank, Sberbank launches crypto trading for its 110 Million users directly in its app.
 
-❤ 889 · 🔁 86 · 💬 81 · цитат 5 · просмотров 68572  
-https://x.com/AshCrypto/status/2135648105345483030
+MASSIVE FOR CRYPTO ADOPTION 🚀 https://t.co/CbOL9Bxa7N
 
-## 2026-12-23 09:29 UTC · пост
+❤ 1767 · 🔁 215 · 💬 113 · цитат 21 · просмотров 83078  
+https://x.com/AshCrypto/status/2136001565937053865
 
-In just 17 days, Quantum-exposed Bitcoin is down 22.8%. 
+## 2026-12-24 08:17 UTC · пост
 
-Now only 27.9% of all BTC is still exposed.
+BREAKING: 99.87% of Bitcoin and other supported assets on Gemini are now quantum-resistant. https://t.co/VLHAHY6oZi
 
-Quantum FUD is dying fast. https://t.co/G7lwAjqeQ9
+❤ 2436 · 🔁 200 · 💬 102 · цитат 12 · просмотров 98739  
+https://x.com/AshCrypto/status/2136013483703722298
 
-❤ 841 · 🔁 75 · 💬 98 · цитат 3 · просмотров 70582  
-https://x.com/AshCrypto/status/2135669126807056719
+## 2026-12-24 08:41 UTC · пост
 
-## 2026-12-23 09:48 UTC · пост
+Bitcoin just hit $48,000.
 
-$BTC has broken out of its 7-week downtrend.
+ETH is back above $1,550.
 
-Pump it 🚀 https://t.co/GEgKSNLBYT
+Santa Rally about to begin? https://t.co/46YaA4XufE
 
-❤ 1672 · 🔁 167 · 💬 168 · цитат 11 · просмотров 85858  
-https://x.com/AshCrypto/status/2135673789673570402
+❤ 2745 · 🔁 204 · 💬 198 · цитат 26 · просмотров 98174  
+https://x.com/AshCrypto/status/2136019396263125347
 
-## 2026-12-23 11:38 UTC · пост
+## 2026-12-24 09:46 UTC · пост
 
-BREAKING: Coinbase CEO Brian Armstrong says crypto faces NO immediate quantum threat and is moving fast to become quantum-safe. https://t.co/Mhcwe4uDh1
+$ETH just had its 3-day MACD bullish cross.
 
-❤ 1657 · 🔁 156 · 💬 106 · цитат 9 · просмотров 73614  
-https://x.com/AshCrypto/status/2135701551440347419
+Last time it happened, Ethereum pumped 65% in 11 weeks. https://t.co/qy6bMqTPUE
 
-## 2026-12-23 12:58 UTC · пост
+❤ 1001 · 🔁 95 · 💬 69 · цитат 7 · просмотров 72436  
+https://x.com/AshCrypto/status/2136035683907371151
 
-BREAKING: 🇺🇦 Ukraine's President Zelenskyy has signed a law to legalize and regulate crypto trading from July 2027.
+## 2026-12-24 11:44 UTC · пост
 
-More countries are adopting crypto. https://t.co/Q8fXujaGBl
+BTC dominance has confirmed a death cross.
 
-❤ 906 · 🔁 77 · 💬 84 · цитат 10 · просмотров 67841  
-https://x.com/AshCrypto/status/2135721629309411614
+A full-blown collapse from here could be extremely bullish for Altcoins. https://t.co/TaxemBnXz9
 
-## 2026-12-23 13:30 UTC · пост
+❤ 998 · 🔁 101 · 💬 81 · цитат 10 · просмотров 76532  
+https://x.com/AshCrypto/status/2136065585779970515
 
-🚨BREAKING🚨  
+## 2026-12-24 12:06 UTC · пост
 
-🇺🇸 US Q3 GDP came in at 4.3%.
+BREAKING: 1.8 Million $BTC moved to quantum-safe addresses in just 30 days.
 
-Fastest growth in 3 years. https://t.co/L1cqLhg19Q
+The amount of Bitcoin exposed to quantum attacks is now at an all-time low. https://t.co/FiE85IfG9p
 
-❤ 1459 · 🔁 108 · 💬 79 · цитат 6 · просмотров 83603  
-https://x.com/AshCrypto/status/2135729710412022266
+❤ 202 · 🔁 16 · 💬 21 · цитат 3 · просмотров 48752  
+https://x.com/AshCrypto/status/2136071015159706009
 
-## 2026-12-23 13:31 UTC · пост
+## 2026-12-24 12:20 UTC · пост
 
-BREAKING:
+BREAKING: 1.8 Million $BTC moved to safer addresses in just 30 days.
 
-🇺🇸 US PCE came in at 3.8%
+The amount of Bitcoin exposed to quantum attacks is now at an all-time low. https://t.co/7kTb8jqDpG
 
-Expectations: 3.7%
+❤ 1194 · 🔁 95 · 💬 82 · цитат 11 · просмотров 65866  
+https://x.com/AshCrypto/status/2136074482087571877
 
-❤ 700 · 🔁 27 · 💬 59 · цитат 3 · просмотров 110469  
-https://x.com/AshCrypto/status/2135729982156484879
+## 2026-12-24 13:40 UTC · пост
 
-## 2026-12-23 13:38 UTC · пост
+Bitcoin prices on Christmas Eve 🧑‍🎄
 
-Bitcoin just dropped below $46,000 and $ETH is nearing $1,500 after core PCE hit a 3 year high. https://t.co/nbU0bFkbtw
+2010: $0.25  
+2011: $4  
+2012: $13  
+2013: $650  
+2014: $323  
+2015: $456  
+2016: $899  
+2017: $13,926  
+2018: $4,079  
+2019: $7,323  
+2020: $23,736  
+2021: $50,822  
+2022: $16,848  
+2023: $43,016  
+2024: $98,676  
+2025: $87,612  
+2026: $48,500 https://t.co/wIcnFiiJY5
 
-❤ 20 · 🔁 2 · 💬 5 · цитат 0 · просмотров 38581  
-https://x.com/AshCrypto/status/2135731866044903580
+❤ 789 · 🔁 76 · 💬 90 · цитат 15 · просмотров 108189  
+https://x.com/AshCrypto/status/2136094577727799407
 
-## 2026-12-23 13:39 UTC · пост
+## 2026-12-24 14:49 UTC · пост
 
-Bitcoin just dropped below $47,000 and $ETH is nearing $1,500 after core PCE hit a 3 year high. https://t.co/P93SpYFSG6
+The yearly candle is set to close in 7 days, just above the 2021 peak.
 
-❤ 1348 · 🔁 97 · 💬 137 · цитат 11 · просмотров 81638  
-https://x.com/AshCrypto/status/2135732124972089394
+The last time this happened was in 2022, followed by two consecutive green years. https://t.co/2O3uLLEeLf
 
-## 2026-12-23 13:45 UTC · пост
+❤ 779 · 🔁 68 · 💬 64 · цитат 5 · просмотров 70404  
+https://x.com/AshCrypto/status/2136112055358980134
 
-🚨 TODAY'S ECONOMIC PRINT IS BAD FOR MARKETS.
+## 2026-12-24 14:59 UTC · пост
 
-PCE and GDP data were released, and they both came the opposite of what markets wanted.
+Bitcoin breaks above $49,000 as Quantum FUD fades.
 
-PCE came in at 3.8% vs. 3.7% expected.
+$60 Billion added in the last 24 hours. https://t.co/Rt7qCyiqhh
 
-Q3 GDP rose to 4.3%, fastest growth in 3 years.
+❤ 2359 · 🔁 202 · 💬 131 · цитат 16 · просмотров 84445  
+https://x.com/AshCrypto/status/2136114589247135989
 
-This means that economic growth is solid despite rate https://t.co/B1fJenoOnC
+## 2026-12-24 16:32 UTC · пост
 
-❤ 569 · 🔁 54 · 💬 49 · цитат 6 · просмотров 88505  
-https://x.com/AshCrypto/status/2135733495565631624
+Bitcoin is one of the most undervalued assets right now.
 
-## 2026-12-23 14:36 UTC · пост
+Position accordingly. https://t.co/zdj5Jop1fg
 
-BREAKING: 🇺🇸 Odds of a January rate hike have jumped to 86% as core PCE hits a 3-year high. https://t.co/U6MlFODq6o
+❤ 737 · 🔁 70 · 💬 93 · цитат 9 · просмотров 62590  
+https://x.com/AshCrypto/status/2136137944813695270
 
-❤ 666 · 🔁 57 · 💬 56 · цитат 3 · просмотров 65642  
-https://x.com/AshCrypto/status/2135746276646146516
+## 2026-12-24 18:57 UTC · пост
 
-## 2026-12-23 14:54 UTC · пост
+MASSIVE PUMP:
 
-BREAKING: 🇨🇳 China plans to expand its crypto mining ban.
+$1.3 Trillion added to the US stock market this week.
 
-Here we go again for the 100th time. https://t.co/I6iRZBX2Kc
+Stock bros got their Santa rally, and I hope we'll see a huge crypto rally too. https://t.co/kqLiKlt1Nj
 
-❤ 1172 · 🔁 77 · 💬 95 · цитат 10 · просмотров 89747  
-https://x.com/AshCrypto/status/2135750856880619894
+❤ 1449 · 🔁 139 · 💬 123 · цитат 18 · просмотров 68826  
+https://x.com/AshCrypto/status/2136174388840137133
 
-## 2026-12-23 16:26 UTC · пост
+## 2026-12-24 22:26 UTC · пост
 
-BREAKING: XRP Ledger plans to go fully quantum-safe in 2027. 
+DEAR SANTA, ALL WE WANT IS 3 THINGS:
 
-GIGA BULLISH FOR $XRP 🚀 https://t.co/ldBb1vkEmk
+BITCOIN TO $200,000
+ETH TO $10,000
+ALTS 30X FROM HERE
 
-❤ 1948 · 🔁 187 · 💬 86 · цитат 10 · просмотров 73857  
-https://x.com/AshCrypto/status/2135774016564806044
+❤ 1649 · 🔁 101 · 💬 115 · цитат 9 · просмотров 67056  
+https://x.com/AshCrypto/status/2136226962033291435
 
-## 2026-12-23 17:27 UTC · пост
+## 2026-12-25 04:05 UTC · пост
 
-This could be HUGE for $ETH.
+Merry Christmas to my entire crypto family. ❤️🎄
 
-The Ethereum Foundation is testing AI models to accelerate Ethereum upgrades.
+2026 hasn't been easy for many of us, but better days will come.
 
-Anthropic's Claude Fable 5.2 has already solved 40 out of 63 complex coding tasks.
+Enjoy the holidays with your loved ones. Money can always be made again, but these moments won't come back.
 
-Ethereum is targeting quantum-resistant transactions by Q1 2027, and AI could help https://t.co/e0HZ2ioHZb
+❤ 715 · 🔁 54 · 💬 92 · цитат 2 · просмотров 41787  
+https://x.com/AshCrypto/status/2136312226931671212
 
-❤ 1273 · 🔁 120 · 💬 69 · цитат 6 · просмотров 69813  
-https://x.com/AshCrypto/status/2135789445517648244
+## 2026-12-25 05:04 UTC · пост
 
-## 2026-12-23 19:30 UTC · пост
+BREAKING : 🇺🇸 Blackrock and other ETFs have bought  $281.7 million worth of Bitcoin.
 
-This could be the biggest Bitcoin buying opportunity of this cycle.
+Imagine being bearish on Bitcoin now. https://t.co/OCE7s03ACY
 
-Every four years during the US midterm election, people give up on Bitcoin.
-
-In 2014, people lost faith in Bitcoin after the Mt. Gox collapse. BTC went on to rally 6,844% from its Q4 low.
-
-In 2018, it was the https://t.co/yqRxjwRuu9
-
-❤ 1595 · 🔁 194 · 💬 137 · цитат 18 · просмотров 107636  
-https://x.com/AshCrypto/status/2135820253103792141
-
-## 2026-12-23 20:21 UTC · пост
-
-THIS IS MASSIVE
-
-🇺🇸 The US Treasury has finalised its GENIUS Act rules for state stablecoins.
-
-❤ 1806 · 🔁 151 · 💬 59 · цитат 2 · просмотров 83246  
-https://x.com/AshCrypto/status/2135833218528227817
-
-## 2026-12-24 00:54 UTC · пост
-
-I spent the entire year looking for a 2x in crypto.
-
-Turns out I should've bought groceries.
-
-Rice is up 96% this year, oats 25%, soybeans 23%, sugar 15%, and wheat 8%.
-
-Even my rent went up 4%.
-
-Meanwhile, BTC is down 49%, while alts are down 60%-80%.
-
-Everything I need to survive is pumping.Everything I hold is dumping.
-
-Worst fcking year of my life.
-
-❤ 592 · 🔁 48 · 💬 99 · цитат 5 · просмотров 61438  
-https://x.com/AshCrypto/status/2135901908426506503
+❤ 719 · 🔁 52 · 💬 75 · цитат 3 · просмотров 42473  
+https://x.com/AshCrypto/status/2136327166627651756
