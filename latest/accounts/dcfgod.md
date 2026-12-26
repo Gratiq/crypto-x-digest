@@ -1,10 +1,12 @@
-# @dcfgod — посты за 2026-12-25
+# @dcfgod — посты за 2026-12-26
 
 Всего: 1
 
-## 2026-12-24 17:21 UTC · репост
+## 2026-12-26 02:22 UTC · цитата
 
-RT @frankdegods: I think I'm just going to switch to options and quit perps going into 2027. It's just completely fried my thinking and for…
+Everyone saying lighter will take options market share but have you considered derive growing perps?
 
-❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 1138  
-https://x.com/dcfgod/status/2136150390186074126
+Merry Christmas https://t.co/Qprdit79uN
+
+❤ 63 · 🔁 4 · 💬 9 · цитат 0 · просмотров 6562  
+https://x.com/dcfgod/status/2136648821488893999

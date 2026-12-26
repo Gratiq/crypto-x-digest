@@ -1,160 +1,134 @@
-# @AshCrypto — посты за 2026-12-25
+# @AshCrypto — посты за 2026-12-26
 
-Всего: 15
+Всего: 9
 
-## 2026-12-24 07:30 UTC · пост
+## 2026-12-25 08:29 UTC · пост
 
-BREAKING: 🇷🇺 Russia's largest bank, Sberbank launches crypto trading for its 110 Million users directly in its app.
+$60 Billion added to the crypto market in last 12 hours.
 
-MASSIVE FOR CRYPTO ADOPTION 🚀 https://t.co/CbOL9Bxa7N
+Thankyou, Santa! https://t.co/AtHMalfC1D
 
-❤ 1767 · 🔁 215 · 💬 113 · цитат 21 · просмотров 83078  
-https://x.com/AshCrypto/status/2136001565937053865
+❤ 1585 · 🔁 128 · 💬 123 · цитат 11 · просмотров 70448  
+https://x.com/AshCrypto/status/2136378856131231766
 
-## 2026-12-24 08:17 UTC · пост
+## 2026-12-25 09:04 UTC · пост
 
-BREAKING: 99.87% of Bitcoin and other supported assets on Gemini are now quantum-resistant. https://t.co/VLHAHY6oZi
+BITCOIN JUST BROKE $50,000
 
-❤ 2436 · 🔁 200 · 💬 102 · цитат 12 · просмотров 98739  
-https://x.com/AshCrypto/status/2136013483703722298
+$ETH IS APPROACHING $1,600
 
-## 2026-12-24 08:41 UTC · пост
+SANTA RALLY IS HERE https://t.co/e29UAJVnAx
 
-Bitcoin just hit $48,000.
+❤ 3030 · 🔁 213 · 💬 186 · цитат 14 · просмотров 110697  
+https://x.com/AshCrypto/status/2136387494568739097
 
-ETH is back above $1,550.
+## 2026-12-25 11:25 UTC · пост
 
-Santa Rally about to begin? https://t.co/46YaA4XufE
+Crypto prices exactly 10 years ago today. https://t.co/qIIRX12o0B
 
-❤ 2745 · 🔁 204 · 💬 198 · цитат 26 · просмотров 98174  
-https://x.com/AshCrypto/status/2136019396263125347
+❤ 1033 · 🔁 91 · 💬 88 · цитат 19 · просмотров 100734  
+https://x.com/AshCrypto/status/2136423066016334228
 
-## 2026-12-24 09:46 UTC · пост
+## 2026-12-25 12:43 UTC · пост
 
-$ETH just had its 3-day MACD bullish cross.
+BREAKING: A hacker stole $80 Million in Coinbase corporate cash through a bug.
 
-Last time it happened, Ethereum pumped 65% in 11 weeks. https://t.co/qy6bMqTPUE
+It was then swapped for $61 Million in ETH and $18.7 Million DAI.
 
-❤ 1001 · 🔁 95 · 💬 69 · цитат 7 · просмотров 72436  
-https://x.com/AshCrypto/status/2136035683907371151
+We can't get a break for even a single day. https://t.co/fdEcXmViWh
 
-## 2026-12-24 11:44 UTC · пост
+❤ 1831 · 🔁 174 · 💬 152 · цитат 25 · просмотров 121897  
+https://x.com/AshCrypto/status/2136442701059064233
 
-BTC dominance has confirmed a death cross.
+## 2026-12-25 15:07 UTC · ответ
 
-A full-blown collapse from here could be extremely bullish for Altcoins. https://t.co/TaxemBnXz9
+@BullTheoryio Bitcoin
 
-❤ 998 · 🔁 101 · 💬 81 · цитат 10 · просмотров 76532  
-https://x.com/AshCrypto/status/2136065585779970515
+❤ 22 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3733  
+https://x.com/AshCrypto/status/2136478886435139592
 
-## 2026-12-24 12:06 UTC · пост
+## 2026-12-25 15:53 UTC · пост
 
-BREAKING: 1.8 Million $BTC moved to quantum-safe addresses in just 30 days.
+$100 invested in Bitcoin on each Christmas Day since 2011: https://t.co/uNM4bedbE3
 
-The amount of Bitcoin exposed to quantum attacks is now at an all-time low. https://t.co/FiE85IfG9p
+❤ 579 · 🔁 73 · 💬 66 · цитат 5 · просмотров 86773  
+https://x.com/AshCrypto/status/2136490426093728156
 
-❤ 202 · 🔁 16 · 💬 21 · цитат 3 · просмотров 48752  
-https://x.com/AshCrypto/status/2136071015159706009
+## 2026-12-25 20:20 UTC · пост
 
-## 2026-12-24 12:20 UTC · пост
+If your goal is to make life changing money in crypto in 2027, read this carefully.
 
-BREAKING: 1.8 Million $BTC moved to safer addresses in just 30 days.
+I've been in this market for years, and one thing I strongly believe is that we're still early in the bigger picture.
 
-The amount of Bitcoin exposed to quantum attacks is now at an all-time low. https://t.co/7kTb8jqDpG
+But crypto is no longer the same market it was a few years ago.
 
-❤ 1194 · 🔁 95 · 💬 82 · цитат 11 · просмотров 65866  
-https://x.com/AshCrypto/status/2136074482087571877
+New sectors are emerging, institutions are getting involved, and the opportunities are changing.
 
-## 2026-12-24 13:40 UTC · пост
+Here are 7 things I'd focus on if I were building my portfolio today.
 
-Bitcoin prices on Christmas Eve 🧑‍🎄
+1. Look for the next big crypto narratives. 
 
-2010: $0.25  
-2011: $4  
-2012: $13  
-2013: $650  
-2014: $323  
-2015: $456  
-2016: $899  
-2017: $13,926  
-2018: $4,079  
-2019: $7,323  
-2020: $23,736  
-2021: $50,822  
-2022: $16,848  
-2023: $43,016  
-2024: $98,676  
-2025: $87,612  
-2026: $48,500 https://t.co/wIcnFiiJY5
+Every cycle brings new opportunities. 
 
-❤ 789 · 🔁 76 · 💬 90 · цитат 15 · просмотров 108189  
-https://x.com/AshCrypto/status/2136094577727799407
+Spend time understanding sectors like DeFi, AI, RWAs, and blockchain infrastructure, and identify projects that could benefit from their growth.
 
-## 2026-12-24 14:49 UTC · пост
+2. Understand what makes an altcoin valuable. 
 
-The yearly candle is set to close in 7 days, just above the 2021 peak.
+Study its tokenomics, ecosystem, community, adoption, and long-term plans.  
 
-The last time this happened was in 2022, followed by two consecutive green years. https://t.co/2O3uLLEeLf
+The more you understand a project, the easier it becomes to make informed decisions.
 
-❤ 779 · 🔁 68 · 💬 64 · цитат 5 · просмотров 70404  
-https://x.com/AshCrypto/status/2136112055358980134
+3. Pay attention to where money is entering crypto. 
 
-## 2026-12-24 14:59 UTC · пост
+ETF investments, stablecoin growth, institutional partnerships, and ecosystem funding can offer clues about which areas are attracting interest.
 
-Bitcoin breaks above $49,000 as Quantum FUD fades.
+4. Learn to identify early growth. 
 
-$60 Billion added in the last 24 hours. https://t.co/Rt7qCyiqhh
+A project gaining developers, users, and real activity before everyone starts discussing it is worth researching.
 
-❤ 2359 · 🔁 202 · 💬 131 · цитат 16 · просмотров 84445  
-https://x.com/AshCrypto/status/2136114589247135989
+5. Understand the bigger market picture.
 
-## 2026-12-24 16:32 UTC · пост
+Bitcoin dominance, interest rates, liquidity, and changes in investor sentiment can help you understand how different parts of crypto might perform.
 
-Bitcoin is one of the most undervalued assets right now.
+6. Surround yourself with the right people. 
 
-Position accordingly. https://t.co/zdj5Jop1fg
+Follow good researchers, crypto KOLs, and active communities. 
 
-❤ 737 · 🔁 70 · 💬 93 · цитат 9 · просмотров 62590  
-https://x.com/AshCrypto/status/2136137944813695270
+Sometimes a useful discussion can introduce you to an opportunity you hadn't considered.
 
-## 2026-12-24 18:57 UTC · пост
+7. Make your own investment plan. 
 
-MASSIVE PUMP:
+Decide how much capital you want to allocate, how you'll manage risk, and when you'll take profits. 
 
-$1.3 Trillion added to the US stock market this week.
+A clear strategy helps you stay focused when the market gets emotional.
 
-Stock bros got their Santa rally, and I hope we'll see a huge crypto rally too. https://t.co/kqLiKlt1Nj
+And please remember something.
 
-❤ 1449 · 🔁 139 · 💬 123 · цитат 18 · просмотров 68826  
-https://x.com/AshCrypto/status/2136174388840137133
+You don't need to find every winning coin.
 
-## 2026-12-24 22:26 UTC · пост
+Even a few well researched investments can make a meaningful difference to your portfolio.
 
-DEAR SANTA, ALL WE WANT IS 3 THINGS:
+I've always believed that crypto offers opportunities that are difficult to find in many traditional markets.
 
-BITCOIN TO $200,000
-ETH TO $10,000
-ALTS 30X FROM HERE
+And I still believe the next few years could be incredibly exciting for this industry.
 
-❤ 1649 · 🔁 101 · 💬 115 · цитат 9 · просмотров 67056  
-https://x.com/AshCrypto/status/2136226962033291435
+❤ 941 · 🔁 107 · 💬 120 · цитат 10 · просмотров 98639  
+https://x.com/AshCrypto/status/2136557698523046353
 
-## 2026-12-25 04:05 UTC · пост
+## 2026-12-25 22:11 UTC · пост
 
-Merry Christmas to my entire crypto family. ❤️🎄
+Green Christmas 🎄 https://t.co/0jpxVGsIrn
 
-2026 hasn't been easy for many of us, but better days will come.
+❤ 2019 · 🔁 125 · 💬 99 · цитат 5 · просмотров 73108  
+https://x.com/AshCrypto/status/2136585716364714408
 
-Enjoy the holidays with your loved ones. Money can always be made again, but these moments won't come back.
+## 2026-12-26 06:53 UTC · пост
 
-❤ 715 · 🔁 54 · 💬 92 · цитат 2 · просмотров 41787  
-https://x.com/AshCrypto/status/2136312226931671212
+BREAKING: 
 
-## 2026-12-25 05:04 UTC · пост
+$ETH GAS PRICE DROPS TO $0.002
 
-BREAKING : 🇺🇸 Blackrock and other ETFs have bought  $281.7 million worth of Bitcoin.
+ETH IS NEW SOLANA !! https://t.co/bIZnAwLS9p
 
-Imagine being bearish on Bitcoin now. https://t.co/OCE7s03ACY
-
-❤ 719 · 🔁 52 · 💬 75 · цитат 3 · просмотров 42473  
-https://x.com/AshCrypto/status/2136327166627651756
+❤ 421 · 🔁 38 · 💬 64 · цитат 4 · просмотров 34401  
+https://x.com/AshCrypto/status/2136717034616701208

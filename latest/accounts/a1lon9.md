@@ -1,138 +1,121 @@
-# @a1lon9 — посты за 2026-12-25
+# @a1lon9 — посты за 2026-12-26
 
-Всего: 17
+Всего: 14
 
-## 2026-12-24 09:06 UTC · репост
+## 2026-12-25 12:15 UTC · пост
 
-RT @PumpfunEco: Trader @zinceth has surpassed $200,000 in Callout Rewards on Pumpfun! 🏆 https://t.co/K1xbtvWTBc
+pumpfun is the #1 app by volume on ink!
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 16900  
-https://x.com/a1lon9/status/2136025761090003018
+seems like many traders are enjoying the 14x boost for callout rewards on ink tokens, which is still ongoing!
 
-## 2026-12-24 09:06 UTC · ответ
+merry christmas 🎅 https://t.co/GJEQ7fsuOh
 
-@PumpfunEco @zinceth legend
+❤ 579 · 🔁 40 · 💬 187 · цитат 13 · просмотров 55054  
+https://x.com/a1lon9/status/2136435571778089220
 
-❤ 52 · 🔁 1 · 💬 24 · цитат 1 · просмотров 4241  
-https://x.com/a1lon9/status/2136025772590608735
+## 2026-12-25 12:15 UTC · ответ
 
-## 2026-12-24 09:06 UTC · репост
+shout out to @Adam_Tehc for maintaining this dashboard!
 
-RT @zinceth: Crossed $200k in callout rewards on the @Pumpfun app 
+https://t.co/htWWwutFnK
 
-Been having a lot of days with #1 tail volume lately, pretty dope to se…
+❤ 49 · 🔁 1 · 💬 20 · цитат 2 · просмотров 5469  
+https://x.com/a1lon9/status/2136435613230342302
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 19409  
-https://x.com/a1lon9/status/2136025831407284556
+## 2026-12-25 14:16 UTC · репост
 
-## 2026-12-24 09:07 UTC · ответ
+RT @Pumpfun: Merry Christmas 🎄 https://t.co/hE9ENNsfck
 
-@zinceth @Pumpfun ✊🏻 congrats young bull
+❤ 0 · 🔁 101 · 💬 0 · цитат 0 · просмотров 11600  
+https://x.com/a1lon9/status/2136466173122482443
 
-❤ 55 · 🔁 1 · 💬 25 · цитат 3 · просмотров 5173  
-https://x.com/a1lon9/status/2136025881135194522
+## 2026-12-25 21:34 UTC · репост
 
-## 2026-12-24 11:33 UTC · репост
+RT @Connoreo: HOLY MERRY CHRISTMAS TO ME 🙏🏻 https://t.co/pudanIq9nb
 
-RT @RainsRevenge: Online trading tournaments that take place over an extended period are way better than IRL trading tournaments
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 15936  
+https://x.com/a1lon9/status/2136576339226640560
 
-Watching…
+## 2026-12-25 21:34 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 19917  
-https://x.com/a1lon9/status/2136062594595119341
+@Connoreo @Pumpfun @PumpfunEco gg!
 
-## 2026-12-24 14:26 UTC · репост
+❤ 62 · 🔁 0 · 💬 19 · цитат 0 · просмотров 4249  
+https://x.com/a1lon9/status/2136576356062490827
 
-RT @PumpfunEco: Weekly Ink volume on Pumpfun has surpassed $10,000,000!
+## 2026-12-25 21:36 UTC · репост
 
-Take advantage of the 14x boost for Ink on Callout Rewards, availa…
+RT @cap100x: How symbolic, crossed $300,000 in earned all time rewards from the Pumpfun App
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 18523  
-https://x.com/a1lon9/status/2136106238517915708
+Happy holidays 🎁🤝
 
-## 2026-12-24 14:51 UTC · ответ
+Pumpfun is the only platfor…
 
-@PumpfunEco you needlessly put yourself at a disadvantage by not trading ink on the pumpfun app
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 16088  
+https://x.com/a1lon9/status/2136576891436040659
 
-❤ 90 · 🔁 3 · 💬 51 · цитат 5 · просмотров 6636  
-https://x.com/a1lon9/status/2136112421098205187
+## 2026-12-25 21:38 UTC · репост
 
-## 2026-12-24 17:28 UTC · репост
+RT @lbexplorer: 5 months ago I downloaded the pump app and started trading on-chain again. 
 
-RT @nicodotfun: Quick update on the recent callout rewards changes https://t.co/XGn6dAJKa5
+At the time I had ~3k followers on X and for a…
 
-❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 17923  
-https://x.com/a1lon9/status/2136151922297970738
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 16224  
+https://x.com/a1lon9/status/2136577421499679138
 
-## 2026-12-24 17:28 UTC · ответ
+## 2026-12-25 21:38 UTC · ответ
 
-@nicodotfun I watched this video and my callout rewards 10xed immediately afterwards. thank you nico
+@lbexplorer it pays to be early
 
-❤ 70 · 🔁 2 · 💬 33 · цитат 1 · просмотров 5296  
-https://x.com/a1lon9/status/2136151967621853201
+❤ 63 · 🔁 3 · 💬 26 · цитат 1 · просмотров 4141  
+https://x.com/a1lon9/status/2136577447814656363
 
-## 2026-12-24 17:34 UTC · репост
+## 2026-12-25 22:00 UTC · репост
 
-RT @waiter1x: Top 3 in the pumpfun competition very cool how trenches came together on one coin as well Merry Christmas - Whole pnl is on o…
+RT @Pumpfun: The top traders of the Jake Paul vs. Cédric Doumbé fight are in 🥊
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 17847  
-https://x.com/a1lon9/status/2136153435246620804
+If you posted a callout on the fight yesterday, check your…
 
-## 2026-12-24 17:34 UTC · ответ
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 9011  
+https://x.com/a1lon9/status/2136582901173219406
 
-@waiter1x congrats!
+## 2026-12-25 22:01 UTC · цитата
 
-❤ 27 · 🔁 0 · 💬 10 · цитат 0 · просмотров 3833  
-https://x.com/a1lon9/status/2136153449863749649
+yesterday, 18% of all volume on this prediction market on Polymarket came via the pumpfun app
 
-## 2026-12-24 17:35 UTC · ответ
+a MASSIVE milestone, especially since we only rolled out prediction markets just over a month ago
 
-@sernimazaki 🐐
+this reinforces our conviction in Callout Rewards as one of our strongest growth https://t.co/EA7DSyBlpK
 
-❤ 56 · 🔁 2 · 💬 22 · цитат 0 · просмотров 4621  
-https://x.com/a1lon9/status/2136153929742536921
+❤ 292 · 🔁 22 · 💬 98 · цитат 10 · просмотров 42143  
+https://x.com/a1lon9/status/2136583229154918569
 
-## 2026-12-24 19:46 UTC · репост
+## 2026-12-25 22:02 UTC · ответ
 
-RT @PumpfunEco: JUST IN: 100 traders have earned over $90,000 from Callout Rewards on Pumpfun! https://t.co/Awcq59ZKeZ
+@Pumpfun insane
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 17012  
-https://x.com/a1lon9/status/2136186873156661357
+❤ 34 · 🔁 0 · 💬 15 · цитат 0 · просмотров 3719  
+https://x.com/a1lon9/status/2136583300622004535
 
-## 2026-12-24 19:46 UTC · ответ
+## 2026-12-25 22:04 UTC · ответ
 
-@PumpfunEco wow
+@zinceth Big Q1 loading…
 
-❤ 39 · 🔁 1 · 💬 33 · цитат 2 · просмотров 4430  
-https://x.com/a1lon9/status/2136186887270510600
+❤ 49 · 🔁 2 · 💬 32 · цитат 3 · просмотров 4555  
+https://x.com/a1lon9/status/2136583911190725074
 
-## 2026-12-24 20:25 UTC · репост
+## 2026-12-25 22:06 UTC · репост
 
-RT @Pumpfun: THE WINNERS OF THE $1,000,000 CHRISTMAS COMP ARE IN 🎄🏆 https://t.co/Z6HNdJvFSU
+RT @Fabix_R: Just got paid 18k from my Doumbé callout 
 
-❤ 0 · 🔁 48 · 💬 0 · цитат 0 · просмотров 9740  
-https://x.com/a1lon9/status/2136196462937518553
+I can’t believe @Pumpfun thanks ❤️ https://t.co/Doh5l3kZBe
 
-## 2026-12-24 20:26 UTC · цитата
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 16846  
+https://x.com/a1lon9/status/2136584492638765335
 
-congrats to all 30 winners of the $1M Christmas Comp!
+## 2026-12-25 22:06 UTC · ответ
 
-my favorite part of the competition is that most of the winners don’t have big CT accounts or massive social followings. they’re traders making a name for themselves on the Pumpfun app in the depths of a bear market.
+@Fabix_R @Pumpfun nice!
 
-I strongly believe the $10k starting balance cap played a big part in this. it helped level the playing field and gave traders with smaller ports a better shot at competing.
-
-you only needed a $20k PNL to place in the Top 30 and win a prize, an achievable target over 2 weeks even for smaller traders. I expect a lot more people to know the winners’ names by this time next year!
-
-Here’s to a Merry Christmas and another HUGE congratulations to all 30 winners!
-
-❤ 472 · 🔁 26 · 💬 203 · цитат 3 · просмотров 42068  
-https://x.com/a1lon9/status/2136196778026545584
-
-## 2026-12-24 20:26 UTC · ответ
-
-@Pumpfun extremely impressive display by some of these guys during a bear market 
-
-well deserved!
-
-❤ 115 · 🔁 1 · 💬 36 · цитат 1 · просмотров 7265  
-https://x.com/a1lon9/status/2136196930954756358
+❤ 28 · 🔁 0 · 💬 11 · цитат 0 · просмотров 3618  
+https://x.com/a1lon9/status/2136584505070633204

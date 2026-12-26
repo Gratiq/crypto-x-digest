@@ -1,25 +1,17 @@
-# @santiagoroel — посты за 2026-12-25
+# @santiagoroel — посты за 2026-12-26
 
-Всего: 3
+Всего: 2
 
-## 2026-12-24 22:56 UTC · цитата
+## 2026-12-25 09:38 UTC · репост
 
-No better time of year to read or watch Harry Potter. Merry Christmas! ⚡️🧙‍♂️ https://t.co/jQVsP5A6LZ
+RT @JasonYanowitz: That's my quant
 
-❤ 46 · 🔁 1 · 💬 7 · цитат 0 · просмотров 5982  
-https://x.com/santiagoroel/status/2136234549235323164
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1253  
+https://x.com/santiagoroel/status/2136396143932154130
 
-## 2026-12-24 23:56 UTC · ответ
+## 2026-12-25 09:39 UTC · ответ
 
-@chiefingza 😂truly getting good at being the bottom signal 
-Inverse Santi
+@JasonYanowitz https://t.co/Vx6qCwaw5h
 
-❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1341  
-https://x.com/santiagoroel/status/2136249676064075884
-
-## 2026-12-25 00:45 UTC · репост
-
-RT @MrGeorge_Paine: Hogwarts Christmas aesthetic https://t.co/Uevw41v7Qq
-
-❤ 0 · 🔁 1873 · 💬 0 · цитат 0 · просмотров 1037  
-https://x.com/santiagoroel/status/2136261967203487884
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 367  
+https://x.com/santiagoroel/status/2136396397456888048

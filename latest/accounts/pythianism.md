@@ -1,10 +1,10 @@
-# @pythianism — посты за 2026-12-25
+# @pythianism — посты за 2026-12-26
 
 Всего: 1
 
-## 2026-12-24 18:36 UTC · репост
+## 2026-12-25 20:55 UTC · репост
 
-RT @TheSiteSupply: "Inspiring the next generation of kids" 😔 https://t.co/mVVNfYoZRh
+RT @joshavata: Merry Christmas from @MeckaAI 🎄🎄 https://t.co/e0FBSJ0KIP
 
-❤ 0 · 🔁 19 · 💬 0 · цитат 0 · просмотров 818  
-https://x.com/pythianism/status/2136169210946711980
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 809  
+https://x.com/pythianism/status/2136566598450479258

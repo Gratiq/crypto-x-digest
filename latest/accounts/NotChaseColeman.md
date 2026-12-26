@@ -1,40 +1,38 @@
-# @NotChaseColeman — посты за 2026-12-25
+# @NotChaseColeman — посты за 2026-12-26
 
 Всего: 5
 
-## 2026-12-24 21:20 UTC · пост
+## 2026-12-25 17:57 UTC · репост
 
-https://t.co/7AcM0rLBym
+RT @kingbtc: POV: it's July 2027 and you survived the bear market https://t.co/fep0cly1wF
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 655  
-https://x.com/NotChaseColeman/status/2136210332095782914
+❤ 0 · 🔁 59 · 💬 0 · цитат 0 · просмотров 666  
+https://x.com/NotChaseColeman/status/2136521745498878058
 
-## 2026-12-24 21:21 UTC · пост
+## 2026-12-25 21:52 UTC · репост
 
-Merry Christmas https://t.co/M0Op9Hmo2P
+RT @The_Airmass: @realSPMorrison I’ll explain it for you Spencer. The difference is that for 10 BTC, I will almost certainly get you to wat…
 
-❤ 11 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1111  
-https://x.com/NotChaseColeman/status/2136210719968215331
+❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 636  
+https://x.com/NotChaseColeman/status/2136580965388390592
 
-## 2026-12-24 22:03 UTC · репост
+## 2026-12-25 22:27 UTC · ответ
 
-RT @floordotsupply: Snow falls. The Floor doesn't.
+@The_Airmass @realSPMorrison @inversebrah
 
-Happy holidays 🎄 https://t.co/y7QepyLor3
+❤ 5 · 🔁 1 · 💬 1 · цитат 0 · просмотров 858  
+https://x.com/NotChaseColeman/status/2136589768137773403
 
-❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 602  
-https://x.com/NotChaseColeman/status/2136221335177335223
+## 2026-12-25 23:05 UTC · репост
 
-## 2026-12-24 22:03 UTC · ответ
+RT @frankdegods: marketing #1 skill for next 10yrs
 
-@floordotsupply Merry Christmas
+❤ 0 · 🔁 57 · 💬 0 · цитат 0 · просмотров 450  
+https://x.com/NotChaseColeman/status/2136599231393882507
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
-https://x.com/NotChaseColeman/status/2136221362070950137
+## 2026-12-26 03:38 UTC · ответ
 
-## 2026-12-24 22:13 UTC · ответ
+@yishanyugong @floordotsupply FWO
 
-@_sn_n Faggot.
-
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 108  
-https://x.com/NotChaseColeman/status/2136223737582125295
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 84  
+https://x.com/NotChaseColeman/status/2136667862097903669

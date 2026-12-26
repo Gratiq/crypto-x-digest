@@ -1,17 +1,28 @@
-# @arthur0x — посты за 2026-12-25
+# @arthur0x — посты за 2026-12-26
 
-Всего: 2
+Всего: 3
 
-## 2026-12-24 09:08 UTC · ответ
+## 2026-12-25 09:05 UTC · пост
 
-@wassielawyer Took them more than 2 hours to take a firm decision to shoot though
+Merry Christmas all, the best way to get a free Christmas present in crypto now is to sign up for one of the leading crypto neobank accounts and debit cards if you yet to do so.
 
-❤ 17 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3384  
-https://x.com/arthur0x/status/2136026255656968537
+Most of them such as @ether_fi and @EthenaPay are offering very generous perks and sign-up offers now and have very competitive products offerings compare to TradFi equivalent.
 
-## 2026-12-24 14:42 UTC · репост
+I expect this to drive the next wave of crypto and onchain adoption.
 
-RT @AWice: China has already won and will accelerate its lead.  This is slowly becoming obvious already, but over the next ten years it wil…
+❤ 52 · 🔁 1 · 💬 9 · цитат 0 · просмотров 8223  
+https://x.com/arthur0x/status/2136387887801532480
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 1627  
-https://x.com/arthur0x/status/2136110189204165085
+## 2026-12-25 11:59 UTC · ответ
+
+@SSSBalrog Read what I wrote again, I specifically said 20m gets one very far in Asia except perhaps HK and SG.
+
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 347  
+https://x.com/arthur0x/status/2136431749592924343
+
+## 2026-12-26 05:13 UTC · ответ
+
+@JaydenWei 认同，至少事业上是在做自己想做的事。
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 265  
+https://x.com/arthur0x/status/2136691746151297258

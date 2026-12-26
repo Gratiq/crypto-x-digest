@@ -1,63 +1,85 @@
-# @0xSammy — посты за 2026-12-25
+# @0xSammy — посты за 2026-12-26
 
-Всего: 8
+Всего: 10
 
-## 2026-12-24 08:32 UTC · ответ
+## 2026-12-25 08:02 UTC · цитата
 
-@PeterJennings88 Gz man, end of an era
+My biggest takeaway is that we’re moving towards a world in which humans increasingly depend on AI to establish whether other AI systems are trustworthy
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 743  
-https://x.com/0xSammy/status/2136017165606134080
+The possibility that this oversight mechanism itself becomes compromised deserves serious attention
 
-## 2026-12-24 08:44 UTC · ответ
+If you’re going to read one original document over Christmas, I’d recommend METR’s independent assessment of Anthropic, published 22 Dec 2026 (I’ll link below)⁠
 
-@big_duca That’s wild
+It’s considerably more alarming than the sensationalism in the tweet would lead me to expect from the underlying evidence
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 279  
-https://x.com/0xSammy/status/2136020290790379740
+❤ 23 · 🔁 1 · 💬 8 · цитат 0 · просмотров 5626  
+https://x.com/0xSammy/status/2136372047416533119
 
-## 2026-12-24 13:58 UTC · ответ
+## 2026-12-25 08:03 UTC · ответ
 
-@Cryptoinsightuk @stripe That’s insane
+Link to METR assessment https://t.co/Q3Gbtv5hkJ
 
-❤ 15 · 🔁 0 · 💬 1 · цитат 0 · просмотров 9043  
-https://x.com/0xSammy/status/2136099313055146147
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 665  
+https://x.com/0xSammy/status/2136372273485361195
 
-## 2026-12-24 13:59 UTC · ответ
+## 2026-12-25 08:11 UTC · цитата
 
-@OITOO @BarclaysUK Many such cases. Financial institutions are failing miserably. No doubt they’ve been hacked also
+Wild: https://t.co/WkuIPLLGGu
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 678  
-https://x.com/0xSammy/status/2136099447725519077
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 960  
+https://x.com/0xSammy/status/2136374289347838287
 
-## 2026-12-24 13:59 UTC · ответ
+## 2026-12-25 14:00 UTC · ответ
 
-@123skely Sign me up I fancy a little treasure
+@adamamcbride Ha yeah I saw this
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 179  
-https://x.com/0xSammy/status/2136099538297639169
+Incredibly deceptive and pretty concerning
 
-## 2026-12-25 01:00 UTC · цитата
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 162  
+https://x.com/0xSammy/status/2136462016076480536
 
-If people lose trust in the traditional finance system, they’ll turn to self custody
+## 2026-12-25 14:00 UTC · ответ
 
-Decentralized renaissance incoming https://t.co/c67k08R3os
+@keepfischin 😭
 
-❤ 35 · 🔁 1 · 💬 7 · цитат 1 · просмотров 4084  
-https://x.com/0xSammy/status/2136265802768892178
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 141  
+https://x.com/0xSammy/status/2136462076801355777
 
-## 2026-12-25 01:03 UTC · цитата
+## 2026-12-25 14:00 UTC · ответ
 
-Useful additional insights: https://t.co/BBTA0H3ReL
+@MikeinChain Porque no?
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 607  
-https://x.com/0xSammy/status/2136266474859983035
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
+https://x.com/0xSammy/status/2136462162461864005
 
-## 2026-12-25 01:04 UTC · ответ
+## 2026-12-25 23:33 UTC · репост
 
-@mesopotamia717 Then the cash will be inflated out as people nuke it to get out of a currency that they have no faith in 
+RT @nicbstme: I think I suffer from what I’d call AGI nihilism.
 
-Study Germany ww2
+It’s this increasingly pervasive feeling that most of what you spend your…
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 131  
-https://x.com/0xSammy/status/2136266704955093217
+❤ 0 · 🔁 2142 · 💬 0 · цитат 0 · просмотров 2536  
+https://x.com/0xSammy/status/2136606260346708173
+
+## 2026-12-25 23:44 UTC · ответ
+
+@nikitabier Classic 2k26 Xmas chat
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 444  
+https://x.com/0xSammy/status/2136608964506681613
+
+## 2026-12-25 23:48 UTC · ответ
+
+@jbrukh Enhanced recycling efficiencies + software upgrades that optimise existing hardware to drive greater resource accumulation for more advancements
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 309  
+https://x.com/0xSammy/status/2136609986646262019
+
+## 2026-12-25 23:50 UTC · репост
+
+RT @DSBatten: We must end this dangerous experiment called KYC
+
+Dutch banks spent €1.6B on KYC &amp; AML checks in a single year. Auditors coul…
+
+❤ 0 · 🔁 515 · 💬 0 · цитат 0 · просмотров 2442  
+https://x.com/0xSammy/status/2136610553032224805

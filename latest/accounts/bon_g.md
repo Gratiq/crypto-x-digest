@@ -1,84 +1,94 @@
-# @bon_g — посты за 2026-12-25
+# @bon_g — посты за 2026-12-26
 
 Всего: 11
 
-## 2026-12-24 11:58 UTC · пост
+## 2026-12-25 13:34 UTC · пост
 
-bought some $GPRO on pumpfun yesterday and this video popped up when i was updating my callout
+Boxing Day football is back
 
-pumpfun now creates videos for your callout updates, and if you don’t like one, you can just generate another
+Liverpool are unbeaten in their last 21 PL games against newly promoted teams
 
-this is a huge w update! @pumpfun https://t.co/RFdlZEkcc8
+The reds take all 3 points https://t.co/4C3GTJY9JZ
 
-❤ 54 · 🔁 4 · 💬 28 · цитат 0 · просмотров 4215  
-https://x.com/bon_g/status/2136068961254990328
+❤ 92 · 🔁 7 · 💬 32 · цитат 0 · просмотров 4286  
+https://x.com/bon_g/status/2136455474140868964
 
-## 2026-12-24 12:00 UTC · ответ
+## 2026-12-25 13:37 UTC · ответ
 
-https://t.co/DZKopJnRid https://t.co/6ffOmaDe5o
+@vaulted100x why
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 213  
-https://x.com/bon_g/status/2136069584423670016
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 133  
+https://x.com/bon_g/status/2136456271762960529
 
-## 2026-12-24 12:01 UTC · ответ
+## 2026-12-25 13:40 UTC · репост
 
-@grod_gg @Pumpfun bro this is crazy
+RT @frankdegods: deja vu
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 137  
-https://x.com/bon_g/status/2136069751915024573
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 401  
+https://x.com/bon_g/status/2136457075303596202
 
-## 2026-12-24 12:27 UTC · ответ
+## 2026-12-25 13:41 UTC · ответ
 
-@miagia @Pumpfun i want to make more updates lmao
+@frankdegods de
+ja
+vu
+23
+24
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 79  
-https://x.com/bon_g/status/2136076277652095295
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 166  
+https://x.com/bon_g/status/2136457327478022209
 
-## 2026-12-24 12:55 UTC · ответ
+## 2026-12-25 16:02 UTC · ответ
 
-@k0k1eth **hype
+@bangersxpt easily
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 81  
-https://x.com/bon_g/status/2136083367158300705
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
+https://x.com/bon_g/status/2136492886565015727
 
-## 2026-12-24 12:58 UTC · пост
+## 2026-12-25 17:35 UTC · пост
 
-Christmas Eve 8 years ago. https://t.co/CKXwGdwgEf
+merry christmas everyone! 🎄❤️
 
-❤ 1752 · 🔁 97 · 💬 100 · цитат 12 · просмотров 94561  
-https://x.com/bon_g/status/2136084175988105240
+it’s been a wild year in crypto, lots of ups and downs, but we’re still here
 
-## 2026-12-24 13:01 UTC · ответ
+wishing you and your loved ones good health, happiness, peace, and success in the year ahead
 
-@ShadowBeamocoh -tezos
+enjoy the holidays, make some great memories, and let’s make 2027 a year to
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2350  
-https://x.com/bon_g/status/2136084787773218825
+❤ 64 · 🔁 9 · 💬 28 · цитат 0 · просмотров 1350  
+https://x.com/bon_g/status/2136516248762568992
 
-## 2026-12-24 13:05 UTC · ответ
+## 2026-12-25 18:54 UTC · ответ
 
-@klintOnbl bnb $9.52
+@GeckoTerminal bro almost all of them are rug pulls. why are you posting this lmao
 
-❤ 28 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2926  
-https://x.com/bon_g/status/2136085815029850461
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 119  
+https://x.com/bon_g/status/2136535991070412804
 
-## 2026-12-24 13:13 UTC · ответ
+## 2026-12-25 20:51 UTC · пост
 
-@mcwhalescalls 😢
+https://t.co/E8nWFRZt2s
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1814  
-https://x.com/bon_g/status/2136087947560767614
+❤ 749 · 🔁 61 · 💬 58 · цитат 4 · просмотров 21033  
+https://x.com/bon_g/status/2136565561551196553
 
-## 2026-12-24 13:56 UTC · ответ
+## 2026-12-25 21:06 UTC · ответ
 
-@rockifiedspirit lmaooo
+@ryanmyher merry christmas!
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1739  
-https://x.com/bon_g/status/2136098798430818413
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 119  
+https://x.com/bon_g/status/2136569396273594624
 
-## 2026-12-24 14:27 UTC · ответ
+## 2026-12-25 21:18 UTC · ответ
 
-@Velvet_Capital “this is what 8 years of investing looks like”
+@artsch00lreject https://t.co/lJwnLQseUq
 
-❤ 21 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2859  
-https://x.com/bon_g/status/2136106426032422933
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 355  
+https://x.com/bon_g/status/2136572262899666986
+
+## 2026-12-25 21:23 UTC · ответ
+
+@Fabix_R @Pumpfun wow
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 191  
+https://x.com/bon_g/status/2136573453226463722

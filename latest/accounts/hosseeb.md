@@ -1,17 +1,18 @@
-# @hosseeb — посты за 2026-12-25
+# @hosseeb — посты за 2026-12-26
 
-Всего: 2
+Всего: 1
 
-## 2026-12-24 18:25 UTC · цитата
+## 2026-12-25 16:01 UTC · цитата
 
-In the singularity you don't ask questions, you just put on your virtual color-coded tuxedo and show up https://t.co/IeDMyuSKcu
+Just want to take this Christmas morning to shout out all of the infosec and white hats in the crypto industry. Especially whoever is responding to this incident on Christmas morning, as inevitably many are.
 
-❤ 18 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4315  
-https://x.com/hosseeb/status/2136166492547010725
+2026 has been the craziest and most bruising year in human history for cyber attacks, and you all have handled it with grace.
 
-## 2026-12-24 21:01 UTC · репост
+We need you, and we know you have been working tirelessly this year. We're grateful that you're protecting us.
 
-RT @pleometric: next year, people who know less than you and who didn't care about any of the things you do until 5 minutes ago will repeat…
+The singularity is a motherfucker. But we'll get to the other side of it, and our civilization will end up stronger for it.
 
-❤ 0 · 🔁 256 · 💬 0 · цитат 0 · просмотров 1528  
-https://x.com/hosseeb/status/2136205540049244382
+Thank you guys, Merry Christmas, and hope you catch them sons of bitches who tried to ruin Christmas.
+
+❤ 167 · 🔁 4 · 💬 14 · цитат 0 · просмотров 13986  
+https://x.com/hosseeb/status/2136492464659952011

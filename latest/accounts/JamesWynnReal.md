@@ -1,21 +1,45 @@
-# @JamesWynnReal — посты за 2026-12-25
+# @JamesWynnReal — посты за 2026-12-26
 
-Всего: 2
+Всего: 4
 
-## 2026-12-24 09:49 UTC · пост
+## 2026-12-25 14:20 UTC · пост
 
-All hail Kek
+Lord Kek is coming back.
  
-https://t.co/RNuypXGrWF https://t.co/L7yxCKNWAx
-
-❤ 29 · 🔁 1 · 💬 3 · цитат 0 · просмотров 17764  
-https://x.com/JamesWynnReal/status/2136036621061406776
-
-## 2026-12-24 09:53 UTC · пост
-
-Early bird gets the worm 🪱
+https://t.co/RNuypXGZMd
  
-GM.
+I’m only adding.
 
-❤ 34 · 🔁 0 · 💬 14 · цитат 0 · просмотров 20577  
-https://x.com/JamesWynnReal/status/2136037443073655057
+❤ 10 · 🔁 1 · 💬 8 · цитат 0 · просмотров 18875  
+https://x.com/JamesWynnReal/status/2136467168929960085
+
+## 2026-12-25 16:33 UTC · пост
+
+We are living in a Clown World. HONK HONK.
+ 
+$HONKLER
+
+https://t.co/5SaeqLGQwe https://t.co/qc8sTrCDp0
+
+❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 17071  
+https://x.com/JamesWynnReal/status/2136500678554210719
+
+## 2026-12-25 20:36 UTC · пост
+
+Brett
+ 
+https://t.co/fYnUCnVICP
+ 
+4cw1M5UKLMRCCdv6vK5imqLqngvKrQucDbpNCmeopump https://t.co/gpMPqwMWi4
+
+❤ 25 · 🔁 4 · 💬 12 · цитат 1 · просмотров 16627  
+https://x.com/JamesWynnReal/status/2136561673301262792
+
+## 2026-12-25 20:46 UTC · пост
+
+Honk honk honk 
+ 
+https://t.co/5SaeqLGiGG https://t.co/SnJJbV17PU
+
+❤ 7 · 🔁 0 · 💬 5 · цитат 0 · просмотров 15907  
+https://x.com/JamesWynnReal/status/2136564278115095004

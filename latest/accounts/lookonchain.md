@@ -1,122 +1,111 @@
-# @lookonchain — посты за 2026-12-25
+# @lookonchain — посты за 2026-12-26
 
-Всего: 10
+Всего: 9
 
-## 2026-12-24 09:41 UTC · цитата
+## 2026-12-25 10:02 UTC · пост
 
-The "$47.4M Profit Trader" opened another 10x short on 70,000 $ANT ($10.94M) over the past 2 hours.
+A mysterious whale just spent 53.75M $USDC to buy 33,874 $ETH at $1,587!
 
-He is now shorting $XYZ100, $ETH, and $ANT, with a total position value of $91.6M.
-https://t.co/rc7SaFLMdS https://t.co/bIeeM2nxbo
+All of the $USDC was withdrawn from #Coinbase.
 
-❤ 230 · 🔁 12 · 💬 28 · цитат 3 · просмотров 62756  
-https://x.com/lookonchain/status/2136034486735483345
+https://t.co/tspW2M1pb4 https://t.co/aZkHckCDlh
 
-## 2026-12-24 10:04 UTC · пост
+❤ 420 · 🔁 30 · 💬 49 · цитат 13 · просмотров 99486  
+https://x.com/lookonchain/status/2136402157163397363
 
-Trader 0x1FFa bought 2,000 $ETH ($4.48M) at an average price of $2,241 a month ago and sold them 1 hour ago, resulting in a loss of $1.34M(-30%).
+## 2026-12-25 10:24 UTC · цитата
 
-Classic buy high, sell low!
+40 wallets, possibly belonging to the same whale, withdrew over $86M from #Coinbase, including 115.5 $cbBTC ($5.76M) and over 80M $USDC.
 
-https://t.co/9P9uIYGyWB https://t.co/cPkNTbE8Bx
+They then swapped most of the funds for 41,791 $ETH ($66.79M) and 18.68M $DAI.
 
-❤ 171 · 🔁 8 · 💬 41 · цитат 9 · просмотров 50918  
-https://x.com/lookonchain/status/2136040221011738996
+This looks a bit suspicious.
 
-## 2026-12-24 14:03 UTC · пост
+https://t.co/gGceGebpSN
+https://t.co/MHM2zXw4FM
 
-Butter Network(@ButterNetworkio) has been exploited, with nearly $3M stolen so far.
+❤ 364 · 🔁 33 · 💬 70 · цитат 25 · просмотров 141091  
+https://x.com/lookonchain/status/2136407750443966845
 
-If you've previously approved the contract 0xEE030ec6F4307411607E55aCD08e628Ae6655B86, revoke it right now on every chain.
+## 2026-12-25 13:03 UTC · пост
 
-You can use https://t.co/cvdcTOO79A or other tools to revoke any https://t.co/VFoTtqQwpb
+Whale 0xBE42, who previously sold 16,700 $ETH ($30.94M) at $1,852, just spent $30M to buy back 18,367 $ETH at $1,633 2 hours ago.
 
-❤ 106 · 🔁 18 · 💬 21 · цитат 3 · просмотров 76393  
-https://x.com/lookonchain/status/2136100476357947706
+https://t.co/zTCO994tpN https://t.co/F6QpKSNadV
 
-## 2026-12-24 14:07 UTC · пост
+❤ 240 · 🔁 13 · 💬 44 · цитат 5 · просмотров 51948  
+https://x.com/lookonchain/status/2136447647838011744
 
-Dec 24 Update:
+## 2026-12-25 13:36 UTC · цитата
+
+Coinbase has confirmed that corporate funds were stolen through a platform exploit, with no customer funds affected.
+
+On-chain data shows that ~$85.6M was stolen, all of which has now been swapped for 42,454 $ETH ($67.18M) and 18.68M $DAI.
+https://t.co/PZBsWREzhX https://t.co/lqzBBZjYJ3
+
+❤ 411 · 🔁 52 · 💬 62 · цитат 31 · просмотров 56707  
+https://x.com/lookonchain/status/2136456151743267327
+
+## 2026-12-25 14:22 UTC · пост
+
+Dec 25 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: +1,419 $BTC(+$68.85M)🟢
-7D NetFlow: -9,271 $BTC(-$449.91M)🔴
+1D NetFlow: +2,187 $BTC(+$108.77M)🟢
+7D NetFlow: -1,732 $BTC(-$86.14M)🔴
 
 #Ethereum ETFs:
-1D NetFlow: -9,002 $ETH(-$14.12M)🔴
-7D NetFlow: +40,154 $ETH(+$62.97M)🟢 https://t.co/lo3BUNHYjz
+1D NetFlow: +20 $ETH(+$32.57K)🟢
+7D NetFlow: +16,394 $ETH(+$26.05M)🟢 https://t.co/4LOrCut4qT
 
-❤ 82 · 🔁 8 · 💬 22 · цитат 3 · просмотров 45604  
-https://x.com/lookonchain/status/2136101532735361448
+❤ 124 · 🔁 11 · 💬 37 · цитат 5 · просмотров 51596  
+https://x.com/lookonchain/status/2136467748725395531
 
-## 2026-12-24 14:28 UTC · пост
+## 2026-12-26 01:42 UTC · цитата
 
-Smart trader 58bro.eth (@0x58bro) withdrew 2,000 $ETH ($3.11M) from #Binance today.
+This whale dumped 11,991 $ETH ($18.87M) at $1,574 8 hours ago, making a profit of $698K.
 
-58bro.eth has made over $41M in profit on #Hyperliquid with a win rate of over 90%.
+https://t.co/kTuczid2J9
+https://t.co/Ww4NVeOIYa
+https://t.co/rWcPZ0U0PC https://t.co/CGfLcNVz39
 
-https://t.co/QFdtT2rPe2 https://t.co/76lwtODRcX
+❤ 96 · 🔁 7 · 💬 26 · цитат 0 · просмотров 33525  
+https://x.com/lookonchain/status/2136638806149505025
 
-❤ 289 · 🔁 13 · 💬 42 · цитат 2 · просмотров 54177  
-https://x.com/lookonchain/status/2136106637203222925
+## 2026-12-26 01:58 UTC · пост
 
-## 2026-12-25 01:39 UTC · пост
+Kyle Samani (@KyleSamani) dumped another 170,489 $SOL ($10.4M) 8 hours ago!
 
-Kyle Samani (@KyleSamani) dumped another 100,062 $SOL ($6.14M)!
-
-Since Nov 18, 2 wallets linked to him, dogeftw.sol and kylesamani.sol, transferred a total of 1.57M $SOL($98.59M) to #FalconX and #Wintermute.
+In less than a month, he has sold a total of 1.73M $SOL ($108M).
 
 https://t.co/eQY2CMy4CB
-https://t.co/BSYX2WLG1B https://t.co/ZQ2Ss4b30g
+https://t.co/BSYX2WLG1B https://t.co/1n2NuJ1ICZ
 
-❤ 148 · 🔁 13 · 💬 41 · цитат 7 · просмотров 38806  
-https://x.com/lookonchain/status/2136275581482492370
+❤ 184 · 🔁 14 · 💬 59 · цитат 4 · просмотров 47497  
+https://x.com/lookonchain/status/2136642713655332953
 
-## 2026-12-25 01:50 UTC · пост
+## 2026-12-26 02:14 UTC · пост
 
-Arthur Hayes(@CryptoHayes) bought another 15,625 $VVV ($524K) 4 hours ago.
+This mysterious whale keeps swapping $BTC for $ETH!
 
-Since Dec 8, Arthur Hayes has bought a total of:
+Since Nov 24, the whale has swapped a total of 5,105 $BTC ($255M now) for 164,145 $ETH ($261M now).
 
-75,061 $HYPE ($4.52M)
-15.5M $ENA ($1.6M)
-381,430 $UNI ($1.46M)
-40,430 $VVV ($1.26M)
+Of these, 121,892 $ETH ($193M) have already been staked.
 
-All 4 tokens are now in profit, with a total gain of ~$1.52M. https://t.co/UR903R5zig
+https://t.co/m3wub2LCia https://t.co/2ap9uAztcH
 
-❤ 245 · 🔁 17 · 💬 37 · цитат 7 · просмотров 49269  
-https://x.com/lookonchain/status/2136278320576930032
+❤ 249 · 🔁 16 · 💬 60 · цитат 18 · просмотров 43091  
+https://x.com/lookonchain/status/2136646927022506045
 
-## 2026-12-25 03:04 UTC · цитата
+## 2026-12-26 05:32 UTC · пост
 
-Another newly created wallet (0x7B8A) withdrew 270,000 $UNI($1.2M) from #OKX 2 hours ago.
+4 months ago, whale bc1pjc bought 1,200 $BTC ($75.09M) at $62,576.
 
-https://t.co/Rtev0aEO3g
-https://t.co/Q2gfvzVcnz https://t.co/4Je1K4Tqnm
+$BTC rallied soon after, and at the peak, he was up over $28M — but he didn't sell.
 
-❤ 63 · 🔁 3 · 💬 21 · цитат 0 · просмотров 31490  
-https://x.com/lookonchain/status/2136297015420334380
+2 days ago, he deposited all 1,200 $BTC ($56.46M) into #Binance, realizing a loss of over $18M.
 
-## 2026-12-25 03:18 UTC · пост
+https://t.co/GBnYUdIgxJ https://t.co/oPz9eHW3jl
 
-The $ANT Largest Shorter 0xecc8 is now down over $12.37M on his 285,404 $ANT ($44.56M) short.
-
-Shorting $ANT has taken him from $13M+ in profit to a $4M+ loss.
-
-https://t.co/rXtGUZVPtl https://t.co/fO30JYJpwy
-
-❤ 126 · 🔁 5 · 💬 28 · цитат 8 · просмотров 35857  
-https://x.com/lookonchain/status/2136300613680181447
-
-## 2026-12-25 06:57 UTC · цитата
-
-This smart trader, who previously made $2.56M on $ZEC in just 4 hours, went long on $ZEC again 8 hours ago.
-
-He opened a 10x long on 14,453 $ZEC ($11.76M) at an entry price of $800.09 and is already up another $181K.
-
-https://t.co/f3JfUdKkHh
-https://t.co/7l19yiKxh4 https://t.co/T2ufEdhrsG
-
-❤ 62 · 🔁 7 · 💬 16 · цитат 2 · просмотров 23472  
-https://x.com/lookonchain/status/2136355717477204074
+❤ 134 · 🔁 7 · 💬 52 · цитат 8 · просмотров 33198  
+https://x.com/lookonchain/status/2136696684998750370

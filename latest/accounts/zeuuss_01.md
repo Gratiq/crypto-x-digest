@@ -1,87 +1,128 @@
-# @zeuuss_01 — посты за 2026-12-25
+# @zeuuss_01 — посты за 2026-12-26
 
-Всего: 9
+Всего: 13
 
-## 2026-12-24 08:36 UTC · репост
+## 2026-12-25 17:13 UTC · репост
 
-RT @higgsfield_ai: Claude Opus 5.6 animated thousands of fish in a single continuous shot.
+RT @thewahkeen: What happens when you ask Claude Opus 5.6 to zoom out infinitely?
 
-Opus generated 3D assets via Higgsfield MCP and…
+A continuous journey through nested worlds, created with…
 
-❤ 0 · 🔁 118 · 💬 0 · цитат 0 · просмотров 582  
-https://x.com/zeuuss_01/status/2136018091163230585
+❤ 0 · 🔁 101 · 💬 0 · цитат 0 · просмотров 572  
+https://x.com/zeuuss_01/status/2136510548066079078
 
-## 2026-12-24 08:36 UTC · репост
+## 2026-12-25 17:13 UTC · репост
 
-RT @higgsfield_ai: Claude Opus 5.6 is scary good at bending 3D space.
+RT @qavhel: I gave Claude Opus 5.6 a very specific task
 
-Opus generated assets via Higgsfield MCP, then synchronized geometry…
+“Connect Higgsfield MCP to generate the visual assets and build a simulation from…
 
-❤ 0 · 🔁 118 · 💬 0 · цитат 0 · просмотров 569  
-https://x.com/zeuuss_01/status/2136018151947309416
+❤ 0 · 🔁 98 · 💬 0 · цитат 0 · просмотров 686  
+https://x.com/zeuuss_01/status/2136510584279703595
 
-## 2026-12-24 08:36 UTC · репост
+## 2026-12-25 17:32 UTC · репост
 
-RT @higgsfield_ai: Claude Opus 5.6 is getting ridiculously good at cinematic 3D animation.
+RT @aytyen: I tested Claude Opus 5.6's spatial reasoning with a simple POV video from my phone
 
-This entire rally sequence was built with code…
+Higgsfield MCP gives Opus access to the cre…
 
-❤ 0 · 🔁 138 · 💬 0 · цитат 0 · просмотров 674  
-https://x.com/zeuuss_01/status/2136018223422423109
+❤ 0 · 🔁 101 · 💬 0 · цитат 0 · просмотров 681  
+https://x.com/zeuuss_01/status/2136515330902258133
 
-## 2026-12-24 19:55 UTC · репост
+## 2026-12-25 17:47 UTC · репост
 
-RT @higgsfield: Meet Higgsfield x Claude Opus 5.6.
+RT @bozurik: I might have found the most delicious use case for Claude Opus 5.6
 
-The most capable Opus model yet, now for CGI and VFX.
+Made this photorealistic food commercial with Opus connect…
 
-&gt; Generate 3D assets
-&gt; Set up ca…
+❤ 0 · 🔁 94 · 💬 0 · цитат 0 · просмотров 671  
+https://x.com/zeuuss_01/status/2136519270813040698
 
-❤ 0 · 🔁 271 · 💬 0 · цитат 0 · просмотров 530  
-https://x.com/zeuuss_01/status/2136189071235932215
+## 2026-12-25 17:58 UTC · репост
 
-## 2026-12-24 19:55 UTC · репост
+RT @tessmoro: I made a fighter jet POV with Claude Opus 5.6 + Higgsfield MCP
 
-RT @axultan: I've been testing Claude Opus 5.6 on increasingly complex 3D animation tasks at @higgsfield
+The level of realism we're getting out of Claude for first-pe…
 
-this time, the challenge was to r…
+❤ 0 · 🔁 134 · 💬 0 · цитат 0 · просмотров 577  
+https://x.com/zeuuss_01/status/2136521997626581286
 
-❤ 0 · 🔁 100 · 💬 0 · цитат 0 · просмотров 508  
-https://x.com/zeuuss_01/status/2136189123262361898
+## 2026-12-25 17:58 UTC · репост
 
-## 2026-12-24 19:55 UTC · репост
+RT @thewahkeen: I gave Claude Opus 5.6 full creative control over an entire anime production
 
-RT @higgsfield_ai: POV cycling through San Francisco, made with Claude Opus 5.6 and Higgsfield MCP.
+my only input was the prompt
 
-772 frames of photorealistic 3D animat…
+I connected Opu…
 
-❤ 0 · 🔁 108 · 💬 0 · цитат 0 · просмотров 618  
-https://x.com/zeuuss_01/status/2136189162399375429
+❤ 0 · 🔁 93 · 💬 0 · цитат 0 · просмотров 623  
+https://x.com/zeuuss_01/status/2136522035719229806
 
-## 2026-12-24 20:07 UTC · репост
+## 2026-12-25 18:54 UTC · репост
 
-RT @higgsfield_ai: Claude Opus 5.6 rebuilt Notre-Dame from the ground up using Higgsfield MCP.
+RT @higgsfield_ai: Claude Opus 5.6 + Higgsfield MCP = city-scale environmental simulation.
 
-A single 3D scene spanning 861 years of arc…
+We tested Opus’s ability to maintain spatial an…
 
-❤ 0 · 🔁 100 · 💬 0 · цитат 0 · просмотров 601  
-https://x.com/zeuuss_01/status/2136192110038491515
+❤ 0 · 🔁 106 · 💬 0 · цитат 0 · просмотров 661  
+https://x.com/zeuuss_01/status/2136536056484835793
 
-## 2026-12-24 21:00 UTC · репост
+## 2026-12-25 20:23 UTC · репост
 
-RT @higgsfield_ai: We put Claude Opus 5.6 to the test with one of the most demanding scenarios in automotive cinematography.
+RT @aytyen: Claude Opus 5.6 made this entire horror anime from one prompt
 
-High-speed ve…
+still blows my mind what it can do with Higgsfield Anime Studio…
 
-❤ 0 · 🔁 113 · 💬 0 · цитат 0 · просмотров 520  
-https://x.com/zeuuss_01/status/2136205272611782977
+❤ 0 · 🔁 94 · 💬 0 · цитат 0 · просмотров 575  
+https://x.com/zeuuss_01/status/2136558575833022490
 
-## 2026-12-24 21:00 UTC · репост
+## 2026-12-25 20:24 UTC · репост
 
-RT @axultan: I think motorsport cinematography is one of the most interesting tests of Claude Opus 5.6's spatial reasoning
+RT @tessmoro: this is the creepiest anime i've ever created
 
-we used Higgsfi…
+made entirely from one single prompt with Opus 5.6 in Higgsfield Anime Studio…
 
-❤ 0 · 🔁 269 · 💬 0 · цитат 0 · просмотров 586  
-https://x.com/zeuuss_01/status/2136205322557812998
+❤ 0 · 🔁 95 · 💬 0 · цитат 0 · просмотров 542  
+https://x.com/zeuuss_01/status/2136558628752728220
+
+## 2026-12-25 20:24 UTC · репост
+
+RT @Dipper_pol: how do you simulate an infinite fall with Claude Opus 5.6?
+
+it built 7 different worlds and connected them through a single…
+
+❤ 0 · 🔁 99 · 💬 0 · цитат 0 · просмотров 537  
+https://x.com/zeuuss_01/status/2136558672020922853
+
+## 2026-12-25 20:24 UTC · репост
+
+RT @rewind02: Claude Opus 5.6 + Higgsfield MCP is a wild combination for creative engineering
+
+most people are still using Claude to build…
+
+❤ 0 · 🔁 96 · 💬 0 · цитат 0 · просмотров 616  
+https://x.com/zeuuss_01/status/2136558740375781783
+
+## 2026-12-25 21:06 UTC · репост
+
+RT @qavhel: The Knight of a Thousand Graves
+
+made with Opus 5.6 in Higgsfield Kling 4.5 Preview and Higgsfield Soul Cinema https://t.co/xWL…
+
+❤ 0 · 🔁 103 · 💬 0 · цитат 0 · просмотров 634  
+https://x.com/zeuuss_01/status/2136569190198690289
+
+## 2026-12-25 21:44 UTC · пост
+
+Found A7 International while exploring cross-border payment solutions 👀
+
+And the research behind it is actually worth a look.
+
+A7 teamed up with HSE University to study how businesses are using crypto in international trade.
+
+Some numbers caught my attention:
+
+→ 1,413 companies https://t.co/UaVnDSYwBW
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 828  
+https://x.com/zeuuss_01/status/2136578870589694195

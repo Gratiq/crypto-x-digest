@@ -1,242 +1,111 @@
-# @playmatejaylene — посты за 2026-12-25
+# @playmatejaylene — посты за 2026-12-26
 
-Всего: 34
+Всего: 14
 
-## 2026-12-24 09:10 UTC · ответ
+## 2026-12-25 08:10 UTC · ответ
 
-@Real_TShelby what’s your answer!?
+@Nicoops that’s you bb
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 54  
-https://x.com/playmatejaylene/status/2136026834739585042
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 77  
+https://x.com/playmatejaylene/status/2136373983448817664
 
-## 2026-12-24 09:11 UTC · ответ
+## 2026-12-25 08:10 UTC · ответ
 
-@watchdotfun i thought so! the smell was so intense though lol
+@Elizacreatez @phantom that would be you my love ☺️
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
-https://x.com/playmatejaylene/status/2136027045289419175
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 73  
+https://x.com/playmatejaylene/status/2136374132816388381
 
-## 2026-12-24 09:12 UTC · ответ
+## 2026-12-25 08:11 UTC · ответ
 
-@Elalamo_sol https://t.co/2ntUwDMLHn
+@WealthG5924 @phantom WHAT DOES MICHIGAN LET YOU DO 😭
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 57  
-https://x.com/playmatejaylene/status/2136027319382987162
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 69  
+https://x.com/playmatejaylene/status/2136374257852850671
 
-## 2026-12-24 10:26 UTC · ответ
+## 2026-12-25 08:11 UTC · ответ
 
-@Jman369420 hahah that’s the look i was going for 😎
+@Zenul_Abidin @phantom oh this is baby leverage
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 67  
-https://x.com/playmatejaylene/status/2136045927383351364
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 75  
+https://x.com/playmatejaylene/status/2136374338358288688
 
-## 2026-12-24 10:27 UTC · ответ
+## 2026-12-25 09:00 UTC · ответ
 
-@Lizmej12 that’s the best thing i’ve ever been called 😭 you just get me so well 🥹❤️
+@bitcoinPalmer will have you all in my thoughts and prayers 🙏🤍
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
-https://x.com/playmatejaylene/status/2136046045197119535
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
+https://x.com/playmatejaylene/status/2136386492373381267
 
-## 2026-12-24 10:27 UTC · ответ
+## 2026-12-25 09:01 UTC · ответ
 
-@EscapedWagie classic 🔥
+@cryptansha @toriribolla @jessyfries @coinempress @ledoraeth @luvvjenny_ @jennn_sol @Valerie_Onchain @swandogs @shivst3r i really hope i get to see you again soon bb 🥹
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/playmatejaylene/status/2136046085676392631
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 227  
+https://x.com/playmatejaylene/status/2136386816676962579
 
-## 2026-12-24 10:27 UTC · ответ
+## 2026-12-25 19:48 UTC · ответ
 
-@Plaxeb0 that’s what she said
+@rektmando I have never felt so seen
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 61  
-https://x.com/playmatejaylene/status/2136046131541135802
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 253  
+https://x.com/playmatejaylene/status/2136549543256985667
 
-## 2026-12-24 10:33 UTC · ответ
+## 2026-12-25 22:47 UTC · цитата
 
-@trader1sz yes please!
+Feeling incredibly honoured to be part of the @phantom team and to work alongside such an amazing group!
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 192  
-https://x.com/playmatejaylene/status/2136047659182071950
+Grateful for the opportunities, the people and everything we’re building together 🙌
 
-## 2026-12-24 12:50 UTC · ответ
+2027 is going to be insane.
 
-@KimDotcom Such a beautiful family 👏 Merry Christmas Kim!
+Just getting started 🔥👻💜 https://t.co/09DndgOx5L
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 229  
-https://x.com/playmatejaylene/status/2136082200395485252
+❤ 78 · 🔁 3 · 💬 26 · цитат 0 · просмотров 2477  
+https://x.com/playmatejaylene/status/2136594596251717963
 
-## 2026-12-24 13:16 UTC · пост
+## 2026-12-25 22:49 UTC · ответ
 
-I post my trades on @phantom 
-you can follow them for free below ✅ https://t.co/69U58zISBq
+@duroche86 merry xmas chris!! 
 
-❤ 295 · 🔁 7 · 💬 63 · цитат 0 · просмотров 6046  
-https://x.com/playmatejaylene/status/2136088526488031280
+let’s address the second photo.. their 🍆 is a gift?
 
-## 2026-12-24 13:16 UTC · ответ
+❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 56  
+https://x.com/playmatejaylene/status/2136595165724971133
 
-🔗 https://t.co/3jKrxeT3Lt
+## 2026-12-25 23:09 UTC · ответ
 
-❤ 10 · 🔁 0 · 💬 1 · цитат 0 · просмотров 585  
-https://x.com/playmatejaylene/status/2136088529721794956
+@santi_ merry christmas to you and yours Santi! such a beautiful time in NZ 🙌
 
-## 2026-12-24 13:17 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 100  
+https://x.com/playmatejaylene/status/2136600226450567583
 
-@Fluxio_eth @phantom Please do 👏
+## 2026-12-26 02:03 UTC · пост
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 415  
-https://x.com/playmatejaylene/status/2136088949802340782
+Please keep those i love happy, healthy &amp; safe 
 
-## 2026-12-24 13:17 UTC · ответ
+Amen 🙏
 
-@Sejan71 @phantom It’s heating up that’s for sure
+❤ 164 · 🔁 5 · 💬 51 · цитат 0 · просмотров 2652  
+https://x.com/playmatejaylene/status/2136644044470227059
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 112  
-https://x.com/playmatejaylene/status/2136088994387747136
+## 2026-12-26 02:15 UTC · ответ
 
-## 2026-12-24 13:18 UTC · ответ
+@Plaxeb0 you’re insinuating that i don’t love you!?
 
-@yalcn_tuncayy @phantom Let’s run it up
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 80  
+https://x.com/playmatejaylene/status/2136647110166819055
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 108  
-https://x.com/playmatejaylene/status/2136089054563479831
+## 2026-12-26 05:21 UTC · пост
 
-## 2026-12-24 13:18 UTC · ответ
+2027 crypto cycle will be:
 
-@navlld @phantom Checkmate 👸
+❤ 48 · 🔁 3 · 💬 30 · цитат 0 · просмотров 1671  
+https://x.com/playmatejaylene/status/2136693932734165362
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 138  
-https://x.com/playmatejaylene/status/2136089114420392022
+## 2026-12-26 05:23 UTC · ответ
 
-## 2026-12-24 13:18 UTC · ответ
+@LT_Navarro bro don’t say that 😭
 
-@Amjaaat @phantom Ready for it
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 78  
-https://x.com/playmatejaylene/status/2136089197786325265
-
-## 2026-12-24 13:18 UTC · ответ
-
-@bigdaveweb3 @phantom Yesssir
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
-https://x.com/playmatejaylene/status/2136089226207015417
-
-## 2026-12-24 13:18 UTC · ответ
-
-@citysznn @phantom Let’s get it
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 86  
-https://x.com/playmatejaylene/status/2136089247606349912
-
-## 2026-12-24 13:20 UTC · ответ
-
-@Fluxio_eth @phantom Naww 🥹😭 send me your phantom @
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 375  
-https://x.com/playmatejaylene/status/2136089592445198483
-
-## 2026-12-24 13:20 UTC · ответ
-
-@sam_crasy @phantom Appreciate you legend 👏
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
-https://x.com/playmatejaylene/status/2136089701539061997
-
-## 2026-12-24 13:21 UTC · ответ
-
-@BigDave58975 @phantom Ggs you Dave
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 79  
-https://x.com/playmatejaylene/status/2136089797815148946
-
-## 2026-12-24 13:30 UTC · ответ
-
-@TheHillson @phantom A Team baby!
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
-https://x.com/playmatejaylene/status/2136092080330133770
-
-## 2026-12-24 13:30 UTC · ответ
-
-@allodev @phantom We just warming up
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 98  
-https://x.com/playmatejaylene/status/2136092193869926895
-
-## 2026-12-24 13:30 UTC · ответ
-
-@eyeabject @phantom Ty ty
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 70  
-https://x.com/playmatejaylene/status/2136092226304541130
-
-## 2026-12-24 13:30 UTC · ответ
-
-@niffywontmiss @phantom 👏👏
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 72  
-https://x.com/playmatejaylene/status/2136092264485298510
-
-## 2026-12-24 13:31 UTC · ответ
-
-@ryuken_tz @phantom Ty legend
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 81  
-https://x.com/playmatejaylene/status/2136092470647939457
-
-## 2026-12-24 13:37 UTC · ответ
-
-@Fluxio_eth @phantom Merry Christmas Fluxio 🎄🎁
-
-❤ 19 · 🔁 0 · 💬 2 · цитат 1 · просмотров 1975  
-https://x.com/playmatejaylene/status/2136093827811484128
-
-## 2026-12-24 13:38 UTC · ответ
-
-@ledoraeth @phantom It seems our prayers were finally answered 😭
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 126  
-https://x.com/playmatejaylene/status/2136094088357347827
-
-## 2026-12-24 13:38 UTC · ответ
-
-@98_jebin @phantom Legend 🙏🙏
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 77  
-https://x.com/playmatejaylene/status/2136094151104254247
-
-## 2026-12-24 13:41 UTC · ответ
-
-@EricCLFung @phantom I guess it’s time
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 72  
-https://x.com/playmatejaylene/status/2136095010642935931
-
-## 2026-12-24 13:49 UTC · ответ
-
-@Fluxio_eth Appreciate you my friend 👏☺️
-
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 304  
-https://x.com/playmatejaylene/status/2136096899753287681
-
-## 2026-12-24 13:55 UTC · ответ
-
-@TylerDurden I’ve been a good girl this year Tyler
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 134  
-https://x.com/playmatejaylene/status/2136098444427383226
-
-## 2026-12-24 17:26 UTC · пост
-
-MERRY CHRISTMAS!! 🎉✨
-
-❤ 354 · 🔁 9 · 💬 170 · цитат 0 · просмотров 5171  
-https://x.com/playmatejaylene/status/2136151567791513939
-
-## 2026-12-25 06:40 UTC · ответ
-
-@JordCreates 35? bro where you at?
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 68  
-https://x.com/playmatejaylene/status/2136351350955139212
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
+https://x.com/playmatejaylene/status/2136694281167642730

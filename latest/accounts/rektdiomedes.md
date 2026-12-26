@@ -1,680 +1,664 @@
-# @rektdiomedes — посты за 2026-12-25
+# @rektdiomedes — посты за 2026-12-26
 
-Всего: 81
+Всего: 89
 
-## 2026-12-24 17:31 UTC · пост
+## 2026-12-25 19:09 UTC · цитата
 
-How To Improve 3 Common Holiday Board Games (Yachtzee, Cribbage, And- Most Importantly- Settlers Of Catan)
+Eck... it finally got me lads :/
 
-Alright my bros... this is the most valuable info I've ever shared on this app :)
+This is clearly the end...
 
-Here's the rule changes in question, game by game...
+If I die, just remember I loved ya'll... 
 
-1) Yachtzee
+Pour out some raw comb honey for me from time to time... 
 
-The most simple changes of the three...
+And remember to get jacked and tan for the $ETH $10k party...
 
-All you do is add two 'extras'... 
+And let everyone know I never gave in to filthy https://t.co/I22I687rUi https://t.co/WEs1RhMNzY
 
-In each game, each player gets one extra '4th roll' they can use whenever they want...
+❤ 119 · 🔁 3 · 💬 38 · цитат 0 · просмотров 5032  
+https://x.com/rektdiomedes/status/2136539959117140181
 
-And they get one extra 'do-over' where they get to re-do their entire turn :)
+## 2026-12-25 19:32 UTC · ответ
 
-2) Cribbage
+@sodnjm Thank you Sodnj - stealing that second picture too :)
 
-I absolutely LOVE Cribbage... 
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 109  
+https://x.com/rektdiomedes/status/2136545628759224391
 
-My dad taught me to play when I was a kid, and he and I would play it all the time.  
+## 2026-12-25 19:33 UTC · ответ
 
-I also remember every grizzled old dude I knew growing up in the rural PNW absolutely LOVED it (they would play it over and over at the hunting lodge during deer season, etc).
+@VexaWeb3 🙏
 
-But yeah...
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 68  
+https://x.com/rektdiomedes/status/2136545842442142132
 
-The way to make Cribbage 10x more fun is by simply adding two more cards... 
+## 2026-12-25 19:34 UTC · ответ
 
-So instead of dealing 6 cards and putting 2 in the crib, you are going to deal 8 cards to each player and put 2 in the crib... 
+@itstheghost Thanks man - I'm downing industrial amounts of vit c and d to try to kill it :)
 
-You'd think its a small change - but its massive :)
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 88  
+https://x.com/rektdiomedes/status/2136546051935125516
 
-Suddenly the game becomes WAY more complex, and infinitely more fun...
+## 2026-12-25 19:37 UTC · ответ
 
-The best hand you can get goes from 29 to 72, for comparison... and the math can become quite complicated :)
+@Karamata2_2 🤝
 
-3) Catan
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 65  
+https://x.com/rektdiomedes/status/2136546879311905164
 
-Catan is my favorite game in the entire world. 
+## 2026-12-25 19:38 UTC · ответ
 
-I even like it better than Chess, and I'm a huge Chess nerd. 
+@TheBengalTiger_ Lol I know right.. I love it...
 
-I think it is the most fun to play, the most interesting, the most elegant... I absolutely love it...
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
+https://x.com/rektdiomedes/status/2136547047541186797
 
-Even if you don't win... it is immensely fulfilling building your own little world... its just incredible...
+## 2026-12-25 19:38 UTC · репост
 
-But there's a few key rule changes that make it way better...
+RT @Nuel_fxt: All I want for Christmas;
+This and a massive bull 2027
 
-Here they are:
+Merry Christmas https://t.co/KjK9f1BkXM
 
-- Do double resources... so instead of getting 1 brick you would get 2, instead of getting 2 grain you would get 4, etc - it makes the game move way faster and is just a huge net improvement
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1058  
+https://x.com/rektdiomedes/status/2136547105338736826
 
-- Everyone draws a random development card at the start of the game
+## 2026-12-25 19:38 UTC · ответ
 
-- Get rid of the robber entirely - it is the only negative in the canon version of the game
+@Nuel_fxt @protocol_fx Dude... it could hit $1000 and its market cap would still be smaller than some of its competitors! 
 
-- Instead, when someone rolls a 7, everyone gets one extra resource card of their choice, and one random development card as well
+Honeslty think we could see it eventually :)
 
-- In addition, when a 7 is rolled, anyone with 12 or more cards in their hand has to discard half of their hand (rounded down) into a 'kitty', then every player (including the one who had to discard into it) rolls two dice, with the highest score getting said 'kitty'
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
+https://x.com/rektdiomedes/status/2136547242727333959
 
-- Play to a higher number... especially if you have the larger gameboard... try playing to 13 or 14 :)
+## 2026-12-25 19:39 UTC · ответ
 
-All of this will make your Catan playing vastly better (and again, its already the greatest game on earth to begin with) 🤝
+@Nuel_fxt Appreciate ya Nuel 🤝
 
-...
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 26  
+https://x.com/rektdiomedes/status/2136547348230877305
 
-Anyway lads... while crypto bleeds and stocks move sideways I thought I'd share my thoughts on the above :)
+## 2026-12-25 19:40 UTC · ответ
 
-Appreciate you all and Merry Christmas!
+@ViktorDefi Appreciate ya Vik 💪🎄
 
-❤ 53 · 🔁 6 · 💬 16 · цитат 0 · просмотров 3229  
-https://x.com/rektdiomedes/status/2136152782277107740
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 83  
+https://x.com/rektdiomedes/status/2136547553043009578
 
-## 2026-12-24 18:19 UTC · ответ
+## 2026-12-25 19:40 UTC · ответ
 
-@OldHollowTree Thank you ser 🤝
+@insomniac988 You too my bro 💪🎄
 
-Have probably played 300+ games at this point, and tried every extension, but the regular version with above rules + extended gameboard is my favorite by far 🤝
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 32  
+https://x.com/rektdiomedes/status/2136547761193680956
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 39  
-https://x.com/rektdiomedes/status/2136164846898909471
+## 2026-12-25 19:41 UTC · ответ
 
-## 2026-12-24 18:19 UTC · ответ
+@warithxyz You too Warith - much appreciate ya man :)
 
-@TwarexD Interesting - will check it out!
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 27  
+https://x.com/rektdiomedes/status/2136547834828890264
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 36  
-https://x.com/rektdiomedes/status/2136164916075573403
+## 2026-12-25 19:41 UTC · ответ
 
-## 2026-12-24 18:19 UTC · ответ
+@_dedanny_ 🤝
 
-@JonathanRawles I dare you to try the above rules and tell me its not superior :)
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
+https://x.com/rektdiomedes/status/2136547946602934309
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 29  
-https://x.com/rektdiomedes/status/2136164993913503990
+## 2026-12-25 19:42 UTC · ответ
 
-## 2026-12-24 18:20 UTC · ответ
+@0xCheeezzyyyy If you only try one do Catan man! You will love it :)
 
-@Cl0ud009 That's definitely my favorite of them all if we're talking about extensions :)
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
+https://x.com/rektdiomedes/status/2136548230280425762
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 34  
-https://x.com/rektdiomedes/status/2136165084858589613
+## 2026-12-25 19:44 UTC · ответ
 
-## 2026-12-24 18:21 UTC · ответ
+@Davy18933614 @phtevenstrong Hell yes man - so many good memories of them all...
 
-@FIREDxyz What's the most popular one over there?
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 47  
-https://x.com/rektdiomedes/status/2136165258448556311
-
-## 2026-12-24 18:21 UTC · ответ
-
-@gghostbo4 Just order online!
-
-Or just make your own if its Yachtzee or Cribbage... they are super basic :)
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
-https://x.com/rektdiomedes/status/2136165408738529579
-
-## 2026-12-24 18:23 UTC · ответ
-
-I should warn you I disagree with virtually every word the dude has written in the 35 years since he published it... but its extraordinarily good and prescient...
-
-Not as much in the predictive sense like Sovereign Individual... but more in just being ahead of the curve in diagnosing the problems of modernity...
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
-https://x.com/rektdiomedes/status/2136165867356631273
-
-## 2026-12-24 18:24 UTC · ответ
-
-@miniwagmi Fascinating... so you are basically using it like an intense sauna session then, but its a blanket?
-
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 113  
-https://x.com/rektdiomedes/status/2136166190162608488
-
-## 2026-12-24 18:27 UTC · репост
-
-RT @MetaCvx: 🚀 https://t.co/B1j2KLTu72
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1040  
-https://x.com/rektdiomedes/status/2136166785879789797
-
-## 2026-12-24 18:27 UTC · ответ
-
-@MetaCvx 🤝
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
-https://x.com/rektdiomedes/status/2136166838769725782
-
-## 2026-12-24 18:27 UTC · ответ
-
-@_dedanny_ @protocol_fx 🤝
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13  
-https://x.com/rektdiomedes/status/2136166905832501716
-
-## 2026-12-24 18:28 UTC · ответ
-
-@0xBoolean He's a good author man! :)
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
-https://x.com/rektdiomedes/status/2136167116415877402
-
-## 2026-12-24 18:31 UTC · ответ
-
-@2crookedpinkies @DeFi_Cheetah CHA and WIS brother 🤝
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/rektdiomedes/status/2136167814599954781
-
-## 2026-12-24 18:37 UTC · ответ
-
-@kenodnb Gud stuff my brother!
-
-Merry Christmas!!! 💪🎄🎅
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 65  
-https://x.com/rektdiomedes/status/2136169406728372321
-
-## 2026-12-24 18:38 UTC · ответ
-
-@royal1dd @protocol_fx Sent you dm 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
-https://x.com/rektdiomedes/status/2136169603470446745
-
-## 2026-12-24 18:38 UTC · репост
-
-RT @Nuel_fxt: A dollar that doesn’t need a bank.
-
-No more Friday failures or Saturday depegs, just pure on-chain independence
-$fxUSD 
-@prot…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1049  
-https://x.com/rektdiomedes/status/2136169740565377215
-
-## 2026-12-24 18:38 UTC · ответ
-
-@Nuel_fxt @protocol_fx 💪🤝
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 42  
-https://x.com/rektdiomedes/status/2136169781829267492
-
-## 2026-12-24 18:39 UTC · ответ
-
-@0xCheeezzyyyy You too my brother! Has been a blast vibing with you on the TL this year ser! :)
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 47  
-https://x.com/rektdiomedes/status/2136169909117968449
-
-## 2026-12-24 18:41 UTC · ответ
-
-@0xSalazar Interesting... $COIN down so bad I'm almost tempted to long it again like in 2023 :)
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 156  
-https://x.com/rektdiomedes/status/2136170396416135536
-
-## 2026-12-24 18:42 UTC · ответ
-
-@TheDeFinvestor @HyperliquidX @xStocksFi @variational_io @Kinetiq_xyz We like the xStocks... 
-
-Also pumped for $VAR TGE 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 277  
-https://x.com/rektdiomedes/status/2136170551647555985
-
-## 2026-12-24 19:05 UTC · репост
-
-RT @ahboyash: Walked through a few historical museums recently and it really hits you how soft we are today
-
-Only a few generations ago, no…
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 917  
-https://x.com/rektdiomedes/status/2136176541382185460
-
-## 2026-12-24 19:06 UTC · ответ
-
-@ahboyash Well said man 🤝
-
-As they say, happiness and gratitude are essentially the same thing, and its impossible to study history and what life was like for our ancestors and not be grateful for everything we have today...
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 109  
-https://x.com/rektdiomedes/status/2136176723565924662
-
-## 2026-12-24 19:14 UTC · ответ
-
-@kmets_ @aladdindao Merry Christmas ser! :)
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 50  
-https://x.com/rektdiomedes/status/2136178674559049868
-
-## 2026-12-24 19:14 UTC · ответ
-
-@ViktorDefi Send it :)
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 119  
-https://x.com/rektdiomedes/status/2136178736773107854
-
-## 2026-12-24 19:14 UTC · ответ
-
-@Hawks0x Lezgo man 💪
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
-https://x.com/rektdiomedes/status/2136178835817378010
-
-## 2026-12-24 19:15 UTC · ответ
-
-@belizardd 🤝 https://t.co/ezmEiNoRmQ
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 39  
-https://x.com/rektdiomedes/status/2136178978746446156
-
-## 2026-12-24 19:17 UTC · репост
-
-RT @thehaiduk: https://t.co/BLvsI52vcd
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1045  
-https://x.com/rektdiomedes/status/2136179409224974687
-
-## 2026-12-24 19:19 UTC · ответ
-
-@thehaiduk Very well written man - great work and could not agree more 🤝
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 58  
-https://x.com/rektdiomedes/status/2136179859760242833
-
-## 2026-12-24 19:19 UTC · ответ
-
-@Truunik Merry Christmas bro 💪
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 39  
-https://x.com/rektdiomedes/status/2136179963418030212
-
-## 2026-12-24 19:19 UTC · ответ
-
-@FreeByCrypto Getting medieval up in here 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 50  
-https://x.com/rektdiomedes/status/2136180100991492163
-
-## 2026-12-24 19:20 UTC · ответ
-
-@itstheghost Send it ghost 💪 https://t.co/bl984iwimY
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 36  
-https://x.com/rektdiomedes/status/2136180283636343238
-
-## 2026-12-24 19:21 UTC · ответ
-
-@CryptoTubeYT Merry Christmas bro 💪
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/rektdiomedes/status/2136180418554523846
-
-## 2026-12-24 19:22 UTC · ответ
-
-@noahseidman Lol indeed
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 78  
-https://x.com/rektdiomedes/status/2136180656598290678
-
-## 2026-12-24 19:23 UTC · ответ
-
-@Usoppu Merry Christmas Usopp :)
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 69  
-https://x.com/rektdiomedes/status/2136180950837162187
-
-## 2026-12-24 19:24 UTC · ответ
-
-@DarkLordYields Lezgo man 💪
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
-https://x.com/rektdiomedes/status/2136181116046377203
-
-## 2026-12-24 19:24 UTC · ответ
-
-@AnonNgmi Perfect prep for feast-maxxing 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 72  
-https://x.com/rektdiomedes/status/2136181347152765218
-
-## 2026-12-24 19:25 UTC · репост
-
-RT @GAN12261289: Santa brings gifts. Bitcoin brings volatility. 🎅
-
-~$9B in BTC options expire tomorrow at 08:00 UTC.
-
-Wall Street is closed…
-
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1005  
-https://x.com/rektdiomedes/status/2136181576761262402
-
-## 2026-12-24 19:25 UTC · ответ
-
-@GAN12261289 @FX100Perp @protocol_fx Send it intern 💪
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
-https://x.com/rektdiomedes/status/2136181611242942697
-
-## 2026-12-24 19:26 UTC · ответ
-
-@GuigsLuke Very wholesome 🤝
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 38  
-https://x.com/rektdiomedes/status/2136181772572406237
-
-## 2026-12-24 19:27 UTC · репост
-
-RT @cyrille_briere: Merry Christmas to all. Aladdin DAO has been building secure &amp; decentralized freedom with a touch of magic since 2021,…
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1037  
-https://x.com/rektdiomedes/status/2136181949719064597
-
-## 2026-12-24 19:27 UTC · ответ
-
-@cyrille_briere Merry Christmas ser - here's to a massive 2027 💪🎄🎅
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 54  
-https://x.com/rektdiomedes/status/2136182063552455054
-
-## 2026-12-24 21:43 UTC · ответ
-
-@FIREDxyz Fascinating... just looked it up... sounds alot like poker :)
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 25  
-https://x.com/rektdiomedes/status/2136216102040646034
-
-## 2026-12-24 21:43 UTC · ответ
-
-@negafops @GENIC0N :)
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
-https://x.com/rektdiomedes/status/2136216204352385216
-
-## 2026-12-24 21:44 UTC · ответ
-
-@0xSalazar Fascinating...
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 130  
-https://x.com/rektdiomedes/status/2136216387198849289
-
-## 2026-12-24 21:45 UTC · ответ
-
-@phtevenstrong Ahh love it man :)
-
-It is a great game for kids too... 
-
-The other game I absolutely LOVE but did not mention above is Hearts (the card game) - you ever play that one?
-
-❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 169  
-https://x.com/rektdiomedes/status/2136216799381541042
-
-## 2026-12-24 21:47 UTC · ответ
-
-@miniwagmi Absolutely fascinating man... have seen stuff like this for cutting water weight before fights but had not seen people using them like sauna's... that's badass... pretty hardcore to say the least...
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 73  
-https://x.com/rektdiomedes/status/2136217271756542168
-
-## 2026-12-24 21:48 UTC · ответ
-
-@OldHollowTree I haven't but I've heard of Agricola... sounds very cool... 
-
-The other game I absolutely love but did not mention above is Hearts (the card game) - you ever play that one?
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/rektdiomedes/status/2136217467718697084
-
-## 2026-12-24 21:49 UTC · ответ
-
-@EVNFT Merry Christmas bro :)
-
-Beach-maxxing in December ain't bad! 
-
-Just went for run and jumped in pool and it was exquisite :)
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
-https://x.com/rektdiomedes/status/2136217763085758474
-
-## 2026-12-24 21:50 UTC · ответ
-
-@ProfBiceps Merry Christmas man :) https://t.co/6Ra7GQXxC9
-
-❤ 1 · 🔁 1 · 💬 1 · цитат 0 · просмотров 44  
-https://x.com/rektdiomedes/status/2136217910708511214
-
-## 2026-12-24 21:51 UTC · ответ
-
-@visitor_xyz Based :)
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 40  
-https://x.com/rektdiomedes/status/2136218159330001247
-
-## 2026-12-24 21:51 UTC · ответ
-
-@itstheghost Love Its A Wonderful Life but I can only watch it once ever 2-3 years... is too affecting lol...
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 129  
-https://x.com/rektdiomedes/status/2136218337822789705
-
-## 2026-12-24 21:52 UTC · ответ
-
-@crypto_linn Glad to see you getting into some wholesome educational material for the holidays 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 197  
-https://x.com/rektdiomedes/status/2136218518035267724
-
-## 2026-12-24 21:53 UTC · ответ
-
-@DegenSensei Merry Christmas ser :)
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 69  
-https://x.com/rektdiomedes/status/2136218652093653199
-
-## 2026-12-24 21:53 UTC · ответ
-
-@retardsgonnawin 🤝 https://t.co/D8g1V2dTa7
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
-https://x.com/rektdiomedes/status/2136218849959952385
-
-## 2026-12-24 21:54 UTC · ответ
-
-@gghostbo4 Merry Christmas ser 🤝
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
-https://x.com/rektdiomedes/status/2136218970743308620
-
-## 2026-12-24 21:57 UTC · ответ
-
-@hoeflator Your tweets about your childhood always make me grateful for the parents I had man...
-
-But yeah, much appreciate you bro and Merry Christmas 💪🎄🎅
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 205  
-https://x.com/rektdiomedes/status/2136219649549492735
-
-## 2026-12-24 21:58 UTC · ответ
-
-@protocol_fx Aladdin crew always building... even on Christmas :) https://t.co/JOE4ginTyj
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
-https://x.com/rektdiomedes/status/2136219883851718909
-
-## 2026-12-24 22:00 UTC · ответ
-
-@dunleavy89 Its absolutely incredible how prevalent sports betting has become in the last two decades man... I literally have zero memory of it from when I was a teenager... Like if someone had mentioned it I would have associated it with The Sopranos or something lol... and now its the most
-
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 96  
-https://x.com/rektdiomedes/status/2136220602054967520
-
-## 2026-12-25 02:11 UTC · пост
-
-All I want for Christmas is $10k $ETH, revanchist wealth, and a new crypto golden age for me and my bros 💪🎄🎅 https://t.co/CFwhelElAC
-
-❤ 77 · 🔁 3 · 💬 15 · цитат 0 · просмотров 1734  
-https://x.com/rektdiomedes/status/2136283719346594102
-
-## 2026-12-25 02:39 UTC · ответ
-
-@SSnuffalupagus Profoundly zhususian terminology :)
-
-Merry Christmas bro 💪🎄🎅
+My mom and dad and I would play three person hearts alot... then in college in my frat and in the dorms I'd play four person all the time too :)
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 34  
-https://x.com/rektdiomedes/status/2136290689000608119
+https://x.com/rektdiomedes/status/2136548681935638804
 
-## 2026-12-25 02:40 UTC · ответ
+## 2026-12-25 19:45 UTC · ответ
 
-@FIREDxyz 🤝 https://t.co/tL2YL9jVrS
+@phtevenstrong Nice... the best card game imo 🤝
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 147  
+https://x.com/rektdiomedes/status/2136548795655885258
+
+## 2026-12-25 19:45 UTC · ответ
+
+@345marcel Ha! Should have known you'd be a fellow Catan-enjoyer :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 32  
+https://x.com/rektdiomedes/status/2136549005329059933
+
+## 2026-12-25 19:47 UTC · ответ
+
+@QuotableCrypto @QuotableBitcoin Merry Christmas my dear QC :) https://t.co/C5t9qKcK2j
+
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 80  
+https://x.com/rektdiomedes/status/2136549310607364601
+
+## 2026-12-25 19:47 UTC · ответ
+
+@RuggedWojak Merry Christmas bro 💪🎄
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 53  
+https://x.com/rektdiomedes/status/2136549480971596249
+
+## 2026-12-25 19:49 UTC · ответ
+
+@hooeem A hearty pirate-maxxed Christmas to my you friend 💪🎄 https://t.co/1haKdbTOxk
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 332  
+https://x.com/rektdiomedes/status/2136549805421973614
+
+## 2026-12-25 19:52 UTC · ответ
+
+@crypto_linn 🤝 https://t.co/xo2w8LHWhW
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 159  
+https://x.com/rektdiomedes/status/2136550568743350759
+
+## 2026-12-25 19:52 UTC · репост
+
+RT @0xDrVV: A little Christmas gift for the f(x) community. 🎄
+
+fxUSD Observer v4.0 is live.
+A complete redesign of the entire platform.
+
+No…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 1041  
+https://x.com/rektdiomedes/status/2136550627019043029
+
+## 2026-12-25 19:52 UTC · ответ
+
+@0xDrVV Love it brother - great work 🤝
+
+And Merry Christmas! 💪🎄
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 60  
+https://x.com/rektdiomedes/status/2136550733369704935
+
+## 2026-12-25 19:53 UTC · ответ
+
+@FIREDxyz Bummer man!
+
+But Merry Christmas 💪🎄
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 75  
+https://x.com/rektdiomedes/status/2136550962043228306
+
+## 2026-12-25 19:54 UTC · ответ
+
+@GAN12261289 Yes 🤝 https://t.co/D2oS0AZ1oJ
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 44  
-https://x.com/rektdiomedes/status/2136290918403825739
+https://x.com/rektdiomedes/status/2136551135452492220
 
-## 2026-12-25 02:41 UTC · ответ
+## 2026-12-25 19:58 UTC · ответ
 
-@0xCheeezzyyyy 🤝 https://t.co/sdp9kvIQBQ
+@0xSalazar Gud stuff Sal - Merry Christmas man 💪🎄
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 61  
-https://x.com/rektdiomedes/status/2136291136885149984
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 144  
+https://x.com/rektdiomedes/status/2136552209550839975
 
-## 2026-12-25 02:41 UTC · ответ
+## 2026-12-25 19:59 UTC · ответ
 
-@bigdsenpai Merry Christmas brother 💪 https://t.co/PGibn1EoGU
+@joeybeastmarket Merry Christmas brother 💪🎄
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 86  
-https://x.com/rektdiomedes/status/2136291289868226643
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 53  
+https://x.com/rektdiomedes/status/2136552354501833150
 
-## 2026-12-25 02:42 UTC · ответ
+## 2026-12-25 19:59 UTC · ответ
 
-@roobzey Merry Christmas roobzey :)
+@jedifractal Appreciate you tremendously my good Jedi! 💪💪💪🎄🎄🎄
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 127  
+https://x.com/rektdiomedes/status/2136552481450770884
+
+## 2026-12-25 20:00 UTC · ответ
+
+@SharkCatSolana 2027 Rebirth. https://t.co/WqntxMS79g
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
+https://x.com/rektdiomedes/status/2136552643946557824
+
+## 2026-12-25 20:00 UTC · ответ
+
+@biohacker Merry Christmas bro 💪🎄
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 32  
+https://x.com/rektdiomedes/status/2136552793951604756
+
+## 2026-12-25 20:01 UTC · ответ
+
+@Only1temmy Merry Christmas Temmy 🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
+https://x.com/rektdiomedes/status/2136553061569245615
+
+## 2026-12-25 20:02 UTC · ответ
+
+@DarkLordYields 🤝
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 42  
+https://x.com/rektdiomedes/status/2136553159090901279
+
+## 2026-12-25 20:02 UTC · ответ
+
+@miniwagmi 💪🎄
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 49  
+https://x.com/rektdiomedes/status/2136553271796125934
+
+## 2026-12-25 20:03 UTC · ответ
+
+@rektfoodfarmer Gud to have you back on the TL my dear brother rekt :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 68  
+https://x.com/rektdiomedes/status/2136553413383176588
+
+## 2026-12-25 20:04 UTC · ответ
+
+@Nomaticcap @metricxyz Yup first new airdrop opportunity I've deposited into in quite awhile 🤝
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 120  
+https://x.com/rektdiomedes/status/2136553590349320427
+
+## 2026-12-25 20:04 UTC · ответ
+
+@KinorcKinorc Merry Christmas to the good people of Kinorcistan 💪🎄
+
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 60  
+https://x.com/rektdiomedes/status/2136553782590964107
+
+## 2026-12-25 20:06 UTC · ответ
+
+@Nomaticcap Lol ha... thank you man - I'm gonna try to make it wish it never messed with me :)
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 105  
+https://x.com/rektdiomedes/status/2136554199534215186
+
+## 2026-12-25 20:07 UTC · ответ
+
+@GENIC0N Victory or death brother - we shall overcome 💪 https://t.co/THGyZMnuO2
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 79  
+https://x.com/rektdiomedes/status/2136554391826243911
+
+## 2026-12-25 20:08 UTC · ответ
+
+@thisiswenzel Ha! Thanks Wenz 🤝
+
+I will take that under advisement :)
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 80  
+https://x.com/rektdiomedes/status/2136554649046204728
+
+## 2026-12-26 03:41 UTC · ответ
+
+@Slowly_rich 🙏
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
+https://x.com/rektdiomedes/status/2136668772119576722
+
+## 2026-12-26 03:46 UTC · ответ
+
+@2crookedpinkies @FIREDxyz Thank you bro - also based picture 🙏🤝
 
 ❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 48  
-https://x.com/rektdiomedes/status/2136291474182656132
+https://x.com/rektdiomedes/status/2136669874885992549
 
-## 2026-12-25 02:43 UTC · ответ
+## 2026-12-26 03:47 UTC · ответ
 
-@SCHIZO_FREQ Merry Christmas Lukas 💪🎄🎅
+@retardsgonnawin Literally me :)
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 47  
-https://x.com/rektdiomedes/status/2136291595356168551
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 52  
+https://x.com/rektdiomedes/status/2136670118218481773
 
-## 2026-12-25 02:45 UTC · ответ
+## 2026-12-26 03:48 UTC · репост
 
-@BackTheBunny 🤝 https://t.co/QdLFCkkFC3
+RT @failuredril556: merry christmas you filthy animals
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/rektdiomedes/status/2136292272660717764
+get well soon @rektdiomedes elderberry and orange juice kicked it for me, walks in…
 
-## 2026-12-25 02:46 UTC · ответ
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 768  
+https://x.com/rektdiomedes/status/2136670350750695917
 
-@ScizRtrading I'm the opposite man I grew up in a place like the above and now I'm here in ze tropics with the gators 1000 miles from any snow :)
+## 2026-12-26 03:49 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 118  
-https://x.com/rektdiomedes/status/2136292578907808022
+@failuredril556 Lol great pic and very well written sentiments man 🤝
 
-## 2026-12-25 02:47 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
+https://x.com/rektdiomedes/status/2136670709116232133
 
-@CryptoCyberia Amen 🤝
+## 2026-12-26 03:50 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 38  
-https://x.com/rektdiomedes/status/2136292676438040656
+@Bullettooth23 @failuredril556 Thanks Bullet-Tooth 💪🙏
 
-## 2026-12-25 02:50 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
+https://x.com/rektdiomedes/status/2136670919615799805
 
-@itstheghost My bro was truly the victim in the story... https://t.co/z8FPNyvTHu
+## 2026-12-26 03:52 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
-https://x.com/rektdiomedes/status/2136293541576122570
+@SSnuffalupagus Naw... thankfully no throwing up or anything severe like that (thank you God 🙏)...
 
-## 2026-12-25 02:51 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
+https://x.com/rektdiomedes/status/2136671575554564262
 
-@FX100Perp 🤝 https://t.co/jHTCXCXzD2
+## 2026-12-26 03:57 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/rektdiomedes/status/2136293820753195135
+@345marcel I sort of start the motion with front raises and then when I get them up to my head I bring them backwards up and over on each side :)
 
-## 2026-12-25 02:56 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 28  
+https://x.com/rektdiomedes/status/2136672675863073106
 
-@ideacasino Merry Christmas bro 💪 https://t.co/a0XhWawLf4
+## 2026-12-26 03:58 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
-https://x.com/rektdiomedes/status/2136294972441923968
+@RuggedWojak Thank you man - just slammed some vit c myself :)
 
-## 2026-12-25 02:57 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 34  
+https://x.com/rektdiomedes/status/2136672878422851657
 
-@crypto_linn https://t.co/b72lPpBh55
+## 2026-12-26 03:59 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 185  
-https://x.com/rektdiomedes/status/2136295322125246818
+@JSMinPA1 🤝
 
-## 2026-12-25 02:58 UTC · репост
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
+https://x.com/rektdiomedes/status/2136673137853190531
 
-RT @TraderDusty: Lock in time
+## 2026-12-26 03:59 UTC · ответ
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 714  
-https://x.com/rektdiomedes/status/2136295420108378277
+@SecondSetMaze Lol ha... thank you my friend - appreciate that tremendously 🙏
 
-## 2026-12-25 02:58 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
+https://x.com/rektdiomedes/status/2136673266911875409
 
-@TraderDusty Lol fr
+## 2026-12-26 04:00 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/rektdiomedes/status/2136295445433589880
+@schizoxbt Hopefully we bounce back soon brother 🤝
 
-## 2026-12-25 02:59 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 41  
+https://x.com/rektdiomedes/status/2136673504082964933
 
-@lzminsky Think you're right man...
+## 2026-12-26 04:01 UTC · ответ
 
-People forget that all the ways things have been organized these last couple hundred years are just one of many, many iterations throughout history :)
+@thisgatekey 🙏
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
+https://x.com/rektdiomedes/status/2136673774011658364
+
+## 2026-12-26 04:03 UTC · ответ
+
+@cakecharts_ Ha... thank you Cake - appreciate you tremendously my bro 💪🙏
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 35  
+https://x.com/rektdiomedes/status/2136674290754085305
+
+## 2026-12-26 04:09 UTC · ответ
+
+@defilaunch 🙏
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 8  
+https://x.com/rektdiomedes/status/2136675784312160680
+
+## 2026-12-26 04:12 UTC · ответ
+
+@Truunik Amen brother :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 32  
+https://x.com/rektdiomedes/status/2136676600242639082
+
+## 2026-12-26 04:33 UTC · ответ
+
+@thisgatekey 🤝
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 26  
+https://x.com/rektdiomedes/status/2136681851020546150
+
+## 2026-12-26 04:34 UTC · ответ
+
+@0xbags Merry Christmas Bags 💪🎄
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 53  
+https://x.com/rektdiomedes/status/2136682050870768089
+
+## 2026-12-26 04:36 UTC · ответ
+
+@Route2FI Here's to a big 2027 my friend 💪🎄
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 128  
+https://x.com/rektdiomedes/status/2136682460029337826
+
+## 2026-12-26 04:36 UTC · репост
+
+RT @Route2FI: Merry Christmas to all my followers and friends!
+
+Hope you're closing the charts for a bit, eating good food, and spending ti…
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 494  
+https://x.com/rektdiomedes/status/2136682479725736114
+
+## 2026-12-26 04:37 UTC · ответ
+
+@SatoshiNakarino Congrats man!
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
+https://x.com/rektdiomedes/status/2136682701168267346
+
+## 2026-12-26 04:37 UTC · ответ
+
+@NPC_68 @metricxyz Lezgo 🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 36  
+https://x.com/rektdiomedes/status/2136682871452778644
+
+## 2026-12-26 04:38 UTC · ответ
+
+@thegreatdane269 :)
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 35  
+https://x.com/rektdiomedes/status/2136683083076382905
+
+## 2026-12-26 04:38 UTC · ответ
+
+@Usoppu Wholesome brother 🤝
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 50  
+https://x.com/rektdiomedes/status/2136683166232711187
+
+## 2026-12-26 04:43 UTC · ответ
+
+@Eli5defi Appreciata ya Eli here's to a big 2027 man 💪🤝
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 70  
+https://x.com/rektdiomedes/status/2136684392894673405
+
+## 2026-12-26 04:50 UTC · ответ
+
+@lzminsky Great list 🤝
+
+I distinctly remember geeking out on Downfall (Der Untergang) and Ned Kelly with my dad back in the day:) https://t.co/fYcQM6qtGp
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 82  
+https://x.com/rektdiomedes/status/2136686048021504152
+
+## 2026-12-26 04:52 UTC · ответ
+
+@palis Very wholesome Palis 🤝
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 81  
+https://x.com/rektdiomedes/status/2136686543956037649
+
+## 2026-12-26 04:52 UTC · репост
+
+RT @palis: Merry Christmas🎄 https://t.co/b7EwDEkBoe
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 691  
+https://x.com/rektdiomedes/status/2136686575266463973
+
+## 2026-12-26 04:54 UTC · ответ
+
+@crypto_condom Looks like Alexander surveying the conquest at Gaugamela :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 154  
+https://x.com/rektdiomedes/status/2136686975289807311
+
+## 2026-12-26 04:55 UTC · ответ
+
+@Only1temmy Well said. I always do my 'year in review' and 'goals for new year' as well 🤝
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 52  
-https://x.com/rektdiomedes/status/2136295861017854194
+https://x.com/rektdiomedes/status/2136687354421325955
 
-## 2026-12-25 03:00 UTC · ответ
+## 2026-12-26 04:56 UTC · ответ
 
-@345marcel One of the things I like doing for delts is just grabbing super light weights and doing full 360 circles with my arms...
+@jconnorholliman Wholesome 🤝
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 103  
-https://x.com/rektdiomedes/status/2136296038915018789
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
+https://x.com/rektdiomedes/status/2136687460264591707
 
-## 2026-12-25 03:02 UTC · ответ
+## 2026-12-26 04:56 UTC · ответ
 
-@thelearningpill @MetaMask @phantom @Rabby_io Just need them to do some airdrops now :)
+@ideacasino Based 🤝
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
-https://x.com/rektdiomedes/status/2136296500292731023
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
+https://x.com/rektdiomedes/status/2136687645074039016
 
-## 2026-12-25 03:05 UTC · ответ
+## 2026-12-26 04:57 UTC · ответ
 
-@TJ_Bongiorno Lol
+@thedefivillain Merry Christmas Vik 💪🎄
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 53  
-https://x.com/rektdiomedes/status/2136297267326034387
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 88  
+https://x.com/rektdiomedes/status/2136687766557864157
 
-## 2026-12-25 03:05 UTC · репост
+## 2026-12-26 05:01 UTC · ответ
 
-RT @smyyguy: The bull case for crypto always requires enormous pain 
+@0xDrVV @hooeem We like the hooeem 💪
 
-dollar debasement -&gt; bitcoin goes up
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 26  
+https://x.com/rektdiomedes/status/2136688949339078710
 
-financial infra compromised -&gt;…
+## 2026-12-26 05:08 UTC · ответ
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 726  
-https://x.com/rektdiomedes/status/2136297340814389374
+@BackTheBunny Issa okay bro sometimes we ascend (straight across the Hajnal line - might as well be Samoan - good lord) 🤝 https://t.co/EZtZhgZz0t
 
-## 2026-12-25 03:05 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 81  
+https://x.com/rektdiomedes/status/2136690675454525590
 
-@smyyguy Well said 🤝
+## 2026-12-26 05:11 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 56  
-https://x.com/rektdiomedes/status/2136297373748052199
+@bowtied_nerd Issa wise man 🤝
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 22  
+https://x.com/rektdiomedes/status/2136691428655063496
+
+## 2026-12-26 05:12 UTC · ответ
+
+@Rightsideonly Merry Christmas RightSide :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 24  
+https://x.com/rektdiomedes/status/2136691701603557769
+
+## 2026-12-26 05:13 UTC · ответ
+
+@BackTheBunny Boiled peanuts man... see em everywhere now :)
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 76  
+https://x.com/rektdiomedes/status/2136691959595151486
+
+## 2026-12-26 05:14 UTC · ответ
+
+@andyyy Merry Christmas man - has been a blast seeing all of ya'll's success this year 💪🎄
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
+https://x.com/rektdiomedes/status/2136692184304975932
+
+## 2026-12-26 05:15 UTC · ответ
+
+@retardsgonnawin Merry Christmas RGW :) https://t.co/yY0yhjaupA
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 29  
+https://x.com/rektdiomedes/status/2136692439364890894
+
+## 2026-12-26 05:21 UTC · ответ
+
+@blknoiz06 "But they were all of them, deceived...
+
+For the dark lord in secret forged another ring...." https://t.co/vKU9hJcXMr
+
+❤ 7 · 🔁 0 · 💬 0 · цитат 0 · просмотров 198  
+https://x.com/rektdiomedes/status/2136693943605907949
+
+## 2026-12-26 05:24 UTC · ответ
+
+@SCHIZO_FREQ Can never have enough dried fruit man 🤝 https://t.co/JMq11bQS2F
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 66  
+https://x.com/rektdiomedes/status/2136694700203819255
+
+## 2026-12-26 05:27 UTC · ответ
+
+@TheRealm0m0 @wassie @inversebrah 🤝 https://t.co/cfxprtKEIU
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4  
+https://x.com/rektdiomedes/status/2136695458294866431
+
+## 2026-12-26 05:28 UTC · ответ
+
+@mbaril010 Merry Christmas brother :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
+https://x.com/rektdiomedes/status/2136695636200460655
+
+## 2026-12-26 05:30 UTC · ответ
+
+@joeybeastmarket Lol
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 39  
+https://x.com/rektdiomedes/status/2136696048865493392
+
+## 2026-12-26 05:32 UTC · ответ
+
+@y2kappa I had my prepper game down to a science a few years ago- was ready to absolutely thrive and go on my post-apocalyptic warlord arc- 
+
+But then I moved across the country and have been slacking on it since then... gotta lock in 💪
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 64  
+https://x.com/rektdiomedes/status/2136696729856860352
+
+## 2026-12-26 05:34 UTC · ответ
+
+@celestineia Merry Christmas :) https://t.co/5YP87KstDe
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
+https://x.com/rektdiomedes/status/2136697078764163180
+
+## 2026-12-26 05:36 UTC · ответ
+
+@FX100Perp 💪🎄
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
+https://x.com/rektdiomedes/status/2136697609482035317
+
+## 2026-12-26 05:38 UTC · ответ
+
+@aladdindao 💪🎄
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 23  
+https://x.com/rektdiomedes/status/2136698028186886408
+
+## 2026-12-26 05:38 UTC · ответ
+
+@BowTiedFighter Dude I saw that earlier... is badass :)
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 29  
+https://x.com/rektdiomedes/status/2136698149771391219
