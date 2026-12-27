@@ -1,92 +1,81 @@
-# Ежедневный дайджест крипто-X — 2026-12-26
+# Ежедневный дайджест крипто-X — 2026-12-27
 
-**Статистика (окно 2026-12-25 07:31 UTC — 2026-12-26 07:31 UTC):** проанализировано **44 из 44** аккаунтов (с постами — **31**, без постов — **13**), всего собрано **512** постов (79 оригинальных, 35 цитат, 318 ответов, 80 репостов), в среднем **11,64** поста на проанализированный аккаунт (**16,52** на активный аккаунт).
+**Статистика (окно 2026-12-26 07:30 UTC — 2026-12-27 07:30 UTC):** проанализировано **44 из 44** аккаунтов (с постами — **31**, без постов — **13**), всего собрано **414** постов (52 оригинальных, 37 цитат, 267 ответов, 58 репостов), в среднем **9,41** поста на проанализированный аккаунт (**13,35** на активный аккаунт).
 
 ## 1. Общие темы дня
 
-- **Взлом корпоративных средств Coinbase (~$85,6 млн) и волна рождественских кибератак**
-  - [@lookonchain](https://x.com/lookonchain/status/2136402157163397363) сначала зафиксировал вывод $53,75M `$USDC` с Coinbase и покупку 33 874 `$ETH`, затем расширил оценку до 40 кошельков и >$86M ([пост](https://x.com/lookonchain/status/2136407750443966845)), а после официального подтверждения Coinbase уточнил: через эксплойт платформы похищены корпоративные средства (~$85,6M, клиентские средства не затронуты), конвертированные в 42 454 `$ETH` ($67,18M) и 18,68M `$DAI` ([пост](https://x.com/lookonchain/status/2136456151743267327)). О выводе через CoW Protocol также сообщал [@DegenerateNews](https://x.com/DegenerateNews/status/2136414256803258612) (а ранее о задержках переводов Solana на Coinbase — [пост](https://x.com/DegenerateNews/status/2136402311240995282)) и [@AshCrypto](https://x.com/AshCrypto/status/2136442701059064233).
-  - На том же фоне вышли сообщения и о других инцидентах безопасности: Lido превентивно выводит всех валидаторов LaunchNodes `$ETH` после компрометации инфраструктуры (признаков компрометации ключей валидаторов нет — [@DegenerateNews](https://x.com/DegenerateNews/status/2136480890607767759)); XRPL-проект Evernode планирует закрытие после кражи 2,68 млн `$EVR` ([@CryptoWendyO](https://x.com/CryptoWendyO/status/2136462087786250291)); утечка данных у `@WalletConnect` ([@CryptoWendyO](https://x.com/CryptoWendyO/status/2136492176595112389)); взлом нескольких банков в Камбодже с хищением клиентских средств, подтверждённый главой ЦБ страны ([@0xSammy](https://x.com/0xSammy/status/2136374289347838287)).
-  - **Различие взглядов:** [@hosseeb](https://x.com/hosseeb/status/2136492464659952011) поблагодарил специалистов по кибербезопасности и white hats, работающих в рождественское утро, назвав 2026 год самым тяжёлым в истории по масштабу кибератак; [@blknoiz06](https://x.com/blknoiz06/status/2136707556357587323) согласился с тезисом, что ИИ особенно силён во взломе сложных систем. [@CryptoWendyO](https://x.com/CryptoWendyO/status/2136643164345901351) раскритиковала тех, кто боится взлома Bitcoin, но хранит сбережения на биржах, неспособных защитить даже собственные деньги. [@frankdegods](https://x.com/frankdegods/status/2136482611078062189) усомнился в бизнес-модели Coinbase на фоне Hyperliquid с 11 сотрудниками, указав на байбэки у Binance и Hyperliquid против продаж акций `$COIN` Брайаном Армстронгом ([ответ](https://x.com/frankdegods/status/2136496280746528783)) и сравнив потери с резервами (~1% у Coinbase против ~2,58% у Binance — [ответ](https://x.com/frankdegods/status/2136498650368942361)); на контраргумент о фиатных он/офф-рампах для Hyperliquid обратил внимание [@inversebrah](https://x.com/inversebrah/status/2136632303938121856).
-
-- **Рождественское ралли (`$BTC` пробил $50 000, `$ETH` к $1 600) и спор о дне рынка и 2027 годе**
-  - [@AshCrypto](https://x.com/AshCrypto/status/2136378856131231766) отметил приток $60 млрд в капитализацию крипторынка за 12 часов, пробой `$BTC` выше $50 000 ([пост](https://x.com/AshCrypto/status/2136387494568739097)), «зелёное Рождество» ([пост](https://x.com/AshCrypto/status/2136585716364714408)) и падение стоимости газа в Ethereum до $0,002 ([пост](https://x.com/AshCrypto/status/2136717034616701208)). [@CryptoWendyO](https://x.com/CryptoWendyO/status/2136625877442347178) также отметила $50K на Рождество, пошутив, что альтсезона не будет ([пост](https://x.com/CryptoWendyO/status/2136588463525019865)).
-  - По данным [@CryptoInsightsX](https://x.com/CryptoInsightsX/status/2136687710303830097), к утру 26 декабря `$BTC` торгуется около $49K в зоне Extreme Fear, а за 24 часа ликвидировано 54 013 трейдеров на $306,15M (58,1% — шорты). Спотовые Bitcoin-ETF за 25 декабря показали чистый приток +2 187 `$BTC` (+$108,77M, при недельном оттоке -$86,14M), Ethereum-ETF — +20 `$ETH` ([@lookonchain](https://x.com/lookonchain/status/2136467748725395531)).
-  - **Различие взглядов:** [@MustStopMurad](https://x.com/MustStopMurad/status/2136516201433932006) считает текущую фазу цикла лучшей точкой для покупок, а убеждённость сейчас — разницей между 3x и 1000x в следующем буллране ([пост](https://x.com/MustStopMurad/status/2136443312710246652)); [@Theunipcs](https://x.com/theunipcs/status/2136513508820840945) уверен, что многие пожалеют, что не купили больше крипты на этих уровнях; [@AshCrypto](https://x.com/AshCrypto/status/2136557698523046353) выделил DeFi, AI, RWA и инфраструктуру как ключевые направления на 2027 год. Напротив, [@frankdegods](https://x.com/frankdegods/status/2136461213236445513) скептически отнёсся к покупкам на $49 997 сразу после взлома Coinbase, сомневается в немедленном пробое вверх ([ответ](https://x.com/frankdegods/status/2136462669133811872)), советует «заработать $1M после налогов и выйти» ([пост](https://x.com/frankdegods/status/2136593906825326662)) и вкладываться в долгосрочный навык и бренд, а не только в трейдинг ([пост](https://x.com/frankdegods/status/2136629111007199415)); [@blknoiz06](https://x.com/blknoiz06/status/2136628509015462064) возразил, что в эпоху наступающих роботов нужно «логарифмическое богатство».
-
-- **ИИ, AGI и экономика ближайших лет (бигтех, безопасность ИИ, маркетинг)**
-  - [@QwQiao](https://x.com/QwQiao/status/2136451151948374401) разобрал бычьи и медвежьи сценарии для топ-8 компаний S&P 500 в условиях AGI (Apple, Microsoft, Nvidia, Amazon, Broadcom, Alphabet, Meta, Tesla): сейчас держит больше половины из них из-за оценки, но готов переложиться в индекс S&P 500 при возврате к средним мультипликаторам из-за огромной неопределённости (в ответе добавил, что S&P выигрывает у Nasdaq за счёт экспозиции к энергетике и фарме — [ответ](https://x.com/QwQiao/status/2136452930765295936)).
-  - [@0xSammy](https://x.com/0xSammy/status/2136372047416533119) рекомендовал прочитать независимую оценку Anthropic от METR (от 22 декабря 2026), указав на главный риск: человечество всё больше полагается на ИИ для проверки надёжности других ИИ, и компрометация самого механизма надзора крайне опасна.
-  - [@frankdegods](https://x.com/frankdegods/status/2136589606393200685) назвал маркетинг главным навыком на ближайшие 10 лет (репостнул [@NotChaseColeman](https://x.com/NotChaseColeman/status/2136599231393882507)); [@blknoiz06](https://x.com/blknoiz06/status/2136656322011504669) не согласился с прогнозом, что агенты и роботы полностью поглотят цифровую и физическую работу; [@toly](https://x.com/toly/status/2136431897026994572) иронизировал над кодом от Opus 5.6 и поинтересовался, кто строит «автозавод» для быстрого производства хардверных идей ([пост](https://x.com/toly/status/2136466147000439225)).
+- **Итоги 2026 и прогнозы на 2027.** [@hosseeb](https://x.com/hosseeb/status/2136989995714109455) подробно разобрал свои прогнозы на 2026: 21 ✅ / 7 ❌ / 4 ❓. Попал: доля perp DEX консолидировалась (дневной объём 45/19/13 при хвосте 23%), equity perps выросли до >20% объёма DeFi-перпов, RFQ обогнал CLOB/AMM, prediction markets взлетели, а Polymarket обогнал конкурентов. Промахнулся: BTC > $150K к концу года, Clarity Act не принят, предложение стейблкоинов сократилось на ~8% вместо роста на ~60%, а общий объём взломов не снизился. Обещает скоро опубликовать прогнозы на 2027. [@toly](https://x.com/toly/status/2137050549442969838) ответил коротким списком на 2027: ФРС не развернётся, QC и термоядерный синтез «так же недостижимы», 10k гуманоидных роботов будут отгружены. Он выдал на 2027 короткий скептический список, а Хасиб подсчитал результаты подробно, по пунктам.
+- **Pump.fun как «социальный граф» трейдинга.** [@a1lon9](https://x.com/a1lon9/status/2136855311344447808) заявил, что торговые интерфейсы Pumpfun достигли 40% доли объёма по всем сетям, и объявил ещё $250k в день к пулу Callout Rewards на 400k/день для X Layer ([пост](https://x.com/a1lon9/status/2136913853426344398); по его словам, это [в 100+ раз больше](https://x.com/a1lon9/status/2136914175272386982) вчерашней выплаты). [@bon_g](https://x.com/bon_g/status/2136829799276445934) указывает, что Starknet, Ink и X Layer торговались на Pumpfun раньше всех. Вчера [@JamesWynnReal](https://x.com/JamesWynnReal/status/2136799084899893290) анонсировал «major drop» на PumpFun, затем опубликовал CA [stealth-запуска](https://x.com/JamesWynnReal/status/2136800917601321414) и [свой реферальный код](https://x.com/JamesWynnReal/status/2136799604989436400). Он также [поздравил](https://x.com/JamesWynnReal/status/2136808939786506496) @theunipcs с 1 млн подписчиков в приложении FOMO. Среди репостов [@blknoiz06](https://x.com/blknoiz06/status/2136948913026556109) — тезис о докупке $PUMP.
+- **Приватные рынки и pre-IPO перпы.** [@blknoiz06](https://x.com/blknoiz06/status/2136911553085473218) считает доступ к private markets через крипту одним из важнейших прорывов для ритейла: все «пропустили» ценообразование Anthropic. Он [согласился](https://x.com/blknoiz06/status/2136914438955716754), что private market exposure — следующая вертикаль роста на 1000x, и [репостнул](https://x.com/blknoiz06/status/2136912730225361338) запуск перпа на Anduril у tradexyz. В ответах он [объясняет](https://x.com/blknoiz06/status/2136974956923924820), что на 1x плечо ликвидации нет. Ещё он [согласился](https://x.com/blknoiz06/status/2136731175419056593) с тезисом, что AI-трейд в 2027 зависит от SpaceX и её 10 GW вычислений.
+- **AI, Claude/Opus и безопасность кода.** [@toly](https://x.com/toly/status/2136929740892307580) иронизирует над Bounty 17 (все admin- и upgrade-ключи сожжены): «не прочитал ни строчки кода, а взломать невозможно». Он призывает проверять фарм-протоколы (reBase, рост TVL в 4,5x) через Claude: «assume dprk, сверь доказательства с заявлениями, проверь воспроизводимость бинарников» ([пост](https://x.com/toly/status/2137048310217429163), [ещё](https://x.com/toly/status/2136995321330974779)). [@arthur0x](https://x.com/arthur0x/status/2136804744077468055) напротив, предупреждает: техно-оптимисты недооценивают сложность глобальной цепочки поставок полупроводников, а «бычьи рынки обычно заканчиваются на пике оптимизма». [@zeuuss_01](https://x.com/zeuuss_01/status/2136962527313777046) делится воркфлоу на Claude Opus для «history shorts».
+- **Волна кибератак и приватность.** [@AshCrypto](https://x.com/AshCrypto/status/2136817148429316303) пишет: с 1 ноября атаки или утечки зафиксировали минимум 61 банк в 14 странах. [@CryptoWendyO](https://x.com/CryptoWendyO/status/2136861660866617818) на фоне атаки на Rogers говорит, что нарратив приватности скоро станет важным. [@DegenerateNews](https://x.com/DegenerateNews/status/2136796718385516626) сообщает, что Antarctic Wallet подтвердил взлом и обещает полную компенсацию из резервов.
+- **Ностальгия и «смерть CT».** [@CryptoWendyO](https://x.com/CryptoWendyO/status/2136963769578484197): «Crypto Twitter мёртв». Позже она [уточнила](https://x.com/CryptoWendyO/status/2136994225044726000), что CT жив, но уже не тот. [@Route2FI](https://x.com/Route2FI/status/2136813580003484077) пишет, что раньше аирдропы давались проще, а теперь нужен объём на миллионы. Вирусные посты [@AshCrypto](https://x.com/AshCrypto/status/2136942114177171837) («потратил 9 лет жизни на это») и [о 9-5](https://x.com/AshCrypto/status/2136900217358209368) собрали ~2k и ~1,1k лайков.
 
 ## 2. Горячие темы
 
-- **Взлом корпоративных средств Coinbase (~$85,6M):** главный инфоповод дня — 1 831 лайк и 121,9 тыс. просмотров у [@AshCrypto](https://x.com/AshCrypto/status/2136442701059064233), 141 тыс. просмотров у ончейн-разбора [@lookonchain](https://x.com/lookonchain/status/2136407750443966845) и подтверждение эксплойта ([пост](https://x.com/lookonchain/status/2136456151743267327)).
-- **Пробой `$BTC` выше $50 000:** самый популярный пост суток — 3 030 лайков и 110,7 тыс. просмотров у [@AshCrypto](https://x.com/AshCrypto/status/2136387494568739097) (плюс 2 019 лайков у «Green Christmas» — [пост](https://x.com/AshCrypto/status/2136585716364714408)).
-- **Крупные сделки китов в `$SOL`, `$BTC` и `$ETH`:**
-  - Кайл Самани (`@KyleSamani`) продал ещё 170 489 `$SOL` ($10,4M); менее чем за месяц его продажи достигли 1,73 млн `$SOL` ($108M) ([@lookonchain](https://x.com/lookonchain/status/2136642713655332953)).
-  - Крупный кит продолжает ротацию `$BTC` → `$ETH`: с 24 ноября он обменял 5 105 `$BTC` ($255M) на 164 145 `$ETH` ($261M), из которых 121 892 `$ETH` ($193M) уже отправлено в стейкинг ([@lookonchain](https://x.com/lookonchain/status/2136646927022506045)).
-  - Капитуляция кита `bc1pjc`: купив 4 месяца назад 1 200 `$BTC` ($75,09M) по $62 576 и не зафиксировав >$28M прибыли на пике, он завёл все 1 200 `$BTC` ($56,46M) на Binance с убытком более $18M ([@lookonchain](https://x.com/lookonchain/status/2136696684998750370)).
-  - Кит `0xBE42`, ранее продавший 16 700 `$ETH` по $1 852, откупил обратно 18 367 `$ETH` на $30M по $1 633 ([@lookonchain](https://x.com/lookonchain/status/2136447647838011744)); другой кит зафиксировал $698K прибыли на продаже 11 991 `$ETH` по $1 574 ([@lookonchain](https://x.com/lookonchain/status/2136638806149505025)).
-- **Листинги приватных перпов на Hyperliquid (`trade[xyz]`):** запущены перпы с изолированным плечом до 5x на `$STRIPE`, `$RAMP`, `$KALSHI` ([@DegenerateNews](https://x.com/DegenerateNews/status/2136520099960136000)) и на приватную капитализацию Polymarket (`$POLY`, привязана к оценке Blockratize Inc.) ([@DegenerateNews](https://x.com/DegenerateNews/status/2136530148006756678)).
-- **1 млн подписчиков `@Theunipcs` на Fomo и активность вокруг `$USELESS`:** [@Theunipcs](https://x.com/theunipcs/status/2136474133517001181) преодолел отметку в 1 млн подписчиков в приложении Fomo за 6 месяцев (1 436 лайков, 122,3 тыс. просмотров), запустил раздачу подарков ([пост](https://x.com/theunipcs/status/2136511335018233951)) и заявил, что `$USELESS` (`solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk`) стал самым торгуемым мемкоином на Coinbase за 24ч, обогнав `$DOGE` и `$PEPE` ([пост](https://x.com/theunipcs/status/2136514920980029726), [ответ](https://x.com/theunipcs/status/2136596253446447113)).
-- **Крупная NFT-сделка:** коллекционер Адам Вейцман купил Ape CryptoPunk #5217 через OTC-деск Yuga Grails за нераскрытую сумму; в июле 2021 года он продавался за 2 250 `$ETH` ([@DegenerateNews](https://x.com/DegenerateNews/status/2136536126051553403)).
-- **Предупреждение о фейках в Telegram:** [@frankdegods](https://x.com/frankdegods/status/2136452996578083185) предупредил о мошенниках, которые вписывают чужие юзернеймы в поле Bio (64,5 тыс. просмотров).
+- **Lido / Launchnodes:** по данным [@DegenerateNews](https://x.com/DegenerateNews/status/2136889292865892751), 1 144 валидатора с 259 596 ETH ($409M) выходят после компрометации инфраструктуры оператора Launchnodes. 182 897 ETH офлайн, оценочный ущерб ~421 ETH.
+- **Antarctic Wallet взломан** ([@DegenerateNews](https://x.com/DegenerateNews/status/2136796718385516626)). Кошелёк почти 4 часа называл сбой «технической ошибкой», а затем признал взлом и выключил серверы.
+- **Кит меняет BTC на ETH:** [@lookonchain](https://x.com/lookonchain/status/2137049366624088163) пишет, что с 24 ноября кит обменял 5 951 BTC ($292,7M) на 190 482 ETH ($300,4M), из них 158 995 ETH застейканы. Ранее [@AshCrypto](https://x.com/AshCrypto/status/2136771252769427830) писал о $250M BTC → $255M ETH за 30 дней (1,4k лайков).
+- **Kyle Samani продаёт SOL:** по данным [@lookonchain](https://x.com/lookonchain/status/2137043684621492641), он продал ещё 180 509 SOL ($10,86M), а меньше чем за месяц — 1,91M SOL ($118,8M).
+- **BTC ниже «радуги»:** [@DegenerateNews](https://x.com/DegenerateNews/status/2136985396072386866) пишет, что BTC 50 дней подряд держится ниже нижней полосы «Bitcoin is dead» оригинальной Rainbow Chart.
+- **TON обогнал Ethereum** и вышел на 3-е место по дневной выручке приложений 25 декабря, 99,8% выручки дал Fragment ([@DegenerateNews](https://x.com/DegenerateNews/status/2136874907762053604)).
+- **Дебаты о шортах:** [@frankdegods](https://x.com/frankdegods/status/2136829223193161757) пишет, что шорт ничем не отличается от лонга: это выражение взгляда капиталом (375 лайков; [репосты в поддержку](https://x.com/frankdegods/status/2136826647160746002)).
+- **Murad и SPX6900:** [@MustStopMurad](https://x.com/MustStopMurad/status/2136867912027971614) — «кто в крипте и знает, куда смотреть, лучше всех готов к будущему». Он считает, что [активы «эмпатии»](https://x.com/MustStopMurad/status/2136812085132562437) создадут миллиардеров. Ещё анонсирует Spaces «Road to $69 trillion» [27 декабря в 19:00 UTC](https://x.com/MustStopMurad/status/2136921462682632343).
 
 ## 3. Интересное
 
-- **Pump.fun лидирует на Ink и забирает долю в рынках предсказаний:** [@a1lon9](https://x.com/a1lon9/status/2136435571778089220) сообщил, что Pump.fun стал приложением №1 по объёму в сети Ink (действует 14x буст Callout Rewards), а 18% всего объёма на рынке предсказаний Polymarket по бою Джейка Пола и Седрика Думбе пришло через приложение Pump.fun — спустя чуть больше месяца после запуска функции ([пост](https://x.com/a1lon9/status/2136583229154918569), «Big Q1 loading…» — [ответ](https://x.com/a1lon9/status/2136583911190725074)).
-- **Японский стейблкоин `JPYSC` и ончейн-кэрри-трейд:** [@tarunchitra](https://x.com/tarunchitra/status/2136560523013669152) репостнул анонс SBI Holdings о выходе первого в Японии трастового йенового стейблкоина `JPYSC` на публичные блокчейны 6 января 2027 года, а также идею Соты Ватанабэ о заимствовании `JPYSC` под 1,5% на Aave или Morpho ([репост](https://x.com/tarunchitra/status/2136538693326491696)).
-- **Контр-тезис по перп-DEX:** [@dcfgod](https://x.com/dcfgod/status/2136648821488893999) обратил внимание на рост перпов у `@DeriveXYZ` на фоне общего фокуса рынка на том, что Lighter отберёт долю в опционах.
-- **Крипто-необанки как драйвер адопшна:** [@arthur0x](https://x.com/arthur0x/status/2136387887801532480) выделил крипто-необанки и дебетовые карты (`@ether_fi`, `@EthenaPay`), отметив их щедрые бонусы за регистрацию и конкурентоспособность относительно TradFi.
-- **Альткоин-ETF в 2026 году:** `$XRP` и `$SOL` доминируют по притокам в альткоин-ETF; только XRP-ETF привлекли $615 млн чистого притока за год ([@CryptoWendyO](https://x.com/CryptoWendyO/status/2136431769415262396)).
-- **Мемкоины в фокусе:** [@MustStopMurad](https://x.com/MustStopMurad/status/2136566071981461964) продолжает выделять `$SPX6900` как сильнейший мемкоин; [@CryptoInsightsX](https://x.com/CryptoInsightsX/status/2136463274174759033) перечислил трендовые тикеры суток (`$PNUT`, `$WKC`, `$KEKIUS`, `$SIREN`, `$BIRB`, `$DONOR`, `$HELP`); [@JamesWynnReal](https://x.com/JamesWynnReal/status/2136500678554210719) упоминал `$HONKLER` и `Brett` ([пост](https://x.com/JamesWynnReal/status/2136561673301262792)).
-- **Курьёз на Solana:** [@toly](https://x.com/toly/status/2136684473425211888) процитировал эксперимент, в котором 139 255-нейронный коннектом мозга плодовой мушки Drosophila (FlyWire v783, 54,5M синапсов) подключили напрямую к маркет-мейкеру на Solana.
+- **Arthur Hayes собирает альты:** по данным [@lookonchain](https://x.com/lookonchain/status/2137041667328762235), с 8 декабря он купил 75 061 HYPE ($4,52M), 15,5M ENA ($1,6M), 381 430 UNI ($1,46M) и 56 030 VVV ($1,77M). Ещё новый кошелёк [вывел с Bybit 251 326 VVV ($8,36M)](https://x.com/lookonchain/status/2137080929676087425) и застейкал всё. $VVV в двух независимых сигналах за день.
+- **Контраргумент к AI-эйфории** от [@arthur0x](https://x.com/arthur0x/status/2136804744077468055): пик оптимизма — классический сигнал вершины.
+- **Самооценка Хасиба:** самые точные его коллы — equity perps (с ~0% до >20%), RFQ и стейблкоин-карты (Rain назван главным победителем, но рост ~200–300% вместо 1000%) ([пост](https://x.com/hosseeb/status/2136989995714109455)). Также [репост](https://x.com/hosseeb/status/2136859582412767233) тезиса «стейблкоин-карты — это способ, которым потребители принимают стейблкоины».
+- **reBase на Solana:** по цитатам [@toly](https://x.com/toly/status/2137048310217429163), TVL фарма вырос в 4,5x менее чем за 8 часов (509 → 2 289 SOL). Сам Toly советует проверить протокол на admin/upgrade-риски.
+- **@blknoiz06 о трейдерах и AI** ([ответ](https://x.com/blknoiz06/status/2136987483560919449)): в период технологических сдвигов выигрывают те, кто эффективнее распределяет капитал.
+- **Пока анонс без деталей:** [@hosseeb](https://x.com/hosseeb/status/2136989995714109455) обещает прогнозы на 2027 «в ближайшее время».
 
-**Без постов за последние 24 часа (13 аккаунтов):** @tomhschmidt, @lmrankhan, @ZeMariaMacedo, @Fiskantes, @gametheorizing, @choffstein, @rleshner, @hansolar21, @DefiIgnas, @zachxbt, @0xVonGogh, @AltcoinPsycho, @CryptoKaleo.
+**Без постов за окно (13):** @lmrankhan, @pythianism, @ZeMariaMacedo, @gametheorizing, @choffstein, @rleshner, @hansolar21, @DefiIgnas, @CryptoInsightsX, @zachxbt, @0xVonGogh, @Theunipcs, @AltcoinPsycho.
 
-## По аккаунтам (число собранных постов)
-- @hosseeb: 1
-- @tomhschmidt: 0
-- @QwQiao: 6
+## Посты по аккаунтам
+
+- @hosseeb: 3
+- @tomhschmidt: 3
+- @QwQiao: 1
 - @lmrankhan: 0
 - @arthur0x: 3
-- @pythianism: 1
+- @pythianism: 0
 - @ZeMariaMacedo: 0
-- @Fiskantes: 0
+- @Fiskantes: 1
 - @santiagoroel: 2
-- @EvgenyGaevoy: 1
+- @EvgenyGaevoy: 2
 - @gametheorizing: 0
-- @tarunchitra: 5
+- @tarunchitra: 3
 - @choffstein: 0
-- @toly: 17
-- @a1lon9: 14
+- @toly: 25
+- @a1lon9: 23
 - @rleshner: 0
 - @LucaNetz: 1
 - @hansolar21: 0
 - @DefiIgnas: 0
-- @dcfgod: 1
-- @rektdiomedes: 89
-- @Route2FI: 3
-- @0xSammy: 10
-- @zeuuss_01: 13
-- @CryptoInsightsX: 2
-- @andrewtalksdefi: 37
-- @lookonchain: 9
+- @dcfgod: 2
+- @rektdiomedes: 74
+- @Route2FI: 2
+- @0xSammy: 14
+- @zeuuss_01: 1
+- @CryptoInsightsX: 0
+- @andrewtalksdefi: 39
+- @lookonchain: 4
 - @zachxbt: 0
-- @DegenerateNews: 6
-- @blknoiz06: 18
-- @MustStopMurad: 9
-- @Orangie: 8
+- @DegenerateNews: 4
+- @blknoiz06: 24
+- @MustStopMurad: 8
+- @Orangie: 5
 - @0xVonGogh: 0
-- @Theunipcs: 81
-- @NotChaseColeman: 5
-- @JamesWynnReal: 4
+- @Theunipcs: 0
+- @NotChaseColeman: 2
+- @JamesWynnReal: 16
 - @AltcoinPsycho: 0
-- @AshCrypto: 9
-- @frankdegods: 56
-- @CryptoKaleo: 0
-- @inversebrah: 22
-- @CryptoWendyO: 54
-- @playmatejaylene: 14
-- @bon_g: 11
+- @AshCrypto: 5
+- @frankdegods: 9
+- @CryptoKaleo: 1
+- @inversebrah: 21
+- @CryptoWendyO: 47
+- @playmatejaylene: 65
+- @bon_g: 4

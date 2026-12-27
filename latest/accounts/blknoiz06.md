@@ -1,129 +1,193 @@
-# @blknoiz06 — посты за 2026-12-26
+# @blknoiz06 — посты за 2026-12-27
 
-Всего: 18
+Всего: 24
 
-## 2026-12-25 07:37 UTC · пост
+## 2026-12-26 07:49 UTC · цитата
 
-https://t.co/eUnUgHoqnK
+correct https://t.co/OLhObmEZN2
 
-❤ 410 · 🔁 24 · 💬 102 · цитат 7 · просмотров 66841  
-https://x.com/blknoiz06/status/2136365721584341299
+❤ 431 · 🔁 14 · 💬 74 · цитат 0 · просмотров 105448  
+https://x.com/blknoiz06/status/2136731175419056593
 
-## 2026-12-25 09:26 UTC · пост
+## 2026-12-26 17:34 UTC · репост
 
-https://t.co/KEn9ZTeJO7
+RT @Wajahat: I think SpaceX gets to $10T first
 
-❤ 116 · 🔁 9 · 💬 42 · цитат 0 · просмотров 56799  
-https://x.com/blknoiz06/status/2136393252391829644
+1. Owns the compute, and rents it to Anthropic and Google
+2. Is building data centres for o…
 
-## 2026-12-25 09:41 UTC · пост
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 34665  
+https://x.com/blknoiz06/status/2136878221056417932
 
-https://t.co/Es76izOa4B
+## 2026-12-26 17:34 UTC · репост
 
-❤ 98 · 🔁 6 · 💬 33 · цитат 1 · просмотров 55678  
-https://x.com/blknoiz06/status/2136397014245986479
+RT @basicsbyboo: the race to 10T is not one race, it is two completely different games
 
-## 2026-12-25 09:58 UTC · пост
+google, anthropic and spacex need earnings to grow…
 
-https://t.co/L33q9eqfU9
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 37844  
+https://x.com/blknoiz06/status/2136878342590595197
 
-❤ 149 · 🔁 10 · 💬 60 · цитат 2 · просмотров 56770  
-https://x.com/blknoiz06/status/2136401196747461064
+## 2026-12-26 19:46 UTC · цитата
 
-## 2026-12-25 16:19 UTC · репост
+one of the most important developments that crypto uniquely solves for retail traders
 
-RT @loveofthegameX: one day a little version of yourself will wake you up at 5am, which is just 4 hours after you finished deciphering an i…
+everyone was priced out of anthropic price discovery in private markets
 
-❤ 0 · 🔁 180 · 💬 0 · цитат 0 · просмотров 38948  
-https://x.com/blknoiz06/status/2136496943211688274
+there will be many other successful companies over the years that get marked up aggressively in private rounds before https://t.co/JtAew6kgbX
 
-## 2026-12-25 22:39 UTC · репост
+❤ 272 · 🔁 15 · 💬 60 · цитат 3 · просмотров 72250  
+https://x.com/blknoiz06/status/2136911553085473218
 
-RT @memeticsisyphus: Old man still has it https://t.co/qe66JbdG37
+## 2026-12-26 19:47 UTC · пост
 
-❤ 0 · 🔁 925 · 💬 0 · цитат 0 · просмотров 32962  
-https://x.com/blknoiz06/status/2136592684034744351
+what's your favorite science fiction novel
 
-## 2026-12-26 00:44 UTC · пост
+❤ 379 · 🔁 15 · 💬 329 · цитат 12 · просмотров 94347  
+https://x.com/blknoiz06/status/2136911676439928949
 
-wow bills
+## 2026-12-26 19:51 UTC · репост
 
-❤ 236 · 🔁 8 · 💬 88 · цитат 1 · просмотров 44463  
-https://x.com/blknoiz06/status/2136624131688784317
+RT @tradexyz: The Private Market Perpetual for Anduril is now live. https://t.co/coLqh6GwHd
 
-## 2026-12-26 00:44 UTC · ответ
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 35541  
+https://x.com/blknoiz06/status/2136912730225361338
 
-@frankdegods gtfo of what
+## 2026-12-26 19:57 UTC · ответ
 
-❤ 51 · 🔁 0 · 💬 10 · цитат 0 · просмотров 15415  
-https://x.com/blknoiz06/status/2136624186953265328
+@Rhoneus @sershokunin
 
-## 2026-12-26 00:44 UTC · репост
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4941  
+https://x.com/blknoiz06/status/2136914272315642110
 
-RT @frankdegods: when people ask me who best trader in the game is rn i usually just default to @404flipped
+## 2026-12-26 19:57 UTC · цитата
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 24131  
-https://x.com/blknoiz06/status/2136624216560509389
+its definitely one of them https://t.co/qwDoD4NslL
 
-## 2026-12-26 01:01 UTC · ответ
+❤ 185 · 🔁 8 · 💬 65 · цитат 2 · просмотров 57060  
+https://x.com/blknoiz06/status/2136914438955716754
 
-@frankdegods we need logwealth brother the robots are coming!!
+## 2026-12-26 20:34 UTC · репост
 
-❤ 24 · 🔁 0 · 💬 9 · цитат 1 · просмотров 6117  
-https://x.com/blknoiz06/status/2136628509015462064
+RT @Crypto_Chase: The trader is still the edge. I’m giga bullish AI, but AI cannot recreate the “gut feel” of a discretionary trader. 
 
-## 2026-12-26 01:21 UTC · пост
+Fee…
 
-first to hit 10T
+❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 34153  
+https://x.com/blknoiz06/status/2136923650192257363
 
-❤ 215 · 🔁 10 · 💬 187 · цитат 9 · просмотров 67904  
-https://x.com/blknoiz06/status/2136633582567198842
+## 2026-12-26 20:56 UTC · ответ
 
-## 2026-12-26 01:22 UTC · ответ
+@notwashed think the best advice is to figure out how to strengthen your existing skillset with ai, same way that we use internet today we will use agents to do work more efficiently, in every industry
 
-@deepvaluedude hmm
+❤ 20 · 🔁 2 · 💬 2 · цитат 0 · просмотров 5147  
+https://x.com/blknoiz06/status/2136929082306597255
 
-❤ 7 · 🔁 0 · 💬 3 · цитат 0 · просмотров 4217  
-https://x.com/blknoiz06/status/2136633764054732977
+## 2026-12-26 21:01 UTC · ответ
 
-## 2026-12-26 01:25 UTC · ответ
+@functi0nZer0 🩵
 
-@nikitabier discussed simulation theory with my fam today
+❤ 29 · 🔁 0 · 💬 14 · цитат 0 · просмотров 6198  
+https://x.com/blknoiz06/status/2136930540687093950
 
-❤ 31 · 🔁 0 · 💬 8 · цитат 0 · просмотров 6374  
-https://x.com/blknoiz06/status/2136634496384393506
+## 2026-12-26 22:14 UTC · репост
 
-## 2026-12-26 01:30 UTC · репост
+RT @beracap: I have doubled down on my $Pump position here.
 
-RT @teortaxesTex: @__mike91 I don't care what you use, the epistemology here is just subhuman. Your personal demand is not a reliable proxy…
+Reason being Alon and Co pushing pump too hard. Today my TL is 99% $Pump and t…
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 27021  
-https://x.com/blknoiz06/status/2136635774791508374
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 29643  
+https://x.com/blknoiz06/status/2136948913026556109
 
-## 2026-12-26 01:34 UTC · ответ
+## 2026-12-26 22:17 UTC · репост
 
-@remp0x real &amp; true
+RT @initwithcarl: No other app gives its users this much opportunity.
+The Pumpfun app:
+– ONLY app supporting these chains
+– ONLY app runnin…
 
-❤ 70 · 🔁 12 · 💬 20 · цитат 2 · просмотров 6058  
-https://x.com/blknoiz06/status/2136636762298736882
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 31942  
+https://x.com/blknoiz06/status/2136949473859256360
 
-## 2026-12-26 01:42 UTC · ответ
+## 2026-12-26 22:46 UTC · цитата
 
-@ShaMufasa timeframe?
+lmao bro aint no way https://t.co/mYGjuatOOj
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 1 · просмотров 4069  
-https://x.com/blknoiz06/status/2136638676373569551
+❤ 125 · 🔁 5 · 💬 54 · цитат 3 · просмотров 55760  
+https://x.com/blknoiz06/status/2136956801102889026
 
-## 2026-12-26 02:52 UTC · цитата
+## 2026-12-26 22:52 UTC · репост
 
-@frankdegods i disagree https://t.co/Gnx8FzByJ4
+RT @palis: SpaceX and Google win closed-model long term 
 
-❤ 22 · 🔁 0 · 💬 8 · цитат 0 · просмотров 6750  
-https://x.com/blknoiz06/status/2136656322011504669
+It’s going to mirror TikTok vs Instagram Reels, where TikTok utterly dominated by…
 
-## 2026-12-26 06:15 UTC · ответ
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 30026  
+https://x.com/blknoiz06/status/2136958285089583124
 
-@mert agree
+## 2026-12-26 22:56 UTC · репост
 
-❤ 16 · 🔁 1 · 💬 6 · цитат 0 · просмотров 3382  
-https://x.com/blknoiz06/status/2136707556357587323
+RT @based16z: @willdepue Feed hard to read unbiased these days tbh I made my shit 100% NFL yesterday on accident
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 31072  
+https://x.com/blknoiz06/status/2136959442159800584
+
+## 2026-12-26 22:57 UTC · ответ
+
+@based16z @willdepue yea the algo is so aggro
+
+❤ 32 · 🔁 0 · 💬 7 · цитат 0 · просмотров 6592  
+https://x.com/blknoiz06/status/2136959538288889873
+
+## 2026-12-26 23:58 UTC · ответ
+
+@degennQuant you cant get liquidated on 1x leverage, everyone conflates perps with overleveraged positions when you can very easily overcollaterize positions
+
+❤ 46 · 🔁 1 · 💬 12 · цитат 1 · просмотров 11035  
+https://x.com/blknoiz06/status/2136974956923924820
+
+## 2026-12-27 00:48 UTC · ответ
+
+its not necessarily that ai wont take the job of a trader, it is the understanding that when a capitalist society goes through large technological changes the people who allocate capital most efficiently are so far ahead of everyone else, some ppl bought csco in 2000 and some ppl bought amazon, during every major shift certain ppl make generational wealth
+
+ai makes this even more important because there are entire industries being disrupted, there are already some stocks that are down -80/90% since chatgpt launched (for ex. chegg down 98%) everyone will have to allocate capital in a society that still uses dollars, & even if everyone is using the best public model and asking it for the same investing advice, being able to allocate earlier or heavier than your average person puts you very far ahead
+
+so saying ai cant take the job of a trader is the wrong framing, its just that capital allocation becomes much more important for everyone
+
+❤ 67 · 🔁 3 · 💬 11 · цитат 0 · просмотров 8287  
+https://x.com/blknoiz06/status/2136987483560919449
+
+## 2026-12-27 00:50 UTC · ответ
+
+@AlwaysBeThinkin @frankdegods facts
+
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3890  
+https://x.com/blknoiz06/status/2136988017009053982
+
+## 2026-12-27 01:57 UTC · репост
+
+RT @jeffihaza: 2027 trend: Dinner w the fellas. I’m talkin groups of 3-5 guys in their 30s, usually in a group chat, going out to nice rest…
+
+❤ 0 · 🔁 105 · 💬 0 · цитат 0 · просмотров 26441  
+https://x.com/blknoiz06/status/2137004944523976927
+
+## 2026-12-27 02:05 UTC · ответ
+
+@PajeetDavidson @degennQuant no, with enough volume funding will not be as aggro, also it depends entirely on the asset &amp; what market prices it at, there are some pre ipo perps where longs will get paid and some where shorts will get paid, anthropic for example was and still is negative funding paying longs
+
+❤ 8 · 🔁 1 · 💬 8 · цитат 0 · просмотров 3863  
+https://x.com/blknoiz06/status/2137006960205578662
+
+## 2026-12-27 07:17 UTC · пост
+
+niggas said claude code is like the big bang for robots
+
+❤ 72 · 🔁 5 · 💬 42 · цитат 2 · просмотров 19931  
+https://x.com/blknoiz06/status/2137085423579205979
+
+## 2026-12-27 07:19 UTC · цитата
+
+thanks https://t.co/sWjVp760eK
+
+❤ 53 · 🔁 1 · 💬 27 · цитат 1 · просмотров 19054  
+https://x.com/blknoiz06/status/2137086066838364647

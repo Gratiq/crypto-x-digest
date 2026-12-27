@@ -1,122 +1,187 @@
-# @toly — посты за 2026-12-26
+# @toly — посты за 2026-12-27
 
-Всего: 17
+Всего: 25
 
-## 2026-12-25 10:54 UTC · пост
+## 2026-12-26 20:11 UTC · цитата
 
-Merry Christmas!🎄🎁 🥳
+They’ll say this is ai https://t.co/hBjbe8pEgm
 
-❤ 1045 · 🔁 59 · 💬 38 · цитат 31 · просмотров 76500  
-https://x.com/toly/status/2136415272622047667
+❤ 153 · 🔁 19 · 💬 4 · цитат 10 · просмотров 38444  
+https://x.com/toly/status/2136917755228274844
 
-## 2026-12-25 11:36 UTC · репост
+## 2026-12-26 20:37 UTC · репост
 
-RT @solana: Merry Christmas 🎄 https://t.co/tYfgyWmwh2
+RT @Ukraine: On this day 35 years ago, the USSR officially ceased to exist 🥳🎄 https://t.co/02rCXodoE0
 
-❤ 0 · 🔁 347 · 💬 0 · цитат 0 · просмотров 9816  
-https://x.com/toly/status/2136425940083413034
+❤ 0 · 🔁 4494 · 💬 0 · цитат 0 · просмотров 13071  
+https://x.com/toly/status/2136924403535679618
 
-## 2026-12-25 11:42 UTC · ответ
+## 2026-12-26 20:37 UTC · ответ
 
-@lex_node It’s Christmas!
+@cavemanloverboy Come back to opus
 
-❤ 47 · 🔁 5 · 💬 18 · цитат 0 · просмотров 4254  
-https://x.com/toly/status/2136427420026876305
+❤ 14 · 🔁 0 · 💬 6 · цитат 0 · просмотров 3587  
+https://x.com/toly/status/2136924499924979890
 
-## 2026-12-25 12:00 UTC · цитата
+## 2026-12-26 20:57 UTC · цитата
 
-&gt; did u fix all my terrible slop code? https://t.co/c9MQ9RbVV2 https://t.co/CzDnrZTTAC
+🚂🚂🚂 https://t.co/NmqDQOH1jC
 
-❤ 109 · 🔁 7 · 💬 1 · цитат 4 · просмотров 50078  
-https://x.com/toly/status/2136431897026994572
+❤ 79 · 🔁 6 · 💬 1 · цитат 0 · просмотров 28108  
+https://x.com/toly/status/2136929430069276726
 
-## 2026-12-25 12:23 UTC · ответ
+## 2026-12-26 20:58 UTC · цитата
 
-@Aly0xDev 🦞🦞🦞
+I haven’t read a single line of this code and it’s been impossible to hack 🤯🤯🤯 https://t.co/vhGTrVzPPa https://t.co/d783H2zDvl
 
-❤ 18 · 🔁 2 · 💬 5 · цитат 0 · просмотров 3209  
-https://x.com/toly/status/2136437635547877799
+❤ 116 · 🔁 12 · 💬 4 · цитат 3 · просмотров 29285  
+https://x.com/toly/status/2136929740892307580
 
-## 2026-12-25 14:16 UTC · пост
+## 2026-12-26 21:14 UTC · цитата
 
-Who is building an auto factory to just churn idea guy stuff out? https://t.co/BjVWecuIBm
+Ask opus if it’s provably safe to use. https://t.co/SuakjeTYnj
 
-❤ 253 · 🔁 8 · 💬 73 · цитат 4 · просмотров 54599  
-https://x.com/toly/status/2136466147000439225
+❤ 150 · 🔁 11 · 💬 1 · цитат 11 · просмотров 46287  
+https://x.com/toly/status/2136933702316007907
 
-## 2026-12-25 14:26 UTC · ответ
+## 2026-12-26 21:14 UTC · ответ
 
-@tanmayy4l $67
+@nykdotdev Any bugs that could drain the bounty?
 
-❤ 63 · 🔁 7 · 💬 20 · цитат 7 · просмотров 11576  
-https://x.com/toly/status/2136468644079210700
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2382  
+https://x.com/toly/status/2136933808322830520
 
-## 2026-12-25 14:36 UTC · ответ
+## 2026-12-27 01:19 UTC · цитата
 
-@tanmayy4l With a working keyboard?  Maybe $500 bucks would be the top end for a really really good sample, if you are thinking about the auto factory margins.
+Ask your super intelligence agents if it’s safe. You could have Claude verify that there are no upgrade keys, no admin keys, exit formally proven, etc… https://t.co/yh3lQLgtGL
 
-❤ 12 · 🔁 1 · 💬 6 · цитат 0 · просмотров 6570  
-https://x.com/toly/status/2136471081183809780
+❤ 86 · 🔁 13 · 💬 1 · цитат 8 · просмотров 25890  
+https://x.com/toly/status/2136995321330974779
 
-## 2026-12-25 16:32 UTC · цитата
+## 2026-12-27 01:24 UTC · ответ
 
-🎄🎄🎄 https://t.co/ukSxZSlX65
+@udiWertheimer Opus jit still can’t bean agave, but getting close
 
-❤ 197 · 🔁 23 · 💬 1 · цитат 9 · просмотров 34688  
-https://x.com/toly/status/2136500390191632472
+❤ 14 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2904  
+https://x.com/toly/status/2136996612404846938
 
-## 2026-12-25 16:36 UTC · цитата
+## 2026-12-27 01:33 UTC · ответ
 
-🎄🎄🎄 https://t.co/eqPSFbcUnF
+@rootbitlang The original rust was totally busted.  I think @dcc_crypto drained every single version. Lean one is pretty good so far.
 
-❤ 84 · 🔁 7 · 💬 0 · цитат 1 · просмотров 27305  
-https://x.com/toly/status/2136501423483552134
+❤ 21 · 🔁 6 · 💬 5 · цитат 2 · просмотров 3827  
+https://x.com/toly/status/2136998815689548259
 
-## 2026-12-25 20:10 UTC · ответ
+## 2026-12-27 01:39 UTC · ответ
 
-@mert @zkDragon Merry Christmas @jacobvcreech !!!
+@0xSrMessi Build it in lean and swap the test gov module I have in the lean version.  I had to cut scope down to finish the stupid thing
 
-❤ 25 · 🔁 1 · 💬 4 · цитат 0 · просмотров 5278  
-https://x.com/toly/status/2136555312895402060
+❤ 49 · 🔁 7 · 💬 16 · цитат 2 · просмотров 8060  
+https://x.com/toly/status/2137000344798544134
 
-## 2026-12-26 01:30 UTC · репост
+## 2026-12-27 04:19 UTC · ответ
 
-RT @caesararum: 😂 https://t.co/Ci7WPJ02Et
+@elonmusk @jaredctate Interesting.  Any pointers?
 
-❤ 0 · 🔁 133 · 💬 0 · цитат 0 · просмотров 9856  
-https://x.com/toly/status/2136635651651223881
+❤ 14 · 🔁 1 · 💬 7 · цитат 0 · просмотров 3386  
+https://x.com/toly/status/2137040572666032172
 
-## 2026-12-26 01:35 UTC · репост
+## 2026-12-27 04:20 UTC · ответ
 
-RT @bw_solana: merry christmas to everyone except whoever is building a quantum computer to break ed25519
+@0xSrMessi 🤷‍♂️up to the markets man.
 
-❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 10775  
-https://x.com/toly/status/2136636989722214671
+❤ 1 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1322  
+https://x.com/toly/status/2137040876119662711
 
-## 2026-12-26 03:45 UTC · цитата
+## 2026-12-27 04:49 UTC · цитата
 
-🍖🍖🍖 https://t.co/nBLG8ZwgR8
+Tell Claude: assume dprk, do the proofs actually match the claims? Compile and check if mainnet binaries are reproduced. Steelman all the gaps, admin risk, upgrade key risk, early farmer advantage risk. Be thorough https://t.co/P7yUCTKmEx
 
-❤ 38 · 🔁 3 · 💬 1 · цитат 1 · просмотров 18950  
-https://x.com/toly/status/2136669769374015913
+❤ 72 · 🔁 8 · 💬 2 · цитат 7 · просмотров 17301  
+https://x.com/toly/status/2137048310217429163
 
-## 2026-12-26 04:12 UTC · репост
+## 2026-12-27 04:58 UTC · цитата
 
-RT @rajgokal: flex of the century
+My 2027 predictions
+* fed will not reverse
+* qc and fusion will be as elusive as today 
+* no closer to n/np proof
+* ai will remain as dangerous as misconfigured sendmail server
+* 10k humanoid robots shipped https://t.co/JcpR3IKKiW
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 7799  
-https://x.com/toly/status/2136676452334789023
+❤ 212 · 🔁 15 · 💬 7 · цитат 11 · просмотров 22620  
+https://x.com/toly/status/2137050549442969838
 
-## 2026-12-26 04:44 UTC · цитата
+## 2026-12-27 05:03 UTC · цитата
 
-1) lol wut https://t.co/MNyYGWDV4u
+🐐🐐🐐 https://t.co/5G5w8j62oh
 
-❤ 242 · 🔁 52 · 💬 1 · цитат 12 · просмотров 29439  
-https://x.com/toly/status/2136684473425211888
+❤ 37 · 🔁 2 · 💬 0 · цитат 2 · просмотров 15110  
+https://x.com/toly/status/2137051693170991381
 
-## 2026-12-26 04:50 UTC · репост
+## 2026-12-27 05:09 UTC · цитата
 
-RT @davidzmorris: AI psychosis is just psychosis
+🐐🐐🐐 https://t.co/jEB3qrdxQE
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 9025  
-https://x.com/toly/status/2136686002609823836
+❤ 74 · 🔁 11 · 💬 2 · цитат 3 · просмотров 13359  
+https://x.com/toly/status/2137053139228663810
+
+## 2026-12-27 05:25 UTC · ответ
+
+The communist regime maintains power by force without the consent of the governed, so any foreign power can come to aid of the occupied population.  
+
+If the majority didn’t want to be invaded by a force whose aim is to overthrow the regime, then the communist regime would have legitimacy and wouldn’t need to occupy Cuba by force.  
+
+They don’t have legitimacy, they have to use force, so they have as much moral standing to defend their regime as a drug cartel that claims sovereignty.
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1232  
+https://x.com/toly/status/2137057225805815842
+
+## 2026-12-27 05:42 UTC · ответ
+
+@joshrogin Cuban regime is occupying Cuba by force. They have as much legitimacy as a drug cartel that claims sovereignty.
+
+❤ 52 · 🔁 3 · 💬 19 · цитат 3 · просмотров 3832  
+https://x.com/toly/status/2137061655007871404
+
+## 2026-12-27 06:48 UTC · ответ
+
+@cavemanloverboy Dario wouldn’t do me dirty.
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 1 · просмотров 1028  
+https://x.com/toly/status/2137078075179593739
+
+## 2026-12-27 06:56 UTC · ответ
+
+@lennydegiorgio @joshrogin Dprk supplies Putin with half a million artillery shells a month, and because they have nukes hitting the factories that produce those shells is incredibly risky for Ukraine.  The nukes aren’t there to protect the people.
+
+❤ 0 · 🔁 0 · 💬 3 · цитат 0 · просмотров 901  
+https://x.com/toly/status/2137080185933774985
+
+## 2026-12-27 06:59 UTC · ответ
+
+@Fityeth Those carry forward. $1t stables loading…
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 938  
+https://x.com/toly/status/2137080800151830996
+
+## 2026-12-27 07:02 UTC · цитата
+
+Matrices are speech https://t.co/BU8A48TDJu
+
+❤ 28 · 🔁 2 · 💬 0 · цитат 1 · просмотров 10801  
+https://x.com/toly/status/2137081600370499787
+
+## 2026-12-27 07:13 UTC · ответ
+
+@lennydegiorgio @joshrogin Easy, only take out tyrants when the roi is high.  This will maximize the resources available to take out tyrants in the future, and therefore minimizes tyrants in the future.
+
+❤ 1 · 🔁 1 · 💬 1 · цитат 0 · просмотров 785  
+https://x.com/toly/status/2137084316828246312
+
+## 2026-12-27 07:23 UTC · репост
+
+RT @reshetz: Happy USSR collapse day to those who celebrate
+
+❤ 0 · 🔁 502 · 💬 0 · цитат 0 · просмотров 6305  
+https://x.com/toly/status/2137086861243994317

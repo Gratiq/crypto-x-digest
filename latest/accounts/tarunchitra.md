@@ -1,43 +1,26 @@
-# @tarunchitra — посты за 2026-12-26
+# @tarunchitra — посты за 2026-12-27
 
-Всего: 5
+Всего: 3
 
-## 2026-12-25 10:43 UTC · репост
+## 2026-12-26 11:52 UTC · цитата
 
-RT @nasqret: 2027 is a prime number. And I think next year is as mysterious as the number itself. This post is not about astrology. It's ab…
+I remember taking complex analysis (started with Stein and Shakarchi and ended up with MLC/Teichmüller) with Hubbard when he found a way to kind of dump MLC into every lecture because it was his conjecture
 
-❤ 0 · 🔁 56 · 💬 0 · цитат 0 · просмотров 481  
-https://x.com/tarunchitra/status/2136412476782919971
+He didn't think it would have been proved in his lifetime https://t.co/UDI4FjfcA2
 
-## 2026-12-25 17:56 UTC · репост
+❤ 41 · 🔁 1 · 💬 7 · цитат 0 · просмотров 4206  
+https://x.com/tarunchitra/status/2136792211358687551
 
-RT @mmaaz_98: I haven't seen anyone point out that OpenAI's tensor geometry is closely linked to optimization, which is what finally made i…
+## 2026-12-26 12:05 UTC · цитата
 
-❤ 0 · 🔁 121 · 💬 0 · цитат 0 · просмотров 427  
-https://x.com/tarunchitra/status/2136521551319318694
+Sounds like 57 is going to be replaced as the shibboleth of choice soon https://t.co/JzriwhccLZ
 
-## 2026-12-25 19:04 UTC · репост
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2384  
+https://x.com/tarunchitra/status/2136795603325837625
 
-RT @WatanabeSota: For example, what I want to make is that people can borrow JPYSC at 1.5% on AAVE or Morpho instead of the same value of U…
+## 2026-12-26 20:09 UTC · ответ
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 400  
-https://x.com/tarunchitra/status/2136538693326491696
+@Jack______M 2008
 
-## 2026-12-25 20:31 UTC · репост
-
-RT @yoshitaka_kitao: 国内初の信託型円建てステーブルコイン「JPYSC」、2027年1月6日よりパブリックチェーン上での流通を開始［SBIホールディングス,SBI新生銀行,SBI新生信託銀行,SBI VCトレード］ https://t.co/5t1OmubU…
-
-❤ 0 · 🔁 140 · 💬 0 · цитат 0 · просмотров 401  
-https://x.com/tarunchitra/status/2136560523013669152
-
-## 2026-12-26 00:00 UTC · репост
-
-RT @sahaiamit: Merry Christmas!
-
-Hopefully the next step is: 
-PKE if NP is not contained in SUBEXP.
-
-Not there yet, but never thought we wo…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 370  
-https://x.com/tarunchitra/status/2136613112660754445
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 229  
+https://x.com/tarunchitra/status/2136917431369224471

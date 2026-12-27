@@ -1,28 +1,19 @@
-# @Route2FI — посты за 2026-12-26
+# @Route2FI — посты за 2026-12-27
 
-Всего: 3
+Всего: 2
 
-## 2026-12-25 13:32 UTC · ответ
+## 2026-12-26 13:17 UTC · пост
 
-@solmimie 💪
+Airdrops were simpler back then.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 158  
-https://x.com/Route2FI/status/2136454945654104524
+Now you have to generate millions of dollars in volume to receive the same. https://t.co/9IBpF1ZCwK
 
-## 2026-12-25 18:38 UTC · пост
+❤ 116 · 🔁 2 · 💬 32 · цитат 1 · просмотров 15069  
+https://x.com/Route2FI/status/2136813580003484077
 
-Merry Christmas to all my followers and friends!
+## 2026-12-26 13:19 UTC · цитата
 
-Hope you're closing the charts for a bit, eating good food, and spending time with the people you care about.
+More examples here: https://t.co/np8QKtYVut
 
-Appreciate everyone who's stuck around and been chatting here all year. 2027 is going to be a big one IMO.
-
-❤ 133 · 🔁 1 · 💬 16 · цитат 0 · просмотров 13979  
-https://x.com/Route2FI/status/2136531978140688509
-
-## 2026-12-25 18:42 UTC · ответ
-
-@impixiecat thanks, Pixie!
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 169  
-https://x.com/Route2FI/status/2136533034778444262
+❤ 5 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1622  
+https://x.com/Route2FI/status/2136814129025589715

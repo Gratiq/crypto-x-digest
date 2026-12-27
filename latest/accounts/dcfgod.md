@@ -1,12 +1,17 @@
-# @dcfgod — посты за 2026-12-26
+# @dcfgod — посты за 2026-12-27
 
-Всего: 1
+Всего: 2
 
-## 2026-12-26 02:22 UTC · цитата
+## 2026-12-27 00:05 UTC · ответ
 
-Everyone saying lighter will take options market share but have you considered derive growing perps?
+@Bfaviero @SmokeyTheBera @krakenfx @krakensupport Oooo forgot about the acquisition perf. Will dm
 
-Merry Christmas https://t.co/Qprdit79uN
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
+https://x.com/dcfgod/status/2136976765625184414
 
-❤ 63 · 🔁 4 · 💬 9 · цитат 0 · просмотров 6562  
-https://x.com/dcfgod/status/2136648821488893999
+## 2026-12-27 00:06 UTC · ответ
+
+Ok got plenty of connects. Thanks frens so nice to have a following sometimes 😂
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 668  
+https://x.com/dcfgod/status/2136977069750009860

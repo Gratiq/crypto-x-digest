@@ -1,134 +1,58 @@
-# @AshCrypto — посты за 2026-12-26
+# @AshCrypto — посты за 2026-12-27
 
-Всего: 9
+Всего: 5
 
-## 2026-12-25 08:29 UTC · пост
+## 2026-12-26 10:29 UTC · пост
 
-$60 Billion added to the crypto market in last 12 hours.
+A whale selling $BTC to buy $ETH and stake it.
 
-Thankyou, Santa! https://t.co/AtHMalfC1D
+In the last 30 days, he sold $250 Million in BTC to buy $255 Million worth of ETH.
 
-❤ 1585 · 🔁 128 · 💬 123 · цитат 11 · просмотров 70448  
-https://x.com/AshCrypto/status/2136378856131231766
+He is betting big on Ethereum 3.0. https://t.co/BmMjcanrVe
 
-## 2026-12-25 09:04 UTC · пост
+❤ 1464 · 🔁 151 · 💬 144 · цитат 18 · просмотров 83881  
+https://x.com/AshCrypto/status/2136771252769427830
 
-BITCOIN JUST BROKE $50,000
+## 2026-12-26 13:31 UTC · пост
 
-$ETH IS APPROACHING $1,600
+Everyone is worried about what quantum computers could do to Bitcoin.
 
-SANTA RALLY IS HERE https://t.co/e29UAJVnAx
+But look at what's already happening to banks.
 
-❤ 3030 · 🔁 213 · 💬 186 · цитат 14 · просмотров 110697  
-https://x.com/AshCrypto/status/2136387494568739097
+Since Nov 1, at least 61 banks across 14 countries have reported cyberattacks or data leaks.
 
-## 2026-12-25 11:25 UTC · пост
+One French bank alone reported over $100 MILLION stolen, in a heist https://t.co/ni5Zbv9UQY
 
-Crypto prices exactly 10 years ago today. https://t.co/qIIRX12o0B
+❤ 1127 · 🔁 166 · 💬 138 · цитат 14 · просмотров 91533  
+https://x.com/AshCrypto/status/2136817148429316303
 
-❤ 1033 · 🔁 91 · 💬 88 · цитат 19 · просмотров 100734  
-https://x.com/AshCrypto/status/2136423066016334228
+## 2026-12-26 16:16 UTC · пост
 
-## 2026-12-25 12:43 UTC · пост
+IN 2027. 
 
-BREAKING: A hacker stole $80 Million in Coinbase corporate cash through a bug.
+I WILL WIN.
 
-It was then swapped for $61 Million in ETH and $18.7 Million DAI.
+CLAIM IT.
 
-We can't get a break for even a single day. https://t.co/fdEcXmViWh
+❤ 2200 · 🔁 167 · 💬 166 · цитат 35 · просмотров 92937  
+https://x.com/AshCrypto/status/2136858684882112809
 
-❤ 1831 · 🔁 174 · 💬 152 · цитат 25 · просмотров 121897  
-https://x.com/AshCrypto/status/2136442701059064233
+## 2026-12-26 19:01 UTC · пост
 
-## 2026-12-25 15:07 UTC · ответ
+A well-paying 9-5 job.
+8 hours of sleep.
+Weekends with friends.
+Decent bank balance.
+My parents are proud of me.
 
-@BullTheoryio Bitcoin
+And then I discovered crypto.
 
-❤ 22 · 🔁 0 · 💬 4 · цитат 0 · просмотров 3733  
-https://x.com/AshCrypto/status/2136478886435139592
+❤ 1089 · 🔁 58 · 💬 95 · цитат 3 · просмотров 82529  
+https://x.com/AshCrypto/status/2136900217358209368
 
-## 2026-12-25 15:53 UTC · пост
+## 2026-12-26 21:47 UTC · пост
 
-$100 invested in Bitcoin on each Christmas Day since 2011: https://t.co/uNM4bedbE3
+Wasted 9 years of my life for this. https://t.co/UnLohTYBKq
 
-❤ 579 · 🔁 73 · 💬 66 · цитат 5 · просмотров 86773  
-https://x.com/AshCrypto/status/2136490426093728156
-
-## 2026-12-25 20:20 UTC · пост
-
-If your goal is to make life changing money in crypto in 2027, read this carefully.
-
-I've been in this market for years, and one thing I strongly believe is that we're still early in the bigger picture.
-
-But crypto is no longer the same market it was a few years ago.
-
-New sectors are emerging, institutions are getting involved, and the opportunities are changing.
-
-Here are 7 things I'd focus on if I were building my portfolio today.
-
-1. Look for the next big crypto narratives. 
-
-Every cycle brings new opportunities. 
-
-Spend time understanding sectors like DeFi, AI, RWAs, and blockchain infrastructure, and identify projects that could benefit from their growth.
-
-2. Understand what makes an altcoin valuable. 
-
-Study its tokenomics, ecosystem, community, adoption, and long-term plans.  
-
-The more you understand a project, the easier it becomes to make informed decisions.
-
-3. Pay attention to where money is entering crypto. 
-
-ETF investments, stablecoin growth, institutional partnerships, and ecosystem funding can offer clues about which areas are attracting interest.
-
-4. Learn to identify early growth. 
-
-A project gaining developers, users, and real activity before everyone starts discussing it is worth researching.
-
-5. Understand the bigger market picture.
-
-Bitcoin dominance, interest rates, liquidity, and changes in investor sentiment can help you understand how different parts of crypto might perform.
-
-6. Surround yourself with the right people. 
-
-Follow good researchers, crypto KOLs, and active communities. 
-
-Sometimes a useful discussion can introduce you to an opportunity you hadn't considered.
-
-7. Make your own investment plan. 
-
-Decide how much capital you want to allocate, how you'll manage risk, and when you'll take profits. 
-
-A clear strategy helps you stay focused when the market gets emotional.
-
-And please remember something.
-
-You don't need to find every winning coin.
-
-Even a few well researched investments can make a meaningful difference to your portfolio.
-
-I've always believed that crypto offers opportunities that are difficult to find in many traditional markets.
-
-And I still believe the next few years could be incredibly exciting for this industry.
-
-❤ 941 · 🔁 107 · 💬 120 · цитат 10 · просмотров 98639  
-https://x.com/AshCrypto/status/2136557698523046353
-
-## 2026-12-25 22:11 UTC · пост
-
-Green Christmas 🎄 https://t.co/0jpxVGsIrn
-
-❤ 2019 · 🔁 125 · 💬 99 · цитат 5 · просмотров 73108  
-https://x.com/AshCrypto/status/2136585716364714408
-
-## 2026-12-26 06:53 UTC · пост
-
-BREAKING: 
-
-$ETH GAS PRICE DROPS TO $0.002
-
-ETH IS NEW SOLANA !! https://t.co/bIZnAwLS9p
-
-❤ 421 · 🔁 38 · 💬 64 · цитат 4 · просмотров 34401  
-https://x.com/AshCrypto/status/2136717034616701208
+❤ 1984 · 🔁 126 · 💬 321 · цитат 30 · просмотров 116536  
+https://x.com/AshCrypto/status/2136942114177171837

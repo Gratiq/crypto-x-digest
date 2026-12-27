@@ -1,28 +1,26 @@
-# @arthur0x — посты за 2026-12-26
+# @arthur0x — посты за 2026-12-27
 
 Всего: 3
 
-## 2026-12-25 09:05 UTC · пост
+## 2026-12-26 10:41 UTC · ответ
 
-Merry Christmas all, the best way to get a free Christmas present in crypto now is to sign up for one of the leading crypto neobank accounts and debit cards if you yet to do so.
+@john_ng_p Seems like a lot of OGs do care about getting a reasonable sized house?
 
-Most of them such as @ether_fi and @EthenaPay are offering very generous perks and sign-up offers now and have very competitive products offerings compare to TradFi equivalent.
+❤ 10 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1629  
+https://x.com/arthur0x/status/2136774273079595399
 
-I expect this to drive the next wave of crypto and onchain adoption.
+## 2026-12-26 12:36 UTC · ответ
 
-❤ 52 · 🔁 1 · 💬 9 · цитат 0 · просмотров 8223  
-https://x.com/arthur0x/status/2136387887801532480
+@icunucmi @john_ng_p Very true
 
-## 2026-12-25 11:59 UTC · ответ
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 200  
+https://x.com/arthur0x/status/2136803286506144201
 
-@SSSBalrog Read what I wrote again, I specifically said 20m gets one very far in Asia except perhaps HK and SG.
+## 2026-12-26 12:42 UTC · цитата
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 347  
-https://x.com/arthur0x/status/2136431749592924343
+Techno-optimist AI bros are starting to ignore the intricate difficulty of managing and coordinating the real-world semiconductor supply chain scattered globally.
 
-## 2026-12-26 05:13 UTC · ответ
+Bull markets usually top on peak optimism. https://t.co/uJsSl6JEyP
 
-@JaydenWei 认同，至少事业上是在做自己想做的事。
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 265  
-https://x.com/arthur0x/status/2136691746151297258
+❤ 45 · 🔁 1 · 💬 6 · цитат 0 · просмотров 8603  
+https://x.com/arthur0x/status/2136804744077468055

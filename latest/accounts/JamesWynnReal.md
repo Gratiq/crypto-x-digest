@@ -1,45 +1,127 @@
-# @JamesWynnReal — посты за 2026-12-26
+# @JamesWynnReal — посты за 2026-12-27
 
-Всего: 4
+Всего: 16
 
-## 2026-12-25 14:20 UTC · пост
+## 2026-12-26 12:19 UTC · пост
 
-Lord Kek is coming back.
+Major drop incoming within 60 minutes on PumpFun
+
+❤ 27 · 🔁 0 · 💬 9 · цитат 0 · просмотров 25595  
+https://x.com/JamesWynnReal/status/2136799084899893290
+
+## 2026-12-26 12:21 UTC · пост
+
+Heads up. Join now 
  
-https://t.co/RNuypXGZMd
+Will give you all a head start
  
-I’m only adding.
+Download the app and input my referral code JWynnReal!
 
-❤ 10 · 🔁 1 · 💬 8 · цитат 0 · просмотров 18875  
-https://x.com/JamesWynnReal/status/2136467168929960085
+https://t.co/luty3lyj8G
 
-## 2026-12-25 16:33 UTC · пост
+❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 16950  
+https://x.com/JamesWynnReal/status/2136799604989436400
 
-We are living in a Clown World. HONK HONK.
- 
-$HONKLER
+## 2026-12-26 12:23 UTC · пост
 
-https://t.co/5SaeqLGQwe https://t.co/qc8sTrCDp0
+The only caveat is you must tail the trade with absolute obscene size
 
-❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 17071  
-https://x.com/JamesWynnReal/status/2136500678554210719
+❤ 8 · 🔁 1 · 💬 1 · цитат 0 · просмотров 18191  
+https://x.com/JamesWynnReal/status/2136800160667885655
 
-## 2026-12-25 20:36 UTC · пост
+## 2026-12-26 12:26 UTC · пост
 
-Brett
- 
-https://t.co/fYnUCnVICP
- 
-4cw1M5UKLMRCCdv6vK5imqLqngvKrQucDbpNCmeopump https://t.co/gpMPqwMWi4
+No dev wallet stealth launch
 
-❤ 25 · 🔁 4 · 💬 12 · цитат 1 · просмотров 16627  
-https://x.com/JamesWynnReal/status/2136561673301262792
+❤ 12 · 🔁 1 · 💬 1 · цитат 0 · просмотров 18048  
+https://x.com/JamesWynnReal/status/2136800917601321414
 
-## 2026-12-25 20:46 UTC · пост
+## 2026-12-26 12:35 UTC · пост
 
-Honk honk honk 
- 
-https://t.co/5SaeqLGiGG https://t.co/SnJJbV17PU
+Download the app and input my referral code JWynnReal!
 
-❤ 7 · 🔁 0 · 💬 5 · цитат 0 · просмотров 15907  
-https://x.com/JamesWynnReal/status/2136564278115095004
+https://t.co/luty3lyj8G
+
+❤ 3 · 🔁 1 · 💬 1 · цитат 0 · просмотров 16366  
+https://x.com/JamesWynnReal/status/2136803050782163076
+
+## 2026-12-26 12:35 UTC · пост
+
+5W1aGW5SSyqB45TokP9Dp9zZFFzJW6EwQRZPLwe7pump
+
+❤ 8 · 🔁 2 · 💬 6 · цитат 1 · просмотров 18282  
+https://x.com/JamesWynnReal/status/2136803154717258176
+
+## 2026-12-26 12:36 UTC · пост
+
+https://t.co/w5nvqtT2kD
+
+❤ 5 · 🔁 1 · 💬 3 · цитат 0 · просмотров 16631  
+https://x.com/JamesWynnReal/status/2136803351647944784
+
+## 2026-12-26 12:37 UTC · пост
+
+https://t.co/w5nvqtT2kD https://t.co/w5YXaxvxeF
+
+❤ 8 · 🔁 4 · 💬 5 · цитат 0 · просмотров 18355  
+https://x.com/JamesWynnReal/status/2136803483630129599
+
+## 2026-12-26 12:38 UTC · репост
+
+RT @JamesWynnReal: The only caveat is you must tail the trade with absolute obscene size
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2136803761783996733
+
+## 2026-12-26 12:38 UTC · репост
+
+RT @JamesWynnReal: No dev wallet stealth launch
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2136803798710460726
+
+## 2026-12-26 12:38 UTC · репост
+
+RT @JamesWynnReal: Download the app and input my referral code JWynnReal!
+
+https://t.co/luty3lyj8G
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2136803815680594363
+
+## 2026-12-26 12:38 UTC · репост
+
+RT @JamesWynnReal: 5W1aGW5SSyqB45TokP9Dp9zZFFzJW6EwQRZPLwe7pump
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2136803829593342307
+
+## 2026-12-26 12:38 UTC · репост
+
+RT @JamesWynnReal: https://t.co/w5nvqtT2kD
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/JamesWynnReal/status/2136803842125861080
+
+## 2026-12-26 12:58 UTC · цитата
+
+Interesting. Congrats my very good friend @theunipcs https://t.co/YHtw9oZipb
+
+❤ 54 · 🔁 0 · 💬 9 · цитат 0 · просмотров 21346  
+https://x.com/JamesWynnReal/status/2136808939786506496
+
+## 2026-12-26 17:17 UTC · репост
+
+RT @Cobratate: Think back on your life and realize that absolutely nothing bad has ever happened to you.
+
+You are eternally blessed by the…
+
+❤ 0 · 🔁 1141 · 💬 0 · цитат 0 · просмотров 11316  
+https://x.com/JamesWynnReal/status/2136874023514714332
+
+## 2026-12-26 17:18 UTC · ответ
+
+@crypto_bitlord7 @inkonchain No it’s not
+
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1740  
+https://x.com/JamesWynnReal/status/2136874200564486425

@@ -1,17 +1,17 @@
-# @santiagoroel — посты за 2026-12-26
+# @santiagoroel — посты за 2026-12-27
 
 Всего: 2
 
-## 2026-12-25 09:38 UTC · репост
+## 2026-12-26 15:59 UTC · ответ
 
-RT @JasonYanowitz: That's my quant
+@spencernoon thanks Spencer! you're collecting HP too?
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1253  
-https://x.com/santiagoroel/status/2136396143932154130
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 439  
+https://x.com/santiagoroel/status/2136854316585541679
 
-## 2026-12-25 09:39 UTC · ответ
+## 2026-12-26 22:10 UTC · репост
 
-@JasonYanowitz https://t.co/Vx6qCwaw5h
+RT @Bqmbulu: An excerpt from Aldous Huxley's last book before he died https://t.co/UNqMSmyOZo
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 367  
-https://x.com/santiagoroel/status/2136396397456888048
+❤ 0 · 🔁 183 · 💬 0 · цитат 0 · просмотров 1149  
+https://x.com/santiagoroel/status/2136947851653718041

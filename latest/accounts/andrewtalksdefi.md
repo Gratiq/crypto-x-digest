@@ -1,268 +1,286 @@
-# @andrewtalksdefi — посты за 2026-12-26
+# @andrewtalksdefi — посты за 2026-12-27
 
-Всего: 37
+Всего: 39
 
-## 2026-12-25 10:42 UTC · пост
+## 2026-12-26 08:03 UTC · пост
 
-Merry Christmas, CT 🎄❤️
+A7 Is Making Global Payments Easier.
 
-Wishing everyone a beautiful day filled with love, happiness, peace, and good memories.
+I recently came across A7 International's research while exploring market news on one of my favorite outlets.
 
-Enjoy the holidays, stay safe, and keep winning.
+The research was conducted by A7, HSE University
 
-Much love! ❤️ https://t.co/HbFRU0WLEK
+They surveyed 1,413 businesses across 11 countries.
 
-❤ 57 · 🔁 2 · 💬 39 · цитат 0 · просмотров 1620  
-https://x.com/andrewtalksdefi/status/2136412383299928321
+Here are some key findings: https://t.co/Eart4n35ND
 
-## 2026-12-25 10:45 UTC · ответ
+❤ 98 · 🔁 3 · 💬 34 · цитат 0 · просмотров 3393  
+https://x.com/andrewtalksdefi/status/2136734694355956222
 
-@kylieroodi Merry Christmas champ
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
-https://x.com/andrewtalksdefi/status/2136412915318092150
-
-## 2026-12-25 10:45 UTC · ответ
-
-@kaban4ik61 Gm Arturka
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 16  
-https://x.com/andrewtalksdefi/status/2136412963376443689
-
-## 2026-12-25 10:45 UTC · ответ
-
-@NickAlphas Merry Christmas
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
-https://x.com/andrewtalksdefi/status/2136412992619127100
-
-## 2026-12-25 10:46 UTC · ответ
-
-@Krisbee Merry Christmas fam
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/andrewtalksdefi/status/2136413220092977656
-
-## 2026-12-25 10:46 UTC · ответ
-
-@0xHedCrypto Merry Christmas
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 10  
-https://x.com/andrewtalksdefi/status/2136413296093769916
-
-## 2026-12-25 10:49 UTC · ответ
-
-@keenn_eth Merry Christmas
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 10  
-https://x.com/andrewtalksdefi/status/2136414016872300642
-
-## 2026-12-25 10:49 UTC · ответ
-
-@D_GREAT_EHMY Merry Christmas fam
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17  
-https://x.com/andrewtalksdefi/status/2136414058274337267
-
-## 2026-12-25 10:51 UTC · ответ
-
-@MrPraetorian @AlphaX_DEX Merry Christmas fam
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
-https://x.com/andrewtalksdefi/status/2136414496675549671
-
-## 2026-12-25 10:52 UTC · ответ
-
-@Vethechamp0 Merry Christmas brother
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 29  
-https://x.com/andrewtalksdefi/status/2136414901904249213
-
-## 2026-12-25 10:53 UTC · ответ
-
-@pandaa Gm Panda
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
-https://x.com/andrewtalksdefi/status/2136415104757309596
-
-## 2026-12-25 10:54 UTC · ответ
-
-@EzMoneyGems Gm EZ, merry Christmas
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 31  
-https://x.com/andrewtalksdefi/status/2136415229948867002
-
-## 2026-12-25 10:58 UTC · ответ
-
-@GenuineDegen Have a great day fam
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 20  
-https://x.com/andrewtalksdefi/status/2136416385140212110
-
-## 2026-12-25 14:12 UTC · ответ
+## 2026-12-26 08:04 UTC · ответ
 
 @OzzyChina Gm Ozzy
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 11  
-https://x.com/andrewtalksdefi/status/2136464994870919223
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 9  
+https://x.com/andrewtalksdefi/status/2136734868600131757
 
-## 2026-12-25 14:12 UTC · ответ
+## 2026-12-26 08:07 UTC · ответ
 
-@zordcrypt Merry Christmas friend
+@phantom Merry Christmas Phantom
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 25  
-https://x.com/andrewtalksdefi/status/2136465054455263544
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
+https://x.com/andrewtalksdefi/status/2136735607107797495
 
-## 2026-12-25 15:09 UTC · ответ
+## 2026-12-26 08:07 UTC · ответ
 
-@Haezl_Crypto Tokenizing assets is only half the battle.
+@NFTOtter Gm Otter
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
-https://x.com/andrewtalksdefi/status/2136479430142767211
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
+https://x.com/andrewtalksdefi/status/2136735635096363182
 
-## 2026-12-25 15:11 UTC · ответ
+## 2026-12-26 08:11 UTC · ответ
 
-@starxbt_ Merry Christmas
+@gatzyxx Gm Gatzy
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
-https://x.com/andrewtalksdefi/status/2136479944930730130
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 8  
+https://x.com/andrewtalksdefi/status/2136736729419620816
 
-## 2026-12-25 15:12 UTC · ответ
+## 2026-12-26 08:11 UTC · ответ
 
-@mellyssandraa @fableborne Solo competition makes every raid feel more personal.
+@Zevweb3 Gm Myth
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 14  
+https://x.com/andrewtalksdefi/status/2136736771983446134
+
+## 2026-12-26 08:12 UTC · ответ
+
+@Krisbee Top of the morning fam
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 21  
+https://x.com/andrewtalksdefi/status/2136736827125953016
+
+## 2026-12-26 08:12 UTC · ответ
+
+@fwTyo Morning Tyo
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 50  
+https://x.com/andrewtalksdefi/status/2136736898336825593
+
+## 2026-12-26 08:13 UTC · ответ
+
+@SwazyIrl Gm Swazy
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
-https://x.com/andrewtalksdefi/status/2136480117689897057
+https://x.com/andrewtalksdefi/status/2136737184157741117
 
-## 2026-12-25 15:12 UTC · ответ
+## 2026-12-26 08:14 UTC · ответ
 
-@GenuineDegen @GenuinelyUndead @tribetwit Keep building champ
+@renksieth Gm Renski, merry Christmas
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13  
-https://x.com/andrewtalksdefi/status/2136480201894662363
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 49  
+https://x.com/andrewtalksdefi/status/2136737494334877806
 
-## 2026-12-25 15:14 UTC · ответ
+## 2026-12-26 08:15 UTC · ответ
 
-@cryptohustler04 @Tangem A wallet that keeps your crypto safe and tracks your adventures.
+@theee_roman Gm Roman
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 27  
-https://x.com/andrewtalksdefi/status/2136480720876884065
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
+https://x.com/andrewtalksdefi/status/2136737533497090169
 
-## 2026-12-25 15:15 UTC · ответ
+## 2026-12-26 08:15 UTC · ответ
 
-@SimonDesue $60k soon
+@SimonDesue Gm Simon
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
-https://x.com/andrewtalksdefi/status/2136480889190166778
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 22  
+https://x.com/andrewtalksdefi/status/2136737558960726185
 
-## 2026-12-25 15:15 UTC · ответ
+## 2026-12-26 08:15 UTC · ответ
 
-@Dan1umma @AndreWGMI Let's gooo
+@MtroX207 Enjoy brother
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
-https://x.com/andrewtalksdefi/status/2136481026612314303
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
+https://x.com/andrewtalksdefi/status/2136737743996682543
 
-## 2026-12-25 15:18 UTC · ответ
+## 2026-12-26 08:17 UTC · ответ
 
-@GenuineDegen @Other_Worlders I'm bullish on projects building beyond the floor price.
+@0xAltKing This is the kind of breakdown people need before jumping into tokenized equities.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 21  
-https://x.com/andrewtalksdefi/status/2136481651148366144
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
+https://x.com/andrewtalksdefi/status/2136738200710168763
 
-## 2026-12-25 15:18 UTC · ответ
+## 2026-12-26 08:19 UTC · ответ
 
-@NinNinnin0306 @SmartXTerminal Merry Christmas champ
+@kylieroodi Merry Christmas 🔥
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 14  
-https://x.com/andrewtalksdefi/status/2136481818098508078
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
+https://x.com/andrewtalksdefi/status/2136738668656169121
 
-## 2026-12-25 15:19 UTC · ответ
+## 2026-12-26 08:20 UTC · ответ
 
-@DimkatG @entropyIO The expansion of tokenized assets beyond tech stocks is worth watching.
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 14  
-https://x.com/andrewtalksdefi/status/2136482001980936425
-
-## 2026-12-25 15:20 UTC · ответ
-
-@mtave0128 @teneo_protocol Data is only useful when you understand the context behind it. Good point.
+@Zarahh_shinks Good morning Zarah
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
-https://x.com/andrewtalksdefi/status/2136482146176934203
+https://x.com/andrewtalksdefi/status/2136738786348319140
 
-## 2026-12-25 15:20 UTC · ответ
+## 2026-12-26 08:22 UTC · ответ
 
-@KongBTC $BTC really needs a clean breakout this time.
+@gintonic_eth Morning Champ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 31  
-https://x.com/andrewtalksdefi/status/2136482340842926552
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 21  
+https://x.com/andrewtalksdefi/status/2136739418618638540
 
-## 2026-12-25 15:21 UTC · ответ
+## 2026-12-26 08:22 UTC · ответ
 
-@Web3Niels Crazy mennn
+@0xSofiya Gm Sofiya
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 27  
+https://x.com/andrewtalksdefi/status/2136739499358994739
+
+## 2026-12-26 08:23 UTC · ответ
+
+@dezydank Morning Dezydank
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 31  
+https://x.com/andrewtalksdefi/status/2136739598432665729
+
+## 2026-12-26 08:25 UTC · ответ
+
+@mortezazedd Good morning fam
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 15  
+https://x.com/andrewtalksdefi/status/2136740176911053223
+
+## 2026-12-26 08:26 UTC · ответ
+
+@leiane1 Cute coconut.
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 15  
+https://x.com/andrewtalksdefi/status/2136740478838005929
+
+## 2026-12-26 08:27 UTC · ответ
+
+@SpikeNft666 Gm Spike
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 18  
+https://x.com/andrewtalksdefi/status/2136740603924807683
+
+## 2026-12-26 08:27 UTC · ответ
+
+@SebyCore Gm SebyG
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 16  
+https://x.com/andrewtalksdefi/status/2136740667841822973
+
+## 2026-12-26 08:30 UTC · ответ
+
+@0xHedCrypto Good morning Hed
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 11  
+https://x.com/andrewtalksdefi/status/2136741442059894955
+
+## 2026-12-26 08:30 UTC · ответ
+
+@Lhzzr Gm Lhzr
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 16  
+https://x.com/andrewtalksdefi/status/2136741499840631022
+
+## 2026-12-26 08:31 UTC · ответ
+
+@0xBonke Gm Bonke
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 12  
+https://x.com/andrewtalksdefi/status/2136741774882189399
+
+## 2026-12-26 08:34 UTC · ответ
+
+@ethbnbsol Good morning homie
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 26  
+https://x.com/andrewtalksdefi/status/2136742549989593160
+
+## 2026-12-26 08:39 UTC · ответ
+
+@D_GREAT_EHMY @Atrueb01 @Softieeexx @Lyt_web3 Utexo is here to make real impact
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 17  
+https://x.com/andrewtalksdefi/status/2136743690617921618
+
+## 2026-12-26 08:40 UTC · ответ
+
+@GreatOnchain Grand Rising Champ
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
+https://x.com/andrewtalksdefi/status/2136743876958265645
+
+## 2026-12-26 08:48 UTC · ответ
+
+@zordcrypt @termix_ai Real usage, measurable revenue and a clear business model
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
+https://x.com/andrewtalksdefi/status/2136746006645444805
+
+## 2026-12-26 08:50 UTC · ответ
+
+@ItsEshOnX Merry Christmas
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 23  
-https://x.com/andrewtalksdefi/status/2136482488755130634
+https://x.com/andrewtalksdefi/status/2136746387408601596
 
-## 2026-12-25 15:21 UTC · ответ
+## 2026-12-26 08:51 UTC · ответ
 
-@Adellbah Well detailed info
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 13  
-https://x.com/andrewtalksdefi/status/2136482548469387616
-
-## 2026-12-25 15:22 UTC · ответ
-
-@WYdaGOAT @BoredApeYC @0xAlphaGEMs Wishing you good health and even bigger wins in the coming year.
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 14  
-https://x.com/andrewtalksdefi/status/2136482818473525293
-
-## 2026-12-25 15:23 UTC · ответ
-
-@NKLinhzk @fableborne love how u’re keeping the excitement alive
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 16  
-https://x.com/andrewtalksdefi/status/2136482911029276972
-
-## 2026-12-25 15:23 UTC · ответ
-
-@KongBTC Love what they're building here
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 30  
-https://x.com/andrewtalksdefi/status/2136482992826581147
-
-## 2026-12-25 15:24 UTC · ответ
-
-@luellamech This is the kind of farming breakdown players need.
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2036  
-https://x.com/andrewtalksdefi/status/2136483120589279682
-
-## 2026-12-25 15:25 UTC · ответ
-
-@KongBTC Send $near higher
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 69  
-https://x.com/andrewtalksdefi/status/2136483372725596502
-
-## 2026-12-25 15:25 UTC · ответ
-
-@NKLinhzk @ama_protocol This is how AI agents should work in DeFi.
+@HBO_data @teneo_protocol Love what they're building here
 
 ❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
-https://x.com/andrewtalksdefi/status/2136483576057049093
+https://x.com/andrewtalksdefi/status/2136746670234710138
 
-## 2026-12-25 15:26 UTC · ответ
+## 2026-12-26 09:13 UTC · ответ
 
-@oleribeonchain Merry Christmas
+@aisarcore Gm Aisar
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 19  
-https://x.com/andrewtalksdefi/status/2136483638741000199
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 24  
+https://x.com/andrewtalksdefi/status/2136752292699209953
 
-## 2026-12-25 15:26 UTC · ответ
+## 2026-12-26 09:13 UTC · ответ
 
-@Akanimo_dx @quipnetwork Quip is building something truly special here
+@AndreWGMI Gm Andrew
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 21  
-https://x.com/andrewtalksdefi/status/2136483718051082734
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 20  
+https://x.com/andrewtalksdefi/status/2136752335195877664
+
+## 2026-12-26 09:13 UTC · ответ
+
+@GenuineDegen Gm genuine
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 22  
+https://x.com/andrewtalksdefi/status/2136752366690947461
+
+## 2026-12-26 09:14 UTC · ответ
+
+@MrPraetorian @AlphaX_DEX Happy weekend brother
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 28  
+https://x.com/andrewtalksdefi/status/2136752428645036225
+
+## 2026-12-26 09:39 UTC · ответ
+
+@keenn_eth Morning Champ
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 11  
+https://x.com/andrewtalksdefi/status/2136758692670279830
+
+## 2026-12-26 09:39 UTC · ответ
+
+@kylieroodi Gm Koori
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 22  
+https://x.com/andrewtalksdefi/status/2136758803215356096
+
+## 2026-12-26 14:18 UTC · репост
+
+RT @andrewtalksdefi: A7 Is Making Global Payments Easier.
+
+I recently came across A7 International's research while exploring market news o…
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/andrewtalksdefi/status/2136828996855734501
