@@ -1,42 +1,35 @@
-# @Orangie — посты за 2026-12-27
+# @Orangie — посты за 2026-12-28
 
-Всего: 5
+Всего: 4
 
-## 2026-12-26 12:01 UTC · ответ
+## 2026-12-27 17:54 UTC · ответ
 
-@gmoneyNFT that guy made $800k this month lol
+@fomo i love the patch notes
 
-❤ 19 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4945  
-https://x.com/orangie/status/2136794621162434602
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1275  
+https://x.com/orangie/status/2137245700664549478
 
-## 2026-12-26 21:31 UTC · пост
+## 2026-12-27 21:02 UTC · пост
 
-wait let me cook https://t.co/7z4owRjGeY
+made this today 👀
 
-❤ 195 · 🔁 6 · 💬 64 · цитат 0 · просмотров 19033  
-https://x.com/orangie/status/2136937869851889883
+anyone want one 😎😤 https://t.co/cX1srhoCQR
 
-## 2026-12-26 23:50 UTC · ответ
+❤ 353 · 🔁 7 · 💬 61 · цитат 1 · просмотров 34145  
+https://x.com/orangie/status/2137293127727861899
 
-@patagucci_girl pmo
+## 2026-12-27 21:22 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 880  
-https://x.com/orangie/status/2136972971763736780
+@frankdegods skydive can do things others can’t 
 
-## 2026-12-27 01:35 UTC · пост
+duet is replicable by bot, muse, dots, etc.
 
-used to live under a rock 
+❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1917  
+https://x.com/orangie/status/2137298090109309208
 
-but now I found out about grok
+## 2026-12-27 22:01 UTC · ответ
 
-❤ 147 · 🔁 3 · 💬 38 · цитат 2 · просмотров 14401  
-https://x.com/orangie/status/2136999440523358467
+@merxdian @bot lock in
 
-## 2026-12-27 01:42 UTC · пост
-
-Cuba 🇨🇺
-
-hope one day everyone can visit my country 🙂🤞🏻 https://t.co/MrwJfKvN79
-
-❤ 320 · 🔁 9 · 💬 49 · цитат 1 · просмотров 22416  
-https://x.com/orangie/status/2137001026578506158
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1749  
+https://x.com/orangie/status/2137307974947278854

@@ -1,58 +1,73 @@
-# @AshCrypto — посты за 2026-12-27
+# @AshCrypto — посты за 2026-12-28
 
-Всего: 5
+Всего: 8
 
-## 2026-12-26 10:29 UTC · пост
+## 2026-12-27 07:35 UTC · пост
 
-A whale selling $BTC to buy $ETH and stake it.
+Manifesting a bull run like this. https://t.co/zZlAaaxJuU
 
-In the last 30 days, he sold $250 Million in BTC to buy $255 Million worth of ETH.
+❤ 2513 · 🔁 185 · 💬 190 · цитат 18 · просмотров 109066  
+https://x.com/AshCrypto/status/2137090100257497512
 
-He is betting big on Ethereum 3.0. https://t.co/BmMjcanrVe
+## 2026-12-27 10:09 UTC · пост
 
-❤ 1464 · 🔁 151 · 💬 144 · цитат 18 · просмотров 83881  
-https://x.com/AshCrypto/status/2136771252769427830
+The Fed's balance sheet just flashed a golden cross for the first time since Covid.
 
-## 2026-12-26 13:31 UTC · пост
+Last time this happened, Bitcoin pumped 970%. https://t.co/hbxbMXKBVB
 
-Everyone is worried about what quantum computers could do to Bitcoin.
+❤ 1700 · 🔁 227 · 💬 144 · цитат 26 · просмотров 113708  
+https://x.com/AshCrypto/status/2137128724097388684
 
-But look at what's already happening to banks.
+## 2026-12-27 12:00 UTC · пост
 
-Since Nov 1, at least 61 banks across 14 countries have reported cyberattacks or data leaks.
+Weekend pump is here. https://t.co/Xt7IO6iFeq
 
-One French bank alone reported over $100 MILLION stolen, in a heist https://t.co/ni5Zbv9UQY
+❤ 2763 · 🔁 155 · 💬 182 · цитат 16 · просмотров 103923  
+https://x.com/AshCrypto/status/2137156742228381877
 
-❤ 1127 · 🔁 166 · 💬 138 · цитат 14 · просмотров 91533  
-https://x.com/AshCrypto/status/2136817148429316303
+## 2026-12-27 13:43 UTC · пост
 
-## 2026-12-26 16:16 UTC · пост
+The US money supply just hit an all time high of  $23.6 Trillion.
 
-IN 2027. 
+Bitcoin catch up rally will be massive https://t.co/qvlXJ9jcTd
 
-I WILL WIN.
+❤ 1858 · 🔁 225 · 💬 164 · цитат 20 · просмотров 92676  
+https://x.com/AshCrypto/status/2137182691867144582
 
-CLAIM IT.
+## 2026-12-27 16:31 UTC · пост
 
-❤ 2200 · 🔁 167 · 💬 166 · цитат 35 · просмотров 92937  
-https://x.com/AshCrypto/status/2136858684882112809
+Exactly 6 years ago today, Bitcoin hit $27,000 for the first time ever.
 
-## 2026-12-26 19:01 UTC · пост
+And just 12 days later, it pumped to $41,000.
 
-A well-paying 9-5 job.
-8 hours of sleep.
-Weekends with friends.
-Decent bank balance.
-My parents are proud of me.
+Manifesting a rally like this again. https://t.co/nhyiaoBpSk
 
-And then I discovered crypto.
+❤ 1215 · 🔁 108 · 💬 122 · цитат 10 · просмотров 78186  
+https://x.com/AshCrypto/status/2137224764414640462
 
-❤ 1089 · 🔁 58 · 💬 95 · цитат 3 · просмотров 82529  
-https://x.com/AshCrypto/status/2136900217358209368
+## 2026-12-27 19:06 UTC · пост
 
-## 2026-12-26 21:47 UTC · пост
+If you want to become a crypto millionaire, read this.
 
-Wasted 9 years of my life for this. https://t.co/UnLohTYBKq
+1. Build your capital. Save from your salary, cut unnecessary expenses or find a job in crypto. Never take a loan to invest.
 
-❤ 1984 · 🔁 126 · 💬 321 · цитат 30 · просмотров 116536  
-https://x.com/AshCrypto/status/2136942114177171837
+2. Study previous crypto cycles. Understand how money moves and where the biggest opportunities
+
+❤ 1278 · 🔁 194 · 💬 99 · цитат 10 · просмотров 96646  
+https://x.com/AshCrypto/status/2137263859903975786
+
+## 2026-12-28 07:01 UTC · пост
+
+Sunday pump = Monday dump https://t.co/VX8YqAIaP8
+
+❤ 304 · 🔁 20 · 💬 63 · цитат 2 · просмотров 32255  
+https://x.com/AshCrypto/status/2137443875145027702
+
+## 2026-12-28 07:33 UTC · пост
+
+BREAKING: 🚨 Bitcoin just dropped below $48,000 as President Trump announced a US military strike on Cuba.
+
+$68 Billion wiped out from the crypto market in the last 12 hours. https://t.co/Gaw5lD5x2C
+
+❤ 48 · 🔁 10 · 💬 8 · цитат 0 · просмотров 18238  
+https://x.com/AshCrypto/status/2137451910307500061

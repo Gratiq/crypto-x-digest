@@ -1,37 +1,26 @@
-# @bon_g — посты за 2026-12-27
+# @bon_g — посты за 2026-12-28
 
-Всего: 4
+Всего: 3
 
-## 2026-12-26 14:21 UTC · пост
+## 2026-12-27 12:47 UTC · пост
 
-pumpfun has been early on every trending chain lately
+Arsenal are unstoppable right now
 
-@Starknet, @inkonchain and @XLayerOfficial were all tradable on @Pumpfun before anywhere else
+Crystal Palace stand no chance here https://t.co/hMGvpob3Pg
 
-if you wanna be early and make money, there’s no better place to catch the next trend
+❤ 86 · 🔁 2 · 💬 28 · цитат 0 · просмотров 4424  
+https://x.com/bon_g/status/2137168375700766785
 
-pumpfun always early
+## 2026-12-27 15:36 UTC · ответ
 
-❤ 100 · 🔁 8 · 💬 34 · цитат 1 · просмотров 12618  
-https://x.com/bon_g/status/2136829799276445934
+@Pumpfun 🔥🔥
 
-## 2026-12-26 18:28 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 122  
+https://x.com/bon_g/status/2137211130682523997
 
-@ThePumponomics what
+## 2026-12-27 23:16 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 387  
-https://x.com/bon_g/status/2136891992613228971
+@Pumpfun wooow
 
-## 2026-12-26 18:52 UTC · ответ
-
-@vectdotfun f204 coded
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 162  
-https://x.com/bon_g/status/2136897925582073928
-
-## 2026-12-26 19:56 UTC · ответ
-
-@Pumpfun @XLayerOfficial HOLLLY
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 178  
-https://x.com/bon_g/status/2136913985471750586
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
+https://x.com/bon_g/status/2137326691227734365

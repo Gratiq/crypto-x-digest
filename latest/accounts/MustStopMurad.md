@@ -1,85 +1,72 @@
-# @MustStopMurad — посты за 2026-12-27
+# @MustStopMurad — посты за 2026-12-28
 
-Всего: 8
+Всего: 7
 
-## 2026-12-26 09:24 UTC · репост
+## 2026-12-27 10:02 UTC · репост
 
-RT @poiastre: got my merch ready for spx6900 Barcelona💅🏼💅🏼💅🏼 https://t.co/QTTixY9qpE
+RT: After months of talking to a good friend about SPX6900 he finally bought a bag. He is new to crypto. I sent him videos and IRL content of the community over months what finally convinced him. He is a banker btw. But he is one of the few who are on our side.
 
-❤ 0 · 🔁 46 · 💬 0 · цитат 0 · просмотров 22976  
-https://x.com/MustStopMurad/status/2136755011749072959
+Persist forever. https://t.co/OMlV2qejgI
 
-## 2026-12-26 10:50 UTC · репост
+❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 23834  
+https://x.com/MustStopMurad/status/2137126863742918908
 
-RT @aeon21e8: how many of your beliefs about reality originated as solutions to emotional problems which no longer exist?
+## 2026-12-27 12:13 UTC · пост
 
-how many intelle…
+The Crypto assets that will outperform are the ones which inspire the greatest conviction.
 
-❤ 0 · 🔁 16 · 💬 0 · цитат 0 · просмотров 23482  
-https://x.com/MustStopMurad/status/2136776677942530492
+The Crypto assets that inspire the greatest conviction are the ones whose community is very active during the bear market both Online and In-Real-Life (Meet-ups, Conferences)
 
-## 2026-12-26 11:56 UTC · репост
+The number
 
-RT @Streetartaeon: Thousands of cars daily literally, passing this by 👀🤭🤫🤗
+❤ 754 · 🔁 146 · 💬 202 · цитат 16 · просмотров 45445  
+https://x.com/MustStopMurad/status/2137159949671191026
 
-SPX6900, better than the gold standard 😤🤯😶‍🌫️
+## 2026-12-27 14:13 UTC · репост
 
-flip the stock m…
+RT: Persist Forever 083 with @Matthew_C_Beck is out now!
 
-❤ 0 · 🔁 68 · 💬 0 · цитат 0 · просмотров 23708  
-https://x.com/MustStopMurad/status/2136793383884755310
+The second IRL Persist Forever!
 
-## 2026-12-26 13:11 UTC · пост
+https://t.co/G01WpmCSA3
 
-They used to pay you for intelligence
+❤ 0 · 🔁 42 · 💬 0 · цитат 0 · просмотров 21642  
+https://x.com/MustStopMurad/status/2137190228146151718
 
-They will pay you for empathy.
+## 2026-12-27 15:47 UTC · репост
 
-The assets that embody empathy the most will create millionaires and billionaires.
+RT: My journey with SPX6900 over the past year can be described by the following.
 
-These assets will most likely be Crypto Assets due to inherent need for distribution and decentralization.
+Part 1:
+I own SPX6900 because of potential price appreciation. I think it will have its "DOGE" or "GME" moment.
 
-More
+Part 2:
+I own SPX6900 because of how strong the community is. I like the people here. https://t.co/rZPUpt3Jtb
 
-❤ 637 · 🔁 107 · 💬 108 · цитат 9 · просмотров 42805  
-https://x.com/MustStopMurad/status/2136812085132562437
+❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 23209  
+https://x.com/MustStopMurad/status/2137213829318611341
 
-## 2026-12-26 14:56 UTC · репост
+## 2026-12-27 17:14 UTC · пост
 
-RT @TracerVibe: ⚠️ Folks, please donate! The team is organizing the crypto event of the year 2027 in Barcelona🚀
+We have already won.
 
-It was an honor for me to…
+It's all just unfolding now.
 
-❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 22773  
-https://x.com/MustStopMurad/status/2136838533025353879
+❤ 1531 · 🔁 241 · 💬 162 · цитат 30 · просмотров 67315  
+https://x.com/MustStopMurad/status/2137235793014100008
 
-## 2026-12-26 16:53 UTC · пост
+## 2026-12-27 19:01 UTC · пост
 
-If you are in Crypto and you know where to look…
+https://t.co/iw4THBR7oW
 
-you are better positioned for the future than anyone else on the planet.
+❤ 197 · 🔁 67 · 💬 46 · цитат 7 · просмотров 28960  
+https://x.com/MustStopMurad/status/2137262682734485755
 
-❤ 825 · 🔁 128 · 💬 101 · цитат 17 · просмотров 42213  
-https://x.com/MustStopMurad/status/2136867912027971614
+## 2026-12-27 20:51 UTC · пост
 
-## 2026-12-26 19:40 UTC · репост
+Things are happening under the hood in SPX6900 that will cause it to moon to $1 Trillion when the time is right.
 
-RT @ianszcze: Individuals will soon be powerless to the sheer numbers of a tokenized community like SPX6900.
+We are building a foundation for a monumental cultural movement.
 
-Hundreds of us will be in com…
-
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 20396  
-https://x.com/MustStopMurad/status/2136910120831287609
-
-## 2026-12-26 20:25 UTC · пост
-
-ROAD TO $69 TRILLION
-
-Join our Spaces Tomorrow Sunday (Dec 27) 2pm EST / 7pm UTC
-
-Set your reminder below👇
-
- https://t.co/JpdmAy7DtA
-
-❤ 322 · 🔁 88 · 💬 46 · цитат 2 · просмотров 30394  
-https://x.com/MustStopMurad/status/2136921462682632343
+❤ 725 · 🔁 135 · 💬 84 · цитат 4 · просмотров 37404  
+https://x.com/MustStopMurad/status/2137290324838141952

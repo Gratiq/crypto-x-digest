@@ -1,17 +1,14 @@
-# @dcfgod — посты за 2026-12-27
+# @dcfgod — посты за 2026-12-28
 
-Всего: 2
+Всего: 1
 
-## 2026-12-27 00:05 UTC · ответ
+## 2026-12-27 16:36 UTC · цитата
 
-@Bfaviero @SmokeyTheBera @krakenfx @krakensupport Oooo forgot about the acquisition perf. Will dm
+Might be the best piece of writing I’ve ever read 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
-https://x.com/dcfgod/status/2136976765625184414
+Touch grass and realize what you have is probably enough. We see the stories of people taking huge bets and winning but rarely do we see what it feels like to have it all go wrong.
 
-## 2026-12-27 00:06 UTC · ответ
+Entrepreneurs and investors that put their own https://t.co/gmdD5ZD9Xw
 
-Ok got plenty of connects. Thanks frens so nice to have a following sometimes 😂
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 668  
-https://x.com/dcfgod/status/2136977069750009860
+❤ 298 · 🔁 8 · 💬 4 · цитат 1 · просмотров 54935  
+https://x.com/dcfgod/status/2137226138091212856

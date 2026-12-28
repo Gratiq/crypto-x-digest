@@ -1,26 +1,19 @@
-# @tarunchitra — посты за 2026-12-27
+# @tarunchitra — посты за 2026-12-28
 
-Всего: 3
+Всего: 2
 
-## 2026-12-26 11:52 UTC · цитата
+## 2026-12-27 08:10 UTC · цитата
 
-I remember taking complex analysis (started with Stein and Shakarchi and ended up with MLC/Teichmüller) with Hubbard when he found a way to kind of dump MLC into every lecture because it was his conjecture
+OH: “Hopefully this is the last knife stroke to banish the world of the horrendous scourge of Levent slop. It will barely be mentioned in the history books, like the losers of the crusades” https://t.co/XrS874wleZ
 
-He didn't think it would have been proved in his lifetime https://t.co/UDI4FjfcA2
+❤ 50 · 🔁 0 · 💬 11 · цитат 0 · просмотров 7371  
+https://x.com/tarunchitra/status/2137098699692036139
 
-❤ 41 · 🔁 1 · 💬 7 · цитат 0 · просмотров 4206  
-https://x.com/tarunchitra/status/2136792211358687551
+## 2026-12-27 08:13 UTC · репост
 
-## 2026-12-26 12:05 UTC · цитата
+RT: Never seen a “sub-frontier lab” member ratio a “frontier lab” member this hard on X.
 
-Sounds like 57 is going to be replaced as the shibboleth of choice soon https://t.co/JzriwhccLZ
+Many people I know choose not to join the so-called “frontier lab” because they don’t share their values, not because they can’t get a job offer. https://t.co/YF6kmAPXFs
 
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2384  
-https://x.com/tarunchitra/status/2136795603325837625
-
-## 2026-12-26 20:09 UTC · ответ
-
-@Jack______M 2008
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 229  
-https://x.com/tarunchitra/status/2136917431369224471
+❤ 0 · 🔁 86 · 💬 0 · цитат 0 · просмотров 491  
+https://x.com/tarunchitra/status/2137099470068154445

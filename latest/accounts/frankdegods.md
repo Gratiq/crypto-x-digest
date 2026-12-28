@@ -1,72 +1,161 @@
-# @frankdegods — посты за 2026-12-27
+# @frankdegods — посты за 2026-12-28
 
-Всего: 9
+Всего: 20
 
-## 2026-12-26 14:09 UTC · репост
+## 2026-12-27 13:20 UTC · репост
 
-RT @SoskaKyle: Frank is low key right. I think about this a lot where, in a world of instant gratification, sports gambling addicts, etc. A…
+RT: FRANK OCEAN JUST POSTED A NEW SONG ON INSTAGRAM 🚨 https://t.co/oSXryTQ75l
 
-❤ 0 · 🔁 27 · 💬 0 · цитат 0 · просмотров 11638  
-https://x.com/frankdegods/status/2136826647160746002
+❤ 0 · 🔁 6732 · 💬 0 · цитат 0 · просмотров 11959  
+https://x.com/frankdegods/status/2137176674995204188
 
-## 2026-12-26 14:14 UTC · репост
+## 2026-12-27 13:56 UTC · ответ
 
-RT @solanadoomer1: These takes are pure rage bait trash. $1m goes an extremely large way for a vast majority of the population. $10m is gen…
+@We5lie damn link preview seems broken on my end
 
-❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 11499  
-https://x.com/frankdegods/status/2136827950259454210
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1304  
+https://x.com/frankdegods/status/2137185953106084093
 
-## 2026-12-26 14:19 UTC · цитата
+## 2026-12-27 21:19 UTC · пост
 
-shorting is no different than longing, it’s using capital to express your beliefs.
+Which product do you think is more valuable? Why?
 
-you long things you believe are underpriced. short things that are overpriced. 
+❤ 98 · 🔁 6 · 💬 83 · цитат 3 · просмотров 29065  
+https://x.com/frankdegods/status/2137297411135492200
 
-if you’re right, you are rewarded with more money to further express your views. https://t.co/z5ZsIvycou
+## 2026-12-27 21:20 UTC · ответ
 
-❤ 375 · 🔁 8 · 💬 65 · цитат 5 · просмотров 33155  
-https://x.com/frankdegods/status/2136829223193161757
+^ I chose these 2 because they're both the latest hit products from the labs
 
-## 2026-12-26 14:23 UTC · ответ
+❤ 16 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3994  
+https://x.com/frankdegods/status/2137297527040868647
 
-@zinceth it’s because you’re making money while everyone else is losing
+## 2026-12-27 23:44 UTC · репост
 
-❤ 46 · 🔁 1 · 💬 5 · цитат 1 · просмотров 4800  
-https://x.com/frankdegods/status/2136830284490506433
+RT: What X accounts are currently at the forefront working on anti-cheat for online games?
 
-## 2026-12-26 20:31 UTC · ответ
+I strongly suspect that this problem is going to be related to a lot of critical tasks in the next few years.
 
-@BowTiedBull makes sense, been a bowtiedbull fan since 21
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 9038  
+https://x.com/frankdegods/status/2137333942436950436
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2584  
-https://x.com/frankdegods/status/2136922764153930193
+## 2026-12-28 01:18 UTC · пост
 
-## 2026-12-26 20:31 UTC · репост
+Happy new year, merry Christmas, happy anniversary. Sorry i was late by the way. Sorry i'm always late. Every year on christmas I drink promethazine.
 
-RT @BowTiedBull: Man we aid this in 2021.
+❤ 248 · 🔁 12 · 💬 76 · цитат 1 · просмотров 24490  
+https://x.com/frankdegods/status/2137357445114777610
 
-In 2027 it’s the year of the roll up from what we’re seeing but everyone is always 5-10 years be…
+## 2026-12-28 02:02 UTC · ответ
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 10590  
-https://x.com/frankdegods/status/2136922915450839258
+@BaggerWalmart in a sense
 
-## 2026-12-26 20:40 UTC · ответ
+❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1725  
+https://x.com/frankdegods/status/2137368453195399309
 
-@trq212 yeah banger
+## 2026-12-28 02:20 UTC · репост
 
-❤ 24 · 🔁 0 · 💬 3 · цитат 0 · просмотров 6805  
-https://x.com/frankdegods/status/2136925104193802383
+RT: From 2T to 3T daily tokens in 20 days. https://t.co/XT5NMoSoqi https://t.co/ndct7TneZl
 
-## 2026-12-27 00:10 UTC · репост
+❤ 0 · 🔁 35 · 💬 0 · цитат 0 · просмотров 8089  
+https://x.com/frankdegods/status/2137373134651318709
 
-RT @Jarrad_sol: what a time to be alive! sometimes I wonder where all these people ended up https://t.co/NLgbIyzdHi
+## 2026-12-28 02:32 UTC · пост
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 9324  
-https://x.com/frankdegods/status/2136977963497480631
+https://t.co/mYWJgtuElS
 
-## 2026-12-27 00:10 UTC · ответ
+❤ 42 · 🔁 2 · 💬 18 · цитат 0 · просмотров 13308  
+https://x.com/frankdegods/status/2137376077647417767
 
-@Jarrad_sol @TaraBull crazy
+## 2026-12-28 03:03 UTC · цитата
 
-❤ 21 · 🔁 0 · 💬 7 · цитат 0 · просмотров 1661  
-https://x.com/frankdegods/status/2136978032023797831
+The RSI + ASI narrative is compelling bull case.
+
+The idea is once AI starts training itself, the rate of improvement speeds up so much that it's impossible to catch up. 
+
+After months of slowdown talks the idea of a "race to ASI" should be enough to surprise to the upside. https://t.co/bjH8DBgaAu
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 8155  
+https://x.com/frankdegods/status/2137383807670202600
+
+## 2026-12-28 03:03 UTC · цитата
+
+The RSI + ASI narrative is a compelling bull case.
+
+The idea is once AI starts training itself, the rate of improvement speeds up so much that it's impossible to catch up. 
+
+After months of slowdown talks the idea of a "race to ASI" should be enough to surprise to the upside. https://t.co/bjH8DBfCKW
+
+❤ 137 · 🔁 5 · 💬 39 · цитат 6 · просмотров 14803  
+https://x.com/frankdegods/status/2137383915094528164
+
+## 2026-12-28 03:06 UTC · репост
+
+RT: The first to reach ASI will wield it to remain the only.
+
+If a nation, to keep it from its rivals.
+
+If a safety lab, to keep it from the unsafe.
+
+Even if independent, the ASI itself will keep away unaligned peers.
+
+ASI is a singleton - the One Ring - but there is no Mt. Doom.
+
+❤ 0 · 🔁 251 · 💬 0 · цитат 0 · просмотров 7128  
+https://x.com/frankdegods/status/2137384749740281866
+
+## 2026-12-28 03:58 UTC · пост
+
+XQC is awesome
+
+❤ 297 · 🔁 8 · 💬 50 · цитат 3 · просмотров 19995  
+https://x.com/frankdegods/status/2137397678103208160
+
+## 2026-12-28 04:04 UTC · пост
+
+more reasons to be bullish than bearish. i just counted.
+
+❤ 459 · 🔁 14 · 💬 92 · цитат 2 · просмотров 22025  
+https://x.com/frankdegods/status/2137399223263838524
+
+## 2026-12-28 04:17 UTC · пост
+
+this btc seller doesnt give a single fuck 😭
+
+❤ 321 · 🔁 5 · 💬 68 · цитат 3 · просмотров 28755  
+https://x.com/frankdegods/status/2137402613746274371
+
+## 2026-12-28 04:18 UTC · ответ
+
+just because some guy is selling BITCOIN doesnt mean you have to sell VVV! ever think of that?
+
+❤ 45 · 🔁 0 · 💬 9 · цитат 0 · просмотров 4792  
+https://x.com/frankdegods/status/2137402766280605895
+
+## 2026-12-28 05:02 UTC · репост
+
+RT: every good trader I know is short right now
+
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 6518  
+https://x.com/frankdegods/status/2137413765238808905
+
+## 2026-12-28 05:09 UTC · ответ
+
+@CookerFlips vvv and soxl?
+
+❤ 9 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2419  
+https://x.com/frankdegods/status/2137415666265403439
+
+## 2026-12-28 05:11 UTC · ответ
+
+@jonjondefi lowkey horrible advice 😭
+
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 950  
+https://x.com/frankdegods/status/2137416126501962148
+
+## 2026-12-28 06:32 UTC · пост
+
+what a year 🥹 https://t.co/95AkCiXozt
+
+❤ 67 · 🔁 2 · 💬 30 · цитат 0 · просмотров 9921  
+https://x.com/frankdegods/status/2137436534706250002

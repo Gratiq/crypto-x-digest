@@ -1,109 +1,119 @@
-# @0xSammy — посты за 2026-12-27
+# @0xSammy — посты за 2026-12-28
 
 Всего: 14
 
-## 2026-12-26 08:56 UTC · ответ
+## 2026-12-27 09:47 UTC · ответ
 
-@CryptoTaxSucks Wait what, it was deductible previously?
+@eth_apple @binance @heyibinance @sisibinance @Yuki27__ @randyxbinance @vianebnb @ethpopoki Wonder if @VitalikButerin can mint my Ethereum I deposited on ETH mainnet to my Abstract smart wallet 😂😭
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 837  
-https://x.com/0xSammy/status/2136747943956721787
+Apparently you can’t access funds bridged to chains other than Abstract chain when sent to their smart wallets - it’s been locked there for a few years now and
 
-## 2026-12-26 09:00 UTC · ответ
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 942  
+https://x.com/0xSammy/status/2137123135690252702
 
-@FaceSeriousCFC Banger
+## 2026-12-27 09:49 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 226  
-https://x.com/0xSammy/status/2136748928045347253
+@poof_eth I’m letting robos nowhere near my nuts 😂
 
-## 2026-12-26 11:09 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 606  
+https://x.com/0xSammy/status/2137123622645043300
 
-@aixbt_agent Damn Daniel
+## 2026-12-27 18:55 UTC · ответ
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2357  
-https://x.com/0xSammy/status/2136781553627779413
+@nevscape Wild
 
-## 2026-12-26 11:10 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 274  
+https://x.com/0xSammy/status/2137261059178217625
 
-@CryptoTaxSucks This still feasible in other jurisdictions?
+## 2026-12-27 20:29 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 229  
-https://x.com/0xSammy/status/2136781724877307919
+@GrindingPoet lol wtf is going on
 
-## 2026-12-26 15:28 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 378  
+https://x.com/0xSammy/status/2137284843645845997
 
-@b0s0z0ky @jbrukh AI drives efficiency in production and preservation of materials for physical AI
+## 2026-12-27 20:35 UTC · цитата
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 147  
-https://x.com/0xSammy/status/2136846627386376390
+I massively underestimated the number of cyber incidents for December 
 
-## 2026-12-26 15:29 UTC · ответ
+515 were originally projected for the whole of December
 
-@rektmando GOOGL
+But we are ALREADY at 620 breach + cyber incident records now tracked and four days still to go…
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 442  
-https://x.com/0xSammy/status/2136846809737949401
+I’ve updated the spreadsheet + chart; the revised https://t.co/1ms15CifLJ https://t.co/UwMcxlMhTZ
 
-## 2026-12-26 15:39 UTC · цитата
+❤ 44 · 🔁 6 · 💬 13 · цитат 1 · просмотров 6149  
+https://x.com/0xSammy/status/2137286190474661995
 
-“These businesses have to be nationalized. Because if you don’t nationalize them, then every single one of my clients is going to sue”
+## 2026-12-27 22:16 UTC · ответ
 
-Pretty wild take from Palantir CEO Alex Karp, but I can see the logic…
+@aaronjmars Pretty nuts
 
-Imagine spending 20 years building your competitive advantage, only to https://t.co/R596FK9iSc
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 168  
+https://x.com/0xSammy/status/2137311803633701171
 
-❤ 17 · 🔁 1 · 💬 1 · цитат 0 · просмотров 7061  
-https://x.com/0xSammy/status/2136849313875603933
+## 2026-12-27 22:17 UTC · ответ
 
-## 2026-12-26 18:27 UTC · ответ
+@DimkatG 🤝
 
-@rohanrkumar It’s wild man
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 144  
+https://x.com/0xSammy/status/2137311841546031227
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 301  
-https://x.com/0xSammy/status/2136891612815102361
+## 2026-12-27 22:17 UTC · ответ
 
-## 2026-12-26 18:36 UTC · ответ
+@BetmanJoe 💯
 
-@waleswoosh Spill the beans
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
+https://x.com/0xSammy/status/2137311899402617319
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 369  
-https://x.com/0xSammy/status/2136893859414081868
+## 2026-12-27 22:17 UTC · ответ
 
-## 2026-12-26 21:53 UTC · репост
+@hurulhain1 Projected based on number per day in past 30 days
 
-RT @opentensor: Elon Musk is moving Grok to looped models, and he just replied to research on that design from Bittensor's Subnet 3.
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 124  
+https://x.com/0xSammy/status/2137312006126645360
 
-Teuto…
+## 2026-12-27 22:17 UTC · ответ
 
-❤ 0 · 🔁 237 · 💬 0 · цитат 0 · просмотров 2468  
-https://x.com/0xSammy/status/2136943461030821922
+@ShinKiro14 Yeah concerning
 
-## 2026-12-26 22:10 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
+https://x.com/0xSammy/status/2137312040297386214
 
-@CryptoTaxSucks If prediction markets are construed as gambling in the U.K. I’d consider moving over to that full time
+## 2026-12-27 22:48 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 826  
-https://x.com/0xSammy/status/2136947735807021318
+@FabianoSolana Absolute savage deciding to farm blast instead of hype 😭
 
-## 2026-12-26 22:12 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 334  
+https://x.com/0xSammy/status/2137319773591535638
 
-@MINHxDYNASTY Stars are a godsend
+## 2026-12-28 06:04 UTC · репост
 
-Crazy thing is people still pay 😂
+RT: I massively underestimated the number of cyber incidents for December 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 376  
-https://x.com/0xSammy/status/2136948366453916034
+515 were originally projected for the whole of December
 
-## 2026-12-26 22:15 UTC · ответ
+But we are ALREADY at 620 breach + cyber incident records now tracked and four days still to go…
 
-@frankdegods Distribution is king
+I’ve updated the spreadsheet + chart; the revised https://t.co/1ms15CifLJ https://t.co/UwMcxlMhTZ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 405  
-https://x.com/0xSammy/status/2136948947877089581
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/0xSammy/status/2137429586858098804
 
-## 2026-12-26 22:45 UTC · ответ
+## 2026-12-28 06:05 UTC · ответ
 
-@BSCNews Euros though; loses its efficacy
+@luois3303 Wdym?
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 293  
-https://x.com/0xSammy/status/2136956698770174154
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
+https://x.com/0xSammy/status/2137429691372060872
+
+## 2026-12-28 06:33 UTC · репост
+
+RT: AI is accelerating hacks and exploits. This is why I say its no longer worth it to be using low yield strategies in DeFi.
+
+Only higher yield/reward strategies are now viable since risk is going up across the board.
+
+Sometimes no yield is better than low yield. https://t.co/tfm4D5RPmV https://t.co/pVe11G9gEq
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1713  
+https://x.com/0xSammy/status/2137436689605775797

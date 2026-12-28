@@ -1,18 +1,16 @@
-# @zeuuss_01 — посты за 2026-12-27
+# @zeuuss_01 — посты за 2026-12-28
 
 Всего: 1
 
-## 2026-12-26 23:09 UTC · цитата
+## 2026-12-27 20:19 UTC · репост
 
-the history niche is F**KING INSANE
+RT: This is the most advanced game ever built with Claude Opus 5.6 + Higgsfield MCP
 
-this channel pulled 20M+ views on just 9 shorts with tiny cartoon guys
+AAA racing simulator. Two weeks to build from scratch
 
-Claude Opus 5.6 can now recreate this format and i'm giving the workflow away for FREE
+&gt; Multiplayer
+&gt; Maps from real-world cities and circuits, including ALL 5.793 km and 11 turns of the Monza Circuit
+&gt; 41 playable cars with https://t.co/OkQQRKoiq2
 
-1. grab this free skill: https://t.co/p80Z9M1jWP
-2. post a SHIT TON of videos
-3. https://t.co/GRWhPkeTxQ https://t.co/5NYFFsbWyI
-
-❤ 139 · 🔁 15 · 💬 3 · цитат 0 · просмотров 14116  
-https://x.com/zeuuss_01/status/2136962527313777046
+❤ 0 · 🔁 378 · 💬 0 · цитат 0 · просмотров 657  
+https://x.com/zeuuss_01/status/2137282153624776798
