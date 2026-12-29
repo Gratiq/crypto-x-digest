@@ -1,228 +1,414 @@
-# @inversebrah — посты за 2026-12-28
+# @inversebrah — посты за 2026-12-29
 
-Всего: 29
+Всего: 51
 
-## 2026-12-27 20:43 UTC · репост
+## 2026-12-28 07:47 UTC · пост
 
-RT: @coinbureau When it comes to taxes, suddenly every country recognizes crypto
+how would smolting kno watafak https://t.co/RcfmPlLxqC
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 2129  
-https://x.com/inversebrah/status/2137288245704835558
+❤ 120 · 🔁 1 · 💬 11 · цитат 1 · просмотров 11325  
+https://x.com/inversebrah/status/2137455379642769525
 
-## 2026-12-27 20:43 UTC · репост
+## 2026-12-28 07:48 UTC · ответ
 
-RT: @inversebrah Smolting in a bikini would be nice
+@PumpDotFunGuy @papertrade_xyz volatility is gud wen ur on x1000
 
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 2206  
-https://x.com/inversebrah/status/2137288390941048944
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 217  
+https://x.com/inversebrah/status/2137455748968038561
 
-## 2026-12-27 20:46 UTC · цитата
+## 2026-12-28 07:49 UTC · репост
 
-aww LMWOOO https://t.co/I1jcvw50ln
+RT @Taobrah: smoltings cousin gettin the treatment
 
-❤ 46 · 🔁 4 · 💬 5 · цитат 0 · просмотров 5763  
-https://x.com/inversebrah/status/2137289090487955464
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2313  
+https://x.com/inversebrah/status/2137455837899812894
 
-## 2026-12-27 20:47 UTC · ответ
+## 2026-12-28 07:49 UTC · пост
 
-@AlenaDaOG @clavicular le best stories need to ripen b4 smolchaining :3
+is dere a concern? https://t.co/783Xbrz35d
 
-❤ 5 · 🔁 1 · 💬 2 · цитат 0 · просмотров 354  
-https://x.com/inversebrah/status/2137289230128976086
+❤ 87 · 🔁 2 · 💬 7 · цитат 0 · просмотров 11744  
+https://x.com/inversebrah/status/2137455950760198268
 
-## 2026-12-27 20:53 UTC · цитата
+## 2026-12-28 08:48 UTC · пост
 
-potentially longer sentence dan sbf and dose pipl wif 30+ arrests who end up murkin pipl in burgerland
+. https://t.co/MbZ2U2tFnO
 
-wat a country ngw lmeow https://t.co/5EJKglejHN
+❤ 116 · 🔁 1 · 💬 9 · цитат 0 · просмотров 18225  
+https://x.com/inversebrah/status/2137470675984228680
 
-❤ 76 · 🔁 1 · 💬 7 · цитат 0 · просмотров 12545  
-https://x.com/inversebrah/status/2137290761943281770
+## 2026-12-28 08:48 UTC · ответ
 
-## 2026-12-27 20:59 UTC · пост
+@yishanyugong @realtommybib nfa indeed
 
-would mog https://t.co/8AEXsyw8mk
+❤ 5 · 🔁 2 · 💬 2 · цитат 0 · просмотров 747  
+https://x.com/inversebrah/status/2137470823783149784
 
-❤ 142 · 🔁 5 · 💬 6 · цитат 0 · просмотров 9843  
-https://x.com/inversebrah/status/2137292411789549653
+## 2026-12-28 08:59 UTC · ответ
 
-## 2026-12-27 21:01 UTC · репост
+@itsdeaann @clavicular *than :3
 
-RT: "honey, come look, all the 'scientists' and 'experts' have been faking their data this whole time" https://t.co/G9hTXVMhJe
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2206  
+https://x.com/inversebrah/status/2137473493205938273
 
-❤ 0 · 🔁 2409 · 💬 0 · цитат 0 · просмотров 2155  
-https://x.com/inversebrah/status/2137292818167267645
+## 2026-12-28 08:59 UTC · ответ
 
-## 2026-12-27 21:06 UTC · ответ
+@itsjustcornbro @joostienXD @FBI otay :3
 
-@lostbutlucky @Riowgmi https://t.co/cht6z3VqnH
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 234  
+https://x.com/inversebrah/status/2137473599028252932
 
-❤ 4 · 🔁 1 · 💬 0 · цитат 0 · просмотров 288  
-https://x.com/inversebrah/status/2137294121023025248
+## 2026-12-28 09:00 UTC · ответ
 
-## 2026-12-27 21:08 UTC · пост
+@0xSammy watever did dat turkey do to u watafak :C
 
-tl snippet ._ . https://t.co/zXuxDqr0FG
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 899  
+https://x.com/inversebrah/status/2137473734814617656
 
-❤ 32 · 🔁 1 · 💬 5 · цитат 0 · просмотров 6102  
-https://x.com/inversebrah/status/2137294495058452737
+## 2026-12-28 09:01 UTC · цитата
 
-## 2026-12-27 21:12 UTC · репост
+debate https://t.co/xEJWLf1paL
 
-RT: Yes the guys with insignificant amounts of money are the ones sending every coin to zero.
+❤ 37 · 🔁 0 · 💬 11 · цитат 0 · просмотров 11628  
+https://x.com/inversebrah/status/2137473903211778445
 
-How silly of me. https://t.co/93kNlbnE43 https://t.co/jDkU6snpAl
+## 2026-12-28 09:01 UTC · ответ
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 2000  
-https://x.com/inversebrah/status/2137295637742018872
+@itsjustcornbro @joostienXD @FBI D:&lt;
 
-## 2026-12-27 21:13 UTC · репост
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 258  
+https://x.com/inversebrah/status/2137474011164721371
 
-RT: https://t.co/C8F3lnnc6N https://t.co/kqDGJaSSG4
+## 2026-12-28 20:09 UTC · пост
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 2124  
-https://x.com/inversebrah/status/2137295922489143412
+dis fkn guy &gt;_&lt; https://t.co/UTwrNTUGvC
 
-## 2026-12-27 21:24 UTC · пост
+❤ 140 · 🔁 8 · 💬 10 · цитат 0 · просмотров 14110  
+https://x.com/inversebrah/status/2137642164918345872
 
-now we here https://t.co/UWiQAcXjdd
+## 2026-12-28 20:11 UTC · репост
 
-❤ 82 · 🔁 1 · 💬 7 · цитат 0 · просмотров 10122  
-https://x.com/inversebrah/status/2137298483585699888
+RT @zachxbt: 1/ Meet Chase Senecal (HZ / @CC ), a Maine based threat actor involved in data extortion groups Redact &amp; Falcon, which have ex…
 
-## 2026-12-27 21:25 UTC · репост
+❤ 0 · 🔁 282 · 💬 0 · цитат 0 · просмотров 1259  
+https://x.com/inversebrah/status/2137642521610318062
 
-RT: Guys who lied about their age and landed on the beaches of Normandy would be forced to sit in a car seat in California today. https://t.co/E0szwR4XqV
+## 2026-12-28 20:17 UTC · пост
 
-❤ 0 · 🔁 212 · 💬 0 · цитат 0 · просмотров 2159  
-https://x.com/inversebrah/status/2137298777728061464
+business https://t.co/302i289uv8
 
-## 2026-12-27 21:30 UTC · цитата
+❤ 60 · 🔁 4 · 💬 9 · цитат 0 · просмотров 6680  
+https://x.com/inversebrah/status/2137644157753782764
 
-todays snapshot 
+## 2026-12-28 21:13 UTC · пост
 
-developing story
+yo
 
-potentially https://t.co/olBKsM3xVI https://t.co/jptpgtaWge
+uhh
 
-❤ 21 · 🔁 0 · 💬 3 · цитат 2 · просмотров 7924  
-https://x.com/inversebrah/status/2137300229829628211
+hmmm https://t.co/sLKnaRHjS9
 
-## 2026-12-27 21:31 UTC · цитата
+❤ 41 · 🔁 1 · 💬 9 · цитат 0 · просмотров 11610  
+https://x.com/inversebrah/status/2137658233502466222
 
-pipl and dere wishes
+## 2026-12-28 21:27 UTC · цитата
 
-xmas vibes and all https://t.co/YiAl6Mt9Wy https://t.co/9uawiPA3O0
+banger init https://t.co/RV8y1psSeb
 
-❤ 24 · 🔁 0 · 💬 4 · цитат 0 · просмотров 6335  
-https://x.com/inversebrah/status/2137300453260214396
+❤ 136 · 🔁 6 · 💬 11 · цитат 0 · просмотров 12279  
+https://x.com/inversebrah/status/2137661704360349819
 
-## 2026-12-27 22:33 UTC · пост
+## 2026-12-28 21:58 UTC · пост
 
-&gt;_&lt; https://t.co/uEzZdP0MaS
+mind u
 
-❤ 131 · 🔁 5 · 💬 4 · цитат 0 · просмотров 8895  
-https://x.com/inversebrah/status/2137315967864873358
+no one could ratio the macaroni so according to interwebz laws hes rite https://t.co/FhN4ii5e9P
 
-## 2026-12-27 23:46 UTC · цитата
+❤ 47 · 🔁 4 · 💬 6 · цитат 0 · просмотров 6566  
+https://x.com/inversebrah/status/2137669475583570308
 
-💀💀💀 https://t.co/t9GSh7nsmY
+## 2026-12-28 22:13 UTC · цитата
 
-❤ 59 · 🔁 0 · 💬 4 · цитат 0 · просмотров 6373  
-https://x.com/inversebrah/status/2137334249393115313
+dere both still at $154 lmeow https://t.co/UTn98PuBQg
 
-## 2026-12-28 00:00 UTC · цитата
+❤ 21 · 🔁 1 · 💬 7 · цитат 0 · просмотров 6151  
+https://x.com/inversebrah/status/2137673275631415790
 
-banger
+## 2026-12-28 22:14 UTC · цитата
 
-potentially https://t.co/4amxUcEznm
+sol $60, hype $67
 
-❤ 21 · 🔁 1 · 💬 4 · цитат 0 · просмотров 5039  
-https://x.com/inversebrah/status/2137337828715741577
+liek ~3 days to go https://t.co/XPDZARE9bl
 
-## 2026-12-28 00:04 UTC · пост
+❤ 35 · 🔁 0 · 💬 6 · цитат 0 · просмотров 8943  
+https://x.com/inversebrah/status/2137673519408525821
 
-wat was on hoomans minds dis holiday szn, smolchained https://t.co/65xT6a5XvL
+## 2026-12-28 22:47 UTC · пост
 
-❤ 49 · 🔁 1 · 💬 3 · цитат 0 · просмотров 7943  
-https://x.com/inversebrah/status/2137338888536670715
+r u optimistic about the world at large for the next ~10-15 years?  
 
-## 2026-12-28 00:10 UTC · пост
+#poll pls RT
 
-le final days of 2026 on ct
+A.) genuinely optimistic  
 
-gon similar to how every other day in 2026 been
+B.) hopeful, despite not really being optimistic  
 
-(smolchained for dose who come after) https://t.co/gI2rl3naOF
+C.) (only) shorter term pessimistic or slightly pessimistic/neutral 
 
-❤ 68 · 🔁 3 · 💬 7 · цитат 0 · просмотров 6754  
-https://x.com/inversebrah/status/2137340482175070326
+D.) dreadfully pessimistic
 
-## 2026-12-28 00:12 UTC · цитата
+❤ 43 · 🔁 10 · 💬 21 · цитат 3 · просмотров 9162  
+https://x.com/inversebrah/status/2137681965247807700
 
-potential banger tbw https://t.co/gy61aIgqFu
+## 2026-12-28 22:48 UTC · пост
 
-❤ 48 · 🔁 2 · 💬 5 · цитат 0 · просмотров 9927  
-https://x.com/inversebrah/status/2137340802397503712
+have ur world view or your hopes for the future changed the past 2 years?
 
-## 2026-12-28 00:14 UTC · ответ
+#poll pls RT
 
-@clocktoss smolting thot selling hoomans was kinda illegal wtf
+A.) not (really) changed
 
-❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 398  
-https://x.com/inversebrah/status/2137341437763313665
+B.) slight positive change
 
-## 2026-12-28 00:15 UTC · цитата
+C.) slight negative change
 
-japanese pipl or https://t.co/NQX0QLSXDS
+D.) (somewat) drastic change
 
-❤ 37 · 🔁 1 · 💬 5 · цитат 0 · просмотров 6188  
-https://x.com/inversebrah/status/2137341734644507115
+❤ 34 · 🔁 9 · 💬 10 · цитат 2 · просмотров 8637  
+https://x.com/inversebrah/status/2137682150627676344
 
-## 2026-12-28 00:25 UTC · пост
+## 2026-12-29 03:17 UTC · цитата
 
-pipl just instinctively love jimmy https://t.co/0e9prSYZuR
+discuss https://t.co/CXJhxRvz7I
 
-❤ 66 · 🔁 2 · 💬 9 · цитат 2 · просмотров 12491  
-https://x.com/inversebrah/status/2137344099703529717
+❤ 29 · 🔁 0 · 💬 11 · цитат 0 · просмотров 10908  
+https://x.com/inversebrah/status/2137749729677353011
 
-## 2026-12-28 00:30 UTC · цитата
+## 2026-12-29 03:18 UTC · репост
 
-possibilities 
+RT @IterIntellectus: LMFAO, they are trying to hide the crimes
 
-be endless https://t.co/0iWB3p5O8v https://t.co/Xt70I15TPI
+in the LAST MONTH alone, 16 scientific, historical, and cultural databases…
 
-❤ 53 · 🔁 1 · 💬 4 · цитат 0 · просмотров 7522  
-https://x.com/inversebrah/status/2137345323219759538
+❤ 0 · 🔁 4605 · 💬 0 · цитат 0 · просмотров 1652  
+https://x.com/inversebrah/status/2137749993218044224
 
-## 2026-12-28 05:10 UTC · ответ
+## 2026-12-29 03:32 UTC · репост
 
-@teledamage not sure hes lower dan le walkin corpse b4 ngw
+RT @ChristianHeiens: Incredible. https://t.co/tp4FaymAVZ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
-https://x.com/inversebrah/status/2137415940707119457
+❤ 0 · 🔁 967 · 💬 0 · цитат 0 · просмотров 1698  
+https://x.com/inversebrah/status/2137753672100786365
 
-## 2026-12-28 05:18 UTC · пост
+## 2026-12-29 03:36 UTC · цитата
 
-societal progress iwo ^.^ https://t.co/FiVtE99U87
+scenes https://t.co/IRFXDTdGLl https://t.co/OZfoOIrEjz
 
-❤ 18 · 🔁 0 · 💬 7 · цитат 0 · просмотров 3869  
-https://x.com/inversebrah/status/2137417986193715250
+❤ 52 · 🔁 4 · 💬 2 · цитат 1 · просмотров 5003  
+https://x.com/inversebrah/status/2137754484663341231
 
-## 2026-12-28 05:21 UTC · репост
+## 2026-12-29 03:36 UTC · репост
 
-RT: &gt;*punches agent*👊
-&gt;Agent: "I'm calling HR"
-&gt;"Buddy, I am HR"
+RT @inversebrah: pls share 'round 💚
 
-😭 https://t.co/K7VuFYFqnK https://t.co/BgU5jYQYTA
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/inversebrah/status/2137754563247775848
 
-❤ 0 · 🔁 153 · 💬 0 · цитат 0 · просмотров 1484  
-https://x.com/inversebrah/status/2137418607416225816
+## 2026-12-29 03:37 UTC · пост
 
-## 2026-12-28 05:22 UTC · цитата
+ratio https://t.co/rBoEtv0am5
 
-https://t.co/KqtezCV3wK https://t.co/dw8Vqd56ah
+❤ 38 · 🔁 3 · 💬 4 · цитат 0 · просмотров 4258  
+https://x.com/inversebrah/status/2137754936813425081
 
-❤ 63 · 🔁 1 · 💬 12 · цитат 2 · просмотров 4723  
-https://x.com/inversebrah/status/2137418866494185912
+## 2026-12-29 03:43 UTC · цитата
+
+banger quotes and replies https://t.co/6bK2i3ioZh https://t.co/ZLJgkOmOl4
+
+❤ 29 · 🔁 2 · 💬 1 · цитат 0 · просмотров 5297  
+https://x.com/inversebrah/status/2137756283721904430
+
+## 2026-12-29 03:45 UTC · пост
+
+algo https://t.co/EugY99GomE
+
+❤ 63 · 🔁 3 · 💬 5 · цитат 0 · просмотров 6372  
+https://x.com/inversebrah/status/2137756792201597252
+
+## 2026-12-29 03:54 UTC · репост
+
+RT @NIHDirector_Jay: Thanks to SI, we’re now getting an avalanche of new evidence about possible cases of fraud, misconduct, and faulty dat…
+
+❤ 0 · 🔁 3750 · 💬 0 · цитат 0 · просмотров 1533  
+https://x.com/inversebrah/status/2137759043548827875
+
+## 2026-12-29 03:54 UTC · репост
+
+RT @kieralwellness: Peer reviewed is over.
+
+Harvards research data repository is offline.
+
+Nature - temporarily offline.
+
+SpringerLink - of…
+
+❤ 0 · 🔁 5075 · 💬 0 · цитат 0 · просмотров 1489  
+https://x.com/inversebrah/status/2137759146942587156
+
+## 2026-12-29 03:55 UTC · репост
+
+RT @politicalmath: This is the funniest inside joke ever
+1) Academic researchers fabricate data using a random number generator
+2) They onl…
+
+❤ 0 · 🔁 2390 · 💬 0 · цитат 0 · просмотров 1591  
+https://x.com/inversebrah/status/2137759299132874780
+
+## 2026-12-29 04:09 UTC · цитата
+
+wat happened to hes face watafak https://t.co/dC2ZxZqSBg
+
+❤ 56 · 🔁 1 · 💬 15 · цитат 0 · просмотров 8881  
+https://x.com/inversebrah/status/2137763005794275550
+
+## 2026-12-29 04:18 UTC · репост
+
+RT @inversebrah: pipl just instinctively love jimmy https://t.co/0e9prSYZuR
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/inversebrah/status/2137765121539899607
+
+## 2026-12-29 04:24 UTC · пост
+
+pipl been reactin, smolchained https://t.co/NSi7HHn1Au
+
+❤ 20 · 🔁 0 · 💬 1 · цитат 0 · просмотров 3893  
+https://x.com/inversebrah/status/2137766626280059199
+
+## 2026-12-29 04:26 UTC · пост
+
+in other news https://t.co/eok8QttVIG
+
+❤ 28 · 🔁 1 · 💬 4 · цитат 0 · просмотров 4482  
+https://x.com/inversebrah/status/2137767312912724378
+
+## 2026-12-29 05:37 UTC · репост
+
+RT @inversebrah: dis fkn guy &gt;_&lt; https://t.co/UTwrNTUGvC
+
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/inversebrah/status/2137785143029109208
+
+## 2026-12-29 05:38 UTC · репост
+
+RT @rektadult: @inversebrah some frogs will continue to deny their pondlike origins until it’s too late. we all know
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1616  
+https://x.com/inversebrah/status/2137785388978802827
+
+## 2026-12-29 06:06 UTC · цитата
+
+discuss https://t.co/ywqZp9Sf6F
+
+❤ 52 · 🔁 1 · 💬 11 · цитат 0 · просмотров 6028  
+https://x.com/inversebrah/status/2137792315100135601
+
+## 2026-12-29 06:10 UTC · пост
+
+algo on topic https://t.co/PipaDIzd68
+
+❤ 13 · 🔁 1 · 💬 4 · цитат 1 · просмотров 3064  
+https://x.com/inversebrah/status/2137793261716774968
+
+## 2026-12-29 06:20 UTC · цитата
+
+tis somehow relevant to how smolting isnt a frog but many mistakenly think so
+
+its probably teh color dat confuses sinpler, ignorant pipl https://t.co/SS2NV01ocl
+
+❤ 13 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2704  
+https://x.com/inversebrah/status/2137795896700174839
+
+## 2026-12-29 06:28 UTC · цитата
+
+smolting could take morty and khan 2v1 easy iwo https://t.co/EngjddGVwM
+
+❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2853  
+https://x.com/inversebrah/status/2137797769981227138
+
+## 2026-12-29 06:29 UTC · цитата
+
+https://t.co/5MLrnEhZRK https://t.co/7pHFraPKMO
+
+❤ 9 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2402  
+https://x.com/inversebrah/status/2137798227810308263
+
+## 2026-12-29 06:33 UTC · ответ
+
+@MeggyKr its fine on browser tbw
+
+tell dem twatter ui idiots to stop screwin round iwo https://t.co/aHrRfAlfAy
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 120  
+https://x.com/inversebrah/status/2137799038061998157
+
+## 2026-12-29 06:33 UTC · репост
+
+RT @inversebrah: r u optimistic about the world at large for the next ~10-15 years?  
+
+#poll pls RT
+
+A.) genuinely optimistic  
+
+B.) hopefu…
+
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/inversebrah/status/2137799164608319586
+
+## 2026-12-29 06:34 UTC · ответ
+
+@ezpzillionaire ._. https://t.co/Igqw5xf2rP
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 108  
+https://x.com/inversebrah/status/2137799430485258278
+
+## 2026-12-29 06:35 UTC · ответ
+
+@depressivehacks twatter ui is hopeless (on browser its fine) https://t.co/41fIgZEwkb
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 111  
+https://x.com/inversebrah/status/2137799553705537790
+
+## 2026-12-29 06:36 UTC · ответ
+
+@crypotato_js cc @x u guys need to get beep'd https://t.co/agOj6hWMUM
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 113  
+https://x.com/inversebrah/status/2137799835101380662
+
+## 2026-12-29 06:36 UTC · репост
+
+RT @inversebrah: have ur world view or your hopes for the future changed the past 2 years?
+
+#poll pls RT
+
+A.) not (really) changed
+
+B.) sli…
+
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/inversebrah/status/2137799903019507891
+
+## 2026-12-29 06:37 UTC · цитата
+
+gigabanger? https://t.co/a30GtsnVaW
+
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2423  
+https://x.com/inversebrah/status/2137800279533994396
+
+## 2026-12-29 06:39 UTC · цитата
+
+o_ o https://t.co/Rr1YHdkW6M
+
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2575  
+https://x.com/inversebrah/status/2137800599165112684

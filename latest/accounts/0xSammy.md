@@ -1,119 +1,95 @@
-# @0xSammy — посты за 2026-12-28
+# @0xSammy — посты за 2026-12-29
 
-Всего: 14
+Всего: 12
 
-## 2026-12-27 09:47 UTC · ответ
+## 2026-12-28 08:57 UTC · цитата
 
-@eth_apple @binance @heyibinance @sisibinance @Yuki27__ @randyxbinance @vianebnb @ethpopoki Wonder if @VitalikButerin can mint my Ethereum I deposited on ETH mainnet to my Abstract smart wallet 😂😭
+Can someone tell Trump to chill so we can at least finish our Christmas turkey https://t.co/H6XxVW5NaR
 
-Apparently you can’t access funds bridged to chains other than Abstract chain when sent to their smart wallets - it’s been locked there for a few years now and
+❤ 60 · 🔁 0 · 💬 11 · цитат 1 · просмотров 7702  
+https://x.com/0xSammy/status/2137472996335874396
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 942  
-https://x.com/0xSammy/status/2137123135690252702
+## 2026-12-28 09:18 UTC · ответ
 
-## 2026-12-27 09:49 UTC · ответ
+@inversebrah It gave me food poisoning last Christmas
 
-@poof_eth I’m letting robos nowhere near my nuts 😂
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 330  
+https://x.com/0xSammy/status/2137478396624179580
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 606  
-https://x.com/0xSammy/status/2137123622645043300
+## 2026-12-28 09:19 UTC · ответ
 
-## 2026-12-27 18:55 UTC · ответ
+@DimkatG 💯
 
-@nevscape Wild
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 173  
+https://x.com/0xSammy/status/2137478423538794942
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 274  
-https://x.com/0xSammy/status/2137261059178217625
+## 2026-12-28 09:19 UTC · ответ
 
-## 2026-12-27 20:29 UTC · ответ
+@nftchains Most do
 
-@GrindingPoet lol wtf is going on
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 162  
+https://x.com/0xSammy/status/2137478447458885647
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 378  
-https://x.com/0xSammy/status/2137284843645845997
+## 2026-12-28 09:21 UTC · ответ
 
-## 2026-12-27 20:35 UTC · цитата
+@laurashin Amen
 
-I massively underestimated the number of cyber incidents for December 
+The year of the entrepreneur
 
-515 were originally projected for the whole of December
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 273  
+https://x.com/0xSammy/status/2137479052109762681
 
-But we are ALREADY at 620 breach + cyber incident records now tracked and four days still to go…
+## 2026-12-28 12:50 UTC · ответ
 
-I’ve updated the spreadsheet + chart; the revised https://t.co/1ms15CifLJ https://t.co/UwMcxlMhTZ
+@Cryptoinsightuk 😭
 
-❤ 44 · 🔁 6 · 💬 13 · цитат 1 · просмотров 6149  
-https://x.com/0xSammy/status/2137286190474661995
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 148  
+https://x.com/0xSammy/status/2137531584882573314
 
-## 2026-12-27 22:16 UTC · ответ
+## 2026-12-28 12:50 UTC · ответ
 
-@aaronjmars Pretty nuts
+@OnlyZen_PK Unforgiving
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 168  
-https://x.com/0xSammy/status/2137311803633701171
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 153  
+https://x.com/0xSammy/status/2137531639509241939
 
-## 2026-12-27 22:17 UTC · ответ
+## 2026-12-28 12:55 UTC · ответ
 
-@DimkatG 🤝
+@FabianoSolana Many such cases 😂
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 144  
-https://x.com/0xSammy/status/2137311841546031227
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 326  
+https://x.com/0xSammy/status/2137532804930166839
 
-## 2026-12-27 22:17 UTC · ответ
+## 2026-12-28 13:58 UTC · ответ
 
-@BetmanJoe 💯
+@punk9059 Fair point, the ego on the guy is out of whack
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 136  
-https://x.com/0xSammy/status/2137311899402617319
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 207  
+https://x.com/0xSammy/status/2137548816211497257
 
-## 2026-12-27 22:17 UTC · ответ
+## 2026-12-28 14:00 UTC · ответ
 
-@hurulhain1 Projected based on number per day in past 30 days
+@orangie Bruh
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 124  
-https://x.com/0xSammy/status/2137312006126645360
+Timing on this
 
-## 2026-12-27 22:17 UTC · ответ
+Are you a Russian plant? 😬
 
-@ShinKiro14 Yeah concerning
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 614  
+https://x.com/0xSammy/status/2137549229933363401
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 167  
-https://x.com/0xSammy/status/2137312040297386214
+## 2026-12-28 19:39 UTC · ответ
 
-## 2026-12-27 22:48 UTC · ответ
+@JohnnyCrust4 @Kalshi Damn Daniel
 
-@FabianoSolana Absolute savage deciding to farm blast instead of hype 😭
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 444  
+https://x.com/0xSammy/status/2137634625371386066
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 334  
-https://x.com/0xSammy/status/2137319773591535638
+## 2026-12-29 01:10 UTC · репост
 
-## 2026-12-28 06:04 UTC · репост
+RT @ThinkingUSD: 2027 is going to be the most important year of your life. 
 
-RT: I massively underestimated the number of cyber incidents for December 
+Lock the fuck in.
 
-515 were originally projected for the whole of December
-
-But we are ALREADY at 620 breach + cyber incident records now tracked and four days still to go…
-
-I’ve updated the spreadsheet + chart; the revised https://t.co/1ms15CifLJ https://t.co/UwMcxlMhTZ
-
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/0xSammy/status/2137429586858098804
-
-## 2026-12-28 06:05 UTC · ответ
-
-@luois3303 Wdym?
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 90  
-https://x.com/0xSammy/status/2137429691372060872
-
-## 2026-12-28 06:33 UTC · репост
-
-RT: AI is accelerating hacks and exploits. This is why I say its no longer worth it to be using low yield strategies in DeFi.
-
-Only higher yield/reward strategies are now viable since risk is going up across the board.
-
-Sometimes no yield is better than low yield. https://t.co/tfm4D5RPmV https://t.co/pVe11G9gEq
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 1713  
-https://x.com/0xSammy/status/2137436689605775797
+❤ 0 · 🔁 321 · 💬 0 · цитат 0 · просмотров 1972  
+https://x.com/0xSammy/status/2137717952732631550

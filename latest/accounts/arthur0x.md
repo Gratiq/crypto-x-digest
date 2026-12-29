@@ -1,31 +1,17 @@
-# @arthur0x — посты за 2026-12-28
+# @arthur0x — посты за 2026-12-29
 
-Всего: 4
+Всего: 2
 
-## 2026-12-28 05:44 UTC · ответ
+## 2026-12-28 20:16 UTC · репост
 
-@hunvreus Kind of accurate
+RT @Tobi_Msp: I'm getting increasingly uncomfortable with how casually companies ask us to upload our government-issued IDs to use their se…
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 435  
-https://x.com/arthur0x/status/2137424473011990836
+❤ 0 · 🔁 1187 · 💬 0 · цитат 0 · просмотров 1711  
+https://x.com/arthur0x/status/2137643918632325580
 
-## 2026-12-28 06:04 UTC · ответ
+## 2026-12-29 06:44 UTC · ответ
 
-@john_ng_p Looks like you're describing @NEARProtocol
+@kongbadaa Chili crab
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 671  
-https://x.com/arthur0x/status/2137429348101832937
-
-## 2026-12-28 06:06 UTC · ответ
-
-@tuakdotsol Because there's little high end tourism in KL.
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 574  
-https://x.com/arthur0x/status/2137429902618239465
-
-## 2026-12-28 07:05 UTC · ответ
-
-@litocoen Hahahahahaha
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 191  
-https://x.com/arthur0x/status/2137444908676071741
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
+https://x.com/arthur0x/status/2137801899160068316

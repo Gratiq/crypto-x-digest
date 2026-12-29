@@ -1,49 +1,58 @@
-# @santiagoroel — посты за 2026-12-28
+# @santiagoroel — посты за 2026-12-29
 
 Всего: 6
 
-## 2026-12-27 11:31 UTC · репост
+## 2026-12-28 13:44 UTC · репост
 
-RT: If books are so great why are so few people reading them? If exercise is so good for you why do most people stay on the couch? If Linux is better why are people still using Windows? https://t.co/30kUQtITkq
+RT @Math_files: https://t.co/k1DZ0sBAdf
 
-❤ 0 · 🔁 410 · 💬 0 · цитат 0 · просмотров 1372  
-https://x.com/santiagoroel/status/2137149255005642779
+❤ 0 · 🔁 458 · 💬 0 · цитат 0 · просмотров 1382  
+https://x.com/santiagoroel/status/2137545297828212896
 
-## 2026-12-27 15:04 UTC · репост
+## 2026-12-28 14:33 UTC · пост
 
-RT: In 2023 I convinced myself I was going to go broke... https://t.co/rFRGzabbEc
+"People believe that suffering makes them worthy.
 
-❤ 0 · 🔁 735 · 💬 0 · цитат 0 · просмотров 1336  
-https://x.com/santiagoroel/status/2137202882441334933
+To have wonderful things in our lives without having suffered for them somehow translates to us feeling as though we haven't truly 'earned' them and therefore, they are not completely ours.
 
-## 2026-12-27 18:07 UTC · ответ
+On the flip side: The idea that
 
-@EvanWritesOnX @JasonYanowitz
+❤ 43 · 🔁 2 · 💬 2 · цитат 2 · просмотров 6319  
+https://x.com/santiagoroel/status/2137557656340418974
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 260  
-https://x.com/santiagoroel/status/2137248899605934350
+## 2026-12-29 00:25 UTC · репост
 
-## 2026-12-27 20:45 UTC · репост
+RT @ML_Philosophy: “The world is not against you. Nor is it in your favor. It was never thinking of you.”
 
-RT: AI is helping expose fraud in science &amp; academia
+—Marcus Aurelius, Meditations
 
-Medicine and Biology are the fields with the most fraud https://t.co/aKoGn4gBqW
+❤ 0 · 🔁 80 · 💬 0 · цитат 0 · просмотров 1031  
+https://x.com/santiagoroel/status/2137706587989123525
 
-❤ 0 · 🔁 2944 · 💬 0 · цитат 0 · просмотров 1286  
-https://x.com/santiagoroel/status/2137288827878494417
+## 2026-12-29 00:35 UTC · цитата
 
-## 2026-12-27 21:57 UTC · пост
+Harry Potter is the most impactful piece of literature across many generations. That was, and still is, my thesis for collecting rare HP books and illustrations. Physical books are also an underappreciated collectible, especially as everything goes digital 📚🪄 https://t.co/YuJiEM7Hod
 
-The Fermi paradox asks why we haven't found aliens all this time. One theory is that advanced civilizations reach the Singularity and evolve into superintelligent forms completely incomprehensible to us.
+❤ 83 · 🔁 2 · 💬 7 · цитат 0 · просмотров 7351  
+https://x.com/santiagoroel/status/2137709061630267431
 
-Vernor Vinge predicted in 1993 we'd reach superintelligence by 2030... https://t.co/t64hYceCfe
+## 2026-12-29 00:41 UTC · репост
 
-❤ 274 · 🔁 18 · 💬 29 · цитат 9 · просмотров 23331  
-https://x.com/santiagoroel/status/2137306814332977413
+RT @santiagoroel: @mastermojo83 https://t.co/LNjD0ypWXa
 
-## 2026-12-27 21:57 UTC · ответ
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1  
+https://x.com/santiagoroel/status/2137710672167264344
 
-Turning out to be one of my favorite books this year: If the Universe Is Teeming with Aliens... Where Is Everybody? by Stephen Webb
+## 2026-12-29 01:01 UTC · ответ
 
-❤ 18 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2134  
-https://x.com/santiagoroel/status/2137306818070376652
+@fullportjoe 1st edition - rare
++ 1st impression - rarer
++ signed - very rare
++ author-annotated - 1-of-1 
+
+Personally, I prefer uncorrected proofs over 1st editions as they are earlier, smaller print runs, unedited text
+
+Condition obviously matters too
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 196  
+https://x.com/santiagoroel/status/2137715541888708686

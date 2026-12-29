@@ -2,53 +2,27 @@
  {
   "username": "arthur0x",
   "username_canon": "arthur0x",
+  "type": "retweet",
+  "created_at": "2026-12-28T20:16:40.000Z",
+  "text": "RT @Tobi_Msp: I'm getting increasingly uncomfortable with how casually companies ask us to upload our government-issued IDs to use their se…",
+  "url": "https://x.com/arthur0x/status/2137643918632325580",
+  "likes": 0,
+  "retweets": 1187,
+  "replies": 0,
+  "quotes": 0,
+  "impressions": 1711
+ },
+ {
+  "username": "arthur0x",
+  "username_canon": "arthur0x",
   "type": "reply",
-  "created_at": "2026-12-28T05:44:40.000Z",
-  "text": "@hunvreus Kind of accurate",
-  "url": "https://x.com/arthur0x/status/2137424473011990836",
+  "created_at": "2026-12-29T06:44:25.000Z",
+  "text": "@kongbadaa Chili crab",
+  "url": "https://x.com/arthur0x/status/2137801899160068316",
   "likes": 0,
   "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 435
- },
- {
-  "username": "arthur0x",
-  "username_canon": "arthur0x",
-  "type": "reply",
-  "created_at": "2026-12-28T06:04:02.000Z",
-  "text": "@john_ng_p Looks like you're describing @NEARProtocol",
-  "url": "https://x.com/arthur0x/status/2137429348101832937",
-  "likes": 5,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 671
- },
- {
-  "username": "arthur0x",
-  "username_canon": "arthur0x",
-  "type": "reply",
-  "created_at": "2026-12-28T06:06:14.000Z",
-  "text": "@tuakdotsol Because there's little high end tourism in KL.",
-  "url": "https://x.com/arthur0x/status/2137429902618239465",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 1,
-  "quotes": 0,
-  "impressions": 574
- },
- {
-  "username": "arthur0x",
-  "username_canon": "arthur0x",
-  "type": "reply",
-  "created_at": "2026-12-28T07:05:52.000Z",
-  "text": "@litocoen Hahahahahaha",
-  "url": "https://x.com/arthur0x/status/2137444908676071741",
-  "likes": 1,
-  "retweets": 0,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 191
+  "impressions": 145
  }
 ]

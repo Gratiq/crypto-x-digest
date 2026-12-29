@@ -1,10 +1,10 @@
-# @tomhschmidt — посты за 2026-12-28
+# @tomhschmidt — посты за 2026-12-29
 
 Всего: 1
 
-## 2026-12-27 20:32 UTC · ответ
+## 2026-12-28 18:34 UTC · репост
 
-@145k4 🔥🔥🔥
+RT @Lighter_xyz: https://t.co/Cv2Zhefykp
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 155  
-https://x.com/tomhschmidt/status/2137285407343534158
+❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 199  
+https://x.com/tomhschmidt/status/2137618139483374014

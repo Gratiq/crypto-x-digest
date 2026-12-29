@@ -1,61 +1,82 @@
-# @choffstein — посты за 2026-12-28
+# @choffstein — посты за 2026-12-29
 
-Всего: 5
+Всего: 9
 
-## 2026-12-27 16:14 UTC · пост
+## 2026-12-28 12:22 UTC · ответ
 
-☠️ death to dad bod
+@sitbyriver9026 No. What I'm saying is that it's not a humble brag. It's just a brag.
 
-🎄 12 Days of Christmas
-2x24kg kettlebells for time 
+I'm out here trying to keep my dad bod dead and buried.
 
-Like the song
-1
-2-1
-3-2-1
-...
-12-11-10-...-2-1
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 66  
+https://x.com/choffstein/status/2137524515466854466
 
-1 devil's press
-2 gorilla rows
-3 thrusters
-4 burpees
-5 clean + ohp
-6 box jumps
-7 goblet squats
-8 sit ups
-9 deadlifts
-10 lunges
-11 pushups
-12 step ups https://t.co/UU2wO2tmpJ
+## 2026-12-28 15:29 UTC · цитата
 
-❤ 256 · 🔁 7 · 💬 18 · цитат 0 · просмотров 23713  
-https://x.com/choffstein/status/2137220548451037412
+One thing I'm proud of with our Return Stacked® ETF suite is that if I get hit by a bus, my wife has  clear instructions of how to build a "3-fund portfolio" out of our ETFs that'll allow me rest easy believing the portfolio will suit her for the rest of her life. https://t.co/vCyMT2yU5o
 
-## 2026-12-27 16:28 UTC · ответ
+❤ 122 · 🔁 3 · 💬 11 · цитат 1 · просмотров 33972  
+https://x.com/choffstein/status/2137571574001603040
 
-Fitness level: works out a lot but also has two kids, doesn't sleep enough, and his weekend diet is basically left over chicken fingers
+## 2026-12-28 15:41 UTC · ответ
 
-❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2197  
-https://x.com/choffstein/status/2137224089005699463
+@ptuomov I can't share funds on Twitter for a variety of compliance reasons.
 
-## 2026-12-27 17:33 UTC · ответ
+But assume the base looks like a 60/40 with a fairly even split between US and Int'l on the stocks.
 
-@MaciekKol I'd define my physique as "once was a race car, now a diesel truck, running on leftover French fry oil."
+Overlay the stocks with managed futures and the bonds with merger arb.
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 406  
-https://x.com/choffstein/status/2137240587648782717
+Something like this:
 
-## 2026-12-27 18:13 UTC · ответ
+❤ 29 · 🔁 1 · 💬 4 · цитат 0 · просмотров 3382  
+https://x.com/choffstein/status/2137574744358617382
 
-@gentsdeal Looks like a brutal session 👏
+## 2026-12-28 18:09 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 303  
-https://x.com/choffstein/status/2137250562965946623
+@Jason73726 @ptuomov Yes.
 
-## 2026-12-27 20:19 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 175  
+https://x.com/choffstein/status/2137611965983785429
 
-@sitbyriver9026 Thanks, but I'm not being humble.
+## 2026-12-28 18:49 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 205  
-https://x.com/choffstein/status/2137282202278695220
+@kkmaway @ptuomov Return stacking.  Portable alpha.  Overlay.  Leverage.  All of the above.
+
+(Bonds here being US Treasuries, though, not US Aggregate.)
+
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 458  
+https://x.com/choffstein/status/2137622079864439210
+
+## 2026-12-28 18:59 UTC · ответ
+
+@kkmaway @ptuomov Portfolio-level is definitely the right way to think about it.  
+
+In my case, we don't have a "Stocks + Merger Arbitrage" fund, hence my specificity of "Bonds + Merger Arbitrage" in terms of how my wife would actually implement it.
+
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 347  
+https://x.com/choffstein/status/2137624397259378875
+
+## 2026-12-28 19:10 UTC · ответ
+
+@python_choke @ptuomov Simplicity goes a long way when you're trying to leave your spouse instructions on what to do after you die.
+
+Honestly, just saying something like: "use these three funds and rebalance back to 33% / 33% / 33%" would probably be even easier and good enough.
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 145  
+https://x.com/choffstein/status/2137627175402815976
+
+## 2026-12-28 20:43 UTC · ответ
+
+@RampCapitalLLC just vibing in general, it seems
+
+❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 802  
+https://x.com/choffstein/status/2137650623495672067
+
+## 2026-12-29 01:03 UTC · пост
+
+Lost my voice and trying to get my kids ready for bed. 
+
+I sound like Batman reprimanding a toddler. https://t.co/a0beL0GzSU
+
+❤ 9 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2586  
+https://x.com/choffstein/status/2137716176960540736

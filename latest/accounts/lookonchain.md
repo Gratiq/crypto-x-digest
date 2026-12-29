@@ -1,72 +1,119 @@
-# @lookonchain — посты за 2026-12-28
+# @lookonchain — посты за 2026-12-29
 
-Всего: 7
+Всего: 9
 
-## 2026-12-27 11:14 UTC · пост
+## 2026-12-28 08:59 UTC · пост
 
-Trader 0x8F43 went long on 11.655 $BTC ($580K) on @Aster_DEX near the bottom at $42,900 10 days ago and is now up $80.5K (+69.36%).
+The total accounts on #TRON has reached 423.26M, with an average of 200,000 new accounts added daily.
 
-https://t.co/kGjduPVugy https://t.co/HhSLF0fEck
+https://t.co/DCzoGxHFcZ https://t.co/puJHlDCnRe
 
-❤ 177 · 🔁 9 · 💬 25 · цитат 4 · просмотров 55360  
-https://x.com/lookonchain/status/2137144978799489134
+❤ 105 · 🔁 7 · 💬 29 · цитат 10 · просмотров 65890  
+https://x.com/lookonchain/status/2137473578467758562
 
-## 2026-12-27 11:19 UTC · пост
+## 2026-12-28 09:21 UTC · пост
 
-Whale bc1qu9 withdrew another 359.3 $BTC ($17.68M) from #OKX 8 hours ago.
+nuttyosprey0105 (possible insider) spent $5K betting that the US would strike Cuba by December 31 just 4 days ago.
 
-Over the past 2 months, this whale has withdrawn a total of 8,698.8 $BTC ($544.8M) from #OKX at an average price of $62,631 and is now down $112M.
+He has now turned $5K into $51.7K, making a profit of $46.7K — a 934% return!
 
-https://t.co/aHf2OecL7m https://t.co/P7Gvrvxahp
+https://t.co/PXgd67bCoE https://t.co/NCCoey6RqJ
 
-❤ 261 · 🔁 16 · 💬 71 · цитат 15 · просмотров 57838  
-https://x.com/lookonchain/status/2137146446415826969
+❤ 258 · 🔁 12 · 💬 37 · цитат 11 · просмотров 69280  
+https://x.com/lookonchain/status/2137479069755461804
 
-## 2026-12-28 01:32 UTC · пост
+## 2026-12-28 12:07 UTC · пост
 
-MetaPlanet has received 7,832 $BTC($388.8M) over the past 2 days.
+Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538.
 
-https://t.co/HGljOETBsX https://t.co/MTRUWM670q
+https://t.co/6VdYfXeiZc https://t.co/3Z5onGYxE4
 
-❤ 198 · 🔁 17 · 💬 72 · цитат 7 · просмотров 43433  
-https://x.com/lookonchain/status/2137361117433442538
+❤ 200 · 🔁 8 · 💬 55 · цитат 5 · просмотров 51977  
+https://x.com/lookonchain/status/2137520795677348110
 
-## 2026-12-28 03:06 UTC · цитата
+## 2026-12-28 13:33 UTC · цитата
 
-Whale 0x68a4 bought another 160,001 $VVV ($5.23M).
+AguilaTrades(@AguilaTrades) is back after a series of liquidations!
 
-Over the past 2 days, this whale has withdrawn a total of 411,327 $VVV ($13.59M) from #Bybit.
-https://t.co/1qpaUOW1JH https://t.co/6ld5gZeEgL
+He deposited 172,980 $USDC into Hyperliquid and opened a 40x long on 100 $BTC ($4.85M).
 
-❤ 101 · 🔁 6 · 💬 18 · цитат 1 · просмотров 34396  
-https://x.com/lookonchain/status/2137384765460529153
+Entry price: $48,249.6
+Liq. price: $47,110.39
+https://t.co/8r75WcQSJi https://t.co/2PaVl2l3cL
 
-## 2026-12-28 03:21 UTC · цитата
+❤ 163 · 🔁 7 · 💬 57 · цитат 5 · просмотров 54851  
+https://x.com/lookonchain/status/2137542577503281249
 
-The whale (0xaBbd) who previously dumped 47,890 $ETH ($89.2M) at an average price of $1,862 during the market crash is now buying back $ETH.
+## 2026-12-28 13:38 UTC · пост
 
-So far, the whale has spent 18M $USDC to buy back 10,973 $ETH at an average price of $1,640.
-https://t.co/qjGjUfWHpr https://t.co/SwCPCMBM1x
+Dec 28 Update:
 
-❤ 130 · 🔁 8 · 💬 35 · цитат 4 · просмотров 37173  
-https://x.com/lookonchain/status/2137388362080432160
+#Bitcoin ETFs:
+1D NetFlow: +2,912 $BTC(+$141.34M)🟢
+7D NetFlow: +1,039 $BTC(+$50.45M)🟢
 
-## 2026-12-28 04:08 UTC · пост
+#Ethereum ETFs:
+1D NetFlow: +16 $ETH(+$24.44K)🟢
+7D NetFlow: -5,974 $ETH(-$9.2M)🔴 https://t.co/1MJmloPRrK
 
-This mysterious whale swapped another 407.6 $BTC ($19.8M) for 12,640 $ETH ($19.8M) over the past 20 hours.
+❤ 116 · 🔁 5 · 💬 38 · цитат 7 · просмотров 46228  
+https://x.com/lookonchain/status/2137543839288308008
 
-Since Nov 24, this whale has swapped a total of 6,359 $BTC ($308.3M now) for 203,122 $ETH ($317M now).
+## 2026-12-28 13:55 UTC · пост
 
-https://t.co/m3wub2LCia https://t.co/PXdbABHFLM
+Dec 21–Dec 27, 2026 #LookonchainWeeklyReport
 
-❤ 190 · 🔁 19 · 💬 42 · цитат 6 · просмотров 36827  
-https://x.com/lookonchain/status/2137400266286944559
+🟢 Overview
+Stablecoin supply grew by $24.51M last week, DEX spot volume fell and perp volume fell, while public companies added 138 BTC.
 
-## 2026-12-28 05:20 UTC · пост
+�� Stablecoin Market
+The total stablecoin market cap increased by $24.51M.
 
-BREAKING: Mt. Gox moved 34,358 $BTC ($1.66B) in the past hour!
+🟢 Spot & Perps Trading Volume on DEXs
+DEX spot volume fell 7.44% and perp volume fell 14.47% WoW.
 
-https://t.co/7NqYYfAxGT https://t.co/lZiCkrvS1s
+🟢 Protocol Revenue
+Protocol revenue slipped 1.61% WoW, while Frankencoin led weekly revenue growth with a 2011% increase.
 
-❤ 653 · 🔁 74 · 💬 121 · цитат 53 · просмотров 86313  
-https://x.com/lookonchain/status/2137418372161946020
+🟢 Last week, 4 companies increased their $BTC holdings by a combined 138 $BTC($6.71M).
+
+🟢 Institutional/Whale Activity
+#Strategy neither sold nor bought any $BTC, and #Bitmine bought 1,106 $ETH last week.
+
+❤ 66 · 🔁 6 · 💬 35 · цитат 2 · просмотров 46501  
+https://x.com/lookonchain/status/2137547904869159413
+
+## 2026-12-29 01:36 UTC · пост
+
+The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses!
+
+He deposited 1,820 $ETH ($2.82M) into #FalconX 5 hours ago and still holds 32,411 $ETH ($51M).
+
+His total loss now stands at $24.8M. https://t.co/E4C759QQgw
+
+❤ 162 · 🔁 12 · 💬 61 · цитат 3 · просмотров 39718  
+https://x.com/lookonchain/status/2137724524875710666
+
+## 2026-12-29 02:06 UTC · пост
+
+A mysterious whale is buying gold!
+
+Over the past 3 days, this whale has bridged $4.16M via NEAR Intents across multiple wallets, then bought 596.58 $PAXG ($2.15M) and 558.58 ethereum:0x68749665ff8d2d112fa859aa293f07a622782f38 ($2.02M).
+
+https://t.co/EODHwXbr6i https://t.co/qIsLOavFj1
+
+❤ 87 · 🔁 3 · 💬 43 · цитат 3 · просмотров 34215  
+https://x.com/lookonchain/status/2137731928392667518
+
+## 2026-12-29 02:47 UTC · пост
+
+VVV is pumping!
+
+Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime.
+
+0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9
+0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650
+0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA https://t.co/pq80a3yDYd
+
+❤ 163 · 🔁 13 · 💬 44 · цитат 8 · просмотров 43268  
+https://x.com/lookonchain/status/2137742214428340396

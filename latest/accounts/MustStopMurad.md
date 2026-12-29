@@ -1,72 +1,65 @@
-# @MustStopMurad — посты за 2026-12-28
+# @MustStopMurad — посты за 2026-12-29
 
 Всего: 7
 
-## 2026-12-27 10:02 UTC · репост
+## 2026-12-28 10:05 UTC · репост
 
-RT: After months of talking to a good friend about SPX6900 he finally bought a bag. He is new to crypto. I sent him videos and IRL content of the community over months what finally convinced him. He is a banker btw. But he is one of the few who are on our side.
+RT @FlipStockMarket: `When it comes to Bitcoin...this is informational warfare. https://t.co/5SroJVXcav
 
-Persist forever. https://t.co/OMlV2qejgI
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 23448  
+https://x.com/MustStopMurad/status/2137490106030473562
 
-❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 23834  
-https://x.com/MustStopMurad/status/2137126863742918908
+## 2026-12-28 11:39 UTC · репост
 
-## 2026-12-27 12:13 UTC · пост
+RT @maddox00000: Be grateful and help others find out the cheat code to life that is SPX6900
 
-The Crypto assets that will outperform are the ones which inspire the greatest conviction.
+I am always euphoric and smiling knowing what…
 
-The Crypto assets that inspire the greatest conviction are the ones whose community is very active during the bear market both Online and In-Real-Life (Meet-ups, Conferences)
+❤ 0 · 🔁 62 · 💬 0 · цитат 0 · просмотров 23053  
+https://x.com/MustStopMurad/status/2137513783278870707
 
-The number
+## 2026-12-28 12:37 UTC · пост
 
-❤ 754 · 🔁 146 · 💬 202 · цитат 16 · просмотров 45445  
-https://x.com/MustStopMurad/status/2137159949671191026
+I am so excited about our future. 
 
-## 2026-12-27 14:13 UTC · репост
+Euphoric even.
 
-RT: Persist Forever 083 with @Matthew_C_Beck is out now!
+❤ 1229 · 🔁 205 · 💬 190 · цитат 16 · просмотров 49958  
+https://x.com/MustStopMurad/status/2137528384167231761
 
-The second IRL Persist Forever!
+## 2026-12-28 14:07 UTC · репост
 
-https://t.co/G01WpmCSA3
+RT @AeonReborn: Please donate whatever you are comfortable with to support the upcoming Barcelona event!
 
-❤ 0 · 🔁 42 · 💬 0 · цитат 0 · просмотров 21642  
-https://x.com/MustStopMurad/status/2137190228146151718
+Ilyaeons
+🪽❤️
 
-## 2026-12-27 15:47 UTC · репост
+❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 22313  
+https://x.com/MustStopMurad/status/2137550998319018400
 
-RT: My journey with SPX6900 over the past year can be described by the following.
+## 2026-12-28 15:42 UTC · репост
 
-Part 1:
-I own SPX6900 because of potential price appreciation. I think it will have its "DOGE" or "GME" moment.
+RT @aeon1414: 🚨 SPX6900 Barcelona fundraising 🚨
 
-Part 2:
-I own SPX6900 because of how strong the community is. I like the people here. https://t.co/rZPUpt3Jtb
+Wawoo, aeons! 🤯❤️🪽
 
-❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 23209  
-https://x.com/MustStopMurad/status/2137213829318611341
+In just one week, 35 aeons have already donated to support the next Eu…
 
-## 2026-12-27 17:14 UTC · пост
+❤ 0 · 🔁 74 · 💬 0 · цитат 0 · просмотров 21274  
+https://x.com/MustStopMurad/status/2137574937133187505
 
-We have already won.
+## 2026-12-28 17:07 UTC · пост
 
-It's all just unfolding now.
+The next several years will be the biggest in Crypto history.
 
-❤ 1531 · 🔁 241 · 💬 162 · цитат 30 · просмотров 67315  
-https://x.com/MustStopMurad/status/2137235793014100008
+And right now is when you accumulate.
 
-## 2026-12-27 19:01 UTC · пост
+❤ 1087 · 🔁 150 · 💬 160 · цитат 15 · просмотров 45107  
+https://x.com/MustStopMurad/status/2137596353777700941
 
-https://t.co/iw4THBR7oW
+## 2026-12-28 20:50 UTC · пост
 
-❤ 197 · 🔁 67 · 💬 46 · цитат 7 · просмотров 28960  
-https://x.com/MustStopMurad/status/2137262682734485755
+Patiently holding spx6900 is all that you have to do.
 
-## 2026-12-27 20:51 UTC · пост
-
-Things are happening under the hood in SPX6900 that will cause it to moon to $1 Trillion when the time is right.
-
-We are building a foundation for a monumental cultural movement.
-
-❤ 725 · 🔁 135 · 💬 84 · цитат 4 · просмотров 37404  
-https://x.com/MustStopMurad/status/2137290324838141952
+❤ 685 · 🔁 121 · 💬 121 · цитат 20 · просмотров 36685  
+https://x.com/MustStopMurad/status/2137652532700967234

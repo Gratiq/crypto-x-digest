@@ -1,223 +1,363 @@
-# @playmatejaylene — посты за 2026-12-28
+# @playmatejaylene — посты за 2026-12-29
 
-Всего: 31
+Всего: 50
 
-## 2026-12-27 07:56 UTC · ответ
+## 2026-12-28 08:37 UTC · ответ
 
-@auradeluxe hahahaha can relate! 🤣
+@Carlitoswa_y i thought that was @cryptoleon as a baby
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 111  
-https://x.com/playmatejaylene/status/2137095210983411962
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 249  
+https://x.com/playmatejaylene/status/2137468000320229506
 
-## 2026-12-27 08:06 UTC · ответ
+## 2026-12-28 08:37 UTC · ответ
 
-@____J_R____ that’s SOON!! wen wen
+@luvvjenny_ i need to try harder
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 82  
-https://x.com/playmatejaylene/status/2137097817428791424
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 156  
+https://x.com/playmatejaylene/status/2137468073179517045
 
-## 2026-12-27 08:06 UTC · пост
+## 2026-12-28 08:38 UTC · ответ
 
-i have 8 weeks to get hot af
+@ledoraeth @phantom phantom first thing in the morning 🥰
 
-how do i achieve this? where to start?
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 137  
+https://x.com/playmatejaylene/status/2137468194508136947
 
-❤ 234 · 🔁 2 · 💬 142 · цитат 1 · просмотров 15484  
-https://x.com/playmatejaylene/status/2137097871547867518
+## 2026-12-28 08:39 UTC · ответ
 
-## 2026-12-27 08:13 UTC · ответ
+@CryptoWendyO your hair is always sooo shinyyyy 😍
 
-@AntoChi90 will have to go limb by limb, it’s a small oven
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 139  
+https://x.com/playmatejaylene/status/2137468349093425421
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 582  
-https://x.com/playmatejaylene/status/2137099604239991089
+## 2026-12-28 09:20 UTC · ответ
 
-## 2026-12-27 08:18 UTC · ответ
+@FabianoSolana BONK my biggest W by far
 
-@JoshMichalski you mean i actually have to weigh my food 😩
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 143  
+https://x.com/playmatejaylene/status/2137478743547695382
 
-❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 571  
-https://x.com/playmatejaylene/status/2137100723963953218
+## 2026-12-28 20:07 UTC · ответ
 
-## 2026-12-27 09:22 UTC · ответ
+@grugcapital @watchking69 😂
 
-@mintsalot i do this already however if you’re weight training etc, does that go out the window?
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
+https://x.com/playmatejaylene/status/2137641545750958340
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 412  
-https://x.com/playmatejaylene/status/2137116901809811573
+## 2026-12-28 20:08 UTC · ответ
 
-## 2026-12-27 09:28 UTC · ответ
+@brainlety @TheMisterTurtle @FreeZhol blocked your MySpace from 2005 too
 
-@mintsalot it’s the best ever! i fast for about 18hrs a day
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 82  
+https://x.com/playmatejaylene/status/2137641924270203006
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 115  
-https://x.com/playmatejaylene/status/2137118319153152125
+## 2026-12-28 22:00 UTC · ответ
 
-## 2026-12-27 19:43 UTC · ответ
+@agtx007 you know i keep them just for you
 
-@bastedBC2024 ily
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 54  
+https://x.com/playmatejaylene/status/2137670090611159184
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 125  
-https://x.com/playmatejaylene/status/2137273063460991103
+## 2026-12-28 22:02 UTC · ответ
 
-## 2026-12-27 19:57 UTC · ответ
+@watchking69 @grugcapital https://t.co/R9toYHZf9S
 
-@JoeyMoose exactly why i don’t stream
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 82  
+https://x.com/playmatejaylene/status/2137670619936477363
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 205  
-https://x.com/playmatejaylene/status/2137276788846006408
+## 2026-12-28 22:27 UTC · ответ
 
-## 2026-12-27 20:27 UTC · ответ
+@youngjazzeth HAHAHAHA 
 
-@cryptoleon Phantom is THEE wallet 🤌
+prob the funniest post you’ve done tbh 😭
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 144  
-https://x.com/playmatejaylene/status/2137284142790553743
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 108  
+https://x.com/playmatejaylene/status/2137676915410600432
 
-## 2026-12-27 20:27 UTC · ответ
+## 2026-12-28 22:30 UTC · ответ
 
-@unkonfined obviously
+@Mindfuljessx aw honey 🥺🫂
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 173  
-https://x.com/playmatejaylene/status/2137284185731785045
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 185  
+https://x.com/playmatejaylene/status/2137677658557473096
 
-## 2026-12-27 20:28 UTC · цитата
+## 2026-12-28 22:40 UTC · ответ
 
-Crypto is the easiest industry to lose money. https://t.co/ipMflg19eZ
+@anonchain hahahahah fabulous 🤌✨
 
-❤ 218 · 🔁 7 · 💬 64 · цитат 8 · просмотров 5812  
-https://x.com/playmatejaylene/status/2137284429353775177
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 75  
+https://x.com/playmatejaylene/status/2137680170253439162
 
-## 2026-12-27 20:33 UTC · ответ
+## 2026-12-28 22:43 UTC · ответ
 
-@CryoPalmar can i join?
+@anonchain my friends son came home from
+school all upset because “i don’t want to be a girl, i want to stay a boy 😭”
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 145  
-https://x.com/playmatejaylene/status/2137285851512180821
+wtf are they pushing on these poor kids man 😭
 
-## 2026-12-27 20:34 UTC · ответ
+❤ 13 · 🔁 0 · 💬 3 · цитат 0 · просмотров 359  
+https://x.com/playmatejaylene/status/2137680749713305605
 
-@Manwifhat fisted you say…
+## 2026-12-28 22:51 UTC · пост
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 74  
-https://x.com/playmatejaylene/status/2137285902808547559
+holidays are best spent ____👇 https://t.co/S2UTPRF2Bs
 
-## 2026-12-27 20:34 UTC · ответ
+❤ 158 · 🔁 1 · 💬 37 · цитат 0 · просмотров 4082  
+https://x.com/playmatejaylene/status/2137682890922324362
 
-@hodl_4love you know why it doesn’t go back into rent? cause you’ve lost it again
+## 2026-12-28 23:02 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 98  
-https://x.com/playmatejaylene/status/2137286040738230704
+@toriribolla it gets bigger and bigger in humidity 😂
 
-## 2026-12-27 20:56 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 65  
+https://x.com/playmatejaylene/status/2137685638971592997
 
-@MiggyCryptoX oh yes, me and my friend leverage know it well
+## 2026-12-28 23:04 UTC · ответ
+
+@WealthG5924 i’ll try that now
 
 ❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 68  
-https://x.com/playmatejaylene/status/2137291503785668619
+https://x.com/playmatejaylene/status/2137686187058029039
 
-## 2026-12-27 20:57 UTC · ответ
+## 2026-12-28 23:05 UTC · ответ
 
-@hodl_4love because we’ve all been there 😭
+@sam_crasy what’s you RB username?
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 51  
-https://x.com/playmatejaylene/status/2137291715090551048
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
+https://x.com/playmatejaylene/status/2137686326199959877
 
-## 2026-12-27 21:09 UTC · ответ
+## 2026-12-28 23:05 UTC · ответ
 
-@Jeremybtc https://t.co/cAD2Tvrowz
+@MrNoise_ i like compliments. followed 🤝
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 115  
-https://x.com/playmatejaylene/status/2137294802895130913
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 56  
+https://x.com/playmatejaylene/status/2137686442390519949
 
-## 2026-12-27 21:37 UTC · ответ
+## 2026-12-28 23:06 UTC · ответ
 
-@watchking69 she is so mesmerising 🤩
+@TheDojiETH mmmm i love sambling 😮‍💨
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 184  
-https://x.com/playmatejaylene/status/2137301996969558200
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
+https://x.com/playmatejaylene/status/2137686546279182539
 
-## 2026-12-27 22:16 UTC · ответ
+## 2026-12-28 23:06 UTC · ответ
 
-@jaizerealreal present.
+@Cryptoshi_Calls help, i’m stuck
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 169  
-https://x.com/playmatejaylene/status/2137311568761438420
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 68  
+https://x.com/playmatejaylene/status/2137686594157207921
 
-## 2026-12-27 22:23 UTC · ответ
+## 2026-12-28 23:08 UTC · ответ
 
-@NotSoEasyMoney the saddest looking lettuce
+@dkvanloon seat spare, pull up
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
-https://x.com/playmatejaylene/status/2137313419238027279
+❤ 1 · 🔁 1 · 💬 1 · цитат 0 · просмотров 69  
+https://x.com/playmatejaylene/status/2137687085306007972
 
-## 2026-12-27 22:23 UTC · ответ
+## 2026-12-28 23:31 UTC · ответ
 
-@fxnction bro lemme hold your bags real
-quick
+@AshleyDCan can’t wait to see you SOON!! 👀
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 138  
-https://x.com/playmatejaylene/status/2137313476917985621
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 75  
+https://x.com/playmatejaylene/status/2137693010112786657
 
-## 2026-12-27 22:24 UTC · ответ
+## 2026-12-28 23:32 UTC · ответ
 
-@Ministerr fr tho
+@____J_R____ ser, it’s your underwear
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 120  
-https://x.com/playmatejaylene/status/2137313821689786604
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 86  
+https://x.com/playmatejaylene/status/2137693150202446102
 
-## 2026-12-27 23:49 UTC · ответ
+## 2026-12-28 23:52 UTC · ответ
 
-@OFFGridPAULLY i live in the middle of nowhere.. it’s too time consuming to drive to a class everyday.. although i have a sauna so maybe i have to do it at home
+@kanseiNFT where!? 😍 
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 72  
-https://x.com/playmatejaylene/status/2137335099712786835
+i board but can i come?
 
-## 2026-12-27 23:51 UTC · цитата
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 43  
+https://x.com/playmatejaylene/status/2137698353530143133
 
-THERES STILL TIME 😭 (help) https://t.co/FnFaA2RTpn
+## 2026-12-28 23:53 UTC · ответ
 
-❤ 113 · 🔁 13 · 💬 38 · цитат 2 · просмотров 3493  
-https://x.com/playmatejaylene/status/2137335507038376099
+@SweetTaterDiff that’s about to be in my vlog! 😆
 
-## 2026-12-28 00:26 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 45  
+https://x.com/playmatejaylene/status/2137698427257651337
 
-@web3pingu https://t.co/z22b62DGJv
+## 2026-12-28 23:54 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 120  
-https://x.com/playmatejaylene/status/2137344313084526600
+@tserof if there was ever a message to make me chuffed and my head swell to the size of a watermelon, this is it 🥹😭
 
-## 2026-12-28 01:02 UTC · ответ
+thank you BB!! 🙏
 
-@degenoty got you back!
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 59  
+https://x.com/playmatejaylene/status/2137698691830173701
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 58  
-https://x.com/playmatejaylene/status/2137353520072589318
+## 2026-12-28 23:54 UTC · ответ
 
-## 2026-12-28 03:06 UTC · ответ
+@TheWombatyn Home.. Alone? https://t.co/Gw0yBoZrA3
 
-@Zenul_Abidin been there done that
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 45  
+https://x.com/playmatejaylene/status/2137698862173467013
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 34  
-https://x.com/playmatejaylene/status/2137384782392926587
+## 2026-12-28 23:55 UTC · ответ
 
-## 2026-12-28 03:07 UTC · ответ
+@kev0x13 i’m still waiting
 
-@swandogs @KASTxyz @SuperteamAU love you sister
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 42  
+https://x.com/playmatejaylene/status/2137698878912929882
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 103  
-https://x.com/playmatejaylene/status/2137384838684618952
+## 2026-12-28 23:55 UTC · ответ
 
-## 2026-12-28 03:18 UTC · ответ
+@0BARISEFE i love reply man
 
-@_lostsoulsurfer omg your cat looks like my baby!! 😭
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 51  
+https://x.com/playmatejaylene/status/2137698911515267387
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 37  
-https://x.com/playmatejaylene/status/2137387695366451565
+## 2026-12-28 23:55 UTC · ответ
 
-## 2026-12-28 04:29 UTC · ответ
+@BraveTom you sure are
 
-@OrphansBrain which one are you?
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 48  
+https://x.com/playmatejaylene/status/2137698952388743444
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 33  
-https://x.com/playmatejaylene/status/2137405441097466212
+## 2026-12-28 23:55 UTC · ответ
+
+@ikxdotcom i like it when you say it tho
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 44  
+https://x.com/playmatejaylene/status/2137699002548359604
+
+## 2026-12-28 23:55 UTC · ответ
+
+@____J_R____ unwashed? it’ll cost ya
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 57  
+https://x.com/playmatejaylene/status/2137699066964508681
+
+## 2026-12-29 00:07 UTC · ответ
+
+@kanseiNFT sooo many of my friends are in Japan rn! 😭 i had planned to go later in january
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 46  
+https://x.com/playmatejaylene/status/2137701963643199972
+
+## 2026-12-29 00:07 UTC · ответ
+
+@SweetTaterDiff ilyPD
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 56  
+https://x.com/playmatejaylene/status/2137701997667361002
+
+## 2026-12-29 00:08 UTC · ответ
+
+@SolamenteTav your family sound like a blast! can i join?
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 53  
+https://x.com/playmatejaylene/status/2137702307668308316
+
+## 2026-12-29 00:13 UTC · ответ
+
+@yalcn_tuncayy we’re so the same
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 56  
+https://x.com/playmatejaylene/status/2137703629855637627
+
+## 2026-12-29 00:14 UTC · ответ
+
+@____J_R____ at what point does this get too weird to continue?
+
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 66  
+https://x.com/playmatejaylene/status/2137703804535812316
+
+## 2026-12-29 00:18 UTC · ответ
+
+@agtx007 good answer 😏
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
+https://x.com/playmatejaylene/status/2137704785210225114
+
+## 2026-12-29 00:23 UTC · ответ
+
+@____J_R____ if any weirdos are reading this, show yourselves https://t.co/BDq9AYvB70
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 66  
+https://x.com/playmatejaylene/status/2137706059167060124
+
+## 2026-12-29 01:01 UTC · ответ
+
+@mrdariusone you r
+
+❤ 2 · 🔁 1 · 💬 1 · цитат 0 · просмотров 138  
+https://x.com/playmatejaylene/status/2137715535811056098
+
+## 2026-12-29 01:18 UTC · ответ
+
+@DCburr44 aren’t you tired of winning?
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 64  
+https://x.com/playmatejaylene/status/2137719798062878949
+
+## 2026-12-29 01:48 UTC · пост
+
+bro, just be a good human.
+it’s really not that hard.
+
+❤ 238 · 🔁 15 · 💬 72 · цитат 0 · просмотров 3964  
+https://x.com/playmatejaylene/status/2137727537589698696
+
+## 2026-12-29 02:18 UTC · ответ
+
+@lowercaseboot that is soo true.
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 267  
+https://x.com/playmatejaylene/status/2137735076448460912
+
+## 2026-12-29 02:55 UTC · ответ
+
+@SweetTaterDiff same. that’s why we’re friends
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 102  
+https://x.com/playmatejaylene/status/2137744404077302252
+
+## 2026-12-29 02:58 UTC · ответ
+
+@RichardPtardio cheers to you legend, may we all have the privilege of reaching 70 🙌 https://t.co/Nf5pQZaOpI
+
+❤ 17 · 🔁 0 · 💬 1 · цитат 0 · просмотров 340  
+https://x.com/playmatejaylene/status/2137745108443504706
+
+## 2026-12-29 04:05 UTC · ответ
+
+@cryptoleon bullish on Leon
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 62  
+https://x.com/playmatejaylene/status/2137761934221205817
+
+## 2026-12-29 04:06 UTC · ответ
+
+@nikkideyy nahhh this must be broken. how am i not there!? 😭
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 76  
+https://x.com/playmatejaylene/status/2137762150617903595
+
+## 2026-12-29 04:06 UTC · ответ
+
+@bunjil how does it feel to be so poor?
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 117  
+https://x.com/playmatejaylene/status/2137762220746678588
+
+## 2026-12-29 04:08 UTC · ответ
+
+@WestsideLAGuy disagree.
+
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 141  
+https://x.com/playmatejaylene/status/2137762580802556218
+
+## 2026-12-29 04:17 UTC · ответ
+
+@Kev_spc @WestsideLAGuy 😂
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 43  
+https://x.com/playmatejaylene/status/2137764819902316878

@@ -1,10 +1,20 @@
-# @DefiIgnas — посты за 2026-12-28
+# @DefiIgnas — посты за 2026-12-29
 
 Всего: 1
 
-## 2026-12-27 18:20 UTC · цитата
+## 2026-12-28 16:20 UTC · пост
 
-@gumsays @MoonOverlord @risextrade https://t.co/2TFOudYJfl https://t.co/qfPCYFp79Q
+Just $11.4M raised via new Echo deals this year vs $106.1M last year.
 
-❤ 3 · 🔁 0 · 💬 3 · цитат 0 · просмотров 409  
-https://x.com/DefiIgnas/status/2137252345859977640
+Down 89% YoY.
+
+- Average amount raised per deal dropped from $561k to $393k.
+
+- Deals with any funding dropped from 189 to 29
+
+- Average amount raised per deal dropped from $561k to $393k
+
+The reason I looked https://t.co/vVKnGj3NoH
+
+❤ 76 · 🔁 4 · 💬 25 · цитат 4 · просмотров 11327  
+https://x.com/DefiIgnas/status/2137584414620061707

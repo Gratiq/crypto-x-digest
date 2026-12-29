@@ -1,35 +1,45 @@
-# @Orangie — посты за 2026-12-28
+# @Orangie — посты за 2026-12-29
 
-Всего: 4
+Всего: 6
 
-## 2026-12-27 17:54 UTC · ответ
+## 2026-12-28 12:28 UTC · ответ
 
-@fomo i love the patch notes
+@djangohl @fomo @seyong 🐐
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1275  
-https://x.com/orangie/status/2137245700664549478
+❤ 13 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1682  
+https://x.com/orangie/status/2137526057561620674
 
-## 2026-12-27 21:02 UTC · пост
+## 2026-12-28 13:34 UTC · ответ
 
-made this today 👀
+@ethanplusai the openai one is genuinely so tuff
 
-anyone want one 😎😤 https://t.co/cX1srhoCQR
+❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2099  
+https://x.com/orangie/status/2137542745535492383
 
-❤ 353 · 🔁 7 · 💬 61 · цитат 1 · просмотров 34145  
-https://x.com/orangie/status/2137293127727861899
+## 2026-12-28 17:55 UTC · ответ
 
-## 2026-12-27 21:22 UTC · ответ
+@vascodicaprio @villagebythexyz @fomo @seyong 🔥
 
-@frankdegods skydive can do things others can’t 
+❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1304  
+https://x.com/orangie/status/2137608396379770934
 
-duet is replicable by bot, muse, dots, etc.
+## 2026-12-28 17:57 UTC · ответ
 
-❤ 12 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1917  
-https://x.com/orangie/status/2137298090109309208
+@benaratame @fomo brb
 
-## 2026-12-27 22:01 UTC · ответ
+❤ 8 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1307  
+https://x.com/orangie/status/2137608863838847426
 
-@merxdian @bot lock in
+## 2026-12-28 20:16 UTC · ответ
 
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1749  
-https://x.com/orangie/status/2137307974947278854
+@listopherchi @minafahmi yes!
+
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 863  
+https://x.com/orangie/status/2137643759282139491
+
+## 2026-12-28 20:46 UTC · ответ
+
+@Oasiszn @shownmedia wait how do you become a founder of a company you already worked at?
+
+❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3114  
+https://x.com/orangie/status/2137651351223984310
