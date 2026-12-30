@@ -2,14 +2,40 @@
  {
   "username": "lmrankhan",
   "username_canon": "lmrankhan",
-  "type": "reply",
-  "created_at": "2026-12-28T22:36:57.000Z",
-  "text": "@alexandr_wang When can we add Muse to whatsapp groups",
-  "url": "https://x.com/lmrankhan/status/2137679224551178724",
-  "likes": 1,
+  "type": "original",
+  "created_at": "2026-12-29T21:20:47.000Z",
+  "text": "With so many onchain startups shutting down, now is a great time for companies with strong balance sheets to acquire and consolidate\n\nOnchain made it incredibly easy to fork products and launch across different L1s because the surface are felt large during the bull but this level",
+  "url": "https://x.com/lmrankhan/status/2138022441330872514",
+  "likes": 89,
+  "retweets": 4,
+  "replies": 8,
+  "quotes": 1,
+  "impressions": 7072
+ },
+ {
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "quote",
+  "created_at": "2026-12-30T02:12:43.000Z",
+  "text": "Wonder if the same will hold true for robotics. A frontier model running on mediocre hardware outperforms a mediocre model running on exceptional hardware\n\nIf so most of the value will likely accrue to two ends of the stack. \n\nThose who own the intelligence and those who own the https://t.co/s0DBjfkkPh",
+  "url": "https://x.com/lmrankhan/status/2138095909028127143",
+  "likes": 25,
   "retweets": 0,
+  "replies": 1,
+  "quotes": 0,
+  "impressions": 3015
+ },
+ {
+  "username": "lmrankhan",
+  "username_canon": "lmrankhan",
+  "type": "retweet",
+  "created_at": "2026-12-30T04:02:20.000Z",
+  "text": "RT @?: https://t.co/E1fDzsTa0q",
+  "url": "https://x.com/lmrankhan/status/2138123497276883335",
+  "likes": 0,
+  "retweets": 3420,
   "replies": 0,
   "quotes": 0,
-  "impressions": 101
+  "impressions": 545
  }
 ]

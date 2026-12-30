@@ -1,152 +1,120 @@
-# @AshCrypto — посты за 2026-12-29
+# @AshCrypto — посты за 2026-12-30
 
-Всего: 14
+Всего: 13
 
-## 2026-12-28 07:33 UTC · пост
+## 2026-12-29 07:32 UTC · пост
 
-BREAKING: 🚨 Bitcoin just dropped below $48,000 as President Trump announced a US military strike on Cuba.
+Bitcoin is close to forming another death cross.
 
-$68 Billion wiped out from the crypto market in the last 12 hours. https://t.co/Gaw5lD5x2C
+The last time this happened, BTC went on a massive rally. https://t.co/8SSxF0Cj5N
 
-❤ 2117 · 🔁 220 · 💬 241 · цитат 32 · просмотров 137399  
-https://x.com/AshCrypto/status/2137451910307500061
+❤ 1371 · 🔁 122 · 💬 160 · цитат 14 · просмотров 98705  
+https://x.com/AshCrypto/status/2137814046426726562
 
-## 2026-12-28 08:24 UTC · пост
+## 2026-12-29 08:20 UTC · пост
 
-Every Single Time. https://t.co/IKtHztComs
+🔥NON-STOP ACCUMULATION
 
-❤ 3898 · 🔁 345 · 💬 200 · цитат 35 · просмотров 133745  
-https://x.com/AshCrypto/status/2137464670097441091
+Large whales have bought $5.78 BILLION worth of $BTC in the last 10 days.
 
-## 2026-12-28 09:36 UTC · пост
+Smart money is aggressively buying the dip. https://t.co/tUWRFZ6tOM
 
-2026 started with the Venezuela war.
+❤ 1004 · 🔁 123 · 💬 130 · цитат 15 · просмотров 84064  
+https://x.com/AshCrypto/status/2137826089636606217
 
-2026 is ending with the Cuba war.
+## 2026-12-29 09:23 UTC · пост
 
-In between, we had another major war with Iran, and it's still ongoing.
+This is huge.
 
-And you know what's funny about all of this?
+Bitfinex whales' $ETH longs have hit their highest level in over 5 years.
 
-On January 1, 2026, President Trump said his New Year's resolution was "peace on Earth."
+They definitely know something. https://t.co/JUKE1OpuiF
 
-❤ 1525 · 🔁 148 · 💬 153 · цитат 9 · просмотров 113461  
-https://x.com/AshCrypto/status/2137482934550745421
+❤ 1327 · 🔁 95 · 💬 112 · цитат 7 · просмотров 98622  
+https://x.com/AshCrypto/status/2137841994932375894
 
-## 2026-12-28 10:11 UTC · пост
+## 2026-12-29 11:21 UTC · пост
 
-BREAKING: 🇰🇷 South Korea plans to make crypto quantum-safe by 2027. https://t.co/L8RNgh05Pt
+Crypto feels dead right now.
 
-❤ 1095 · 🔁 91 · 💬 103 · цитат 14 · просмотров 71057  
-https://x.com/AshCrypto/status/2137491521977119091
+I was there during the 2022 bear market, and people were still very active.
 
-## 2026-12-28 11:40 UTC · пост
+Now it feels like everyone is tired and mentally giving up.
 
-Bitcoin has recorded its strongest weekly close in over three months. https://t.co/vbbz9YZlH8
+Most crypto projects are shutting down, and people are literally leaving the industry.
 
-❤ 1029 · 🔁 75 · 💬 121 · цитат 9 · просмотров 72233  
-https://x.com/AshCrypto/status/2137513942956274050
+But, I still believe
 
-## 2026-12-28 13:07 UTC · пост
+❤ 1480 · 🔁 81 · 💬 235 · цитат 9 · просмотров 128702  
+https://x.com/AshCrypto/status/2137871590092112191
 
-Things I want in 2027:
+## 2026-12-29 12:13 UTC · ответ
 
-- No more wars
-- Lower Inflation
-- Quantum and AI-safe crypto
-- CLARITY Act to pass
-- Bitcoin back above $100,000
-- ETH above $3,000
-- A real Altseason
+@virtualbacon Couldn't agree more.
 
-❤ 1238 · 🔁 109 · 💬 143 · цитат 8 · просмотров 75924  
-https://x.com/AshCrypto/status/2137535867640287605
+❤ 12 · 🔁 0 · 💬 0 · цитат 0 · просмотров 4307  
+https://x.com/AshCrypto/status/2137884759556559269
 
-## 2026-12-28 15:32 UTC · пост
+## 2026-12-29 12:58 UTC · пост
 
-Bitcoin is forming a rare Bullish Adam and Eve pattern just before the year ends.
+BREAKING: Bitcoin just did 1 Million daily transactions for the first time ever. https://t.co/XVFQjLj8B2
 
-Praying for a bullish reversal in 2027. https://t.co/jWIzltYDOP
+❤ 2958 · 🔁 276 · 💬 147 · цитат 26 · просмотров 111556  
+https://x.com/AshCrypto/status/2137896090053877878
 
-❤ 1567 · 🔁 163 · 💬 173 · цитат 14 · просмотров 97585  
-https://x.com/AshCrypto/status/2137572484031660164
+## 2026-12-29 13:39 UTC · пост
 
-## 2026-12-28 15:58 UTC · пост
+BREAKING: Ethereum's security upgrade on Jan 7 will protect validators from potential AI attacks ahead of its quantum-safe upgrade.
 
-BREAKING: Ethereum has launched its second post-quantum testnet with over 45,000 validators.
+BULLISH FOR $ETH. https://t.co/WjDHP5A0Ee
 
-BULLISH FOR $ETH. https://t.co/zCrxjfPnl5
+❤ 1944 · 🔁 205 · 💬 118 · цитат 20 · просмотров 83803  
+https://x.com/AshCrypto/status/2137906307726549402
 
-❤ 3861 · 🔁 331 · 💬 164 · цитат 27 · просмотров 137133  
-https://x.com/AshCrypto/status/2137578835113857268
+## 2026-12-29 15:23 UTC · пост
 
-## 2026-12-28 18:13 UTC · цитата
+BREAKING: Zcash developers are working to make private $ZEC transactions quantum-safe within weeks. https://t.co/lhpwjNijWI
 
-$ETH weekly chart is showing a major sign of reversal.
+❤ 711 · 🔁 48 · 💬 71 · цитат 6 · просмотров 63916  
+https://x.com/AshCrypto/status/2137932456825405859
 
-After a 50% crash in Q4, Ethereum closed three consecutive green weeks and reclaimed the $1,500 support.
+## 2026-12-29 16:18 UTC · пост
 
-The weekly Stoch RSI also had a bullish cross from the oversold levels, and the last four similar instances sent $ETH https://t.co/7tJYBxlGVB https://t.co/VFevgIa2WC
+What the actual fuck??
 
-❤ 604 · 🔁 63 · 💬 63 · цитат 4 · просмотров 65628  
-https://x.com/AshCrypto/status/2137612813044687101
+2,200% pump in just 3 days. https://t.co/c73reqcGEi
 
-## 2026-12-28 19:18 UTC · пост
+❤ 1935 · 🔁 70 · 💬 311 · цитат 31 · просмотров 737425  
+https://x.com/AshCrypto/status/2137946278361485804
 
-Repeat after me…
+## 2026-12-29 17:47 UTC · пост
 
-I will not give up on crypto.
+BREAKING: Injective has launched its first testnet for quantum-safe transactions designed for RWAs.
 
-I will stay away from leverage.
+$INJ is getting quantum-ready. https://t.co/FMUEHEAQiy
 
-I will achieve financial freedom.
+❤ 571 · 🔁 66 · 💬 43 · цитат 2 · просмотров 58661  
+https://x.com/AshCrypto/status/2137968643497705907
 
-I will retire my family.
+## 2026-12-29 18:27 UTC · пост
 
-❤ 1264 · 🔁 105 · 💬 162 · цитат 17 · просмотров 71831  
-https://x.com/AshCrypto/status/2137629351801913737
+It's hard to be a crypto investor https://t.co/6A5jspT8SG
 
-## 2026-12-28 22:44 UTC · пост
+❤ 528 · 🔁 42 · 💬 98 · цитат 9 · просмотров 62165  
+https://x.com/AshCrypto/status/2137978924537950251
 
-IS THE BITCOIN BOTTOM ALREADY IN?
+## 2026-12-29 21:08 UTC · пост
 
-BTC closed last week up 6.10% at $49,240 after a 67% correction from its ATH.
+The Fear &amp; Greed Index hit 1, its lowest reading in history. 
 
-Three big signals on the weekly chart:
-- Weekly Stochastic RSI has printed a bullish crossover after 11 weeks.
-- MACD is showing signs that selling pressure is starting to fade.
-- The 50WMA and 200WMA are approaching a death cross, a signal that has historically appeared near previous bear market bottoms.
+That's the kind of fear you usually see around cycle bottoms. https://t.co/Q7QBuW1aQe
 
-Key Levels to Watch:
-Support: $45,000 and $40,870.
-Resistance: $51,000, $55,000 and $61,000.
+❤ 726 · 🔁 71 · 💬 95 · цитат 5 · просмотров 60523  
+https://x.com/AshCrypto/status/2138019339857207358
 
-The last two bear markets bottomed in Q4. If BTC holds above $40K, January 2027 could be the beginning of a new bull cycle.
+## 2026-12-30 01:07 UTC · пост
 
-❤ 476 · 🔁 41 · 💬 106 · цитат 4 · просмотров 54914  
-https://x.com/AshCrypto/status/2137681162541924449
+Successfully wasted 5 years of my life. https://t.co/rWmRzJTOZb
 
-## 2026-12-29 00:58 UTC · пост
-
-BREAKING: 🇺🇸 The SEC says it will not drop the rule that lets stocks trade on blockchain after Citadel filed a lawsuit against it.
-
-They are fighting for clarity now. https://t.co/FGHpujWICS
-
-❤ 1490 · 🔁 145 · 💬 74 · цитат 11 · просмотров 76111  
-https://x.com/AshCrypto/status/2137714816014049471
-
-## 2026-12-29 03:44 UTC · пост
-
-BREAKING: 🇷🇺 Putin signs law making unregistered crypto mining punishable by up to 5 years in prison. https://t.co/AQNCwHJBna
-
-❤ 415 · 🔁 37 · 💬 49 · цитат 5 · просмотров 47116  
-https://x.com/AshCrypto/status/2137756504778543508
-
-## 2026-12-29 05:03 UTC · пост
-
-BREAKING : 🇺🇸 Blackrock and other ETFs have bought  $147.8 million worth of Bitcoin.
-
-Institutions are loading up. https://t.co/aZDqnGuTWY
-
-❤ 788 · 🔁 56 · 💬 108 · цитат 12 · просмотров 45814  
-https://x.com/AshCrypto/status/2137776514662060033
+❤ 661 · 🔁 48 · 💬 117 · цитат 10 · просмотров 54511  
+https://x.com/AshCrypto/status/2138079543298850859

@@ -1,104 +1,90 @@
-# @Fiskantes — посты за 2026-12-29
+# @Fiskantes — посты за 2026-12-30
 
-Всего: 13
+Всего: 11
 
-## 2026-12-28 19:17 UTC · цитата
+## 2026-12-29 09:07 UTC · пост
 
-This was touted as a model for utility tokens in 2017 ICO era https://t.co/Bu8MfLSLTR
+The spyware saga finally made me terminate my Claude subscription 
 
-❤ 28 · 🔁 0 · 💬 7 · цитат 0 · просмотров 5273  
-https://x.com/Fiskantes/status/2137629008217161951
+Should have done it much sooner
 
-## 2026-12-28 19:30 UTC · репост
+gg Anthropic
 
-RT @DegenMack: We're scouting the next group of breakout founders on Solana
+❤ 70 · 🔁 0 · 💬 6 · цитат 0 · просмотров 5701  
+https://x.com/Fiskantes/status/2137837986817417274
 
-Apply to Gulfstream by Jan 14 to secure your spot
+## 2026-12-29 09:16 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 614  
-https://x.com/Fiskantes/status/2137632238754042023
+@0xjawor Neon + GPT
 
-## 2026-12-28 19:46 UTC · репост
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 261  
+https://x.com/Fiskantes/status/2137840265247572160
 
-RT @Lighter_xyz: https://t.co/Cv2Zhefykp
+## 2026-12-29 09:25 UTC · ответ
 
-❤ 0 · 🔁 28 · 💬 0 · цитат 0 · просмотров 592  
-https://x.com/Fiskantes/status/2137636234021216634
+@0xjawor I will tell the AI what I want and it will do it for me, then I will review and ask for corrections when needed
 
-## 2026-12-28 20:01 UTC · ответ
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 154  
+https://x.com/Fiskantes/status/2137842404451651927
 
-@TrustlessState Yes, thats what I said...
+## 2026-12-29 09:32 UTC · ответ
 
-Otoh I could also say the second part that in digital realm such artificial constraint makes much less sense than the physical space where the constraint is real (and even there it ended up being obsolete)
+@0xjawor I am not sharing these details online, I am too paranoid
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 184  
-https://x.com/Fiskantes/status/2137640040465666218
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 143  
+https://x.com/Fiskantes/status/2137844180944933104
 
-## 2026-12-28 20:28 UTC · цитата
+## 2026-12-29 10:09 UTC · репост
 
-Just imagine how many human lives were negatively affected by the results of these fraudulent research papers
+RT @?: BREAKING: SpaceX has filed an FCC application for Lunarlink, a proposed network of 288 satellites in lunar orbit and 317 in cislunar space. 
 
-The single most important contribution of AI in short term may not be the new research it creates but the piles of old BS research it debunks https://t.co/CnDUiJSzu9
+They even put lunar mass drivers and spacecraft bound for other stars in the opening paragraph of an FCC application⁠
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 686  
-https://x.com/Fiskantes/status/2137646899545157840
+The opening https://t.co/m8VJZFMMZK
 
-## 2026-12-28 20:29 UTC · цитата
+❤ 0 · 🔁 1855 · 💬 0 · цитат 0 · просмотров 711  
+https://x.com/Fiskantes/status/2137853586419982365
 
-Just imagine how many human lives were negatively affected by the results of these fraudulent research papers, how many doctors were lead astray, how many honest researchers decided to not work on these problems because they saw the fradulunt results and considered the topic solved...or how many built upon it taking it at face value, unknowingly producing more BS science
+## 2026-12-29 15:26 UTC · пост
 
-The single most important contribution of AI in short term may not be the new research it creates but the piles of old BS research it debunks
+At this point if you are rooting for Anthropic you deserve to be enslaved
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 604  
-https://x.com/Fiskantes/status/2137647266856903082
+❤ 19 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2968  
+https://x.com/Fiskantes/status/2137933398890971597
 
-## 2026-12-28 20:30 UTC · цитата
+## 2026-12-29 15:28 UTC · ответ
 
-Just imagine how many human lives were negatively affected by the results of these fraudulent research papers, how many doctors were lead astray, how many honest researchers decided to not work on these problems because they saw the results and considered the topic solved...or how many built upon it taking it at face value, unknowingly producing more BS science
+@clipsofsolana Hyperliquid mentioned https://t.co/WNzmazc3tU
 
-The single most important contribution of AI in short term may not be the new research it creates but the piles of old BS research it debunks
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 142  
+https://x.com/Fiskantes/status/2137933679221690784
 
-❤ 58 · 🔁 9 · 💬 3 · цитат 1 · просмотров 4536  
-https://x.com/Fiskantes/status/2137647415469674996
+## 2026-12-29 16:47 UTC · ответ
 
-## 2026-12-28 20:33 UTC · ответ
+@beniduboss Is okay to fade my DMs here and there, I know you need to focus on delivering dat fat tailed venture outcome for us https://t.co/VRJxmVs2a9
 
-@ethcforg Indeed https://t.co/Pii0NFR47j
+❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 556  
+https://x.com/Fiskantes/status/2137953738895880554
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 223  
-https://x.com/Fiskantes/status/2137648036742304197
+## 2026-12-29 16:49 UTC · ответ
 
-## 2026-12-28 20:40 UTC · пост
+Completely fine to be long ANT as a trade btw
 
-Imagine being a BMNR shareholder and seeing this during your Christmas dinner...holidays ruined lol https://t.co/4A4Sm5SJr8
+But in the end, they need to lose otherwise we are all cooked
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2644  
-https://x.com/Fiskantes/status/2137649800208122354
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 663  
+https://x.com/Fiskantes/status/2137954168434467171
 
-## 2026-12-28 20:42 UTC · цитата
+## 2026-12-29 16:51 UTC · пост
 
-DeSci but its crowdsourcing redoing decades of fraudulent research with the help of AI https://t.co/sffp85WaPX
+ZEC is cryptocurrency boiled down to the very essence of the word
 
-❤ 23 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2401  
-https://x.com/Fiskantes/status/2137650461293654302
+❤ 134 · 🔁 10 · 💬 4 · цитат 0 · просмотров 8338  
+https://x.com/Fiskantes/status/2137954709554319858
 
-## 2026-12-28 20:52 UTC · ответ
+## 2026-12-29 17:19 UTC · пост
 
-@Evan_ss6 the happiest people I know (subjective) never even dreamt about having 10M USD
+Too many are gambling, too few are betting on themselves
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 271  
-https://x.com/Fiskantes/status/2137653048725938556
-
-## 2026-12-28 23:22 UTC · пост
-
-A guy who generates content with AI but expects other people to read it themselves instead of AI summarising it
-
-❤ 14 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2090  
-https://x.com/Fiskantes/status/2137690637998960648
-
-## 2026-12-28 23:27 UTC · пост
-
-The open shows of arrogance coming from Anthropic is a sign of them believing they really have AI god on their side
-
-❤ 16 · 🔁 1 · 💬 1 · цитат 1 · просмотров 2050  
-https://x.com/Fiskantes/status/2137691979207287245
+❤ 38 · 🔁 1 · 💬 7 · цитат 0 · просмотров 2890  
+https://x.com/Fiskantes/status/2137961709725692119

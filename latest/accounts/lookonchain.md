@@ -1,119 +1,125 @@
-# @lookonchain — посты за 2026-12-29
+# @lookonchain — посты за 2026-12-30
 
-Всего: 9
+Всего: 11
 
-## 2026-12-28 08:59 UTC · пост
+## 2026-12-29 08:56 UTC · пост
 
-The total accounts on #TRON has reached 423.26M, with an average of 200,000 new accounts added daily.
+A newly created wallet (t1dUdV) withdrew 2.803 $ZEC($2.29M) from #Binance and #Bitget 3 hours ago.
 
-https://t.co/DCzoGxHFcZ https://t.co/puJHlDCnRe
+https://t.co/i45QIW4bGo https://t.co/9AJcsOHMeV
 
-❤ 105 · 🔁 7 · 💬 29 · цитат 10 · просмотров 65890  
-https://x.com/lookonchain/status/2137473578467758562
+❤ 166 · 🔁 6 · 💬 22 · цитат 2 · просмотров 51472  
+https://x.com/lookonchain/status/2137835051899654285
 
-## 2026-12-28 09:21 UTC · пост
+## 2026-12-29 09:08 UTC · цитата
 
-nuttyosprey0105 (possible insider) spent $5K betting that the US would strike Cuba by December 31 just 4 days ago.
+Another whale (0x8754) withdrew 144,218 $VVV ($5.1M) from Bitstamp (Robinhood) today.
 
-He has now turned $5K into $51.7K, making a profit of $46.7K — a 934% return!
+https://t.co/veNnTnBdOu
+https://t.co/bXldzUOmBR https://t.co/2cDAIDl7pO
 
-https://t.co/PXgd67bCoE https://t.co/NCCoey6RqJ
+❤ 191 · 🔁 10 · 💬 46 · цитат 3 · просмотров 55088  
+https://x.com/lookonchain/status/2137838057747517717
 
-❤ 258 · 🔁 12 · 💬 37 · цитат 11 · просмотров 69280  
-https://x.com/lookonchain/status/2137479069755461804
+## 2026-12-29 13:49 UTC · пост
 
-## 2026-12-28 12:07 UTC · пост
-
-Whale 0xB096 deposited 5,312 $ETH ($12.04M) into #Kraken at $2,267 7 months ago and withdrew 5,043 $ETH ($7.76M) back from #Kraken today at $1,538.
-
-https://t.co/6VdYfXeiZc https://t.co/3Z5onGYxE4
-
-❤ 200 · 🔁 8 · 💬 55 · цитат 5 · просмотров 51977  
-https://x.com/lookonchain/status/2137520795677348110
-
-## 2026-12-28 13:33 UTC · цитата
-
-AguilaTrades(@AguilaTrades) is back after a series of liquidations!
-
-He deposited 172,980 $USDC into Hyperliquid and opened a 40x long on 100 $BTC ($4.85M).
-
-Entry price: $48,249.6
-Liq. price: $47,110.39
-https://t.co/8r75WcQSJi https://t.co/2PaVl2l3cL
-
-❤ 163 · 🔁 7 · 💬 57 · цитат 5 · просмотров 54851  
-https://x.com/lookonchain/status/2137542577503281249
-
-## 2026-12-28 13:38 UTC · пост
-
-Dec 28 Update:
+Dec 29 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: +2,912 $BTC(+$141.34M)🟢
-7D NetFlow: +1,039 $BTC(+$50.45M)🟢
+1D NetFlow: +1,587 $BTC(+$76.5M)🟢
+7D NetFlow: +4,863 $BTC(+$234.46M)🟢
 
 #Ethereum ETFs:
-1D NetFlow: +16 $ETH(+$24.44K)🟢
-7D NetFlow: -5,974 $ETH(-$9.2M)🔴 https://t.co/1MJmloPRrK
+1D NetFlow: +23,444 $ETH(+$36.28M)🟢
+7D NetFlow: -2,836 $ETH(-$4.39M)🔴 https://t.co/hBYAnvzIjd
 
-❤ 116 · 🔁 5 · 💬 38 · цитат 7 · просмотров 46228  
-https://x.com/lookonchain/status/2137543839288308008
+❤ 132 · 🔁 14 · 💬 54 · цитат 7 · просмотров 49656  
+https://x.com/lookonchain/status/2137908913815400786
 
-## 2026-12-28 13:55 UTC · пост
+## 2026-12-30 01:45 UTC · пост
 
-Dec 21–Dec 27, 2026 #LookonchainWeeklyReport
+Whale 0xa7b9 withdrew 2,838 $ETH ($4.36M) from #Binance 3 hours ago and deposited it into #Aave.
 
-🟢 Overview
-Stablecoin supply grew by $24.51M last week, DEX spot volume fell and perp volume fell, while public companies added 138 BTC.
+The whale now has a total of 51,493 $ETH ($79.5M) deposited on #Aave.
 
-�� Stablecoin Market
-The total stablecoin market cap increased by $24.51M.
+https://t.co/wRJwENqyLP https://t.co/WLXgzRk3pe
 
-🟢 Spot & Perps Trading Volume on DEXs
-DEX spot volume fell 7.44% and perp volume fell 14.47% WoW.
+❤ 134 · 🔁 4 · 💬 38 · цитат 1 · просмотров 35262  
+https://x.com/lookonchain/status/2138088977832071532
 
-🟢 Protocol Revenue
-Protocol revenue slipped 1.61% WoW, while Frankencoin led weekly revenue growth with a 2011% increase.
+## 2026-12-30 02:21 UTC · пост
 
-🟢 Last week, 4 companies increased their $BTC holdings by a combined 138 $BTC($6.71M).
+Whale t1MYTM accumulated 16,114 $ZEC ($14.02M) over the past week and moved it into Zcash's shielded pool.
 
-🟢 Institutional/Whale Activity
-#Strategy neither sold nor bought any $BTC, and #Bitmine bought 1,106 $ETH last week.
+https://t.co/J7TLC0WCCA https://t.co/XGPpDPAStP
 
-❤ 66 · 🔁 6 · 💬 35 · цитат 2 · просмотров 46501  
-https://x.com/lookonchain/status/2137547904869159413
+❤ 94 · 🔁 3 · 💬 17 · цитат 1 · просмотров 32340  
+https://x.com/lookonchain/status/2138098014527029435
 
-## 2026-12-29 01:36 UTC · пост
+## 2026-12-30 02:25 UTC · пост
 
-The whale who previously bought 34,231 $ETH ($73M) at an average price of $2,132 has started selling $ETH to cut his losses!
+Whale 0x9671 spent another 720 $ETH ($1.11M) to buy 242,959 $UNI 4 hours ago.
 
-He deposited 1,820 $ETH ($2.82M) into #FalconX 5 hours ago and still holds 32,411 $ETH ($51M).
+Over the past 3 days, this whale has spent a total of 1,800 $ETH ($2.8M) to buy 621,998 $UNI.
 
-His total loss now stands at $24.8M. https://t.co/E4C759QQgw
+https://t.co/Tj4GGZFJyU https://t.co/stYQw8qYpC
 
-❤ 162 · 🔁 12 · 💬 61 · цитат 3 · просмотров 39718  
-https://x.com/lookonchain/status/2137724524875710666
+❤ 106 · 🔁 5 · 💬 29 · цитат 2 · просмотров 35385  
+https://x.com/lookonchain/status/2138099121324179779
 
-## 2026-12-29 02:06 UTC · пост
+## 2026-12-30 02:48 UTC · пост
 
-A mysterious whale is buying gold!
+This mysterious whale swapped another 334.88 $BTC for 10,387 $ETH ($16M) over the past 12 hours.
 
-Over the past 3 days, this whale has bridged $4.16M via NEAR Intents across multiple wallets, then bought 596.58 $PAXG ($2.15M) and 558.58 ethereum:0x68749665ff8d2d112fa859aa293f07a622782f38 ($2.02M).
+Since Nov 24, this whale has swapped a total of 7,089 $BTC ($341M now) for 225,818 $ETH ($348M now).
 
-https://t.co/EODHwXbr6i https://t.co/qIsLOavFj1
+Of these, 201,531 $ETH ($316M) have already been staked. https://t.co/gtt1TU9scA
 
-❤ 87 · 🔁 3 · 💬 43 · цитат 3 · просмотров 34215  
-https://x.com/lookonchain/status/2137731928392667518
+❤ 237 · 🔁 25 · 💬 59 · цитат 8 · просмотров 39314  
+https://x.com/lookonchain/status/2138104936454148465
 
-## 2026-12-29 02:47 UTC · пост
+## 2026-12-30 03:35 UTC · пост
 
-VVV is pumping!
+Arthur Hayes(@CryptoHayes) just bought another 8,271 $VVV ($300K)!
 
-Over the past 3 days, 8 newly created wallets have withdrawn a total of 826,110 $VVV ($27.33M) from Coinbase Prime.
+Since Arthur Hayes called for $VVV to hit $40 on Nov 17, $VVV has surged 89% to a new a ATH.
 
-0x63e72EE2F17aF9467e7541f9EDAF9894Dfd019F9
-0xeB5021E225Cc3fB3e9b76df542cA7EDd1958a650
-0x3dcA1218B8B35884acE6D27364CC4bB3d7F90dfA https://t.co/pq80a3yDYd
+Over the past week, he has bought a total of 64,304 $VVV ($2.07M) at an average price of $32.24 and is now up $255K. https://t.co/Q3cJ48w64u
 
-❤ 163 · 🔁 13 · 💬 44 · цитат 8 · просмотров 43268  
-https://x.com/lookonchain/status/2137742214428340396
+❤ 185 · 🔁 10 · 💬 31 · цитат 3 · просмотров 43623  
+https://x.com/lookonchain/status/2138116777494331902
+
+## 2026-12-30 05:32 UTC · пост
+
+It looks like a hacker is dumping $TAO!🚨
+
+Over the past hour, wallet 0xbace has sold 55,734 $TAO for 5,067 $ETH($7.9M).
+
+Selling is ongoing — be careful!
+
+https://t.co/v6VljWKBAN https://t.co/78IeSyfsta
+
+❤ 295 · 🔁 23 · 💬 84 · цитат 45 · просмотров 89885  
+https://x.com/lookonchain/status/2138146183138910307
+
+## 2026-12-30 06:53 UTC · цитата
+
+Bittensor ($TAO) appears to have been exploited!🚨
+
+Over the past 2 hours, wallet 0xBace received 139,204 $WTAO and 19,049 $TAO, then dumped them for 7,871 $ETH ($12.36M).
+
+This caused $TAO to drop 9.6% and $WTAO to crash 77%.
+https://t.co/F0cQYVpUYf https://t.co/nIZm0NKadx
+
+❤ 100 · 🔁 14 · 💬 27 · цитат 14 · просмотров 38280  
+https://x.com/lookonchain/status/2138166523101618538
+
+## 2026-12-30 07:01 UTC · цитата
+
+The Bittensor ($TAO) network has not produced a new block in over 30 minutes.
+
+https://t.co/U1OOJ9Wd3B
+https://t.co/HwM2f3rGig https://t.co/8LAkEsDqDx
+
+❤ 62 · 🔁 3 · 💬 16 · цитат 2 · просмотров 24980  
+https://x.com/lookonchain/status/2138168591694594350

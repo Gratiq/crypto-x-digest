@@ -1,28 +1,54 @@
-# @rleshner — посты за 2026-12-29
+# @rleshner — посты за 2026-12-30
 
-Всего: 3
+Всего: 2
 
-## 2026-12-28 18:18 UTC · репост
+## 2026-12-29 14:58 UTC · репост
 
-RT @_choppingblock: Last episode of 2026 drops tomorrow at 9a ET https://t.co/tP8NQ3klsQ
+RT @?: It's that time of the year again: our 2026 recap and 2027 predictions
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 645  
-https://x.com/rleshner/status/2137614121872855047
+Timestamps
+00:00 Intro
+02:10 Biggest Winners of 2026
+06:31 Biggest Losers of 2026
+11:13 Biggest Surprises of 2026
+17:16 Biggest Flops of 2026
+23:27 Biggest Comebacks of 2026
+30:22 Best Memes of 2026
+38:52 Favorite Guests of 2026
+42:28 Reviewing 2026 Predictions
+47:27 Predictions for 2027
 
-## 2026-12-28 20:38 UTC · репост
+🔥Stay updated with all the latest hot takes by following and subscribing to @_ChoppingBlock and @unchained_pod!
 
-RT @SuperstateInc: Nobody buying a mutual fund thinks about the plumbing.
+🎥 YouTube: https://t.co/vtPZ6bTS29
+🎧 Spotify: https://t.co/0ilprLbQb6
+🍎 Apple: https://t.co/jrnmstpjql
+🎙 Podcast Home: https://t.co/r6OZC52PK5
 
-Nobody buying a tokenized fund should have to either.
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 676  
+https://x.com/rleshner/status/2137926241860948212
 
-https://t…
+## 2026-12-29 15:53 UTC · репост
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 604  
-https://x.com/rleshner/status/2137649330248962060
+RT @?: Robert's biggest surprise of 2026: the worst headlines hit and the industry shrugged. Haseeb isn't sure the worst is over.
 
-## 2026-12-29 01:56 UTC · ответ
+Robert: "Binance got hacked for six billion dollars, and it was kind of a non-event, right?"
 
-@Jo_GotGame Congrats 💪
+"In some ways the biggest surprise is that I feel like we've generally made it over the hump."
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 290  
-https://x.com/rleshner/status/2137729424871055627
+Tom: "This is really optimistic thinking, but I wanna hear more of it"
+
+Haseeb: "It's like year one of World War I, and we were like, 'Oh, the worst is over. It's all good.'"
+
+"And then it's like, okay, four more years of trench warfare."
+
+Robert: "My biggest surprise is the fact that we've gotten the worst possible headlines you could get"
+
+"Coinbase got exploited, and it's not ending the industry."
+
+Haseeb: "Isn't that crazy that like an archduke got murdered, and like we didn't start a world war over it? That's amazing."
+
+Robert: "Oh, you bombed all the cities and like nobody minded."
+
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 685  
+https://x.com/rleshner/status/2137939993456701890

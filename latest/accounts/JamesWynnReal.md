@@ -1,36 +1,62 @@
-# @JamesWynnReal — посты за 2026-12-29
+# @JamesWynnReal — посты за 2026-12-30
 
-Всего: 3
+Всего: 7
 
-## 2026-12-28 15:14 UTC · пост
+## 2026-12-29 10:30 UTC · пост
 
-The Man, The Myth, The Legend. @a1lon9 
+g to the m 🇧🇷
  
-https://t.co/z2RUWLQdpA https://t.co/2aMYqAe7TY
+- Wynn
 
-❤ 15 · 🔁 1 · 💬 10 · цитат 0 · просмотров 16044  
-https://x.com/JamesWynnReal/status/2137567864366203331
+❤ 24 · 🔁 1 · 💬 5 · цитат 1 · просмотров 20296  
+https://x.com/JamesWynnReal/status/2137858787231088747
 
-## 2026-12-28 15:24 UTC · пост
+## 2026-12-29 13:40 UTC · пост
 
-Imagine it want to 1 Billion.
+A coming in 2 mins.
  
-@a1lon9 
- 
-https://t.co/z2RUWLQdpA
- 
-4TVFqDtTXbCHikSdgMV65CqZmPZ14v3C5HNH7Ef4pump
- 
-Paired with $PUMP https://t.co/SjQGwKFLhS
+Least beat block zero + snipes
 
-❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 15729  
-https://x.com/JamesWynnReal/status/2137570460250382475
+❤ 30 · 🔁 1 · 💬 5 · цитат 0 · просмотров 19156  
+https://x.com/JamesWynnReal/status/2137906575146889447
 
-## 2026-12-28 15:29 UTC · пост
+## 2026-12-29 13:41 UTC · пост
 
-The Billion Dollar Man.
+60 seconds
+
+❤ 22 · 🔁 0 · 💬 4 · цитат 0 · просмотров 18158  
+https://x.com/JamesWynnReal/status/2137906778725847068
+
+## 2026-12-29 13:44 UTC · пост
+
+10 seconds
+
+❤ 8 · 🔁 0 · 💬 1 · цитат 0 · просмотров 16349  
+https://x.com/JamesWynnReal/status/2137907613782155320
+
+## 2026-12-29 13:48 UTC · пост
+
+https://t.co/rvyMpUCv2y
+
+❤ 7 · 🔁 1 · 💬 4 · цитат 0 · просмотров 16219  
+https://x.com/JamesWynnReal/status/2137908725130416390
+
+## 2026-12-29 13:52 UTC · пост
+
+Be quick before we rip to 1 billion usd / 100 mil today
  
-4TVFqDtTXbCHikSdgMV65CqZmPZ14v3C5HNH7Ef4pump
+https://t.co/rvyMpUBXd0
+ 
+2EUEu2Ar57871soPSvjy9x6T551tXMdrgvq74CQypump https://t.co/QYx5w45Q4N
 
-❤ 14 · 🔁 0 · 💬 8 · цитат 0 · просмотров 18311  
-https://x.com/JamesWynnReal/status/2137571747062829137
+❤ 9 · 🔁 1 · 💬 18 · цитат 0 · просмотров 20330  
+https://x.com/JamesWynnReal/status/2137909656617971795
+
+## 2026-12-29 14:29 UTC · пост
+
+GM Habibi!
+ 
+2EUEu2Ar57871soPSvjy9x6T551tXMdrgvq74CQypump https://t.co/hYSJUGBXKB
+
+❤ 12 · 🔁 1 · 💬 11 · цитат 1 · просмотров 15979  
+https://x.com/JamesWynnReal/status/2137919060922765483

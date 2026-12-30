@@ -1,43 +1,19 @@
-# @bon_g — посты за 2026-12-29
+# @bon_g — посты за 2026-12-30
 
-Всего: 4
+Всего: 2
 
-## 2026-12-28 15:59 UTC · ответ
+## 2026-12-29 18:56 UTC · ответ
 
-@okx OK https://t.co/HBQHpgHO3c
+@a1lon9 UI 🔥
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 221  
-https://x.com/bon_g/status/2137579175620055462
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 111  
+https://x.com/bon_g/status/2137986180222439728
 
-## 2026-12-28 23:28 UTC · цитата
+## 2026-12-30 00:31 UTC · пост
 
-pumpfun was early on XLayer, with an extra $250K in daily callout rewards
+Newcastle at St. James’ Park hits different
 
-most trading bots and platforms still don’t support it, so position yourself early and get those rewards
+Backing the Magpies to end the year with all 3 points https://t.co/IOfz4By948
 
-i believe OKX will do a better job than what we’ve seen from other chains
-
-you met me at a very chinese time in my life
-
-❤ 72 · 🔁 5 · 💬 31 · цитат 0 · просмотров 4665  
-https://x.com/bon_g/status/2137692222472560834
-
-## 2026-12-28 23:35 UTC · ответ
-
-@stfuarti https://t.co/rl5QSgxR96. OKCAT
-
-https://t.co/zyq8jPDbPq OKX INU
-
-https://t.co/ScapBbfw7o star okx burned 70% of this coins supply (huge R/R)
-
-https://t.co/zt5u9usKMZ the first OKCoin launched ın flap in 2025, OG one, no dev fees
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 144  
-https://x.com/bon_g/status/2137694038598041847
-
-## 2026-12-28 23:57 UTC · ответ
-
-@Sol_dium yes
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 123  
-https://x.com/bon_g/status/2137699581869932592
+❤ 79 · 🔁 2 · 💬 26 · цитат 0 · просмотров 3622  
+https://x.com/bon_g/status/2138070456381116662
