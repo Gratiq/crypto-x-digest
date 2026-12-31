@@ -2,40 +2,27 @@
  {
   "username": "zeuuss_01",
   "username_canon": "zeuuss_01",
-  "type": "retweet",
-  "created_at": "2026-12-29T08:39:44.000Z",
-  "text": "RT @?: Introducing MAGI-2 Pro, a new post-trained video model by Higgsfield.\n\nBuilt on the same 482B-parameter architecture, MAGI-2 Pro undergoes a multi-stage post-training pipeline combining continual learning, targeted fine-tuning, and distillation.\n\nThe result is more natural acting, richer texture detail, and greater color depth compared to the base MAGI-2, with fewer inference steps thanks to distillation.\n\nOpen weights coming soon.",
-  "url": "https://x.com/zeuuss_01/status/2137830916764713137",
-  "likes": 0,
-  "retweets": 399,
+  "type": "quote",
+  "created_at": "2026-12-30T08:06:43.000Z",
+  "text": "your USDC can work while you celebrate 🎄\n\nSanta's Axil Pot (APT) by @Official_Axil on @Top_nod brings Pocket Earn on-chain:\n\n→ target 8%+ net APY (variable, not guaranteed)\n→ no fixed lock-up\n→ live on Binance Wallet\n\nand there's a gift under the tree 🎁\n\n@Official_Axil, @Top_nod & @pharos_network are giving away $5,000 in APT in the Merry Axil-mas creator contest\n\n→ make a meme, a story or a short video about Axil\n→ quote the post below and follow the steps\n→ ends December 31\n\nlast chance, it closes tomorrow. \n\ni've shared my entry, your move 👇",
+  "url": "https://x.com/zeuuss_01/status/2138184998087786825",
+  "likes": 2,
+  "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 722
+  "impressions": 946
  },
  {
   "username": "zeuuss_01",
   "username_canon": "zeuuss_01",
-  "type": "retweet",
-  "created_at": "2026-12-29T23:10:11.000Z",
-  "text": "RT @?: Introducing Higgsfield MAGI-2 Local, optimized for local inference on NVIDIA RTX GPUs.\n\nThe base model’s 482B parameters take up nearly 1 TB of memory in BF16.\n\nOur quantization makes single-GPU inference possible.\n\nOn a single NVIDIA RTX PRO 6000, generating a 5-second video at https://t.co/hxkLhoFXij",
-  "url": "https://x.com/zeuuss_01/status/2138049973480829159",
-  "likes": 0,
-  "retweets": 314,
+  "type": "quote",
+  "created_at": "2026-12-31T00:56:26.000Z",
+  "text": "this new TikTok account hit 130K FOLLOWERS and 6.9M VIEWS with just 4 VIDEOS\n\nand this whole style can be made with Claude + Higgsfield\n\ni'm turning it into a free Claude skill\n\nfollow me and save this post so you don't miss it https://t.co/z8Fm66slbP https://t.co/5NYFFsbWyI",
+  "url": "https://x.com/zeuuss_01/status/2138439100642578563",
+  "likes": 15,
+  "retweets": 0,
   "replies": 0,
   "quotes": 0,
-  "impressions": 433
- },
- {
-  "username": "zeuuss_01",
-  "username_canon": "zeuuss_01",
-  "type": "retweet",
-  "created_at": "2026-12-29T23:10:19.000Z",
-  "text": "RT @?: we just made an 84-minute anime adaptation of Beowulf with Higgsfield MAGI-2 Anime\n\nyou could generate the entire film locally on a SINGLE NVIDIA RTX PRO 6000\n\nif you already own one, video generation costs you little more than electricity\n\nhere’s how you’ll be able to make your https://t.co/TSwuhOpyL1 https://t.co/anhJEnVH0h",
-  "url": "https://x.com/zeuuss_01/status/2138050008759050468",
-  "likes": 0,
-  "retweets": 188,
-  "replies": 0,
-  "quotes": 0,
-  "impressions": 491
+  "impressions": 1458
  }
 ]

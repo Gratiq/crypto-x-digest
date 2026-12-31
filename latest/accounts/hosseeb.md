@@ -1,109 +1,37 @@
-# @hosseeb — посты за 2026-12-30
+# @hosseeb — посты за 2026-12-31
 
-Всего: 11
+Всего: 2
 
-## 2026-12-29 15:41 UTC · ответ
+## 2026-12-30 17:26 UTC · цитата
 
-@Crypto_bn Double *against* BTC. That means ZEC/BTC doubles, not double the market cap.
+Shit...
 
-❤ 20 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1621  
-https://x.com/hosseeb/status/2137937154311663878
+EF cryptographers claim they rederived the same attack the NSA found within a few weeks, working with open models. We can't know for sure this is the same attack the NSA found, but they seem to think it is.
 
-## 2026-12-29 15:46 UTC · цитата
+If they're right, this is a huge update. Several important takeaways. 
 
-It's that time of the year! The Chopping Block annual awards show--time to declare the biggest winners and losers of 2026, and make predictions we'll be embarrassed by in 12 months.
+* It seems just knowing that an attack exists is half the battle. The compute required to "look at all of cryptography and find a vulnerability" is probably orders of magnitude more than "find a practical classical attack on medium-sized ECC curves, we know one exists." Perhaps the latter is more tractable with non-frontier models than we thought. Important update for me. We don't really have a science for this concept yet--idea search costs--but we are going to have to now.
 
-Plus biggest comeback, biggest flop, and best meme.
+* The NSA disclosure's "PoW" was cheap. I doubt anyone at the NSA actually ran experiments to measure "if we disclose X bits of information, how long does it take for a swarm to rediscover this attack?" But if it was rediscovered in a few weeks, the PoW is lower than they probably intended. In the future, for situations like this, this might be exactly how disclosure is calibrated. 
 
-Plus special guest, AI @tarunchitra?? ⤵️ https://t.co/n0quYXHZZn
+* The EF is deliberately stopping short and not trying to optimize/hillclimb the attack. They have gotten the attack to just flip Pollard's rho (the best classical attack on ECC), and they stopped there; that's proof enough that this attack is real, but what they have is still not optimized enough to be usable in the real world. It's possible that's where all the compute actually has to go--optimizing the correct attack--to make it as scary as the NSA's attack? One hopes that's true, but it's hard to know at this stage.
 
-❤ 23 · 🔁 2 · 💬 15 · цитат 0 · просмотров 7161  
-https://x.com/hosseeb/status/2137938191487496676
+* If they can do this, assume bad actors already have. The EF is doing pure research; they have no profit motive here. Well-resourced bad actors will do this because they actually intend to break keys.
 
-## 2026-12-29 16:06 UTC · ответ
+Rapid cryptographic migration should feel even more urgent now. That is the correct update from this. If the EF got here in only a few weeks, then within another month the attack will be fully public to get picked apart by cryptographers and AIs everywhere.
 
-@Crypto_bn Both present different visions for what the next Bitcoin might look like. Zcash is Bitcoin but private. Pearl is Bitcoin but compatible with all the energy in the world going to AI data centers, unlike Bitcoin PoW which is now competing with AI.
+If true, then whatever the NSA found is going to be in the public domain before long.
 
-❤ 4 · 🔁 0 · 💬 0 · цитат 1 · просмотров 703  
-https://x.com/hosseeb/status/2137943310505542000
+Prepare accordingly.
 
-## 2026-12-29 16:07 UTC · ответ
+❤ 312 · 🔁 30 · 💬 29 · цитат 4 · просмотров 53266  
+https://x.com/hosseeb/status/2138325903377862911
 
-@ChainlinkJedi @tarunchitra Too soon
+## 2026-12-30 17:52 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 113  
-https://x.com/hosseeb/status/2137943619927716257
+@P3b7_ The EF explicitly said they are not trying to optimize the attack to make it practical. The NSA / bad actors absolutely are.
 
-## 2026-12-29 16:15 UTC · цитата
+Once you get the key mathematical insight, optimizing and shaving down pesky constant factors is exactly what LLMs are unreasonably good at.
 
-Wow. AI 2027 nailed all of this, only ~1 month ahead of schedule. https://t.co/9Lnizxh0tX https://t.co/TyStGb3RL2
-
-❤ 89 · 🔁 5 · 💬 14 · цитат 1 · просмотров 13805  
-https://x.com/hosseeb/status/2137945488615989396
-
-## 2026-12-29 17:36 UTC · ответ
-
-@SHL0MS Anthropic's Model 7 smells a lot like agent 2:
-
-Agent-1 had been optimized for AI R&amp;D tasks, hoping to initiate an intelligence explosion. OpenBrain doubles down on this strategy with Agent-2. It is qualitatively almost as good as the top human experts at research engineering
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 341  
-https://x.com/hosseeb/status/2137966085609865603
-
-## 2026-12-29 17:40 UTC · репост
-
-RT @?: It's that time of the year again: our 2026 recap and 2027 predictions
-
-Timestamps
-00:00 Intro
-02:10 Biggest Winners of 2026
-06:31 Biggest Losers of 2026
-11:13 Biggest Surprises of 2026
-17:16 Biggest Flops of 2026
-23:27 Biggest Comebacks of 2026
-30:22 Best Memes of 2026
-38:52 Favorite Guests of 2026
-42:28 Reviewing 2026 Predictions
-47:27 Predictions for 2027
-
-🔥Stay updated with all the latest hot takes by following and subscribing to @_ChoppingBlock and @unchained_pod!
-
-🎥 YouTube: https://t.co/vtPZ6bTS29
-🎧 Spotify: https://t.co/0ilprLbQb6
-🍎 Apple: https://t.co/jrnmstpjql
-🎙 Podcast Home: https://t.co/r6OZC52PK5
-
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 1583  
-https://x.com/hosseeb/status/2137966888722554991
-
-## 2026-12-29 17:43 UTC · ответ
-
-@SHL0MS https://t.co/zygTY2jURv
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 202  
-https://x.com/hosseeb/status/2137967696792994276
-
-## 2026-12-29 17:52 UTC · ответ
-
-@GuruKami001 "Copies of code" seems to imply model weights. Otherwise I'm not sure what unique code would belong specifically to only those two models.
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 240  
-https://x.com/hosseeb/status/2137970060312654107
-
-## 2026-12-29 21:49 UTC · ответ
-
-@rhizanthemum @SHL0MS 2 models were detected as stolen. And Google probably has the best security of the frontier labs.
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 118  
-https://x.com/hosseeb/status/2138029782650741244
-
-## 2026-12-30 03:51 UTC · репост
-
-RT @hosseeb: It's that time of the year! The Chopping Block annual awards show--time to declare the biggest winners and losers of 2026, and make predictions we'll be embarrassed by in 12 months.
-
-Plus biggest comeback, biggest flop, and best meme.
-
-Plus special guest, AI @tarunchitra?? ⤵️ https://t.co/n0quYXHZZn
-
-❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/hosseeb/status/2138120647910060515
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1176  
+https://x.com/hosseeb/status/2138332490846875693

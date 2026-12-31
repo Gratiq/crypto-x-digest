@@ -1,10 +1,12 @@
-# @dcfgod — посты за 2026-12-30
+# @dcfgod — посты за 2026-12-31
 
 Всего: 1
 
-## 2026-12-29 23:09 UTC · ответ
+## 2026-12-30 18:11 UTC · репост
 
-@FarmerJoe0x I miss these
+RT @0xMakima_: it is the end of 2026
 
-❤ 7 · 🔁 0 · 💬 0 · цитат 1 · просмотров 2400  
-https://x.com/dcfgod/status/2138049758652768324
+pendle is shilling capmoney yts to unsuspecting users while benjamin corners the token supply before…
+
+❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 1398  
+https://x.com/dcfgod/status/2138337135556251769

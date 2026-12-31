@@ -1,90 +1,60 @@
-# @Fiskantes — посты за 2026-12-30
+# @Fiskantes — посты за 2026-12-31
 
-Всего: 11
+Всего: 7
 
-## 2026-12-29 09:07 UTC · пост
+## 2026-12-30 17:37 UTC · ответ
 
-The spyware saga finally made me terminate my Claude subscription 
+@Kingstaccz @wolfofwelfare @inversebrah oof
 
-Should have done it much sooner
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 133  
+https://x.com/Fiskantes/status/2138328604278923349
 
-gg Anthropic
+## 2026-12-30 17:58 UTC · ответ
 
-❤ 70 · 🔁 0 · 💬 6 · цитат 0 · просмотров 5701  
-https://x.com/Fiskantes/status/2137837986817417274
+@Icebergy ant just lost its biggest compute source?
 
-## 2026-12-29 09:16 UTC · ответ
+❤ 19 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1149  
+https://x.com/Fiskantes/status/2138333966658641927
 
-@0xjawor Neon + GPT
+## 2026-12-30 18:00 UTC · пост
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 261  
-https://x.com/Fiskantes/status/2137840265247572160
+Anthropic is cutting off SpaceX from its models 
 
-## 2026-12-29 09:25 UTC · ответ
+Is it clear SpaceX will terminate the compute deal with Anthropic too?
 
-@0xjawor I will tell the AI what I want and it will do it for me, then I will review and ask for corrections when needed
+If so, who is in bigger trouble - SPCX losing a big revenue source (or rather - having to find another customer) or ANT losing compute?
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 154  
-https://x.com/Fiskantes/status/2137842404451651927
+❤ 25 · 🔁 1 · 💬 10 · цитат 0 · просмотров 5969  
+https://x.com/Fiskantes/status/2138334368720617698
 
-## 2026-12-29 09:32 UTC · ответ
+## 2026-12-30 18:30 UTC · репост
 
-@0xjawor I am not sharing these details online, I am too paranoid
+RT @elonmusk: @SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story abo…
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 143  
-https://x.com/Fiskantes/status/2137844180944933104
+❤ 0 · 🔁 3950 · 💬 0 · цитат 0 · просмотров 372  
+https://x.com/Fiskantes/status/2138342087166664770
 
-## 2026-12-29 10:09 UTC · репост
+## 2026-12-30 18:31 UTC · цитата
 
-RT @?: BREAKING: SpaceX has filed an FCC application for Lunarlink, a proposed network of 288 satellites in lunar orbit and 317 in cislunar space. 
+ok https://t.co/2SQSWo8IqN
 
-They even put lunar mass drivers and spacecraft bound for other stars in the opening paragraph of an FCC application⁠
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1121  
+https://x.com/Fiskantes/status/2138342205127561364
 
-The opening https://t.co/m8VJZFMMZK
+## 2026-12-30 22:58 UTC · репост
 
-❤ 0 · 🔁 1855 · 💬 0 · цитат 0 · просмотров 711  
-https://x.com/Fiskantes/status/2137853586419982365
+RT @bryan_johnson: Even if you disagree with Alexandr's choice of words, you want to support his freedom of expression. 
 
-## 2026-12-29 15:26 UTC · пост
+The speech police…
 
-At this point if you are rooting for Anthropic you deserve to be enslaved
+❤ 0 · 🔁 218 · 💬 0 · цитат 0 · просмотров 479  
+https://x.com/Fiskantes/status/2138409391103922440
 
-❤ 19 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2968  
-https://x.com/Fiskantes/status/2137933398890971597
+## 2026-12-30 22:59 UTC · репост
 
-## 2026-12-29 15:28 UTC · ответ
+RT @Lighter_xyz: Options on Lighter. Coming very soon!
 
-@clipsofsolana Hyperliquid mentioned https://t.co/WNzmazc3tU
+DM us and tell us what you’d trade. Help shape what’s next! https://t.co/WfEGME9Q86
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 142  
-https://x.com/Fiskantes/status/2137933679221690784
-
-## 2026-12-29 16:47 UTC · ответ
-
-@beniduboss Is okay to fade my DMs here and there, I know you need to focus on delivering dat fat tailed venture outcome for us https://t.co/VRJxmVs2a9
-
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 556  
-https://x.com/Fiskantes/status/2137953738895880554
-
-## 2026-12-29 16:49 UTC · ответ
-
-Completely fine to be long ANT as a trade btw
-
-But in the end, they need to lose otherwise we are all cooked
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 663  
-https://x.com/Fiskantes/status/2137954168434467171
-
-## 2026-12-29 16:51 UTC · пост
-
-ZEC is cryptocurrency boiled down to the very essence of the word
-
-❤ 134 · 🔁 10 · 💬 4 · цитат 0 · просмотров 8338  
-https://x.com/Fiskantes/status/2137954709554319858
-
-## 2026-12-29 17:19 UTC · пост
-
-Too many are gambling, too few are betting on themselves
-
-❤ 38 · 🔁 1 · 💬 7 · цитат 0 · просмотров 2890  
-https://x.com/Fiskantes/status/2137961709725692119
+❤ 0 · 🔁 82 · 💬 0 · цитат 0 · просмотров 486  
+https://x.com/Fiskantes/status/2138409758642114614

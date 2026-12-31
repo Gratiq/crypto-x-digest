@@ -1,122 +1,61 @@
-# @Theunipcs — посты за 2026-12-30
+# @Theunipcs — посты за 2026-12-31
 
-Всего: 8
+Всего: 6
 
-## 2026-12-29 09:13 UTC · репост
+## 2026-12-30 14:27 UTC · репост
 
-RT @theunipcs: the numbers behind solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk are getting absolutely ridiculous
+RT @skmakeit: Whales bought $2.2M of $USELESS in the month spent under 100M
 
-- #1 memecoin by whale accumulation in December
-- #2 most traded memecoin on Coinbase over the last 24 hours, behind only $DOGE
+Over the past 7 days as it rests above 100M they accumulated a…
 
-and here's where it gets REALLY interesting:
+❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 19162  
+https://x.com/theunipcs/status/2138280735073018064
 
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is one of ONLY TWO memecoins in Coinbase's top 50 most traded coins by volume in the last 24 hours
+## 2026-12-30 14:28 UTC · репост
 
-let that sink in for a second
+RT @SunFlowSolana: Whales are accumulating $SI again at the elevated 10M level
 
-out of every memecoin in existence, only:
+Over 7 days they’ve net bought up $50K worth of SI
 
-- $DOGE
-- solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk
+Zooming…
 
-made the top 50
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 19681  
+https://x.com/theunipcs/status/2138280983694631041
 
-multi-billion-dollar memecoins like $PEPE and $SHIB aren't even there
+## 2026-12-30 14:32 UTC · цитата
 
-but solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is
+whales have aggressively accumulated solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk more than any other coin on Solana over the past month
 
-meanwhile, perps OI is rapidly climbing across Binance, Hyperliquid, and other top derivatives venues
+and guess what?
 
-so let's recap:
+this has been the trend for almost 2 years now
 
-- dominant whale accumulation
-- top-tier CEX trading volume
-- rapidly increasing derivatives interest
-- growing mindshare and market participation
+all while solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk https://t.co/6pDVr2oY8F
 
-how much more confirmation do you need?
+❤ 513 · 🔁 94 · 💬 168 · цитат 16 · просмотров 39806  
+https://x.com/theunipcs/status/2138282033143050431
 
-it is becoming increasingly clear that solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is THE memecoin of the new cycle
+## 2026-12-30 14:46 UTC · ответ
 
-and the crazy part?
+@skmakeit yeh i can feel it
 
-i genuinely think most people still haven't grasped what's unfolding right in front of their eyes 👀
+❤ 51 · 🔁 3 · 💬 11 · цитат 1 · просмотров 3146  
+https://x.com/theunipcs/status/2138285579028635862
 
-❤ 0 · 🔁 135 · 💬 0 · цитат 0 · просмотров 5  
-https://x.com/theunipcs/status/2137839403204563401
+## 2026-12-30 14:54 UTC · репост
 
-## 2026-12-29 09:41 UTC · пост
+RT @RaikageCrypt: $USELESS currently locked in a range and this range comes with aggressive whale accumulation. This shows that the next up…
 
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk is literally the ONLY organic memecoin launched in the last two years still trading above a $100M market cap
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 20284  
+https://x.com/theunipcs/status/2138287651031601433
 
-AND the ONLY one to ever reach a $400M+ market cap?
+## 2026-12-31 07:10 UTC · цитата
 
-let that sink in
+solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk looks like THIS while $BTC has clearly bottomed and is suddenly printing 7% daily candles out of nowhere
 
-the market is telling you something 👀
+meanwhile, look at what's happening beneath the surface...
 
-taking notes ✍️
+- by far the most accumulated Solana memecoin by whales over https://t.co/JHcrzgpOaS https://t.co/HdMZp651zw
 
-❤ 705 · 🔁 108 · 💬 236 · цитат 28 · просмотров 49393  
-https://x.com/theunipcs/status/2137846515863273920
-
-## 2026-12-29 09:49 UTC · ответ
-
-@GrandeeOfDeFi @RoundtableSpace 🙏❤️‍🔥
-
-❤ 72 · 🔁 5 · 💬 15 · цитат 0 · просмотров 3678  
-https://x.com/theunipcs/status/2137848420547330431
-
-## 2026-12-29 09:52 UTC · цитата
-
-@CookerFlips solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk 
-
-and it's not even close!
-
-https://t.co/tyjouRtrIC
-
-❤ 155 · 🔁 17 · 💬 31 · цитат 2 · просмотров 5712  
-https://x.com/theunipcs/status/2137849107867922689
-
-## 2026-12-29 12:40 UTC · ответ
-
-@XlintonXavi @CookerFlips no
-
-❤ 37 · 🔁 2 · 💬 21 · цитат 5 · просмотров 3183  
-https://x.com/theunipcs/status/2137891389463810195
-
-## 2026-12-29 13:05 UTC · ответ
-
-@TheInvestPirate @fomo chart looking pretty good
-
-❤ 134 · 🔁 20 · 💬 32 · цитат 0 · просмотров 5571  
-https://x.com/theunipcs/status/2137897783751475630
-
-## 2026-12-29 15:28 UTC · репост
-
-RT @?: $SI is FINALLY looking bottomed 👀
-
-After the massive run up to 25M from whale accumulation and retail FOMO, whales began taking profits
-
-This week they finally exhausted themselves of sell pressure
-
-Yesterday they put in their first bids back into the chart— ~$20K net inflows
-
-Right as SI is looking bottomed at the key 10M support zone
-
-This looks ready for the next leg up as long as the broader market permits
-
-Watch for whale outflows as they largely determine if SI pulls back or not
-
-Track whale flow live in the replies👇
-
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 20235  
-https://x.com/theunipcs/status/2137933689615011899
-
-## 2026-12-29 15:28 UTC · ответ
-
-@skmakeit 👀👀
-
-❤ 79 · 🔁 4 · 💬 17 · цитат 1 · просмотров 3520  
-https://x.com/theunipcs/status/2137933717477765255
+❤ 175 · 🔁 37 · 💬 73 · цитат 6 · просмотров 14465  
+https://x.com/theunipcs/status/2138533125454012554

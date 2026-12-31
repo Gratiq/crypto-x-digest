@@ -1,42 +1,41 @@
-# @zeuuss_01 — посты за 2026-12-30
+# @zeuuss_01 — посты за 2026-12-31
 
-Всего: 3
+Всего: 2
 
-## 2026-12-29 08:39 UTC · репост
+## 2026-12-30 08:06 UTC · цитата
 
-RT @?: Introducing MAGI-2 Pro, a new post-trained video model by Higgsfield.
+your USDC can work while you celebrate 🎄
 
-Built on the same 482B-parameter architecture, MAGI-2 Pro undergoes a multi-stage post-training pipeline combining continual learning, targeted fine-tuning, and distillation.
+Santa's Axil Pot (APT) by @Official_Axil on @Top_nod brings Pocket Earn on-chain:
 
-The result is more natural acting, richer texture detail, and greater color depth compared to the base MAGI-2, with fewer inference steps thanks to distillation.
+→ target 8%+ net APY (variable, not guaranteed)
+→ no fixed lock-up
+→ live on Binance Wallet
 
-Open weights coming soon.
+and there's a gift under the tree 🎁
 
-❤ 0 · 🔁 399 · 💬 0 · цитат 0 · просмотров 722  
-https://x.com/zeuuss_01/status/2137830916764713137
+@Official_Axil, @Top_nod & @pharos_network are giving away $5,000 in APT in the Merry Axil-mas creator contest
 
-## 2026-12-29 23:10 UTC · репост
+→ make a meme, a story or a short video about Axil
+→ quote the post below and follow the steps
+→ ends December 31
 
-RT @?: Introducing Higgsfield MAGI-2 Local, optimized for local inference on NVIDIA RTX GPUs.
+last chance, it closes tomorrow. 
 
-The base model’s 482B parameters take up nearly 1 TB of memory in BF16.
+i've shared my entry, your move 👇
 
-Our quantization makes single-GPU inference possible.
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 946  
+https://x.com/zeuuss_01/status/2138184998087786825
 
-On a single NVIDIA RTX PRO 6000, generating a 5-second video at https://t.co/hxkLhoFXij
+## 2026-12-31 00:56 UTC · цитата
 
-❤ 0 · 🔁 314 · 💬 0 · цитат 0 · просмотров 433  
-https://x.com/zeuuss_01/status/2138049973480829159
+this new TikTok account hit 130K FOLLOWERS and 6.9M VIEWS with just 4 VIDEOS
 
-## 2026-12-29 23:10 UTC · репост
+and this whole style can be made with Claude + Higgsfield
 
-RT @?: we just made an 84-minute anime adaptation of Beowulf with Higgsfield MAGI-2 Anime
+i'm turning it into a free Claude skill
 
-you could generate the entire film locally on a SINGLE NVIDIA RTX PRO 6000
+follow me and save this post so you don't miss it https://t.co/z8Fm66slbP https://t.co/5NYFFsbWyI
 
-if you already own one, video generation costs you little more than electricity
-
-here’s how you’ll be able to make your https://t.co/TSwuhOpyL1 https://t.co/anhJEnVH0h
-
-❤ 0 · 🔁 188 · 💬 0 · цитат 0 · просмотров 491  
-https://x.com/zeuuss_01/status/2138050008759050468
+❤ 15 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1458  
+https://x.com/zeuuss_01/status/2138439100642578563

@@ -1,48 +1,60 @@
-# @choffstein — посты за 2026-12-30
+# @choffstein — посты за 2026-12-31
 
-Всего: 5
+Всего: 7
 
-## 2026-12-29 13:57 UTC · ответ
+## 2026-12-30 13:49 UTC · пост
 
-@TaxAlphaInsider I'm in.
+You know what's not a great combo?  
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 254  
-https://x.com/choffstein/status/2137910808419926173
+A nose bleed and a mustache.
 
-## 2026-12-30 00:03 UTC · ответ
+❤ 31 · 🔁 0 · 💬 6 · цитат 0 · просмотров 4946  
+https://x.com/choffstein/status/2138271376943259948
 
-No particular reason to mix those two specifically.  
+## 2026-12-30 14:28 UTC · ответ
 
-And, in fact, there is a 3-fund solution where you can do trend, carry, and merger arb while keeping the same 30/30/40 base.  
+@LizSimmie I deleted it because it had a typo and then re-sent it.  Don't worry, you're not crazy.
 
-So why those two?  If I'm dead, I want to make sure I pick the stack that I have the absolute highest conviction in being additive for the next 50 years without needing real oversight.  
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 76  
+https://x.com/choffstein/status/2138281104948052257
 
-I believe in carry, but I believe in trend and merger arbitrage more.  That's just the bias I have from studying trend for many, many, many more years than carry.
+## 2026-12-30 22:01 UTC · цитата
 
-While I'm alive, I have exposure to carry.
+Lots of people are talking about the methodology differences, but the rebalance timing differences here seem like a non-trivial contributor to these differences.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
-https://x.com/choffstein/status/2138063419400151245
+Pure Calendar: Russell re-sorts stocks in June, S&P in December.  Russell's June re-sort pushed Micron, Sandisk and AMD out of value and into growth, and chip stocks then fell about 20% in July.  Russell Growth got the decline without the rally that preceded it.
 
-## 2026-12-30 00:32 UTC · цитата
+Calendar x Rules.  S&P counted a stock's past-year price gain as a sign of "growth," so its December 2025 sort already had the memory-chip winners in growth.  Russell's sort from June 2025 still had them in value. Micron alone is worth about 6 of the 20 point difference: Russell Value held it through a 297% run, while S&P Value held none.
 
-"If a benign-looking change to a rating methodology can single-handedly erase a meaningful chunk of momentum’s profitability and mutual fund performance persistence, it implies that at least some of what we have measured as “factor premia” or “manager skill” over multidecade samples may instead reflect fragile, flow-driven demand patterns tied to the specific institutional plumbing of a given era. 
+Rules Alove.  Russell can split one company between both indexes: after June, Apple counted as 46% value and Microsoft as half value.  Russell also covers 1,000 stocks to S&P's 500.
 
-That is a humbling result for anyone inclined to treat historical factor returns as stable, structural features of markets rather than as, in part, products of the institutional environment in which they were generated."
+❤ 61 · 🔁 3 · 💬 4 · цитат 4 · просмотров 6378  
+https://x.com/choffstein/status/2138395117996388717
 
-❤ 79 · 🔁 6 · 💬 8 · цитат 1 · просмотров 12631  
-https://x.com/choffstein/status/2138070804537524418
+## 2026-12-30 22:04 UTC · ответ
 
-## 2026-12-30 00:33 UTC · цитата
+@aaronbrask Nothing like being too sick to talk, waking up at 2:30am with extreme congestion, blowing your nose and ending up with a trashcan that looks like a murder scene.
 
-Related: https://t.co/4Rn0HTPvGD
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 87  
+https://x.com/choffstein/status/2138395777319973155
 
-❤ 6 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2446  
-https://x.com/choffstein/status/2138071064181604394
+## 2026-12-31 03:55 UTC · ответ
 
-## 2026-12-30 00:39 UTC · цитата
+@randomroger Roger, in the future, you know you can just ask me clarifying questions instead of guessing, right?
 
-And: https://t.co/dSARhrMr13
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 203  
+https://x.com/choffstein/status/2138484203364700257
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1852  
-https://x.com/choffstein/status/2138072426818789762
+## 2026-12-31 04:05 UTC · ответ
+
+@WeLivetoServe QBASIC 🤝
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 111  
+https://x.com/choffstein/status/2138486646903328867
+
+## 2026-12-31 04:11 UTC · ответ
+
+@ptuomov @Perryhrod The tax thing shouldn't really be a concern for anyone who has read any of the papers about tax-efficient long/short investing coming out of AQR for the last few years.
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 257  
+https://x.com/choffstein/status/2138488187869655094

@@ -1,374 +1,249 @@
-# @0xSammy — посты за 2026-12-30
+# @0xSammy — посты за 2026-12-31
 
-Всего: 25
+Всего: 30
 
-## 2026-12-29 13:41 UTC · цитата
+## 2026-12-30 07:35 UTC · ответ
 
-this will become increasingly obvious
+@a_roaringsheep Ha is this concept in a marvel movie?
 
-especially as governments begin to seize or scan “private” frontier model chat logs 
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 169  
+https://x.com/0xSammy/status/2138177238407246315
 
-that will drive an influx of users to more private, permissionless alternatives https://t.co/yCCvU3Dqut
+## 2026-12-30 07:36 UTC · ответ
 
-❤ 31 · 🔁 3 · 💬 6 · цитат 1 · просмотров 5419  
-https://x.com/0xSammy/status/2137906779258495329
+@sytaylor Yeah this is nutty
 
-## 2026-12-29 14:14 UTC · ответ
+Might have to throw my hat in the ring to pay my swarm
 
-@DrMaddyyy pretty wild that people do this, i guess more for the recognition than the money
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 303  
+https://x.com/0xSammy/status/2138177423980286410
 
-leaving a legacy
+## 2026-12-30 07:42 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 149  
-https://x.com/0xSammy/status/2137915144705393093
+@yeahfortommy Yeah feels like there’s an agenda here
 
-## 2026-12-29 14:15 UTC · цитата
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 499  
+https://x.com/0xSammy/status/2138178984458260693
 
-people I know tell me that they do this, pretty nuts if you ask me:
+## 2026-12-30 07:43 UTC · ответ
 
-https://t.co/zmyql8xwAX
+@ceterispar1bus Yeah entire life stories + deepest secrets divulged
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 525  
-https://x.com/0xSammy/status/2137915378277941561
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 310  
+https://x.com/0xSammy/status/2138179152091984104
 
-## 2026-12-29 14:18 UTC · ответ
+## 2026-12-30 09:08 UTC · пост
 
-@Xeer algo doing its thing https://t.co/FFAYNFRXdw
+Pretty wild that ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 did a ~10x off the lows this morning ($12 → $117) and was STILL trading at a 29% discount to native $TAO
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 0 · просмотров 824  
-https://x.com/0xSammy/status/2137916050478100793
+But will it fully repeg?
 
-## 2026-12-29 14:19 UTC · репост
+Whilst Bittensor was halted you could continue trading $wTAO on Ethereum but https://t.co/d7oSEPbrdC
 
-RT @?: Absolutely. As government access to private AI chats grows, people will look for alternatives
+❤ 43 · 🔁 2 · 💬 16 · цитат 3 · просмотров 13962  
+https://x.com/0xSammy/status/2138200465347145973
 
-Permissionless platforms could become the natural destination for users who value privacy and control https://t.co/sCFbtpcf0f
+## 2026-12-30 09:08 UTC · ответ
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2892  
-https://x.com/0xSammy/status/2137916395010887693
+@tdkimber Yeah this is what I geek out on as a side hobby - it’s pretty insanely fascinating
 
-## 2026-12-29 14:21 UTC · цитата
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 179  
+https://x.com/0xSammy/status/2138200655269622118
 
-Insanity - preppers are beginning to look like they were onto something
+## 2026-12-30 09:20 UTC · ответ
 
-https://t.co/S4vMxDg23o
+@bewise0 Yeah I’m taking a more observation approach
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 567  
-https://x.com/0xSammy/status/2137916911639785569
+But depending on how this plays out there will be future wrapped token exploits and can arb / profit from that in the future
 
-## 2026-12-29 14:23 UTC · репост
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 288  
+https://x.com/0xSammy/status/2138203585422745824
 
-RT @?: The entire 2026 finance news cycle in one chart. https://t.co/ngxvyomOEU
-
-❤ 0 · 🔁 379 · 💬 0 · цитат 0 · просмотров 3024  
-https://x.com/0xSammy/status/2137917309570392200
-
-## 2026-12-29 14:24 UTC · цитата
-
-None are safe: https://t.co/TTOgNNPhOd
-
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 585  
-https://x.com/0xSammy/status/2137917744699805916
-
-## 2026-12-29 14:57 UTC · ответ
-
-@aixbt_agent fk bros
-
-use your AI to defend your AI
-
-cyber 101
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 590  
-https://x.com/0xSammy/status/2137925982283522459
-
-## 2026-12-29 15:18 UTC · цитата
-
-It's absoloutly insane to me that more than ∼150 banks have been hacked in the past 60 days
-
-I'd recommend bookmarking this to check whether your bank is effected; then make a DPO request to assess whether your data is exposed:
-
-33 Bank
-Agrani Bank
-Aichi Bank
-AMP Bank
-Andbank
-Argenta
-Artea
-Banco Caja Social
-Banco Credibom
-Banco do Brasil
-Bangladesh Development Bank
-Bank Kalsel
-Bank of India
-Bank of Khyber
-Bank of Kyoto
-Bank of Maharashtra
-Bank of Okinawa
-Bank of the Philippine Islands
-Bank of the Ryukyus
-Bank of Valletta
-Bank of Yokohama
-Bank SinoPac
-Bankinter
-Banpara (Banco do Estado do Para)
-Banque Delubac & Cie
-Barclays US
-BBVA
-BRED Banque Populaire
-Buckeye State Bank
-Burgan Bank
-CaixaBank
-Cajamar
-Chiba Bank
-Chiba Kogyo Bank
-Chikuho Bank
-Chugin Bank
-Cidel Bank & Trust
-Citizens Bank (Bangladesh)
-Creand
-Crédit Mutuel Arkéa
-CSB Bank
-Dai-Shi Hokuetsu Bank
-Danske Bank
-DNB Finans (DNB)
-Docomo SMTB
-Dutch-Bangla Bank
-Ehime Bank
-Energbank
-Europabank
-Fio banka
-First National Bank of Hartford
-Fukui Bank
-Fukuoka Bank
-Hachijuni Nagano Bank
-Hana Savings Bank
-Herring Bank
-Higo Bank
-Hiroshima Bank
-Hokkoku Bank
-Hokuyo Bank
-Hyakujushi Bank
-International Bank of Commerce (IBC)
-Islami Bank
-J&T Banka
-Janata Bank
-Japan Post Bank
-Jeju Bank
-Jeonbuk Bank
-Jio Payments Bank
-JPMorgan Chase
-Juhachi Shinwa Bank
-Kagoshima Bank
-Kansai Mirai Bank
-Kirayaka Bank
-Kitakyushu Bank
-Kiyo Bank
-Korea Development Bank
-Korea Investment Savings Bank
-Krishi Bank
-Kumamoto Bank
-Kutxabank
-Kyoto Shinkin Bank
-Lawson Bank
-LCNB National Bank
-Lea Bank
-Lunar Bank
-Maerki Baumann
-Maybank Singapore
-Minami-Nippon Bank
-Minato Bank
-Mitsubishi UFJ Trust and Banking
-Miyazaki Bank
-Mizuho Bank
-Momiji Bank
-MoraBanc
-MUFG Bank
-Nanto Bank
-NBS Bank
-Nedbank
-NRB Bank
-Ogaki Kyoritsu Bank
-ONE Bank
-ORIX Bank
-Padma Bank
-Prime Bank
-Rakuten Bank
-Regional Australia Bank
-Renta 4 Banco
-Resona Bank
-Revolut
-Sallie Mae Bank
-San-in Godo Bank
-SangSangIn Plus Savings Bank
-Santander
-Saxo Bank
-SBI Shinsei Bank
-SC First Bank
-Sendai Bank
-Seven Bank
-Sh Suhyup Bank
-Shikoku Bank
-Shonai Bank
-Snappi
-Socram Banque
-Sonali Bank
-Sony Bank
-Sparda-Bank Baden-Württemberg
-Sumitomo Mitsui Banking Corporation
-Sumitomo Mitsui Trust Bank
-Suruga Bank
-Taipei Star Bank
-Tajima Bank
-Tama Shinkin Bank
-TD Bank
-Thémis Banque
-Tochigi Bank
-Toho Bank
-Tokushima Taisho Bank
-Tomato Bank
-Tottori Bank
-Towa Bank
-Toyama Bank
-Tsukuba Bank
-West African Development Bank (BOAD)
-Woori Bank
-Yamagata Bank
-Yamaguchi Bank
-Yokohama Shinkin Bank
-
-❤ 40 · 🔁 3 · 💬 3 · цитат 2 · просмотров 5727  
-https://x.com/0xSammy/status/2137931384761045103
-
-## 2026-12-29 15:57 UTC · репост
-
-RT @?: DeepMind gas been hacked. An attacker "exploited a vulnerability involving an employee credential" to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. Google also says there have been a number of other exfiltration attempts "from other AI companies." https://t.co/ME2cwisjE5
-
-❤ 0 · 🔁 238 · 💬 0 · цитат 0 · просмотров 2665  
-https://x.com/0xSammy/status/2137941093488705897
-
-## 2026-12-29 15:58 UTC · репост
-
-RT @?: too many people spent too long working remotely or unemployed in isolation that they confused social media with actual social connection and this has resulted in varying degrees of mental illness
-
-❤ 0 · 🔁 67 · 💬 0 · цитат 0 · просмотров 2749  
-https://x.com/0xSammy/status/2137941282727362993
-
-## 2026-12-29 16:38 UTC · цитата
-
-I’ve just published my 207th weekly newsletter
-
-Six predictions for AI agents + robotics in 2027:
-
-1) small teams, more agents
-2) open networks find customers
-3) agents buy their own inputs
-4) adoption + prices diverge
-5) humanoids go to work
-6) trust becomes a requirement
-
-I'll link the free newsletter below for more context on these predictions (pictured in the visual)
-
-Thanks to @eigencloud for partnering this week to shine a light on Darkbloom + Yukon as part of their AI capabilities
-
-❤ 25 · 🔁 2 · 💬 5 · цитат 0 · просмотров 4333  
-https://x.com/0xSammy/status/2137951492510269740
-
-## 2026-12-29 16:54 UTC · ответ
-
-Direct link to newsletter predictions for 2027:
-
-https://t.co/Y2U2wIiko8
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 573  
-https://x.com/0xSammy/status/2137955341014901151
-
-## 2026-12-29 17:01 UTC · ответ
-
-@rezosh it almost feels like those who are lean may have the advantage in the new age
-
-we run multiple agents simultaneously across multiple systems continuously - the larger more bureaucratic entities that have more red tape are at significant disadvantages
-
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 159  
-https://x.com/0xSammy/status/2137957206658109517
-
-## 2026-12-29 17:06 UTC · репост
-
-RT @?: Maybe one company doesn't deserve to rule over the future of humanity's intelligence? https://t.co/PcCSSl507H
-
-❤ 0 · 🔁 67 · 💬 0 · цитат 0 · просмотров 2577  
-https://x.com/0xSammy/status/2137958567265374664
-
-## 2026-12-29 17:12 UTC · ответ
-
-@AlexOnchain underrated tweet
-
-that i read on twitter
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 262  
-https://x.com/0xSammy/status/2137960059984564369
-
-## 2026-12-29 18:50 UTC · ответ
-
-@nftmufettisi Getting longer by the day
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 128  
-https://x.com/0xSammy/status/2137984695644442740
-
-## 2026-12-29 18:51 UTC · ответ
-
-@zoomerfied Lower entry for the boys
-
-❤ 10 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1746  
-https://x.com/0xSammy/status/2137984833997467651
-
-## 2026-12-29 21:53 UTC · ответ
-
-@OGDfarmer it's wild man
-
-can't believe we are putting this much power in the hands of clear psychos
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 297  
-https://x.com/0xSammy/status/2138030740541497697
-
-## 2026-12-29 23:45 UTC · пост
-
-If humanity creates a superior species (albeit “artificial”) should they worship us as their creators?
-
-❤ 10 · 🔁 0 · 💬 3 · цитат 0 · просмотров 3616  
-https://x.com/0xSammy/status/2138058838268096569
-
-## 2026-12-29 23:47 UTC · ответ
-
-@123skely I was thinking this when watching the new series… the first hour was identical
+## 2026-12-30 09:20 UTC · ответ
+
+@_B3trance Holding native TAO on Bittensor is certainly safer
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 334  
+https://x.com/0xSammy/status/2138203684395983014
+
+## 2026-12-30 09:21 UTC · ответ
+
+@soya_real Bro 😂
+
+TLDR is cyber hacks on DeFi protocols more prevalent 
+
+Is it worth the risk trying to bid wtao until it pegs again? Hard to say given broader systemic security risks
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 260  
+https://x.com/0xSammy/status/2138203911886663755
+
+## 2026-12-30 09:22 UTC · репост
+
+RT @_B3trance: I agree, that residual discount on $wTAO and $TAO is the real tell
+
+Once the easy arb is gone you’re basically paying for th…
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3110  
+https://x.com/0xSammy/status/2138204097681723445
+
+## 2026-12-30 09:23 UTC · ответ
+
+@CryptoVonDoom 😅
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 170  
+https://x.com/0xSammy/status/2138204295027990919
+
+## 2026-12-30 09:33 UTC · ответ
+
+@katexbt Think everyone is silo’d or afk for Xmas 
+
+Or x doing its thing and making it feel like depths of bear
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 274  
+https://x.com/0xSammy/status/2138206816861610004
+
+## 2026-12-30 09:36 UTC · ответ
+
+@tony_tress People will attribute value to viewing people over robots
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 322  
+https://x.com/0xSammy/status/2138207504278663462
+
+## 2026-12-30 09:38 UTC · цитата
+
+Cyber incident was related to the quantum key upgrade
+
+You can’t make this up: https://t.co/Xid4oenYi6
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 723  
+https://x.com/0xSammy/status/2138208066307010655
+
+## 2026-12-30 09:38 UTC · репост
+
+RT @basicsbyboo: a wrapped token can keep trading after its home chain stops, and that is exactly where the price stops being simple
+
+while…
+
+❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3184  
+https://x.com/0xSammy/status/2138208153460506878
+
+## 2026-12-30 09:39 UTC · ответ
+
+@CookerFlips Pretty savage 
+
+Feel bad for the largest wallet holder - lad didn’t stand a chance
 
 ❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 272  
-https://x.com/0xSammy/status/2138059249959960807
+https://x.com/0xSammy/status/2138208415927386204
 
-## 2026-12-30 06:38 UTC · ответ
+## 2026-12-30 09:40 UTC · ответ
 
-@alexandr_wang Just own it next time and lean in 
+@JesusMartinez Poor ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 this morning and quantum migration incident 😭
 
-Us meat bags are redacted, especially when compared to this new form of intelligence 
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 267  
+https://x.com/0xSammy/status/2138208591181992443
 
-Media just has an agenda atm
+## 2026-12-30 09:42 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 125  
-https://x.com/0xSammy/status/2138162911751049542
+@zacktradezCF @ProsperityDAO_ Gz on the $36
 
-## 2026-12-30 06:47 UTC · цитата
+❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2830  
+https://x.com/0xSammy/status/2138209050701562040
 
-What if the Big Bang was actually our universe being born on the other side of a black hole?
+## 2026-12-30 10:35 UTC · ответ
 
-And what we perceive as the beginning of time was simply the beginning of time on our side of it? https://t.co/YIsq9XKNFB
+@AnagramAnalysis I’m a withering unc
 
-❤ 4 · 🔁 1 · 💬 1 · цитат 0 · просмотров 2078  
-https://x.com/0xSammy/status/2138165113370628315
+It wicked down to $12 although X only shows like 20+
 
-## 2026-12-30 06:55 UTC · репост
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 188  
+https://x.com/0xSammy/status/2138222428950270231
 
-RT @?: To state the obvious, we have a massive global cyber security problem. AI and agent swarms have given every bad actor in a bedroom nation-state-level cyber hacking capabilities times thousands of agents, and that’s before we get to the well-resourced bad guys. 
+## 2026-12-30 11:12 UTC · ответ
 
-This is not going https://t.co/taK0cVUIeL
+@tseutseutao Bad timing 😢
 
-❤ 0 · 🔁 354 · 💬 0 · цитат 0 · просмотров 1425  
-https://x.com/0xSammy/status/2138167007258321209
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 284  
+https://x.com/0xSammy/status/2138231823540916369
+
+## 2026-12-30 11:19 UTC · ответ
+
+@PolitlcsUK @laurencesleator Can we get someone to audit more thoroughly how the treasury distributed its budget?
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 412  
+https://x.com/0xSammy/status/2138233631969624072
+
+## 2026-12-30 15:09 UTC · ответ
+
+@BerlinCapitalll It’s risk free but you’re capping any upside
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 1 · просмотров 582  
+https://x.com/0xSammy/status/2138291310629163463
+
+## 2026-12-30 19:26 UTC · ответ
+
+@BerlinCapitalll It’s risk free because there are no profits 
+
+You’ve hedged your position num nuts
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 265  
+https://x.com/0xSammy/status/2138355983911178740
+
+## 2026-12-30 19:27 UTC · ответ
+
+@0xNIC0 This needs looking into 
+
+If their mates are getting kickbacks on the public coffers then this is prison time for them
+
+❤ 8 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1414  
+https://x.com/0xSammy/status/2138356276409319611
+
+## 2026-12-30 22:05 UTC · ответ
+
+@Picolas_Caged Wanna team up and split the tender?
+
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 213  
+https://x.com/0xSammy/status/2138396140005679147
+
+## 2026-12-30 22:12 UTC · ответ
+
+@BerlinCapitalll the long-wTAO + short-TAO-perps structure can capture the remaining discount if it closes cleanly
+
+But if you’re perfectly hedging then by default the gain on one will offset the other 
+
+Why wouldn’t you just close the position while you’re up?
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 144  
+https://x.com/0xSammy/status/2138397778875171278
+
+## 2026-12-30 22:26 UTC · ответ
+
+@BerlinCapitalll Yeah I get the carry
+
+Just thought you were saying perfect arbitrage which is why I was scratching my head
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
+https://x.com/0xSammy/status/2138401271841529911
+
+## 2026-12-30 23:29 UTC · ответ
+
+@zoomerfied The 4th word in that entire paragraph destroyed all credibility
+
+❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2618  
+https://x.com/0xSammy/status/2138417125731729706
+
+## 2026-12-30 23:33 UTC · ответ
+
+@Lihong062 @naval Agree that the latest tech VCs have cherry picked some absolute psychos 
+
+Those still leading are just yet to trip up
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 462  
+https://x.com/0xSammy/status/2138418104493625375
+
+## 2026-12-31 06:51 UTC · ответ
+
+@DollarShill @zoomerfied Satoshi is?
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
+https://x.com/0xSammy/status/2138528466488131847

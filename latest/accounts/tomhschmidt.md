@@ -1,29 +1,33 @@
-# @tomhschmidt — посты за 2026-12-30
+# @tomhschmidt — посты за 2026-12-31
 
-Всего: 1
+Всего: 4
 
-## 2026-12-29 15:58 UTC · репост
+## 2026-12-30 15:20 UTC · репост
 
-RT @?: It's that time of the year again: our 2026 recap and 2027 predictions
+RT @Delphi_Digital: Lighter is quietly winning back market share.
 
-Timestamps
-00:00 Intro
-02:10 Biggest Winners of 2026
-06:31 Biggest Losers of 2026
-11:13 Biggest Surprises of 2026
-17:16 Biggest Flops of 2026
-23:27 Biggest Comebacks of 2026
-30:22 Best Memes of 2026
-38:52 Favorite Guests of 2026
-42:28 Reviewing 2026 Predictions
-47:27 Predictions for 2027
+Share of perp DEX volume has climbed from a July low of 6.3% to 14.3%. h…
 
-🔥Stay updated with all the latest hot takes by following and subscribing to @_ChoppingBlock and @unchained_pod!
+❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 181  
+https://x.com/tomhschmidt/status/2138294078404010001
 
-🎥 YouTube: https://t.co/vtPZ6bTS29
-🎧 Spotify: https://t.co/0ilprLbQb6
-🍎 Apple: https://t.co/jrnmstpjql
-🎙 Podcast Home: https://t.co/r6OZC52PK5
+## 2026-12-30 17:02 UTC · ответ
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 206  
-https://x.com/tomhschmidt/status/2137941411886485617
+@TheStalwart Lotta money in this shit
+
+❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1398  
+https://x.com/tomhschmidt/status/2138319882160636157
+
+## 2026-12-30 18:17 UTC · ответ
+
+@TheStalwart it's a great lamp
+
+❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 822  
+https://x.com/tomhschmidt/status/2138338693156835617
+
+## 2026-12-30 18:54 UTC · ответ
+
+@the_hasid @TheStalwart Very bright, adjustable color temp and brightness. Helps a lot during winter in NY
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
+https://x.com/tomhschmidt/status/2138348062149914642

@@ -1,24 +1,17 @@
-# @CryptoInsightsX — посты за 2026-12-30
+# @CryptoInsightsX — посты за 2026-12-31
 
-Всего: 2
+Всего: 1
 
-## 2026-12-29 11:24 UTC · репост
-
-RT @?: i'm tired, boss https://t.co/uvd0HwmTHs
-
-❤ 0 · 🔁 535 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoInsightsX/status/2137872486616420477
-
-## 2026-12-30 04:52 UTC · цитата
+## 2026-12-31 06:08 UTC · цитата
 
 Daily Market Overview: EXTREME FEAR
-Dec 30, 2026
+Dec 31, 2026
 
- #BTC price trades around $47K 
+ #BTC price trades around $51K 
  
-In the past 24 hours, 120,167 traders(64.7% Long) liquidated. Total liquidations were $235.83M.
+In the past 24 hours, 116,762 traders(78.6% Short) liquidated. Total liquidations were $757.87M.
 
-#CryptoNews #Crypto bitcoin:native https://t.co/ofh7Kq1J47 https://t.co/rYZzcGZyOQ
+#CryptoNews #Crypto bitcoin:native https://t.co/YXazucr1zz https://t.co/DTqanYuEf1
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 74  
-https://x.com/CryptoInsightsX/status/2138136181422608491
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 55  
+https://x.com/CryptoInsightsX/status/2138517706882298222

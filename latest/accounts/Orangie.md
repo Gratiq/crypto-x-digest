@@ -1,102 +1,114 @@
-# @Orangie — посты за 2026-12-30
+# @Orangie — посты за 2026-12-31
 
-Всего: 13
+Всего: 14
 
-## 2026-12-29 23:45 UTC · пост
+## 2026-12-30 16:13 UTC · ответ
 
-spent some time this weekend bringing my @bot to life
+@bholu_eth @fomo 🔥
 
-was fun to put together!
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1204  
+https://x.com/orangie/status/2138307469399163000
 
-&amp; yes, my grok bot edited this video lol https://t.co/6UZPB0TNX7
+## 2026-12-30 16:29 UTC · пост
 
-❤ 289 · 🔁 10 · 💬 69 · цитат 4 · просмотров 26158  
-https://x.com/orangie/status/2138058821826486656
+less is more - you don't need it all figured out before starting
 
-## 2026-12-29 23:58 UTC · ответ
+and fail fast - start as soon as possible &amp; be ready to fail as soon as possible
 
-@ryohhno @bot 🤝
+❤ 293 · 🔁 18 · 💬 35 · цитат 2 · просмотров 18217  
+https://x.com/orangie/status/2138311547868881355
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 922  
-https://x.com/orangie/status/2138062224937955570
+## 2026-12-30 16:40 UTC · ответ
 
-## 2026-12-29 23:58 UTC · ответ
+@bytegen_dev when i had no ammo i was pretty focused on skill maxxing and was able to scale up to like $30k a month clipping / editing for people with my agency
 
-@Lukealexxander @bot Ty ty
+website is still up from a few years ago. https://t.co/CbYgl90dOv
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1071  
-https://x.com/orangie/status/2138062236748853720
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1002  
+https://x.com/orangie/status/2138314176040694067
 
-## 2026-12-30 00:20 UTC · ответ
+## 2026-12-30 16:41 UTC · пост
 
-@TheMoeHayek @bot no 🙄
+throwback to my agency with @natenkgwn 4 years ago https://t.co/AigmsuOgb9
 
-❤ 1 · 🔁 1 · 💬 0 · цитат 0 · просмотров 803  
-https://x.com/orangie/status/2138067552773583011
+❤ 267 · 🔁 1 · 💬 41 · цитат 3 · просмотров 52176  
+https://x.com/orangie/status/2138314612726497619
 
-## 2026-12-30 00:20 UTC · ответ
+## 2026-12-30 16:46 UTC · ответ
 
-@heis_mxnuel @bot a gift from @whop haha
+@0xarslan @natenkgwn has been a nutty come up
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 863  
-https://x.com/orangie/status/2138067606217068734
+❤ 6 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3284  
+https://x.com/orangie/status/2138315711189541261
 
-## 2026-12-30 01:02 UTC · ответ
+## 2026-12-30 21:02 UTC · пост
 
-@ritwikpavan I’ll be vlogging out there and posting reviews :)
+we recorded this very fun video a few weeks ago featuring @TThompson @RichardPtardio @mauritsneo &amp; more
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1029  
-https://x.com/orangie/status/2138078231114940921
+go check it out now live on the fomo youtube channel! https://t.co/CEPeqRdIdz
 
-## 2026-12-30 01:03 UTC · ответ
+❤ 46 · 🔁 4 · 💬 10 · цитат 2 · просмотров 13346  
+https://x.com/orangie/status/2138380111556571239
 
-@fomo @XLayerOfficial x layer mode
+## 2026-12-30 23:03 UTC · ответ
 
-❤ 8 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1261  
-https://x.com/orangie/status/2138078378481840370
+@RichardPtardio @TThompson @mauritsneo ❤️🤝
 
-## 2026-12-30 01:12 UTC · ответ
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 783  
+https://x.com/orangie/status/2138410769104384020
 
-@lqvidx @bot https://t.co/YsMbKfHAWR
+## 2026-12-31 00:05 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 760  
-https://x.com/orangie/status/2138080732245340350
+@m_franceschetti @eightsleep @bot whoop.
+oura.
+eight sleep.
+apple watch.
 
-## 2026-12-30 01:33 UTC · ответ
+too many health trackers! https://t.co/9urExbdURm
 
-@enriquetorresjr @bot grokbot, 
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1517  
+https://x.com/orangie/status/2138426213660049766
 
-I’m not a huge fan of the single agent operations
+## 2026-12-31 00:24 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 670  
-https://x.com/orangie/status/2138085935745298574
+@btravisNYC @minafahmi @hwnation @ritwikpavan goat
 
-## 2026-12-30 03:38 UTC · ответ
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 788  
+https://x.com/orangie/status/2138431014716502498
 
-@gdb It’s cool but I hate not having access to my pc while it cooks 
+## 2026-12-31 00:24 UTC · ответ
 
-wish it worked in background then spoke back  to you
+@ianlapham another agent i gotta set up bro?
 
-❤ 9 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1650  
-https://x.com/orangie/status/2138117526269669422
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1242  
+https://x.com/orangie/status/2138431046911668233
 
-## 2026-12-30 04:48 UTC · ответ
+## 2026-12-31 01:07 UTC · пост
 
-@memespaymyrent yes
+Who are your favorite &amp; successful entrepreneurs to watch on YouTube and learn from?
 
-❤ 6 · 🔁 0 · 💬 1 · цитат 0 · просмотров 590  
-https://x.com/orangie/status/2138135230389350867
+❤ 151 · 🔁 5 · 💬 58 · цитат 0 · просмотров 16389  
+https://x.com/orangie/status/2138441921269817474
 
-## 2026-12-30 04:51 UTC · ответ
+## 2026-12-31 01:34 UTC · ответ
 
-@shinny427 @bot ❤️❤️
+@zanxy4L I am at the near bottom of the pyramid of entrepreneurship but I appreciate it
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 456  
-https://x.com/orangie/status/2138135943471047113
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 863  
+https://x.com/orangie/status/2138448718604963972
 
-## 2026-12-30 04:52 UTC · ответ
+## 2026-12-31 01:42 UTC · ответ
 
-@Advyth @bot Grok carried! I was just the human
+@Advyth there’s not a ton of education in kimchis content cuz it’s very top of funnel but it’s greatly produced 
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 535  
-https://x.com/orangie/status/2138136000350257273
+and I actually think some Brez content has value, he yaps about business quite a bit and don’t think in a funnel sort of way
+
+❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 962  
+https://x.com/orangie/status/2138450629555286247
+
+## 2026-12-31 02:25 UTC · ответ
+
+@iamroads 100%
+
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 851  
+https://x.com/orangie/status/2138461404134862855

@@ -1,208 +1,200 @@
-# @blknoiz06 — посты за 2026-12-30
+# @blknoiz06 — посты за 2026-12-31
 
-Всего: 22
+Всего: 26
 
-## 2026-12-29 08:52 UTC · ответ
+## 2026-12-30 07:35 UTC · репост
 
-@not__theo i posted this before they bombed cuba
+RT @Usoppu: the older you get, the more you realize most of the stress is just noise we create for ourselves
 
-❤ 51 · 🔁 1 · 💬 17 · цитат 0 · просмотров 9670  
-https://x.com/blknoiz06/status/2137834224153444544
+earn money. stay out of debt.…
 
-## 2026-12-29 09:10 UTC · репост
+❤ 0 · 🔁 74 · 💬 0 · цитат 0 · просмотров 39531  
+https://x.com/blknoiz06/status/2138177231151137204
 
-RT @?: Cobie believes crypto performs better in the face of doom and despair
+## 2026-12-30 08:14 UTC · ответ
 
-“Let’s say you own $10 billion of Bitcoin. You get the crypto president, you get all of these conditions that are perfect for that asset. The counterintuitive thought is, ‘How can it get better from here? Maybe I should sell now.’”
+@247FNF and then what happened in july!
 
-“It seems to me that crypto has always done the best when people can say, ‘How can it get worse than this?’ People try and front-run the good times. When the good times come, new entrants feel like they’re late, and old holders feel like, ‘Can things get better than this? Did we get everything we wanted here?’”
+❤ 117 · 🔁 5 · 💬 28 · цитат 2 · просмотров 16242  
+https://x.com/blknoiz06/status/2138186906353451482
 
-“In my mind, crypto needs an adversary a little bit more. Remember when there was this anti-crypto army thing? Crypto seemed to really rally together then, and people were more bullish in the face of doom and despair.”
+## 2026-12-30 08:16 UTC · ответ
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 40914  
-https://x.com/blknoiz06/status/2137838745013350421
+@zeroxkyle ai discovers the origin of life?
 
-## 2026-12-29 09:45 UTC · ответ
+❤ 25 · 🔁 0 · 💬 14 · цитат 0 · просмотров 10737  
+https://x.com/blknoiz06/status/2138187464712077524
 
-@notveryliquid @ren102x @Pumpfun yea i saw its wild, i think its just pulling videos that people post on callouts
+## 2026-12-30 08:49 UTC · репост
 
-❤ 19 · 🔁 0 · 💬 14 · цитат 2 · просмотров 5709  
-https://x.com/blknoiz06/status/2137847343873708223
+RT @sershokunin: I never give up. Never.
 
-## 2026-12-29 09:50 UTC · ответ
+❤ 0 · 🔁 213 · 💬 0 · цитат 0 · просмотров 38357  
+https://x.com/blknoiz06/status/2138195832788697283
 
-@veenty444 @notveryliquid @ren102x @Pumpfun no clue
+## 2026-12-30 08:56 UTC · репост
 
-❤ 5 · 🔁 0 · 💬 5 · цитат 0 · просмотров 5476  
-https://x.com/blknoiz06/status/2137848600168374723
+RT @FrankyVerse: BREAKING. Morning phone scrolling has just been linked to tonic dopamine depletion and prefrontal cortex fatigue, not just…
 
-## 2026-12-29 10:03 UTC · репост
+❤ 0 · 🔁 318 · 💬 0 · цитат 0 · просмотров 35884  
+https://x.com/blknoiz06/status/2138197508626977247
 
-RT @?: Yesterday Venice processed over 1.2 trillion tokens on a single model. All of it private.
+## 2026-12-30 08:56 UTC · репост
 
-@elder_plinius really cooked with this one 
+RT @FrankyVerse: 1. Keep your phone out of reach for the first 45 minutes after waking. Checking notifications immediately spikes phasic do…
 
-https://t.co/IBUchE5m9T
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 35714  
+https://x.com/blknoiz06/status/2138197528021745848
 
-❤ 0 · 🔁 78 · 💬 0 · цитат 0 · просмотров 40197  
-https://x.com/blknoiz06/status/2137852088327500263
+## 2026-12-30 08:56 UTC · репост
 
-## 2026-12-29 11:09 UTC · репост
+RT @FrankyVerse: 2. Eat at least 30 grams of protein within an hour of waking up. Dietary protein supplies L-tyrosine, the direct amino aci…
 
-RT @?: How do you price a company that has no market price?
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 35895  
+https://x.com/blknoiz06/status/2138197556194947217
 
-A normal stock perp has an anchor. The oracle follows the real stock, and funding pulls the perp back when it moves too far away. Private companies like OpenAI or Anduril have no public price, so @tradexyz had to build it differently.
+## 2026-12-30 08:56 UTC · репост
 
-→ The start: trade[XYZ] picks the first number itself, $1.5T for OpenAI and $150B for Anduril. It's only a starting point and not an opinion on fair value.
+RT @FrankyVerse: 3. Get 10 minutes of direct outdoor light before looking at any screen. Morning light stimulates retinal cells connected t…
 
-→ The oracle: there still is one, but it reads the market's own order book and follows its average over 30 minutes. So the price is simply what traders decide.
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 35265  
+https://x.com/blknoiz06/status/2138197570941747248
 
-→ Funding: it can't pull the price to a real valuation, because there is none. It only compares the price now with its own recent average, and it's set to 1% of the normal level.
+## 2026-12-30 08:56 UTC · репост
 
-→ Discovery bounds: this is what really keeps the market in order. Think of a moving fence, 20% wide on each side. The price can move freely inside, and when the oracle gets 75% of the way to the edge, the fence moves with it.
+RT @FrankyVerse: 4. Do 5 minutes of brisk movement or cold water face immersion before starting work. Brief physical stress triggers a sust…
 
-Anduril shows how it works. It started at $150B with a fence from $120B to $180B. As traders pushed it higher, the fence moved twice and is now around $173B to $259B.
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 35792  
+https://x.com/blknoiz06/status/2138197606966919329
 
-But the fence can only move four times in one direction. By my math, that caps Anduril at about $373B and OpenAI at about $3.7T.
+## 2026-12-30 08:57 UTC · репост
 
-For oil or stocks, these limits reset when the real market opens. A private company has no opening bell, so I'm curious what happens when one of them hits the final cap.
+RT @FrankyVerse: 8. End your workday with a 3-minute brain dump on paper before closing your laptop. Offloading open loops from working mem…
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 40151  
-https://x.com/blknoiz06/status/2137868675999047784
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 38289  
+https://x.com/blknoiz06/status/2138197695718142249
 
-## 2026-12-29 20:32 UTC · ответ
+## 2026-12-30 09:19 UTC · репост
 
-@Bonecondor its pretty sick
+RT @tenobrus: imo it's extremely worthwhile for virtually everyone to read this lesswrong post in full before the new year, regardless of u…
 
-❤ 31 · 🔁 4 · 💬 14 · цитат 0 · просмотров 7819  
-https://x.com/blknoiz06/status/2138010334602362903
+❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 40659  
+https://x.com/blknoiz06/status/2138203428400885891
 
-## 2026-12-30 06:16 UTC · пост
+## 2026-12-30 10:03 UTC · репост
 
-gut says onchain heats up again soon
+RT @arangotrades: Every woman wants an ambitious man but the second you start talking about acquiring decommissioned Arctic oil platforms o…
 
-❤ 673 · 🔁 59 · 💬 273 · цитат 34 · просмотров 45917  
-https://x.com/blknoiz06/status/2138157204222120149
+❤ 0 · 🔁 228 · 💬 0 · цитат 0 · просмотров 41016  
+https://x.com/blknoiz06/status/2138214395423449242
 
-## 2026-12-30 06:21 UTC · пост
+## 2026-12-30 18:10 UTC · ответ
 
-zcash trading like this and timeline mostly sidelined, believe they've castrated us enough the past few months, bad news no longer suppressing prices &amp; believe a lot sitting in cash bc of obvious bearish macro overhang + lack of immediate bullish catalysts
+@Evan_ss6 mostly same actually
 
-crypto should be the https://t.co/6VHgqcLmXa
+❤ 67 · 🔁 3 · 💬 25 · цитат 0 · просмотров 8616  
+https://x.com/blknoiz06/status/2138336818449809451
 
-❤ 309 · 🔁 25 · 💬 82 · цитат 4 · просмотров 36621  
-https://x.com/blknoiz06/status/2138158532490862855
+## 2026-12-30 20:41 UTC · репост
 
-## 2026-12-30 06:29 UTC · репост
+RT @wrld_sol: Going to be trading exclusively on the pump app in partnership with @Pumpfun 
 
-RT @?: I kinda lost the urge to make new friends after 2020 - Covid nuke.
+Will be trading like I always have, sticking t…
 
-Was just such a dark time for a lot of us. A lot of my friends that I made in 2018 were destroyed by the pandemic.
+❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 33697  
+https://x.com/blknoiz06/status/2138374909466165388
 
-Watched your successful friends lose everything. Exchanges went down. Death spirals. Hacks.
+## 2026-12-30 20:42 UTC · ответ
 
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 17724  
-https://x.com/blknoiz06/status/2138160646844015012
+@Tradermayne WE RUN IT BACK
 
-## 2026-12-30 06:30 UTC · ответ
+❤ 334 · 🔁 55 · 💬 106 · цитат 26 · просмотров 25517  
+https://x.com/blknoiz06/status/2138375256519659820
 
-@0xKNL__ saw that yesterday and realized we are living in the upside down now on this app
+## 2026-12-30 20:55 UTC · репост
 
-❤ 4 · 🔁 1 · 💬 3 · цитат 0 · просмотров 2290  
-https://x.com/blknoiz06/status/2138160724245446964
+RT @charcoded: Things you can still do after the singularity
 
-## 2026-12-30 06:31 UTC · цитата
+- Take artistic photos 
+- Cook delicious meals 
+- Raise cultured children 
+-…
 
-this is like saying peja stojakovic cant shoot just because you never watched him hoop https://t.co/K6hNuCTYad
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 35229  
+https://x.com/blknoiz06/status/2138378448993497179
 
-❤ 78 · 🔁 3 · 💬 24 · цитат 0 · просмотров 27382  
-https://x.com/blknoiz06/status/2138161023102152765
+## 2026-12-30 21:18 UTC · ответ
 
-## 2026-12-30 06:43 UTC · пост
+@wrld_sol @Pumpfun if anybody is going to catch the next onchain meta, it is going to be wrld
 
-back on Dec 3, i talked about why i'm optimistic about certain areas of crypto heading into 2027
+❤ 189 · 🔁 8 · 💬 65 · цитат 5 · просмотров 17362  
+https://x.com/blknoiz06/status/2138384327305986286
 
-Hyperliquid is expanding the market for equity and commodity perps, while assets like $ZEC are showing relative strength independently of $BTC
+## 2026-12-30 21:21 UTC · ответ
 
-i think 2027 could be a year where https://t.co/L9QxOufx33
+@pingucharts @PumpfunEco ive been trying to tell yall
 
-❤ 101 · 🔁 10 · 💬 56 · цитат 3 · просмотров 27437  
-https://x.com/blknoiz06/status/2138164085313441810
+❤ 45 · 🔁 1 · 💬 15 · цитат 0 · просмотров 6362  
+https://x.com/blknoiz06/status/2138385075553046797
 
-## 2026-12-30 06:46 UTC · ответ
+## 2026-12-30 22:52 UTC · репост
 
-@LomahCrypto they wasn't wit us shooting in the gym
+RT @CryptoCred: Online casinos, memecoins, ‘prediction’ markets (sports betting), ripping packs, dating apps, short form videos, micro dram…
 
-❤ 10 · 🔁 1 · 💬 0 · цитат 0 · просмотров 2538  
-https://x.com/blknoiz06/status/2138164745320427660
+❤ 0 · 🔁 225 · 💬 0 · цитат 0 · просмотров 30502  
+https://x.com/blknoiz06/status/2138407809435787266
 
-## 2026-12-30 06:49 UTC · репост
+## 2026-12-30 23:05 UTC · репост
 
-RT @?: https://t.co/Ow4mY0pgfu
+RT @json1444: it's like youtube if youtube was hyper transparent and retired their users much faster!
 
-❤ 0 · 🔁 116 · 💬 0 · цитат 0 · просмотров 18008  
-https://x.com/blknoiz06/status/2138165486747603125
+❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 30802  
+https://x.com/blknoiz06/status/2138411118653587865
 
-## 2026-12-30 06:49 UTC · ответ
+## 2026-12-30 23:11 UTC · ответ
 
-@Quanterty we're mentally raped
+@bigdsenpai okra tastes great
 
-❤ 22 · 🔁 0 · 💬 12 · цитат 0 · просмотров 2856  
-https://x.com/blknoiz06/status/2138165576413401173
+❤ 36 · 🔁 0 · 💬 14 · цитат 0 · просмотров 6685  
+https://x.com/blknoiz06/status/2138412739173486741
 
-## 2026-12-30 07:01 UTC · репост
+## 2026-12-30 23:45 UTC · репост
 
-RT @?: Every crash is an opportunity to reposition your portfolio into the fastest horses.
+RT @rebelwithsnacks: The problem with this space is that people only see black and white. 
 
-While I’ve faded Zcash in the past, over the past few weeks, Syncracy built a large position in $ZEC.
+You either glaze a platform nonstop or hate it…
 
-The thesis: AI-verified, post-quantum, ever-evolving, private money will be increasingly
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 30014  
+https://x.com/blknoiz06/status/2138421359797518470
 
-❤ 0 · 🔁 44 · 💬 0 · цитат 0 · просмотров 16797  
-https://x.com/blknoiz06/status/2138168606240432637
+## 2026-12-31 00:15 UTC · ответ
 
-## 2026-12-30 07:04 UTC · ответ
+@solanadoomer1 50
 
-@Quanterty see you at the top. https://t.co/CIkTV4kSgG
+❤ 65 · 🔁 2 · 💬 18 · цитат 1 · просмотров 7357  
+https://x.com/blknoiz06/status/2138428770126074211
 
-❤ 37 · 🔁 4 · 💬 8 · цитат 1 · просмотров 3670  
-https://x.com/blknoiz06/status/2138169404949250059
+## 2026-12-31 01:22 UTC · репост
 
-## 2026-12-30 07:05 UTC · репост
+RT @gr3gor14n: at the start of the year i said i was gonna try and become unwashed. i think that worked out alright lol. results like this…
 
-RT @?: I think the main driver for the recent outperformance from $PUMP is the market starting to price in Pump app as the #1 social trading app.  
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 26261  
+https://x.com/blknoiz06/status/2138445781744992371
 
-While the impact on revenue is minimal for now this will quickly change when volume picks up.
+## 2026-12-31 01:30 UTC · ответ
 
-To date, they account for ~50% of perp
+@MINHxDYNASTY yep
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 16170  
-https://x.com/blknoiz06/status/2138169612797968802
+❤ 90 · 🔁 4 · 💬 32 · цитат 1 · просмотров 6704  
+https://x.com/blknoiz06/status/2138447633500840245
 
-## 2026-12-30 07:06 UTC · ответ
+## 2026-12-31 03:27 UTC · репост
 
-@lbexplorer imagine callout rewards at 1.5M a day
+RT @Geiger_Capital: A big theme for 2027…
 
-❤ 18 · 🔁 2 · 💬 11 · цитат 1 · просмотров 2561  
-https://x.com/blknoiz06/status/2138169760043151618
+"Touching Grass"
 
-## 2026-12-30 07:06 UTC · репост
+As AI continues to accelerate even faster, there will be a growing trend of pe…
 
-RT @?: $PUMP key figures update:   
-
-Daily trading volume: $207M (+18% on previous day)
-Daily revenue: $822,000
-Daily callout reward pot: $649,000
-SOL market share: 96%
-
-$411K spent on buybacks yesterday burning 0.013% of TOTAL supply https://t.co/Oq1S13FWp2 https://t.co/nGrcxlM21q
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 17066  
-https://x.com/blknoiz06/status/2138169888342695996
-
-## 2026-12-30 07:17 UTC · ответ
-
-@Quanterty they are also giving away 100% of all mobile app fees to new users on top of callout rewards, the more ppl that trade on pump the more liquidity there is in the trenches
-
-❤ 24 · 🔁 1 · 💬 8 · цитат 1 · просмотров 2235  
-https://x.com/blknoiz06/status/2138172562173493691
+❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 24273  
+https://x.com/blknoiz06/status/2138477155331846427

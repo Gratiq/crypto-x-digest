@@ -1,230 +1,409 @@
-# @toly — посты за 2026-12-30
+# @toly — посты за 2026-12-31
 
-Всего: 31
+Всего: 52
 
-## 2026-12-29 08:11 UTC · ответ
+## 2026-12-30 15:41 UTC · ответ
 
-@EdwardAMoncada They all agree with him
+How is it convoluted? 
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2634  
-https://x.com/toly/status/2137823928395714943
+Equal would be 5k troops or equivalent deployed at the bureaucracy that made the decision to aid Russia.  
 
-## 2026-12-29 08:30 UTC · цитата
+If you don’t want to use troops, then come up with an equivalent. Or use a proxy.  
 
-🧠🧠🧠 https://t.co/p3bCJURvgt
+They would need to extract enough damage to make it ev- for the regime to deploy 5k troops ever again. 5k is a lot, it’s enough that you would want the president to seek congressional approval.  So by your own standard they are at war already.
 
-❤ 132 · 🔁 7 · 💬 0 · цитат 6 · просмотров 46127  
-https://x.com/toly/status/2137828479509131277
+❤ 4 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2005  
+https://x.com/toly/status/2138299556727234832
 
-## 2026-12-29 08:31 UTC · ответ
+## 2026-12-30 15:44 UTC · ответ
 
-@EdwardAMoncada Which dem sees Cuba as an imminent threat to nato?
+@UnemployedVip @skre_0 Is Putin a threat to nato? NATO’s ass means our ass.
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 1 · просмотров 3202  
-https://x.com/toly/status/2137828768521879586
+1) he isn’t a threat. 
 
-## 2026-12-29 08:50 UTC · ответ
+2) I don’t care about nato. 
 
-@Newsom_HQ @AlexPadilla4CA Amazing analysis.  Sounds like the president could not send 5k troops to Cuba.  It wouldn’t even require congressional approval for them to be there.
+The chuds on the right are at least honest about 1 and 2.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2215  
-https://x.com/toly/status/2137833728068255869
+❤ 6 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2246  
+https://x.com/toly/status/2138300104918659312
 
-## 2026-12-29 09:01 UTC · ответ
+## 2026-12-30 16:09 UTC · ответ
 
-@newmichwill @jaredpolis Why would USA give af about a Cuba that had no strong ties to our enemies.  There is a whole range of asshats in the world that aren’t Putin allies that we have no problems dealing with.
+@mikemaccana Glm is the only real oss model rn?
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2472  
-https://x.com/toly/status/2137836413118980331
+❤ 5 · 🔁 0 · 💬 8 · цитат 1 · просмотров 3159  
+https://x.com/toly/status/2138306442792943857
 
-## 2026-12-29 09:05 UTC · ответ
+## 2026-12-30 16:20 UTC · ответ
 
-@newmichwill @jaredpolis Who was the top negotiator for ussr under Gorbachev during the fall of the Berlin wall?
+No, it’s because they are no different than a drug cartel.  That’s how their power structure functions.  A small group of asshats use violence to keep everyone else in line via the security services.  
 
-❤ 3 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2443  
-https://x.com/toly/status/2137837479999004883
+That’s why there aren’t any free open democracies that are steadfast allies of Putin.  Europe and USA constantly disagree and bicker.  
 
-## 2026-12-29 09:13 UTC · ответ
+Regime change takes a generation, it’s impossible to achieve with USA military.  The only achievable goal is containment.
 
-@newmichwill @jaredpolis Who was it? History is not without its irony
+❤ 6 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2021  
+https://x.com/toly/status/2138309235356344614
 
-❤ 6 · 🔁 0 · 💬 7 · цитат 1 · просмотров 5286  
-https://x.com/toly/status/2137839341338820755
+## 2026-12-30 16:26 UTC · ответ
 
-## 2026-12-29 09:15 UTC · ответ
+@skre_0 See this chart.  It’s the bad one.  All the USA foreign policy boils down to containing ussr and now Putin. They rule with violence and they expand with violence.  Ukraine war death toll is astronomical because they are fighting an enemy with complete disregard for life. https://t.co/0xbzvKQz93
 
-@newmichwill @jaredpolis &gt; The "no one inch" promise was given. For Russia, such promises are as good as any agreement
+❤ 1 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1987  
+https://x.com/toly/status/2138310754470379666
 
-This is basically the crux of this matter.  You said Russia.   Not ussr.  USSR was a Soviet empire occupied by Russia.  So the promise to the ussr (if there was one) was a promise to
+## 2026-12-30 16:36 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 5122  
-https://x.com/toly/status/2137839999030874216
+@skre_0 Isis and the asshat groups that want to rule with violence and were contesting for power caused the violence and bear the primary responsibility of all the death and destruction that’s the result of bringing them to justice.  
 
-## 2026-12-29 09:18 UTC · ответ
+Same with hamas.  If we disagree on this we disagree https://t.co/iZLPrfaWVs
 
-@newmichwill @jaredpolis Who was on the Soviet side.
+❤ 2 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2010  
+https://x.com/toly/status/2138313229348774377
 
-❤ 5 · 🔁 0 · 💬 3 · цитат 1 · просмотров 3444  
-https://x.com/toly/status/2137840647789072439
+## 2026-12-30 16:45 UTC · ответ
 
-## 2026-12-29 09:21 UTC · ответ
+@skre_0 Do you vote for sentors that only confirm officers that uphold our standards on rules of engagement, and respect for life?  I do.  That doesn’t mean that every man is going to be perfect.  But this is the difference between USA and Putin, or all the asshats that ussr and Putin
 
-@newmichwill @jaredpolis No, who was the Soviet foreign minister during the fall of the Berlin Wall?
+❤ 2 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2334  
+https://x.com/toly/status/2138315647654445150
 
-❤ 7 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2588  
-https://x.com/toly/status/2137841471130828905
+## 2026-12-30 17:32 UTC · ответ
 
-## 2026-12-29 09:32 UTC · ответ
+@_A_M_P_C_ @mert @WhaleFinance Mert is trolling.  Sheesh.
 
-@beffjezos Yet it’s still the best model.  Claude is shareholder value aligned.  Just by some ant and don’t worry about it.
+❤ 7 · 🔁 0 · 💬 1 · цитат 1 · просмотров 2065  
+https://x.com/toly/status/2138327355353698672
 
-❤ 80 · 🔁 7 · 💬 26 · цитат 2 · просмотров 20378  
-https://x.com/toly/status/2137844305624699026
+## 2026-12-30 17:38 UTC · ответ
 
-## 2026-12-29 09:34 UTC · ответ
+@mert @zkDragon Kabbalah?
 
-@Henrietta_Ivy Is the Cuban military killing the acceptable number of Ukrainians? https://t.co/3j7Jqe9oct
+❤ 15 · 🔁 0 · 💬 8 · цитат 1 · просмотров 4492  
+https://x.com/toly/status/2138328908214972613
 
-❤ 16 · 🔁 0 · 💬 17 · цитат 2 · просмотров 6184  
-https://x.com/toly/status/2137844793862754475
+## 2026-12-30 19:05 UTC · пост
 
-## 2026-12-29 09:50 UTC · ответ
+Modretro game boy signer with full tx parsing in lean, wen?
 
-@AyvVuEsQIlHSm1M @newmichwill @jaredpolis Oh snap. We have a winner.  Ok 🦞🦞🦞, who was president of Georgia when they officially requested nato to expand a few inches east and allow Georgia to enter nato?
+❤ 126 · 🔁 9 · 💬 4 · цитат 15 · просмотров 50563  
+https://x.com/toly/status/2138350766436094401
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2676  
-https://x.com/toly/status/2137848789931262121
+## 2026-12-30 19:11 UTC · цитата
 
-## 2026-12-29 09:55 UTC · ответ
+Vast majority of your savings is best deployed into broad low fee index funds when a small minority of everyone’s savings is hand picking stocks.  The markets are a computer. Without your opinions they can’t compute what you want. https://t.co/yvuum8cdBq
 
-@Alyona34512662 @AyvVuEsQIlHSm1M @newmichwill @jaredpolis 🤌🤌🤌
+❤ 159 · 🔁 21 · 💬 2 · цитат 2 · просмотров 32188  
+https://x.com/toly/status/2138352397848281266
 
-❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2746  
-https://x.com/toly/status/2137849892370575689
+## 2026-12-30 19:12 UTC · ответ
 
-## 2026-12-29 10:12 UTC · репост
+@therealchaseeb 😭😭😭
 
-RT @?: How ready is Solana for a post-quantum future?
+❤ 15 · 🔁 1 · 💬 14 · цитат 1 · просмотров 3600  
+https://x.com/toly/status/2138352543474569397
 
-Over the past few weeks, I've been building SolPQ, an independent, open-source research platform tracking post-quantum readiness across the Solana ecosystem.
+## 2026-12-30 19:27 UTC · ответ
 
-From analyzing wallets, SDKs and DeFi protocols to testing how existing https://t.co/NXvWIP2d2o
+@ratsdk You can have lean generate assembly, like lean-svm
 
-❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 15730  
-https://x.com/toly/status/2137854367739039888
+❤ 28 · 🔁 5 · 💬 13 · цитат 5 · просмотров 10017  
+https://x.com/toly/status/2138356365295034577
 
-## 2026-12-29 10:42 UTC · ответ
+## 2026-12-30 19:34 UTC · ответ
 
-@danrobinson @gakonst Based
+@obiexyz Then we have surrendered the parts of nato Americans don’t vacation
 
-❤ 10 · 🔁 0 · 💬 4 · цитат 0 · просмотров 2895  
-https://x.com/toly/status/2137861855871938846
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1849  
+https://x.com/toly/status/2138358151783371031
 
-## 2026-12-29 15:25 UTC · ответ
+## 2026-12-30 19:36 UTC · ответ
 
-@wedtm Satoshi designed the pesky NATO alliance to make all wars proxy wars.
+@RitchieTorres The number of Ukrainians the Cuban military is killing right now is under the international legal limit. https://t.co/xaIX2woh4v
 
-❤ 13 · 🔁 0 · 💬 9 · цитат 0 · просмотров 3213  
-https://x.com/toly/status/2137932905989243151
+❤ 7 · 🔁 0 · 💬 5 · цитат 0 · просмотров 2798  
+https://x.com/toly/status/2138358475461898666
 
-## 2026-12-29 15:51 UTC · цитата
+## 2026-12-30 19:41 UTC · цитата
 
-🐐🐐🐐 https://t.co/46FZZKBw7G
+Nothing is more entertaining then watching someone else work. https://t.co/EaPgbYhAAg
 
-❤ 790 · 🔁 40 · 💬 2 · цитат 12 · просмотров 65844  
-https://x.com/toly/status/2137939581551133168
+❤ 166 · 🔁 12 · 💬 2 · цитат 7 · просмотров 36871  
+https://x.com/toly/status/2138359812018913699
 
-## 2026-12-29 15:52 UTC · ответ
+## 2026-12-30 19:44 UTC · ответ
 
-@ewarren Is the Cuban military is killing Ukrainians within the legally acceptable limits?  🫡 https://t.co/5CeHrl8KrB
+@RitchieTorres Putin is an imminent threat to nato. A threw to nato is a threat to us. Cuba is providing lethal aid to Putin. Cuba is a threat to NATO.  
 
-❤ 39 · 🔁 1 · 💬 16 · цитат 3 · просмотров 5752  
-https://x.com/toly/status/2137939834811654550
+How is this unclear? Or did you guys already mentally surrender the part of nato that Americans don’t vacation?
 
-## 2026-12-29 17:47 UTC · ответ
+❤ 40 · 🔁 3 · 💬 28 · цитат 3 · просмотров 5435  
+https://x.com/toly/status/2138360646781792355
 
-@tdubbdoteth Which part do u disagree with? You can just pick a number.
+## 2026-12-30 19:48 UTC · ответ
 
-❤ 4 · 🔁 0 · 💬 1 · цитат 1 · просмотров 2253  
-https://x.com/toly/status/2137968877825065245
+@jahimes Putin is an imminent threat to nato. A threat to NATO is a threat to us. Cuba is providing lethal aid to Putin. Cuba is a threat to NATO.  
 
-## 2026-12-29 19:15 UTC · ответ
+How is this unclear? Or did you guys already mentally surrender the part of NATO that Americans don’t vacation?
 
-@tdubbdoteth Do u not understand claim 1?
+❤ 34 · 🔁 2 · 💬 27 · цитат 5 · просмотров 8300  
+https://x.com/toly/status/2138361712248287322
 
-Putin is a threat to nato.  That dumb mutual self defense pact we are a part of.
+## 2026-12-30 19:59 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2098  
-https://x.com/toly/status/2137991027172786647
+@Outdoors199 @jahimes We should always maximize our leverage and minimize our costs
 
-## 2026-12-29 20:17 UTC · ответ
+❤ 3 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2032  
+https://x.com/toly/status/2138364336888566178
 
-@McFaul Putin is an imminent threat to NATO. Cuba provides lethal aid to Putin. Cuba is therefore an imminent threat to nato.  Threat to nato is a threat to us.  
+## 2026-12-30 20:02 UTC · ответ
 
-Unless of course you have already surrendered a part of nato to Putin, and the plan is to argue about a no fly zone in the
+@joshrogin Putin is an imminent threat to nato. A threat to NATO is a threat to us. Cuba is providing lethal aid to Putin. Cuba is a threat to NATO.  
 
-❤ 28 · 🔁 1 · 💬 13 · цитат 2 · просмотров 5091  
-https://x.com/toly/status/2138006582785114228
+How is this unclear? Or did you guys already mentally surrender the part of NATO that Americans don’t vacation?
 
-## 2026-12-29 21:03 UTC · ответ
+❤ 34 · 🔁 1 · 💬 22 · цитат 0 · просмотров 2693  
+https://x.com/toly/status/2138365172528091321
 
-@spleenlessdemas @McFaul If we have the same advantage over them as Cuba then we should obviously press it
+## 2026-12-30 20:03 UTC · пост
 
-❤ 6 · 🔁 0 · 💬 9 · цитат 2 · просмотров 2827  
-https://x.com/toly/status/2138018169285755299
+Opus with the right prompt is magic
 
-## 2026-12-29 21:49 UTC · ответ
+❤ 257 · 🔁 11 · 💬 9 · цитат 14 · просмотров 52431  
+https://x.com/toly/status/2138365313481928901
 
-@SellDrugzBuyArt @McFaul The chuds on the right are at least honest about.  The chuds on the left wrap it in a bunch of bs.
+## 2026-12-30 20:05 UTC · цитата
 
-❤ 2 · 🔁 0 · 💬 8 · цитат 0 · просмотров 2269  
-https://x.com/toly/status/2138029642099617930
+The reason 478 exists is because I failed to correctly prompt a promise about user positions.  It should be impossible for a user to reduce the funds they need for margin.  
 
-## 2026-12-29 22:39 UTC · цитата
+Kind of obvious. https://t.co/nsoIRp5ICy
 
-🧠🧠🧠 https://t.co/U1oJZUGBGM
+❤ 48 · 🔁 6 · 💬 0 · цитат 4 · просмотров 25943  
+https://x.com/toly/status/2138365870997188777
 
-❤ 106 · 🔁 14 · 💬 1 · цитат 6 · просмотров 32873  
-https://x.com/toly/status/2138042146477494517
+## 2026-12-30 20:06 UTC · ответ
 
-## 2026-12-30 00:33 UTC · ответ
+@dcc_crypto Yea. I basically ask if for help with words like a toddler.
 
-@spleenlessdemas @McFaul They are supplying half a million artillery shells to Putin to kill our allies.
+❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2456  
+https://x.com/toly/status/2138366140372177224
 
-❤ 4 · 🔁 0 · 💬 6 · цитат 2 · просмотров 1756  
-https://x.com/toly/status/2138070977653387710
+## 2026-12-30 20:08 UTC · ответ
 
-## 2026-12-30 00:36 UTC · ответ
+@midnight_robo @RitchieTorres I want @RitchieTorres to say it.  The rightoid chuds are at least honest about where they stand.
 
-@McFaul Obama said mean things about Putin and you guessed it, held the door open for him to take Crimea
+❤ 3 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2156  
+https://x.com/toly/status/2138366745404723448
 
-❤ 31 · 🔁 2 · 💬 12 · цитат 0 · просмотров 3193  
-https://x.com/toly/status/2138071584942473596
+## 2026-12-30 20:10 UTC · ответ
 
-## 2026-12-30 00:58 UTC · ответ
+@unclepennyybags @RitchieTorres Then the president doesn’t need congressional approval to provide the same level of lethal aid back at the Cuban government?
 
-@spleenlessdemas @McFaul Each adversary requires a different strategy and the goal isn’t to destroy them, it’s to contain them or change their alliance.
+❤ 2 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2019  
+https://x.com/toly/status/2138367156211552320
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1593  
-https://x.com/toly/status/2138077355851882986
+## 2026-12-30 20:11 UTC · ответ
 
-## 2026-12-30 01:03 UTC · ответ
+@Outdoors199 @jahimes Courage is a marathon.  We should maximize the resources we have to confront asshats over all possible futures.
 
-@skre_0 I am not pro more strikes.  I’d want nothing more than zero strikes from everyone.  The only way to achieve this is when a despot uses force, an equal and measured response is applied back so the use of force is a net negative for the despot.
+❤ 2 · 🔁 0 · 💬 2 · цитат 1 · просмотров 2146  
+https://x.com/toly/status/2138367439088025946
 
-❤ 21 · 🔁 0 · 💬 10 · цитат 2 · просмотров 3143  
-https://x.com/toly/status/2138078373574565915
+## 2026-12-30 20:21 UTC · ответ
 
-## 2026-12-30 01:07 UTC · цитата
+@unclepennyybags @RitchieTorres Let’s hear the common sense
 
-Last remaining math problem left https://t.co/tqlDcOa1c8 https://t.co/5hGgf9LHw7
+❤ 1 · 🔁 0 · 💬 3 · цитат 0 · просмотров 2058  
+https://x.com/toly/status/2138369992483824002
 
-❤ 154 · 🔁 7 · 💬 1 · цитат 1 · просмотров 33126  
-https://x.com/toly/status/2138079509480095846
+## 2026-12-30 20:51 UTC · ответ
 
-## 2026-12-30 01:08 UTC · ответ
+@obiexyz The American public doesn’t want that for the baltics or the balkans or basically any part of nato they don’t vacation. So nato doesn’t exist by your logic.
 
-@midnight_robo @McFaul Trump gave Ukraine javalin, and blew up 2.5 of putins closest allies.  So the words don’t matter. He can make Zelenskyy wear a wedding dress for all I care.
+❤ 1 · 🔁 0 · 💬 1 · цитат 1 · просмотров 1929  
+https://x.com/toly/status/2138377429634945430
 
-❤ 3 · 🔁 0 · 💬 5 · цитат 0 · просмотров 1781  
-https://x.com/toly/status/2138079822043918508
+## 2026-12-30 20:58 UTC · ответ
+
+@cardboredmonke @joshrogin @grok rewrite this monosyllabically so a simpleton can understand it:
+
+Putin is an imminent threat to nato. A threat to NATO is a threat to us. Cuba is providing lethal aid to Putin. Cuba is a threat to NATO.
+
+❤ 4 · 🔁 0 · 💬 11 · цитат 2 · просмотров 2896  
+https://x.com/toly/status/2138379320355881004
+
+## 2026-12-30 21:00 UTC · цитата
+
+Build more data centers https://t.co/uBZRvU05H3
+
+❤ 48 · 🔁 4 · 💬 2 · цитат 3 · просмотров 23980  
+https://x.com/toly/status/2138379679560351762
+
+## 2026-12-30 21:06 UTC · ответ
+
+@midnight_robo @RitchieTorres Comrade, I have to support president or they send me to gulags.
+
+❤ 15 · 🔁 2 · 💬 10 · цитат 1 · просмотров 2414  
+https://x.com/toly/status/2138381202520453615
+
+## 2026-12-30 21:08 UTC · цитата
+
+ASI is here when memecoiners generate code with proofs https://t.co/MyPFJJl98u
+
+❤ 203 · 🔁 34 · 💬 1 · цитат 16 · просмотров 45062  
+https://x.com/toly/status/2138381680402690068
+
+## 2026-12-30 21:15 UTC · ответ
+
+@C_Monte_Crypto Which ones?
+
+❤ 4 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2349  
+https://x.com/toly/status/2138383400134422745
+
+## 2026-12-30 21:15 UTC · цитата
+
+🤌🤌🤌 https://t.co/DKnPHpNscP
+
+❤ 95 · 🔁 14 · 💬 1 · цитат 8 · просмотров 23074  
+https://x.com/toly/status/2138383578799149206
+
+## 2026-12-30 21:17 UTC · ответ
+
+@C_Monte_Crypto 🦞🦞🦞
+
+❤ 5 · 🔁 0 · 💬 6 · цитат 1 · просмотров 2462  
+https://x.com/toly/status/2138383928180535661
+
+## 2026-12-30 21:47 UTC · репост
+
+RT @angeldesolana: USDC on SOL was the first magic moment I experienced in web3. 
+
+This is why Balaji is the 🐐
+
+❤ 0 · 🔁 3 · 💬 0 · цитат 0 · просмотров 12406  
+https://x.com/toly/status/2138391427822600338
+
+## 2026-12-31 02:08 UTC · ответ
+
+> Putin is not imminent threat to NATO
+
+To all of nato? Or just the good parts?
+
+> Why don't you support more diplomatic actions?
+
+Because they are actively killing a ton of our allies.  The only thing that works is meeting force with measured force, because the adversary will continue as long as aggression is has a positive expected value.
+
+❤ 7 · 🔁 0 · 💬 7 · цитат 2 · просмотров 2212  
+https://x.com/toly/status/2138457171612578301
+
+## 2026-12-31 02:42 UTC · цитата
+
+Yes but make it an MMO https://t.co/tXTosFfAvh
+
+❤ 84 · 🔁 6 · 💬 1 · цитат 2 · просмотров 24655  
+https://x.com/toly/status/2138465883165196369
+
+## 2026-12-31 02:45 UTC · цитата
+
+Omg.  They have absolutely no clue what they are talking about.  🤦‍♂️🤦‍♂️🤦‍♂️ https://t.co/oM7eIWBd70
+
+❤ 125 · 🔁 7 · 💬 6 · цитат 1 · просмотров 25320  
+https://x.com/toly/status/2138466465389109431
+
+## 2026-12-31 02:46 UTC · ответ
+
+@RoKhanna @pitdesi I combined qwen4 with deepseek and kimi 3.1 in my secret laboratory
+
+❤ 31 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1968  
+https://x.com/toly/status/2138466699255112029
+
+## 2026-12-31 02:47 UTC · цитата
+
+🧠🧠🧠 https://t.co/RYp4bpYz3H
+
+❤ 68 · 🔁 7 · 💬 0 · цитат 6 · просмотров 19957  
+https://x.com/toly/status/2138467174360719583
+
+## 2026-12-31 02:49 UTC · репост
+
+RT @dwarkesh_sp: The amount of consumer surplus in AI is insane. 
+
+Over the last week, I got basically a human-year-equivalent of L6 SWE la…
+
+❤ 0 · 🔁 66 · 💬 0 · цитат 0 · просмотров 9970  
+https://x.com/toly/status/2138467651651617156
+
+## 2026-12-31 02:50 UTC · ответ
+
+@tanmayy4l Modretro is the perfect diy signer
+
+❤ 11 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2239  
+https://x.com/toly/status/2138467848729289058
+
+## 2026-12-31 03:19 UTC · ответ
+
+@cardboredmonke @BitcoinBarack @joshrogin @grok That’s not what the sound logic suggests comrade https://t.co/Y2mSRq9GT0
+
+❤ 2 · 🔁 0 · 💬 4 · цитат 0 · просмотров 1460  
+https://x.com/toly/status/2138475125259534813
+
+## 2026-12-31 04:45 UTC · репост
+
+RT @jankrom123: I built a game where time only moves wherever I shine my flashlight
+
+Built with Astra 6.3. It built its own game engine and…
+
+❤ 0 · 🔁 814 · 💬 0 · цитат 0 · просмотров 9637  
+https://x.com/toly/status/2138496836944146818
+
+## 2026-12-31 05:13 UTC · цитата
+
+@Sui_Legendd @Glenn_Diesen That’s retarded.  Protests were successful because yakunovich lacked legitimacy, bro has a literal galleon in a private lake.  Otherwise why is Putin wasting all this blood when all it takes is a protest to change Ukraine back to his orbit. https://t.co/GrO7sDO0sO
+
+❤ 3 · 🔁 0 · 💬 2 · цитат 1 · просмотров 1216  
+https://x.com/toly/status/2138503678487363755
+
+## 2026-12-31 05:14 UTC · цитата
+
+Based https://t.co/l79uzSNJ6R
+
+❤ 155 · 🔁 9 · 💬 2 · цитат 0 · просмотров 22927  
+https://x.com/toly/status/2138504062643703917
+
+## 2026-12-31 06:04 UTC · цитата
+
+Quantum glow asap. https://t.co/nqqNvSNJUf
+
+❤ 83 · 🔁 13 · 💬 2 · цитат 14 · просмотров 15596  
+https://x.com/toly/status/2138516612018020756
+
+## 2026-12-31 06:43 UTC · ответ
+
+@RugDodger Yea. Modretro ones
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 1 · просмотров 985  
+https://x.com/toly/status/2138526486072308035
+
+## 2026-12-31 06:46 UTC · репост
+
+RT @punk2898: 第一人称魂斗罗，AI 视频进化太快了 https://t.co/0F1zhBMrZ8
+
+❤ 0 · 🔁 54 · 💬 0 · цитат 0 · просмотров 8105  
+https://x.com/toly/status/2138527321070125151
+
+## 2026-12-31 07:14 UTC · ответ
+
+If you think what they are doing is immaterial, then there should be no problem to apply an equal and immaterial amount of force back.  It’s so immaterial then president doesn’t even need congressional approval.  
+
+@grok,  If Cuba orders or sends the fighters “by or on behalf of” the Cuban state (or has substantial involvement in their deployment), and those fighters carry out acts of armed force against Ukraine of sufficient gravity to equal an attack by regular forces, does that make Cuba a valid target under UN article 51?
+
+❤ 0 · 🔁 0 · 💬 4 · цитат 0 · просмотров 864  
+https://x.com/toly/status/2138534294717165684
+
+## 2026-12-31 07:16 UTC · ответ
+
+@grok @cardboredmonke @joshrogin 🫳🎤
+
+❤ 0 · 🔁 0 · 💬 2 · цитат 0 · просмотров 1000  
+https://x.com/toly/status/2138534773777985693

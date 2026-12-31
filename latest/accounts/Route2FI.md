@@ -1,26 +1,38 @@
-# @Route2FI — посты за 2026-12-30
+# @Route2FI — посты за 2026-12-31
 
-Всего: 3
+Всего: 5
 
-## 2026-12-29 09:30 UTC · ответ
+## 2026-12-30 21:35 UTC · пост
 
-@unstoppablebyhs That is me
+Miss the days when we were actually looking forward to all the altcoins that were about to launch, analyzing them in advance, and studying how we could best prepare to get the most out of the launches. When narratives and hopium were enough. With that said, it is probably for the better that the industry moved in this direction with revenue and real use cases, but we had more fun earlier fr 100%.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 207  
-https://x.com/Route2FI/status/2137843632203858023
+❤ 145 · 🔁 3 · 💬 30 · цитат 1 · просмотров 15076  
+https://x.com/Route2FI/status/2138388580393509086
 
-## 2026-12-29 22:55 UTC · ответ
+## 2026-12-30 21:59 UTC · ответ
 
-Ngl, at that time it felt like a lot of money to me. I also had a very limited mindset back then, I thought this would sustain me for a long time if I practiced being frugal. Eventually doors opened up, and the money doubled by betting on Ethereum the same year. Maybe reckless, but I would do the same over again. 
+@FarmerJoe0x 👀👀
 
-Did you have success from the very start as 19yo?
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 233  
+https://x.com/Route2FI/status/2138394500158705792
 
-❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 319  
-https://x.com/Route2FI/status/2138046281452761487
+## 2026-12-30 21:59 UTC · ответ
 
-## 2026-12-30 07:16 UTC · пост
+@Jeyyderh those were the days
 
-CT going into 2027 be like: https://t.co/5Jd3nrpbqx
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 168  
+https://x.com/Route2FI/status/2138394547675640261
 
-❤ 13 · 🔁 1 · 💬 7 · цитат 0 · просмотров 9263  
-https://x.com/Route2FI/status/2138172381814215040
+## 2026-12-30 21:59 UTC · ответ
+
+@FlowingThruVols hehe ye
+
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 204  
+https://x.com/Route2FI/status/2138394672037081280
+
+## 2026-12-31 05:07 UTC · ответ
+
+@metacinderella ♥️
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 63  
+https://x.com/Route2FI/status/2138502377942716696

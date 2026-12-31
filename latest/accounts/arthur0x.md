@@ -1,35 +1,26 @@
-# @arthur0x — посты за 2026-12-30
+# @arthur0x — посты за 2026-12-31
 
-Всего: 4
+Всего: 3
 
-## 2026-12-29 09:45 UTC · ответ
+## 2026-12-30 09:23 UTC · пост
 
-@MacroJason 🤣
+Since the ethereum:0x4c9edd5852cd905f086c759e8383e09bff1e68b3 supply bottomed on Aug, it started expanding again, the @EthenaPay Earn+ product been instrumental in driving this lately. https://t.co/ZcgVJL2T0B
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 811  
-https://x.com/arthur0x/status/2137847520650801424
+❤ 77 · 🔁 3 · 💬 12 · цитат 1 · просмотров 11042  
+https://x.com/arthur0x/status/2138204336073355601
 
-## 2026-12-29 09:51 UTC · репост
+## 2026-12-31 06:00 UTC · репост
 
-RT @?: Happy wife happy life is a lie from hell. Men, be the head of your household. https://t.co/gAVPvVsUUl
+RT @Rager: Anthropic is giving off serious FTX vibes lately
 
-❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 2196  
-https://x.com/arthur0x/status/2137849075966103608
+It's ironic how companies rooted in effective altruism seem so comfortable tak…
 
-## 2026-12-29 09:57 UTC · ответ
+❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 962  
+https://x.com/arthur0x/status/2138515593774989811
 
-@ether_fi @EthenaPay For those that are interested to try out @EthenaPay 
+## 2026-12-31 06:06 UTC · пост
 
-You can sign up here.
+Price action of $HYPE  is very encouraging, fully retraced the CFTC lawsuit judgement dump and is grinding along the resistance of $70,  barring any negative news I think the low is in for this bear cycle.
 
-https://t.co/Dm7YGKJOhG
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1382  
-https://x.com/arthur0x/status/2137850416365003129
-
-## 2026-12-30 05:10 UTC · ответ
-
-@abigbluebird Agree, confident that all these pro-family measure not gonna do much to improve the TFR, we will just continue to allow more immigration to solve aging population issue.
-
-❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 416  
-https://x.com/arthur0x/status/2138140569713139860
+❤ 80 · 🔁 2 · 💬 4 · цитат 1 · просмотров 4197  
+https://x.com/arthur0x/status/2138517246813302879
