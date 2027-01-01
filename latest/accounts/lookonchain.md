@@ -1,169 +1,136 @@
-# @lookonchain — посты за 2026-12-31
+# @lookonchain — посты за 2027-01-01
 
-Всего: 13
+Всего: 9
 
-## 2026-12-30 10:02 UTC · пост
+## 2026-12-31 09:42 UTC · пост
 
-The #Bittensor is really smart! 
+The market is up today, but smart traders are going short.
 
-He not only stole and dumped ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 but also bought the dip with another wallet and sold after the rebound, making $787K in profit.
+pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).
 
-Wallet 0x6A06 was created just 2 minutes before the #Bittensor hacker's wallet 0xBace and received 498 $ETH ($785K) from #TornadoCash.
+The "$47.4M Profit Trader" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:
 
-It spent 198 $ETH ($312K) to buy 9,406 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 at $33, then sold 6,534 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 at $117 for 487 $ETH ($767K).
+2,000 $XYZ100 ($54.87M)
+15,000 $ETH ($24.5M)
+90,000 $ANT ($13.8M)
+200 $BTC ($10.2M)
 
-It still holds 2,871 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 ($332K), bringing its total profit to $787K.
+https://t.co/80BLRuVqvA
+https://t.co/XvdYFWRIqc
 
-Given the timing of their creation, we strongly suspect both wallets belong to the same hacker.
+❤ 315 · 🔁 18 · 💬 98 · цитат 7 · просмотров 86394  
+https://x.com/lookonchain/status/2138571507093704923
 
-https://t.co/V4krunOG4o
-https://t.co/EkEEY9aa7E
+## 2026-12-31 10:21 UTC · цитата
 
-❤ 441 · 🔁 52 · 💬 76 · цитат 30 · просмотров 96778  
-https://x.com/lookonchain/status/2138214196622073997
+On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!
 
-## 2026-12-30 13:49 UTC · пост
+Here's the breakdown:
 
-Smart trader 0x1cf0 made $779K by buying the ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 dip!
+Hyperliquid: $37.66M
+https://t.co/m2YQRL3U4v
 
-While the #Bittensor hacker was dumping ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44, he bought 7,612 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 ($190K) at an average price of $25.
+https://t.co/7sGOXFmt4s: $3.94M
+https://t.co/XsrdYPUfOo
 
-After ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 rebounded, he sold 1,674 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 ($189K) at an average price of $113 and still holds 5,937 ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 ($780K).
+$FRIEND: $16.5M+
+https://t.co/wTHYsdPrW4
 
-https://t.co/m2CxPlE4jc
+NFTs: ~6,600 $ETH($10.78M)
+https://t.co/jJMiSgOmNy
 
-❤ 167 · 🔁 15 · 💬 28 · цитат 3 · просмотров 53022  
-https://x.com/lookonchain/status/2138271199641866288
+❤ 181 · 🔁 8 · 💬 42 · цитат 15 · просмотров 70940  
+https://x.com/lookonchain/status/2138581362127053273
 
-## 2026-12-30 13:54 UTC · пост
+## 2026-12-31 13:55 UTC · пост
 
-Abraxas Capital withdrew 2,919.8 $BTC($142M) from #Binance and #Kraken 3 hours ago.
-
-https://t.co/qwAXChjYvp https://t.co/4k7kdhQH9q
-
-❤ 191 · 🔁 7 · 💬 30 · цитат 4 · просмотров 46006  
-https://x.com/lookonchain/status/2138272397786861836
-
-## 2026-12-30 13:59 UTC · пост
-
-Dec 30 Update:
+Dec 31 Update:
 
 #Bitcoin ETFs:
-1D NetFlow: +1,418 $BTC(+$68.96M)🟢
-7D NetFlow: +9,523 $BTC(+$462.99M)🟢
+1D NetFlow: +987 $BTC(+$50.19M)🟢
+7D NetFlow: +9,091 $BTC(+$462.14M)🟢
 
 #Ethereum ETFs:
-1D NetFlow: -23,681 $ETH(-$37.28M)🔴
-7D NetFlow: -9,202 $ETH(-$14.49M)🔴 https://t.co/5adLdgVG6v
+1D NetFlow: +40,605 $ETH(+$66.39M)🟢
+7D NetFlow: +40,405 $ETH(+$66.06M)🟢 https://t.co/mpKi98x5YC
 
-❤ 90 · 🔁 7 · 💬 42 · цитат 5 · просмотров 43739  
-https://x.com/lookonchain/status/2138273741201437104
+❤ 149 · 🔁 12 · 💬 50 · цитат 7 · просмотров 49705  
+https://x.com/lookonchain/status/2138635052913484031
 
-## 2026-12-30 14:14 UTC · пост
+## 2027-01-01 01:34 UTC · цитата
 
-Trader 0xaa3f bought 9,487 $wTAO ($1.1M) at an average price of $117 while opening a 3x short on 13,467 $TAO ($2.11M) on #Hyperliquid.
+The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation.
 
-Entry price: $158.15
-Liq. price: $192.97
+He now holds a short position of 19,310 $ZEC ($19.08M).
 
-https://t.co/epD9gWfOvn
-https://t.co/ZMI52SZjMs https://t.co/0nn6dWLbkg
+Liq. price: $1,163.35.
+https://t.co/SS4mFKkptD https://t.co/R3bo6WzsCn
 
-❤ 119 · 🔁 6 · 💬 37 · цитат 1 · просмотров 49224  
-https://x.com/lookonchain/status/2138277578188476724
+❤ 157 · 🔁 6 · 💬 36 · цитат 5 · просмотров 39281  
+https://x.com/lookonchain/status/2138811124799897618
 
-## 2026-12-31 01:38 UTC · пост
+## 2027-01-01 02:09 UTC · пост
 
-BTC and ETH are pumping!
+Whales are accumulating $ETH!
 
-Abraxas Capital has withdrawn 2,920 $BTC ($142M) and 42,000 $ETH ($66.7M) from #Binance and #Kraken over the past 16 hours.
+0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago.
 
-https://t.co/qwAXChjYvp https://t.co/94Mo61wrW2
+0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago.
 
-❤ 152 · 🔁 9 · 💬 39 · цитат 5 · просмотров 34540  
-https://x.com/lookonchain/status/2138449572963946718
+0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago.
 
-## 2026-12-31 01:47 UTC · пост
+0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex.
 
-Ethereum OG 0x559D deposited all 2,913 $ETH ($4.62M) into #Binance after 7 years of dormancy.
+https://t.co/s9qi3f5s7a
+https://t.co/I7ZUcA34U1
+https://t.co/ekS2eG5Goz
+https://t.co/DDNkCvGV8I
 
-When he received these $ETH 7 years ago, $ETH was trading at ~$119.
+❤ 248 · 🔁 28 · 💬 40 · цитат 8 · просмотров 37162  
+https://x.com/lookonchain/status/2138819873006657959
 
-https://t.co/2cORbXSCRj https://t.co/Ie2ctxQdfF
+## 2027-01-01 02:58 UTC · пост
 
-❤ 91 · 🔁 0 · 💬 28 · цитат 3 · просмотров 34257  
-https://x.com/lookonchain/status/2138451865931276474
+5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours.
 
-## 2026-12-31 02:16 UTC · пост
+https://t.co/qkYfP3ILKP
+https://t.co/qmeJyMkhDN
+https://t.co/x32T6U4c3t
+https://t.co/hqjq0jQrdV
+https://t.co/du7rzVcL5X https://t.co/HMuw1BOQW5
 
-The market rally wiped out trader 0x6fad's $10.87M shorts!
+❤ 72 · 🔁 7 · 💬 25 · цитат 0 · просмотров 30761  
+https://x.com/lookonchain/status/2138832295394246689
 
-His shorts on 158.29 $BTC ($7.9M) and 1,862.86 $ETH ($2.97M), opened 2 days ago, were fully liquidated.
+## 2027-01-01 03:16 UTC · пост
 
-https://t.co/UKkMBPao7G https://t.co/NAdqzuBsMl
+A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks.
 
-❤ 158 · 🔁 9 · 💬 45 · цитат 2 · просмотров 36579  
-https://x.com/lookonchain/status/2138459258174005618
+https://t.co/1dkTfbttRs https://t.co/TUipO5c41F
 
-## 2026-12-31 02:30 UTC · пост
+❤ 99 · 🔁 4 · 💬 13 · цитат 0 · просмотров 32321  
+https://x.com/lookonchain/status/2138836779163918776
 
-Two wallets (belonging to the same whale) withdrew $40.48M in assets from #Binance, including:
+## 2027-01-01 04:57 UTC · пост
 
-5,581 $PAXG ($19.6M)
-6,625 $ETH ($10.5M)
-162.3 $BTCB ($7.93M)
-333.88B $PEPE ($1.3M)
-1.5M $XRP ($1.13M)
+Garrett (@GarrettBullish)  is buying #gold!
 
-https://t.co/9lcKiJ5iSO
-https://t.co/g6oQqOr1LM https://t.co/6nMLwwQ3Ur
+He withdrew 100 $PAXG ($355K) from #Binance an hour ago.
 
-❤ 76 · 🔁 9 · 💬 25 · цитат 1 · просмотров 35049  
-https://x.com/lookonchain/status/2138462724044853290
+https://t.co/2gyy4lMntW https://t.co/pXGsPPKopW
 
-## 2026-12-31 02:37 UTC · пост
+❤ 66 · 🔁 3 · 💬 12 · цитат 1 · просмотров 29298  
+https://x.com/lookonchain/status/2138862102374990011
 
-A whale woke up after 11 months of dormancy, then withdrew 7,390 $ETH ($11.74M) and 178,573 $SOL ($11.04M) from #Kraken.
+## 2027-01-01 05:13 UTC · пост
 
-https://t.co/scIFDFXAdL
-https://t.co/IUcyWbndlY https://t.co/o2zv5p65Y1
+The "$42K $BTC Bottom Buyer" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH.
 
-❤ 89 · 🔁 3 · 💬 22 · цитат 2 · просмотров 34033  
-https://x.com/lookonchain/status/2138464549938614273
+He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61.
 
-## 2026-12-31 03:05 UTC · пост
+This guy made $9.49M in less than a month!
 
-The largest $ZEC shorter, 0x95fe, is now down over $2M on his 14,116 $ZEC ($14.03M) short and is close to liquidation.
+Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca
 
-Liq. price: $1,016.18
-
-https://t.co/O2WtQK4TrU https://t.co/uGXei73tK8
-
-❤ 130 · 🔁 10 · 💬 42 · цитат 5 · просмотров 50148  
-https://x.com/lookonchain/status/2138471685066310133
-
-## 2026-12-31 03:52 UTC · пост
-
-Whales are accumulating $ZEC!
-
-Over the past 20 hours, t1MYTM has withdrawn another 8,112 $ZEC ($7.92M) from exchanges.
-
-Over the past 14 hours, t3TFwP has withdrawn another 15,750 $ZEC ($15.2M) from #Binance.
-
-https://t.co/efu3FRzcmp
-https://t.co/J7TLC0WCCA https://t.co/yudG4A0pJj
-
-❤ 126 · 🔁 8 · 💬 40 · цитат 4 · просмотров 35002  
-https://x.com/lookonchain/status/2138483474764042482
-
-## 2026-12-31 05:56 UTC · цитата
-
-The largest $ZEC shorter just got fully liquidated on his 14,116 $ZEC ($14.5M) short, losing $2.57M!
-
-He then opened another 10x short on 4,677 $ZEC ($4.85M).
-
-Liq. price: $1,086.12
-https://t.co/azJaq8pJjw https://t.co/19ElTuIP8v
-
-❤ 147 · 🔁 12 · 💬 39 · цитат 14 · просмотров 35776  
-https://x.com/lookonchain/status/2138514577059185005
+❤ 178 · 🔁 14 · 💬 56 · цитат 8 · просмотров 34556  
+https://x.com/lookonchain/status/2138866058593542634

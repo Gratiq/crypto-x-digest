@@ -1,61 +1,59 @@
-# @Theunipcs — посты за 2026-12-31
+# @Theunipcs — посты за 2027-01-01
 
 Всего: 6
 
-## 2026-12-30 14:27 UTC · репост
+## 2026-12-31 13:36 UTC · ответ
 
-RT @skmakeit: Whales bought $2.2M of $USELESS in the month spent under 100M
+@cz_binance yeh but i'm sure you're going to start the new year by buying some solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk coins 👀
 
-Over the past 7 days as it rests above 100M they accumulated a…
+❤ 268 · 🔁 16 · 💬 31 · цитат 1 · просмотров 23976  
+https://x.com/theunipcs/status/2138630483907101113
 
-❤ 0 · 🔁 23 · 💬 0 · цитат 0 · просмотров 19162  
-https://x.com/theunipcs/status/2138280735073018064
+## 2026-12-31 13:38 UTC · пост
 
-## 2026-12-30 14:28 UTC · репост
+i think January is going to be a pretty good month for memecoins
 
-RT @SunFlowSolana: Whales are accumulating $SI again at the elevated 10M level
+❤ 2726 · 🔁 280 · 💬 590 · цитат 54 · просмотров 126896  
+https://x.com/theunipcs/status/2138630994559160624
 
-Over 7 days they’ve net bought up $50K worth of SI
+## 2026-12-31 13:45 UTC · ответ
 
-Zooming…
+GOD WILLING
 
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 19681  
-https://x.com/theunipcs/status/2138280983694631041
+❤ 245 · 🔁 17 · 💬 46 · цитат 5 · просмотров 10004  
+https://x.com/theunipcs/status/2138632633902940293
 
-## 2026-12-30 14:32 UTC · цитата
+## 2026-12-31 14:00 UTC · ответ
 
-whales have aggressively accumulated solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk more than any other coin on Solana over the past month
+solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk looking much better than when i shared earlier today
 
-and guess what?
+also now one of the highest gainers among memecoins i'm tracking 👀
 
-this has been the trend for almost 2 years now
+if $BTC holds above $50k (i think it will)...
 
-all while solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk https://t.co/6pDVr2oY8F
+USELESS is going to demolish the resistance around .13 and https://t.co/0ji6q2NnIi
 
-❤ 513 · 🔁 94 · 💬 168 · цитат 16 · просмотров 39806  
-https://x.com/theunipcs/status/2138282033143050431
+❤ 244 · 🔁 37 · 💬 40 · цитат 5 · просмотров 11923  
+https://x.com/theunipcs/status/2138636415852261698
 
-## 2026-12-30 14:46 UTC · ответ
+## 2026-12-31 14:00 UTC · репост
 
-@skmakeit yeh i can feel it
+RT @theunipcs: solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk looking much better than when i shared earlier today
 
-❤ 51 · 🔁 3 · 💬 11 · цитат 1 · просмотров 3146  
-https://x.com/theunipcs/status/2138285579028635862
+also now one of th…
 
-## 2026-12-30 14:54 UTC · репост
+❤ 0 · 🔁 37 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/theunipcs/status/2138636438908633326
 
-RT @RaikageCrypt: $USELESS currently locked in a range and this range comes with aggressive whale accumulation. This shows that the next up…
+## 2026-12-31 16:54 UTC · цитата
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 20284  
-https://x.com/theunipcs/status/2138287651031601433
+while a lot of you are panic selling your memecoins here
 
-## 2026-12-31 07:10 UTC · цитата
+i am doing the exact opposite
 
-solana:Dz9mQ9NzkBcCsuGPFJ3r1bS4wgqKMHBPiVuniW8Mbonk looks like THIS while $BTC has clearly bottomed and is suddenly printing 7% daily candles out of nowhere
+BUYING THE DIP
 
-meanwhile, look at what's happening beneath the surface...
+✍️ https://t.co/A41W78BIXI
 
-- by far the most accumulated Solana memecoin by whales over https://t.co/JHcrzgpOaS https://t.co/HdMZp651zw
-
-❤ 175 · 🔁 37 · 💬 73 · цитат 6 · просмотров 14465  
-https://x.com/theunipcs/status/2138533125454012554
+❤ 1169 · 🔁 106 · 💬 320 · цитат 22 · просмотров 58559  
+https://x.com/theunipcs/status/2138680194537750637

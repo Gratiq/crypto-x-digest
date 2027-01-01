@@ -1,87 +1,73 @@
-# @MustStopMurad — посты за 2026-12-31
+# @MustStopMurad — посты за 2027-01-01
 
-Всего: 9
+Всего: 8
 
-## 2026-12-30 09:08 UTC · репост
+## 2026-12-31 09:40 UTC · репост
 
-RT @Crypt0mer: SPX6900 will save you from yourself.
+RT @MikeFlipthe500: I want to bring something that I consider extremely important that we talked about on the Mondaeon Space yesterday with…
 
-From the greed.
-From the overthinking.
-From the worry that never leaves your chest.
+❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 23136  
+https://x.com/MustStopMurad/status/2138570892515119513
 
-W…
+## 2026-12-31 10:59 UTC · репост
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 22834  
-https://x.com/MustStopMurad/status/2138200661757960303
+RT @Aeon_MM: SPX6900 is gonna be the next big thing regardless of crypto itself because it connects people that endure the same struggle al…
 
-## 2026-12-30 10:20 UTC · репост
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 20975  
+https://x.com/MustStopMurad/status/2138590849873412162
 
-RT @aeon_kn: ✨new podcast episode✨🎙️🇩🇪🇦🇹🇨🇭
-https://t.co/NGPfRRVBsf
-- scams @sarcumor + @_SEAL_Org
-- bangers from @realthigh, @1d34h4z4rd, @…
+## 2026-12-31 12:01 UTC · пост
 
-❤ 0 · 🔁 26 · 💬 0 · цитат 0 · просмотров 23723  
-https://x.com/MustStopMurad/status/2138218763560333497
+1) IQ / speed / software / optimization / simulation / verifiable stuff will become a commodity and thus trend to zero
 
-## 2026-12-30 11:27 UTC · репост
+2) EQ / hippy / unoptimizable / human / fuzzy / eccentric / non-mathy / non-verifiable stuff will now become more valuable and more expensive on a relative premium basis
 
-RT @user_aeon_one: What’d she say? https://t.co/8B7pRkCivQ
+❤ 430 · 🔁 84 · 💬 49 · цитат 5 · просмотров 33458  
+https://x.com/MustStopMurad/status/2138606471717835022
 
-❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 23745  
-https://x.com/MustStopMurad/status/2138235471159497005
+## 2026-12-31 13:16 UTC · репост
 
-## 2026-12-30 12:53 UTC · пост
+RT @Alex56911360: I got $1600 end of the year bonus.
 
-The smartest people in Crypto are currently realizing that in the future, Top-tier Memecoin communities will become some of the biggest Assets in the World.
+I can’t think of anything I want more than more spx6900…
 
-As humans offload investment decision making to AI, AI will be doing its own research and will come to the same
+My shoes are fine, I buy cl…
 
-❤ 872 · 🔁 175 · 💬 243 · цитат 34 · просмотров 57343  
-https://x.com/MustStopMurad/status/2138257233842495863
+❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 22564  
+https://x.com/MustStopMurad/status/2138625264737300523
 
-## 2026-12-30 14:00 UTC · репост
+## 2026-12-31 14:14 UTC · пост
 
-RT @BenevolentBlaze: I bought a stack of SPX coins today for under $1000 per, I am incredibly blessed, I am incredibly early
+Ultra-successful people don't trade.
 
-❤ 0 · 🔁 12 · 💬 0 · цитат 0 · просмотров 21618  
-https://x.com/MustStopMurad/status/2138273926333501597
+They just buy and hold spot for years.
 
-## 2026-12-30 15:38 UTC · репост
+❤ 902 · 🔁 120 · 💬 112 · цитат 9 · просмотров 38030  
+https://x.com/MustStopMurad/status/2138640063462314351
 
-RT @Insight_Voyager: 10 years in crypto and i’ve never spent this much time thinking about a single asset.
+## 2026-12-31 15:55 UTC · репост
 
-i’ve done most of my buying in…
+RT @aeon1414: I had a dream that we could all come together and be part of the greatest SPX6900 event ever, in Barcelona, on May 8th, 2027.…
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 21877  
-https://x.com/MustStopMurad/status/2138298675126292681
+❤ 0 · 🔁 56 · 💬 0 · цитат 0 · просмотров 21082  
+https://x.com/MustStopMurad/status/2138665374816075941
 
-## 2026-12-30 17:23 UTC · пост
+## 2026-12-31 18:02 UTC · пост
 
-What we will experience this Crypto cycle will be one of the biggest highlights of the 21st century.
+2027 will be the most important year of your life.
 
-❤ 1052 · 🔁 152 · 💬 131 · цитат 11 · просмотров 39708  
-https://x.com/MustStopMurad/status/2138325172876955761
+Buy and Hold.
 
-## 2026-12-30 19:20 UTC · репост
+❤ 1554 · 🔁 217 · 💬 157 · цитат 27 · просмотров 49239  
+https://x.com/MustStopMurad/status/2138697391209578525
 
-RT @user_baproll: is ur recent banger on reddit?
+## 2026-12-31 21:39 UTC · пост
 
-❤ 0 · 🔁 13 · 💬 0 · цитат 0 · просмотров 19218  
-https://x.com/MustStopMurad/status/2138354490214326613
+SPX6900 is the endgame of the entire Crypto industry.
 
-## 2026-12-30 20:25 UTC · пост
+Visionaries understand this already.
 
-Remember that feeling of having your whole life ahead of you when you were a kid in school?
+The whole world will understand this soon enough.
 
-People spend their whole life looking to recreate that feeling
-
-This is what spx6900 makes you feel for the first time in decades
-
-This community will change the world
-
-credit: @STPC_Pro https://t.co/tEb7y4DfMz
-
-❤ 537 · 🔁 158 · 💬 59 · цитат 12 · просмотров 31141  
-https://x.com/MustStopMurad/status/2138370936474660896
+❤ 586 · 🔁 127 · 💬 65 · цитат 8 · просмотров 27650  
+https://x.com/MustStopMurad/status/2138752004893880404

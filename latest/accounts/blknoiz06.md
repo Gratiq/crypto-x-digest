@@ -1,200 +1,172 @@
-# @blknoiz06 — посты за 2026-12-31
+# @blknoiz06 — посты за 2027-01-01
 
-Всего: 26
+Всего: 23
 
-## 2026-12-30 07:35 UTC · репост
+## 2026-12-31 19:09 UTC · цитата
 
-RT @Usoppu: the older you get, the more you realize most of the stress is just noise we create for ourselves
+happy new year https://t.co/03eBskiHQz
 
-earn money. stay out of debt.…
+❤ 560 · 🔁 32 · 💬 190 · цитат 8 · просмотров 66961  
+https://x.com/blknoiz06/status/2138714202806395359
 
-❤ 0 · 🔁 74 · 💬 0 · цитат 0 · просмотров 39531  
-https://x.com/blknoiz06/status/2138177231151137204
+## 2026-12-31 20:11 UTC · цитата
 
-## 2026-12-30 08:14 UTC · ответ
+ok, they've ran all stops to upside and trapped a lot of people, if they're going to nuke this it shouldnt go higher than today's high https://t.co/6kEHprH0Wd https://t.co/1Wf3OIWlxN
 
-@247FNF and then what happened in july!
+❤ 512 · 🔁 25 · 💬 115 · цитат 7 · просмотров 94114  
+https://x.com/blknoiz06/status/2138729656484331877
 
-❤ 117 · 🔁 5 · 💬 28 · цитат 2 · просмотров 16242  
-https://x.com/blknoiz06/status/2138186906353451482
+## 2026-12-31 20:13 UTC · ответ
 
-## 2026-12-30 08:16 UTC · ответ
+@Sp1cytrenches pump will continue to outperform btc https://t.co/FyyZs61qb3
 
-@zeroxkyle ai discovers the origin of life?
+❤ 15 · 🔁 0 · 💬 10 · цитат 0 · просмотров 7157  
+https://x.com/blknoiz06/status/2138730391473131821
 
-❤ 25 · 🔁 0 · 💬 14 · цитат 0 · просмотров 10737  
-https://x.com/blknoiz06/status/2138187464712077524
+## 2026-12-31 20:21 UTC · ответ
 
-## 2026-12-30 08:49 UTC · репост
+@notwashed yea
 
-RT @sershokunin: I never give up. Never.
+❤ 5 · 🔁 0 · 💬 1 · цитат 0 · просмотров 4500  
+https://x.com/blknoiz06/status/2138732417276112944
 
-❤ 0 · 🔁 213 · 💬 0 · цитат 0 · просмотров 38357  
-https://x.com/blknoiz06/status/2138195832788697283
+## 2026-12-31 20:52 UTC · репост
 
-## 2026-12-30 08:56 UTC · репост
+RT @wronguser000: In current environment i dont think you should be holding anything, constantly reevaluating risk and positioning in conse…
 
-RT @FrankyVerse: BREAKING. Morning phone scrolling has just been linked to tonic dopamine depletion and prefrontal cortex fatigue, not just…
+❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 29418  
+https://x.com/blknoiz06/status/2138740174049705988
 
-❤ 0 · 🔁 318 · 💬 0 · цитат 0 · просмотров 35884  
-https://x.com/blknoiz06/status/2138197508626977247
+## 2026-12-31 20:52 UTC · ответ
 
-## 2026-12-30 08:56 UTC · репост
+@wronguser000 yep
 
-RT @FrankyVerse: 1. Keep your phone out of reach for the first 45 minutes after waking. Checking notifications immediately spikes phasic do…
+❤ 19 · 🔁 0 · 💬 13 · цитат 0 · просмотров 6030  
+https://x.com/blknoiz06/status/2138740193515700563
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 35714  
-https://x.com/blknoiz06/status/2138197528021745848
+## 2026-12-31 20:53 UTC · репост
 
-## 2026-12-30 08:56 UTC · репост
+RT @mikemajlak: no crazy message for 2027 besides me once again saying let’s please start being nicer to each other. every person you see i…
 
-RT @FrankyVerse: 2. Eat at least 30 grams of protein within an hour of waking up. Dietary protein supplies L-tyrosine, the direct amino aci…
+❤ 0 · 🔁 113 · 💬 0 · цитат 0 · просмотров 32056  
+https://x.com/blknoiz06/status/2138740243905831254
 
-❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 35895  
-https://x.com/blknoiz06/status/2138197556194947217
+## 2026-12-31 20:53 UTC · ответ
 
-## 2026-12-30 08:56 UTC · репост
+@mikemajlak happy new year g
 
-RT @FrankyVerse: 3. Get 10 minutes of direct outdoor light before looking at any screen. Morning light stimulates retinal cells connected t…
+❤ 65 · 🔁 1 · 💬 21 · цитат 0 · просмотров 13988  
+https://x.com/blknoiz06/status/2138740278638916027
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 35265  
-https://x.com/blknoiz06/status/2138197570941747248
+## 2026-12-31 20:54 UTC · ответ
 
-## 2026-12-30 08:56 UTC · репост
+@_tolks loll
 
-RT @FrankyVerse: 4. Do 5 minutes of brisk movement or cold water face immersion before starting work. Brief physical stress triggers a sust…
+❤ 33 · 🔁 0 · 💬 20 · цитат 0 · просмотров 5611  
+https://x.com/blknoiz06/status/2138740517592580570
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 35792  
-https://x.com/blknoiz06/status/2138197606966919329
+## 2026-12-31 20:55 UTC · репост
 
-## 2026-12-30 08:57 UTC · репост
+RT @0x_ultra: my biggest realization from 2026 is that i've spent so much of my life pursuing freedom and chasing the next achievement with…
 
-RT @FrankyVerse: 8. End your workday with a 3-minute brain dump on paper before closing your laptop. Offloading open loops from working mem…
+❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 30041  
+https://x.com/blknoiz06/status/2138740792881811832
 
-❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 38289  
-https://x.com/blknoiz06/status/2138197695718142249
+## 2026-12-31 20:57 UTC · репост
 
-## 2026-12-30 09:19 UTC · репост
+RT @a1lon9: A year ago, Pumpfun was a launchpad trying to build a mobile app &amp; Terminal. Now, we're ending 2026 as one of the biggest venue…
 
-RT @tenobrus: imo it's extremely worthwhile for virtually everyone to read this lesswrong post in full before the new year, regardless of u…
+❤ 0 · 🔁 153 · 💬 0 · цитат 0 · просмотров 24439  
+https://x.com/blknoiz06/status/2138741394584064273
 
-❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 40659  
-https://x.com/blknoiz06/status/2138203428400885891
+## 2026-12-31 20:58 UTC · ответ
 
-## 2026-12-30 10:03 UTC · репост
+@TorusWolf @mikemajlak you're not listening to the advice
 
-RT @arangotrades: Every woman wants an ambitious man but the second you start talking about acquiring decommissioned Arctic oil platforms o…
+❤ 8 · 🔁 1 · 💬 4 · цитат 0 · просмотров 4186  
+https://x.com/blknoiz06/status/2138741581104517380
 
-❤ 0 · 🔁 228 · 💬 0 · цитат 0 · просмотров 41016  
-https://x.com/blknoiz06/status/2138214395423449242
+## 2026-12-31 20:58 UTC · репост
 
-## 2026-12-30 18:10 UTC · ответ
+RT @spacexai: Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is on…
 
-@Evan_ss6 mostly same actually
+❤ 0 · 🔁 4090 · 💬 0 · цитат 0 · просмотров 29018  
+https://x.com/blknoiz06/status/2138741670963294309
 
-❤ 67 · 🔁 3 · 💬 25 · цитат 0 · просмотров 8616  
-https://x.com/blknoiz06/status/2138336818449809451
+## 2026-12-31 20:59 UTC · цитата
 
-## 2026-12-30 20:41 UTC · репост
+$SPCX longs are free https://t.co/oGw6XUWh4F
 
-RT @wrld_sol: Going to be trading exclusively on the pump app in partnership with @Pumpfun 
+❤ 377 · 🔁 17 · 💬 61 · цитат 4 · просмотров 63079  
+https://x.com/blknoiz06/status/2138741876245307529
 
-Will be trading like I always have, sticking t…
+## 2026-12-31 22:07 UTC · репост
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 33697  
-https://x.com/blknoiz06/status/2138374909466165388
+RT @elonmusk: Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. 
 
-## 2026-12-30 20:42 UTC · ответ
+As with Tesl…
 
-@Tradermayne WE RUN IT BACK
+❤ 0 · 🔁 6638 · 💬 0 · цитат 0 · просмотров 16414  
+https://x.com/blknoiz06/status/2138758941890793788
 
-❤ 334 · 🔁 55 · 💬 106 · цитат 26 · просмотров 25517  
-https://x.com/blknoiz06/status/2138375256519659820
+## 2026-12-31 22:17 UTC · репост
 
-## 2026-12-30 20:55 UTC · репост
+RT @poteto: 2027 is off to an exciting start! and it's only going to get better from here.
 
-RT @charcoded: Things you can still do after the singularity
+you may be (un)surprised to note that i have al…
 
-- Take artistic photos 
-- Cook delicious meals 
-- Raise cultured children 
--…
+❤ 0 · 🔁 629 · 💬 0 · цитат 0 · просмотров 31240  
+https://x.com/blknoiz06/status/2138761465821909220
 
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 35229  
-https://x.com/blknoiz06/status/2138378448993497179
+## 2027-01-01 00:21 UTC · ответ
 
-## 2026-12-30 21:18 UTC · ответ
+@JonahBlake ah fuck
 
-@wrld_sol @Pumpfun if anybody is going to catch the next onchain meta, it is going to be wrld
+❤ 17 · 🔁 1 · 💬 12 · цитат 0 · просмотров 4115  
+https://x.com/blknoiz06/status/2138792621267185771
 
-❤ 189 · 🔁 8 · 💬 65 · цитат 5 · просмотров 17362  
-https://x.com/blknoiz06/status/2138384327305986286
+## 2027-01-01 00:35 UTC · ответ
 
-## 2026-12-30 21:21 UTC · ответ
+@gudmansachs hey sachs!
 
-@pingucharts @PumpfunEco ive been trying to tell yall
+❤ 64 · 🔁 2 · 💬 23 · цитат 1 · просмотров 6444  
+https://x.com/blknoiz06/status/2138796200375534016
 
-❤ 45 · 🔁 1 · 💬 15 · цитат 0 · просмотров 6362  
-https://x.com/blknoiz06/status/2138385075553046797
+## 2027-01-01 02:45 UTC · репост
 
-## 2026-12-30 22:52 UTC · репост
+RT @0xdoug: Open challenge to everyone who thinks 2026 has had more AI progress than 2025.
 
-RT @CryptoCred: Online casinos, memecoins, ‘prediction’ markets (sports betting), ripping packs, dating apps, short form videos, micro dram…
+Can anyone provide a single prompt (not a long…
 
-❤ 0 · 🔁 225 · 💬 0 · цитат 0 · просмотров 30502  
-https://x.com/blknoiz06/status/2138407809435787266
+❤ 0 · 🔁 2 · 💬 0 · цитат 0 · просмотров 21544  
+https://x.com/blknoiz06/status/2138828815963169162
 
-## 2026-12-30 23:05 UTC · репост
+## 2027-01-01 02:45 UTC · репост
 
-RT @json1444: it's like youtube if youtube was hyper transparent and retired their users much faster!
+RT @somewheresy: There’s no slowing any of this down we’re just now getting to training optimizations lol
 
-❤ 0 · 🔁 9 · 💬 0 · цитат 0 · просмотров 30802  
-https://x.com/blknoiz06/status/2138411118653587865
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 24078  
+https://x.com/blknoiz06/status/2138828954517885162
 
-## 2026-12-30 23:11 UTC · ответ
+## 2027-01-01 02:48 UTC · ответ
 
-@bigdsenpai okra tastes great
+@somewheresy when ai takes everyone jobs what do you expect them to do brother, you cant take away perps &amp; memecoins from the unemployed thats inhumane!
 
-❤ 36 · 🔁 0 · 💬 14 · цитат 0 · просмотров 6685  
-https://x.com/blknoiz06/status/2138412739173486741
+❤ 92 · 🔁 5 · 💬 43 · цитат 5 · просмотров 8088  
+https://x.com/blknoiz06/status/2138829719382479347
 
-## 2026-12-30 23:45 UTC · репост
+## 2027-01-01 02:50 UTC · ответ
 
-RT @rebelwithsnacks: The problem with this space is that people only see black and white. 
+@blancmontagnard internal models lead + lock in on enterprise would be my guess
 
-You either glaze a platform nonstop or hate it…
+❤ 31 · 🔁 0 · 💬 6 · цитат 0 · просмотров 5101  
+https://x.com/blknoiz06/status/2138830211781370199
 
-❤ 0 · 🔁 5 · 💬 0 · цитат 0 · просмотров 30014  
-https://x.com/blknoiz06/status/2138421359797518470
+## 2027-01-01 03:19 UTC · репост
 
-## 2026-12-31 00:15 UTC · ответ
+RT @0xdirichlet: At night, I see people on the internet arguing about skills, swarms, CI, and evals. 
 
-@solanadoomer1 50
+During the day, I see countries bein…
 
-❤ 65 · 🔁 2 · 💬 18 · цитат 1 · просмотров 7357  
-https://x.com/blknoiz06/status/2138428770126074211
-
-## 2026-12-31 01:22 UTC · репост
-
-RT @gr3gor14n: at the start of the year i said i was gonna try and become unwashed. i think that worked out alright lol. results like this…
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 26261  
-https://x.com/blknoiz06/status/2138445781744992371
-
-## 2026-12-31 01:30 UTC · ответ
-
-@MINHxDYNASTY yep
-
-❤ 90 · 🔁 4 · 💬 32 · цитат 1 · просмотров 6704  
-https://x.com/blknoiz06/status/2138447633500840245
-
-## 2026-12-31 03:27 UTC · репост
-
-RT @Geiger_Capital: A big theme for 2027…
-
-"Touching Grass"
-
-As AI continues to accelerate even faster, there will be a growing trend of pe…
-
-❤ 0 · 🔁 17 · 💬 0 · цитат 0 · просмотров 24273  
-https://x.com/blknoiz06/status/2138477155331846427
+❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 23989  
+https://x.com/blknoiz06/status/2138837448956514676

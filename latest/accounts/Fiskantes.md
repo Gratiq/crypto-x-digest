@@ -1,60 +1,50 @@
-# @Fiskantes — посты за 2026-12-31
+# @Fiskantes — посты за 2027-01-01
 
-Всего: 7
+Всего: 5
 
-## 2026-12-30 17:37 UTC · ответ
+## 2026-12-31 21:59 UTC · репост
 
-@Kingstaccz @wolfofwelfare @inversebrah oof
+RT @EpsilonTheory: If you don’t see that we are beginning a de facto nationalization of the frontier labs, you’re not paying attention. 
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 133  
-https://x.com/Fiskantes/status/2138328604278923349
+O…
 
-## 2026-12-30 17:58 UTC · ответ
+❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 504  
+https://x.com/Fiskantes/status/2138756845888049484
 
-@Icebergy ant just lost its biggest compute source?
+## 2026-12-31 22:03 UTC · репост
 
-❤ 19 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1149  
-https://x.com/Fiskantes/status/2138333966658641927
+RT @elonmusk: Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. 
 
-## 2026-12-30 18:00 UTC · пост
+As with Tesl…
 
-Anthropic is cutting off SpaceX from its models 
+❤ 0 · 🔁 6638 · 💬 0 · цитат 0 · просмотров 321  
+https://x.com/Fiskantes/status/2138757918811902441
 
-Is it clear SpaceX will terminate the compute deal with Anthropic too?
+## 2026-12-31 22:09 UTC · пост
 
-If so, who is in bigger trouble - SPCX losing a big revenue source (or rather - having to find another customer) or ANT losing compute?
+I basically joined crypto end of 2016
 
-❤ 25 · 🔁 1 · 💬 10 · цитат 0 · просмотров 5969  
-https://x.com/Fiskantes/status/2138334368720617698
+So now its a full decade I am full time in the industry
 
-## 2026-12-30 18:30 UTC · репост
+And coincidentally I am marking my portfolio ATH vs BTC these days
 
-RT @elonmusk: @SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story abo…
+If "accumulating BTC" was the ultimate goal it's safe to say I'm crushing it 
 
-❤ 0 · 🔁 3950 · 💬 0 · цитат 0 · просмотров 372  
-https://x.com/Fiskantes/status/2138342087166664770
+Or rather, we are crushing it because 80%+ of my net worth is in @Sigil_Fund
 
-## 2026-12-30 18:31 UTC · цитата
+❤ 65 · 🔁 0 · 💬 6 · цитат 0 · просмотров 6273  
+https://x.com/Fiskantes/status/2138759384851202335
 
-ok https://t.co/2SQSWo8IqN
+## 2027-01-01 00:31 UTC · ответ
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1121  
-https://x.com/Fiskantes/status/2138342205127561364
+@theinformation My reaction to this information https://t.co/7vYnAtqURF
 
-## 2026-12-30 22:58 UTC · репост
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 231  
+https://x.com/Fiskantes/status/2138795311724412954
 
-RT @bryan_johnson: Even if you disagree with Alexandr's choice of words, you want to support his freedom of expression. 
+## 2027-01-01 00:38 UTC · пост
 
-The speech police…
+Guy who extrapolates trends from 2026 and calls it 2027 predictions
 
-❤ 0 · 🔁 218 · 💬 0 · цитат 0 · просмотров 479  
-https://x.com/Fiskantes/status/2138409391103922440
-
-## 2026-12-30 22:59 UTC · репост
-
-RT @Lighter_xyz: Options on Lighter. Coming very soon!
-
-DM us and tell us what you’d trade. Help shape what’s next! https://t.co/WfEGME9Q86
-
-❤ 0 · 🔁 82 · 💬 0 · цитат 0 · просмотров 486  
-https://x.com/Fiskantes/status/2138409758642114614
+❤ 21 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1953  
+https://x.com/Fiskantes/status/2138796930444427497

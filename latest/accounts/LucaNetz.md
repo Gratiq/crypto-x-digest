@@ -1,40 +1,17 @@
-# @LucaNetz — посты за 2026-12-31
+# @LucaNetz — посты за 2027-01-01
 
-Всего: 5
+Всего: 2
 
-## 2026-12-30 16:46 UTC · репост
+## 2027-01-01 06:13 UTC · цитата
 
-RT @MediaGiraffes: Vibes packs are in all of my favorite stores EVERYWHERE!! https://t.co/2DN8Z62U7i
+Happy new year 🐧💙 https://t.co/deHcDSqNuv
 
-❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 3378  
-https://x.com/LucaNetz/status/2138315759990480955
+❤ 84 · 🔁 8 · 💬 28 · цитат 2 · просмотров 3327  
+https://x.com/LucaNetz/status/2138881228204023859
 
-## 2026-12-30 16:46 UTC · репост
+## 2027-01-01 06:16 UTC · ответ
 
-RT @PenguAsia: https://t.co/yb3VAMV8qO
+@ActuallyAgents 🔥
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 3459  
-https://x.com/LucaNetz/status/2138315889342837246
-
-## 2026-12-30 18:24 UTC · репост
-
-RT @vibes_tcg: How would you build around Daring Swordsman Penguin?
-
-Vibes Set 4: Table For Two coming Q4 2026. https://t.co/PiPKpRMRfK
-
-❤ 0 · 🔁 7 · 💬 0 · цитат 0 · просмотров 3370  
-https://x.com/LucaNetz/status/2138340519029907854
-
-## 2026-12-30 18:33 UTC · цитата
-
-Join the Huddle 🐧 https://t.co/n8sNXoYv3U
-
-❤ 155 · 🔁 19 · 💬 14 · цитат 1 · просмотров 6501  
-https://x.com/LucaNetz/status/2138342747828568297
-
-## 2026-12-30 18:33 UTC · цитата
-
-We 💙 @ITSUGAR https://t.co/hH6XI0uEIK
-
-❤ 87 · 🔁 14 · 💬 10 · цитат 1 · просмотров 5798  
-https://x.com/LucaNetz/status/2138342853269147723
+❤ 2 · 🔁 0 · 💬 1 · цитат 1 · просмотров 243  
+https://x.com/LucaNetz/status/2138882132059779459

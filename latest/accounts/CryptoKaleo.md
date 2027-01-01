@@ -1,99 +1,108 @@
-# @CryptoKaleo — посты за 2026-12-31
+# @CryptoKaleo — посты за 2027-01-01
 
-Всего: 10
+Всего: 13
 
-## 2026-12-30 23:29 UTC · пост
+## 2026-12-31 14:00 UTC · пост
 
-ALRIGHT FELLAS - After a couple weeks of traveling + being sick, I'm back.
+POV: 2026 is almost over but you can't get over $126k BTC https://t.co/GmPWzoRg6d
 
-Feels good.
+❤ 86 · 🔁 4 · 💬 28 · цитат 3 · просмотров 21774  
+https://x.com/CryptoKaleo/status/2138636317491663081
 
-One of the most difficult parts about coming back after a break is catching up on everything.
+## 2026-12-31 14:58 UTC · ответ
 
-Luckily the market has been pretty flat, which makes it a lot easier.
+@0xPerth_ Happy birthday man!
 
-I still believe we're
+❤ 2 · 🔁 1 · 💬 1 · цитат 0 · просмотров 722  
+https://x.com/CryptoKaleo/status/2138650937241534481
 
-❤ 90 · 🔁 3 · 💬 36 · цитат 0 · просмотров 16969  
-https://x.com/CryptoKaleo/status/2138417264210694222
+## 2026-12-31 15:31 UTC · цитата
 
-## 2026-12-30 23:41 UTC · пост
+GOOOOOD MORNING BULLS
 
-#Bitcoin / $BTC 
+BITCOIN IS IN FACT NOT DEAD https://t.co/aKPOndpv78
 
-Looks good.
+❤ 141 · 🔁 1 · 💬 28 · цитат 0 · просмотров 19011  
+https://x.com/CryptoKaleo/status/2138659347752157348
 
-Send it. https://t.co/bRMAoKf7LI
+## 2026-12-31 18:14 UTC · пост
 
-❤ 328 · 🔁 21 · 💬 43 · цитат 1 · просмотров 27388  
-https://x.com/CryptoKaleo/status/2138420127695769909
+I want to hear your craziest predictions for 2027.
 
-## 2026-12-30 23:43 UTC · ответ
+I'll come back to this post at the end of next year and send $100 in ETH to whoever made the best call.
 
-@zackvoell accurate lol
+Be specific.
 
-❤ 6 · 🔁 0 · 💬 0 · цитат 0 · просмотров 752  
-https://x.com/CryptoKaleo/status/2138420679900795213
+❤ 172 · 🔁 3 · 💬 135 · цитат 2 · просмотров 33107  
+https://x.com/CryptoKaleo/status/2138700334826459536
 
-## 2026-12-31 00:41 UTC · пост
+## 2026-12-31 18:48 UTC · цитата
 
-This is cool.
+I am once again asking you to run it to $50K https://t.co/peGCu8dsoO https://t.co/R9GkvSorUQ
 
-You can actually build an AI trading agent on $SUI with DeepBook.
+❤ 69 · 🔁 0 · 💬 12 · цитат 0 · просмотров 16413  
+https://x.com/CryptoKaleo/status/2138708768007368841
 
-Know a few of you fellas who could've used this feature in the trenches this year lol
+## 2026-12-31 19:36 UTC · ответ
 
-Bullish https://t.co/aiMz3RDVbT
+@DeepBookonSui 💪
 
-❤ 59 · 🔁 9 · 💬 15 · цитат 1 · просмотров 16083  
-https://x.com/CryptoKaleo/status/2138435350066274500
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 331  
+https://x.com/CryptoKaleo/status/2138721025521242354
 
-## 2026-12-31 00:41 UTC · ответ
+## 2026-12-31 20:35 UTC · пост
 
-And if you’re a nerd like me you can check out their dev docs here 👇
+#Bitcoin / $BTC
 
-https://t.co/mNEKaPInzP
+A little dip to $48K wouldn't surprise me here.
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2428  
-https://x.com/CryptoKaleo/status/2138435352532824334
+Then send it to $58K. https://t.co/SlJZpS93if
 
-## 2026-12-31 00:42 UTC · пост
+❤ 397 · 🔁 29 · 💬 57 · цитат 5 · просмотров 27182  
+https://x.com/CryptoKaleo/status/2138735701965648329
 
-FIFTY THOUSAND UNITED STATES DOLLARS FOR ONE BITCOIN
+## 2026-12-31 21:12 UTC · ответ
 
-❤ 215 · 🔁 3 · 💬 41 · цитат 0 · просмотров 16382  
-https://x.com/CryptoKaleo/status/2138435651087569345
+@Tradermayne rip
 
-## 2026-12-31 00:47 UTC · ответ
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1466  
+https://x.com/CryptoKaleo/status/2138745144862216201
 
-@_kronic_ Please lord
+## 2026-12-31 21:13 UTC · ответ
 
-❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 426  
-https://x.com/CryptoKaleo/status/2138436775689212077
+@clementetv_ You crushed it this year on the videos 🫡
 
-## 2026-12-31 03:04 UTC · цитата
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 570  
+https://x.com/CryptoKaleo/status/2138745453264970037
 
-Hmm 🤔 https://t.co/97gtaYKbEo https://t.co/XNclZqhbVr
+## 2026-12-31 21:24 UTC · цитата
 
-❤ 41 · 🔁 3 · 💬 14 · цитат 0 · просмотров 11351  
-https://x.com/CryptoKaleo/status/2138471286279930255
+I will n̶o̶t̶ buy more crypto for the rest of the year https://t.co/GUK3bKTaCz
 
-## 2026-12-31 04:44 UTC · пост
+❤ 73 · 🔁 0 · 💬 9 · цитат 0 · просмотров 16566  
+https://x.com/CryptoKaleo/status/2138748038789132665
 
-When I told you guys to follow me on @phantom I probably should've been a little more specific.
+## 2026-12-31 21:54 UTC · пост
 
-I meant my trades...
+If you're an Ultra subscriber to Grok, go to https://t.co/3cfumPpLNg and hit "Request Access" to get access to Grok 5.
 
-Would NOT recommend following my sleep schedule though 💀 https://t.co/k7rYmhYeQJ
+Thank me later. https://t.co/rdwHYs1eWp
 
-❤ 22 · 🔁 0 · 💬 16 · цитат 0 · просмотров 13509  
-https://x.com/CryptoKaleo/status/2138496606311707054
+❤ 28 · 🔁 3 · 💬 1 · цитат 1 · просмотров 15478  
+https://x.com/CryptoKaleo/status/2138755727346851969
 
-## 2026-12-31 04:44 UTC · ответ
+## 2027-01-01 00:16 UTC · репост
 
-Follow me here:
+RT @CryptoKaleo: POV: 2026 is almost over but you can't get over $126k BTC https://t.co/GmPWzoRg6d
 
-https://t.co/t1GbmoLSAC
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/CryptoKaleo/status/2138791540755714252
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2156  
-https://x.com/CryptoKaleo/status/2138496608690204806
+## 2027-01-01 01:58 UTC · пост
+
+2026 was an absolutely insane ride full of ups and downs.
+
+Appreciate every one of you who showed up 🫡
+
+❤ 93 · 🔁 2 · 💬 25 · цитат 0 · просмотров 12223  
+https://x.com/CryptoKaleo/status/2138816984275882356

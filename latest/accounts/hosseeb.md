@@ -1,37 +1,72 @@
-# @hosseeb — посты за 2026-12-31
+# @hosseeb — посты за 2027-01-01
 
-Всего: 2
+Всего: 9
 
-## 2026-12-30 17:26 UTC · цитата
+## 2026-12-31 17:25 UTC · пост
 
-Shit...
+https://t.co/pIVzMlq1GX
 
-EF cryptographers claim they rederived the same attack the NSA found within a few weeks, working with open models. We can't know for sure this is the same attack the NSA found, but they seem to think it is.
+❤ 294 · 🔁 37 · 💬 25 · цитат 6 · просмотров 23421  
+https://x.com/hosseeb/status/2138688033272864818
 
-If they're right, this is a huge update. Several important takeaways. 
+## 2026-12-31 17:53 UTC · ответ
 
-* It seems just knowing that an attack exists is half the battle. The compute required to "look at all of cryptography and find a vulnerability" is probably orders of magnitude more than "find a practical classical attack on medium-sized ECC curves, we know one exists." Perhaps the latter is more tractable with non-frontier models than we thought. Important update for me. We don't really have a science for this concept yet--idea search costs--but we are going to have to now.
+@sidshekhar24 It's $2T today
 
-* The NSA disclosure's "PoW" was cheap. I doubt anyone at the NSA actually ran experiments to measure "if we disclose X bits of information, how long does it take for a swarm to rediscover this attack?" But if it was rediscovered in a few weeks, the PoW is lower than they probably intended. In the future, for situations like this, this might be exactly how disclosure is calibrated. 
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 526  
+https://x.com/hosseeb/status/2138694958437822822
 
-* The EF is deliberately stopping short and not trying to optimize/hillclimb the attack. They have gotten the attack to just flip Pollard's rho (the best classical attack on ECC), and they stopped there; that's proof enough that this attack is real, but what they have is still not optimized enough to be usable in the real world. It's possible that's where all the compute actually has to go--optimizing the correct attack--to make it as scary as the NSA's attack? One hopes that's true, but it's hard to know at this stage.
+## 2026-12-31 17:53 UTC · ответ
 
-* If they can do this, assume bad actors already have. The EF is doing pure research; they have no profit motive here. Well-resourced bad actors will do this because they actually intend to break keys.
+@Tidelines_ai I'm explicitly calling a slowdown + open models are more benchmaxxed as well.
 
-Rapid cryptographic migration should feel even more urgent now. That is the correct update from this. If the EF got here in only a few weeks, then within another month the attack will be fully public to get picked apart by cryptographers and AIs everywhere.
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 244  
+https://x.com/hosseeb/status/2138695039081754629
 
-If true, then whatever the NSA found is going to be in the public domain before long.
+## 2026-12-31 18:24 UTC · репост
 
-Prepare accordingly.
+RT @river_ai_inc: We're closing out 2026 with something BIG:
 
-❤ 312 · 🔁 30 · 💬 29 · цитат 4 · просмотров 53266  
-https://x.com/hosseeb/status/2138325903377862911
+Meet River-1-Base: a 2.66T-parameter open-weight model (52.8B active, 1M cont…
 
-## 2026-12-30 17:52 UTC · ответ
+❤ 0 · 🔁 1232 · 💬 0 · цитат 0 · просмотров 1502  
+https://x.com/hosseeb/status/2138702949824201052
 
-@P3b7_ The EF explicitly said they are not trying to optimize the attack to make it practical. The NSA / bad actors absolutely are.
+## 2026-12-31 18:25 UTC · ответ
 
-Once you get the key mathematical insight, optimizing and shaving down pesky constant factors is exactly what LLMs are unreasonably good at.
+@sidshekhar24 Ah
 
-❤ 7 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1176  
-https://x.com/hosseeb/status/2138332490846875693
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 134  
+https://x.com/hosseeb/status/2138703017923002426
+
+## 2026-12-31 18:30 UTC · ответ
+
+@river_ai_inc Incredible work!
+
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1522  
+https://x.com/hosseeb/status/2138704295231103022
+
+## 2026-12-31 20:27 UTC · ответ
+
+@RahilBuilds Verifying the statement being proved is not difficult. Actually understanding the proof is enormously difficult, but there are already standardized Lean formulations of every Millennium problem. So long as the Lean statement being proved matches, it's a valid proof.
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 242  
+https://x.com/hosseeb/status/2138733745897390221
+
+## 2027-01-01 01:34 UTC · репост
+
+RT @scottmelker: Is anyone buying Zcash for privacy?
+
+Haseeb says it's a "big tent", with room for privacy believers and people who "just w…
+
+❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 1139  
+https://x.com/hosseeb/status/2138810941261459762
+
+## 2027-01-01 02:20 UTC · ответ
+
+@tenobrus 100% agreed with this sentiment, and I'm surprised it's not shared more widely.
+
+The preference cascade around AI risk over the last 6 months is a hugely positive development. People who aren't updating their risk projections accordingly are being very hedgehog-like.
+
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 536  
+https://x.com/hosseeb/status/2138822557294006723

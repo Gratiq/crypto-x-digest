@@ -1,26 +1,31 @@
-# @arthur0x — посты за 2026-12-31
+# @arthur0x — посты за 2027-01-01
 
-Всего: 3
+Всего: 4
 
-## 2026-12-30 09:23 UTC · пост
+## 2026-12-31 10:03 UTC · ответ
 
-Since the ethereum:0x4c9edd5852cd905f086c759e8383e09bff1e68b3 supply bottomed on Aug, it started expanding again, the @EthenaPay Earn+ product been instrumental in driving this lately. https://t.co/ZcgVJL2T0B
+@wassielawyer I thought we are in a bear market?
 
-❤ 77 · 🔁 3 · 💬 12 · цитат 1 · просмотров 11042  
-https://x.com/arthur0x/status/2138204336073355601
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1168  
+https://x.com/arthur0x/status/2138576762108068288
 
-## 2026-12-31 06:00 UTC · репост
+## 2026-12-31 10:47 UTC · ответ
 
-RT @Rager: Anthropic is giving off serious FTX vibes lately
+@JaydenWei 写的好，很多共鸣的地方。
 
-It's ironic how companies rooted in effective altruism seem so comfortable tak…
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 449  
+https://x.com/arthur0x/status/2138587764736286905
 
-❤ 0 · 🔁 39 · 💬 0 · цитат 0 · просмотров 962  
-https://x.com/arthur0x/status/2138515593774989811
+## 2026-12-31 16:38 UTC · ответ
 
-## 2026-12-31 06:06 UTC · пост
+@oriental_ghost Most impressive New Year firework and drone shows I've seen so far.
 
-Price action of $HYPE  is very encouraging, fully retraced the CFTC lawsuit judgement dump and is grinding along the resistance of $70,  barring any negative news I think the low is in for this bear cycle.
+❤ 14 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2774  
+https://x.com/arthur0x/status/2138676285719326843
 
-❤ 80 · 🔁 2 · 💬 4 · цитат 1 · просмотров 4197  
-https://x.com/arthur0x/status/2138517246813302879
+## 2026-12-31 17:02 UTC · ответ
+
+@michaelsikand Slightly premature in closing no?
+
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 653  
+https://x.com/arthur0x/status/2138682108000575675

@@ -1,176 +1,108 @@
-# @AshCrypto — посты за 2026-12-31
+# @AshCrypto — посты за 2027-01-01
 
-Всего: 20
+Всего: 11
 
-## 2026-12-30 08:32 UTC · пост
+## 2026-12-31 09:06 UTC · пост
 
-BITCOIN IS BREAKING OUT TO THE UPSIDE. https://t.co/rE9GiKYdew
+Bitcoin has broken out of its bull flag pattern, hitting $51,600 for the first time in 27 days.
 
-❤ 1746 · 🔁 127 · 💬 169 · цитат 19 · просмотров 86021  
-https://x.com/AshCrypto/status/2138191495295619419
+Send it higher! https://t.co/75v2o88vvv
 
-## 2026-12-30 09:30 UTC · пост
+❤ 1677 · 🔁 210 · 💬 176 · цитат 17 · просмотров 82284  
+https://x.com/AshCrypto/status/2138562529731178959
 
-BREAKING: 🇻🇳 Vietnam has officially approved its first-ever regulated crypto exchange, giving 100 million people a legal way to trade crypto.
+## 2026-12-31 11:33 UTC · пост
 
-Crypto adoption keeps growing. https://t.co/hgFk8tsJKh
+2027 will bring success.
+2027 will bring good luck.
+2027 will bring happiness.
+2027 will bring prosperity.
+2027 will bring abundance.
+2027 will bring new energy. 
+2027 will bring good fortune.
+2027 will bring new opportunities.
 
-❤ 1583 · 🔁 165 · 💬 127 · цитат 30 · просмотров 89393  
-https://x.com/AshCrypto/status/2138206057210237099
+CLAIM IT.
 
-## 2026-12-30 11:01 UTC · пост
+❤ 1706 · 🔁 226 · 💬 133 · цитат 27 · просмотров 78330  
+https://x.com/AshCrypto/status/2138599528857243935
 
-2026 was the worst year in crypto history. https://t.co/NAXPz6Ufvb
+## 2026-12-31 13:06 UTC · пост
 
-❤ 739 · 🔁 126 · 💬 127 · цитат 23 · просмотров 76685  
-https://x.com/AshCrypto/status/2138228890565021730
+BREAKING: The odds of BTC hitting $100K in the next 12 months are at 30%.
 
-## 2026-12-30 12:33 UTC · пост
+2026 was a disappointment; I hope 2027 brings a big pump. https://t.co/5tubgzUAgj
 
-🚨 New research has found some shocking revelations around Satoshi
+❤ 1032 · 🔁 83 · 💬 124 · цитат 13 · просмотров 73610  
+https://x.com/AshCrypto/status/2138622756501549426
 
-- Satoshi holds 1.117M BTC worth $53.6B, almost 20.8K BTC more than the earlier estimate.
+## 2026-12-31 13:55 UTC · пост
 
-- He probably mined Bitcoin using Playstation 3S.
+🇮🇩 Indonesian Rupiah is collapsing.
 
-- His network's hash rate share in early days was almost 80%
+You're a MILLIONAIRE with just $55 in Indonesia https://t.co/NzxOwatAEP
 
-But even after these revelations, no one knows who Satoshi Nakamoto is.
+❤ 1503 · 🔁 217 · 💬 131 · цитат 35 · просмотров 106416  
+https://x.com/AshCrypto/status/2138635274338918643
 
-❤ 832 · 🔁 58 · 💬 116 · цитат 6 · просмотров 98749  
-https://x.com/AshCrypto/status/2138252174438404183
+## 2026-12-31 14:42 UTC · пост
 
-## 2026-12-30 13:38 UTC · пост
+IF THIS POST GETS 10000 LIKES, I WILL NOT CHECK MY CRYPTO PORTFOLIO UNTIL 2027.
 
-Big money is loading on $BTC.
+❤ 570 · 🔁 15 · 💬 56 · цитат 1 · просмотров 61827  
+https://x.com/AshCrypto/status/2138646874861228286
 
-Abraxas Capital just bought another $140M in BTC and now holds $1.4 Billion worth of Bitcoin. https://t.co/S5wlhNxfKP
+## 2026-12-31 15:06 UTC · пост
 
-❤ 1223 · 🔁 118 · 💬 118 · цитат 10 · просмотров 70600  
-https://x.com/AshCrypto/status/2138268419128705227
+🚨CRASH
 
-## 2026-12-30 15:20 UTC · пост
+In just 20 minutes, $500,000,000,000 has been wiped out from US stocks after Iran said it is ready for war if President Trump strikes again. https://t.co/ZKg96QxLxD
 
-Solana MACD bullish cross has just happened.
+❤ 1558 · 🔁 143 · 💬 127 · цитат 12 · просмотров 130980  
+https://x.com/AshCrypto/status/2138653063158043017
 
-Bullish for $SOL. https://t.co/ms5WMF02sg
+## 2026-12-31 16:57 UTC · пост
 
-❤ 757 · 🔁 71 · 💬 80 · цитат 9 · просмотров 66215  
-https://x.com/AshCrypto/status/2138294268988907542
+Bitcoin just dropped $2,200 and broke below $49,000 after reports that President Trump may strike Iran again. https://t.co/QCUxunetYA
 
-## 2026-12-30 15:34 UTC · пост
+❤ 1522 · 🔁 124 · 💬 231 · цитат 26 · просмотров 125594  
+https://x.com/AshCrypto/status/2138681063614603684
 
-THIS IS MASSIVE
+## 2026-12-31 20:17 UTC · пост
 
-🇺🇸 New York has approved new stablecoin rules under the GENIUS Act, effective January 18, 2027.
+$BTC is going through a manipulation phase just like Q4 2022.
 
-❤ 1550 · 🔁 141 · 💬 59 · цитат 8 · просмотров 92885  
-https://x.com/AshCrypto/status/2138297611794989254
+Those who survived back then enjoyed a 700% pump.
 
-## 2026-12-30 16:10 UTC · пост
+Believe me, this time won't be any different. https://t.co/oq59pGuWHC
 
-BREAKING: Vitalik has shared an updated proposal to make Ethereum wallets quantum and AI-safe.
+❤ 902 · 🔁 68 · 💬 106 · цитат 8 · просмотров 65678  
+https://x.com/AshCrypto/status/2138731376778068094
 
-$ETH is moving fast on quantum security. https://t.co/5nSSyqiF2g
+## 2026-12-31 21:20 UTC · пост
 
-❤ 1488 · 🔁 131 · 💬 92 · цитат 12 · просмотров 66434  
-https://x.com/AshCrypto/status/2138306701623525394
+I AM ABOUT TO WALK INTO THE MOST ABUNDANT, BALANCED, WEALTHY, AND SUCCESSFUL YEAR OF MY LIFE. I NATURALLY ATTRACT GOOD FORTUNE, AND I AM WEALTHY IN MORE WAYS THAN ONE. I GIVE MYSELF PERMISSION TO PROSPER, AND I HAVE THE POWER TO BUILD THE LIFE THAT I DESIRE.
 
-## 2026-12-30 17:00 UTC · пост
+❤ 2027 · 🔁 199 · 💬 92 · цитат 27 · просмотров 78977  
+https://x.com/AshCrypto/status/2138747207566418158
 
-🚨DUMP: $570 Billion wiped out from US stock market in 2 hours. https://t.co/FnR0hpP0EC
+## 2027-01-01 00:05 UTC · пост
 
-❤ 833 · 🔁 61 · 💬 89 · цитат 9 · просмотров 69397  
-https://x.com/AshCrypto/status/2138319313522004124
+BREAKING: Bitcoin just closed two red yearly candles in a row for the first time in history. https://t.co/DmtjZcfMLF
 
-## 2026-12-30 18:29 UTC · пост
+❤ 2166 · 🔁 207 · 💬 196 · цитат 21 · просмотров 118301  
+https://x.com/AshCrypto/status/2138788560610136553
 
-Just trade the chart, Bro.
+## 2027-01-01 04:00 UTC · пост
 
-Meanwhile, the chart: https://t.co/wJ0LOczAtC
+Happy New Year Everyone ❤️
 
-❤ 667 · 🔁 29 · 💬 78 · цитат 1 · просмотров 66905  
-https://x.com/AshCrypto/status/2138341684689715403
+Bitcoin will hit $100,000.
+Ethereum will hit $4,000.
+Alts will pump 3x-5x.
+Crypto will outperform everything.
 
-## 2026-12-30 19:24 UTC · пост
+I know 2026 was bad, but 2027 will take you closer to your dream.
 
-BREAKING: 🇺🇸 The odds of a 25 bps hike in January hit 87% on Kalshi after Fed officials signalled more hikes are coming. https://t.co/xc7gOFeqEV
-
-❤ 627 · 🔁 42 · 💬 70 · цитат 5 · просмотров 65578  
-https://x.com/AshCrypto/status/2138355486353440803
-
-## 2026-12-30 20:24 UTC · пост
-
-$1,000,000,000,000 erased from US stocks after Fed minutes confirm more rate hikes. https://t.co/vsk8gmHTdu
-
-❤ 877 · 🔁 90 · 💬 77 · цитат 12 · просмотров 69160  
-https://x.com/AshCrypto/status/2138370707252011247
-
-## 2026-12-30 21:27 UTC · пост
-
-BREAKING: Bitcoin developers just found a way to make $BTC quantum-resistant without freezing coins.
-
-This is super bullish for Crypto. https://t.co/R49K2eqHuu
-
-❤ 6265 · 🔁 633 · 💬 205 · цитат 76 · просмотров 197553  
-https://x.com/AshCrypto/status/2138386587398651969
-
-## 2026-12-30 21:51 UTC · пост
-
-Bitcoin is pumping after devs confirm they can make BTC quantum resistant without freezing coins or blocking transactions. https://t.co/1gDpoZAcBp
-
-❤ 2351 · 🔁 232 · 💬 125 · цитат 14 · просмотров 110590  
-https://x.com/AshCrypto/status/2138392481788284979
-
-## 2026-12-30 23:51 UTC · пост
-
-Quantum FUD is officially dying.
-
-Bitcoin breaks above $50,000.
-ETH is moving toward $1,600.
-
-This came after developers confirmed they can make BTC quantum-resistant without freezing coins or blocking transactions while keeping current wallet tech intact.
-
-Send everything https://t.co/iggTwajacx
-
-❤ 1750 · 🔁 170 · 💬 124 · цитат 13 · просмотров 79441  
-https://x.com/AshCrypto/status/2138422689664499722
-
-## 2026-12-31 00:38 UTC · пост
-
-BITCOIN JUST HIT $51,000 🚀 https://t.co/HNj5LECfnl
-
-❤ 1911 · 🔁 117 · 💬 100 · цитат 9 · просмотров 55991  
-https://x.com/AshCrypto/status/2138434607305683378
-
-## 2026-12-31 00:56 UTC · ответ
-
-@BullTheoryio Send it https://t.co/yaC8CvEXvP
-
-❤ 29 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3628  
-https://x.com/AshCrypto/status/2138439211195715726
-
-## 2026-12-31 01:39 UTC · репост
-
-RT @BullTheoryio: Quantum FUD in crypto is officially over. 
-
-Developers have confirmed Bitcoin can be made quantum-resistant soon without…
-
-❤ 0 · 🔁 265 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/AshCrypto/status/2138449864807616589
-
-## 2026-12-31 03:40 UTC · пост
-
-Like for a New Year surprise https://t.co/vLa61218sk
-
-❤ 1064 · 🔁 19 · 💬 34 · цитат 0 · просмотров 43528  
-https://x.com/AshCrypto/status/2138480314695794994
-
-## 2026-12-31 05:11 UTC · пост
-
-BREAKING: 🇺🇸 BlackRock bought $56.5 MILLION worth of Ethereum yesterday.
-
-Big money is betting on Ethereum's quantum-resistant future. https://t.co/xYbyjasSYO
-
-❤ 765 · 🔁 59 · 💬 84 · цитат 6 · просмотров 44049  
-https://x.com/AshCrypto/status/2138503290417746151
+❤ 677 · 🔁 55 · 💬 98 · цитат 2 · просмотров 41378  
+https://x.com/AshCrypto/status/2138847694189678606

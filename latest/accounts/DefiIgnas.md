@@ -1,107 +1,102 @@
-# @DefiIgnas — посты за 2026-12-31
+# @DefiIgnas — посты за 2027-01-01
 
-Всего: 11
+Всего: 12
 
-## 2026-12-30 10:39 UTC · пост
+## 2026-12-31 09:33 UTC · ответ
 
-From what I learnt until now, BTC pumps the hardest when:
+@VictorLeeJW I share your views sir. Sad
 
-1 .The price of money is cheap
-2. There's more money chasing risk (liquidity)
-3. There are few other attractive assets to speculate on
-4. Ppl forget about BTC FUD (Tether, quantum, diminishing miner fees, satoshi coins
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 148  
+https://x.com/DefiIgnas/status/2138569097663111222
 
-❤ 140 · 🔁 7 · 💬 45 · цитат 3 · просмотров 15554  
-https://x.com/DefiIgnas/status/2138223328275943595
+## 2026-12-31 10:41 UTC · ответ
 
-## 2026-12-30 11:23 UTC · ответ
+oh man this is very optimistic take:
 
-@virtualbacon yeah quantum fud is almost behind is. but satoshi coin fud isnt
+"Trusted legacy financial institutions will eventually take a much larger hit and lose everything they have - trust. And that's ok! People will move over to the magic internet money wonderland that we've been building ever since."
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 500  
-https://x.com/DefiIgnas/status/2138234583967465593
+Not sure about this. All digital sphere is rekt by AI
 
-## 2026-12-30 14:50 UTC · ответ
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 188  
+https://x.com/DefiIgnas/status/2138586321908097305
 
-@StaniKulechov Passing this with flying colors despite hard situation and market.
+## 2026-12-31 13:20 UTC · ответ
 
-Very curious on automatic buybacks. Wonder if actually possibel to hard code them?
+@0xSammy Read it already. I think your crypto x ai content is good match
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 734  
-https://x.com/DefiIgnas/status/2138286649427493056
+❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 285  
+https://x.com/DefiIgnas/status/2138626334272233902
 
-## 2026-12-30 15:02 UTC · пост
+## 2026-12-31 14:30 UTC · пост
 
-Pls share your 2027 crypto predictions:
+Seems only two narratives are alive in crypto:
 
-even if they're wrong, coming up with a list makes you think hard, and will improve your trading decisions.
+- High revenue to token holders
+- alternative SoV
 
-I think this is even more important now since many delegate thinking to AI.
+But I will also gamble my money on a 3rd narrative that will definitely emerge in 2027. 
 
-But if you ask AI, predictions are kinda meh slop. Basically a continuation of what happens now.
+Was always best money to be early
 
-I'm working on my list, too.
+❤ 86 · 🔁 5 · 💬 34 · цитат 2 · просмотров 12239  
+https://x.com/DefiIgnas/status/2138644059233395053
 
-❤ 117 · 🔁 4 · 💬 70 · цитат 0 · просмотров 12153  
-https://x.com/DefiIgnas/status/2138289634580828625
+## 2026-12-31 14:34 UTC · ответ
 
-## 2026-12-30 15:07 UTC · ответ
+@chainyoda Yes but how to make money? My bet is BP as other assets are not tradable or are not that attractive (securitize ipo)
 
-@gumsays optimistic one. how do you see creators to raise capital to monetize reach? something like mr beast but on X?
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 534  
+https://x.com/DefiIgnas/status/2138645040100762107
 
-Or you talking non crypto KOLs here?
+## 2026-12-31 15:30 UTC · ответ
 
-also, the hype pump, vvv list is the continuation of 2026. i am curious of new assets if any appear
+@0xJeff Only if they generate revenue
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 414  
-https://x.com/DefiIgnas/status/2138290768846667987
+❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 560  
+https://x.com/DefiIgnas/status/2138659057368191323
 
-## 2026-12-30 15:08 UTC · ответ
+## 2026-12-31 15:42 UTC · цитата
 
-@pasheur 'Fewer TGEs also means fewer new tokens hitting the market, which I think is healthy.'
+$ZEC is up 74% since the post. In just 9 days.
 
-Agree on this. we need to stop over inflating token supply. a deflationary period is what would help us getting rich lol
+Good coin https://t.co/lwcWcQcz7X
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 500  
-https://x.com/DefiIgnas/status/2138291053321203988
+❤ 49 · 🔁 1 · 💬 17 · цитат 1 · просмотров 6956  
+https://x.com/DefiIgnas/status/2138662107117920616
 
-## 2026-12-30 15:11 UTC · ответ
+## 2026-12-31 15:52 UTC · ответ
 
-@gumsays for the past few years, more and more creators are being bought out by private equity: see Veritasium.
+@_thespacebyte thanks for the mention sir :) 
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 183  
-https://x.com/DefiIgnas/status/2138291916521476525
+fumbling bag pays in social respekt lol
 
-## 2026-12-30 15:19 UTC · цитата
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 243  
+https://x.com/DefiIgnas/status/2138664611452969099
 
-@vasily_sumanov this is actually good one. i think i saw a post on how pearl was farmed by fake ai miners
+## 2026-12-31 16:14 UTC · ответ
 
-https://t.co/pyqYHm0QMZ
+@jconorgrogan rekt https://t.co/sYmOQ9n0sB
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 365  
-https://x.com/DefiIgnas/status/2138293905456296181
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 637  
+https://x.com/DefiIgnas/status/2138670196147765404
 
-## 2026-12-30 16:37 UTC · ответ
+## 2026-12-31 17:31 UTC · ответ
 
-reading this i got another idea:
+@vasily_sumanov ponzi is what crypto does best
 
-"5. Social trading gets rebuilt  Today social trading mostly revolve around social and trading signals. But most traders don't have high win rates, and people trade to make profits. The current format is refreshing but won't sustain."
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 315  
+https://x.com/DefiIgnas/status/2138689480278061481
 
-I think we will get battles of best AI trading bots. More compnaies, CEXs etc will launch ai trading bots
+## 2026-12-31 21:02 UTC · пост
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 221  
-https://x.com/DefiIgnas/status/2138313469690597781
+End of the year realization that happiness is having family, great health, captivating book in hands and neigbours poorer than you.
 
-## 2026-12-30 16:37 UTC · ответ
+❤ 68 · 🔁 0 · 💬 10 · цитат 0 · просмотров 5709  
+https://x.com/DefiIgnas/status/2138742567881580578
 
-@Paul_Laulan how will onchain capital allocation infra will change?
+## 2026-12-31 21:07 UTC · ответ
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 203  
-https://x.com/DefiIgnas/status/2138313585696682345
+@johna2an crypto investor in my comments spotted
 
-## 2026-12-30 22:29 UTC · ответ
-
-@crypto_linn volume... from going up right?
-
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 289  
-https://x.com/DefiIgnas/status/2138402019207496109
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 176  
+https://x.com/DefiIgnas/status/2138743757985980620

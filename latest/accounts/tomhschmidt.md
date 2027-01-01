@@ -1,33 +1,47 @@
-# @tomhschmidt — посты за 2026-12-31
+# @tomhschmidt — посты за 2027-01-01
 
-Всего: 4
+Всего: 6
 
-## 2026-12-30 15:20 UTC · репост
+## 2026-12-31 18:14 UTC · ответ
 
-RT @Delphi_Digital: Lighter is quietly winning back market share.
+@nic_carter @SCHIZO_FREQ
 
-Share of perp DEX volume has climbed from a July low of 6.3% to 14.3%. h…
+❤ 3 · 🔁 0 · 💬 1 · цитат 0 · просмотров 397  
+https://x.com/tomhschmidt/status/2138700293462188163
 
-❤ 0 · 🔁 10 · 💬 0 · цитат 0 · просмотров 181  
-https://x.com/tomhschmidt/status/2138294078404010001
+## 2026-12-31 18:38 UTC · пост
 
-## 2026-12-30 17:02 UTC · ответ
+i know we joke around a lot on here, but i want to be genuine for a moment and wish each and every one of you a happy new year.
 
-@TheStalwart Lotta money in this shit
+it’s our last one, so let’s make this one count!!
 
-❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1398  
-https://x.com/tomhschmidt/status/2138319882160636157
+❤ 268 · 🔁 3 · 💬 16 · цитат 2 · просмотров 8678  
+https://x.com/tomhschmidt/status/2138706451933888796
 
-## 2026-12-30 18:17 UTC · ответ
+## 2026-12-31 21:17 UTC · ответ
 
-@TheStalwart it's a great lamp
+@mike_orcutt call me a muse
 
-❤ 9 · 🔁 0 · 💬 1 · цитат 0 · просмотров 822  
-https://x.com/tomhschmidt/status/2138338693156835617
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 187  
+https://x.com/tomhschmidt/status/2138746497545937034
 
-## 2026-12-30 18:54 UTC · ответ
+## 2026-12-31 22:18 UTC · пост
 
-@the_hasid @TheStalwart Very bright, adjustable color temp and brightness. Helps a lot during winter in NY
+gopuff beer delivery girl didn’t card me https://t.co/1uAVSfDvqs
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 45  
-https://x.com/tomhschmidt/status/2138348062149914642
+❤ 58 · 🔁 0 · 💬 6 · цитат 0 · просмотров 2929  
+https://x.com/tomhschmidt/status/2138761628145307693
+
+## 2027-01-01 03:09 UTC · пост
+
+i love NYE in JY wdym you have an openai chinese wedding lesbian simulator?? https://t.co/Ihbe8SzuKG
+
+❤ 24 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1601  
+https://x.com/tomhschmidt/status/2138834938690445372
+
+## 2027-01-01 03:45 UTC · пост
+
+i love NYE in NY wdym you have an openai chinese wedding lesbian simulator?? https://t.co/RWkl3gNgHT
+
+❤ 131 · 🔁 2 · 💬 7 · цитат 0 · просмотров 26258  
+https://x.com/tomhschmidt/status/2138844026161762741

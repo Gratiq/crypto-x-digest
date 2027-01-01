@@ -1,249 +1,224 @@
-# @0xSammy — посты за 2026-12-31
+# @0xSammy — посты за 2027-01-01
 
-Всего: 30
+Всего: 29
 
-## 2026-12-30 07:35 UTC · ответ
+## 2026-12-31 10:55 UTC · ответ
 
-@a_roaringsheep Ha is this concept in a marvel movie?
+@SachinHMx @Marspective @thelearningpill @Tom_Degen68 @MeshClans @0xPhoenix77 Appreciate the inclusion 🤝
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 169  
-https://x.com/0xSammy/status/2138177238407246315
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 221  
+https://x.com/0xSammy/status/2138589907472048387
 
-## 2026-12-30 07:36 UTC · ответ
+## 2026-12-31 10:57 UTC · ответ
 
-@sytaylor Yeah this is nutty
+@AzFlin Weren’t the old licences just included in purchase of a computer historically?
 
-Might have to throw my hat in the ring to pay my swarm
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1073  
+https://x.com/0xSammy/status/2138590486093058486
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 303  
-https://x.com/0xSammy/status/2138177423980286410
+## 2026-12-31 10:59 UTC · ответ
 
-## 2026-12-30 07:42 UTC · ответ
+@crypto_condom @BlackBerry @Linux “BlackBerry GCR” rebrand incoming 
 
-@yeahfortommy Yeah feels like there’s an agenda here
+I like this r/r
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 499  
-https://x.com/0xSammy/status/2138178984458260693
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 249  
+https://x.com/0xSammy/status/2138590943120892251
 
-## 2026-12-30 07:43 UTC · ответ
+## 2026-12-31 11:00 UTC · ответ
 
-@ceterispar1bus Yeah entire life stories + deepest secrets divulged
+@OGDfarmer Big year Dfarmer time to lock in
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 310  
-https://x.com/0xSammy/status/2138179152091984104
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 285  
+https://x.com/0xSammy/status/2138591039434981478
 
-## 2026-12-30 09:08 UTC · пост
+## 2026-12-31 12:21 UTC · ответ
 
-Pretty wild that ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 did a ~10x off the lows this morning ($12 → $117) and was STILL trading at a 29% discount to native $TAO
+@masoncags This is so spot on
 
-But will it fully repeg?
+😅
 
-Whilst Bittensor was halted you could continue trading $wTAO on Ethereum but https://t.co/d7oSEPbrdC
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 184  
+https://x.com/0xSammy/status/2138611546255462413
 
-❤ 43 · 🔁 2 · 💬 16 · цитат 3 · просмотров 13962  
-https://x.com/0xSammy/status/2138200465347145973
+## 2026-12-31 12:22 UTC · ответ
 
-## 2026-12-30 09:08 UTC · ответ
+@sytaylor Woolworths?
 
-@tdkimber Yeah this is what I geek out on as a side hobby - it’s pretty insanely fascinating
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 213  
+https://x.com/0xSammy/status/2138611644540629201
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 179  
-https://x.com/0xSammy/status/2138200655269622118
+## 2026-12-31 12:24 UTC · ответ
 
-## 2026-12-30 09:20 UTC · ответ
+@alexanderrX_ They’ll just restructure the income taxes among others 
 
-@bewise0 Yeah I’m taking a more observation approach
+Tax authorities will also leverage AI to close the gap on those that aren’t paying the right tax
 
-But depending on how this plays out there will be future wrapped token exploits and can arb / profit from that in the future
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 1866  
+https://x.com/0xSammy/status/2138612348902330718
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 288  
-https://x.com/0xSammy/status/2138203585422745824
+## 2026-12-31 13:15 UTC · репост
 
-## 2026-12-30 09:20 UTC · ответ
+RT @Hesamation: Claude is literally a malware with a $200/month subscription. https://t.co/jWgnSPzWJb
 
-@_B3trance Holding native TAO on Bittensor is certainly safer
+❤ 0 · 🔁 15 · 💬 0 · цитат 0 · просмотров 2958  
+https://x.com/0xSammy/status/2138624992833065001
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 334  
-https://x.com/0xSammy/status/2138203684395983014
+## 2026-12-31 13:15 UTC · ответ
 
-## 2026-12-30 09:21 UTC · ответ
+@amostan Big 2027 ahead
 
-@soya_real Bro 😂
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 199  
+https://x.com/0xSammy/status/2138625184773058564
 
-TLDR is cyber hacks on DeFi protocols more prevalent 
+## 2026-12-31 13:18 UTC · цитата
 
-Is it worth the risk trying to bid wtao until it pegs again? Hard to say given broader systemic security risks
+@DefiIgnas Et voila albeit AI also https://t.co/LRt87jeLMK
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 260  
-https://x.com/0xSammy/status/2138203911886663755
+❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 313  
+https://x.com/0xSammy/status/2138625723426353344
 
-## 2026-12-30 09:22 UTC · репост
+## 2026-12-31 13:19 UTC · ответ
 
-RT @_B3trance: I agree, that residual discount on $wTAO and $TAO is the real tell
+@DeFiMinty Spot on
 
-Once the easy arb is gone you’re basically paying for th…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 186  
+https://x.com/0xSammy/status/2138626032651669943
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3110  
-https://x.com/0xSammy/status/2138204097681723445
+## 2026-12-31 13:19 UTC · ответ
 
-## 2026-12-30 09:23 UTC · ответ
+@crypto_bitlord7 The renaissance
 
-@CryptoVonDoom 😅
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 240  
+https://x.com/0xSammy/status/2138626115480719641
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 170  
-https://x.com/0xSammy/status/2138204295027990919
+## 2026-12-31 14:16 UTC · ответ
 
-## 2026-12-30 09:33 UTC · ответ
+@DefiIgnas My man 🤜 🤛 
 
-@katexbt Think everyone is silo’d or afk for Xmas 
+Bookmarked this to see other predictions
 
-Or x doing its thing and making it feel like depths of bear
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 208  
+https://x.com/0xSammy/status/2138640394166382745
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 274  
-https://x.com/0xSammy/status/2138206816861610004
+## 2026-12-31 21:25 UTC · ответ
 
-## 2026-12-30 09:36 UTC · ответ
+@FabianoSolana If you enjoy it in the winter, it’s an absolute blast in the summer
 
-@tony_tress People will attribute value to viewing people over robots
+Best city in the world over a two week period in July
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 322  
-https://x.com/0xSammy/status/2138207504278663462
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 430  
+https://x.com/0xSammy/status/2138748312715178476
 
-## 2026-12-30 09:38 UTC · цитата
+## 2026-12-31 21:25 UTC · репост
 
-Cyber incident was related to the quantum key upgrade
+RT @GlobeLetter: BREAKING: A massive cyberattack has hit France, with hackers stealing 120 MILLION records from the country’s national iden…
 
-You can’t make this up: https://t.co/Xid4oenYi6
+❤ 0 · 🔁 2623 · 💬 0 · цитат 0 · просмотров 2456  
+https://x.com/0xSammy/status/2138748393484886209
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 723  
-https://x.com/0xSammy/status/2138208066307010655
+## 2026-12-31 21:26 UTC · ответ
 
-## 2026-12-30 09:38 UTC · репост
+@ErikVoorhees Crushing it Erik 
 
-RT @basicsbyboo: a wrapped token can keep trading after its home chain stops, and that is exactly where the price stops being simple
+With governments accessing chatGPT logs and Claude installing malware on comps the Venice value prop is compounding
 
-while…
+❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 513  
+https://x.com/0xSammy/status/2138748606903447626
 
-❤ 0 · 🔁 1 · 💬 0 · цитат 0 · просмотров 3184  
-https://x.com/0xSammy/status/2138208153460506878
+## 2026-12-31 21:26 UTC · ответ
 
-## 2026-12-30 09:39 UTC · ответ
+@beaniemaxi Insane tax lost harvest ready to full send when the market flips
 
-@CookerFlips Pretty savage 
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 385  
+https://x.com/0xSammy/status/2138748718845227097
 
-Feel bad for the largest wallet holder - lad didn’t stand a chance
+## 2026-12-31 21:26 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 272  
-https://x.com/0xSammy/status/2138208415927386204
+@OGDfarmer Oh god oh man
 
-## 2026-12-30 09:40 UTC · ответ
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 190  
+https://x.com/0xSammy/status/2138748779935273276
 
-@JesusMartinez Poor ethereum:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44 this morning and quantum migration incident 😭
+## 2027-01-01 00:16 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 267  
-https://x.com/0xSammy/status/2138208591181992443
+@icobeast Not these again 😂😂😂
 
-## 2026-12-30 09:42 UTC · ответ
+❤ 4 · 🔁 0 · 💬 0 · цитат 0 · просмотров 324  
+https://x.com/0xSammy/status/2138791526062801016
 
-@zacktradezCF @ProsperityDAO_ Gz on the $36
+## 2027-01-01 01:08 UTC · ответ
 
-❤ 10 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2830  
-https://x.com/0xSammy/status/2138209050701562040
+@elonmusk Yuge
 
-## 2026-12-30 10:35 UTC · ответ
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 966  
+https://x.com/0xSammy/status/2138804621153894644
 
-@AnagramAnalysis I’m a withering unc
+## 2027-01-01 01:12 UTC · цитата
 
-It wicked down to $12 although X only shows like 20+
+Mic drop at the stroke of midnight 2026
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 188  
-https://x.com/0xSammy/status/2138222428950270231
+2027 is going to be wild
 
-## 2026-12-30 11:12 UTC · ответ
+My bet is that the month of May will be an inflection point https://t.co/hqANpW9pyS https://t.co/n797ADqn2h
 
-@tseutseutao Bad timing 😢
+❤ 16 · 🔁 0 · 💬 2 · цитат 0 · просмотров 4529  
+https://x.com/0xSammy/status/2138805524477211033
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 284  
-https://x.com/0xSammy/status/2138231823540916369
+## 2027-01-01 01:14 UTC · цитата
 
-## 2026-12-30 11:19 UTC · ответ
+Awks https://t.co/AkChyokF87
 
-@PolitlcsUK @laurencesleator Can we get someone to audit more thoroughly how the treasury distributed its budget?
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 553  
+https://x.com/0xSammy/status/2138805964069392771
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 412  
-https://x.com/0xSammy/status/2138233631969624072
+## 2027-01-01 01:15 UTC · ответ
 
-## 2026-12-30 15:09 UTC · ответ
+@clavicular Christ bro, slap a paid ad on this post if you’re gonna promote Duel
 
-@BerlinCapitalll It’s risk free but you’re capping any upside
+❤ 13 · 🔁 0 · 💬 1 · цитат 0 · просмотров 2023  
+https://x.com/0xSammy/status/2138806215597609363
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 1 · просмотров 582  
-https://x.com/0xSammy/status/2138291310629163463
+## 2027-01-01 07:16 UTC · цитата
 
-## 2026-12-30 19:26 UTC · ответ
+This is such a weird personal message to be posted from the Anthropic main account
 
-@BerlinCapitalll It’s risk free because there are no profits 
+Doesn’t exactly scream “secure internal processes” https://t.co/oqKHucWdDD
 
-You’ve hedged your position num nuts
+❤ 6 · 🔁 0 · 💬 3 · цитат 0 · просмотров 1687  
+https://x.com/0xSammy/status/2138897225476628917
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 265  
-https://x.com/0xSammy/status/2138355983911178740
+## 2027-01-01 07:18 UTC · ответ
 
-## 2026-12-30 19:27 UTC · ответ
+@Retardalert9000 @clavicular Neenor
 
-@0xNIC0 This needs looking into 
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 67  
+https://x.com/0xSammy/status/2138897705287983359
 
-If their mates are getting kickbacks on the public coffers then this is prison time for them
+## 2027-01-01 07:22 UTC · ответ
 
-❤ 8 · 🔁 1 · 💬 0 · цитат 0 · просмотров 1414  
-https://x.com/0xSammy/status/2138356276409319611
+@kevinnbass $7k doesn’t seem like much to sway someone’s opinion? Or maybe I’m missing something
 
-## 2026-12-30 22:05 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 57  
+https://x.com/0xSammy/status/2138898606061187206
 
-@Picolas_Caged Wanna team up and split the tender?
+## 2027-01-01 07:22 UTC · ответ
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 213  
-https://x.com/0xSammy/status/2138396140005679147
+@bricexeth Yeah pretty off
 
-## 2026-12-30 22:12 UTC · ответ
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 53  
+https://x.com/0xSammy/status/2138898695806742760
 
-@BerlinCapitalll the long-wTAO + short-TAO-perps structure can capture the remaining discount if it closes cleanly
+## 2027-01-01 07:24 UTC · ответ
 
-But if you’re perfectly hedging then by default the gain on one will offset the other 
+@0xDeployer Yeah not sure what processes and systems they have here but this is pretty odd
 
-Why wouldn’t you just close the position while you’re up?
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 71  
+https://x.com/0xSammy/status/2138899213744320558
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 144  
-https://x.com/0xSammy/status/2138397778875171278
+## 2027-01-01 07:28 UTC · ответ
 
-## 2026-12-30 22:26 UTC · ответ
+@bashxbt God knows
 
-@BerlinCapitalll Yeah I get the carry
-
-Just thought you were saying perfect arbitrage which is why I was scratching my head
-
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 131  
-https://x.com/0xSammy/status/2138401271841529911
-
-## 2026-12-30 23:29 UTC · ответ
-
-@zoomerfied The 4th word in that entire paragraph destroyed all credibility
-
-❤ 5 · 🔁 0 · 💬 2 · цитат 0 · просмотров 2618  
-https://x.com/0xSammy/status/2138417125731729706
-
-## 2026-12-30 23:33 UTC · ответ
-
-@Lihong062 @naval Agree that the latest tech VCs have cherry picked some absolute psychos 
-
-Those still leading are just yet to trip up
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 462  
-https://x.com/0xSammy/status/2138418104493625375
-
-## 2026-12-31 06:51 UTC · ответ
-
-@DollarShill @zoomerfied Satoshi is?
-
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 60  
-https://x.com/0xSammy/status/2138528466488131847
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 52  
+https://x.com/0xSammy/status/2138900142598283491
