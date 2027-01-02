@@ -1,73 +1,86 @@
-# @MustStopMurad — посты за 2027-01-01
+# @MustStopMurad — посты за 2027-01-02
 
-Всего: 8
+Всего: 9
 
-## 2026-12-31 09:40 UTC · репост
+## 2027-01-01 10:14 UTC · репост
 
-RT @MikeFlipthe500: I want to bring something that I consider extremely important that we talked about on the Mondaeon Space yesterday with…
+RT: the stock market has already been flipped in our hearts and souls so the world will just have reorganize around our collective prophetic dream 
 
-❤ 0 · 🔁 18 · 💬 0 · цитат 0 · просмотров 23136  
-https://x.com/MustStopMurad/status/2138570892515119513
+spx6900 https://t.co/696957Ah74
 
-## 2026-12-31 10:59 UTC · репост
+❤ 0 · 🔁 21 · 💬 0 · цитат 0 · просмотров 23016  
+https://x.com/MustStopMurad/status/2138942041455563144
 
-RT @Aeon_MM: SPX6900 is gonna be the next big thing regardless of crypto itself because it connects people that endure the same struggle al…
+## 2027-01-01 11:19 UTC · репост
 
-❤ 0 · 🔁 11 · 💬 0 · цитат 0 · просмотров 20975  
-https://x.com/MustStopMurad/status/2138590849873412162
+RT: at a base level, the reason why spx is so successful is because its a participatory product.
 
-## 2026-12-31 12:01 UTC · пост
+you buy it and part of the experience you purchased is participation in enacting the purpose of the product you just bought.
 
-1) IQ / speed / software / optimization / simulation / verifiable stuff will become a commodity and thus trend to zero
+it's the same thing that makes miku, teto and other https://t.co/4RxZM3PhlO
 
-2) EQ / hippy / unoptimizable / human / fuzzy / eccentric / non-mathy / non-verifiable stuff will now become more valuable and more expensive on a relative premium basis
+❤ 0 · 🔁 22 · 💬 0 · цитат 0 · просмотров 23288  
+https://x.com/MustStopMurad/status/2138958313274429625
 
-❤ 430 · 🔁 84 · 💬 49 · цитат 5 · просмотров 33458  
-https://x.com/MustStopMurad/status/2138606471717835022
+## 2027-01-01 13:01 UTC · пост
 
-## 2026-12-31 13:16 UTC · репост
+Ask yourself, which Memecoin community would you trust the most to persist forever?
 
-RT @Alex56911360: I got $1600 end of the year bonus.
+That community will outperform absolutely everything this cycle. And next.
 
-I can’t think of anything I want more than more spx6900…
+❤ 752 · 🔁 127 · 💬 203 · цитат 23 · просмотров 44979  
+https://x.com/MustStopMurad/status/2138983833462878455
 
-My shoes are fine, I buy cl…
+## 2027-01-01 14:20 UTC · репост
 
-❤ 0 · 🔁 41 · 💬 0 · цитат 0 · просмотров 22564  
-https://x.com/MustStopMurad/status/2138625264737300523
+RT: spx6900 is mostly people who care more about 2040 than about next week
 
-## 2026-12-31 14:14 UTC · пост
+buy now pay later, payday loans, credit card interest. whole industries built on people wanting stuff now and paying more for it later
 
-Ultra-successful people don't trade.
+❤ 0 · 🔁 6 · 💬 0 · цитат 0 · просмотров 22489  
+https://x.com/MustStopMurad/status/2139003792716964289
 
-They just buy and hold spot for years.
+## 2027-01-01 15:01 UTC · пост
 
-❤ 902 · 🔁 120 · 💬 112 · цитат 9 · просмотров 38030  
-https://x.com/MustStopMurad/status/2138640063462314351
+It's so obvious that ASI will make top-tier Meme Coins bigger than all Tech Coins
 
-## 2026-12-31 15:55 UTC · репост
+❤ 580 · 🔁 100 · 💬 96 · цитат 6 · просмотров 44133  
+https://x.com/MustStopMurad/status/2139014034741756122
 
-RT @aeon1414: I had a dream that we could all come together and be part of the greatest SPX6900 event ever, in Barcelona, on May 8th, 2027.…
+## 2027-01-01 16:37 UTC · репост
 
-❤ 0 · 🔁 56 · 💬 0 · цитат 0 · просмотров 21082  
-https://x.com/MustStopMurad/status/2138665374816075941
+RT: I’ve been DCAing $50 of #SPX6900 since November 27th and am finally over 34k.  Not sure what my target is but I’ll keep persisting!
 
-## 2026-12-31 18:02 UTC · пост
+#FlipTheStockMarket
+#PersistForever
+#StopTradingAndBelieveInSomething
 
-2027 will be the most important year of your life.
+❤ 0 · 🔁 14 · 💬 0 · цитат 0 · просмотров 22021  
+https://x.com/MustStopMurad/status/2139038264648409572
 
-Buy and Hold.
+## 2027-01-01 17:33 UTC · репост
 
-❤ 1554 · 🔁 217 · 💬 157 · цитат 27 · просмотров 49239  
-https://x.com/MustStopMurad/status/2138697391209578525
+RT: Ol’ nuggie Aeon is coming together nicely…used the Higgsfield connector to fine tune her appearance and motion. Going to start working on her accent/temperament later tonight. She is pretty vanilla atm, needs some attitudinal adjustments. 🤭Also,  she needs a name….any https://t.co/6oJLcbQT0s
 
-## 2026-12-31 21:39 UTC · пост
+❤ 0 · 🔁 40 · 💬 0 · цитат 0 · просмотров 20873  
+https://x.com/MustStopMurad/status/2139052316426998102
 
-SPX6900 is the endgame of the entire Crypto industry.
+## 2027-01-01 18:59 UTC · репост
 
-Visionaries understand this already.
+RT: I bought SPX6900 everyday in 2026
 
-The whole world will understand this soon enough.
+❤ 0 · 🔁 25 · 💬 0 · цитат 0 · просмотров 19479  
+https://x.com/MustStopMurad/status/2139074061921628609
 
-❤ 586 · 🔁 127 · 💬 65 · цитат 8 · просмотров 27650  
-https://x.com/MustStopMurad/status/2138752004893880404
+## 2027-01-01 20:06 UTC · пост
+
+Congratulations.
+
+You’ve made it through the hardest year of the Crypto cycle.
+
+Unlike most people who quit, you actually deserve what comes next.
+
+It gets exponentially better.
+
+❤ 1606 · 🔁 220 · 💬 186 · цитат 22 · просмотров 49212  
+https://x.com/MustStopMurad/status/2139091005085491592

@@ -1,108 +1,118 @@
-# @AshCrypto — посты за 2027-01-01
+# @AshCrypto — посты за 2027-01-02
 
-Всего: 11
+Всего: 14
 
-## 2026-12-31 09:06 UTC · пост
+## 2027-01-01 10:06 UTC · пост
 
-Bitcoin has broken out of its bull flag pattern, hitting $51,600 for the first time in 27 days.
+ETH/BTC just broke a 9-year downtrend.
 
-Send it higher! https://t.co/75v2o88vvv
+Bullish for Altcoins. https://t.co/I6i7utnZgu
 
-❤ 1677 · 🔁 210 · 💬 176 · цитат 17 · просмотров 82284  
-https://x.com/AshCrypto/status/2138562529731178959
+❤ 2352 · 🔁 300 · 💬 169 · цитат 22 · просмотров 104948  
+https://x.com/AshCrypto/status/2138940030832042007
 
-## 2026-12-31 11:33 UTC · пост
+## 2027-01-01 13:07 UTC · пост
 
-2027 will bring success.
-2027 will bring good luck.
-2027 will bring happiness.
-2027 will bring prosperity.
-2027 will bring abundance.
-2027 will bring new energy. 
-2027 will bring good fortune.
-2027 will bring new opportunities.
+2026 DISAPPOINTED US, BUT IT ALSO MADE US STRONGER.
 
-CLAIM IT.
+2027 WILL BE OUR YEAR.
 
-❤ 1706 · 🔁 226 · 💬 133 · цитат 27 · просмотров 78330  
-https://x.com/AshCrypto/status/2138599528857243935
+DREAM IT. MANIFEST IT. CLAIM IT.
 
-## 2026-12-31 13:06 UTC · пост
+❤ 1150 · 🔁 85 · 💬 136 · цитат 5 · просмотров 73399  
+https://x.com/AshCrypto/status/2138985418473279506
 
-BREAKING: The odds of BTC hitting $100K in the next 12 months are at 30%.
+## 2027-01-01 16:35 UTC · пост
 
-2026 was a disappointment; I hope 2027 brings a big pump. https://t.co/5tubgzUAgj
+Bitcoin dominance just closed its first red yearly candle in four years.
 
-❤ 1032 · 🔁 83 · 💬 124 · цитат 13 · просмотров 73610  
-https://x.com/AshCrypto/status/2138622756501549426
+Good sign for Alts. https://t.co/k9ZBXV1kWR
 
-## 2026-12-31 13:55 UTC · пост
+❤ 901 · 🔁 82 · 💬 107 · цитат 16 · просмотров 79366  
+https://x.com/AshCrypto/status/2139037912851452097
 
-🇮🇩 Indonesian Rupiah is collapsing.
+## 2027-01-01 18:25 UTC · цитата
 
-You're a MILLIONAIRE with just $55 in Indonesia https://t.co/NzxOwatAEP
+Bro is coming back for revenge.
 
-❤ 1503 · 🔁 217 · 💬 131 · цитат 35 · просмотров 106416  
-https://x.com/AshCrypto/status/2138635274338918643
+Jensen will reportedly reveal Nvidia’s own AI model next week to rival Anthropic’s Claude. https://t.co/GxrSz3d34h https://t.co/5fwJCO9GAC
 
-## 2026-12-31 14:42 UTC · пост
+❤ 1159 · 🔁 109 · 💬 63 · цитат 7 · просмотров 83770  
+https://x.com/AshCrypto/status/2139065506829303814
 
-IF THIS POST GETS 10000 LIKES, I WILL NOT CHECK MY CRYPTO PORTFOLIO UNTIL 2027.
+## 2027-01-01 18:34 UTC · ответ
 
-❤ 570 · 🔁 15 · 💬 56 · цитат 1 · просмотров 61827  
-https://x.com/AshCrypto/status/2138646874861228286
+@BullTheoryio Trump knew it https://t.co/UWlnr9cFvc
 
-## 2026-12-31 15:06 UTC · пост
+❤ 159 · 🔁 1 · 💬 6 · цитат 0 · просмотров 18338  
+https://x.com/AshCrypto/status/2139067825545490686
 
-🚨CRASH
+## 2027-01-01 18:44 UTC · пост
 
-In just 20 minutes, $500,000,000,000 has been wiped out from US stocks after Iran said it is ready for war if President Trump strikes again. https://t.co/ZKg96QxLxD
+BREAKING: President Trump just said we are going to new heights, like the world has never seen before. https://t.co/XhrnUqszBl
 
-❤ 1558 · 🔁 143 · 💬 127 · цитат 12 · просмотров 130980  
-https://x.com/AshCrypto/status/2138653063158043017
+❤ 1479 · 🔁 134 · 💬 228 · цитат 22 · просмотров 116341  
+https://x.com/AshCrypto/status/2139070155250360397
 
-## 2026-12-31 16:57 UTC · пост
+## 2027-01-01 21:26 UTC · пост
 
-Bitcoin just dropped $2,200 and broke below $49,000 after reports that President Trump may strike Iran again. https://t.co/QCUxunetYA
+Bitcoin dropped below $48,000 and $ETH below $1,600 after reports President Trump will approve new strikes on Iran.
 
-❤ 1522 · 🔁 124 · 💬 231 · цитат 26 · просмотров 125594  
-https://x.com/AshCrypto/status/2138681063614603684
+$119 Million longs liquidated in 15 minutes. https://t.co/pRJRp2sg2t
 
-## 2026-12-31 20:17 UTC · пост
+❤ 1135 · 🔁 89 · 💬 147 · цитат 11 · просмотров 96560  
+https://x.com/AshCrypto/status/2139111049567609082
 
-$BTC is going through a manipulation phase just like Q4 2022.
+## 2027-01-01 22:48 UTC · пост
 
-Those who survived back then enjoyed a 700% pump.
+🚨BREAKING: PRESIDENT TRUMP JUST LAUNCHED NEW STRIKES ON MY PORTFOLIO
 
-Believe me, this time won't be any different. https://t.co/oq59pGuWHC
+❤ 2086 · 🔁 111 · 💬 119 · цитат 13 · просмотров 89658  
+https://x.com/AshCrypto/status/2139131564147745155
 
-❤ 902 · 🔁 68 · 💬 106 · цитат 8 · просмотров 65678  
-https://x.com/AshCrypto/status/2138731376778068094
+## 2027-01-01 22:58 UTC · пост
 
-## 2026-12-31 21:20 UTC · пост
+Happy New Year to all crypto holders from the first pro-crypto president in US history. https://t.co/MiDU7NKtTD
 
-I AM ABOUT TO WALK INTO THE MOST ABUNDANT, BALANCED, WEALTHY, AND SUCCESSFUL YEAR OF MY LIFE. I NATURALLY ATTRACT GOOD FORTUNE, AND I AM WEALTHY IN MORE WAYS THAN ONE. I GIVE MYSELF PERMISSION TO PROSPER, AND I HAVE THE POWER TO BUILD THE LIFE THAT I DESIRE.
+❤ 2123 · 🔁 188 · 💬 170 · цитат 15 · просмотров 89486  
+https://x.com/AshCrypto/status/2139134073427689839
 
-❤ 2027 · 🔁 199 · 💬 92 · цитат 27 · просмотров 78977  
-https://x.com/AshCrypto/status/2138747207566418158
+## 2027-01-01 23:59 UTC · пост
 
-## 2027-01-01 00:05 UTC · пост
+Day 1 of 2027: https://t.co/TWTcNwItaW
 
-BREAKING: Bitcoin just closed two red yearly candles in a row for the first time in history. https://t.co/DmtjZcfMLF
+❤ 6768 · 🔁 1238 · 💬 119 · цитат 92 · просмотров 328535  
+https://x.com/AshCrypto/status/2139149494176428301
 
-❤ 2166 · 🔁 207 · 💬 196 · цитат 21 · просмотров 118301  
-https://x.com/AshCrypto/status/2138788560610136553
+## 2027-01-02 00:33 UTC · пост
 
-## 2027-01-01 04:00 UTC · пост
+$70 Billion wiped out from crypto in the past 3 hours after US attacked Iran. https://t.co/aN17iwLkUg
 
-Happy New Year Everyone ❤️
+❤ 970 · 🔁 160 · 💬 136 · цитат 21 · просмотров 69620  
+https://x.com/AshCrypto/status/2139158005228998912
 
-Bitcoin will hit $100,000.
-Ethereum will hit $4,000.
-Alts will pump 3x-5x.
-Crypto will outperform everything.
+## 2027-01-02 00:59 UTC · пост
 
-I know 2026 was bad, but 2027 will take you closer to your dream.
+BREAKING: 🇺🇸 Democrats plan to impeach President Trump on January 3 for illegal strikes on Iran and Cuba, per Rep. Ro Khanna https://t.co/Mn05xYtNQE
 
-❤ 677 · 🔁 55 · 💬 98 · цитат 2 · просмотров 41378  
-https://x.com/AshCrypto/status/2138847694189678606
+❤ 2473 · 🔁 207 · 💬 157 · цитат 17 · просмотров 106883  
+https://x.com/AshCrypto/status/2139164533763575830
+
+## 2027-01-02 01:00 UTC · ответ
+
+@BullTheoryio Too much winning.
+
+❤ 16 · 🔁 0 · 💬 0 · цитат 0 · просмотров 3079  
+https://x.com/AshCrypto/status/2139164973117166013
+
+## 2027-01-02 04:45 UTC · пост
+
+Age: 30
+Job: Unemployed
+Sleep schedule: None
+Social life: Zero
+Savings: $0
+Crypto portfolio: -90%
+
+❤ 725 · 🔁 51 · 💬 133 · цитат 9 · просмотров 54998  
+https://x.com/AshCrypto/status/2139221590193680877

@@ -1,50 +1,61 @@
-# @Fiskantes — посты за 2027-01-01
+# @Fiskantes — посты за 2027-01-02
 
-Всего: 5
+Всего: 4
 
-## 2026-12-31 21:59 UTC · репост
+## 2027-01-01 10:13 UTC · ответ
 
-RT @EpsilonTheory: If you don’t see that we are beginning a de facto nationalization of the frontier labs, you’re not paying attention. 
+@CryptoOsanu Start on our website https://t.co/KkO1rZLi2R
 
-O…
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 99  
+https://x.com/Fiskantes/status/2138941757639238037
 
-❤ 0 · 🔁 30 · 💬 0 · цитат 0 · просмотров 504  
-https://x.com/Fiskantes/status/2138756845888049484
+## 2027-01-01 10:16 UTC · ответ
 
-## 2026-12-31 22:03 UTC · репост
+@DCinvestor consider how much societal and technical atrophy already occurred when we moved from hunter gatherers to agrarian societies and then from farmers to industrial societies
 
-RT @elonmusk: Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. 
+❤ 1 · 🔁 1 · 💬 1 · цитат 0 · просмотров 937  
+https://x.com/Fiskantes/status/2138942478699147269
 
-As with Tesl…
+## 2027-01-01 16:01 UTC · репост
 
-❤ 0 · 🔁 6638 · 💬 0 · цитат 0 · просмотров 321  
-https://x.com/Fiskantes/status/2138757918811902441
+RT: Happy New Year!
 
-## 2026-12-31 22:09 UTC · пост
+Zcash is encrypted money for the world, and its story deserves to be told properly.
 
-I basically joined crypto end of 2016
+So @robustus and I built ZEC Desk, everything investors should know about Zcash: the thesis, the critiques, the history, the data, the PQAI roadmap, and much more.
 
-So now its a full decade I am full time in the industry
+https://t.co/NPo330qP3j
 
-And coincidentally I am marking my portfolio ATH vs BTC these days
+Thanks @zooko @mert @zkDragon @BarrySilbert @jswihart @aaronxkong @_TomHoward @J33UNIT for the input.
 
-If "accumulating BTC" was the ultimate goal it's safe to say I'm crushing it 
+Want to contribute? It’s all open-source: https://t.co/25HAb2lzPD.
 
-Or rather, we are crushing it because 80%+ of my net worth is in @Sigil_Fund
+❤ 0 · 🔁 113 · 💬 0 · цитат 0 · просмотров 475  
+https://x.com/Fiskantes/status/2139029185255395719
 
-❤ 65 · 🔁 0 · 💬 6 · цитат 0 · просмотров 6273  
-https://x.com/Fiskantes/status/2138759384851202335
+## 2027-01-01 23:58 UTC · репост
 
-## 2027-01-01 00:31 UTC · ответ
+RT: GitHub Repository, 3D Browser Station & OpenMM Notebook:
+https://t.co/U8ZqEXIWlF
 
-@theinformation My reaction to this information https://t.co/7vYnAtqURF
+20-Page Paper & CERN Zenodo Archive (DOI: 10.5281/zenodo.25833927):
+https://t.co/6yPkW3vdjV
 
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 231  
-https://x.com/Fiskantes/status/2138795311724412954
+The 12 drug-resistant human cancer targets covered (6 low-strain leads each, 72 total):
+P01: KRAS G12D (+ Y96D / R68S / H95D resistance) in pancreatic, colon, and lung cancer
+P02: TP53 Y220C cavity wedge reactivating mutant p53 tumor suppressor (Zn2+ retained)
+P03: KRAS G12V and KRAS G12R Switch-II pocket in pancreatic, colon, and lung cancer
+P04: EGFR L858R/T790M/C797S triple mutant (BBB/CNS window) in refractory lung cancer
+P05: IDH1 R132H dimer (BBB/CNS window) in brain glioma, cholangiocarcinoma, and AML
+P06: PIK3CA H1047R sparing wild-type glucose homeostasis in breast and endometrial cancer
+P07: PARP1 selective over PARP2 (tested at tumor pH 6.4 and pH 7.4) in BRCA-mutant tumors
+P08: BRAF V600E alphaC-OUT monomer cleft (BBB/CNS window) in melanoma, colon, and glioma
+P09: ALK G1202R / L1196M solvent-front mutant (BBB/CNS window) in ALK+ lung cancer and neuroblastoma
+P10: BCR-ABL1 T315I gatekeeper and allosteric myristoyl pocket in refractory Ph+ leukemia
+P11: BTK C481S and L528W resistance mutants in CLL and B-cell lymphomas
+P12: WRN RecQ helicase synthetic lethality in MSI-high colon, endometrial, and gastric cancers
 
-## 2027-01-01 00:38 UTC · пост
+The paper and README also map 8 dual-target pairings for two-agent in vitro synergy testing in co-mutated tumors.
 
-Guy who extrapolates trends from 2026 and calls it 2027 predictions
-
-❤ 21 · 🔁 1 · 💬 2 · цитат 0 · просмотров 1953  
-https://x.com/Fiskantes/status/2138796930444427497
+❤ 0 · 🔁 952 · 💬 0 · цитат 0 · просмотров 495  
+https://x.com/Fiskantes/status/2139149300605063318

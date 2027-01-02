@@ -1,102 +1,115 @@
-# @DefiIgnas — посты за 2027-01-01
+# @DefiIgnas — посты за 2027-01-02
 
-Всего: 12
+Всего: 10
 
-## 2026-12-31 09:33 UTC · ответ
+## 2027-01-01 09:27 UTC · ответ
 
-@VictorLeeJW I share your views sir. Sad
+@Octop3s doenst matter as long as token generate revenue to holders
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 148  
-https://x.com/DefiIgnas/status/2138569097663111222
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 222  
+https://x.com/DefiIgnas/status/2138930170413392345
 
-## 2026-12-31 10:41 UTC · ответ
+## 2027-01-01 12:00 UTC · пост
 
-oh man this is very optimistic take:
+Relay hack is a big deal as many wallets, apps depend on it.
 
-"Trusted legacy financial institutions will eventually take a much larger hit and lose everything they have - trust. And that's ok! People will move over to the magic internet money wonderland that we've been building ever since."
+Metamask, Fomo, Opensea, Jumper and 100+ other integrations use it.
 
-Not sure about this. All digital sphere is rekt by AI
+Like Phantom is giving me an error message on crosschain swap. Possibly due to Relay being down?
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 188  
-https://x.com/DefiIgnas/status/2138586321908097305
+Although Phantom uses multiple DEXs but when you click 'Swap' Phantom checks which bridge gives you the best rate.
 
-## 2026-12-31 13:20 UTC · ответ
+According to defillama, Relay is 2nd biggest crosschain bridge, behind Across.
 
-@0xSammy Read it already. I think your crypto x ai content is good match
+A good lesson for user facing apps to offer more than one service provider.
 
-❤ 0 · 🔁 0 · 💬 1 · цитат 0 · просмотров 285  
-https://x.com/DefiIgnas/status/2138626334272233902
+❤ 188 · 🔁 8 · 💬 39 · цитат 6 · просмотров 23095  
+https://x.com/DefiIgnas/status/2138968490052870189
 
-## 2026-12-31 14:30 UTC · пост
+## 2027-01-01 12:06 UTC · пост
 
-Seems only two narratives are alive in crypto:
+Polymarket TVL dumped by 31% in a day
 
-- High revenue to token holders
-- alternative SoV
+From $310M to $214M. Why?
 
-But I will also gamble my money on a 3rd narrative that will definitely emerge in 2027. 
+Because China didn't invade Taiwan and Jesus didn't return before 2027
 
-Was always best money to be early
+Seriously, these 2 bets alone paid out $11m usd to those who bet 'No'
 
-❤ 86 · 🔁 5 · 💬 34 · цитат 2 · просмотров 12239  
-https://x.com/DefiIgnas/status/2138644059233395053
+and many more bets 'before 2027' resolved at the same time.
 
-## 2026-12-31 14:34 UTC · ответ
+Didn't know this but when your bet pays out, the money goes back to your available trading balance and defillama stops counting it as TVL.
 
-@chainyoda Yes but how to make money? My bet is BP as other assets are not tradable or are not that attractive (securitize ipo)
+Positions must be open for TVL to go up.
 
-❤ 1 · 🔁 0 · 💬 1 · цитат 0 · просмотров 534  
-https://x.com/DefiIgnas/status/2138645040100762107
+❤ 192 · 🔁 24 · 💬 44 · цитат 2 · просмотров 20350  
+https://x.com/DefiIgnas/status/2138970063780843548
 
-## 2026-12-31 15:30 UTC · ответ
+## 2027-01-01 12:06 UTC · ответ
 
-@0xJeff Only if they generate revenue
+@OctavioNotPunk @jumperapp yep Phantom too and others as well.
 
-❤ 5 · 🔁 0 · 💬 0 · цитат 0 · просмотров 560  
-https://x.com/DefiIgnas/status/2138659057368191323
+That is why crypto must have multiple dex aggregators, not just one
 
-## 2026-12-31 15:42 UTC · цитата
+❤ 3 · 🔁 0 · 💬 0 · цитат 0 · просмотров 830  
+https://x.com/DefiIgnas/status/2138970230655173117
 
-$ZEC is up 74% since the post. In just 9 days.
+## 2027-01-01 12:43 UTC · ответ
 
-Good coin https://t.co/lwcWcQcz7X
+@SigmaSquared_ Yep
 
-❤ 49 · 🔁 1 · 💬 17 · цитат 1 · просмотров 6956  
-https://x.com/DefiIgnas/status/2138662107117920616
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 598  
+https://x.com/DefiIgnas/status/2138979503007220095
 
-## 2026-12-31 15:52 UTC · ответ
+## 2027-01-01 14:29 UTC · ответ
 
-@_thespacebyte thanks for the mention sir :) 
+@deacix @1inch Whow 1 inch was my default DEX aggregator but somehow my habits changed
 
-fumbling bag pays in social respekt lol
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 423  
+https://x.com/DefiIgnas/status/2139006073365508130
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 243  
-https://x.com/DefiIgnas/status/2138664611452969099
+## 2027-01-01 17:20 UTC · ответ
 
-## 2026-12-31 16:14 UTC · ответ
+@massdotmoney @BungeeExchange @mayan @VeloraDEX Nice ;)
 
-@jconorgrogan rekt https://t.co/sYmOQ9n0sB
+❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 275  
+https://x.com/DefiIgnas/status/2139049013458481271
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 637  
-https://x.com/DefiIgnas/status/2138670196147765404
+## 2027-01-02 00:01 UTC · репост
 
-## 2026-12-31 17:31 UTC · ответ
+RT: Relay hack is a big deal as many wallets, apps depend on it.
 
-@vasily_sumanov ponzi is what crypto does best
+Metamask, Fomo, Opensea, Jumper and 100+ other integrations use it.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 315  
-https://x.com/DefiIgnas/status/2138689480278061481
+Like Phantom is giving me an error message on crosschain swap. Possibly due to Relay being down?
 
-## 2026-12-31 21:02 UTC · пост
+Although Phantom uses multiple DEXs but when you https://t.co/JkcIqCa2Fm
 
-End of the year realization that happiness is having family, great health, captivating book in hands and neigbours poorer than you.
+❤ 0 · 🔁 8 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/DefiIgnas/status/2139150087632945615
 
-❤ 68 · 🔁 0 · 💬 10 · цитат 0 · просмотров 5709  
-https://x.com/DefiIgnas/status/2138742567881580578
+## 2027-01-02 00:12 UTC · репост
 
-## 2026-12-31 21:07 UTC · ответ
+RT: Polymarket TVL dumped by 31% in a day
 
-@johna2an crypto investor in my comments spotted
+From $310M to $214M. Why?
 
-❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 176  
-https://x.com/DefiIgnas/status/2138743757985980620
+Because China didn't invade Taiwan and Jesus didn't return before 2027
+
+Seriously, these 2 bets alone paid out $11m usd to those who bet 'No'
+
+and many more bets 'before 2027' resolved at the same time.
+
+Didn't know this but when your bet pays out, the money goes back to your available trading balance and defillama stops counting it as TVL.
+
+Positions must be open for TVL to go up.
+
+❤ 0 · 🔁 24 · 💬 0 · цитат 0 · просмотров 0  
+https://x.com/DefiIgnas/status/2139152799397257221
+
+## 2027-01-02 00:27 UTC · ответ
+
+@USAinUAE Wonder why 💭
+
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 2824  
+https://x.com/DefiIgnas/status/2139156617127952532

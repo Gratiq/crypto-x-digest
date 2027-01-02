@@ -1,136 +1,44 @@
-# @lookonchain — посты за 2027-01-01
+# @lookonchain — посты за 2027-01-02
 
-Всего: 9
+Всего: 4
 
-## 2026-12-31 09:42 UTC · пост
+## 2027-01-01 08:50 UTC · пост
 
-The market is up today, but smart traders are going short.
+According to @zachxbt, Relay Protocol appears to have been exploited for over $10.5M across EVM chains an hour ago.🚨
 
-pension-usdt.eth opened a new 2x short on 250 $BTC ($12.72M) today and is also shorting 1,000 $XYZ100 ($27.43M).
+https://t.co/faLd7j1C11
+https://t.co/bDmoYP3jVc https://t.co/mUUjXHfYdL
 
-The "$47.4M Profit Trader" added to his $ETH and $BTC shorts today and now holds over $103M in short positions:
+❤ 255 · 🔁 30 · 💬 77 · цитат 42 · просмотров 78093  
+https://x.com/lookonchain/status/2138920698903200077
 
-2,000 $XYZ100 ($54.87M)
-15,000 $ETH ($24.5M)
-90,000 $ANT ($13.8M)
-200 $BTC ($10.2M)
+## 2027-01-02 00:46 UTC · пост
 
-https://t.co/80BLRuVqvA
-https://t.co/XvdYFWRIqc
+Whale 0x212d keeps adding to his $BTC long as the market drops, now holding 1,506 $BTC ($70.2M).
 
-❤ 315 · 🔁 18 · 💬 98 · цитат 7 · просмотров 86394  
-https://x.com/lookonchain/status/2138571507093704923
+He has also placed limit orders to long another 1,000 $BTC ($45.5M) at $45,000 and $46,000.
 
-## 2026-12-31 10:21 UTC · цитата
+https://t.co/oZS5Z1cPbp https://t.co/8S0SxRZnJ6
 
-On-chain data shows that Machi(@machibigbrother) has lost over $68.88M (NT$2.28B)!
+❤ 180 · 🔁 19 · 💬 63 · цитат 7 · просмотров 42572  
+https://x.com/lookonchain/status/2139161439764115501
 
-Here's the breakdown:
+## 2027-01-02 01:12 UTC · пост
 
-Hyperliquid: $37.66M
-https://t.co/m2YQRL3U4v
+The market drop wiped out whale 0x840a's long on 295.69 $BTC ($14M) just 4 hours after he opened it, leaving him with a $571K loss.
 
-https://t.co/7sGOXFmt4s: $3.94M
-https://t.co/XsrdYPUfOo
+https://t.co/aYgN3Tl7ZT https://t.co/HFmdFizkbK
 
-$FRIEND: $16.5M+
-https://t.co/wTHYsdPrW4
+❤ 141 · 🔁 4 · 💬 45 · цитат 3 · просмотров 35657  
+https://x.com/lookonchain/status/2139168027593895956
 
-NFTs: ~6,600 $ETH($10.78M)
-https://t.co/jJMiSgOmNy
+## 2027-01-02 01:18 UTC · пост
 
-❤ 181 · 🔁 8 · 💬 42 · цитат 15 · просмотров 70940  
-https://x.com/lookonchain/status/2138581362127053273
+Whale t1MYTM keeps accumulating $ZEC, withdrawing another 4,920 $ZEC ($5.11M) from #Gate 6 hours ago.
 
-## 2026-12-31 13:55 UTC · пост
+Over the past week, this whale has accumulated a total of 29,146 $ZEC ($26.3M).
 
-Dec 31 Update:
+https://t.co/J7TLC0WCCA https://t.co/VpNGlYvfjB
 
-#Bitcoin ETFs:
-1D NetFlow: +987 $BTC(+$50.19M)🟢
-7D NetFlow: +9,091 $BTC(+$462.14M)🟢
-
-#Ethereum ETFs:
-1D NetFlow: +40,605 $ETH(+$66.39M)🟢
-7D NetFlow: +40,405 $ETH(+$66.06M)🟢 https://t.co/mpKi98x5YC
-
-❤ 149 · 🔁 12 · 💬 50 · цитат 7 · просмотров 49705  
-https://x.com/lookonchain/status/2138635052913484031
-
-## 2027-01-01 01:34 UTC · цитата
-
-The largest $ZEC shorter keeps adding to his $ZEC short after a $14.5M liquidation.
-
-He now holds a short position of 19,310 $ZEC ($19.08M).
-
-Liq. price: $1,163.35.
-https://t.co/SS4mFKkptD https://t.co/R3bo6WzsCn
-
-❤ 157 · 🔁 6 · 💬 36 · цитат 5 · просмотров 39281  
-https://x.com/lookonchain/status/2138811124799897618
-
-## 2027-01-01 02:09 UTC · пост
-
-Whales are accumulating $ETH!
-
-0x363A accumulated 27,563 $ETH ($44.03M) 4 hours ago.
-
-0x676A withdrew 13,132 $ETH ($20.8M) from #Coinbase and #Kraken 8 hours ago.
-
-0x4785 withdrew 6,252 $ETH ($9.94M) from #Binance 8 hours ago.
-
-0x5236 withdrew 6,097 $ETH ($9.76M) from #Bitfinex.
-
-https://t.co/s9qi3f5s7a
-https://t.co/I7ZUcA34U1
-https://t.co/ekS2eG5Goz
-https://t.co/DDNkCvGV8I
-
-❤ 248 · 🔁 28 · 💬 40 · цитат 8 · просмотров 37162  
-https://x.com/lookonchain/status/2138819873006657959
-
-## 2027-01-01 02:58 UTC · пост
-
-5 newly created wallets have withdrawn a total of 547,479 $HYPE ($38.67M) from #Flowdesk, #BitGo, and #FalconX over the past 14 hours.
-
-https://t.co/qkYfP3ILKP
-https://t.co/qmeJyMkhDN
-https://t.co/x32T6U4c3t
-https://t.co/hqjq0jQrdV
-https://t.co/du7rzVcL5X https://t.co/HMuw1BOQW5
-
-❤ 72 · 🔁 7 · 💬 25 · цитат 0 · просмотров 30761  
-https://x.com/lookonchain/status/2138832295394246689
-
-## 2027-01-01 03:16 UTC · пост
-
-A fresh wallet, 0x4dE4, has accumulated 1.236M $UNI ($6M) over the past 2 weeks.
-
-https://t.co/1dkTfbttRs https://t.co/TUipO5c41F
-
-❤ 99 · 🔁 4 · 💬 13 · цитат 0 · просмотров 32321  
-https://x.com/lookonchain/status/2138836779163918776
-
-## 2027-01-01 04:57 UTC · пост
-
-Garrett (@GarrettBullish)  is buying #gold!
-
-He withdrew 100 $PAXG ($355K) from #Binance an hour ago.
-
-https://t.co/2gyy4lMntW https://t.co/pXGsPPKopW
-
-❤ 66 · 🔁 3 · 💬 12 · цитат 1 · просмотров 29298  
-https://x.com/lookonchain/status/2138862102374990011
-
-## 2027-01-01 05:13 UTC · пост
-
-The "$42K $BTC Bottom Buyer" closed his all 1,511 $BTC($74M) long 2 hours ago, making $8.97M in profit, then flipped long on $ETH.
-
-He opened a 20x long on 23,668 $ETH ($37.67M) at an entry price of $1,598.61.
-
-This guy made $9.49M in less than a month!
-
-Wallet: 0x5d2822d7cf7f3aeefa3b92826645b5838b75caca
-
-❤ 178 · 🔁 14 · 💬 56 · цитат 8 · просмотров 34556  
-https://x.com/lookonchain/status/2138866058593542634
+❤ 113 · 🔁 3 · 💬 38 · цитат 4 · просмотров 40613  
+https://x.com/lookonchain/status/2139169372765933756

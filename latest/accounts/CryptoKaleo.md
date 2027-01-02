@@ -1,108 +1,74 @@
-# @CryptoKaleo — посты за 2027-01-01
+# @CryptoKaleo — посты за 2027-01-02
 
-Всего: 13
+Всего: 9
 
-## 2026-12-31 14:00 UTC · пост
+## 2027-01-01 15:40 UTC · ответ
 
-POV: 2026 is almost over but you can't get over $126k BTC https://t.co/GmPWzoRg6d
+@MaddenStove Happy New Year man
 
-❤ 86 · 🔁 4 · 💬 28 · цитат 3 · просмотров 21774  
-https://x.com/CryptoKaleo/status/2138636317491663081
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 513  
+https://x.com/CryptoKaleo/status/2139023868475924971
 
-## 2026-12-31 14:58 UTC · ответ
+## 2027-01-01 15:51 UTC · цитата
 
-@0xPerth_ Happy birthday man!
+The dip was expected.
 
-❤ 2 · 🔁 1 · 💬 1 · цитат 0 · просмотров 722  
-https://x.com/CryptoKaleo/status/2138650937241534481
+Would love to see this hold. https://t.co/Mo9yKopoyO https://t.co/MBHuadomLs
 
-## 2026-12-31 15:31 UTC · цитата
+❤ 223 · 🔁 7 · 💬 31 · цитат 1 · просмотров 29706  
+https://x.com/CryptoKaleo/status/2139026797660639699
 
-GOOOOOD MORNING BULLS
+## 2027-01-01 16:06 UTC · ответ
 
-BITCOIN IS IN FACT NOT DEAD https://t.co/aKPOndpv78
+@PCarPanda Happy New Year panda.
 
-❤ 141 · 🔁 1 · 💬 28 · цитат 0 · просмотров 19011  
-https://x.com/CryptoKaleo/status/2138659347752157348
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 679  
+https://x.com/CryptoKaleo/status/2139030390698610884
 
-## 2026-12-31 18:14 UTC · пост
+## 2027-01-01 16:33 UTC · пост
 
-I want to hear your craziest predictions for 2027.
+Grok Ultra users waiting for access to Grok 5 https://t.co/jAfmYE0yXD
 
-I'll come back to this post at the end of next year and send $100 in ETH to whoever made the best call.
+❤ 153 · 🔁 4 · 💬 23 · цитат 0 · просмотров 18528  
+https://x.com/CryptoKaleo/status/2139037340647805421
 
-Be specific.
+## 2027-01-01 18:09 UTC · цитата
 
-❤ 172 · 🔁 3 · 💬 135 · цитат 2 · просмотров 33107  
-https://x.com/CryptoKaleo/status/2138700334826459536
+Ten years ago today.
 
-## 2026-12-31 18:48 UTC · цитата
+"Bitcoin Price Tops $1,000 in First Day of 2017 Trading"
 
-I am once again asking you to run it to $50K https://t.co/peGCu8dsoO https://t.co/R9GkvSorUQ
+How many of you were around for this? https://t.co/3Mc7T2E9bo
 
-❤ 69 · 🔁 0 · 💬 12 · цитат 0 · просмотров 16413  
-https://x.com/CryptoKaleo/status/2138708768007368841
+❤ 51 · 🔁 1 · 💬 23 · цитат 3 · просмотров 16703  
+https://x.com/CryptoKaleo/status/2139061550363382244
 
-## 2026-12-31 19:36 UTC · ответ
+## 2027-01-01 19:23 UTC · пост
 
-@DeepBookonSui 💪
+The UK just banned tobacco sales to anyone born on or after 1 January 2009.
 
-❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 331  
-https://x.com/CryptoKaleo/status/2138721025521242354
+So in 30 years there's gonna be a 48 year old guy standing outside of a gas station asking a 49 year old to buy him a pack of cigarettes. https://t.co/RVazk2Cm3v
 
-## 2026-12-31 20:35 UTC · пост
+❤ 76 · 🔁 1 · 💬 14 · цитат 0 · просмотров 22387  
+https://x.com/CryptoKaleo/status/2139080098753953841
 
-#Bitcoin / $BTC
+## 2027-01-01 22:34 UTC · пост
 
-A little dip to $48K wouldn't surprise me here.
+EVERY DIP IS A GIFT
 
-Then send it to $58K. https://t.co/SlJZpS93if
+❤ 149 · 🔁 2 · 💬 62 · цитат 2 · просмотров 18431  
+https://x.com/CryptoKaleo/status/2139128059932352734
 
-❤ 397 · 🔁 29 · 💬 57 · цитат 5 · просмотров 27182  
-https://x.com/CryptoKaleo/status/2138735701965648329
+## 2027-01-02 00:53 UTC · ответ
 
-## 2026-12-31 21:12 UTC · ответ
+@swandogs I genuinely don't know how but I'm all for seeing how it plays out haha
 
-@Tradermayne rip
+❤ 2 · 🔁 0 · 💬 1 · цитат 0 · просмотров 336  
+https://x.com/CryptoKaleo/status/2139163081351569598
 
-❤ 2 · 🔁 0 · 💬 0 · цитат 0 · просмотров 1466  
-https://x.com/CryptoKaleo/status/2138745144862216201
+## 2027-01-02 00:53 UTC · ответ
 
-## 2026-12-31 21:13 UTC · ответ
+@Hayess5178 Good thing long term but idk how it will play out
 
-@clementetv_ You crushed it this year on the videos 🫡
-
-❤ 1 · 🔁 0 · 💬 0 · цитат 0 · просмотров 570  
-https://x.com/CryptoKaleo/status/2138745453264970037
-
-## 2026-12-31 21:24 UTC · цитата
-
-I will n̶o̶t̶ buy more crypto for the rest of the year https://t.co/GUK3bKTaCz
-
-❤ 73 · 🔁 0 · 💬 9 · цитат 0 · просмотров 16566  
-https://x.com/CryptoKaleo/status/2138748038789132665
-
-## 2026-12-31 21:54 UTC · пост
-
-If you're an Ultra subscriber to Grok, go to https://t.co/3cfumPpLNg and hit "Request Access" to get access to Grok 5.
-
-Thank me later. https://t.co/rdwHYs1eWp
-
-❤ 28 · 🔁 3 · 💬 1 · цитат 1 · просмотров 15478  
-https://x.com/CryptoKaleo/status/2138755727346851969
-
-## 2027-01-01 00:16 UTC · репост
-
-RT @CryptoKaleo: POV: 2026 is almost over but you can't get over $126k BTC https://t.co/GmPWzoRg6d
-
-❤ 0 · 🔁 4 · 💬 0 · цитат 0 · просмотров 0  
-https://x.com/CryptoKaleo/status/2138791540755714252
-
-## 2027-01-01 01:58 UTC · пост
-
-2026 was an absolutely insane ride full of ups and downs.
-
-Appreciate every one of you who showed up 🫡
-
-❤ 93 · 🔁 2 · 💬 25 · цитат 0 · просмотров 12223  
-https://x.com/CryptoKaleo/status/2138816984275882356
+❤ 0 · 🔁 0 · 💬 0 · цитат 0 · просмотров 384  
+https://x.com/CryptoKaleo/status/2139163133658665338
